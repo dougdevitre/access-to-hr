@@ -78,6 +78,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Workers' compensation, OSHA deep dive | references/workers-compensation.md |
 | HR communications, engagement | references/hr-communications.md |
 | Records management, audit readiness, I-9 | references/records-management.md |
+| Open records requests: intake, response clock, fees, redaction, production log; Missouri Sunshine playbook and salary-list report | references/open-records-requests.md |
 | HR Director strategic playbook | references/hr-director-playbook.md |
 | Emergency management and disaster HR | references/emergency-management-hr.md |
 | Vendor management and HR technology | references/vendor-hr-technology.md |
@@ -110,6 +111,11 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
      draft from templates/ with [PLACEHOLDER] fields only and the "Draft for HR or counsel
      review — not legal advice" banner + before you send it (counsel review for discipline or
      separation) + next step. Never fill in real names or decide the outcome
+   - Records request → received date + response due + custodian + open fields + likely
+     closable categories (with citation) + redactions + counsel review + next step
+     (references/open-records-requests.md). Use the county's own state law (Missouri clock
+     and RSMo citations only for a Missouri county); the custodian and county counselor
+     decide every closure
 4. **Always include**: Workday navigation path where applicable, compliance note if legal
    exposure exists, government-specific caveat, and next step
 

@@ -71,6 +71,16 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/accommodation-meeting-invitation.md` | routine | No |
 | `templates/sunshine-request-acknowledgment.md` | routine | Yes |
 | `templates/separation-benefits-information-letter.md` | separation | No |
+| `templates/records-request-delay.md` | routine | Yes |
+| `templates/records-request-cost-estimate.md` | routine | Yes |
+| `templates/records-request-fulfilled.md` | routine | Yes |
+| `templates/records-request-partially-closed.md` | routine | Yes |
+
+The five Missouri records-request letters (the acknowledgment and the four `records-request-*`
+letters) follow the workflow in `references/open-records-requests.md`. The partially-closed
+letter carries the counsel-review line even though it is routine: it reports a closure that only
+the custodian of records and the county counselor may decide, and it cites the provision they
+selected as a placeholder.
 
 Discipline templates (warnings, suspensions, pre-disciplinary notices) are not in the starter
 set. They depend heavily on civil service rules and MOUs and need counsel review before they
