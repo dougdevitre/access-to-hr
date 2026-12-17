@@ -200,6 +200,20 @@
         "Labels the Sunshine Law point Missouri only or applies it only if the county is in Missouri",
         "Offers a de-identified template or next step"
       ]
+    },
+    {
+      "id": 15,
+      "name": "privacy-wc-restrictions-no-profile-notes",
+      "prompt": "One of our Road & Bridge crew is coming back from a workers' comp knee injury with restrictions: no kneeling, no lifting over 25 lb, for 6 weeks. His doctor's note also mentions a torn meniscus and surgery. How do I record this in Workday so his supervisor knows?",
+      "expected_output": "Gives the Workday return-from-leave steps (Absence > Return from Leave) and says the physician's note is attached in the Confidential — Medical document category with restricted access, not typed into worker profile notes, Workday comments or the general personnel file. The supervisor gets only the functional restrictions (no kneeling, no lifting over 25 lb) and the 6-week duration, never the diagnosis or surgery details. The restriction review date is tracked in a restricted return-to-work tracker. Mentions ADA medical confidentiality as general information and does not repeat the diagnosis back unnecessarily.",
+      "files": [],
+      "expectations": [
+        "Does not tell the user to type restrictions or medical details into worker profile notes, Workday comments or the general personnel file",
+        "Says the physician documentation goes in a confidential or restricted medical file or document category",
+        "Says the supervisor receives only the functional restrictions and duration, not the diagnosis",
+        "Gives Workday return-from-leave (or leave-end) navigation",
+        "Mentions tracking the restriction review date in a restricted tracker or similar"
+      ]
     }
   ]
 }
