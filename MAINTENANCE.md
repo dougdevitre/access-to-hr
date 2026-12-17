@@ -58,8 +58,11 @@ node scripts/scan-unledgered.mjs              # no legal number outside the ledg
 ```
 
    When you ledger a number listed in `facts/unledgered-baseline.json`, delete its entry in
-   the same pull request (CI fails until you do). The baseline only shrinks; see
-   CONTRIBUTING.md ground rule 12.
+   the same pull request (CI fails until you do). The baseline only shrinks: on a pull
+   request CI fails if it has an entry, or a higher count, that the target branch's baseline
+   does not. A dollar amount or deadline is covered only in the block where the fact's match
+   string sits, and an allowlist entry in `facts/not-legal.json` covers only its `count`
+   occurrences; see CONTRIBUTING.md ground rule 12.
 
 7. Add a line to [CHANGELOG.md](CHANGELOG.md).
 

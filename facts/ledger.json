@@ -80,7 +80,9 @@
         "$15.00 per hour, effective January 1, 2026",
         "$15.00 for 2026",
         "Minimum Wage Increases to $15.00 per Hour for 2026",
-        "$15.00/hour (2026); public employers now covered"
+        "$15.00/hour (2026); public employers now covered",
+        "Missouri minimum wage ($15.00 per hour from January 1, 2026",
+        "the state minimum wage is $15.00 per hour for 2026"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.502",
       "verified_on": "2026-12-17",
@@ -1519,16 +1521,18 @@
     },
     {
       "id": "eeoc-charge-180-300-days",
-      "claim": "An EEOC charge must be filed within 180 days, extended to 300 days where a state/local agency enforces a similar law (Missouri is a deferral state).",
+      "claim": "An EEOC charge must be filed within 180 calendar days, extended to 300 calendar days where a state/local agency enforces a similar law (Missouri is a deferral state).",
       "value": "180 days, extended to 300 with a state agency (EEOC)",
       "match": [
         "180 days, extended to 300 with a state agency (EEOC)",
         "180 days; 300 days where a state agency enforces a similar law",
-        "300 days to file with EEOC where a state agency enforces a similar law"
+        "300 days to file with EEOC where a state agency enforces a similar law",
+        "**EEOC 180 calendar days, extended to 300 where a state or local agency enforces a similar law**"
       ],
       "source": "https://www.eeoc.gov/time-limits-filing-charge",
       "verified_on": "2026-12-17",
       "files": [
+        "SKILL.md",
         "references/compliance.md",
         "references/missouri-specific.md"
       ],
@@ -2803,7 +2807,8 @@
       "value": "report the injury to your carrier/TPA within 5 days",
       "match": [
         "report the injury to your carrier/TPA within 5 days",
-        "Injury reported to carrier/TPA within 5 days (Missouri, RSMo 287.380.1; carrier/TPA then files the FROI with DWC within 30 days)"
+        "Injury reported to carrier/TPA within 5 days (Missouri, RSMo 287.380.1; carrier/TPA then files the FROI with DWC within 30 days)",
+        "Employers must report every injury to their WC carrier or third-party administrator within **5 days** of the"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.380",
       "verified_on": "2026-12-17",
@@ -4434,10 +4439,11 @@
     },
     {
       "id": "i9-rehire",
-      "claim": "For rehires within 3 years of the original I-9 date, employers may use the prior I-9 (Supplement B).",
+      "claim": "For rehires within 3 years of the original I-9 date, employers may use the prior I-9 (Supplement B) instead of a new one; if the employee's employment authorization has expired, the employer must reverify (8 CFR 274a.2(c)(1)).",
       "value": "for a rehire within 3 years of the date the original Form I-9 was completed",
       "match": [
-        "for a rehire within 3 years of the date the original Form I-9 was completed"
+        "for a rehire within 3 years of the date the original Form I-9 was completed",
+        "reverify if the employee's work authorization has expired (8 CFR 274a.2(c)(1)"
       ],
       "source": "https://www.uscis.gov/i-9-central/complete-correct-form-i-9/completing-supplement-b-reverification-and-rehires-formerly-section-3",
       "verified_on": "2026-12-17",
@@ -4445,7 +4451,8 @@
         "references/onboarding.md"
       ],
       "recheck_on": "2027-07-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "The 3-year rehire rule and the reverification duty were also read in 8 CFR 274a.2(c)(1)(i)-(ii) on govinfo, which the second match string cites: https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xml/CFR-2025-title8-vol1-sec274a-2.xml (8 CFR revised as of 2025-01-01; the 2026 edition was not yet on govinfo; ecfr.gov could not be reached from the session)."
     },
     {
       "id": "mo-everify-public-employers",
@@ -5250,25 +5257,6 @@
       "cycle": "topic-rotation"
     },
     {
-      "id": "eeoc-charge-180-calendar-days-skill",
-      "claim": "In general an EEOC charge must be filed within 180 calendar days from the day the discrimination took place, extended to 300 calendar days if a state or local agency enforces a law that prohibits employment discrimination on the same basis.",
-      "value": "**EEOC 180 calendar days, extended to 300 where a state or local agency enforces a similar law**",
-      "match": [
-        "**EEOC 180 calendar days, extended to 300 where a state or local agency enforces a similar law**"
-      ],
-      "anchor_skip": [
-        "300"
-      ],
-      "anchor_skip_reason": "SKILL.md states the extension as 'extended to 300 where ...' without repeating the unit; the match string still contains the 300.",
-      "source": "https://www.eeoc.gov/time-limits-filing-charge",
-      "verified_on": "2026-12-17",
-      "files": [
-        "SKILL.md"
-      ],
-      "recheck_on": "2027-09-15",
-      "cycle": "topic-rotation"
-    },
-    {
       "id": "mo-state-local-records-law-rsmo-109-200",
       "claim": "Missouri only: RSMo 109.200 provides that sections 109.200 to 109.310 shall be known as 'The State and Local Records Law'; RSMo 109.310 provides for records to be destroyed under the rules the state records commission or local records board promulgates under those sections.",
       "value": "State and Local Records Law (retention and disposal, RSMo 109.200 to 109.310)",
@@ -5298,24 +5286,7 @@
       "files": [
         "references/performance.md"
       ],
-      "recheck_on": "2027-08-15",
-      "cycle": "topic-rotation"
-    },
-    {
-      "id": "i9-rehire-within-3-years",
-      "claim": "When rehiring a former employee whose Form I-9 was properly completed, the employer may inspect the prior Form I-9 instead of completing a new one: if the individual is still authorized to work and is hired within 3 years of the date the Form I-9 was first executed, the employer updates it with the rehire date; if the employment authorization has expired, the employer must reverify (8 CFR 274a.2(c)(1)).",
-      "value": "for a rehire within 3 years of the date the original Form I-9 was completed",
-      "match": [
-        "for a rehire within 3 years of the date the original Form I-9 was completed",
-        "reverify if the employee's work authorization has expired (8 CFR 274a.2(c)(1)"
-      ],
-      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xml/CFR-2025-title8-vol1-sec274a-2.xml",
-      "verified_on": "2026-12-17",
-      "verification_note": "Read from the govinfo annual CFR edition (8 CFR revised as of 2025-01-01; the 2026 edition was not yet on govinfo); ecfr.gov could not be reached from the session.",
-      "files": [
-        "references/onboarding.md"
-      ],
-      "recheck_on": "2027-02-15",
+      "recheck_on": "2027-03-15",
       "cycle": "topic-rotation"
     }
   ]
