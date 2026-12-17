@@ -114,7 +114,7 @@ Employment law and benefit limits change every year: IRS and ACA figures in Janu
 
 | Workflow | What it checks | Fails the build when |
 |---|---|---|
-| [CI](.github/workflows/ci.yml) | The one required check, on every pull request and push to `main`: unit tests, the fact ledger, the Missouri-label lint, the `SKILL.md` frontmatter (claude.ai upload rules) and the zip build | Any of those fails |
+| [CI](.github/workflows/ci.yml) | The one required check, on every pull request and push to `main`: unit tests, the fact ledger, the Missouri-label lint, the unledgered-number scan (a dollar amount, deadline, citation or phone number in the skill or an eval expectation that no ledger fact states, beyond the shrink-only baseline in `facts/unledgered-baseline.json`), the `SKILL.md` frontmatter (claude.ai upload rules) and the zip build | Any of those fails |
 | [Skill references](.github/workflows/skill-references.yml) | Every reference file named in `SKILL.md` exists, every file in `references/` is listed, and `evals/cases.json` is valid. Also packages the skill. | A path is missing, a file is unlisted, or an eval case is broken. Missing Checked dates and open `[VERIFY]` items show as warnings only. |
 | [Link check](.github/workflows/link-check.yml) | Every external link in the docs still works | A pull request adds a broken link. The monthly run opens an issue instead. |
 | [Skill package](.github/workflows/skill-package.yml) | Builds `workday-county-hr.zip` with `scripts/build-skill-zip.sh` and attaches it to the run; on `main` it republishes the zip on the `skill-latest` release | The build fails |
@@ -127,9 +127,10 @@ Run the same checks locally:
 ```bash
 python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr   # needs: pip install pyyaml
 python3 .github/scripts/check-skill-references.py .
-node --test scripts/test/*.test.mjs           # ledger, Missouri-label, eval and zip-build tests
+node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, eval and zip-build tests
 node scripts/check-facts.mjs                  # fact ledger: in date, values present
 node scripts/check-mo-labels.mjs              # Missouri-only law is labelled Missouri
+node scripts/scan-unledgered.mjs              # no legal number outside the ledger
 ```
 
 ## Contributing

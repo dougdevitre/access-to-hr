@@ -59,7 +59,7 @@ const isQuote = (l) => /^\s*>/.test(l);
 
 // For each line, the text that counts as "the same line" (rule 1 or 2) and the
 // nearest preceding heading (rule 3).
-function contexts(text) {
+export function contexts(text) {
   const lines = text.split(/\r?\n/);
   const out = lines.map(() => ({ block: "", heading: "", table: "" }));
   let chain = []; // chain[k] = nearest heading of level k+1

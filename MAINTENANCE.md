@@ -51,7 +51,15 @@ checklist issue each January with this calendar.
 ```bash
 python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr
 python3 .github/scripts/check-skill-references.py .
+node --test scripts/test/*.test.mjs
+node scripts/check-facts.mjs
+node scripts/check-mo-labels.mjs
+node scripts/scan-unledgered.mjs              # no legal number outside the ledger
 ```
+
+   When you ledger a number listed in `facts/unledgered-baseline.json`, delete its entry in
+   the same pull request (CI fails until you do). The baseline only shrinks; see
+   CONTRIBUTING.md ground rule 12.
 
 7. Add a line to [CHANGELOG.md](CHANGELOG.md).
 

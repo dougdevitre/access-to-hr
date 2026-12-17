@@ -60,6 +60,14 @@ jobs:
       - name: Missouri labels
         run: node scripts/check-mo-labels.mjs
 
+      # Fails when SKILL.md, references/*.md, templates/*.md or an eval
+      # expectation states a dollar amount, deadline, RSMo/CFR/U.S.C. citation
+      # or phone number that no ledger fact states, unless it is marked
+      # [VERIFY]/[CHECK LOCALLY], allowlisted in facts/not-legal.json, or (docs
+      # only) still in the shrink-only facts/unledgered-baseline.json.
+      - name: Unledgered numbers
+        run: node scripts/scan-unledgered.mjs
+
       # claude.ai rejects an upload when SKILL.md breaks its frontmatter rules.
       # The skill's name is workday-county-hr, so that is the folder name it
       # must be uploaded under (the repo name differs).
