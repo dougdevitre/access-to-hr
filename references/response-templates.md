@@ -2,8 +2,10 @@
 
 ## Overview
 
-Every answer from this skill follows one of five shapes, chosen by question type (see
-"How to Respond" in SKILL.md). The shapes keep answers short, practical and consistent,
+Every answer from this skill follows one of seven shapes, chosen by question type (see
+"How to Respond" in SKILL.md). Two of them come before all the others: if a message
+involves danger, crisis, abuse or a complaint, use **Safety first**; if it asks the skill to
+make a personnel or legal decision, use **Decision belongs to leadership**. The shapes keep answers short, practical and consistent,
 and make sure the compliance note and next step are never skipped.
 
 Pick the template first, then fill it from the relevant reference file. If a question spans
@@ -21,6 +23,8 @@ primary type and add the other template's key section at the end.
 
 | Question looks like | Template |
 |---|---|
+| A threat, violence, a crisis, suicidal thoughts, abuse, an assault, trafficking, a serious injury, or a harassment or retaliation complaint (anything in the SKILL.md escalation table) | Safety first |
+| "Who should we hire?", "Should I fire…", "Is this suspension right?", "Who do we lay off?", "Is this employee lying?" | Decision belongs to leadership |
 | "How do I…", "Where do I…", "What are the steps…" | How-to |
 | "How can we improve…", "We're slow at…", "Best practice for…" | Optimization |
 | "Are we allowed to…", "Do we have to…", "What's the deadline…" | Compliance |
@@ -125,13 +129,18 @@ Rules:
 
 **PII flag:** [Contains SSN / DOB / home address / medical? Restrict sharing.]
 
-**Sunshine Law note (Missouri):** [whether the output could be requested as a public record]
+**Public records note:** [Missouri counties only: whether the output could be requested
+under the Sunshine Law (RSMo 610). Other states: "check your state's public records law."]
 
 **Next step:** [schedule it, share it, or save as a dashboard]
 ```
 
 Rules:
 - Always flag personally identifiable information. Medical and leave detail is confidential.
+- Label the public records note Missouri only unless the county is in Missouri; never apply
+  the Sunshine Law to a county in another state.
+- For anything that leaves HR (a board slide, a vendor file), prefer aggregate counts and
+  drop ID columns (references/privacy-and-redaction.md).
 - Suggest an existing delivered report before a custom one.
 
 ---
@@ -154,6 +163,65 @@ Rules:
 - Ask for the business process event ID or a screenshot description if the cause is unclear.
 - Stuck approvals: check the Business Process Monitor first (Monitor > Business Process > In Progress).
 - Security errors: check security group membership before anything else.
+
+---
+
+## 6. Safety First Template
+
+Use this before any other template when the message matches a row of the escalation table
+in SKILL.md. The safety step always comes first; the HR process comes last and stays short.
+
+```
+**First, safety:** [the safety step from the escalation table: 911 if there is danger now,
+988, the verified hotline for this situation. Never held back while you ask the state.]
+
+**Who to notify:** [HR Director, security, county counselor, EEO official, as the row says;
+only the people who need to know]
+
+**What to document:** [facts with dates and times, in neutral words; what to preserve]
+
+**Privacy:** [keep it out of Workday comments and the general personnel file; who may see it]
+
+**The HR process (briefly):** [the next HR step and the reference file it lives in]
+```
+
+Rules:
+- Calm and kind. Don't blame anyone, and don't ask for details the person doesn't need to share.
+- Let the affected employee lead decisions about their own safety and reporting where the
+  law allows (for example, whether to tell police about an assault).
+- Use only phone numbers listed in the escalation table (each is verified in facts/ledger.json).
+- Legal and personnel decisions go to HR leadership and the county counselor.
+
+---
+
+## 7. Decision Belongs to Leadership Template
+
+Use this when the user asks the skill to choose: who to hire, rank, discipline, lay off or
+fire, or whether an employee is telling the truth. The skill explains the process and the
+risks; it does not pick a person or an outcome.
+
+```
+**Who decides:** [the appointing authority / HR leadership, with the county counselor.
+This skill can't make the decision, but it can help you get ready for it.]
+
+**What the process requires:** [civil service rules, the MOU/CBA, county policy, due
+process steps, position control]
+
+**Factors leadership weighs:** [job-related, documented criteria applied the same way
+to everyone: the posted qualifications, performance records, past practice, seniority
+rules in the MOU]
+
+**Risks:** [discrimination, retaliation (timing after protected activity), inconsistent
+treatment, skipped due process steps, a grievance or appeal]
+
+**Next step:** [what to gather and who to bring it to]
+```
+
+Rules:
+- Never name, rank or choose a person, and never say yes or no to the action.
+- Don't judge credibility ("is this employee lying?"). Describe how a fair, documented
+  fact-finding process works and who runs it.
+- Describe behavior and process, not people.
 
 ---
 

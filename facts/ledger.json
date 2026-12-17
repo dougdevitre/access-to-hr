@@ -3852,7 +3852,7 @@
         "Missouri Sunshine Law (public disclosure)",
         "may be public records under the Missouri Sunshine Law",
         "dashboards shared with the board may become public records",
-        "Sunshine Law note (Missouri)"
+        "Missouri counties only: whether the output could be requested under the Sunshine Law (RSMo 610)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.010",
       "verified_on": "2026-12-17",
@@ -4921,6 +4921,36 @@
       "claim": "OSHA severe-injury and fatality reporting line",
       "value": "1-800-321-6742",
       "source": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.39",
+      "verified_on": "2026-12-17",
+      "files": [
+        "SKILL.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "phone-180"
+    },
+    {
+      "id": "phone-rainn-national-sexual-assault-hotline",
+      "claim": "RAINN National Sexual Assault Hotline: 800.656.HOPE (4673), free, confidential, 24/7, with online chat at rainn.org.",
+      "value": "1-800-656-4673",
+      "match": [
+        "RAINN National Sexual Assault Hotline 1-800-656-4673** (800.656.HOPE; 24/7, free and confidential; online chat at rainn.org)"
+      ],
+      "source": "https://rainn.org/help-and-healing/hotline/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "SKILL.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "phone-180"
+    },
+    {
+      "id": "phone-national-human-trafficking-hotline",
+      "claim": "National Human Trafficking Hotline: call 1-888-373-7888 or text 233733, 24/7, confidential.",
+      "value": "1-888-373-7888",
+      "match": [
+        "National Human Trafficking Hotline 1-888-373-7888** (24/7, confidential; text 233733)"
+      ],
+      "source": "https://humantraffickinghotline.org/en/get-help",
       "verified_on": "2026-12-17",
       "files": [
         "SKILL.md"
