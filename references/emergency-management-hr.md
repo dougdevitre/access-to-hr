@@ -85,7 +85,7 @@ Some counties allow employees affected by the disaster (home damage, family care
 
 ### Voluntary Emergency Response Leave
 
-**Missouri:** the state emergency management law (RSMo 44.010–44.130) creates the State Emergency Management Agency (RSMo 44.020), sets the governor's emergency powers (RSMo 44.100) and sets up a SEMA disaster volunteer program for licensed architects and engineers, SEMA-certified building officials and inspectors (including those employed by local governments), construction contractors and equipment operators, for deployments of up to five consecutive days; SEMA provides workers' compensation for enrolled volunteers and the local jurisdiction served pays incidental expenses (RSMo 44.023). The sections reviewed do not say whether a county must give leave to employees who volunteer during a disaster. Ask the county counselor before setting a volunteer-leave rule.
+**Missouri:** the state emergency management law (RSMo Chapter 44, sections 44.010–44.130) creates the State Emergency Management Agency (RSMo 44.020), sets the governor's emergency powers (RSMo 44.100) and sets up a SEMA disaster volunteer program for licensed architects and engineers, SEMA-certified building officials and inspectors (including those employed by local governments), construction contractors and equipment operators, for deployments of up to five consecutive days; SEMA provides workers' compensation for enrolled volunteers and the local jurisdiction served pays incidental expenses (RSMo 44.023). The sections reviewed do not say whether a county must give leave to employees who volunteer during a disaster. Ask the county counselor before setting a volunteer-leave rule.
 
 ---
 
@@ -93,7 +93,7 @@ Some counties allow employees affected by the disaster (home damage, family care
 
 ### Hazard Pay
 
-Hazard pay is additional compensation for work performed in hazardous conditions. The U.S. Department of Labor says the FLSA does not address hazard pay (DOL, Hazard Pay topic page), so it is not required by the FLSA, but it may be required by MOU or authorized by county policy during an emergency. When it is paid, a premium for hazardous, arduous or dirty work must be included in the regular rate used to compute overtime (29 CFR 778.207(b)).
+Hazard pay is additional compensation for work performed in hazardous conditions. The U.S. Department of Labor says the FLSA does not address hazard pay (DOL, Hazard Pay topic page). Not required by FLSA — but it may still be required by MOU or authorized by county policy during an emergency. When it is paid, a premium for hazardous, arduous or dirty work must be included in the regular rate used to compute overtime (29 CFR 778.207(b)).
 
 Common hazard pay structures (amounts are local choices, not benchmarks):
 - Flat dollar amount per hour worked in hazardous conditions
@@ -119,9 +119,9 @@ If hazard pay is authorized during the emergency:
 
 During disasters, overtime is frequently unavoidable. Key rules:
 
-- Non-exempt employees: plan on FLSA overtime (29 U.S.C. 207) being owed during an emergency, and include any hazard premium in the regular rate (29 CFR 778.207(b))
-- Fire protection and law enforcement employees on a 7(k) work period: overtime starts after the 7(k) maximum (29 U.S.C. 207(k); for example, 212 hours for fire and 171 hours for law enforcement in a 28-day period, 29 CFR 553.230)
-- If anyone suggests an emergency exception, volunteer arrangement or mutual-aid rule changes overtime, get the county counselor's answer in writing first
+- Non-exempt employees: FLSA overtime applies regardless of emergency (29 U.S.C. 207); include any hazard premium in the regular rate (29 CFR 778.207(b))
+- Fire protection / law enforcement employees on an established 7(k) work period: FLSA § 7(k) thresholds apply; other public safety staff (e.g., most dispatchers, EMS not meeting 553.210/553.211 definitions, emergency management) use the 40-hour rule. Under 7(k), overtime starts after the work-period maximum (29 U.S.C. 207(k); for example, 212 hours for fire and 171 hours for law enforcement in a 28-day period, 29 CFR 553.230)
+- No FLSA exception for emergency conditions — overtime must be paid. If anyone suggests a volunteer arrangement or mutual-aid rule changes overtime, get the county counselor's answer in writing first
 
 #### Workday Time Tracking During Emergency
 

@@ -98,11 +98,11 @@ Counties without civil service testing → consider migrating to Workday Recruit
 
 ### Key Compliance Requirements
 
-Background checks from a consumer reporting agency are covered by the **Fair Credit Reporting Act (FCRA)**:
-- Before ordering: a clear written disclosure, in a stand-alone document, that a report may be obtained, and the applicant's written authorization (15 U.S.C. 1681b(b)(2))
-- Before any adverse action based on the report: give the applicant a copy of the report and the written summary of rights (15 U.S.C. 1681b(b)(3)) — the "pre-adverse action" step
-- After the adverse action: give notice of it, the consumer reporting agency's contact details, a statement that the agency did not make the decision, and notice of the right to a free copy within 60 days and to dispute accuracy (15 U.S.C. 1681m(a))
-- Allow time between the pre-adverse and final steps for the applicant to respond. The statute text read does not set a number of days; set your waiting period with the county counselor
+Background check vendors are regulated by the **Fair Credit Reporting Act (FCRA)** when the check comes from a consumer reporting agency:
+- Give a stand-alone written FCRA disclosure and get the applicant's signed authorization before ordering the check (15 U.S.C. 1681b(b)(2))
+- Provide pre-adverse action notice if planning to deny based on results (with copy of report + Summary of Rights) (15 U.S.C. 1681b(b)(3))
+- Provide adverse action notice if denying (CRA name/address/phone, statement that the CRA did not make the decision, right to a free report copy within 60 days and to dispute) (15 U.S.C. 1681m(a))
+- Allow applicant time to dispute inaccuracies (FCRA sets no fixed period; 5 business days is common practice). Set your waiting period with the county counselor
 
 ### Workday Integration with Background Check Vendor
 
@@ -161,7 +161,7 @@ AI is rapidly entering HR practice. County HR leaders need to evaluate these too
 
 | Application | Vendors | Considerations |
 |---|---|---|
-| Resume screening | Workday AI, HireVue, Eightfold | Bias risk; check eeoc.gov for any current EEOC technical assistance; require human review |
+| Resume screening | Workday AI, HireVue, Eightfold | Bias risk; Title VII/ADA still apply to AI screening (EEOC withdrew its AI guidance in Jan 2025); require human review |
 | Job description writing | Workday AI, Textio, ChatGPT | Review for exclusionary language; ensure ADA-compliant |
 | Chatbot / HR self-service | Various | Good for routine FAQs; must not give inaccurate policy guidance |
 | Predictive attrition | Workday Illuminate, Qualtrics | Privacy concerns; use to guide retention — not punish employees |
@@ -169,17 +169,18 @@ AI is rapidly entering HR practice. County HR leaders need to evaluate these too
 | Performance review drafting | AI assistants | Manager must review; cannot fully delegate accountability |
 | Pay equity analysis | Workday, Syndio, Trusaic | Useful tool; results must be reviewed by HR + legal |
 | Scheduling optimization | Various | Good for complex shift scheduling; verify FLSA compliance |
-| Benefits recommendation | AI chatbots | Must not give advice that constitutes insurance advice |
+| Benefits recommendation | AI chatbots | Should explain plan terms, not recommend coverage choices (vendor/broker tools may implicate insurance producer licensing, RSMo 375.014) |
 
 ### AI Procurement Checklist for County HR
 
 Before adopting any AI HR tool:
 
 - [ ] **Bias audit**: Has the vendor conducted a bias audit? Can they provide results?
-- [ ] **Anti-discrimination review**: Has the county counselor reviewed the tool against federal and Missouri anti-discrimination law and any current EEOC technical assistance?
+- [ ] **EEOC compliance**: Can the vendor show the tool meets Title VII/ADA duties in employment decisions? (EEOC withdrew its AI guidance in Jan 2025; the statutes still apply)
+- [ ] **Anti-discrimination review**: Has the county counselor reviewed the tool against federal and Missouri anti-discrimination law?
 - [ ] **Data privacy**: What employee data does the tool ingest? Is it stored in the US? Is it used to train the vendor's model?
 - [ ] **County data ownership**: County owns its data; vendor cannot use county employee data for model training
-- [ ] **Transparency**: Can the tool explain its recommendations? (Important if an adverse employment decision is challenged)
+- [ ] **Transparency**: Can the tool explain its recommendations? (Needed for meaningful human review and to defend bias claims; no general federal or Missouri explainability mandate)
 - [ ] **Human review requirement**: AI should augment human decisions, not replace them — especially for adverse actions
 - [ ] **IT security**: Vendor must meet county cybersecurity standards; SOC 2 Type II minimum
 - [ ] **Legal review**: County counselor should review AI vendor terms before contract
@@ -243,3 +244,4 @@ Checked 2026-12-17.
 - 15 U.S.C. 1681b (FCRA permissible purposes; employment reports), 2024 edition, read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681b?link-type=html
 - 15 U.S.C. 1681m (FCRA adverse action duties), 2024 edition, read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681m?link-type=html
 - 45 CFR 164.502 (HIPAA uses and disclosures; business associates), annual edition 2025-10-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/45/164?sectionnum=502&year=mostrecent
+- RSMo 375.014 (insurance producer license required), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=375.014

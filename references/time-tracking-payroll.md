@@ -20,7 +20,7 @@ right thing.
 | Item | Rule | Source |
 |---|---|---|
 | Coverage | FLSA covers state and local government employees | DOL Fact Sheet #7 |
-| Overtime | 1.5× regular rate for hours over 40 in a workweek (non-exempt), unless a 7(k) work period applies | DOL Fact Sheet #7, #8 |
+| Overtime | 1.5× regular rate (cash, or comp time at 1.5 hours per overtime hour under FLSA 7(o) for public employers; caps of 240 hours, or 480 for public safety, emergency response and seasonal employees) for hours over 40 in a workweek (non-exempt), unless a 7(k) (fire/law enforcement) or 7(j) (hospital/residential care 8-and-80) work period applies | DOL Fact Sheet #7, #8 |
 | White-collar exemption salary level | $684 per week ($35,568 per year) | DOL Salary Levels page |
 | Highly compensated employee level | $107,432 per year, including at least $684 per week | DOL Salary Levels page |
 | Duties test | Salary alone is not enough; the job must meet an executive, administrative or professional duties test | DOL Fact Sheet #17A |
@@ -41,8 +41,8 @@ certain conditions:
 | Rate | At least 1.5 hours of comp time per overtime hour worked |
 | Cap — public safety, emergency response, seasonal | Up to 480 hours |
 | Cap — all other employees | Up to 240 hours |
-| Use | Employees must be allowed to use comp time on the date requested unless the agency's exception applies |
-| Agreement | Comp time must be agreed to before the work: through the CBA/MOU or other agreement with the employees' representative where there is one; otherwise with each employee individually (29 CFR 553.23) |
+| Use | Employees must be allowed to use comp time within a reasonable period after requesting it (DOL Fact Sheet #8: on the date requested) unless doing so would unduly disrupt agency operations; mere inconvenience is not enough to deny (29 U.S.C. 207(o)(5)) |
+| Agreement | Comp time must be agreed to in advance, before the work is performed: through the CBA/MOU or other agreement with the employees' representative where there is one; otherwise with each employee individually (29 CFR 553.23) |
 | Payout at separation | No less than the higher of the average regular rate over the last 3 years or the final regular rate (29 CFR 553.27(b)) |
 
 ### Workday Configuration
@@ -60,7 +60,7 @@ Per DOL Fact Sheet #8:
 - A work period may be 7 to 28 consecutive days
 - 28-day thresholds: **212 hours** (fire protection), **171 hours** (law enforcement)
 - Shorter periods are prorated — for example, 14 days = **106 hours** (fire) or **86 hours** (law enforcement)
-- Agencies with fewer than 5 employees in law enforcement or fire protection activities are exempt from overtime for those employees (Section 13(b)(20))
+- Agencies with fewer than 5 employees in law enforcement, or fewer than 5 in fire protection (each activity counted separately, workweek by workweek, counting part-time staff and staff on leave but not volunteers or elected officials), are exempt from overtime for those employees (Section 13(b)(20))
 
 Full configuration guidance: references/public-safety-hr.md.
 
@@ -83,9 +83,9 @@ Full configuration guidance: references/public-safety-hr.md.
 
 | Task | Timing | Source |
 |---|---|---|
-| Form W-2 to employees | By January 31 | IRS |
-| Form W-2/W-3 to SSA | By January 31; extension requires Form 8809 and is not automatic | IRS |
-| Missouri new hire report | Within 20 days of hire, or two monthly electronic transmissions 12–16 days apart | RSMo 285.300.1; Missouri DSS |
+| Form W-2 to employees | By January 31 (next business day if a weekend or holiday; February 1, 2027 for tax-year 2026 forms); Form 8809 does not extend this (that needs Form 15397) | IRS |
+| Form W-2/W-3 to SSA | By January 31 (next business day if a weekend or holiday; February 1, 2027 for tax-year 2026 forms); Form 8809 extension is not automatic | IRS |
+| Missouri new hire report | Within 20 calendar days of hire, or two monthly electronic transmissions 12–16 days apart | RSMo 285.300.1; Missouri DSS |
 | ACA Forms 1094-C/1095-C | Annual | 2026 forms: furnish by March 2, 2027; file by March 1, 2027 (paper) or March 31, 2027 (electronic) — IRS 1094-C/1095-C instructions |
 | FLSA payroll records retention | At least 3 years | DOL Fact Sheet #21 |
 | Time cards and wage-rate tables retention | 2 years | DOL Fact Sheet #21 |
@@ -149,3 +149,4 @@ Checked 2026-10-23.
 - 29 CFR 553.102 (volunteers, same agency), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=102&year=mostrecent
 
 - IRS, Instructions for Forms 1094-C and 1095-C (2026), read 2026-12-17: https://www.irs.gov/instructions/i109495c
+- RSMo 285.300 (Missouri new hire reporting), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.300

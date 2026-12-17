@@ -99,8 +99,8 @@ A typical sequence (your civil service rules or MOU control):
 |---|---|---|
 | 1 | Documented verbal warning | Note to file |
 | 2 | Written reprimand | Copy to employee and personnel file |
-| 3 | Suspension | Unpaid suspensions of exempt employees must be one or more full days, in good faith, for workplace conduct rule violations, under a written policy for all employees (29 CFR 541.602(b)(5)). Partial-day deductions are allowed only under a public-accountability pay system (29 CFR 541.710) |
-| 4 | Demotion or termination | Pre-disciplinary notice and opportunity to respond for employees with property interest (*Loudermill*) — see references/offboarding-separation.md |
+| 3 | Suspension | Unpaid disciplinary suspensions of exempt employees must be one or more full days, in good faith, for workplace conduct rule violations, under a written policy for all employees (29 CFR 541.602(b)(5)); a partial-day disciplinary deduction may lose exemption. The 29 CFR 541.710 public-agency pay system rule covers partial-day deductions for personal, illness or injury absences when accrued leave is not used, and budget-required furloughs, not disciplinary suspensions |
+| 4 | Demotion or termination | Pre-termination notice and opportunity to respond for employees with property interest (*Loudermill*); for suspensions and lesser discipline, process depends on circumstances (*Gilbert v. Homar*, 520 U.S. 924 (1997)) and county merit rules — see references/offboarding-separation.md |
 
 ### Just Cause Checklist (Common in Labor Arbitration)
 
@@ -155,11 +155,11 @@ references/records-management.md.
 
 ## Sources
 
-Checked 2026-10-23.
+Checked 2026-10-23; entries dated 2026-12-17 were read on that date.
 
 - *Cleveland Board of Education v. Loudermill*, 470 U.S. 532 (1985): https://law.cornell.edu/supremecourt/text/470/532
+- *Gilbert v. Homar*, 520 U.S. 924 (1997): https://www.govinfo.gov/link/usreports/520/924
 - Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf
-
 - 29 CFR 541.602 (salary basis), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/541?sectionnum=602&year=mostrecent
 - 29 CFR 541.710 (public agency pay systems), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/541?sectionnum=710&year=mostrecent
 - RSMo 610.021 (Closed meetings and closed records authorized when, exceptions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021

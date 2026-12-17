@@ -28,6 +28,11 @@ corrections to facts are the most valuable contribution.
 7. **Tone:** calm, practical, plain language. Describe behavior, not people. Keep the
    "educational information, not legal advice" framing.
 8. **No personal data** in examples: no names, employee IDs, case numbers, or medical details.
+9. **Safety first.** Don't weaken or move the 911/988 escalation guidance in `SKILL.md`. Add an
+   eval in `evals/evals.json` when you change it.
+10. **Ledger facts.** A legal number, deadline, rate or phone number tracked in
+    `facts/ledger.json` must be changed in the ledger too, with its source and the date you
+    checked it.
 
 See [MAINTENANCE.md](MAINTENANCE.md) for the yearly refresh calendar.
 
@@ -45,6 +50,9 @@ CI checks all of these. Run them locally first:
 pip install pyyaml
 python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr
 python3 .github/scripts/check-skill-references.py .
+node scripts/check-facts.mjs                  # fact ledger: in date, values present
+node --test scripts/test/*.test.mjs           # ledger and eval structure tests
+scripts/build-skill-zip.sh                    # builds dist/workday-county-hr.zip
 ```
 
 ## Pull requests
@@ -53,3 +61,5 @@ python3 .github/scripts/check-skill-references.py .
 - Add a line to [CHANGELOG.md](CHANGELOG.md) under **Unreleased**.
 - The disclaimer blocks marked `BEGIN DISCLAIMER` / `END DISCLAIMER` are synced from
   [dougdevitre/access-to](https://github.com/dougdevitre/access-to). Edit them there, not here.
+
+Report security or privacy problems privately: see [SECURITY.md](SECURITY.md).

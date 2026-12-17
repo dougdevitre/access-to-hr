@@ -118,7 +118,7 @@ Full analysis method: references/dei-pay-equity.md.
 | Employees below range minimum | 0 | Workday compensation report |
 | Exceptions to placement rules, with documented reason | 100% documented | Comp BP audit |
 | Merit cycle within approved budget | 100% | Finance reconciliation |
-| Hourly rates at or above Missouri minimum wage | 100% | Annual January audit |
+| Hourly rates at or above Missouri minimum wage | 100% | Annual audit (rate fixed at $15.00 after 2026; check for new legislation or a higher federal rate) |
 
 ---
 

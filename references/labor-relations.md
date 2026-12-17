@@ -20,25 +20,27 @@ and arbitration.
 ## Missouri Public Sector Labor Law
 
 ### Governing Law
+**RSMo § 105.500–105.530** — Missouri Public Sector Labor Law (pre-2018 text applies; H.B. 1413 was voided in *MNEA v. DOLIR*, 623 S.W.3d 585 (Mo. banc 2021)); see also Mo. Const. art. I, § 29
+
 **Missouri Constitution, art. I, § 29** — "employees shall have the right to organize and to
 bargain collectively through representatives of their own choosing."
 
-**RSMo § 105.500–105.530** — Missouri public sector labor law. The Revisor of Statutes notes
-that the 2018 amendments (H.B. 1413) were held invalid in *Missouri National Education
-Association v. Missouri Department of Labor and Industrial Relations*, 623 S.W.3d 585 (Mo. banc
-2021), and shows the 1967 text of sections 105.520–105.530 alongside. Section 105.510 is shown in its 1969 text, and section 105.500 (definitions) was amended again in 2023 (H.B. 402/S.B. 24). Confirm with the county
-counselor which version of each section applies.
+"Pre-2018 text" is a shorthand. The Revisor of Statutes shows the 1967 text of sections
+105.520–105.530 alongside the voided 2018 text, and section 105.510 in its 1969 text. Section
+105.500 (definitions) was amended again in 2023 (H.B. 402/S.B. 24), so its current text is the
+2023 version. Confirm with the county counselor which version of each section applies.
 
 ### Key Provisions (as read in the statute text)
 
 | Provision | Summary |
 |---|---|
 | Right to organize | Public employees may form and join labor organizations and present proposals on salaries and other conditions of employment; no discharge or discrimination for doing so (RSMo 105.510). **The statute excepts police, deputy sheriffs, Missouri state highway patrolmen, Missouri National Guard and all teachers** (RSMo 105.510). The Revisor's annotation notes that county corrections officers are not "police officers" or "deputy sheriffs" for this exception (Jackson County v. Mo. State Bd. of Mediation, 690 S.W.2d 400 (Mo. banc 1985)). The constitutional right in art. I, § 29 applies to public employees (Independence-NEA v. Independence Sch. Dist., 223 S.W.3d 131 (Mo. banc 2007)), and the 2012 case recognizing an affirmative duty to bargain involved a police bargaining unit (Coalition of Police v. Chesterfield, 386 S.W.3d 755 (Mo. banc 2012)). Confirm with the county counselor how it applies to each excepted group |
-| Meet and confer | The public body must "meet, confer and discuss" proposals with the exclusive bargaining representative; results are put in writing and presented to the governing body for adoption, modification or rejection (RSMo 105.520, 1967 text). The Revisor's annotations to Mo. Const. art. I, § 29 report that the section applies to public employees (Independence-NEA v. Independence Sch. Dist., 223 S.W.3d 131 (Mo. banc 2007)), puts an affirmative duty on employers to bargain collectively (Coalition of Police v. Chesterfield, 386 S.W.3d 755 (Mo. banc 2012)), and that this duty includes meeting, conferring and negotiating in good faith (AFT v. Ledbetter, 387 S.W.3d 360 (Mo. banc 2012)). Ask the county counselor how these holdings apply to a particular unit |
-| Strikes | The law does not grant covered employees a right to strike (RSMo 105.530). The Revisor's annotations cite Missouri cases treating public employee strikes as illegal; confirm with counsel |
-| Impasse resolution | The sections reviewed (105.500–105.530) set no impasse procedure and no binding interest arbitration. Follow any MOU impasse clause and consult counsel |
+| Duty to bargain (meet and confer) | County must bargain in good faith over wages, hours, and conditions of employment. The public body must "meet, confer and discuss" proposals with the exclusive bargaining representative; results are put in writing and presented to the governing body for adoption, modification or rejection (RSMo 105.520, 1967 text). The Revisor's annotations to Mo. Const. art. I, § 29 report that the section applies to public employees (Independence-NEA v. Independence Sch. Dist., 223 S.W.3d 131 (Mo. banc 2007)), puts an affirmative duty on employers to bargain collectively (Coalition of Police v. Chesterfield, 386 S.W.3d 755 (Mo. banc 2012)), and that this duty includes meeting, conferring and negotiating in good faith (AFT v. Ledbetter, 387 S.W.3d 360 (Mo. banc 2012)). Ask the county counselor how these holdings apply to a particular unit |
+| No strike | Public employees prohibited from striking: the statute grants covered employees no right to strike (RSMo 105.530), and the Revisor's annotation to 105.530 cites a case holding a teachers' strike illegal under the common law (School Dist. of Kansas City v. Clymer, 554 S.W.2d 483 (Mo. App. 1977)); confirm with counsel |
+| Impasse resolution | No statutory impasse procedure or binding interest arbitration in MO public sector (sections 105.500–105.530); the governing body retains final authority to adopt, modify or reject (RSMo 105.520, 1967 text). Mediation (e.g., FMCS) only if the parties agree. Follow any MOU impasse clause and consult counsel |
 | Unit and representation disputes | The State Board of Mediation resolves issues of appropriate bargaining units and majority representative status, with appeal to circuit court (RSMo 105.525) |
-| Unfair labor practice process | The sections reviewed do not set a ULP charge procedure. Ask the county counselor how retaliation or interference claims are brought in Missouri |
+| Recognition | Union certified as exclusive representative by State Board of Mediation secret-ballot election (petition requires 30% showing of interest); employer may also voluntarily recognize a majority-designated union |
+| ULP process | No ULP charge process at the State Board of Mediation for public employers; failure-to-bargain or interference disputes are litigated in circuit court (Mo. Const. art. I, § 29). The Board handles unit determinations and representation elections. Ask the county counselor how a particular retaliation or interference claim is brought |
 
 ### Topics Commonly Covered in MOUs
 
@@ -156,7 +158,7 @@ risky actions. Whether a given action is unlawful for a Missouri county depends 
 | Making a change to wages/hours without bargaining | Failure to meet and confer — a frequent source of disputes | Trigger notice + meet-and-confer before any policy change affecting represented employees |
 | Threatening employees who engage in protected activity | Interference with organizing rights | Manager training; zero tolerance |
 | Bypassing the union to deal directly with employees on bargaining topics | Surface bargaining / bypass | All communication on mandatory subjects goes through the union table |
-| Denying a requested union rep at an investigative interview where the MOU, policy or Missouri law gives one | Grievance; possible legal claim | Train all supervisors (see the Weingarten card below) |
+| Denying a requested union rep at an investigative interview where the MOU, policy or Missouri law gives one | Grievance or contract violation (counties are outside the NLRA); possible legal claim | Train all supervisors (see the Weingarten card below) |
 | Retaliating against a union steward for their representation activities | Discrimination | Document all actions; consult legal before any discipline of a steward |
 | Unilaterally changing past practice | Failure to bargain | Before changing any longstanding practice affecting represented employees, notice union and meet-and-confer |
 
@@ -242,6 +244,10 @@ follow the Weingarten practice below as policy.
 **Situations to check with the county counselor and the MOU:** witness-only interviews,
 meetings only to deliver a decision already made, and routine performance reviews.
 
+**If a request the MOU, policy or Missouri law grants is denied:** expect a grievance or
+contract claim (not an NLRB unfair labor practice, since counties are outside the NLRA), and ask
+the county counselor whether the interview results can still be used in discipline.
+
 **Advising employees of the right:** not required by *Weingarten* itself; some MOUs require it.
 
 ---
@@ -252,7 +258,7 @@ meetings only to deliver a decision already made, and routine performance review
 |---|---|---|
 | 90 days before MOU expiration | Begin preparation for negotiations | Pull costing data from Workday; identify county priorities |
 | 60 days before expiration | Open negotiations (or per MOU notice requirement) | First bargaining session |
-| MOU expiration | If no agreement: status quo or impasse | Follow the MOU's impasse clause; consult counsel |
+| MOU expiration | If no agreement: status quo or impasse | Follow the MOU's impasse clause; consider voluntary mediation (e.g., FMCS); consult counsel |
 | MOU ratification | New contract signed | Immediate Workday config audit (see above) |
 | Annually (January) | Review all grievance outcomes | Update training; identify patterns |
 | Annually (March) | Update manager Weingarten training | Incorporate any MOU or Missouri law changes |
@@ -263,7 +269,7 @@ meetings only to deliver a decision already made, and routine performance review
 
 | KPI | Target | Source |
 |---|---|---|
-| ULP charges or legal claims filed | 0 per year | Labor relations log; county counselor |
+| ULP charges or legal claims filed | 0 per year | Labor relations log; circuit court filings (via county counselor) |
 | Grievances filed per 100 represented employees | <5/year | Grievance log |
 | Grievances resolved at Step 1 or 2 | >70% | Grievance log |
 | Arbitrations lost | <30% of cases that go to arbitration | Grievance log |
@@ -285,6 +291,7 @@ Checked 2026-12-17.
 - RSMo 105.520 (meet, confer and discuss), 1967 text, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.520&bid=5612
 - RSMo 105.525 (State Board of Mediation; units and representation), 1967 text, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.525&bid=5613
 - RSMo 105.530 (no right to strike granted), 1967 text, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.530&bid=5614
+- Missouri State Board of Mediation, terminology (secret ballot elections; 30% showing of interest), read 2026-12-17: https://labor.mo.gov/SBM/terminology
 - 29 U.S.C. 152(2) (NLRA employer definition), 2024 edition, read 2026-12-17: https://www.govinfo.gov/link/uscode/29/152?link-type=html
 - NLRB v. J. Weingarten, Inc., 420 U.S. 251 (1975), read 2026-12-17: https://www.govinfo.gov/link/usreports/420/251
 - RSMo 590.502 (Administrative investigation or questioning of law enforcement officer), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.502

@@ -89,7 +89,7 @@ Pull these reports and document findings:
 - Workforce planning report (retirement risk, succession, gap analysis)
 - Pay equity analysis
 - Classification audit (job profiles, FLSA status, EEO categories)
-- EEO-4 preparation and filing (survey years): the EEO-4 is filed biennially by political jurisdictions with 100 or more employees (and by those with 15 or more when the EEOC asks), and a copy of the most recently filed report is kept for 3 years (29 CFR 1602.32). The EEOC's page says the 2023 collection is closed and 2025 updates will be posted as available
+- EEO-4 status check (historically biennial, odd-year; political jurisdictions with 100 or more employees, and those with 15 or more when the EEOC asks, with a copy of the most recently filed report kept for 3 years — 29 CFR 1602.32): the EEOC voted Dec 8, 2026 to rescind the EEO-4 and its related recordkeeping requirements, effective 60 days after Federal Register publication, and had not opened a 2025 EEO-4 collection. Confirm status at eeoc.gov before running any self-identification campaign.
 - MOU compliance audit (each bargaining unit)
 - Records retention review
 - Workday security group audit

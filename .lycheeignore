@@ -3,3 +3,7 @@
 
 # tel: links are phone numbers, not web pages, so there is nothing to fetch.
 ^tel:
+
+# The install file is published by the Skill package workflow on the first push
+# to main; until then this release URL 404s by design.
+^https://github\.com/dougdevitre/access-to-hr/releases/download/skill-latest/

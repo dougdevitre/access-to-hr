@@ -1,4 +1,4 @@
-# Access To HR — Workday County HR Skill
+# Access to HR
 
 <!-- BEGIN DISCLAIMER: synced from dougdevitre/access-to, edit it there -->
 > [!IMPORTANT]
@@ -66,22 +66,21 @@ All of these files are in [`references/`](references/). [`SKILL.md`](SKILL.md) h
 
 ## Install
 
-### claude.ai (Pro, Max, Team or Enterprise)
+### claude.ai
 
-1. Get the skill folder:
-   - **Easiest:** download `workday-county-hr.zip` from the newest release on the [Releases page](https://github.com/dougdevitre/access-to-hr/releases). No GitHub account needed, and the file doesn't expire.
-   - **Latest unreleased changes:** open the latest successful [Skill references](https://github.com/dougdevitre/access-to-hr/actions/workflows/skill-references.yml) run on `main` and download the `workday-county-hr` artifact. It is already a ZIP file with the right folder inside. Artifacts are kept for 30 days.
-   - **Or build it yourself:**
-     ```bash
-     git clone https://github.com/dougdevitre/access-to-hr.git
-     mkdir -p dist/workday-county-hr
-     cp -r access-to-hr/SKILL.md access-to-hr/DISCLAIMER.md access-to-hr/LICENSE access-to-hr/references dist/workday-county-hr/
-     (cd dist && zip -r workday-county-hr.zip workday-county-hr)
-     ```
-2. In Claude, open **Settings → Capabilities**, make sure skills are turned on, and upload `workday-county-hr.zip`.
-3. Start a new chat and ask an HR question. Claude loads the skill when the question matches.
+Add Access to HR to Claude at [claude.ai](https://claude.ai). It works on the Free, Pro, Max, Team and Enterprise plans.
 
-Upload steps can change. If these don't match what you see, follow Anthropic's current guide: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+1. **Download the install file:** [workday-county-hr.zip](https://github.com/dougdevitre/access-to-hr/releases/download/skill-latest/workday-county-hr.zip)
+2. **Don't unzip it.** Claude needs the `.zip` file just as it downloaded.
+3. **Turn on code execution.** Skills need it.
+   - **Free, Pro or Max:** open **Settings > Capabilities** and turn on **Code execution and file creation**.
+   - **Team or Enterprise:** an organization owner opens **Organization settings > Plugins & skills**, clicks the **Policy** tab, and turns on both **Code execution and file creation** and **Skills**.
+4. **Upload it:** open **Customize > Skills**, click **+**, then **+ Create skill**, then **Upload a skill**, and choose `workday-county-hr.zip`.
+5. **Turn it on:** in **Customize > Skills**, switch on **workday-county-hr**.
+
+These steps come from Claude's help center: [Use Skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude). If the link 404s, the first release hasn't been published yet.
+
+The skill's name is `workday-county-hr` (the repo name differs), so that is the folder name inside the zip. Maintainers: `scripts/build-skill-zip.sh` builds the same file into `dist/`, and the Skill package workflow republishes it on every change to `main`.
 
 ### Claude Code
 
@@ -106,6 +105,7 @@ Employment law and benefit limits change every year: IRS and ACA figures in Janu
 
 - Reference files that have been checked against official sources end with a **`Checked YYYY-MM-DD.`** line and a list of sources.
 - Facts that could not yet be confirmed are marked **`[VERIFY: ...]`**. Confirm them before you rely on them.
+- `facts/ledger.json` lists every legal number, deadline and phone number with its primary source and a recheck date. CI fails a pull request when a fact is overdue or the text drifts from the ledger, and a weekly job opens an issue 30 days before facts come due.
 - On every pull request and every push to `main`, the [Skill references](.github/workflows/skill-references.yml) workflow posts a table of each file's Checked date and open `[VERIFY]` items to the job summary.
 
 ## Quality checks
@@ -115,6 +115,8 @@ Employment law and benefit limits change every year: IRS and ACA figures in Janu
 | [Skill frontmatter](.github/workflows/skill-frontmatter.yml) | `SKILL.md` meets the claude.ai upload rules (name, description length, no XML tags) | A rule is broken |
 | [Skill references](.github/workflows/skill-references.yml) | Every reference file named in `SKILL.md` exists, every file in `references/` is listed, and `evals/cases.json` is valid. Also packages the skill. | A path is missing, a file is unlisted, or an eval case is broken. Missing Checked dates and open `[VERIFY]` items show as warnings only. |
 | [Link check](.github/workflows/link-check.yml) | Every external link in the docs still works | A pull request adds a broken link. The monthly run opens an issue instead. |
+| [Skill package](.github/workflows/skill-package.yml) | Runs the fact-ledger check and tests, builds `workday-county-hr.zip` with `scripts/build-skill-zip.sh`; on `main` it republishes the zip on the `skill-latest` release | A fact is overdue, the text drifts from the ledger, a test fails or the build fails |
+| [Fact freshness](.github/workflows/fact-freshness.yml) | Weekly: facts past or within 30 days of their recheck date | Never fails; it opens or comments on one issue |
 | [Annual refresh reminder](.github/workflows/annual-refresh.yml) | Opens a checklist issue each January for the yearly figures | Never fails; it only opens an issue |
 | [Release](.github/workflows/release.yml) | On a `v*` tag, reruns the reference check, builds `workday-county-hr.zip` and publishes a GitHub Release with it attached | The reference check fails, so nothing is published |
 
@@ -123,6 +125,8 @@ Run the same checks locally:
 ```bash
 python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr   # needs: pip install pyyaml
 python3 .github/scripts/check-skill-references.py .
+node scripts/check-facts.mjs                  # fact ledger: in date, values present
+node --test scripts/test/*.test.mjs           # ledger and eval structure tests
 ```
 
 ## Contributing
@@ -131,6 +135,7 @@ Corrections are especially welcome: a changed law, an outdated figure, or a Work
 
 - Report one with the [Outdated fact](https://github.com/dougdevitre/access-to-hr/issues/new?template=outdated-fact.yml) or [Workday path](https://github.com/dougdevitre/access-to-hr/issues/new?template=workday-path.yml) issue form.
 - To change content, read [CONTRIBUTING.md](CONTRIBUTING.md): primary sources only, cite the section, and mark anything unconfirmed `[VERIFY: ...]` (or `[CHECK LOCALLY: ...]` when it depends on the county).
+- Report security or privacy problems privately: [SECURITY.md](SECURITY.md).
 - [MAINTENANCE.md](MAINTENANCE.md) has the yearly refresh calendar. [CHANGELOG.md](CHANGELOG.md) lists content changes.
 - Run the [evals](evals/README.md) after changing `SKILL.md` or a reference file.
 

@@ -25,10 +25,11 @@ on them.
 | Annual CPI adjustment | Ended — HB 567 (2025) removed the annual Consumer Price Index adjustment | MO DOLIR press release |
 | Public employers | Counties are expressly covered: "public employer" includes "a city, county, town, village, school district, or other political subdivision of the state"; the minimum wage applies to public employers "Beginning on August 28, 2025" (HB 567, 2025) | RSMo 290.502.4; MO DOLIR press release |
 | Tipped employees | At least half the minimum wage ($7.50/hour) plus tips; employer makes up any shortfall to $15.00 | MO DOLIR 2026 minimum wage page |
-| Retail/service exemption | Retail or service businesses with annual gross income under $500,000 are not required to pay the state minimum (RSMo 290.500(3)(m)); this is a private-business exemption and does not apply to the county as employer | MO DOLIR 2026 minimum wage page |
+| Retail/service exemption | Retail or service businesses with annual gross sales or business done under $500,000 are not required to pay the state minimum (RSMo 290.500(3)(m)); this is a private-business exemption and does not apply to the county as employer | MO DOLIR 2026 minimum wage page |
 
-**What this means for a county:** pay rates for covered seasonal, part-time, election-worker,
-youth and temporary positions must meet $15.00 per hour. RSMo 290.500(3) excludes some individuals from "employee", including bona fide executive, administrative or professional employees (a) and non-civil-service elected officials, their personal staff, policymaking appointees and immediate advisers as defined in 29 U.S.C. 203(e)(2)(C) (l). Have the county counselor confirm any position treated as excluded. Audit every pay grade step and hourly
+**What this means for a county:** pay rates for seasonal, part-time, election-worker,
+youth and temporary positions generally must meet $15.00 per hour (limited exceptions: learners under 20,
+volunteers, and other RSMo 290.500(3) exclusions). A learner or apprentice is an individual under 20 who has not completed the required training for a job (RSMo 290.500(5)); a lower rate applies only as DOLIR sets by regulation, and never more than 90 cents below the minimum (RSMo 290.517). The volunteer exclusion in RSMo 290.500(3)(b) is written for educational, charitable, religious or nonprofit organizations; for county volunteers, apply the FLSA public-agency volunteer rule (29 U.S.C. 203(e)(4)). RSMo 290.500(3) excludes some individuals from "employee", including bona fide executive, administrative or professional employees (a) and non-civil-service elected officials, their personal staff, policymaking appointees and immediate advisers as defined in 29 U.S.C. 203(e)(2)(C) (l). Have the county counselor confirm any position treated as excluded. Audit every pay grade step and hourly
 rate in Workday (Compensation > Compensation Plans) against the current rate each January.
 
 > Federal minimum wage still applies too. Where Missouri's rate is higher, pay the higher rate.
@@ -56,7 +57,7 @@ Per MO DOLIR:
 - **Resignation:** Missouri law has no specific deadline; wages not paid by the next regular
   payday can be pursued through legal action.
 - The state does not collect wages for individuals; claims go through private action
-  (small claims under $5,000).
+  (small claims up to $5,000, exclusive of interest and costs).
 
 **Public employers:** neither RSMo 290.110 nor MO DOLIR's final-wage page says whether the
 statute reaches counties; its text speaks of persons, firms and corporations "doing business".
@@ -70,11 +71,12 @@ See references/offboarding-separation.md for the Workday steps.
 
 ## Missouri — Service Letter (RSMo 290.140)
 
-Per RSMo 290.140, an employee of a **corporation doing business in Missouri** with **seven or
-more employees**, who served **at least 90 days**, may ask in writing **by certified mail** to the superintendent, manager or registered agent, **with specific reference to the statute**, within
-a reasonable time but **no later than one year** after leaving, for a letter stating the nature and length of their service and the true
+Per RSMo 290.140, an employee who served **at least 90 days** for a **corporation** with **seven
+or more employees** may request, by certified mail to the superintendent, manager or registered agent of a
+corporation doing business in Missouri, **with specific reference to the statute**, within
+a reasonable time but **no later than one year** after leaving, a letter stating the nature and length of their service and the true
 cause, if any, of the discharge or resignation. The employer must issue the letter **within 45 days**
-of receiving the request. A violation can lead to compensatory damages; if the letter is not issued at all, nominal and punitive damages are also possible (punitive damages cannot be based on the letter's content).
+of receiving the request (the response deadline under RSMo 290.140). A violation can lead to compensatory damages; if the letter is not issued at all, nominal and punitive damages are also possible (punitive damages cannot be based on the letter's content).
 
 - The statute's text is written for corporations. Whether it reaches a county is a question for
   the county counselor; the statute does not address it.
@@ -127,8 +129,9 @@ accident.
 
 ## Missouri — New Hire Reporting
 
-- Report newly hired employees **within 20 days** of the hire date, or, for electronic filers, in two monthly transmissions 12–16 days apart (RSMo 285.300.1; 42 U.S.C. 653a(b)(2)). The hire date is the earlier of the date the employee signs the W-4 or the first day the employee reports to work, so make sure the Workday integration uses that date. Intentional failure: fine up to $25 per employee (RSMo 285.302).
-- Anyone who completes a W-4 must be reported.
+- Report newly hired employees **within 20 calendar days** of the hire date, or, for electronic filers, in two monthly transmissions 12–16 days apart (RSMo 285.300.1; 42 U.S.C. 653a(b)(2); Missouri DSS
+  employer site, citing RSMo 285.300–285.308 and 42 U.S.C. 653a). The hire date is the earlier of the date the employee signs the W-4 or the first day the employee reports to work, so make sure the Workday integration uses that date. Intentional failure: fine up to $25 per employee (RSMo 285.302).
+- Every newly hired employee (each must complete a W-4 or equivalent form) must be reported.
 - Most Workday tenants send this through a payroll or state-reporting integration. Check the
   integration's error log monthly.
 
@@ -144,7 +147,7 @@ county policy can give more, not less.
 | Military leave for public employees | County employees in the National Guard or a reserve component get leave **without loss of pay, leave or other benefits**: no limit for state duty called by the governor, and up to **160 hours per federal fiscal year** for federal duty under orders. Charge only hours the employee would have worked (minimum charge 1 hour). Before pay, the employee files the official military order, which must include the commanding officer's certification that the duty was performed. Discharging or discriminating against a militia member is a misdemeanor (RSMo 105.270.3). HB 2593 (effective Aug. 28, 2026) raised the federal-duty cap from 120 to 160 hours per federal fiscal year; update any county policy or Workday leave plan still set at 120 hours. | RSMo 105.270 |
 | Jury service | No termination, discipline, threats or adverse action because of an employee's receipt of or response to a jury summons. Employer may not require or request use of annual, vacation, personal or sick leave for jury time. The statute does not itself require paid jury leave; pay follows county policy/MOU. A discharged employee may sue within 90 days for lost wages, reinstatement and attorney's fees. | RSMo 494.460 |
 | Time off to vote | **3 hours** off between poll opening and closing, without pay deduction if the employee votes. Employee must ask before election day; the employer may choose which 3 hours. Not required if the employee has 3 consecutive off-duty hours while polls are open. | RSMo 115.639 |
-| Crime victim / witness | An employer may not discharge or discipline a witness, victim or victim's immediate family member for honoring a subpoena to testify in, attending, or helping prepare for a criminal proceeding, or require them to use vacation, personal or sick leave for it. Applies automatically to victims of dangerous felonies, first-degree murder, voluntary manslaughter, chapter 566 offenses, attempts at those crimes, and domestic assault; for victims of other crimes and for witnesses, it applies upon written request. Treat these requests as protected and route doubts to county counsel. | RSMo 595.209.1(14) |
+| Crime victim / witness leave | An employer may not discharge or discipline a witness, victim or victim's immediate family member for honoring a subpoena to testify in, attending, or helping prepare for a criminal proceeding, or require them to use vacation, personal or sick leave for it. Applies automatically to victims of dangerous felonies, first-degree murder, voluntary manslaughter, chapter 566 offenses, attempts at those crimes, and domestic assault; for victims of other crimes and for witnesses, it applies upon written request. Treat these requests as protected and route doubts to county counsel. | RSMo 595.209.1(14) |
 | Domestic and sexual violence leave (VESSA) | Covers the state and political subdivisions. Unpaid leave: **2 workweeks** per 12 months at employers with 50+ employees; **1 workweek** at 20–49. May be intermittent or on a reduced schedule. 48 hours' notice unless not practicable; for an unscheduled absence, no action may be taken if the employee provides certification within a reasonable time after the employer asks. Employer may require certification: a sworn statement plus professional documentation, a police or court record, or other corroborating evidence. Group health coverage continues during leave (premiums recoverable only if the employee fails to return for a reason other than the violence or circumstances beyond their control, RSMo 285.635). On return, restore the employee to the same or an equivalent position (RSMo 285.630.8). Keep all information strictly confidential unless the employee consents in writing or law requires disclosure. Employers must also make reasonable safety accommodations unless they cause undue hardship (RSMo 285.650). Give every new hire the DOLIR-approved notice summarizing these rights when employment starts (RSMo 285.665). | RSMo 285.625–285.670 |
 
 Route disputes, or any question about how these interact with an MOU, to county counsel.
@@ -168,9 +171,9 @@ county elected.
   formulas from memory.
 - Workday tasks: correct eligibility flags on hire, accurate reporting of covered wages, and a
   monitored integration. See references/benefits.md.
-- Membership: each employer chooses which departments to cover (at minimum a general department)
-  and an annual-hours requirement of 1,000, 1,250 or 1,500 hours. Vesting is 5 years (60 months)
-  of credited service (LAGERS, Eligibility).
+- Current LAGERS minimum service hours for membership eligibility: the employer's election of 1,500, 1,250 or 1,000 hours per year.
+- Membership: each employer also chooses which departments to cover (at minimum a general department).
+  Vesting is 5 years (60 months) of credited service (LAGERS, Eligibility).
 - Statutory baseline (RSMo 70.600, 70.645, 70.670): normal retirement at the **minimum service
   retirement age** (60, or 55 for police officers, firefighters and public safety personnel; jailers, 911 telecommunicators and EMS count as public safety personnel only if the county elected that coverage under RSMo 70.631, otherwise they are general employees at age 60) with **5 or more years**
   of credited service, or the "rule of 80" if the county elected it (RSMo 70.646); early retirement
@@ -201,7 +204,7 @@ Missouri POST licensing and continuing education are covered in references/publi
 | Minimum wage | FLSA floor | $15.00/hour (2026); public employers now covered |
 | Discrimination charge deadline | 180 days, extended to 300 with a state agency (EEOC) | 180 days to MCHR |
 | Paid sick leave | None required | Prop A sick time (RSMo 290.600–290.642) excluded counties and other political subdivisions; repealed for all employers Aug. 28, 2025 |
-| New hire report | 20 days (federal floor) | 20 days after hire, or two monthly electronic transmissions (RSMo 285.300.1) |
+| New hire report | 20 days (federal maximum; 42 U.S.C. 653a(b)(2)(A)) | 20 calendar days after hire, or two monthly electronic transmissions (RSMo 285.300.1) |
 | Public records | — | Sunshine Law: act on a request by end of 3rd business day; longer production only for reasonable cause with a written explanation and availability date (RSMo 610.023.3) |
 | OSHA for county employees | Not covered in non-State-Plan states | No State Plan |
 

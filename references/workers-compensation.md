@@ -22,10 +22,11 @@ and leave side; WC is managed externally.
 ### Coverage
 
 - Counties are "employers" under Chapter 287 (RSMo 287.030.1(2)); like other listed employers they must have five or more employees to be covered (287.030.1(3)), a threshold any county will meet
-- "Employee" means every person in the service of an employer "under any contract of hire ... or under any appointment or election" (RSMo 287.020.1). The statute does not distinguish full-time, part-time, seasonal or temporary workers
+- All county employees are covered (full-time, part-time, seasonal, temporary): "employee" means every person in the service of an employer "under any contract of hire ... or under any appointment or election" (RSMo 287.020.1), and the statute does not distinguish full-time, part-time, seasonal or temporary workers
 - Exclusions that can matter to counties: inmate labor performed exclusively for the county that holds the inmate (RSMo 287.090.1(3)); unpaid volunteers of 501(c)(3)/(c)(19) organizations (RSMo 287.090.1(4))
-- Line-of-duty deaths: the Line of Duty Compensation Act (RSMo 287.243, as amended 2025) pays survivors $100,000, subject to appropriation, when a "public safety officer" is killed in the line of duty. This includes county law enforcement officers, firefighters ("including a volunteer firefighter") and EMTs. Survivors must file with the Division within 2 years of the death (287.243.3). The payment is in addition to other death benefits (287.243.6), and the program sunsets December 31, 2031 unless reauthorized (287.243.9). [VERIFY: whether county volunteer firefighters/EMS are "employees" for regular WC benefits, paid or unpaid — county counselor / carrier]
-- Elected officials: 287.020.1 includes persons serving "under any appointment or election"; confirm how this applies to a specific officeholder with the county counselor
+- Volunteer firefighters and EMS: may be covered under Missouri WC depending on their status as "employees" (RSMo 287.020, 287.090, 287.243); confirm with your carrier or pool
+- Line-of-duty deaths: the Line of Duty Compensation Act (RSMo 287.243, as amended 2025) pays survivors $100,000, subject to appropriation, when a "public safety officer" is killed in the line of duty. This includes county law enforcement officers, firefighters ("including a volunteer firefighter") and EMTs. Survivors must file with the Division within 2 years of the death (287.243.3). The payment is in addition to other death benefits (287.243.6), and the program sunsets December 31, 2031 unless reauthorized (287.243.9)
+- Elected officials: generally covered; RSMo 287.020.1 defines "employee" to include persons serving "under any appointment or election". Confirm how this applies to a specific officeholder with the county counselor
 
 ### Employer Options
 
@@ -48,24 +49,28 @@ Every employer subject to Chapter 287 must insure its entire WC liability — th
 **Supervisor responsibilities:**
 1. Ensure employee receives immediate medical attention (send to ER if serious; urgent care for non-emergency)
 2. Notify HR same day
-3. Complete the county's internal incident report (the carrier/TPA uses it for the First Report of Injury below)
+3. Complete First Report of Injury form (FROI) — Missouri Report of Injury, Form WC-1-EDI (filed electronically with DWC via IAIABC EDI, usually by your carrier/pool/TPA within 30 days of knowledge, RSMo 287.380); report the injury to your carrier/TPA within 5 days. In practice the supervisor completes the county's internal incident report and the carrier/TPA uses it for the FROI (see below)
 4. Preserve the scene; document what happened
 
 **HR responsibilities:**
-1. Report the injury to the WC carrier or third-party administrator — the law allows **5 days** (RSMo 287.380.1); same day is best practice
+1. Notify WC carrier or self-insurance administrator within **24 hours** (carriers prefer same-day). This is an internal standard; the law allows **5 days** (RSMo 287.380.1)
 2. Direct the employee to the county's designated treating provider (see below)
 3. Determine whether FMLA runs concurrently (if serious health condition — 29 CFR 825.207(e))
 4. Make sure the required WC notice is posted, and give it in writing to employees who would not reasonably see the posting (RSMo 287.127.1)
 
-### Employer-Selected Treating Provider
+### Directing Medical Care
 
-Missouri law gives the employer "the right to select the licensed treating physician, surgeon,
-chiropractic physician, or other health care provider" (RSMo 287.140.10). An employee who wants
-a different provider may select one "at his own expense" (RSMo 287.140.1). The statute does not
-require a "panel" of a set size. [VERIFY: what happens if the employer fails or refuses to provide
-care — case law; county counselor / carrier]
+Missouri law (RSMo § 287.140) allows the employer to direct medical care: the employer (or its
+insurer) selects the treating physician; Missouri has no physician-panel requirement. The
+employee may choose their own physician at any time, but at their own expense unless the
+employer/insurer authorizes the care (the employer may be liable for reasonable care if it
+fails or refuses to provide treatment after notice). The statute gives the employer "the right
+to select the licensed treating physician, surgeon, chiropractic physician, or other health care
+provider" (RSMo 287.140.10), and an employee who wants a different provider may select one "at
+his own expense" (RSMo 287.140.1). [VERIFY: employer liability when it fails or refuses to
+provide care comes from case law, not the statute text — county counselor / carrier]
 
-**Keep a current list of designated providers** and give it to every injured employee.
+**Keep a current list of authorized providers** (from your carrier or pool) and give it to every injured employee.
 
 ### First Report of Injury (FROI)
 
@@ -119,22 +124,22 @@ Workday does not manage WC claims, but HR uses Workday to track the absence.
 ### Medical Benefits
 
 - The employer provides medical, surgical, chiropractic, and hospital treatment, including nursing, ambulance and medicines, "as may reasonably be required ... to cure and relieve from the effects of the injury" (RSMo 287.140.1)
-- Once a provider (other than one the employee chose at his own expense) has written notice of the work injury from the employee, employer or insurer, it may not bill or try to collect from the employee. If the injury is later found noncompensable, the provider may pursue the employee for unpaid authorized charges (RSMo 287.140.13(1), (3))
-- Travel: when exams or treatment are outside the local or metropolitan area of the employee's principal place of employment, the employer advances or reimburses necessary and reasonable expenses (RSMo 287.140.1). The Division publishes a mileage rate: **69.5 cents/mile for July 1, 2026 – June 30, 2027** (DWC Form WC-110)
+- No copays or deductibles for the employee: once a provider (other than one the employee chose at his own expense) has written notice of the work injury from the employee, employer or insurer, it may not bill or try to collect from the employee. If the injury is later found noncompensable, the provider may pursue the employee for unpaid authorized charges (RSMo 287.140.13(1), (3))
+- Mileage reimbursement for medical travel: necessary and reasonable travel expenses when treatment or an exam is outside the local/metropolitan area of the employee's principal place of employment, up to 250 miles each way (RSMo 287.140.1). The statute sets no per-mile rate; the Division publishes one: **69.5 cents/mile for July 1, 2026 – June 30, 2027** (DWC Form WC-110)
 - Artificial limbs, eyes, and braces may be ordered when needed (RSMo 287.140.8)
 
 ### Wage Replacement (Temporary Total Disability — TTD)
 
-- Rate: **66 2/3% of the employee's average weekly earnings** as of the date of injury (RSMo 287.170.1(4)), for up to 400 weeks
-- Average weekly wage: for hourly, daily, or output-based pay, total wages in the last 13 calendar weeks before the injury week ÷ 13 (or ÷ the weeks actually employed if fewer than 13); weekly, monthly, and annual salaries use their own formulas (RSMo 287.250.1). For part-time employees, PPD, PTD and death benefits are based on a comparable full-time employee's wage, never less than 30 hours/week (RSMo 287.250.3)
-- 3-day waiting period: no compensation for the first three days or less of disability (days the employer is open for business) unless the disability lasts longer than 14 days; then the first 3 days are paid retroactively (RSMo 287.160.1)
-- Maximum: 105% of the state average weekly wage (RSMo 287.170.1(4)). The Division publishes the figure each fiscal year: **$1,294.71/week for injuries July 1, 2026 – June 30, 2027**; minimum $40/week (DWC Form WC-110)
+- Rate: **66.67% of employee's average weekly wage (AWW)** — by statute, 66 2/3% of average weekly earnings as of the date of injury (RSMo 287.170.1(4)), for up to 400 weeks
+- AWW for hourly/daily/piece-rate workers is calculated from the last 13 calendar weeks before the injury week; salaried workers use the weekly salary, monthly salary × 12 / 52, or annual salary / 52 (RSMo 287.250). An hourly employee who worked fewer than 13 weeks is averaged over the weeks actually employed (287.250.1). For part-time employees, PPD, PTD and death benefits are based on a comparable full-time employee's wage, never less than 30 hours/week (RSMo 287.250.3)
+- TTD begins on the 4th day of disability (3-day waiting period): no compensation for the first three days or less of disability (days the employer is open for business); if disability exceeds 14 days, the first 3 days are also paid retroactively (RSMo 287.160.1)
+- TTD maximum is 105% of the state average weekly wage (RSMo 287.170), with a $40/week minimum; DWC publishes the resulting dollar maximum annually, and the rate in effect on the date of injury applies: **$1,294.71/week for injuries July 1, 2026 – June 30, 2027** (DWC Form WC-110)
 
 ### Permanent Partial Disability (PPD)
 
 When the employee reaches maximum medical improvement (MMI) but has a permanent impairment:
 - PPD must be demonstrated and certified by a physician (RSMo 287.190.6(2))
-- Paid for loss or proportionate loss of use under the schedule of losses (weeks per body part) or for body-as-a-whole injuries (RSMo 287.190.1, .3)
+- PPD benefits calculated as percentage of disability × weeks for that body part in the RSMo 287.190 schedule of losses (unscheduled injuries are rated against the body as a whole, max 400 weeks) × the PPD weekly rate (capped; maximum reset each July 1)
 - PPD maximum: 55% of the state average weekly wage — **$678.18/week for July 1, 2026 – June 30, 2027** (DWC Form WC-110)
 
 ### Permanent Total Disability (PTD)
@@ -205,13 +210,13 @@ Missouri has **no OSHA-approved State Plan** — it is not listed among the appr
 
 ### Recordable Injuries (OSHA 300 Log)
 
-A work-related injury is OSHA recordable if it results in (29 CFR 1904.7(a)):
+A work-related injury or illness is OSHA recordable if it results in (29 CFR 1904.7(a)):
 - Death
 - Days away from work
 - Restricted work or job transfer
 - Medical treatment beyond first aid
 - Loss of consciousness
-- Diagnosis of a significant condition by a healthcare professional
+- A significant injury or illness diagnosed by a physician or other licensed health care professional
 
 ### OSHA 300, 300A, and 301
 
@@ -249,7 +254,7 @@ WC fraud costs county governments significant money. HR's role:
 
 | KPI | Target | Source |
 |---|---|---|
-| Injury reported to carrier/TPA within 5 days (RSMo 287.380.1) | 100% | WC carrier log |
+| Injury reported to carrier/TPA within 5 days (RSMo 287.380.1; carrier/TPA then files the FROI with DWC within 30 days) | 100% | WC carrier log |
 | OSHA recordable rate (per 100 FTEs) | <3.0 | OSHA 300 log |
 | Lost time injury rate (per 100 FTEs) | <1.5 | WC carrier report |
 | Average days away per lost-time claim | Track trend | WC carrier report |

@@ -19,22 +19,29 @@ These are federal floors, plus one Missouri statutory floor: payroll and related
 
 | Record Type | Retention Period | Authority |
 |---|---|---|
-| Personnel and employment records (hiring, promotion, demotion, transfer, layoff, termination, pay, training selection, accommodation requests) | 2 years from the date the record was made or the personnel action, whichever is later; 2 years from the date of an involuntary termination; until final disposition if a charge or lawsuit is filed | 29 CFR 1602.31 (political jurisdictions) |
-| Payroll records | At least 3 years from the last date of entry | FLSA, 29 CFR 516.5(a) |
+| Personnel files (general) | No single federal period; depends on record type (e.g., for state and local governments, 2 years from the record or personnel action, whichever is later, or 2 years from termination for involuntarily terminated employees, under 29 CFR 1602.31; 3 years for FLSA payroll under 29 CFR 516.5). Many employers keep files 3+ years after separation as best practice; the Missouri local-records schedule may require longer | Various |
+| Personnel and employment records (hiring, promotion, demotion, transfer, layoff, termination, pay, training selection, accommodation requests); EEO records / applicant data | 2 years from the date the record was made or the personnel action, whichever is later (state and local governments); 2 years from termination for an involuntarily terminated employee; if a charge or lawsuit is filed, keep all related records until final disposition | Title VII / EEOC (29 CFR 1602.31) |
+| Payroll records (from the last date of entry) | At least 3 years | FLSA, 29 CFR 516.5(a) |
 | Time cards / daily start-stop time records, wage rate tables | At least 2 years | FLSA, 29 CFR 516.6(a) |
-| FMLA records | No less than 3 years | 29 CFR 825.500(b) |
-| I-9 forms | Later of: 3 years after the date of hire OR 1 year after employment ends | 8 CFR 274a.2(b)(2)(i)(A) |
+| FMLA records | No less than 3 years | FMLA regulations (29 CFR 825.500(b)) |
+| I-9 forms | Longer of: 3 years from hire OR 1 year after separation | IRCA; 8 CFR 274a.2(b)(2)(i)(A) |
 | EEO-4 report (copy of the most recently filed report) | 3 years, at the central office | 29 CFR 1602.32 |
-| OSHA 300/300A/301 | 5 years after the end of the calendar year covered — but federal OSHA does not cover counties (the OSH Act's "employer" excludes "any State or political subdivision of a State," 29 U.S.C. 652(5)); see references/compliance.md for State Plan status. Many counties keep these logs as a practice | 29 CFR 1904.33 (practice reference only) |
-| ACA records (hours of service, offers of coverage, 1094-C/1095-C) | No fixed number of years in the regulation: records must be kept "so long as the contents thereof may become material in the administration of any internal revenue law" (26 CFR 1.6001-1(e)). Set the period with the county counselor, taking into account the IRS assessment period (26 U.S.C. 6501) | 26 CFR 1.6001-1(e) |
-| Benefit plan documents | County plans are "governmental plans" (29 U.S.C. 1002(32)), and ERISA Title I does not apply to them (29 U.S.C. 1003(b)(1)), so ERISA's retention rule does not set the period. `[VERIFY: retention period for county benefit plan records — Missouri local records schedule; plan documents]` | Plan documents / Missouri schedule |
-| COBRA notices | County group health plans offer continuation coverage under the Public Health Service Act (42 U.S.C. 300bb-1(a); exceptions in 300bb-1(b)), not ERISA. `[VERIFY: retention period for continuation-coverage notices — Missouri local records schedule]` | PHSA / Missouri schedule |
+| OSHA 300/300A/301 | 5 years | OSHA |
+| ACA records (hours of service, offers of coverage, 1094-C/1095-C) | 6 years recommended. The regulation sets no fixed number of years: records must be kept "so long as the contents thereof may become material in the administration of any internal revenue law" (26 CFR 1.6001-1(e)). Confirm the period with the county counselor, taking into account the IRS assessment period (26 U.S.C. 6501) | IRS / ACA (26 CFR 1.6001-1(e)) |
+| Benefit plan documents | 6 years after filing (recommended; county plans exempt from ERISA) | ERISA 29 U.S.C. 1027 as a benchmark only: county plans are "governmental plans" (29 U.S.C. 1002(32)), and ERISA Title I does not apply to them (29 U.S.C. 1003(b)(1)). `[VERIFY: retention period for county benefit plan records — Missouri local records schedule; plan documents]` |
+| COBRA notices | 6 years (recommended) | Best practice (mirrors ERISA 29 U.S.C. 1027; county plans exempt from ERISA; PHSA COBRA sets no retention period). County group health plans offer continuation coverage under the Public Health Service Act (42 U.S.C. 300bb-1(a); exceptions in 300bb-1(b)), not ERISA. `[VERIFY: retention period for continuation-coverage notices — Missouri local records schedule]` |
 | Workers' comp records | 10 years (county practice, not a federal rule) `[VERIFY: Missouri local records schedule period]` | Practice + litigation risk |
-| Pension / retirement records | Permanent or per LAGERS / plan rules `[VERIFY: LAGERS and Missouri local records schedule]` | Plan documents |
+| Pension / retirement records | Permanent (follow the Missouri Secretary of State local records retention schedule; LAGERS keeps the plan's own records) | Missouri local records schedule / plan documents (ERISA 29 U.S.C. 1027 does not apply to governmental plans such as LAGERS — 29 U.S.C. 1003(b)(1)) `[VERIFY: LAGERS and Missouri local records schedule]` |
 | Union grievance records | 6 years | Best practice |
 | Investigation records | 5 years after resolution | Best practice |
 
-> ⚠️ The Sunshine Law governs public **access** to records, not how long they are kept. Retention and
+> **OSHA logs are a practice reference only.** The 5 years run from the end of the calendar year the
+  records cover (29 CFR 1904.33), but federal OSHA does not cover counties (the OSH Act's "employer"
+  excludes "any State or political subdivision of a State," 29 U.S.C. 652(5)); see
+  references/compliance.md for State Plan status. Many counties keep these logs as a practice.
+
+> ⚠️ Missouri local records law (RSMo ch. 109; Secretary of State local records retention schedules) may impose longer retention for some public records.
+  The Sunshine Law governs public **access** to records, not how long they are kept. Retention and
   destruction are governed by the State and Local Records Law: records made or received by local
   officials "shall not be mutilated, destroyed, transferred, removed or otherwise damaged or disposed
   of ... except as provided by law" (RSMo 109.270). County charter or ordinance may add requirements.
@@ -49,11 +56,12 @@ These are federal floors, plus one Missouri statutory floor: payroll and related
 
 ### Missouri-Specific Retention
 
-Local records retention in Missouri runs through the Secretary of State: a local records board
-advises on what local records are kept or disposed of, and the records director, with the board's
-advice, issues directives to guide local officials on destroying local records (RSMo 109.255).
-`[VERIFY: current local government records retention schedule for county personnel/HR records and
-its series numbers — Missouri Secretary of State, sos.mo.gov (not reachable from this check)]`
+The Missouri Secretary of State's Local Records program (RSMo 109.200-109.310) publishes retention
+schedules for local governments, including counties. Look up the HR and personnel series in the
+current county or general local-records schedule at sos.mo.gov. Do not rely on a series prefix
+without checking it. A local records board advises on what local records are kept or disposed of,
+and the records director, with the board's advice, issues directives to guide local officials on
+destroying local records (RSMo 109.255).
 
 ---
 
@@ -132,10 +140,20 @@ Many counties maintain both:
 - **Workday**: transactional data + attached PDFs (primary system)
 - **Physical file**: original signed documents, I-9 (required to be available for inspection)
 
-Best practice: move to electronic-only where legally permissible. Missouri law lets the head of
-a county department transfer records to "photographic, video, or electronic processes," provided the
-reproduction meets standards set by the state records commission (RSMo 109.120). A reproduction is "deemed to be an original record for all purposes" if it is equal in resolution to the standards referenced in RSMo 109.241(4) (local records board standards) (RSMo 109.130).
-Before disposing of paper originals that have been scanned, the custodian must certify to the Secretary of State's records director that the reproductions are preserved to local records board standards (RSMo 109.241(4)); the originals may then be disposed of only as the local records schedule allows `[VERIFY: Missouri local records schedule / Secretary of State imaging standards — sos.mo.gov]`. In practice:
+Best practice: move to electronic-only where legally permissible. Missouri allows local
+governments to keep personnel records electronically, with conditions:
+- The head of a county department may transfer records to "photographic, video, or electronic
+  processes," provided the reproduction meets standards set by the state records commission
+  (RSMo 109.120). A reproduction is "deemed to be an original record for all purposes" if it is
+  equal in resolution to the standards referenced in RSMo 109.241(4) (RSMo 109.130)
+- Before destroying scanned paper originals, the custodian must certify to the Secretary of State's
+  records director that the electronic records will be preserved, retrievable and reproducible for
+  their full retention period (RSMo 109.241(4)), following SOS local-records standards
+- Paper originals with a remaining retention period should not be destroyed until that certification
+  is made, and then only as the local records schedule allows `[VERIFY: Missouri local records schedule / Secretary of State imaging standards — sos.mo.gov]`
+- Federal rules, such as those for Form I-9, add their own requirements
+
+In practice:
 - Originals are scanned to PDF (to the state standards)
 - System has access controls and audit trail
 - Records can be produced on demand
@@ -147,12 +165,12 @@ Before disposing of paper originals that have been scanned, the custodian must c
 ### I-9 Storage Requirements
 
 I-9 forms must be:
-- Section 1 completed by the employee "at the time of hire"; Section 2 completed by the employer
-  "within three business days of the hire" (8 CFR 274a.2(b)(1)(i)(A), (b)(1)(ii)(B))
-- Retained for: 3 years after the date of hire OR 1 year after employment ends (whichever is later) (8 CFR 274a.2(b)(2)(i)(A))
-- Produced for inspection by authorized federal officers; the employer gets "at least three business
+- Section 1 completed by the employee "at the time of hire" (no later than the first day of employment); Section 2 completed by the employer
+  "within three business days of the hire" — within 3 business days after the first day of employment (e.g., Monday start → due Thursday) (8 CFR 274a.2(b)(1)(i)(A), (b)(1)(ii)(B))
+- Retained for: 3 years from hire date OR 1 year after separation (whichever is later) (8 CFR 274a.2(b)(2)(i)(A))
+- Available for inspection by ICE, DHS, or DOL within **3 business days** of a request: the employer gets "at least three business
   days notice" before an inspection (8 CFR 274a.2(b)(2)(ii))
-- Best practice: kept **separate from the personnel file**, so an inspection sees I-9s only — not the rest of the personnel file
+- Kept **separate from the personnel file** (USCIS-recommended best practice, not a legal mandate; ICE inspectors see I-9s only — not the rest of the personnel file)
 
 ### I-9 Storage Options
 
@@ -170,12 +188,12 @@ Conduct annually or before any anticipated inspection:
 1. Pull complete list of active employees (Workday headcount report)
 2. Match against I-9 file — every active employee must have an I-9
 3. Review each I-9 for:
-   - Section 1 completed by employee at the time of hire (practice: by the end of the first day of work)
-   - Section 2 completed by employer within 3 business days of hire
+   - Section 1 completed by employee at the time of hire (signed and dated on or before Day 1)
+   - Section 2 completed by employer within 3 business days after the first day of employment
    - Documents are acceptable per List A/B/C
    - Reverification dates are tracked for temporary work authorization
-4. Correct technical errors using proper correction procedures (strike-through + initials) `[VERIFY: correction procedure — USCIS Handbook for Employers M-274]`
-5. Never backdate or white out `[VERIFY: legal consequences of backdating or altering an I-9 — USCIS M-274; county counselor]`
+4. Correct technical errors using proper correction procedures (strike-through + initials)
+5. Never backdate or white out — it may increase liability under federal immigration law, and a knowingly false date can be criminal fraud
 
 ### Common I-9 Errors
 
@@ -185,7 +203,7 @@ Conduct annually or before any anticipated inspection:
 | Unacceptable documents accepted | Violation | Retrain on acceptable document lists |
 | Reverification missed | Violation; employee may not be work-authorized | Set expiration alerts |
 | Missing I-9 entirely | Violation | Conduct self-audit; complete I-9 if employee still active (cannot backdate) |
-| White-out used | Willful violation | Never use white-out; use strike-through and initials |
+| White-out used | Increased liability (concealed correction) | Never use white-out; use strike-through and initials |
 
 ---
 

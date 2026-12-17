@@ -37,7 +37,7 @@ Per the CMS COBRA fact sheet:
 | Covered employers | Group health plans of employers with 20 or more employees in the prior year; CMS administers COBRA for state and local government employers |
 | Initial qualifying event | Covered employee's termination or reduction of hours |
 | Other qualifying events | Death, divorce or legal separation, Medicare entitlement, dependent child losing eligibility |
-| Duration | Usually up to 18 months; up to 29 months with a qualifying disability; up to 36 months after a second qualifying event |
+| Duration | Up to 18 months after termination or reduction of hours (29 months if a qualified beneficiary is SSA-determined disabled during the first 60 days and notice is given before the 18 months end; 36 months from the original event if a second qualifying event occurs within the 18 months); up to 36 months for death, divorce or legal separation, Medicare entitlement, or a dependent child losing eligibility |
 | Premium | Up to 102% of plan cost; up to 150% during the disability extension months |
 | Employer → plan administrator notice | Within 30 days of the qualifying event (for example, employee's death) |
 | Administrator → beneficiaries | Within 14 days after the administrator receives notice |
@@ -49,12 +49,13 @@ Per the CMS COBRA fact sheet:
 
 - The termination or reduction-in-hours event should start the COBRA event in Workday or in
   the COBRA vendor feed. Check the integration log weekly.
-- When the county is both employer and plan administrator: the statute for county plans (PHSA,
-  42 U.S.C. 300bb-6) states the 30-day employer notice and the administrator's duty to notify,
-  but does not itself set a combined deadline. The 44-day combined deadline comes from the DOL
-  rule for ERISA plans (29 CFR 2590.606-4(b)(2)), which does not govern county plans directly.
-  Safe practice: send the election notice within 44 days of the qualifying event, and confirm
-  the county's timeline with benefits counsel or the COBRA vendor.
+- When the county is both employer and plan administrator, the combined notice timeline is
+  44 days from the qualifying event (or loss of coverage) under the DOL ERISA rule
+  (29 CFR 2590.606-4(b)(2)); for a county plan this equals the PHSA's 30 + 14 days above
+  (42 U.S.C. 300bb-6). The PHSA itself states the 30-day employer notice and the administrator's
+  duty to notify but does not set a combined deadline, and the DOL rule does not govern county
+  plans directly. Safe practice: send the election notice within 44 days of the qualifying event,
+  and confirm the county's timeline with benefits counsel or the COBRA vendor.
 - Keep proof of mailing for every COBRA notice.
 
 ---
@@ -122,9 +123,10 @@ employment status. Employees request changes in Workday (Me > Benefits > Change 
 ### Missouri — LAGERS
 
 - Coordinate eligibility on hire: positions that meet the county's LAGERS membership rule must
-  be flagged in Workday. Each LAGERS employer elected an annual-hours requirement of 1,000,
-  1,250 or 1,500 hours; positions above it in a covered department must be covered. Use the
-  county's own election. Vesting is 5 years (60 months) of credited service.
+  be flagged in Workday (the county elects a minimum of 1,500, 1,250 or 1,000 service hours
+  per year for membership eligibility). Positions at or above the county's election in a covered
+  department must be covered; use the county's own election. Vesting is 5 years (60 months) of
+  credited service.
 - Report covered wages accurately each period; check the LAGERS integration for errors
 - Do not quote benefit estimates; refer employees to LAGERS
 - Retirement timing affects final pay and leave payout — see references/offboarding-separation.md

@@ -1,0 +1,35 @@
+name: Problem with an answer or the skill
+description: The skill gave a wrong, unsafe or unhelpful answer, routed to the wrong guide, or the install file doesn't work
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please remove names, employee IDs, case numbers and medical details before pasting anything.
+        For security or privacy problems, use SECURITY.md instead of a public issue.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - Unsafe answer (missed 911/988 or escalation)
+        - Gave legal advice or made a decision it should have routed to counsel
+        - Wrong Missouri / other-state labeling
+        - Wrong Workday navigation path
+        - Install file or CI problem
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: What you asked (with identifying details removed)
+    validations:
+      required: true
+  - type: textarea
+    id: answer
+    attributes:
+      label: What the skill said, and what it should have said
+    validations:
+      required: true

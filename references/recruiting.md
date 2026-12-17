@@ -69,7 +69,7 @@ the candidate can perform the essential functions, with or without reasonable ac
 
 - Offer accommodation for applications, tests and interviews in every posting
 - An applicant may ask in plain language; that starts the interactive process (EEOC ADA guidance)
-- Medical exams and disability-related questions only after a conditional offer (29 CFR 1630.13(a), 1630.14(b))
+- Medical exams and disability-related questions only after a conditional offer (29 CFR 1630.13–1630.14 pre-offer limits: 1630.13(a), 1630.14(b))
 
 ---
 
@@ -78,14 +78,15 @@ the candidate can perform the essential functions, with or without reasonable ac
 Some counties apply veterans' preference by ordinance or civil service rule. Missouri's
 statutory preference (RSMo 36.220) applies to positions "subject to this chapter" — the state
 merit system in RSMo Chapter 36. Whether any county position falls under it is a question for
-the county counselor. Where the county's ordinance or civil service rules adopt a preference,
-apply it exactly as written and document how it was applied on each list.
+the county counselor, including whether a Missouri statute requires veterans' preference for
+county employment in your situation. Where the county's ordinance or civil service rules
+adopt a preference, apply it exactly as written and document how it was applied on each list.
 
 ---
 
 ## Background Checks
 
-- Use a consumer reporting agency and follow FCRA steps: stand-alone written disclosure and authorization before ordering; copy of the report and summary of rights before any adverse action; then an adverse action notice (15 U.S.C. 1681b(b), 1681m(a))
+- Use a consumer reporting agency and follow FCRA notice and consent steps. Give a stand-alone written FCRA disclosure and get the applicant's signed authorization before ordering the check; give a copy of the report and the summary of rights before any adverse action; then send an adverse action notice (15 U.S.C. 1681b(b), 1681m(a))
 - Law enforcement and positions with access to criminal justice information have additional requirements — see references/public-safety-hr.md
 - Consider job-relatedness, time since the offense, and the nature of the job for criminal history
 - Local "ban the box" ordinances may apply in some Missouri cities `[CHECK LOCALLY: applicable local ordinances for your county and its cities]`
@@ -94,16 +95,20 @@ apply it exactly as written and document how it was applied on each list.
 
 ## Records and EEO
 
-- Applicant data and selection records: retain per references/records-management.md. Federal floor for a political jurisdiction: 2 years from the record or personnel action, whichever is later; 2 years from an involuntary termination; and until final disposition when a charge is filed (29 CFR 1602.31)
+- Applicant data and selection records: retain per references/records-management.md. Federal floor for a political jurisdiction (29 CFR 1602.31): 2 years from the date the record was made or the personnel action, whichever is later; for an involuntarily terminated employee, 2 years from the termination date; if a charge is filed or an action is brought, keep all relevant personnel records until final disposition
 - Voluntary self-identification data stays separate from the hiring manager's view
-- Candidate dispositions with accurate reasons support EEO-4 reporting and adverse impact review
+- Candidate dispositions with accurate reasons support EEO-4 reporting and adverse impact review. On December 8, 2026 the EEOC voted to rescind the EEO-1 through EEO-6 reports and their recordkeeping, effective 60 days after Federal Register publication; confirm the EEO-4 status before the next cycle
 
 ### Adverse Impact Check
 
 After a high-volume recruitment, compare selection rates by group at each step (screen, exam,
 interview, offer). A common rule of thumb is the "four-fifths rule" in the Uniform Guidelines
 (29 CFR 1607.4(D)). A large gap is a signal to review the step with counsel, not a
-finding of discrimination.
+finding of discrimination. Status note: on December 8, 2026 the EEOC voted to rescind the
+selection standards of the Uniform Guidelines (29 CFR Part 1607), including the four-fifths rule,
+effective 30 days after Federal Register publication; it kept the recordkeeping provisions. The
+rescission does not change Title VII's disparate impact rule, so a selection-rate comparison is
+still a useful internal check. Confirm the current status with counsel.
 
 ---
 
@@ -122,14 +127,14 @@ finding of discrimination.
 
 ## Sources
 
-Checked 2026-10-23.
+Checked 2026-10-23; entries dated 2026-12-17 were read on that date.
 
 - EEOC, Enforcement Guidance on Reasonable Accommodation and Undue Hardship under the ADA: https://www.eeoc.gov/laws/guidance/enforcement-guidance-reasonable-accommodation-and-undue-hardship-under-ada
 - EEOC, EEO Data Collections (EEO-4): https://www.eeoc.gov/data/eeo-data-collections
-
 - RSMo 36.220 (veterans' preference, state merit system), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=36.220
-
 - 29 CFR 1630.13 (ADA prohibited exams), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1630?sectionnum=13&year=mostrecent
 - 15 U.S.C. 1681b(b), 1681m(a) (FCRA), read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681b
 - 29 CFR 1602.31 (records retention, political jurisdictions), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1602?sectionnum=31&year=mostrecent
 - 29 CFR 1607.4 (Uniform Guidelines, four-fifths rule), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1607?sectionnum=4&year=mostrecent
+- EEOC newsroom, rescission of EEO-1 through EEO-6 reports (vote Dec 8, 2026), read 2026-12-17: https://www.eeoc.gov/newsroom/eeoc-rescinds-annual-race-and-sex-reporting-requirements
+- EEOC newsroom, rescission of Uniform Guidelines selection standards (vote Dec 8, 2026), read 2026-12-17: https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures
