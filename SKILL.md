@@ -130,7 +130,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 - **Weingarten rights** — a private-sector NLRA rule; counties are outside the NLRA (29 U.S.C. 152(2)), so a union rep at investigative interviews is usually a right under the MOU or county policy. Check the MOU
 - **Sunshine Law (MO RSMo 610)** — most HR data is open; medical, SSN and home address are generally closable/confidential (RSMo 610.021(5),(13),(14); ADA confidentiality); 3-day response
 - **LAGERS** — contribution rates and reporting requirements vary by benefit tier; coordinate with LAGERS
-- **MHRA** — Missouri Human Rights Act; applies at 6+ employees; compensatory and punitive damages are capped by employer size (2017 amendments); 180-day charge deadline
+- **MHRA** — Missouri Human Rights Act; covers counties and other political subdivisions, and other employers at 6+ employees; compensatory and punitive damages are capped by employer size (2017 amendments); 180-day charge deadline
 - **FEMA documentation** — during disasters, FLSA-compliant timesheets with project codes required for reimbursement
 
 > ⚠️ LEGAL NOTE: Educational and operational guidance only. Not legal advice.

@@ -69,7 +69,7 @@ the candidate can perform the essential functions, with or without reasonable ac
 
 - Offer accommodation for applications, tests and interviews in every posting
 - An applicant may ask in plain language; that starts the interactive process (EEOC ADA guidance)
-- Medical exams and disability-related questions only after a conditional offer `[VERIFY: 29 CFR 1630.13–1630.14 pre-offer limits]`
+- Medical exams and disability-related questions only after a conditional offer (29 CFR 1630.13–1630.14)
 
 ---
 
@@ -83,10 +83,10 @@ Apply the preference exactly as written and document how it was applied on each 
 
 ## Background Checks
 
-- Use a consumer reporting agency and follow FCRA notice and consent steps `[VERIFY: FCRA employer steps at ftc.gov]`
+- Use a consumer reporting agency and before ordering the report, give the applicant a stand-alone written FCRA disclosure and get the applicant's written authorization (15 U.S.C. 1681b(b)(2)). Before denying based on the report, provide a pre-adverse action notice with a copy of the report and the Summary of Rights; after deciding, provide an adverse action notice
 - Law enforcement and positions with access to criminal justice information have additional requirements — see references/public-safety-hr.md
 - Consider job-relatedness, time since the offense, and the nature of the job for criminal history
-- Local "ban the box" ordinances may apply in some Missouri cities `[VERIFY: applicable local ordinances for your county's cities]`
+- Local "ban the box" ordinances may apply in some Missouri cities `[VERIFY: applicable local ordinances for your county's cities]`; ask counsel whether they apply to the county as an employer
 
 ---
 
@@ -100,7 +100,8 @@ Apply the preference exactly as written and document how it was applied on each 
 
 After a high-volume recruitment, compare selection rates by group at each step (screen, exam,
 interview, offer). A common rule of thumb is the "four-fifths rule" in the Uniform Guidelines
-`[VERIFY: 29 CFR 1607.4(D)]`. A large gap is a signal to review the step with counsel, not a
+(29 CFR 1607.4(D)): a selection rate for any race, sex, or ethnic group that is less than four-fifths (80%) of the rate for
+the group with the highest rate is generally regarded by the federal enforcement agencies as evidence of adverse impact. A large gap is a signal to review the step with counsel, not a
 finding of discrimination.
 
 ---

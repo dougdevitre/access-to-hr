@@ -20,7 +20,7 @@ integration errors.
 
 | Topic | Private employer | County government |
 |---|---|---|
-| ERISA | Usually applies | Governmental plans are generally exempt `[VERIFY: ERISA governmental plan exemption, 29 U.S.C. 1003(b)(1)]` |
+| ERISA | Usually applies | Governmental plans are generally exempt (29 U.S.C. 1003(b)(1)) |
 | COBRA | DOL / ERISA | Public Health Service Act; CMS has jurisdiction for state and local government employers |
 | Retirement | 401(k) common | Defined benefit plan (e.g., LAGERS) plus 457(b) deferred comp common |
 | Plan changes | Employer decision | Often needs board or commission approval and budget action |
@@ -43,7 +43,7 @@ Per the CMS COBRA fact sheet:
 | Administrator → beneficiaries | Within 14 days after the administrator receives notice |
 | Beneficiary notice of divorce or similar event | Within 60 days |
 | First premium | Within 45 days after the COBRA election |
-| Election period | `[VERIFY: 60-day election period — not stated on the CMS fact sheet]` |
+| Election period | At least 60 days, ending no earlier than 60 days after the later of loss of coverage or the date of the election notice (42 U.S.C. 300bb-5(a)(1)); not stated on the CMS fact sheet |
 
 ### COBRA in Workday
 
@@ -62,7 +62,7 @@ Per the CMS COBRA fact sheet:
 | Item | Rule | Source |
 |---|---|---|
 | Applicable large employer (ALE) | At least 50 full-time employees, including full-time equivalents, on average in the prior year | IRS ALE Information Center |
-| Full-time employee | `[VERIFY: 30 hours/week or 130 hours/month, 26 CFR 54.4980H-1]` | — |
+| Full-time employee | Averages at least 30 hours/week or 130 hours/month | 26 CFR 54.4980H-1 |
 | Reporting | Form 1094-C (transmittal) and Form 1095-C (per employee) | IRS ALE Information Center |
 | Due dates | `[VERIFY: current-year furnishing and filing deadlines at irs.gov]` | — |
 | Affordability percentage | `[VERIFY: 2026 affordability percentage — IRS Revenue Procedure for 2026]` | — |
@@ -109,7 +109,7 @@ for measurement periods.
 Common events: marriage, divorce, birth or adoption, loss of other coverage, change in
 employment status. Employees request changes in Workday (Me > Benefits > Change Benefits).
 
-- Enforce the plan's life-event window `[VERIFY: window length in your Section 125 plan document — commonly 30 days]`
+- Enforce the plan's life-event window; check its length in your Section 125 plan document (commonly 30 days)
 - Require documentation (marriage certificate, birth certificate)
 - Divorce: ex-spouse loses eligibility and is a COBRA qualified beneficiary
 
@@ -136,7 +136,7 @@ employment status. Employees request changes in Workday (Me > Benefits > Change 
 ## Benefits Data Privacy
 
 - Health plan enrollment and dependent information is confidential
-- Self-funded health plans may bring HIPAA privacy obligations for the plan `[VERIFY: county plan's HIPAA status with benefits counsel]`
+- Self-funded health plans may bring HIPAA privacy obligations for the plan; confirm your county plan's HIPAA status with benefits counsel
 - **Missouri:** personnel records may be closed under the Sunshine Law (RSMo 610.021(13));
   coordinate any request for benefits data with county counsel
 

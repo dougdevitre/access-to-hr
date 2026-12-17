@@ -87,7 +87,7 @@ Workday report: compa-ratio and range penetration by job profile and by tenure b
 
 - The Equal Pay Act covers virtually all employers; it prohibits sex-based pay differences
   for substantially equal work, with defenses for seniority, merit, quantity/quality of
-  production, or a factor other than sex `[VERIFY: EPA defenses at eeoc.gov]`
+  production, or a factor other than sex (EEOC)
 - Filing deadline under the EPA: two years from the last discriminatory paycheck, three years
   for willful violations; no EEOC charge is required (EEOC)
 - **Missouri** has its own pay equity statute `[VERIFY: Missouri pay discrimination statute section and remedies]`

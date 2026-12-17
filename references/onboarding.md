@@ -20,8 +20,8 @@ employee is productive and knows their rights and obligations.
 |---|---|---|
 | Confirm position is approved and funded | HR + Finance | Position control — never hire into an unfunded position |
 | Offer letter issued and accepted | HR | Contingencies stated (background check, license, drug test if required for the job) |
-| Background check | HR | Use FCRA-compliant process with a consumer reporting agency `[VERIFY: FCRA pre-adverse/adverse action steps at ftc.gov or consumerfinance.gov]` |
-| Medical exam (if job requires) | HR | Only after a conditional offer, and only if required of everyone in the job category `[VERIFY: ADA post-offer medical exam rule, 29 CFR 1630.14(b)]` |
+| Background check | HR | Use a consumer reporting agency. Before denying based on the report, provide a pre-adverse action notice with a copy of the report and the Summary of Rights; after deciding, provide an adverse action notice (see references/vendor-hr-technology.md) |
+| Medical exam (if job requires) | HR | Only after a conditional offer, and only if required of everyone in the job category (29 CFR 1630.14(b)) |
 | Hire business process | HR | Staffing > Hire > Select Position > Hire |
 | Onboarding tasks assigned | Workday | Personal data, tax forms, direct deposit, policy acknowledgments |
 | IT account and equipment | IT | Request at least 5 business days ahead |
@@ -35,15 +35,15 @@ employee is productive and knows their rights and obligations.
 
 | Item | Deadline | Source |
 |---|---|---|
-| Form I-9 Section 1 (employee) | `[VERIFY: no later than first day of employment — USCIS M-274]` | — |
+| Form I-9 Section 1 (employee) | No later than the first day of employment | USCIS Form I-9 instructions |
 | Form I-9 Section 2 (employer) | Within 3 business days of the first day of employment; first day if the job lasts less than 3 business days | USCIS M-274 |
-| E-Verify case (if enrolled) | `[VERIFY: E-Verify case creation deadline — no later than 3rd business day]` | — |
+| E-Verify case (if enrolled) | Create the case no later than the third business day after the employee starts work | E-Verify User Manual 2.2 |
 | **Missouri** new hire report | Within 20 calendar days of hire | Missouri DSS |
 | FMLA general notice | At hire, if not in a handbook | DOL Fact Sheet #28D |
 | W-4 and Missouri withholding form | Before first payroll | IRS / Missouri DOR |
 
 **Missouri:** public employers must participate in a federal work authorization program
-`[VERIFY: RSMo 285.530 scope for counties]`.
+(E-Verify); under RSMo 285.530 this includes counties.
 
 ---
 
@@ -83,7 +83,7 @@ Configure the onboarding business process to assign:
 - **Civil service status:** explain probation, permanent status and appeal rights in plain language
 - **Union membership:** if the position is in a bargaining unit, give the MOU and union contact information as the MOU requires
 - **Public records:** emails and documents on county systems may be public records under the Missouri Sunshine Law
-- **Political activity:** county rules may restrict political activity on duty; federally funded positions may be covered by the Hatch Act `[VERIFY: Hatch Act coverage of state and local employees at osc.gov]`
+- **Political activity:** county rules may restrict political activity on duty; federally funded positions may be covered by the Hatch Act (U.S. Office of Special Counsel, Hatch Act guidance for state and local employees); ask counsel whether a specific position is covered
 - **Ethics and gifts:** county ethics ordinance and Missouri ethics rules
 - **Mandatory reporting:** positions in social services, health, schools or law enforcement may carry reporting duties
 
@@ -91,7 +91,7 @@ Configure the onboarding business process to assign:
 
 ## Rehires and Transfers
 
-- Rehire: check rehire eligibility on the prior termination record; new I-9 or reverification per USCIS rules `[VERIFY: I-9 rehire rule — within 3 years of original I-9 date]`
+- Rehire: check rehire eligibility on the prior termination record; complete a new I-9, or, for a rehire within 3 years of the date the original Form I-9 was completed, use Supplement B of the prior I-9 (USCIS I-9 Central)
 - Internal transfer: Change Job business process, not a new hire; check whether the new position changes FLSA status, union unit or LAGERS eligibility
 
 ---

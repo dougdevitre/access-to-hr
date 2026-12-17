@@ -97,7 +97,7 @@ older than the service level.
 
 ## Releases and Sandbox
 
-- Workday releases major updates twice a year `[VERIFY: current Workday release schedule]`
+- Workday releases major updates twice a year; check your tenant's release calendar for the exact dates
 - Review release notes for HR, absence, time, payroll and security changes
 - Test top business processes in the sandbox before the release reaches production
 - Test every integration after the release

@@ -63,7 +63,7 @@ four quarters of data), then compare with peer counties or a published survey yo
 | FMLA notice timeliness | Notices within 5 business days ÷ requests | HR leave log |
 | Terminated users with active access | Count | Security audit report |
 | Grievances filed | Count by unit and topic | Labor relations log |
-| WC lost-time rate (per 100 FTE) | Lost-time claims × 200,000 ÷ hours worked `[VERIFY: OSHA incidence-rate formula at osha.gov]` | WC carrier report |
+| WC lost-time rate (per 100 FTE) | Lost-time claims × 200,000 ÷ hours worked (OSHA/BLS incidence-rate formula) | WC carrier report |
 
 ## HR Operations Metrics
 

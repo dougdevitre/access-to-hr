@@ -42,7 +42,7 @@ certain conditions:
 | Cap — public safety, emergency response, seasonal | Up to 480 hours |
 | Cap — all other employees | Up to 240 hours |
 | Use | Employees must be allowed to use comp time within a reasonable period after requesting it (DOL Fact Sheet #8: on the date requested) unless doing so would unduly disrupt agency operations; mere inconvenience is not enough to deny |
-| Agreement | Comp time must be agreed to in advance `[VERIFY: agreement/MOU requirement in 29 CFR 553.23]` |
+| Agreement | Comp time must be agreed to in advance: through a collective bargaining agreement or memorandum of understanding where employees have a representative, otherwise with the individual employee (29 CFR 553.23) |
 | Payout at separation | `[VERIFY: payout rate at separation under 29 CFR 553.27]` |
 
 ### Workday Configuration
@@ -73,7 +73,7 @@ Full configuration guidance: references/public-safety-hr.md.
 | Unpaid pre-shift briefings, equipment checks | Unpaid hours worked | Pay it; build a shift start that includes it |
 | Mandatory training outside shift | Unpaid hours worked | Code as hours worked |
 | On-call with tight response restrictions | May be hours worked | Review restrictions with counsel |
-| Employees "volunteering" in their own job | Not a valid volunteer arrangement | Pay as hours worked `[VERIFY: 29 CFR 553.102 rule]` |
+| Employees "volunteering" in their own job | Not a valid volunteer arrangement | Pay as hours worked; public employees cannot volunteer the same type of services they are employed to perform for the same agency (29 CFR 553.102) |
 | Meal breaks interrupted by calls | Break may be compensable | Track interruptions in Workday |
 | Exempt employee docked for partial day | May lose exemption | Review salary-basis rules before any deduction |
 
