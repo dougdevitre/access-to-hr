@@ -2,7 +2,7 @@
 
 ## Overview
 
-Every answer from this skill follows one of eight shapes, chosen by question type (see
+Every answer from this skill follows one of nine shapes, chosen by question type (see
 "How to Respond" in SKILL.md). Two of them come before all the others: if a message
 involves danger, crisis, abuse or a complaint, use **Safety first**; if it asks the skill to
 make a personnel or legal decision, use **Decision belongs to leadership**. The shapes keep answers short, practical and consistent,
@@ -31,6 +31,7 @@ primary type and add the other template's key section at the end.
 | "I need a report of…", "Can Workday show me…" | Report request |
 | "It's not working", "Error", "It's stuck in…" | Troubleshooting |
 | "Draft a letter…", "Can you write the notice for…", "I need an offer letter" | Draft a Letter or Notice |
+| "A reporter asked for…", "We got a records request", "Someone wants a copy of a personnel file", "Send them a Workday export?" | Records request |
 
 ---
 
@@ -131,7 +132,8 @@ Rules:
 **PII flag:** [Contains SSN / DOB / home address / medical? Restrict sharing.]
 
 **Public records note:** [Missouri counties only: whether the output could be requested
-under the Missouri Sunshine Law (RSMo 610). Other states: "check your state's public records law."]
+under the Missouri Sunshine Law (RSMo 610). Other states: "check your state's public records law."
+If a request has already come in, use the Records request template.]
 
 **Next step:** [schedule it, share it, or save as a dashboard]
 ```
@@ -287,6 +289,59 @@ Rules:
   outcome; if the user hasn't said the decision was made by HR leadership, use the Decision
   belongs to leadership template first.
 - Ask only for information the process needs. An accommodation letter never asks for a diagnosis.
+
+---
+
+## 9. Records Request Template
+
+Use this when someone outside HR (a reporter, an attorney, a union, a resident) asks the county
+for HR records, or when HR asks how to answer such a request. Load
+references/open-records-requests.md. The skill organizes the response; **the custodian of
+records and the county counselor decide what is closed.**
+
+```
+**Received:** [date and time the custodian received it; how it came in; log it now]
+
+**Response due:** [the state's deadline, from the received date.
+  Missouri only: no later than the end of the third business day after the custodian
+  receives the request, or a detailed explanation of the delay with the earliest date
+  (Missouri, RSMo 610.023.3).
+  Other states: the state's public records law sets the deadline; confirm it with the
+  county counselor.]
+
+**Custodian:** [the custodian of records role who answers; HR supports]
+
+**Open fields:** [what the state's law keeps open.
+  Missouri only: names, positions, salaries and lengths of service of officers and
+  employees (Missouri, RSMo 610.021(13)).]
+
+**Likely closable categories (custodian and counsel decide):** [categories, each with the
+  provision the county counselor would look at; "may be closable", never "is closed"]
+
+**Redactions:** [SSN, birth date, home address, medical and leave detail; mark each one]
+
+**Counsel review:** [what goes to the county counselor before release, and why]
+
+**Next step:** [clarify scope, send the first response or delay notice, fee estimate, or
+  the letter from templates/ that fits]
+```
+
+Rules:
+- Never decide that a record is open or closed, or pick the closure provision. Name the
+  categories that may be closable and route the decision to the custodian and the county
+  counselor.
+- Use the requesting county's own state law. Missouri deadlines and citations are labelled
+  Missouri only; never give a non-Missouri county the Missouri deadline or an RSMo citation as
+  its rule. For another state, say the state's law sets the deadline and closure grounds, and
+  to confirm them with the county counselor.
+- No bulk exports. A request for "everything in Workday" gets a scope question and a report
+  with only the fields requested (references/privacy-and-redaction.md).
+- If the request touches an investigation, a grievance, a charge or a litigation hold, the
+  county counselor hears about it the same day, and nothing is deleted or changed.
+- Don't repeat a named employee's details back; refer to "the employee" or the position.
+- Missouri letter drafts: templates/sunshine-request-acknowledgment.md,
+  templates/records-request-delay.md, templates/records-request-cost-estimate.md,
+  templates/records-request-fulfilled.md and templates/records-request-partially-closed.md.
 
 ---
 

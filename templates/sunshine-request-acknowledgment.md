@@ -63,4 +63,10 @@ Sincerely,
   addresses (`references/missouri-specific.md`).
 - The county counselor decides any closure before release. Don't state a closure reason in
   this letter until the counselor has reviewed it.
+- Next letters, Missouri: if the date given here slips, send
+  `templates/records-request-delay.md` before it passes; for a fee estimate, use
+  `templates/records-request-cost-estimate.md`; when the records go out, use
+  `templates/records-request-fulfilled.md` or, if the custodian and the county counselor closed
+  anything, `templates/records-request-partially-closed.md`. The full workflow is in
+  `references/open-records-requests.md`.
 - Counties outside Missouri: do not use this letter. Check your state's public records law.

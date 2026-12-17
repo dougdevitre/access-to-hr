@@ -124,7 +124,9 @@ From the current text of RSMo Chapter 610 (revisor.mo.gov; 610.021 as effective 
 
 Workday report outputs (headcount, salary lists) are often requested. Build a "Sunshine
 salary list" report that contains only the open fields, so staff never export extra data by
-accident.
+accident. The full Missouri request playbook (fees under RSMo 610.026, separating open from
+closed material, the field spec for that report, and the letter drafts) is in
+references/open-records-requests.md, "Missouri — Sunshine Law Request Playbook".
 
 ---
 
@@ -227,6 +229,7 @@ Missouri statute sections cited in this file were re-read on revisor.mo.gov on 2
 - EEOC, Time Limits for Filing a Charge: https://www.eeoc.gov/time-limits-filing-charge
 - RSMo 610.021 (closed meetings and records): https://revisor.mo.gov/main/OneSection.aspx?section=610.021
 - RSMo 610.023 (custodian; response deadline): https://revisor.mo.gov/main/OneSection.aspx?section=610.023
+- RSMo 610.026 (fees; as effective 8/28/2025), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.026
 - Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf
 - Missouri DSS, New Hire Reporting: https://missouriemployer.dss.mo.gov/NewHireInfo.aspx
 - OSHA, State Plans: https://www.osha.gov/stateplans
