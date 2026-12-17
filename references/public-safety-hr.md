@@ -61,12 +61,12 @@ the same section lists narrow exceptions). Other states use certification system
 
 ### Missouri POST Requirements
 
-- Initial licensure: complete basic training (the POST commission sets the minimum at no lower than 600 hours, with exceptions such as reserve-officer licenses — RSMo 590.040.1) and meet the director's age, citizenship, and education requirements; the director may require a qualifying score on a certification exam (RSMo 590.030.2)
+- Initial licensure: complete basic training (the POST commission sets the minimum at no lower than 600 hours, with exceptions such as reserve-officer licenses — RSMo 590.040.1; basic training must include at least 30 hours on domestic and family violence — 590.040.3 — and, for officers first licensed on or after August 28, 2027, 6 hours of racial profiling, implicit bias and de-escalation training — 590.040.4) and meet the director's age, citizenship, and education (high school or GED) requirements; the director may require a qualifying score on a certification exam (RSMo 590.030.2)
 - Continuing education: a condition of licensure, under rules set by the POST commission (RSMo 590.030.5(1), 590.050.1). [VERIFY: annual CLEE hour requirement, e.g., 24 hours per calendar year — 11 CSR 75-15 / Missouri POST]. Statute adds 3 hours of racial-profiling training each three-year reporting period for officers who make traffic stops, and, from January 1, 2027 through December 31, 2031, 2 hours of sex and human trafficking training each one-year period (RSMo 590.050.1)
 - Fingerprinting and Rap Back enrollment at each commissioning agency (RSMo 590.030.5(3), .7)
 - A license automatically expires after five consecutive years without a peace officer commission (RSMo 590.030.6)
 - Specialized certifications: taser, firearms instructor, K-9, accident reconstruction, etc.
-- Discipline: the POST director has cause to discipline a licensee for, among other things, any criminal offense (charged or not), acts of moral turpitude, misrepresenting facts to obtain a commission or license, or gross misconduct (RSMo 590.080.2)
+- Discipline: the POST director has cause to discipline a licensee for, among other things, any criminal offense (charged or not), acts of moral turpitude or reckless disregard for public safety, misrepresenting a material fact to obtain or retain a commission or license, a positive controlled-substance test without a valid prescription, or gross misconduct indicating inability to function as a peace officer (RSMo 590.080.2)
 - Agency reporting: the agency's **chief executive officer** must notify the POST director within 30 days after commissioning an officer and within 30 days after a licensed officer departs, stating the circumstances, and must report reasonable grounds to believe an officer is subject to discipline (RSMo 590.070). HR supports the chief with records
 
 ### Tracking in Workday
@@ -98,7 +98,7 @@ Build a custom report:
 | Certification | Issuing Body | Renewal |
 |---|---|---|
 | Firefighter I / II | Missouri Division of Fire Safety runs a voluntary training and certification program "based upon nationally recognized standards" (RSMo 320.202.1(5)) [VERIFY: IFSAC / Pro Board accreditation of Missouri certificates] | Recertification fee set by rule (RSMo 320.202.1(5)) |
-| EMT / Paramedic | Missouri DHSS (EMS licensure) | License issued for five years (RSMo 190.142.2) |
+| EMT / Paramedic | Missouri DHSS (EMS licensure) | License issued for five years (RSMo 190.142.2); relicensure effective after March 31, 2027 requires a one-time four-hour sex and human trafficking course (RSMo 190.142.2(5), expires December 31, 2032) |
 | Hazmat Operations / Technician | [VERIFY: issuing body — Division of Fire Safety or other] | Renewal training required |
 | NFPA 1580 Physical (formerly NFPA 1582) [VERIFY: NFPA 1580 consolidation and edition — NFPA] | Physician | Annual [VERIFY: NFPA frequency] |
 | Incident Command (ICS 100/200/300/400) | FEMA/NIMS | [VERIFY: expiration policy — FEMA] |
@@ -182,7 +182,7 @@ County HR is not the primary owner of use-of-force reports, but HR must:
 
 ### Missouri Officer Investigation Rights (RSMo 590.502)
 
-RSMo 590.502 sets conditions for administrative investigations or questioning of a "law enforcement officer," a term that expressly includes officers employed by any county (but not the agency's highest-ranking officer). Among them: written notice of the alleged violation and a copy of the complaint at least 24 hours before an interview; complaints supported by a written statement that identifies the complainant; questioning by up to two investigators, generally on duty; a Garrity advisement before the interview; and the right to an attorney or representative (RSMo 590.502.1–.2). Read the full section with county counsel before an investigation starts — it continues with suspension, due process, and remedy provisions.
+RSMo 590.502 sets conditions for administrative investigations or questioning that a "law enforcement officer" reasonably believes could lead to discipline, demotion, dismissal, transfer or a status causing economic loss. The term covers commissioned peace officers with arrest power employed by any county (but not the agency's highest-ranking officer). Among the conditions: written notice of the alleged violation and a copy of the complaint at least 24 hours before an interview; complaints supported by a written statement that identifies the complainant; questioning by up to two investigators, generally on duty; a Garrity advisement before the interview; and the right to an attorney or representative, with questioning suspended up to 24 hours if the officer asks for one (RSMo 590.502.1–.2). The agency has 90 days from receipt of a citizen complaint to finish the investigation and decide on discipline, with extensions only from the administering authority (590.502.2(11)). The officer must get written findings within 5 days of the conclusion (590.502.2(12)). Investigation records are confidential and not open under chapter 610 (590.502.2(14)). A court must void action taken in violation of the section (590.502.10). Read the full section with county counsel before an investigation starts; it continues with due-process hearing, personnel-file response, indemnification and remedy provisions. Read the full section with county counsel before an investigation starts — it continues with suspension, due process, and remedy provisions.
 
 ---
 
@@ -192,7 +192,7 @@ Sworn officers require the most extensive pre-employment screening of any county
 
 | Check | Requirement | Notes |
 |---|---|---|
-| Criminal history | Any criminal offense — charged or not — is cause for POST to deny a license (RSMo 590.100.1, 590.080.2(2)); the director may deny or grant on probation, so it is not automatic | Missouri POST standards + county policy; officers are fingerprinted for Rap Back at commissioning (RSMo 590.030.5(3)) |
+| Criminal history | Any criminal offense — charged or not — is cause for POST to deny a license (RSMo 590.100.1, 590.080.2(2)). Since August 28, 2026, a prior peace officer license or certification that was revoked or surrendered is also cause to deny (RSMo 590.100.2), so ask lateral applicants about license history in every state. The director may deny or grant on probation, so denial is not automatic (RSMo 590.100.3) | Missouri POST standards + county policy; officers are fingerprinted for Rap Back at commissioning (RSMo 590.030.5(3)) |
 | Psychological evaluation | [VERIFY: whether Missouri POST rules require one — 11 CSR 75] | Licensed psychologist; confidential |
 | Polygraph | Optional; many departments use | The federal Employee Polygraph Protection Act does not apply to state or local government employers (29 U.S.C. 2006(a)). [VERIFY: court admissibility in Missouri — county counselor] |
 | Physical fitness test | Department standard at hire | POPAT or department-specific |
@@ -242,9 +242,9 @@ may be eligible for disability retirement through LAGERS or the county pension s
 
 Under the LAGERS statute, a member who is totally and permanently incapacitated may be retired by the
 LAGERS board on a written application filed by or on behalf of the member, after a three-physician
-medical committee reports to the board. Non-duty disability requires five or more years of credited
-service; duty disability (arising out of and in the course of actual performance of duty) has no such
-service minimum in the statute (RSMo 70.680.1, .3).
+medical committee reports to the board. Non-duty disability requires a member in service with five or more years of credited
+service who has not yet met the normal-retirement age and service requirements of section 70.645; duty disability (arising out of and in the course of actual performance of duty) has no such
+service minimum in the statute. In both cases the three-physician committee reports by majority opinion in writing (RSMo 70.680.1, .3).
 
 ### HR Process
 

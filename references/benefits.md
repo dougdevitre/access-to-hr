@@ -166,7 +166,7 @@ Checked 2026-10-23.
 
 - CMS, COBRA Continuation Coverage fact sheet: https://www.cms.gov/cciio/programs-and-initiatives/other-insurance-protections/cobra_fact_sheet
 - IRS, ACA Information Center for Applicable Large Employers: https://www.irs.gov/affordable-care-act/employers/aca-information-center-for-applicable-large-employers-ales
-- Missouri Attorney General, Sunshine Law booklet: https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
+- RSMo 610.021 (closed records; (13) personnel records), current version effective 2025-08-28, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021
 
 - 29 U.S.C. 1003 (ERISA coverage exceptions), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/1003
 - 29 U.S.C. 1002(32) (governmental plan), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/1002

@@ -18,7 +18,7 @@ that nobody forecast.
 | Scheduled increases | Step increases, MOU increases, merit pool | Effective dates matter — partial-year cost |
 | Overtime | Prior 3 years by department, adjusted for vacancies and events | Separate public safety |
 | Employer taxes | Social Security/Medicare where applicable, unemployment | `[CHECK LOCALLY: whether your county's positions are covered by Social Security under the state's Section 218 agreement (RSMo 105.300–105.430)]` |
-| Retirement | LAGERS (**Missouri**) or other plan employer rate × covered payroll | LAGERS (Missouri Local Government Employees' Retirement System, RSMo 70.605) — its board certifies each employer's contribution annually, payable in the employer's next fiscal year that begins six months or more after certification (RSMo 70.730); confirm each year |
+| Retirement | LAGERS (**Missouri**) or other plan employer rate × covered payroll | LAGERS (Missouri Local Government Employees' Retirement System, RSMo 70.605) — its board certifies each employer's contribution annually, payable in the employer's next fiscal year that begins six months or more after certification; the year-over-year increase is capped at one percentage point of covered payroll, except increases from a public-safety election under RSMo 70.631 (RSMo 70.730.6, 70.631.3); confirm each year |
 | Health and other benefits | Employer premium share × enrolled tiers | Use renewal rates; plan for mid-year changes |
 | Workers' compensation | Pool or carrier premium | See references/workers-compensation.md |
 | Leave payouts | Retirements and separations expected | Large one-time costs; estimate from eligibility |
@@ -136,3 +136,5 @@ Checked 2026-12-17.
 
 - RSMo 70.605 (Missouri Local Government Employees' Retirement System created), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.605
 - RSMo 70.730 (LAGERS employer contributions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.730
+- RSMo 105.300 (Definitions (Social Security coverage of public employees)), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.300
+- RSMo 70.631 (Addition of public safety personnel members to the system, how), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.631

@@ -18,7 +18,7 @@ supports each one.
 
 | When | Item | Source / Notes |
 |---|---|---|
-| January | Update pay rates for the new Missouri minimum wage, if changed ($15.00 for 2026) | MO DOLIR |
+| January | Confirm the Missouri minimum wage ($15.00 for 2026 and 2027; RSMo 290.502.3 has no further scheduled increases, and the rate applies to counties from Aug. 28, 2025 under RSMo 290.502.4) and replace the LS-52 summary poster with the new year's version | RSMo 290.502; MO DOLIR |
 | By January 31 | Furnish Forms W-2 to employees and file W-2/W-3 with SSA | IRS |
 | Early in year | Furnish and file ACA Forms 1095-C / 1094-C | 2026 forms: furnish by March 2, 2027; file by March 1, 2027 (paper) or March 31, 2027 (electronic) — IRS 1094-C/1095-C instructions |
 | Annually | Review required federal and Missouri workplace posters | MO DOLIR posters page via labor.mo.gov/new-employer |
@@ -37,7 +37,7 @@ supports each one.
 |---|---|---|
 | New hire — Form I-9 Section 2 | Within 3 business days of the first day of employment (first day, if the job lasts less than 3 business days) | USCIS M-274 |
 | New hire — Form I-9 Section 1 | Employee completes it "at the time of hire" (8 CFR 274a.2(b)(1)(i)(A)). Practice: have it done by the end of the first day of work for pay | 8 CFR 274a.2 |
-| New hire — Missouri new hire report | Within 20 calendar days of hire | Missouri DSS |
+| New hire — Missouri new hire report | Within 20 days of hire; hire date is the earlier of the W-4 signing or the first day of work (electronic filers may instead send two monthly transmissions 12–16 days apart) | RSMo 285.300.1; Missouri DSS new hire reporting |
 | I-9 inspection notice | Produce forms within 3 business days of the request | USCIS |
 | FMLA leave request — eligibility notice | Within 5 business days | DOL Fact Sheet #28D |
 | FMLA — designation notice | Within 5 business days of having enough information | DOL Fact Sheet #28D |
@@ -46,7 +46,7 @@ supports each one.
 | Missouri Sunshine Law request | Respond by end of 3rd business day after receipt (or explain delay) | RSMo 610.023.3 |
 | EEOC charge filed against county | Respond by date on the notice | EEOC notice |
 | Employee's deadline to file EEOC charge | 180 days; 300 days where a state agency enforces a similar law | EEOC |
-| Employee's deadline to file with MCHR (Missouri) | 180 days | MCHR |
+| Employee's deadline to file with MCHR (Missouri) | 180 days from the alleged act; jurisdictional (late complaints must be dismissed) | RSMo 213.075.1; MCHR |
 
 ---
 
@@ -147,8 +147,9 @@ Checked 2026-10-23.
 - CMS, COBRA fact sheet: https://www.cms.gov/cciio/programs-and-initiatives/other-insurance-protections/cobra_fact_sheet
 - OSHA, State Plans: https://www.osha.gov/stateplans
 - IRS, January 31 wage statement deadline: https://www.irs.gov/newsroom/january-31-wage-statement-deadline-reminder-for-employers
-- Missouri Attorney General, Sunshine Law booklet: https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
-- MO DOLIR, 2026 Minimum Wage: https://labor.mo.gov/node/21616
+- Missouri Attorney General, Sunshine Law booklet (2020 edition; predates 2022–2025 amendments to RSMo 610.021 — check ago.mo.gov for the current edition): https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
+- RSMo 610.021 (closed records, eff. Aug. 28, 2025) and RSMo 610.023 (response time): https://revisor.mo.gov/main/OneSection.aspx?section=610.023
+- MO DOLIR, 2026 Minimum Wage: https://labor.mo.gov/dls/minimum-wage
 - MO DOLIR, Quick Guide for New Employers: https://labor.mo.gov/new-employer
 
 - RSMo 213.010 (MHRA employer definition), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=213.010
@@ -157,3 +158,8 @@ Checked 2026-10-23.
 - IRS, Instructions for Forms 1094-C and 1095-C (2026), read 2026-12-17: https://www.irs.gov/instructions/i109495c
 
 - 8 CFR 274a.2 (Form I-9 rules), annual edition 2025-01-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/8/274a?sectionnum=2&year=mostrecent
+- RSMo 213.075 (Complaints to commission, how filed, when), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=213.075
+- RSMo 285.300 (Withholding form, completion required), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.300
+- RSMo 285.525 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.525
+- RSMo 290.502 (Minimum wage rate), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.502
+- RSMo 290.522 (Summary of law and wage rate, employer to post, how), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.522

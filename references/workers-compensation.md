@@ -10,9 +10,10 @@ WC carrier or self-insurance pool, and return-to-work programs. Workday tracks t
 and leave side; WC is managed externally.
 
 > ⚠️ LEGAL NOTE: Workers' compensation claims are governed by Missouri RSMo Chapter 287 and
-  administered by the Missouri Division of Workers' Compensation. All decisions about claim
+  administered by the Missouri Division of Workers' Compensation. Initial decisions about claim
   acceptance, medical causation, and benefits are made by the WC carrier or self-insured
-  administrator — not HR. HR's role is coordination and documentation.
+  administrator — not HR; disputed matters are decided by the Division of Workers' Compensation
+  (administrative law judges) and the Labor and Industrial Relations Commission. HR's role is coordination and documentation.
 
 ---
 
@@ -20,10 +21,10 @@ and leave side; WC is managed externally.
 
 ### Coverage
 
-- Counties are "employers" under Chapter 287 (RSMo 287.030.1(2)); the five-or-more-employees threshold in 287.030.1(3) applies to all employers
+- Counties are "employers" under Chapter 287 (RSMo 287.030.1(2)); like other listed employers they must have five or more employees to be covered (287.030.1(3)), a threshold any county will meet
 - "Employee" means every person in the service of an employer "under any contract of hire ... or under any appointment or election" (RSMo 287.020.1). The statute does not distinguish full-time, part-time, seasonal or temporary workers
 - Exclusions that can matter to counties: inmate labor performed exclusively for the county that holds the inmate (RSMo 287.090.1(3)); unpaid volunteers of 501(c)(3)/(c)(19) organizations (RSMo 287.090.1(4))
-- Volunteer firefighters and EMS: the Line of Duty Compensation Act (RSMo 287.243) covers line-of-duty deaths of firefighters, "including a volunteer firefighter", and EMTs. [VERIFY: whether county volunteer firefighters/EMS are "employees" for regular WC benefits, paid or unpaid — county counselor / carrier]
+- Line-of-duty deaths: the Line of Duty Compensation Act (RSMo 287.243, as amended 2025) pays survivors $100,000, subject to appropriation, when a "public safety officer" is killed in the line of duty. This includes county law enforcement officers, firefighters ("including a volunteer firefighter") and EMTs. Survivors must file with the Division within 2 years of the death (287.243.3). The payment is in addition to other death benefits (287.243.6), and the program sunsets December 31, 2031 unless reauthorized (287.243.9). [VERIFY: whether county volunteer firefighters/EMS are "employees" for regular WC benefits, paid or unpaid — county counselor / carrier]
 - Elected officials: 287.020.1 includes persons serving "under any appointment or election"; confirm how this applies to a specific officeholder with the county counselor
 
 ### Employer Options
@@ -35,7 +36,7 @@ Every employer subject to Chapter 287 must insure its entire WC liability — th
 
 ### Statute of Limitations
 
-- Employee must give the employer written notice of the time, place and nature of the injury no later than **30 days** after the accident (for occupational disease or repetitive trauma, 30 days after diagnosis), unless the employer was not prejudiced (RSMo 287.420)
+- Employee must give the employer written notice of the time, place and nature of the injury and the injured person's name and address no later than **30 days** after the accident (for occupational disease or repetitive trauma, 30 days after diagnosis), unless the employer was not prejudiced; for occupational disease/repetitive trauma the employee must prove lack of prejudice (RSMo 287.420)
 - Employee must file a claim with the Division within **2 years** after the injury, death, or last payment of compensation; **3 years** if the employer did not file the report required by 287.380 (RSMo 287.430). Second Injury Fund claims have their own deadline (same section)
 
 ---
@@ -80,7 +81,7 @@ The statute requires the report to include (RSMo 287.380.1):
 - Nature and extent of the injury
 - Attorneys of record, if any
 - Medical cost incurred and lost work time
-- Other information the Division requires (its electronic format also calls for items such as SSN and body part)
+- Other information the Division requires (see the Division's EDI Missouri Data Dictionary for required FROI data elements)
 
 > The FROI is filed electronically with the Division (EDI vendor, SFTP, or web-based filing; a signed Trading
 > Partner Agreement is required first). Knowingly failing to report is a misdemeanor (RSMo 287.380.4).
@@ -118,14 +119,14 @@ Workday does not manage WC claims, but HR uses Workday to track the absence.
 ### Medical Benefits
 
 - The employer provides medical, surgical, chiropractic, and hospital treatment, including nursing, ambulance and medicines, "as may reasonably be required ... to cure and relieve from the effects of the injury" (RSMo 287.140.1)
-- Once a provider has written notice of a covered injury, it may not bill the employee for employer-authorized care (RSMo 287.140.13)
+- Once a provider (other than one the employee chose at his own expense) has written notice of the work injury from the employee, employer or insurer, it may not bill or try to collect from the employee. If the injury is later found noncompensable, the provider may pursue the employee for unpaid authorized charges (RSMo 287.140.13(1), (3))
 - Travel: when exams or treatment are outside the local or metropolitan area of the employee's principal place of employment, the employer advances or reimburses necessary and reasonable expenses (RSMo 287.140.1). The Division publishes a mileage rate: **69.5 cents/mile for July 1, 2026 – June 30, 2027** (DWC Form WC-110)
 - Artificial limbs, eyes, and braces may be ordered when needed (RSMo 287.140.8)
 
 ### Wage Replacement (Temporary Total Disability — TTD)
 
 - Rate: **66 2/3% of the employee's average weekly earnings** as of the date of injury (RSMo 287.170.1(4)), for up to 400 weeks
-- Average weekly wage: for hourly, daily, or output-based pay, total wages in the last 13 calendar weeks before the injury week ÷ 13; weekly, monthly, and annual salaries use their own formulas (RSMo 287.250.1)
+- Average weekly wage: for hourly, daily, or output-based pay, total wages in the last 13 calendar weeks before the injury week ÷ 13 (or ÷ the weeks actually employed if fewer than 13); weekly, monthly, and annual salaries use their own formulas (RSMo 287.250.1). For part-time employees, PPD, PTD and death benefits are based on a comparable full-time employee's wage, never less than 30 hours/week (RSMo 287.250.3)
 - 3-day waiting period: no compensation for the first three days or less of disability (days the employer is open for business) unless the disability lasts longer than 14 days; then the first 3 days are paid retroactively (RSMo 287.160.1)
 - Maximum: 105% of the state average weekly wage (RSMo 287.170.1(4)). The Division publishes the figure each fiscal year: **$1,294.71/week for injuries July 1, 2026 – June 30, 2027**; minimum $40/week (DWC Form WC-110)
 

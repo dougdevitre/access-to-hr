@@ -38,8 +38,9 @@ employee is productive and knows their rights and obligations.
 | Form I-9 Section 1 (employee) | Employee completes it "at the time of hire" (8 CFR 274a.2(b)(1)(i)(A)). Practice: have it done by the end of the first day of work for pay | 8 CFR 274a.2 |
 | Form I-9 Section 2 (employer) | Within 3 business days of the first day of employment; first day if the job lasts less than 3 business days | USCIS M-274 |
 | E-Verify case (if enrolled) | "Not later than the end of 3 working days (as specified by the Secretary of Homeland Security) after the date of the hiring" (IIRIRA § 403(a)(3)(A), printed as a note to 8 U.S.C. 1324a). The county's E-Verify MOU sets the operational details | IIRIRA § 403(a)(3)(A); E-Verify MOU |
-| **Missouri** new hire report | Within 20 calendar days of hire | Missouri DSS |
+| **Missouri** new hire report | Within 20 days of hire (hire date = earlier of W-4 signing or first day of work) | RSMo 285.300.1; Missouri DSS |
 | FMLA general notice | At hire, if not in a handbook | DOL Fact Sheet #28D |
+| **Missouri** domestic and sexual violence leave notice (LS-112) | At the start of employment; may be electronic | RSMo 285.665; RSMo 285.625(6) |
 | W-4 and Missouri withholding form | Before first payroll | IRS / Missouri DOR |
 
 **Missouri:** public employers, including counties, must enroll and actively participate in a
@@ -126,3 +127,6 @@ Checked 2026-10-23.
 
 - 8 CFR 274a.2 (Form I-9 rules), annual edition 2025-01-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/8/274a?sectionnum=2&year=mostrecent
 - 5 U.S.C. 1501–1502 (Hatch Act, state and local employees), read 2026-12-17: https://www.govinfo.gov/link/uscode/5/1502
+- RSMo 285.525 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.525
+- RSMo 285.625 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.625
+- RSMo 285.665 (Notice to employees summarizing requirements for leave due to domestic or sexual violence), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.665

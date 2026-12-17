@@ -27,8 +27,7 @@ applied outside the rules.
 
 Step vs. broadband: see references/job-classification.md.
 
-**Missouri:** every hourly rate in the plan must be at least the Missouri minimum wage
-($15.00 per hour for 2026; public employers are now covered).
+**Missouri:** every hourly rate in the plan for covered employees must be at least the Missouri minimum wage ($15.00 per hour from January 1, 2026; public employers covered since August 28, 2025, RSMo 290.502.4; no annual CPI adjustment after HB 567). Exclusions in RSMo 290.500(3), such as elected officials' personal staff and policymaking appointees, still apply; confirm them with the county counselor.
 
 ---
 
@@ -95,7 +94,7 @@ Workday report: compa-ratio and range penetration by job profile and by tenure b
   classification of work. Differences are allowed for seniority, length of service, ability,
   skill, duties, shift, hours, lifting restrictions, "or other reasonable differentiation, or
   factors other than sex, when exercised in good faith." Remedy: the wage difference plus costs
-  of suit (RSMo 290.440); the employee carries the burden of proof.
+  of suit (RSMo 290.440); the employee carries the burden of proof. Suit must be filed within six months of the violation, and back pay is limited to the 30 days before the employer receives the employee's written notice of claim (RSMo 290.450). Send any written pay-equity complaint to the county counselor at once.
 
 Full analysis method: references/dei-pay-equity.md.
 
@@ -136,3 +135,8 @@ Checked 2026-10-23.
 - RSMo 290.440 (Missouri pay equity remedy), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.440
 
 - 29 U.S.C. 206(d) (Equal Pay Act), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/206
+- RSMo 290.400 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.400
+- RSMo 290.450 (Actions to be instituted in circuit court), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.450
+- RSMo 290.500 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.500
+- RSMo 290.502 (Minimum wage rate), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.502
+- RSMo 610.021 (Closed meetings and closed records authorized when, exceptions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021

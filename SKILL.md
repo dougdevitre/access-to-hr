@@ -125,8 +125,8 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 - **FLSA § 7(k)** — law enforcement and fire use work periods (14 or 28 days); different OT thresholds
 - **EEO-4** — counties with 100+ employees file biennially; job category mapping must be correct
 - **Weingarten rights** — union employees have right to union rep at investigative interviews
-- **Sunshine Law (MO RSMo 610)** — most HR data is public; medical, SSN, home address protected; 3-day response
-- **LAGERS** — contribution rates and reporting requirements vary by benefit tier; coordinate with LAGERS
+- **Sunshine Law (MO RSMo 610)** — names, positions, salaries and lengths of service are open; other individually identifiable personnel records, performance ratings and applicant records may be closed (RSMo 610.021(13)); medical and health records may be closed (610.021(5)); act on each request by the end of the third business day, or explain the delay in detail (610.023.3); ask the county counselor before closing or releasing anything else
+- **LAGERS** — the LAGERS board certifies each employer's contribution rate every year, and it depends on the county's own benefit elections (RSMo 70.730); report covered wages each period and coordinate with LAGERS
 - **MHRA** — Missouri Human Rights Act; applies at 6+ employees; compensatory and punitive damages are capped by employer size (2017 amendments); 180-day charge deadline
 - **Kansas counties** — KAAD covers counties (6-month KHRC deadline); KORA keeps names, positions, salaries and lengths of service open; final pay by the next regular payday (K.S.A. 44-315); see references/kansas-specific.md
 - **FEMA documentation** — during disasters, FLSA-compliant timesheets with project codes required for reimbursement

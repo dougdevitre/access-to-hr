@@ -85,7 +85,7 @@ Some counties allow employees affected by the disaster (home damage, family care
 
 ### Voluntary Emergency Response Leave
 
-**Missouri:** the state emergency management law (RSMo 44.010–44.130) creates the State Emergency Management Agency (RSMo 44.020), sets the governor's emergency powers (RSMo 44.100) and sets up a SEMA disaster volunteer program for licensed architects and engineers, certified building inspectors, construction contractors and equipment operators (RSMo 44.023). The sections reviewed do not say whether a county must give leave to employees who volunteer during a disaster. Ask the county counselor before setting a volunteer-leave rule.
+**Missouri:** the state emergency management law (RSMo 44.010–44.130) creates the State Emergency Management Agency (RSMo 44.020), sets the governor's emergency powers (RSMo 44.100) and sets up a SEMA disaster volunteer program for licensed architects and engineers, SEMA-certified building officials and inspectors (including those employed by local governments), construction contractors and equipment operators, for deployments of up to five consecutive days; SEMA provides workers' compensation for enrolled volunteers and the local jurisdiction served pays incidental expenses (RSMo 44.023). The sections reviewed do not say whether a county must give leave to employees who volunteer during a disaster. Ask the county counselor before setting a volunteer-leave rule.
 
 ---
 

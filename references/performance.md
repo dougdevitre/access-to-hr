@@ -162,3 +162,4 @@ Checked 2026-10-23.
 
 - 29 CFR 541.602 (salary basis), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/541?sectionnum=602&year=mostrecent
 - 29 CFR 541.710 (public agency pay systems), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/541?sectionnum=710&year=mostrecent
+- RSMo 610.021 (Closed meetings and closed records authorized when, exceptions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021

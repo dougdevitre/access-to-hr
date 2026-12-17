@@ -95,11 +95,11 @@ Per MO DOLIR:
 - **Discharge:** wages are due at the time of termination. If not paid, the former employee
   can send a written request by certified mail; the employer has **seven days** to respond, and
   can be liable for additional wages for up to **60 days**.
-- **Resignation:** no specific Missouri deadline; wages unpaid by the next regular payday can
-  be pursued through legal action.
+- **Resignation:** no specific Missouri deadline; per MO DOLIR, wages not paid "by the next regular pay period" can be collected by legal action.
 - Whether the final-pay statute (RSMo 290.110) reaches counties is not settled by its text, which
   speaks of persons, firms and corporations "doing business" in Missouri. Get the county
   counselor's position and follow it — see references/missouri-specific.md.
+- Child-support income withholding: if the employee is under a Family Support Division withholding order, notify the Division within 10 days of the separation, with the last known address and new employer if known (RSMo 454.505.11).
 
 ### Leave Payout
 
@@ -114,13 +114,11 @@ ordinance and each MOU. Check:
 
 ## Unemployment
 
-- Separated employees may apply for unemployment. Respond to Missouri Division of Employment
-  Security notices by the deadline on the notice.
+- Separated employees may apply for unemployment. A protest of a claim must be filed within 10 days of the Division of Employment Security's claim notice, and an appeal of a determination within 30 days (MO DOLIR); always check the date on the notice.
 - The termination reason code and supporting documents are the record the county will rely on.
 - Unemployment notice: Missouri employers must post statements about unemployment benefit rights where
-  workers can readily see them (RSMo 288.130); MO DOLIR lists the required poster as "Notice to Workers
-  Concerning Unemployment Benefits" (MODES-B-2), in English and Spanish. RSMo 288.130 also lets the
-  Division of Employment Security require other notices by regulation. Whether a separate written
+  workers can readily see them (RSMo 288.130.3); MO DOLIR lists the required poster as "Notice to Workers
+  Concerning Unemployment Benefits" (MODES-B-2), in English and Spanish, citing 8 CSR 10-3.070. RSMo 288.130.3 also requires employers to "supply to workers copies of any printed statements relating to claims for benefits when and as the division may by regulation prescribe." Whether a separate written
   notice must be handed to each separating employee: `[VERIFY: Division of Employment Security
   regulations (8 CSR 10) at sos.mo.gov]`.
 
@@ -178,8 +176,8 @@ See references/system-administration.md for the terminated-user security audit.
 Checked 2026-10-23.
 
 - *Cleveland Board of Education v. Loudermill*, 470 U.S. 532 (1985): https://law.cornell.edu/supremecourt/text/470/532
-- MO DOLIR, Termination / Final Wages: https://labor.mo.gov/dls/general/termination-final-wages
-- MO DOLIR, Wages, Hours & Dismissal Rights FAQ: https://labor.mo.gov/wages-hours-dismissal-rights
+- MO DOLIR, Termination / Final Wages: https://labor.mo.gov/dls/general
+- MO DOLIR, Wages, Hours & Dismissal Rights FAQ: https://labor.mo.gov/faq/topic/wages-hours-dismissal-rights
 - CMS, COBRA Continuation Coverage fact sheet (state and local government plans): https://www.cms.gov/cciio/programs-and-initiatives/other-insurance-protections/cobra_fact_sheet
 - MO DOLIR, Quick Guide for New Employers (unemployment insurance): https://labor.mo.gov/new-employer
 
@@ -189,3 +187,4 @@ Checked 2026-10-23.
 - 29 U.S.C. 626(f) (OWBPA waivers), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/626
 - RSMo 288.130 (employer posting of unemployment benefit statements), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=288.130
 - MO DOLIR, Required Posters (MODES-B-2), read 2026-12-17: https://labor.mo.gov/posters
+- RSMo 454.505 (Garnishment of wages, when, procedure, limitations), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=454.505

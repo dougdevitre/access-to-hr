@@ -26,15 +26,15 @@ bargain collectively through representatives of their own choosing."
 **RSMo § 105.500–105.530** — Missouri public sector labor law. The Revisor of Statutes notes
 that the 2018 amendments (H.B. 1413) were held invalid in *Missouri National Education
 Association v. Missouri Department of Labor and Industrial Relations*, 623 S.W.3d 585 (Mo. banc
-2021), and shows the 1967 text of sections 105.520–105.530 alongside. Confirm with the county
+2021), and shows the 1967 text of sections 105.520–105.530 alongside. Section 105.510 is shown in its 1969 text, and section 105.500 (definitions) was amended again in 2023 (H.B. 402/S.B. 24). Confirm with the county
 counselor which version of each section applies.
 
 ### Key Provisions (as read in the statute text)
 
 | Provision | Summary |
 |---|---|
-| Right to organize | Public employees may form and join labor organizations and present proposals on salaries and other conditions of employment; no discharge or discrimination for doing so (RSMo 105.510). **The statute excepts police, deputy sheriffs, Missouri State Highway Patrol, Missouri National Guard and teachers** (RSMo 105.510); how the constitutional right applies to those groups is a question for the county counselor |
-| Meet and confer | The public body must "meet, confer and discuss" proposals with the exclusive bargaining representative; results are put in writing and presented to the governing body for adoption, modification or rejection (RSMo 105.520, 1967 text). Whether there is also a duty to bargain in good faith toward a binding agreement comes from Missouri case law — ask the county counselor |
+| Right to organize | Public employees may form and join labor organizations and present proposals on salaries and other conditions of employment; no discharge or discrimination for doing so (RSMo 105.510). **The statute excepts police, deputy sheriffs, Missouri state highway patrolmen, Missouri National Guard and all teachers** (RSMo 105.510). The Revisor's annotation notes that county corrections officers are not "police officers" or "deputy sheriffs" for this exception (Jackson County v. Mo. State Bd. of Mediation, 690 S.W.2d 400 (Mo. banc 1985)). The constitutional right in art. I, § 29 applies to public employees (Independence-NEA v. Independence Sch. Dist., 223 S.W.3d 131 (Mo. banc 2007)), and the 2012 case recognizing an affirmative duty to bargain involved a police bargaining unit (Coalition of Police v. Chesterfield, 386 S.W.3d 755 (Mo. banc 2012)). Confirm with the county counselor how it applies to each excepted group |
+| Meet and confer | The public body must "meet, confer and discuss" proposals with the exclusive bargaining representative; results are put in writing and presented to the governing body for adoption, modification or rejection (RSMo 105.520, 1967 text). The Revisor's annotations to Mo. Const. art. I, § 29 report that the section applies to public employees (Independence-NEA v. Independence Sch. Dist., 223 S.W.3d 131 (Mo. banc 2007)), puts an affirmative duty on employers to bargain collectively (Coalition of Police v. Chesterfield, 386 S.W.3d 755 (Mo. banc 2012)), and that this duty includes meeting, conferring and negotiating in good faith (AFT v. Ledbetter, 387 S.W.3d 360 (Mo. banc 2012)). Ask the county counselor how these holdings apply to a particular unit |
 | Strikes | The law does not grant covered employees a right to strike (RSMo 105.530). The Revisor's annotations cite Missouri cases treating public employee strikes as illegal; confirm with counsel |
 | Impasse resolution | The sections reviewed (105.500–105.530) set no impasse procedure and no binding interest arbitration. Follow any MOU impasse clause and consult counsel |
 | Unit and representation disputes | The State Board of Mediation resolves issues of appropriate bargaining units and majority representative status, with appeal to circuit court (RSMo 105.525) |
@@ -226,7 +226,7 @@ Many county governments have multiple bargaining units. Common structure:
 **Where the right comes from:** *NLRB v. J. Weingarten, Inc.*, 420 U.S. 251 (1975), a
 private-sector case under the National Labor Relations Act. The NLRA does not cover a county
 (29 U.S.C. 152(2)), so for county employees a similar right exists only if the MOU, county
-policy or Missouri law provides it. Check the MOU and ask the county counselor. Many counties
+policy or Missouri law provides it. For commissioned law enforcement officers, Missouri law does: RSMo 590.502.2(9) gives a right to an attorney or representative during questioning the officer reasonably believes may result in discipline, with questioning suspended up to 24 hours on request. Check the MOU and ask the county counselor. Many counties
 follow the Weingarten practice below as policy.
 
 **What the Supreme Court described (private sector):**
@@ -287,3 +287,4 @@ Checked 2026-12-17.
 - RSMo 105.530 (no right to strike granted), 1967 text, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.530&bid=5614
 - 29 U.S.C. 152(2) (NLRA employer definition), 2024 edition, read 2026-12-17: https://www.govinfo.gov/link/uscode/29/152?link-type=html
 - NLRB v. J. Weingarten, Inc., 420 U.S. 251 (1975), read 2026-12-17: https://www.govinfo.gov/link/usreports/420/251
+- RSMo 590.502 (Administrative investigation or questioning of law enforcement officer), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.502

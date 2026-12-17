@@ -85,7 +85,7 @@ Full configuration guidance: references/public-safety-hr.md.
 |---|---|---|
 | Form W-2 to employees | By January 31 | IRS |
 | Form W-2/W-3 to SSA | By January 31; extension requires Form 8809 and is not automatic | IRS |
-| Missouri new hire report | Within 20 calendar days of hire | Missouri DSS |
+| Missouri new hire report | Within 20 days of hire, or two monthly electronic transmissions 12–16 days apart | RSMo 285.300.1; Missouri DSS |
 | ACA Forms 1094-C/1095-C | Annual | 2026 forms: furnish by March 2, 2027; file by March 1, 2027 (paper) or March 31, 2027 (electronic) — IRS 1094-C/1095-C instructions |
 | FLSA payroll records retention | At least 3 years | DOL Fact Sheet #21 |
 | Time cards and wage-rate tables retention | 2 years | DOL Fact Sheet #21 |

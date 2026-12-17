@@ -15,8 +15,7 @@ or legal proceeding.
 
 ### Federal Minimum Requirements
 
-These are federal floors. The Missouri local records schedule (below) may require longer; keep
-whichever period is longest.
+These are federal floors, plus one Missouri statutory floor: payroll and related records must be kept at least three calendar years for the Division of Employment Security (RSMo 288.130.1). The Missouri local records schedule (below) may require longer; keep whichever period is longest.
 
 | Record Type | Retention Period | Authority |
 |---|---|---|
@@ -135,10 +134,8 @@ Many counties maintain both:
 
 Best practice: move to electronic-only where legally permissible. Missouri law lets the head of
 a county department transfer records to "photographic, video, or electronic processes," provided the
-reproduction meets standards set by the state records commission (RSMo 109.120). A reproduction
-meeting those standards is "deemed to be an original record for all purposes" (RSMo 109.130).
-Whether paper originals may then be destroyed is a records-schedule question
-`[VERIFY: Missouri local records schedule / Secretary of State imaging standards]`. In practice:
+reproduction meets standards set by the state records commission (RSMo 109.120). A reproduction is "deemed to be an original record for all purposes" if it is equal in resolution to the standards referenced in RSMo 109.241(4) (local records board standards) (RSMo 109.130).
+Before disposing of paper originals that have been scanned, the custodian must certify to the Secretary of State's records director that the reproductions are preserved to local records board standards (RSMo 109.241(4)); the originals may then be disposed of only as the local records schedule allows `[VERIFY: Missouri local records schedule / Secretary of State imaging standards — sos.mo.gov]`. In practice:
 - Originals are scanned to PDF (to the state standards)
 - System has access controls and audit trail
 - Records can be produced on demand
@@ -164,7 +161,7 @@ I-9 forms must be:
 | Paper binder (alphabetical or by date) | Simple; hard to search; risk of physical loss |
 | Electronic I-9 system (e.g., I9Advantage, Tracker I-9) | Best practice; audit trail; expiration alerts |
 | Workday I-9 module (if configured) | Integrated; available in some Workday configurations |
-| E-Verify (supplements but doesn't replace I-9) | Missouri: "All public employers shall enroll and actively participate in a federal work authorization program" (RSMo 285.530.3); "public employer" includes political subdivisions (RSMo 285.525). Federal contractor requirement: `[VERIFY: E-Verify clause for federal contractors — FAR]` |
+| E-Verify (supplements but doesn't replace I-9) | Missouri: "All public employers shall enroll and actively participate in a federal work authorization program" (RSMo 285.530.3); "public employer" includes political subdivisions (RSMo 285.525(9)). Verify every employee hired after enrollment and "retain a copy of the dated verification report" (RSMo 285.530.4, as amended eff. Aug. 28, 2026). Federal contracts: the FAR E-Verify clause (48 CFR 52.222-54) goes in federal contracts over $150,000, with exceptions such as work only outside the U.S., performance under 120 days, or only commercially available off-the-shelf items (48 CFR 22.1803). A state or local government contractor may choose to verify only employees assigned to the contract (48 CFR 52.222-54). |
 
 ### I-9 Self-Audit
 
@@ -284,3 +281,7 @@ Checked 2026-12-17.
 - RSMo 109.270 (records not to be destroyed except as provided by law), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=109.270
 - RSMo 285.525 (E-Verify definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.525
 - RSMo 285.530 (E-Verify, public employers), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.530
+- RSMo 109.241 (Local agency head, duties of), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=109.241
+- RSMo 288.130 (Employer records), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=288.130
+- 48 CFR 22.1803 (E-Verify clause prescription), read 2026-12-17: https://www.govinfo.gov/link/cfr/48/22?sectionnum=1803&year=mostrecent
+- 48 CFR 52.222-54 (Employment Eligibility Verification clause), read 2026-12-17: https://www.govinfo.gov/link/cfr/48/52?sectionnum=222-54&year=mostrecent

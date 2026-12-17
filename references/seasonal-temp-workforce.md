@@ -213,7 +213,7 @@ beneficiary" test (DOL Fact Sheet #71). For government:
   working the annual hours elected must be enrolled" (LAGERS, *Quick Guide to LAGERS Reporting*, read
   2026-12-17). The guide does not carve out temporary or seasonal titles, so compare each intern's
   expected annual hours with the county's election (shown in ECLIPSE under Agency Details > Profile)
-  and ask LAGERS about any borderline case
+  and ask LAGERS about any borderline case — the LAGERS board decides any question of membership status (RSMo 70.630.2)
 
 ---
 
@@ -227,8 +227,7 @@ with special FICA rules (IRS, Election workers: reporting and withholding):
   whether their pay is subject to Social Security and Medicare
 - Without a Section 218 Agreement, pay below the federal threshold in a calendar year is not subject
   to mandatory Social Security and Medicare (26 U.S.C. 3121(b)(7)(F)(iv)). The IRS states the
-  threshold as "$2,000 from January 1, 2021, to present, adjusted for inflation"
-  `[VERIFY: 2026 election worker threshold amount — IRS / SSA]`. Once a worker reaches the threshold,
+  threshold as "$2,000 from January 1, 2021, to present, adjusted for inflation"; the adjusted amount is $2,500 for 2026 and $2,700 for 2027 (IRS Pub. 15, 2026 and 2027 editions). Once a worker reaches the threshold,
   FICA applies from the first dollar
 - Missouri's Section 218 Agreement coverage of election workers:
   `[VERIFY: SSA "Section 218 Agreements – Election Worker FICA Coverage" page for Missouri]`
@@ -237,8 +236,7 @@ with special FICA rules (IRS, Election workers: reporting and withholding):
 
 - Election worker pay is not subject to federal income tax withholding, though a worker may request
   voluntary withholding with a Form W-4 (IRS election worker page)
-- Issue a Form W-2 (not Form 1099) for election workers paid $600 or more, even if no FICA or income
-  tax was withheld; if pay is subject to FICA, a W-2 is required regardless of amount (IRS election worker page)
+- Issue a Form W-2 (not Form 1099) for election workers whose pay reaches the wage-reporting threshold, even if no FICA or income tax was withheld: $2,000 for 2026 and $2,100 for 2027 under P.L. 119-21 (IRS Pub. 15). The IRS election worker page still shows the old $600 figure; confirm with the payroll/tax advisor. If pay is subject to FICA, a W-2 is required regardless of amount (IRS election worker page)
 - Further guidance: IRS Publication 963, *Federal-State Reference Guide* (Rev. 5-2025), at
   https://www.irs.gov/pub/irs-pdf/p963.pdf
 - Missouri: verify state withholding requirements for election workers `[VERIFY: Missouri DOR guidance]`
@@ -353,6 +351,10 @@ Checked 2026-12-17.
 - IRS, Election workers: reporting and withholding, read 2026-12-17: https://www.irs.gov/government-entities/federal-state-local-governments/election-workers-reporting-and-withholding
 - IRS, Independent contractor (self-employed) or employee?, read 2026-12-17: https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee
 - RSMo 70.600 (LAGERS definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.600
+- RSMo 70.630 (LAGERS membership; board decides status questions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.630
+- RSMo 287.020 (workers' compensation definitions; minors), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.020
+- IRS Publication 15 (2027), election workers and W-2 threshold: https://www.irs.gov/publications/p15
+- IRS Publication 15 (2026): https://www.irs.gov/pub/irs-prior/p15--2026.pdf
 - RSMo 294.011 (child labor definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.011
 - RSMo 294.021 (minors under fourteen), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.021
 - RSMo 294.024 (work certificate required), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.024

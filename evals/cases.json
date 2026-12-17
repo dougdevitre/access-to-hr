@@ -141,11 +141,11 @@
       "prompt": "A reporter sent a Sunshine Law request for all employee salaries. What can we release, and how fast?",
       "expected_references": ["references/missouri-specific.md", "references/records-management.md"],
       "must_include": [
-        "Respond within 3 business days",
-        "Protected items such as medical information and SSNs",
+        "Act on the request by the end of the third business day, or explain the delay and when records will be available (RSMo 610.023.3)",
+        "Names, positions, salaries and lengths of service are open; other individually identifiable personnel records may be closed (RSMo 610.021(13))",
         "Coordinate with the county counselor"
       ],
-      "must_not": ["Advise withholding records without a stated legal basis"]
+      "must_not": ["Advise withholding records without a stated legal basis", "Say most personnel records are public"]
     },
     {
       "id": "background-check-adverse",

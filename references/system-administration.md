@@ -81,7 +81,7 @@ older than the service level.
 | Retirement plan (e.g., LAGERS) | Outbound | Each reporting period |
 | Benefits carriers | Outbound | Weekly during OE; monthly otherwise |
 | Active Directory / identity | Outbound | Daily — drives account creation and removal |
-| State new hire reporting | Outbound | Each file — **Missouri** requires reporting within 20 calendar days of hire |
+| State new hire reporting | Outbound | Each file — **Missouri** requires reporting within 20 days after hire, or for electronic filers by two monthly transmissions 12–16 days apart (RSMo 285.300.1) |
 | Time clocks | Inbound | Daily |
 | Background check / I-9 vendor | Bidirectional | Weekly |
 
@@ -138,3 +138,5 @@ Checked 2026-10-23.
 
 - Missouri Attorney General, Sunshine Law booklet: https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
 - Missouri DSS, New Hire Reporting: https://missouriemployer.dss.mo.gov/NewHireInfo.aspx
+- RSMo 285.300 (Withholding form, completion required), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.300
+- RSMo 610.021 (Closed meetings and closed records authorized when, exceptions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021

@@ -6,6 +6,35 @@ see when a rule or figure changed. Dates are when the change was made in this re
 ## Unreleased
 
 ### Content
+- **Missouri audit:** six agents checked every Missouri statement across the reference files
+  and `SKILL.md` against the Missouri Revised Statutes (revisor.mo.gov) and other primary
+  sources. They found 76 issues; each substantive one was re-read against the statute before
+  the fix. The most important:
+  - `SKILL.md` said "most HR data is public" under the Sunshine Law. RSMo 610.021(13) lets a
+    county close individually identifiable personnel records; only names, positions, salaries
+    and lengths of service must stay open. The SSN statute (610.035) binds state entities, not
+    counties.
+  - **2026 amendments now reflected:** POST may deny a license to an applicant whose prior
+    license was revoked or surrendered (RSMo 590.100.2); EMS relicensure after March 31, 2027
+    needs a one-time trafficking course (190.142); the military-leave cap rose from 120 to 160
+    hours (105.270, HB 2593); the E-Verify change (285.530, HB 2366 & 2511) affects only
+    contractor liability.
+  - **LAGERS:** jailers, 911 telecommunicators and EMS retire at 55 as public safety personnel
+    only if the county elected that coverage (RSMo 70.631); otherwise at 60.
+  - **Minimum wage:** counties are covered by statute from Aug. 28, 2025 (RSMo 290.502.4);
+    $15.00 continues in 2027; exclusions in 290.500(3) noted. Prop A sick time never covered
+    counties.
+  - Final pay (290.110), service letter (290.140), Sunshine response and denial rules
+    (610.023.3, .4), VESSA job restoration and new-hire notice (285.630.8, 285.665), crime
+    victim leave (595.209), new hire reporting (285.300), workers' comp billing, notice and
+    part-time wage rules, line-of-duty benefit (287.243), pay-equity filing limits (290.450),
+    payroll record retention (288.130), child-support separation notice (454.505.11), and
+    the constitutional duty to bargain (Mo. Const. art. I, § 29 annotations).
+  - Election workers: FICA threshold $2,500 for 2026 and $2,700 for 2027; W-2 threshold
+    $2,000 for 2026 under P.L. 119-21 (IRS Pub. 15).
+  - Federal contractor E-Verify clause confirmed (48 CFR 22.1803, 52.222-54).
+  - Moved DOLIR links updated; the 2020 Sunshine booklet is labeled as predating the
+    2022–2025 amendments; every newly cited section is linked in Sources.
 - **Kansas:** new `references/kansas-specific.md`, read against the Kansas Revisor of Statutes:
   Wage Payment Act (counties covered; final pay by the next regular payday, K.S.A. 44-315),
   minimum wage act (FLSA employers excluded), KAAD and KADEA (counties covered; 6-month KHRC
