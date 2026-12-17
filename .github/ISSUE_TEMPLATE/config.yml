@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security or privacy problem privately
+    url: https://github.com/dougdevitre/access-to-hr/security/advisories/new
+    about: Please don't open a public issue for security or privacy reports.

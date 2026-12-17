@@ -1,0 +1,36 @@
+name: Outdated or wrong fact
+description: A legal number, deadline, rate, threshold, citation or phone number that is wrong or out of date
+title: "[Fact] "
+labels: ["fact-check"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please don't include names, case numbers or other details that identify a person.
+  - type: input
+    id: where
+    attributes:
+      label: File and line
+      placeholder: "references/time-tracking-payroll.md, line 42"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What it says now
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary source
+      description: The statute, regulation or agency page (for example revisor.mo.gov, ecfr.gov, dol.gov, eeoc.gov, irs.gov). Blogs and vendor pages are not enough on their own.
+      placeholder: "https://"
+    validations:
+      required: true
