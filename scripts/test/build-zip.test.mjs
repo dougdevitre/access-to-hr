@@ -6,7 +6,7 @@
 // working tree's dist/ is never touched. Checks:
 //   - two independent builds are byte-identical (same sha256), as the script promises
 //   - the zip holds exactly one top-level folder, named after the skill
-//   - that folder holds SKILL.md, every file in references/, DISCLAIMER.md and LICENSE
+//   - that folder holds SKILL.md, every file in references/ and templates/, DISCLAIMER.md and LICENSE
 //   - no dotfiles (or anything under a dot-directory) are packaged
 // Skipped only when the `zip` program is not installed.
 
@@ -57,7 +57,12 @@ test("build-skill-zip.sh is reproducible and packages exactly the skill", { skip
       .filter((d) => d.isFile() && !d.name.startsWith(".") && !/\.pdf$/i.test(d.name))
       .map((d) => `references/${d.name}`);
     assert.ok(refs.length > 0, "references/ should not be empty");
-    for (const f of [...expected, ...refs]) {
+    const tpls = (await readdir(join(root, "templates"), { withFileTypes: true }))
+      .filter((d) => d.isFile() && !d.name.startsWith(".") && !/\.pdf$/i.test(d.name))
+      .map((d) => `templates/${d.name}`);
+    assert.ok(tpls.includes("templates/README.md"), "templates/README.md should exist");
+    assert.ok(tpls.length > 1, "templates/ should hold templates besides the README");
+    for (const f of [...expected, ...refs, ...tpls]) {
       assert.ok(files.includes(`${a.name}/${f}`), `${f} is missing from the zip`);
     }
 

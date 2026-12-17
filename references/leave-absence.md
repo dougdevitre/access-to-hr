@@ -110,11 +110,12 @@ mirror all three.
 
 - **Paid sick time:** the Missouri earned paid sick time requirement ended August 28, 2025
   (HB 567). County policy and MOUs now control.
-- **Military, jury, voting, crime-victim and domestic violence leave:** paid military leave for
-  public employees is RSMo 105.270; jury-service protection is RSMo 494.460; time off to vote is
-  RSMo 115.639; crime victim and witness protections are RSMo 595.209; domestic and sexual
-  violence leave (VESSA) is RSMo 285.625–285.670. See the Missouri leave table in
-  references/missouri-specific.md, and route questions about how they apply to a specific
+- **Military, jury, voting, crime-victim and domestic violence leave (Missouri):** paid military
+  leave for public employees is RSMo 105.270; jury-service protection is RSMo 494.460; time off
+  to vote is RSMo 115.639; crime victim and witness protections are RSMo 595.209; domestic and
+  sexual violence leave (VESSA) is RSMo 285.625–285.670. Jury-service protections and remedies,
+  voting-leave conditions and the other rules are set out in the Missouri leave table in
+  references/missouri-specific.md; route questions about how they apply to a specific
   employee to the county counselor.
 
 ---

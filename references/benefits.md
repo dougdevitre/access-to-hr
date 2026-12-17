@@ -67,8 +67,8 @@ Per the CMS COBRA fact sheet:
 | Applicable large employer (ALE) | At least 50 full-time employees, including full-time equivalents, on average in the prior year | IRS ALE Information Center |
 | Full-time employee | Averages at least 30 hours/week or 130 hours/month | 26 CFR 54.4980H-1(a)(21) (an average of at least 30 hours of service per week in a calendar month; 130 hours of service in a month is treated as the monthly equivalent) |
 | Reporting | Form 1094-C (transmittal) and Form 1095-C (per employee) | IRS ALE Information Center |
-| Due dates | For 2026 coverage: furnish Form 1095-C to full-time employees by March 2, 2027; file with the IRS by March 1, 2027 on paper or March 31, 2027 electronically. The instructions also describe an alternative: a website notice plus furnishing on request. Check the instructions for which individuals it covers. | IRS Instructions for Forms 1094-C and 1095-C (2026) |
-| Affordability percentage | 9.96% of household income for plan years beginning in 2026. Updated every year: check the next Revenue Procedure before open enrollment. | IRS Rev. Proc. 2025-25 |
+| Due dates | For calendar year 2026 coverage: furnish Form 1095-C to full-time employees by March 2, 2027 (automatically extended from January 31; no further extension). File with the IRS by March 1, 2027 on paper or March 31, 2027 electronically; electronic filing is required at 10 or more information returns in total. The instructions also describe an alternative: a website notice plus furnishing on request. Check the instructions for which individuals it covers. Recheck the dates each year | IRS Instructions for Forms 1094-C and 1095-C (2026) |
+| Affordability percentage | The required contribution percentage used to decide whether employer coverage is affordable: 9.96% of household income for plan years beginning in 2026 (IRS Rev. Proc. 2025-25); 10.22% for plan years beginning in 2027 (IRS Rev. Proc. 2026-26). Updated every year: check the next Revenue Procedure before open enrollment. Ask the benefits advisor which affordability safe harbor the county uses | IRS Rev. Proc. 2025-25; Rev. Proc. 2026-26 |
 
 Variable-hour, seasonal and temporary employees: see references/seasonal-temp-workforce.md
 for measurement periods.
@@ -133,9 +133,8 @@ employment status. Employees request changes in Workday (Me > Benefits > Change 
 
 ### Deferred Compensation (457(b))
 
-- 2026 limits for governmental 457(b) plans: $24,500 elective deferral; $8,000 age-50+ catch-up
-  ($32,500 total); $11,250 catch-up instead for ages 60–63. Annual contribution limits change each year; the IRS
-  usually announces the next year's figures in the fall. Update Workday deduction limits each January.
+- Annual contribution limits change each year; the IRS usually announces the next year's figures in the fall. Update Workday deduction limits each January. Governmental 457(b) elective deferral limit: $24,500 for 2026 and $25,500 for 2027. Age-50+ catch-up: $8,000 for 2026 and $8,500 for 2027. Ages 60–63 catch-up, if the plan allows it: $11,250 for 2026 and $11,750 for 2027, in place of the age-50 amount (IRS IR-2025-111 / Notice 2025-67; IR-2026-136 / Notice 2026-66). With the age-50+ catch-up, the 2026 total is $32,500
+- Special 457(b) catch-up: in the last 3 taxable years before the plan's normal retirement age, a participant may defer up to the lesser of twice the annual limit or the unused limit from prior years. A participant cannot use both this and the age-50 catch-up in the same year; a governmental plan applies whichever gives the larger amount (IRS 457(b) catch-up issue snapshot)
 - Vendor handles investments; HR handles payroll deduction setup and eligibility
 
 ---

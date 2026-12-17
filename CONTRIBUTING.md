@@ -5,6 +5,7 @@ corrections to facts are the most valuable contribution.
 
 ## Quick ways to help
 
+- **Letter templates follow `templates/README.md`.** Every template carries the standard header, the "Draft for HR or counsel review — not legal advice" banner and [PLACEHOLDER] fields only; its figures and citations come from ledger facts that list the template in their `files`, and one match string of each such fact is the template's own wording of the figure or deadline. The banner and any counsel-review line open the letter and end with "Remove this line (or these lines) before sending." `scripts/test/templates.test.mjs` checks this. Don't recreate official forms (FMLA WH-381/WH-382, Form I-9, COBRA notices); point to them.
 - **Report an outdated fact or broken source.** Use the
   [Outdated fact](https://github.com/dougdevitre/access-to-hr/issues/new?template=outdated-fact.yml) issue form.
 - **Report a Workday path that is wrong** in current releases. Use the
@@ -28,7 +29,7 @@ corrections to facts are the most valuable contribution.
 7. **Tone:** calm, practical, plain language. Describe behavior, not people. Keep the
    "educational information, not legal advice" framing.
 8. **No personal data** in examples: no names, employee IDs, case numbers, or medical details.
-9. **Label Missouri law.** Missouri is the default. Keep Missouri-only rules clearly marked so a county in another state isn't misled. `scripts/check-mo-labels.mjs` enforces this: a line that mentions RSMo, LAGERS, MHRA, MCHR, the Sunshine Law, POST or a 1-800-392- number fails CI unless that line (or its wrapped list item or paragraph), its table header or any heading above it says Missouri or MO. Because every sub-heading under a Missouri heading is treated as Missouri, don't put another state's rules (or a generic, all-states section) under a Missouri heading; give them their own heading at the same level. Add the label to the text. Only a true false positive (the term used generically, stating no Missouri rule) goes in `facts/mo-label-allowlist.json`, with a reason.
+9. **Label Missouri law.** Missouri is the default. Keep Missouri-only rules clearly marked so a county in another state isn't misled. `scripts/check-mo-labels.mjs` enforces this: a line in SKILL.md, `references/` or `templates/` that mentions RSMo, LAGERS, MHRA, MCHR, the Sunshine Law, POST or a 1-800-392- number fails CI unless that line (or its wrapped list item or paragraph), its table header or any heading above it says Missouri or MO. Because every sub-heading under a Missouri heading is treated as Missouri, don't put another state's rules (or a generic, all-states section) under a Missouri heading; give them their own heading at the same level. Add the label to the text. Only a true false positive (the term used generically, stating no Missouri rule) goes in `facts/mo-label-allowlist.json`, with a reason.
 10. **Safety first.** Don't weaken or move the 911/988 escalation guidance in `SKILL.md`. Add an
    eval in `evals/evals.json` when you change it.
 11. **Ledger facts.** A legal number, deadline, rate or phone number tracked in
@@ -53,7 +54,7 @@ CI checks all of these. Run them locally first:
 ```bash
 pip install pyyaml
 python3 .github/scripts/check-skill-references.py .
-node --test scripts/test/*.test.mjs           # ledger, Missouri-label, eval and zip-build tests
+node --test scripts/test/*.test.mjs           # ledger, Missouri-label, eval, template and zip-build tests
 node scripts/check-facts.mjs                  # fact ledger: in date, values present
 node scripts/check-mo-labels.mjs              # Missouri-only law is labelled Missouri
 python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr

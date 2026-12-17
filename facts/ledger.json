@@ -294,6 +294,22 @@
       "cycle": "mo-session"
     },
     {
+      "id": "mo-ui-poster-modes-b-2",
+      "claim": "Missouri DES's employer guide requires every employer to post and maintain the poster Notice to Workers Concerning Unemployment Benefits (MODES-B-2) where all workers can see it; workers without access to it should be told they are covered by unemployment insurance; DES mails the Information for Workers pamphlet (MODES-INF-170-11) to a worker who files a new claim.",
+      "value": "(Form MODES-B-2)",
+      "match": [
+        "every employer to post and maintain it where all workers can see it",
+        "\"Information for Workers\" pamphlet (MODES-INF-170-11) to a worker who files a new claim"
+      ],
+      "source": "https://labor.mo.gov/media/21246/download",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/offboarding-separation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
       "id": "mo-final-pay-seven-day-response",
       "claim": "After a discharged employee's written request for unpaid final wages (DOLIR advises certified mail), the employer has seven days; if payment does not arrive, wages continue as a penalty for up to 60 days (RSMo 290.110).",
       "value": "within **seven days** of the request",
@@ -468,13 +484,90 @@
       "cycle": "mo-session"
     },
     {
-      "id": "mo-pay-equity-statute",
-      "claim": "Missouri has its own pay equity (sex-based wage discrimination) statute (RSMo 290.400-290.450; section and remedies unverified).",
-      "value": "**Missouri** has its own pay equity statute",
+      "id": "mo-pay-equity-female-definition",
+      "claim": "Missouri's pay equity statute defines \"female\" as a woman aged 18 or over, so its protections reach female employees aged 18 or over (RSMo 290.400).",
+      "value": "employees aged 18 or over (RSMo 290.400)",
       "match": [
-        "**Missouri** has its own pay equity statute"
+        "It protects a\n  \"female\", defined as a woman aged 18 or over (RSMo 290.400)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.400",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "cdl-driver-educational-materials",
+      "claim": "Each employer must provide educational materials explaining the FMCSA drug and alcohol testing requirements and the employer's policies and procedures, distributed to each driver before testing starts and to each driver later hired or transferred into a CMV driving position (49 CFR 382.601).",
+      "value": "(49 CFR 382.601)",
+      "match": [
+        "The drivers themselves must receive the employer's educational materials and policy before testing starts or when hired or transferred into a CDL position (49 CFR 382.601)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-sec382-601.pdf",
+      "verified_on": "2026-12-17",
+      "verification_note": "Read from the govinfo annual CFR edition (49 CFR revised as of 10-1-25); ecfr.gov could not be reached from the session.",
+      "files": [
+        "references/learning-development.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "mo-pay-equity-statute",
+      "claim": "Missouri's pay equity statute (RSMo 290.400-290.450) bars an employer from paying a female employee less than male employees in the same establishment for the same quantity and quality of the same classification of work; RSMo 290.410 allows differences for seniority, length of service, ability, skill, difference in duties, shift or time of day, hours of work, lifting or moving restrictions, other reasonable differentiation, or factors other than sex, when exercised in good faith.",
+      "value": "**Missouri** has its own pay equity statute, RSMo 290.400–290.450 (1963)",
+      "match": [
+        "**Missouri** has its own pay equity statute, RSMo 290.400–290.450 (1963)",
+        "Differences are allowed for seniority, length of service, ability,\n  skill, duties, shift, hours, lifting restrictions, \"or other reasonable differentiation, or\n  factors other than sex, when exercised in good faith.\""
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.410",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-pay-equity-complaint",
+      "claim": "An affected female employee may file a complaint under Missouri's pay equity statute with the Labor and Industrial Relations Commission, which mediates (RSMo 290.420-290.430).",
+      "value": "Missouri Labor and Industrial Relations Commission",
+      "match": [
+        "She may file a complaint with the Missouri Labor and Industrial Relations Commission, which mediates (RSMo 290.420–290.430)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.420",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-pay-equity-remedy",
+      "claim": "Under RSMo 290.440 the employer is liable for the wages the female employee was deprived of; she may recover the balance plus costs of suit in a civil action and bears the burden of proving the pay difference is based on sex.",
+      "value": "she must prove the difference is based on sex (RSMo 290.440)",
+      "match": [
+        "Remedy: the wage difference plus costs of suit (RSMo 290.440); the employee carries the\n  burden of proof"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.440",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-pay-equity-time-limits",
+      "claim": "A Missouri pay equity action must be filed in circuit court within 6 months of the alleged violation, and the employer is not liable for pay due for more than 30 days before it receives the employee's written notice of claim (RSMo 290.450).",
+      "value": "within 6 months of the alleged violation",
+      "match": [
+        "Suit must be filed within 6 months of the violation, and back pay is\n  limited to the 30 days before the employer receives the employee's written notice of claim\n  (RSMo 290.450)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.450",
       "verified_on": "2026-12-17",
       "files": [
         "references/compensation.md"
@@ -1142,18 +1235,36 @@
     },
     {
       "id": "comp-time-payout-553-27",
-      "claim": "29 CFR 553.27 governs the payout rate for unused comp time at separation.",
-      "value": "29 CFR 553.27",
+      "claim": "On termination, unused comp time earned after April 14, 1986 is paid at no less than the higher of the employee's average regular rate during the last 3 years of employment or the final regular rate (29 CFR 553.27(b)); payouts during employment are at the regular rate at the time of payment (29 CFR 553.27(a)).",
+      "value": "29 CFR 553.27(b)",
       "match": [
-        "29 CFR 553.27"
+        "average regular rate over the last 3 years of employment or their final regular rate (29 CFR 553.27(b))",
+        "Payouts during employment are at the regular rate at the time of payment (29 CFR 553.27(a))",
+        "employee's average regular rate over the last 3 years of employment or the final regular rate\n  (29 CFR 553.27(b))"
       ],
-      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf",
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec553-27.pdf",
       "verified_on": "2026-12-17",
       "files": [
         "references/offboarding-separation.md",
         "references/time-tracking-payroll.md"
       ],
       "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "cdl-supervisor-training",
+      "claim": "Employers must ensure persons designated to supervise CMV drivers receive at least 60 minutes of training on alcohol misuse and at least an additional 60 minutes on controlled substances use, covering indicators of probable misuse for reasonable-suspicion decisions under 382.307; recurrent training is not required (49 CFR 382.603).",
+      "value": "recurrent training is not required (49 CFR 382.603)",
+      "match": [
+        "at least 60 minutes of training on alcohol misuse plus at least 60 minutes on controlled substances use, covering the signs supervisors use to decide on reasonable-suspicion testing; once, recurrent training not required (49 CFR 382.603)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-sec382-603.pdf",
+      "verified_on": "2026-12-17",
+      "verification_note": "Read from the govinfo annual CFR edition (49 CFR revised as of 10-1-25); ecfr.gov could not be reached from the session.",
+      "files": [
+        "references/learning-development.md"
+      ],
+      "recheck_on": "2027-05-15",
       "cycle": "topic-rotation"
     },
     {
@@ -1426,17 +1537,15 @@
     },
     {
       "id": "mhra-6-employees",
-      "claim": "The Missouri Human Rights Act's employer definition expressly includes the state and any political or civil subdivision thereof (such as counties), and otherwise covers employers with 6 or more employees for each working day in 20 or more calendar weeks in the current or preceding calendar year (RSMo 213.010(8)). [Corrected 2026-12-17: text reworded to say counties are covered expressly and other employers at 6 or more employees for 20 or more calendar weeks]",
+      "claim": "The Missouri Human Rights Act's employer definition expressly includes the state and any political or civil subdivision thereof (such as counties); otherwise it covers a person engaged in an industry affecting commerce with 6 or more employees for each working day in each of 20 or more calendar weeks in the current or preceding calendar year, or any person employing 6 or more persons within the state, excluding corporations and associations owned or operated by religious or sectarian organizations (RSMo 213.010(8)).",
       "value": "6+ employees",
       "match": [
-        "other employers at 6+ employees",
-        "other employers at 6 or more employees for 20+ calendar weeks",
-        "6 or more employees for each working day in 20 or more calendar weeks"
+        "6 or more employees for each working day in each of 20 or more calendar weeks",
+        "owned or operated by religious or sectarian organizations"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.010",
       "verified_on": "2026-12-17",
       "files": [
-        "SKILL.md",
         "references/compliance.md",
         "references/dei-pay-equity.md",
         "references/missouri-specific.md"
@@ -1446,11 +1555,12 @@
     },
     {
       "id": "mhra-damage-caps",
-      "claim": "2017 amendments (SB 43) to the MHRA cap compensatory and punitive damages by employer size.",
+      "claim": "Under RSMo 213.111.4 (2017 amendments), actual damages (including nonpecuniary losses) plus punitive damages per complaining party may not exceed back pay and interest on back pay plus $50,000 (6-100 employees), $100,000 (101-200), $200,000 (201-500) or $500,000 (more than 500), counting employees in each of 20 or more calendar weeks in the current or preceding calendar year.",
       "value": "Damage caps by employer size (2017 amendments)",
       "match": [
         "Damage caps by employer size (2017 amendments)",
-        "compensatory and punitive damages are capped by employer size (2017 amendments)"
+        "compensatory and punitive damages are capped by employer size (2017 amendments)",
+        "capped per complaining party, on top of back pay and interest on back pay: $50,000 (6–100 employees); $100,000 (101–200); $200,000 (201–500); $500,000 (more than 500). Employees are counted in each of 20 or more calendar weeks in the current or preceding calendar year"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.111",
       "verified_on": "2026-12-17",
@@ -1728,12 +1838,29 @@
       "claim": "EEO-4 data elements and snapshot date are set in the EEOC instruction booklet for each cycle. [Corrected 2026-12-17: The EEOC rescinded the EEO-4 report (29 CFR 1602.32) by a final rule adopted Dec. 8, 2026, effective 60 days after Federal Register publication (reported as Feb. 9, 2027). No 2025 EEO-4 cycle was opened, and no new instruction booklet or snapshot date is expected. Keep prior EEO-4 data and check any state, local or grant demographic reporting duties.]",
       "value": "EEO-4 instruction booklet and snapshot date: the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report (29 CFR 1602.32), effective 60 days after Federal Register publication. The EEOC had not opened a 2025 EEO-4 collection, and no new booklet or snapshot date is expected. Keep prior EEO-4 data and check any state, local or grant demographic reporting duties",
       "match": [
-        "EEO-4 instruction booklet and snapshot date: the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report (29 CFR 1602.32), effective 60 days after Federal Register publication. The EEOC had not opened a 2025 EEO-4 collection, and no new booklet or snapshot date is expected. Keep prior EEO-4 data and check any state, local or grant demographic reporting duties"
+        "EEO-4 instruction booklet and snapshot date: the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report (29 CFR 1602.32), effective 60 days after Federal Register publication. The EEOC had not opened a 2025 EEO-4 collection, and no new booklet or snapshot date is expected. Keep prior EEO-4 data and check any state, local or grant demographic reporting duties",
+        "No new EEO-4 instruction booklet or snapshot date is expected: the EEOC voted Dec 8, 2026 to rescind the EEO-4 report (29 CFR 1602.32), effective 60 days after Federal Register publication, and had not opened a 2025 collection."
       ],
       "source": "https://www.eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements",
       "verified_on": "2026-12-17",
       "files": [
+        "references/compliance.md",
         "references/dei-pay-equity.md"
+      ],
+      "recheck_on": "2027-03-01",
+      "cycle": "federal-register"
+    },
+    {
+      "id": "eeo4-rescission-keeps-records",
+      "claim": "The EEOC final rule removing the part 1602 State and local government reporting requirements (EEO-4) does not authorize or require the destruction of any record.",
+      "value": "the final rule does not authorize or require the destruction of any record",
+      "match": [
+        "Keep prior EEO-4 data and the related records (the final rule does not authorize or require the destruction of any record)"
+      ],
+      "source": "https://www.eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/compliance.md"
       ],
       "recheck_on": "2027-03-01",
       "cycle": "federal-register"
@@ -1866,7 +1993,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/employee-relations.md",
-        "references/recruiting.md"
+        "references/recruiting.md",
+        "templates/interview-invitation.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation"
@@ -1881,7 +2009,8 @@
       "source": "https://www.eeoc.gov/laws/guidance/enforcement-guidance-reasonable-accommodation-and-undue-hardship-under-ada",
       "verified_on": "2026-12-17",
       "files": [
-        "references/employee-relations.md"
+        "references/employee-relations.md",
+        "templates/accommodation-meeting-invitation.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation"
@@ -1960,7 +2089,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/employee-relations.md",
-        "references/response-templates.md"
+        "references/response-templates.md",
+        "templates/accommodation-meeting-invitation.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation"
@@ -1976,7 +2106,8 @@
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/pdf/CFR-2025-title29-vol4-sec1630-14.pdf",
       "verified_on": "2026-12-17",
       "files": [
-        "references/onboarding.md"
+        "references/onboarding.md",
+        "templates/conditional-offer-letter.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation"
@@ -2430,48 +2561,51 @@
     },
     {
       "id": "mo-jury-service",
-      "claim": "Missouri jury-service employment protection is RSMo 494.460.",
+      "claim": "RSMo 494.460: an employer may not terminate, discipline, threaten or take adverse action against an employee for receiving or responding to a jury summons, and may not require or request use of annual, vacation, personal or sick leave for jury time; a discharged employee may sue within 90 days of discharge for lost wages, other damages and reinstatement, with a reasonable attorney's fee if the employee prevails.",
       "value": "RSMo 494.460",
       "match": [
-        "RSMo 494.460"
+        "An employer may not terminate, discipline, threaten or take adverse action against an employee because the employee received or responded to a jury summons",
+        "A discharged employee may sue within 90 days of discharge for lost wages, other damages and reinstatement, with a reasonable attorney's fee if the employee prevails"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=494.460",
       "verified_on": "2026-12-17",
       "files": [
         "references/missouri-specific.md"
       ],
-      "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation"
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-voting-leave",
-      "claim": "Missouri time off to vote is governed by RSMo 115.639 (three hours while polls open).",
+      "claim": "RSMo 115.639: a voter may be absent for three hours between the opening and closing of the polls on election day; the request must be made before election day; it does not apply if the employee has 3 successive hours off while the polls are open; the employer may specify which 3 hours; no discharge, penalty or pay deduction for an employee who votes; a violation is a class four election offense.",
       "value": "RSMo 115.639: three hours off while the polls are open",
       "match": [
-        "RSMo 115.639: three hours off while the polls are open"
+        "RSMo 115.639: three hours off while the polls are open on election day. The employee must request the leave before election day",
+        "the employer may choose which 3 hours"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=115.639",
       "verified_on": "2026-12-17",
       "files": [
         "references/missouri-specific.md"
       ],
-      "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation"
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-crime-victim-leave",
-      "claim": "A Missouri crime victim/witness leave statute may apply to counties (RSMo 595.209).",
-      "value": "Crime victim / witness leave",
+      "claim": "RSMo 595.209.1(14): an employer may not discharge or discipline a witness, victim or member of a victim's immediate family for honoring a subpoena to testify in, attending or participating in the preparation of a criminal proceeding, or require them to use vacation, personal or sick leave for it; the rights apply automatically to victims of listed serious crimes and domestic assault and on written request to other victims and witnesses. The section does not define 'employer'; whether it reaches counties and what remedy applies are left to county counsel.",
+      "value": "RSMo 595.209.1(14)",
       "match": [
-        "Crime victim / witness leave"
+        "An employer may not discharge or discipline a witness, victim or victim's immediate family member",
+        "for victims of other crimes and for witnesses, it applies upon written request"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=595.209",
       "verified_on": "2026-12-17",
       "files": [
         "references/missouri-specific.md"
       ],
-      "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation"
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-vessa",
@@ -3095,7 +3229,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/benefits.md",
-        "references/offboarding-separation.md"
+        "references/offboarding-separation.md",
+        "templates/separation-benefits-information-letter.md"
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation"
@@ -3470,12 +3605,34 @@
     },
     {
       "id": "aca-deadlines-annual",
-      "claim": "For 2026 coverage, ALEs must furnish Form 1095-C to full-time employees by March 2, 2027 and file Forms 1094-C/1095-C with the IRS by March 1, 2027 (paper) or March 31, 2027 (electronic); deadlines are set annually in the IRS instructions.",
-      "value": "by March 2, 2027",
+      "claim": "For calendar year 2026, an ALE must furnish Form 1095-C to each full-time employee by March 2, 2027 (automatically extended from January 31, 2027; no further extension) and file Forms 1094-C/1095-C with the IRS by March 1, 2027 on paper or March 31, 2027 electronically. Electronic filing is required at 10 or more information returns in the aggregate, and Form 8809 gives an automatic 30-day extension of time to file. Deadlines are set annually in the IRS instructions.",
+      "value": "furnish Form 1095-C to full-time employees by March 2, 2027",
       "match": [
-        "furnish Form 1095-C to full-time employees by March 2, 2027; file with the IRS by March 1, 2027 on paper or March 31, 2027 electronically"
+        "furnish Form 1095-C to full-time employees by March 2, 2027 (automatically extended from January 31; no further extension)",
+        "furnish 1095-C to full-time employees by March 2, 2027",
+        "furnish to full-time employees by March 2, 2027",
+        "by March 1, 2027 on paper or March 31, 2027 electronically",
+        "Form 8809 gives an automatic 30-day extension of time to file"
       ],
       "source": "https://www.irs.gov/instructions/i109495c",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/benefits.md",
+        "references/compliance.md",
+        "references/time-tracking-payroll.md"
+      ],
+      "recheck_on": "2027-11-15",
+      "cycle": "irs-annual"
+    },
+    {
+      "id": "aca-affordability-2026",
+      "claim": "For plan years beginning in 2026, the ACA required contribution percentage used to decide whether employer-sponsored coverage is affordable is 9.96% of household income (Rev. Proc. 2025-25).",
+      "value": "9.96% of household income for plan years beginning in 2026",
+      "match": [
+        "9.96% of household income for plan years beginning in 2026 (IRS Rev. Proc. 2025-25)",
+        "IRS Rev. Proc. 2025-25"
+      ],
+      "source": "https://www.irs.gov/pub/irs-drop/rp-25-25.pdf",
       "verified_on": "2026-12-17",
       "files": [
         "references/benefits.md"
@@ -3484,14 +3641,13 @@
       "cycle": "irs-annual"
     },
     {
-      "id": "aca-affordability-2026",
-      "claim": "For plan years beginning in 2026, the ACA employer affordability (required contribution) percentage is 9.96% of household income, set by IRS Rev. Proc. 2025-25.",
-      "value": "9.96% of household income for plan years beginning in 2026",
+      "id": "aca-affordability-2027",
+      "claim": "For plan years beginning in 2027, the ACA required contribution percentage used to decide whether employer-sponsored coverage is affordable is 10.22% (Rev. Proc. 2026-26).",
+      "value": "10.22% for plan years beginning in 2027 (IRS Rev. Proc. 2026-26)",
       "match": [
-        "9.96% of household income for plan years beginning in 2026",
-        "IRS Rev. Proc. 2025-25"
+        "10.22% for plan years beginning in 2027 (IRS Rev. Proc. 2026-26)"
       ],
-      "source": "https://www.irs.gov/pub/irs-drop/rp-25-25.pdf",
+      "source": "https://www.irs.gov/pub/irs-drop/rp-26-26.pdf",
       "verified_on": "2026-12-17",
       "files": [
         "references/benefits.md"
@@ -3678,10 +3834,12 @@
     },
     {
       "id": "lagers-retirement-eligibility",
-      "claim": "LAGERS has normal and early retirement eligibility rules by benefit program.",
-      "value": "current LAGERS normal and early retirement eligibility rules",
+      "claim": "LAGERS (Missouri): vesting at 5 years (60 months) of credited service; normal retirement age 60 for general employees and 55 for police, fire and public safety personnel (EMS, telecommunicators and jailors only if the employer elects it); early retirement at 55-59 (general) or 50-54 (public safety), permanently reduced 0.5% per month under normal retirement age; employers may instead elect the Rule of 80 (age plus service equals 80, working up to that date).",
+      "value": "vesting at 5 years (60 months) of credited LAGERS service",
       "match": [
-        "current LAGERS normal and early retirement eligibility rules"
+        "For **Missouri** LAGERS counties: vesting at 5 years (60 months) of credited LAGERS service",
+        "Early retirement, reduced 0.5% for each month under normal retirement age, permanently",
+        "If the county elected the Rule of 80, an employee may retire unreduced when age plus service equals 80"
       ],
       "source": "https://www.molagers.org/members/eligibility/",
       "verified_on": "2026-12-17",
@@ -3801,6 +3959,52 @@
       "cycle": "irs-annual"
     },
     {
+      "id": "457b-limits-2026",
+      "claim": "2026 governmental 457(b) limits: $24,500 elective deferral limit; $8,000 age-50+ catch-up; $11,250 ages 60-63 catch-up (instead of $8,000) if the plan permits (IR-2025-111, Notice 2025-67).",
+      "value": "Governmental 457(b) elective deferral limit: $24,500 for 2026 and $25,500 for 2027. Age-50+ catch-up: $8,000 for 2026 and $8,500 for 2027. Ages 60–63 catch-up, if the plan allows it: $11,250 for 2026 and $11,750 for 2027",
+      "match": [
+        "Governmental 457(b) elective deferral limit: $24,500 for 2026 and $25,500 for 2027. Age-50+ catch-up: $8,000 for 2026 and $8,500 for 2027. Ages 60–63 catch-up, if the plan allows it: $11,250 for 2026 and $11,750 for 2027"
+      ],
+      "source": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/benefits.md"
+      ],
+      "recheck_on": "2027-11-15",
+      "cycle": "irs-annual"
+    },
+    {
+      "id": "457b-limits-2027",
+      "claim": "2027 governmental 457(b) limits: $25,500 elective deferral limit; $8,500 age-50+ catch-up; $11,750 ages 60-63 catch-up (instead of $8,500) (IR-2026-136, Notice 2026-66).",
+      "value": "Governmental 457(b) elective deferral limit: $24,500 for 2026 and $25,500 for 2027. Age-50+ catch-up: $8,000 for 2026 and $8,500 for 2027. Ages 60–63 catch-up, if the plan allows it: $11,250 for 2026 and $11,750 for 2027",
+      "match": [
+        "Governmental 457(b) elective deferral limit: $24,500 for 2026 and $25,500 for 2027. Age-50+ catch-up: $8,000 for 2026 and $8,500 for 2027. Ages 60–63 catch-up, if the plan allows it: $11,250 for 2026 and $11,750 for 2027"
+      ],
+      "source": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/benefits.md"
+      ],
+      "recheck_on": "2027-11-15",
+      "cycle": "irs-annual"
+    },
+    {
+      "id": "457b-special-catch-up",
+      "claim": "The special 457(b)(3) catch-up applies in the last three taxable years before normal retirement age, up to the lesser of twice the 457(b) applicable dollar amount or the underutilized limitation; a participant may not use both it and the age-50 catch-up in the same year, and a governmental plan applies whichever yields the larger amount.",
+      "value": "A participant cannot use both this and the age-50 catch-up in the same year",
+      "match": [
+        "in the last 3 taxable years before the plan's normal retirement age, a participant may defer up to the lesser of twice the annual limit or the unused limit from prior years",
+        "A participant cannot use both this and the age-50 catch-up in the same year; a governmental plan applies whichever gives the larger amount"
+      ],
+      "source": "https://www.irs.gov/retirement-plans/issue-snapshot-section-457b-plan-of-governmental-and-tax-exempt-employers-catch-up-contributions",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/benefits.md"
+      ],
+      "recheck_on": "2027-11-15",
+      "cycle": "irs-annual"
+    },
+    {
       "id": "section-218",
       "claim": "Public employers' Social Security coverage depends on a Section 218 agreement. [Corrected 2026-12-17: whether your county participates in Social Security (via a Section 218 agreement, or mandatory coverage since July 2, 1991 for employees not in a qualifying public retirement system)]",
       "value": "Check whether your county participates in Social Security (via a Section 218 agreement, or mandatory coverage since July 2, 1991 for employees not in a qualifying public retirement system)",
@@ -3842,7 +4046,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "SKILL.md",
-        "references/missouri-specific.md"
+        "references/missouri-specific.md",
+        "templates/sunshine-request-acknowledgment.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -3961,7 +4166,10 @@
         "| § 610.023.3 | Act on the request as soon as possible, no later than the **end of the third business day** after the custodian receives the request",
         "act on each request by the end of the third business day, or explain the delay in detail (610.023.3)",
         "Respond by end of 3rd business day after receipt (or explain delay) | RSMo 610.023.3",
-        "Requests must be acted on no later than the end of the third business day after the custodian receives them"
+        "Requests must be acted on no later than the end of the third business day after the custodian receives them",
+        "RSMo 610.023.3",
+        "within 3 business days",
+        "no later than the end of the third business day after the custodian receives the request"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.023",
       "verified_on": "2026-12-17",
@@ -3969,7 +4177,8 @@
         "SKILL.md",
         "references/compliance.md",
         "references/missouri-specific.md",
-        "references/records-management.md"
+        "references/records-management.md",
+        "templates/sunshine-request-acknowledgment.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -4384,18 +4593,34 @@
     },
     {
       "id": "mo-veterans-preference",
-      "claim": "Whether a Missouri statute requires veterans' preference for county employment needs verification (RSMo 36.220 covers the state merit system).",
-      "value": "whether a Missouri statute requires veterans' preference for county employment",
+      "claim": "RSMo 36.220 gives veterans, disabled veterans, surviving spouses and spouses of disabled veterans preference in competitive examinations and in appointment, when other job-related factors are equal, to positions subject to RSMo Chapter 36 (the state merit system).",
+      "value": "RSMo 36.220",
       "match": [
-        "whether a Missouri statute requires veterans' preference for county employment"
+        "Missouri's statutory preference, RSMo 36.220, gives veterans, disabled veterans, surviving\nspouses",
+        "the **state** merit system in RSMo Chapter 36"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=36.220",
       "verified_on": "2026-12-17",
       "files": [
         "references/recruiting.md"
       ],
-      "recheck_on": "2027-07-15",
-      "cycle": "topic-rotation"
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-chapter36-agency-definition",
+      "claim": "RSMo 36.020(1) defines 'agency' for the Missouri state merit system as each department, board, commission or office of the state (with listed exceptions).",
+      "value": "defines an agency as a department, board, commission or office of the state (RSMo 36.020)",
+      "match": [
+        "agency as a department, board, commission or office of the state (RSMo 36.020)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=36.020",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/recruiting.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "fcra-applies-background-checks",
@@ -4966,29 +5191,11 @@
       "cycle": "phone-180"
     },
     {
-      "id": "mo-ui-handbook-poster-duty",
-      "claim": "Missouri DES employer handbook MODES-INF-151 (10-25) tells employers to post and maintain the MODES-B-2 poster in a location visible to all workers, says workers without access to the poster should be notified that they are covered by unemployment insurance, and says DES mails the Information for Workers pamphlet (MODES-INF-170-11) to a worker filing a new claim; it names no separate form to hand employees at separation.",
-      "value": "MODES-INF-151, 10-25",
-      "match": [
-        "*Employers' Rights and Responsibilities* (MODES-INF-151, 10-25), describes this as a posting duty",
-        "\"in a location that is visible to all workers,\"",
-        "\"that they are covered by unemployment insurance.\"",
-        "*Information for Workers* pamphlet (MODES-INF-170-11) to a worker who files a new claim"
-      ],
-      "source": "https://labor.mo.gov/media/pdf/employers-rights-and-responsibilities-modes-inf-151",
-      "verified_on": "2026-12-17",
-      "files": [
-        "references/offboarding-separation.md"
-      ],
-      "recheck_on": "2027-06-14",
-      "cycle": "volatile-180"
-    },
-    {
       "id": "mo-ui-8csr10-3070-title",
       "claim": "Missouri rule 8 CSR 10-3.070 is titled \"Notices to Workers Concerning Unemployment Benefits\" (MO DOLIR Labor Periodic Rule Review 2022).",
-      "value": "8 CSR 10-3.070, titled \"Notices to Workers Concerning Unemployment Benefits,\"",
+      "value": "8 CSR 10-3.070, titled \"Notices to Workers Concerning Unemployment Benefits\"",
       "match": [
-        "8 CSR 10-3.070, titled \"Notices to Workers Concerning Unemployment Benefits,\""
+        "8 CSR 10-3.070, titled \"Notices to Workers Concerning Unemployment Benefits\""
       ],
       "source": "https://labor.mo.gov/media/pdf/labor-periodic-rule-review-2022",
       "verified_on": "2026-12-17",

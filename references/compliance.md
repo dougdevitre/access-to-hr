@@ -20,7 +20,7 @@ supports each one.
 |---|---|---|
 | January | Confirm the Missouri minimum wage ($15.00 for 2026 and 2027; RSMo 290.502.3 has no further scheduled increases, and the rate applies to counties from Aug. 28, 2025 under RSMo 290.502.4), update pay rates if it changed, and replace the LS-52 summary poster with the new year's version | RSMo 290.502; MO DOLIR |
 | By January 31 (next business day if a weekend or holiday; February 1, 2027 for tax-year 2026 forms) | Furnish Forms W-2 to employees and file W-2/W-3 with SSA; a Form 8809 extension to file with SSA is not automatic and does not extend the deadline to furnish employees (that needs Form 15397) | IRS |
-| Early in year | Furnish and file ACA Forms 1095-C / 1094-C | 2026 forms: furnish by March 2, 2027; file by March 1, 2027 (paper) or March 31, 2027 (electronic) — IRS 1094-C/1095-C instructions |
+| Early in year | Furnish and file ACA Forms 1095-C / 1094-C | 2026 forms: furnish 1095-C to full-time employees by March 2, 2027 (automatically extended from January 31; no further extension). File with the IRS by March 1, 2027 on paper or March 31, 2027 electronically. Electronic filing is required at 10 or more information returns in total, and Form 8809 gives an automatic 30-day extension of time to file (IRS Instructions for Forms 1094-C and 1095-C (2026)) |
 | Annually | Review required federal and Missouri workplace posters | MO DOLIR posters page via labor.mo.gov/new-employer |
 | Historically biennial (odd years); EEOC voted Dec 8, 2026 to rescind | EEO-4 report — state and local governments with 100+ employees; rescission is effective 60 days after Federal Register publication, and the EEOC had not opened a 2025 EEO-4 collection. Confirm status at eeoc.gov before any self-identification campaign | EEOC |
 | Annually | FLSA exempt status audit | references/time-tracking-payroll.md |
@@ -58,7 +58,7 @@ supports each one.
 | ADEA (age 40+) | For private employers, 20 or more employees; for states and political subdivisions, the 20-employee threshold does not apply | EEOC coverage page; *Mount Lemmon Fire District v. Guido* (2018) |
 | Equal Pay Act | Virtually all employers | EEOC coverage page |
 | PWFA | 15 or more employees, including state and local governments | EEOC |
-| Missouri Human Rights Act (Missouri only) | Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees for 20+ calendar weeks (this year or last) | RSMo 213.010(8) |
+| Missouri Human Rights Act (Missouri only) | Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees for each working day in each of 20 or more calendar weeks (this year or last), or employing 6 or more persons in Missouri; employers owned or operated by religious or sectarian organizations are excluded; see references/missouri-specific.md | RSMo 213.010(8) |
 
 ---
 
@@ -68,9 +68,13 @@ supports each one.
   (odd-year) data collection (EEOC). The EEOC voted Dec 8, 2026 to rescind the EEO-4 report,
   effective 60 days after Federal Register publication; the EEOC had not opened a 2025 EEO-4
   collection. Confirm status at eeoc.gov before running any self-identification campaign
-- Data: full-time, part-time and new hires by job category, salary band, sex and race/ethnicity
-  (per the last EEO-4 instruction booklet). With the rescission pending, no new booklet or snapshot
-  date is expected; keep prior EEO-4 data and check any state, local or grant reporting duties
+- Data (prior cycles): full-time, part-time and new hires by job category, salary band, sex and
+  race/ethnicity (per the last EEO-4 instruction booklet). No new EEO-4 instruction booklet or
+  snapshot date is expected: the EEOC voted Dec 8, 2026 to rescind the EEO-4 report (29 CFR
+  1602.32), effective 60 days after Federal Register publication, and had not opened a 2025
+  collection. Keep prior EEO-4 data and the related records (the final rule does not authorize
+  or require the destruction of any record), and check any state, local or grant demographic
+  reporting duties
 - Workday: Reports > Equal Employment Opportunity; job category mapping must be set on every
   job profile
 - Self-identification is voluntary for employees; never guess race or ethnicity in Workday

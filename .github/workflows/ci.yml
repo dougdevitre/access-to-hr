@@ -54,7 +54,7 @@ jobs:
       - name: Fact ledger
         run: node scripts/check-facts.mjs
 
-      # Fails when SKILL.md or references/*.md mentions Missouri-only law
+      # Fails when SKILL.md, references/*.md or templates/*.md mentions Missouri-only law
       # (RSMo, LAGERS, MHRA, MCHR, Sunshine Law, POST, 1-800-392-) without
       # saying Missouri. Allowlist: facts/mo-label-allowlist.json.
       - name: Missouri labels

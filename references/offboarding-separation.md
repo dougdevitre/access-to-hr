@@ -107,8 +107,9 @@ There is no federal requirement to pay out accrued leave. Payout follows county 
 ordinance and each MOU. Check:
 - Which plans pay out (vacation often does; sick leave often does not, or only at retirement)
 - Caps on payout hours
-- Comp time balances (public agencies): pay at no less than the higher of the employee's average
-  regular rate over the last 3 years of employment or the final regular rate (29 CFR 553.27(b))
+- Comp time balances (public agencies): pay unused comp time at no less than the higher of the
+  employee's average regular rate over the last 3 years of employment or the final regular rate
+  (29 CFR 553.27(b))
 
 ---
 
@@ -116,9 +117,19 @@ ordinance and each MOU. Check:
 
 - Separated employees may apply for unemployment. A protest of a claim must be filed within 10 days of the Missouri Division of Employment Security's claim notice, and an appeal of a determination within 30 days (MO DOLIR); always check the date on the notice.
 - The termination reason code and supporting documents are the record the county will rely on.
-- Unemployment notice: Missouri employers must post statements about unemployment benefit rights where
-  workers can readily see them (RSMo 288.130.3); MO DOLIR lists the required poster as "Notice to Workers
-  Concerning Unemployment Benefits" (MODES-B-2), in English and Spanish, citing 8 CSR 10-3.070. RSMo 288.130.3 also requires employers to "supply to workers copies of any printed statements relating to claims for benefits when and as the division may by regulation prescribe." The Missouri Division of Employment Security (DES) employer handbook, *Employers' Rights and Responsibilities* (MODES-INF-151, 10-25), describes this as a posting duty: post and maintain MODES-B-2 "in a location that is visible to all workers," and if workers do not have access to the poster, they should be notified "that they are covered by unemployment insurance." The handbook names no separate form to hand each employee at separation; Missouri DES itself mails the *Information for Workers* pamphlet (MODES-INF-170-11) to a worker who files a new claim. A practical step at exit is to point the employee to the MODES-B-2 poster and labor.mo.gov/unemployed-workers. Whether Missouri rule 8 CSR 10-3.070, titled "Notices to Workers Concerning Unemployment Benefits," requires anything more, such as a notice handed to each separating employee: `[VERIFY: text of 8 CSR 10-3.070 (only its title was confirmed, in MO DOLIR's 2022 periodic rule review)]`. Ask the county counselor before treating the poster as the county's whole duty.
+- Unemployment notice (Missouri): employers must post statements about unemployment benefit
+  rights where workers can readily see them (RSMo 288.130.3). MO DOLIR lists the required poster
+  as "Notice to Workers Concerning Unemployment Benefits" (MODES-B-2), in English and Spanish,
+  citing 8 CSR 10-3.070, and the Division of Employment Security (DES) employer guide requires
+  every employer to post and maintain it where all workers can see it. Workers who cannot see
+  the poster should be told they are covered by unemployment insurance. DES mails the
+  "Information for Workers" pamphlet (MODES-INF-170-11) to a worker who files a new claim; the
+  DES guide names no separate form for the employer to hand out at separation. RSMo 288.130.3
+  also requires employers to "supply to workers copies of any printed statements relating to claims for benefits when and as the division may by regulation prescribe." Whether Missouri rule
+  8 CSR 10-3.070, titled "Notices to Workers Concerning Unemployment Benefits" (title confirmed in MO DOLIR's 2022 periodic rule review), requires anything more, such
+  as a notice handed to each separating employee: `[VERIFY: text of current 8 CSR 10-3.070 (Missouri
+  Code of State Regulations, sos.mo.gov)]`. Ask the county counselor before treating the poster as
+  the county's whole duty. Giving separating employees the labor.mo.gov unemployment link is good practice.
 
 ---
 
@@ -189,5 +200,5 @@ Checked 2026-10-23.
 - Missouri RSMo 288.130 (employer posting of unemployment benefit statements), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=288.130
 - MO DOLIR, Required Posters (MODES-B-2), read 2026-12-17: https://labor.mo.gov/posters
 - Missouri RSMo 454.505 (Garnishment of wages, when, procedure, limitations), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=454.505
-- MO DOLIR, Employers' Rights and Responsibilities (MODES-INF-151, 10-25), Missouri DES employer handbook, read 2026-12-17: https://labor.mo.gov/media/pdf/employers-rights-and-responsibilities-modes-inf-151
+- MO DOLIR, Missouri DES employer guide (MODES-B-2 poster duty; MODES-INF-170-11 pamphlet), read 2026-12-17: https://labor.mo.gov/media/21246/download
 - MO DOLIR, Labor Periodic Rule Review 2022 (Missouri 8 CSR 10 rule titles), read 2026-12-17: https://labor.mo.gov/media/pdf/labor-periodic-rule-review-2022
