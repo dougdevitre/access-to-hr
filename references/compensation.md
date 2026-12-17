@@ -90,7 +90,18 @@ Workday report: compa-ratio and range penetration by job profile and by tenure b
   production, or a factor other than sex (EEOC)
 - Filing deadline under the EPA: two years from the last discriminatory paycheck, three years
   for willful violations; no EEOC charge is required (EEOC)
-- **Missouri** has its own pay equity statute `[VERIFY: Missouri pay discrimination statute section and remedies]`
+- **Missouri** has its own pay equity statute, RSMo 290.400–290.450 (1963), which protects female
+  employees. It bars paying a female employee less than male employees in the same establishment
+  for the same quantity and quality of the same classification of work; defenses include
+  seniority, ability, skill, shift and factors other than sex applied in good faith (RSMo 290.410).
+  She may file a complaint with the Missouri Labor and Industrial Relations Commission, which
+  mediates (RSMo 290.420–290.430). She may also sue for the unpaid wage difference plus costs of
+  suit, and she must prove the difference is based on sex (RSMo 290.440). Suit must be filed in
+  circuit court within 6 months of the alleged violation, and the employer is not liable for pay
+  due for more than 30 days before it receives her written notice of claim (RSMo 290.450). The
+  statute provides no liquidated damages or attorney's fees.
+  `[VERIFY with county counsel: whether the RSMo 290.400 definition of "employer" reaches counties]`
+  The federal Equal Pay Act (above) applies either way.
 
 Full analysis method: references/dei-pay-equity.md.
 

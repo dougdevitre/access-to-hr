@@ -111,9 +111,9 @@ mirror all three.
   (HB 567). County policy and MOUs now control.
 - **Military, jury and voting leave (Missouri):** paid military leave for public employees is
   RSMo 105.270; jury-service protection is RSMo 494.460; time off to vote is RSMo 115.639.
-  Jury-service protections and remedies and voting-leave conditions are still marked
-  `[VERIFY]` in references/missouri-specific.md; route questions about how they apply to a
-  specific employee to the county counselor.
+  Jury-service protections and remedies and voting-leave conditions are set out in
+  references/missouri-specific.md; route questions about how they apply to a specific
+  employee to the county counselor.
 
 ---
 

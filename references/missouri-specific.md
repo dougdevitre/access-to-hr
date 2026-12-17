@@ -90,7 +90,7 @@ of employment and the true reason for discharge.
 | Deadline to file with the Missouri Commission on Human Rights (MCHR) | 180 days from the alleged discrimination | Verified (MCHR) |
 | Federal comparison | 300 days to file with EEOC where a state agency enforces a similar law | Verified (EEOC) |
 | Employer size | Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees in Missouri for 20+ calendar weeks (this year or last) | Verified (RSMo 213.010(8)) |
-| Damage caps by employer size (2017 amendments) | Caps on actual + punitive damages, scaled by headcount | `[VERIFY: RSMo 213.111.4 cap amounts]` |
+| Damage caps by employer size (2017 amendments) | Actual damages (including emotional distress and other nonpecuniary losses) plus punitive damages are capped per complaining party at back pay and interest on back pay, plus: $50,000 (6–100 employees); $100,000 (101–200); $200,000 (201–500); $500,000 (more than 500). Employees are counted in each of 20 or more calendar weeks in the current or preceding calendar year. Ask county counsel whether punitive damages can be awarded against a county | Verified (RSMo 213.111.4) |
 | Civil action timing after right-to-sue | Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery) | Verified (RSMo 213.111.1) |
 
 **HR actions:**
@@ -142,15 +142,14 @@ statute text before it is used in policy or an answer.
 | Leave | Status |
 |---|---|
 | Military leave for public employees | RSMo 105.270: 160 hours per federal fiscal year paid for federal military duty (as amended by 2026 H.B. 2593, effective Aug. 28, 2026; previously 120); state duty ordered by the governor or adjutant general is paid without a time limit |
-| Jury service — protection from discipline | RSMo 494.460 `[VERIFY: protections and remedies]` |
-| Time off to vote | RSMo 115.639: three hours off while the polls are open `[VERIFY: conditions]` |
-| Crime victim / witness leave | `[VERIFY: whether a Missouri statute applies to counties]` |
+| Jury service — protection from discipline | RSMo 494.460: an employer may not terminate, discipline, threaten or take adverse action against an employee because the employee received or responded to a jury summons. The employer may not require or request that the employee use annual, vacation, personal or sick leave for time spent responding to the summons, in jury selection or serving on a jury. A discharged employee may sue within 90 days of discharge for lost wages, other damages and reinstatement, with a reasonable attorney's fee if the employee prevails. The statute does not require jury time to be paid; follow county policy |
+| Time off to vote | RSMo 115.639: three hours off while the polls are open on election day. The employee must request the leave before election day. It does not apply if the employee has 3 successive hours while the polls are open when not working for the employer. The employer may choose which 3 hours. The absence is not a reason for discharge, and an employee who votes may not be disciplined or have pay deducted for it. A violation is a class four election offense |
+| Crime victim / witness leave | RSMo 595.209.1(14): an employer may not discharge or discipline a witness, a victim or a member of a victim's immediate family for honoring a subpoena to testify in a criminal proceeding, attending a criminal proceeding or taking part in preparing one, and may not require them to use vacation, personal or sick leave for it. These rights apply automatically to victims of specified serious crimes (including dangerous felonies, chapter 566 sexual offenses and domestic assault) and, on written request, to victims of other crimes and to witnesses. The section does not define "employer" and names no exemption for counties. `[VERIFY with county counsel: whether it applies to the county, and what remedy is available]` Missouri VESSA (next row) separately covers domestic violence leave |
 | Domestic violence leave (Missouri VESSA) | RSMo 285.630: unpaid leave; employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period |
 
-Until the items still marked for confirmation above (jury-service protections and remedies,
-voting-leave conditions, and crime victim / witness leave) are confirmed, answer leave
-questions in those areas with the county's written policy and MOU, and route statutory
-questions to county counsel.
+Crime victim / witness leave still has an open question (whether it reaches the county, and
+the remedy). Until county counsel answers it, handle those requests under the county's written
+policy and MOU, and route statutory questions in any of these areas to county counsel.
 
 ---
 

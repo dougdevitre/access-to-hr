@@ -29,7 +29,7 @@ budget cycle, because every position change runs through position control.
 |---|---|
 | Headcount and FTE by job family and department | Headcount by Organization report |
 | Age and service distribution | Worker report (aggregate only) |
-| Retirement eligibility in 1, 3, 5 years | Requires plan eligibility rules — for **Missouri** LAGERS counties, use LAGERS eligibility criteria for your benefit program `[VERIFY: current LAGERS normal and early retirement eligibility rules]` |
+| Retirement eligibility in 1, 3, 5 years | For **Missouri** LAGERS counties: vesting at 5 years (60 months) of credited LAGERS service. Normal (unreduced) retirement is age 60 for general employees and age 55 for police, fire and public safety personnel (EMS, emergency telecommunicators and jailors count as public safety only if the county elected it). Early retirement, reduced 0.5% for each month under normal retirement age, permanently, is ages 55–59 for general employees and 50–54 for police, fire and public safety. If the county elected the Rule of 80, an employee may retire unreduced when age plus service equals 80, if they work up to that date. Confirm the county's elections with LAGERS |
 | Turnover by job family | Terminations report ÷ average headcount |
 | Time to fill by job family | Recruiting report |
 | Internal bench | Employees in feeder jobs with required certifications |

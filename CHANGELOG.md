@@ -4,6 +4,25 @@ All notable changes to the Access to HR skill (`workday-county-hr`). Dates are w
 
 ## Unreleased
 
+### Remaining [VERIFY] tags cleared through the ledger (backlog #15)
+- **Cleared, with the figure or rule written in and a ledger fact anchored on the new text** (all verified 2026-12-17 against the primary source):
+  - ACA Forms 1094-C/1095-C for calendar year 2026 (benefits.md, compliance.md, time-tracking-payroll.md): furnish to full-time employees by March 2, 2027; file by March 1, 2027 on paper or March 31, 2027 electronically; electronic filing at 10 or more returns; Form 8809 30-day filing extension (IRS Instructions for Forms 1094-C and 1095-C). `aca-deadlines-annual` rewritten.
+  - ACA affordability (benefits.md): 9.96% for 2026 plan years (Rev. Proc. 2025-25) and 10.22% for 2027 (Rev. Proc. 2026-26). `aca-affordability-2026` rewritten; new `aca-affordability-2027`.
+  - Governmental 457(b) limits for 2026 and 2027, the ages 60–63 catch-up, and the special 457(b)(3) catch-up (benefits.md). New `457b-limits-2026`, `457b-limits-2027`, `457b-special-catch-up`.
+  - Comp time payout at separation (time-tracking-payroll.md, offboarding-separation.md): the higher of the 3-year average regular rate or the final regular rate (29 CFR 553.27(b)).
+  - Supervisor training for CDL drivers' supervisors, 60 + 60 minutes, one-time (49 CFR 382.603; learning-development.md). New `cdl-supervisor-training`; its needs-human-check row is removed.
+  - Missouri MHRA damage caps by employer size (RSMo 213.111.4), with a note to ask county counsel whether punitive damages can be awarded against a county.
+  - Missouri jury-service protections and remedies (RSMo 494.460) and voting-leave conditions (RSMo 115.639). The "until confirmed" paragraph in missouri-specific.md and the leave-absence.md sentence that pointed to these tags are updated.
+  - Missouri LAGERS vesting, normal and early retirement ages, early-retirement reduction and the Rule of 80 (workforce-planning.md).
+- **Narrowed** (the verified part is written in, a smaller tag stays):
+  - Missouri pay equity statute, RSMo 290.400–290.450 (compensation.md): prohibition, defenses, Commission complaint, civil action, 6-month filing limit and 30-day back-pay limit are written in (four `mo-pay-equity-*` facts). Whether the statute's "employer" definition reaches counties is tagged for county counsel.
+  - Missouri crime victim / witness protection, RSMo 595.209.1(14) (missouri-specific.md): what the employer may not do and who is covered are written in. Whether it applies to the county, and the remedy, are tagged for county counsel.
+  - Missouri veterans' preference (recruiting.md): RSMo 36.220 is written in as a state merit-system rule (Chapter 36 agencies are state agencies, RSMo 36.020); no statute was found that requires it in general county hiring. County-specific statutes, charters and ordinances stay tagged.
+  - Missouri unemployment notice (offboarding-separation.md): the MODES-B-2 poster duty and the MODES-INF-170-11 pamphlet are written in from the DES employer guide (new `mo-ui-poster-modes-b-2`). Whether 8 CSR 10-3.070 requires a notice at separation stays tagged; sos.mo.gov could not be reached. The `mo-ui-separation-notice` row in needs-human-check.md is narrowed to that question.
+  - EEO-4 (compliance.md): rewritten to match the existing `eeo4-*` facts (no new booklet or snapshot date is expected after the Dec 8, 2026 rescission vote), plus the final rule's statement that it does not authorize destroying records (new `eeo4-rescission-keeps-records`). The prior-cycle data element list is tagged and has a new `eeo4-data-elements` row in needs-human-check.md.
+- **Left as is** (legal-application questions for counsel): whether RSMo 290.110 and 290.140 reach counties, and local ban-the-box ordinances.
+- Missouri statute facts touched here now use the `mo-session` cycle (recheck 2027-09-15).
+
 ### Safety and privacy guardrails (backlog #11, #12, #13, #14, #16)
 - **Two new response shapes** in `references/response-templates.md`: *Safety first* (safety step, who to notify, what to document, privacy, then a brief note on the HR process) and *Decision belongs to leadership* (who decides, what the process requires, the factors leadership weighs, the risks, the next step). The "Choosing a Template" table and the shape count (now seven) are updated. SKILL.md "How to Respond" names both and checks them first, and step 3 now lists the same sections as each template (for example, How-to includes the government note and next step).
 - **Report template public records note is conditional:** the old "Sunshine Law note (Missouri)" line is now a "Public records note" that applies the Sunshine Law only to Missouri counties and tells other states to check their own public records law. The `sunshine-county-records-public` ledger fact was re-anchored on the new text.

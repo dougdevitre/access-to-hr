@@ -106,7 +106,7 @@ There is no federal requirement to pay out accrued leave. Payout follows county 
 ordinance and each MOU. Check:
 - Which plans pay out (vacation often does; sick leave often does not, or only at retirement)
 - Caps on payout hours
-- Comp time balances (public agencies) `[VERIFY: comp time payout rate at separation, 29 CFR 553.27]`
+- Comp time balances (public agencies): pay unused comp time at no less than the higher of the average regular rate over the last 3 years of employment or the final regular rate (29 CFR 553.27(b))
 
 ---
 
@@ -115,7 +115,14 @@ ordinance and each MOU. Check:
 - Separated employees may apply for unemployment. Respond to Missouri Division of Employment
   Security notices by the deadline on the notice.
 - The termination reason code and supporting documents are the record the county will rely on.
-- Separation notice to employees: `[VERIFY: whether Missouri requires employers to give separating employees a written notice of unemployment insurance availability, and the form number]`
+- Separation notice to employees (Missouri): the Missouri Division of Employment Security (DES)
+  employer guide requires every employer to post and maintain the poster "Notice to Workers
+  Concerning Unemployment Benefits" (Form MODES-B-2) where all workers can see it. Workers who
+  cannot see the poster should be told they are covered by unemployment insurance. DES mails the
+  "Information for Workers" pamphlet (MODES-INF-170-11) to a worker who files a new claim. The
+  DES guide names no separate form for the employer to hand out at separation.
+  `[VERIFY: whether current 8 CSR 10-3.070 (Missouri Code of State Regulations, sos.mo.gov) requires any notice or booklet for separated workers]`
+  Giving separating employees the labor.mo.gov unemployment link is good practice.
 
 ---
 

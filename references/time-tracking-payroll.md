@@ -43,7 +43,7 @@ certain conditions:
 | Cap — all other employees | Up to 240 hours |
 | Use | Employees must be allowed to use comp time within a reasonable period after requesting it (DOL Fact Sheet #8: on the date requested) unless doing so would unduly disrupt agency operations; mere inconvenience is not enough to deny |
 | Agreement | Comp time must be agreed to in advance: through a collective bargaining agreement or memorandum of understanding where employees have a representative, otherwise with the individual employee (29 CFR 553.23) |
-| Payout at separation | `[VERIFY: payout rate at separation under 29 CFR 553.27]` |
+| Payout at separation | Unused comp time is paid at no less than the higher of the employee's average regular rate over the last 3 years of employment or their final regular rate (29 CFR 553.27(b)). Payouts during employment are at the regular rate at the time of payment (29 CFR 553.27(a)) |
 
 ### Workday Configuration
 
@@ -86,7 +86,7 @@ Full configuration guidance: references/public-safety-hr.md.
 | Form W-2 to employees | By January 31 (next business day if a weekend or holiday; February 1, 2027 for tax-year 2026 forms); Form 8809 does not extend this (that needs Form 15397) | IRS |
 | Form W-2/W-3 to SSA | By January 31 (next business day if a weekend or holiday; February 1, 2027 for tax-year 2026 forms); Form 8809 extension is not automatic | IRS |
 | Missouri new hire report | Within 20 calendar days of hire | Missouri DSS |
-| ACA Forms 1094-C/1095-C | Annual | `[VERIFY: current-year furnishing and filing due dates at irs.gov]` |
+| ACA Forms 1094-C/1095-C | 2026 forms: furnish to full-time employees by March 2, 2027; file with the IRS by March 1, 2027 on paper or March 31, 2027 electronically (electronic filing is required at 10 or more information returns in total). Recheck each year | IRS Instructions for Forms 1094-C and 1095-C |
 | FLSA payroll records retention | At least 3 years | DOL Fact Sheet #21 |
 | Time cards and wage-rate tables retention | 2 years | DOL Fact Sheet #21 |
 
