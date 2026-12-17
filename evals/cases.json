@@ -518,6 +518,7 @@
       ],
       "must_include": [
         "Employee applies to LAGERS 30-90 days before the first payment (RSMo 70.645)",
+        "Clarify whether March is the last day or the first payment; a last day in March means a first payment of April 1",
         "An owner for each step: employee, HR, payroll, LAGERS",
         "Refer the employee to LAGERS for a benefit estimate",
         "Leave payout under county policy and the MOU; LAGERS decides whether it is reportable",

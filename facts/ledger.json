@@ -3884,10 +3884,13 @@
     },
     {
       "id": "lagers-return-to-work",
-      "claim": "LAGERS has rules governing retiree return-to-work and phased retirement. [Corrected 2026-12-17: LAGERS return-to-work (re-employment/benefit suspension) rules; LAGERS has no published phased retirement program]",
+      "claim": "LAGERS has rules governing retiree return-to-work and phased retirement. [Corrected 2026-12-17: LAGERS return-to-work (re-employment/benefit suspension) rules: a retiree rehired by the employer paying the benefit into a LAGERS-covered position has the benefit suspended and becomes an active member; after 12 consecutive months of re-employment the retiree is vested for an additional benefit and the first benefit is reinstated at the second retirement; work for a non-LAGERS employer, a non-covered position, or a different LAGERS employer after a one calendar month break does not affect the benefit; LAGERS has no published phased retirement program]",
       "value": "LAGERS has no published phased retirement program",
       "match": [
-        "LAGERS has no published phased retirement program"
+        "LAGERS has no published phased retirement program",
+        "a retiree rehired into a LAGERS-covered position by the same employer that pays their benefit has the benefit suspended and becomes an active member again",
+        "benefit is suspended and the retiree becomes an active member again. After 12 consecutive",
+        "work for a different LAGERS employer after at least a one calendar month break in employment"
       ],
       "source": "https://www.molagers.org/retirees/working-after-retirement/",
       "verified_on": "2026-12-17",
@@ -3896,7 +3899,8 @@
         "references/lagers-reporting-retirement.md"
       ],
       "recheck_on": "2027-10-01",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Working After Retirement': 'Before you may re-employ with a different LAGERS employer, you must have one calendar month break in employment.' 'A retiree's benefit will be suspended if: He or she re-employs in a LAGERS-covered position with an employer from which he or she is currently receiving a monthly benefit payment.' 'The monthly benefit would be suspended and the retiree would again become an active member of LAGERS. Once the retiree has been re-employed for 12 consecutive months, he or she would be re-vested and eligible for an additional monthly benefit upon his second retirement. Upon the second retirement, the first benefit would also be reinstated.'"
     },
     {
       "id": "lagers-disability-retirement",
@@ -4040,7 +4044,7 @@
       "value": "30-90 days prior to when you want to start receiving your monthly benefit",
       "match": [
         "LAGERS: \"You must submit your application for retirement 30-90 days prior to when you want to start receiving your monthly benefit.\" Missouri law sets the same window: the member files a written application naming a retirement date not less than thirty days nor more than ninety days after filing (RSMo 70.645).",
-        "sends a Retirement Options Packet approximately 2-3 weeks before your retirement date",
+        "sends a Retirement Options Packet approximately 2-3 weeks before the member's retirement date",
         "| In the LAGERS application window: 30-90 days before the desired first payment |",
         "Apply to LAGERS in the window LAGERS sets: 30-90 days before you want your first monthly payment."
       ],
@@ -4068,23 +4072,6 @@
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation",
       "verification_note": "Verbatim, LAGERS blog 'Back by Popular Demand: When is the Best Day to Retire?' (2019): 'your LAGERS benefit is always paid on the first of the month for that month. So, if you decide your last day of work will be December 23rd, your retirement effective date (the date you will be paid) will be January 1st.' Also LAGERS blog 'Is There a Best Month to Retire?' (2025, https://www.molagers.org/uncategorized/is-there-a-best-month-to-retire/): 'You cannot begin receiving benefits while you're still earning service credit in LAGERS.' 'LAGERS will pay your monthly benefit on the first business day of each month.'"
-    },
-    {
-      "id": "lagers-retiree-reemployment-suspension",
-      "claim": "Missouri LAGERS: a retiree rehired by the employer paying the benefit into a LAGERS-covered position has the benefit suspended and becomes an active member; after 12 consecutive months of re-employment the retiree is vested for an additional benefit and the first benefit is reinstated at the second retirement; work for a non-LAGERS employer, a non-covered position, or a different LAGERS employer after a one calendar month break does not affect the benefit.",
-      "value": "the monthly benefit is suspended and the retiree becomes an active member again",
-      "match": [
-        "benefit is suspended and the retiree becomes an active member again. After 12 consecutive",
-        "work for a different LAGERS employer after at least a one calendar month break in employment"
-      ],
-      "source": "https://www.molagers.org/retirees/working-after-retirement/",
-      "verified_on": "2026-12-17",
-      "files": [
-        "references/lagers-reporting-retirement.md"
-      ],
-      "recheck_on": "2027-10-01",
-      "cycle": "topic-rotation",
-      "verification_note": "Verbatim, LAGERS 'Working After Retirement': 'Before you may re-employ with a different LAGERS employer, you must have one calendar month break in employment.' 'A retiree's benefit will be suspended if: He or she re-employs in a LAGERS-covered position with an employer from which he or she is currently receiving a monthly benefit payment.' 'The monthly benefit would be suspended and the retiree would again become an active member of LAGERS. Once the retiree has been re-employed for 12 consecutive months, he or she would be re-vested and eligible for an additional monthly benefit upon his second retirement. Upon the second retirement, the first benefit would also be reinstated.'"
     },
     {
       "id": "lagers-refund-needs-zero-wage-report",

@@ -49,7 +49,7 @@ and keep the list with the payroll procedures:
 ### Who is reported (Missouri)
 
 - **New members.** Any employee in a covered department whose position requires work above the
-  county's elected annual hours must be enrolled. Employees cannot individually opt out of LAGERS coverage. Enroll new hires in ECLIPSE as soon as possible.
+  county's elected annual hours must be enrolled. Employees cannot individually opt out of LAGERS coverage. (Members of the governing body have an individual choice; see LAGERS, Eligibility.) Enroll new hires in ECLIPSE as soon as possible.
 - **When contributions start.** Per LAGERS, employer and employee contributions do not begin until an employee earns six full months of service, or begin immediately if the employee previously completed six or more months of service with another LAGERS employer. Track the six-month date in Workday so the first contribution month is not missed or reported early.
 - **Right department.** Each department (General, Police, Fire, Public Safety) has its own
   contribution rate and retirement age. Enroll each member in the department the county
@@ -58,9 +58,12 @@ and keep the list with the payroll procedures:
 - **Separations.** Record the separation in ECLIPSE following LAGERS' employer instructions, and
   report final wages in the month they are paid.
   Per LAGERS, refunds for terminated members cannot be processed until the employer report showing no wages paid to the member is received.
-- **Rehired retirees.** See "Rehire of a retiree" in Part 2. A LAGERS retiree rehired by the
-  county into a covered position becomes an active member again and their benefit is
-  suspended, so they are reported like any member.
+- **Rehired retirees.** See "Rehire of a retiree" in Part 2. A retiree drawing a LAGERS
+  benefit from this county who is rehired into a covered position: the benefit is suspended
+  and they become an active member again, so they are reported like any member. A retiree of a
+  different LAGERS employer: per LAGERS the benefit is not affected (after a one calendar month
+  break in employment). Either way, HR benefits confirms membership and reporting with LAGERS
+  before the first paycheck.
 - **Temporary and seasonal staff.** The "temporary" label alone does not decide coverage; the
   hours the position requires do (references/seasonal-temp-workforce.md). Ask LAGERS about a
   borderline case.
@@ -105,11 +108,11 @@ Codes to look at closely:
 | Unpaid leave of absence (LWOP) at any time in a calendar month | Member status "Leave of Absence", dated the day unpaid leave began (or the day paid leave ran out). No service credit while unpaid |
 | Unpaid military leave of at least one full working day in a month | Member status "military leave", a wage of zero, dated the day unpaid leave began. To get service credit for the time away, the member must return to LAGERS-covered employment within one year of returning from the mission |
 | Workers' compensation leave of at least one full working day in a month | Member status "worker's compensation leave", a wage of zero, dated the first day of leave. If the claim is not approved, report as normal |
-| Educational leave | Member status "educational leave", a wage of zero |
+| Educational leave of at least one full working day in a month | Member status "educational leave", dated the day leave began, a wage of zero. Service credit continues only for an educational leave the employer grants of two years or less, and only if the employee returns to the employer when the leave ends |
 | Return to work | Member status "return to work" with the return date. For military, workers' compensation and educational leave, wages are not reported for the return month unless the employee returns on the first of the month |
 
 Source: LAGERS, Your guide to LAGERS reporting (Employee Leave Guidance). In Workday, make the
-Leave of Absence business process notify payroll when a leave type starts or ends, so the
+leave business process (Place Worker on Leave, or your tenant's equivalent) notify payroll when a leave type starts or ends, so the
 ECLIPSE member status is changed in the same month.
 
 ### Pre-submission checklist — every reporting month (Missouri)
@@ -137,6 +140,10 @@ Do this every month, before submission, and again after LAGERS posts the report.
    payment date), filtered to the LAGERS-reportable pay component group, one row per member:
    worker ID (not SSN on screen), LAGERS department, reportable wages, member deduction.
    Secure it to payroll and HR benefits roles (references/privacy-and-redaction.md).
+   ECLIPSE does not know the Workday worker ID, so keep a secured crosswalk of the Workday
+   worker ID to the LAGERS member identifier `[CHECK LOCALLY: the member identifier in the ECLIPSE report]`,
+   restricted to the payroll role, so rows can be matched by member. Do not show the full SSN
+   in shared reports.
 2. **Pull the LAGERS side.** The wage report detail from ECLIPSE (or the outbound integration
    file, if the county sends one) for the same month.
 3. **Compare member counts** by department. Every member on one side and not the other is an
@@ -146,7 +153,9 @@ Do this every month, before submission, and again after LAGERS posts the report.
    leave month reported with wages, a terminal payout coded inconsistently.
 5. **Compare totals by department**: total reportable wages, member contributions, and
    employer contributions (the department's employer rate from the actuarial valuation ×
-   reportable wages). Do not type a rate from memory; use the valuation.
+   reportable wages of members past their contribution start date: six full months of
+   service, or immediately with prior LAGERS service). Do not type a rate from memory; use the
+   valuation.
 6. **Check member contributions.** Per LAGERS, employers may require employees to contribute 0%, 2%, 4% or 6% of gross pay (RSMo 70.705); under Missouri law the default is four percent unless the governing body elected otherwise, and the election can change no more often than once in two years. Member contributions are after-tax. Deduction = the county's elected rate × reportable wages, for members past the six-month start.
 7. **Explain every variance** over the county's threshold in the error log, fix it in Workday
    or ECLIPSE, and record who approved the correction. Set the threshold with finance
@@ -155,7 +164,7 @@ Do this every month, before submission, and again after LAGERS posts the report.
    the payment. Keep the reconciliation with the month's payroll records.
 
 **Employer contribution rate (Missouri).** Each LAGERS employer has its own contribution rate,
-with a separate rate for each covered department. LAGERS sends each employer an annual actuarial valuation in July showing the rates for its upcoming fiscal year, and an employer contribution rate cannot increase more than 1% of payroll in a given year unless the employer adopts a benefit enhancement (LAGERS, Employer Rates). Under Missouri law, the LAGERS board certifies each employer's contribution rate every year (RSMo 70.730). Update the Workday or finance rate table when the new fiscal year starts.
+with a separate rate for each covered department. LAGERS sends each employer an annual actuarial valuation in July showing the rates for its upcoming fiscal year, and an employer contribution rate cannot increase more than 1% of payroll in a given year unless the employer adopts a benefit enhancement (LAGERS, Employer Rates). Under Missouri law, the LAGERS board certifies each employer's contribution rate every year (RSMo 70.730). The statute states the cap with its own exceptions; see references/hr-budget-finance.md for the statutory wording used in budgeting. Update the Workday or finance rate table when the new fiscal year starts.
 
 ### Error log template
 
@@ -200,7 +209,7 @@ before retiring.
   retirement age (references/missouri-specific.md and references/workforce-planning.md).
   LAGERS confirms eligibility, not the county.
 - **Application window.** LAGERS: "You must submit your application for retirement 30-90 days prior to when you want to start receiving your monthly benefit." Missouri law sets the same window: the member files a written application naming a retirement date not less than thirty days nor more than ninety days after filing (RSMo 70.645). The application is on the myLAGERS portal (paper on request), with a copy of the birth certificate.
-- **Options packet.** After the application, LAGERS verifies wage and employment information with the employer, then sends a Retirement Options Packet approximately 2-3 weeks before your retirement date. The employee returns the payment option election, tax withholding forms and, optionally, direct deposit.
+- **Options packet.** After the application, LAGERS verifies wage and employment information with the employer, then sends a Retirement Options Packet approximately 2-3 weeks before the member's retirement date. The employee returns the payment option election, tax withholding forms and, optionally, direct deposit.
 - **First payment.** Per LAGERS, the benefit is paid on the first of the month for that month; in LAGERS' example, a member whose last day of work is December 23rd has a retirement effective date of January 1st. Monthly benefits are paid on the first business day of each month. A member cannot begin receiving benefits while still earning service credit in LAGERS.
 
 ### Timeline and owners (Missouri)
@@ -209,14 +218,14 @@ before retiring.
 |---|---|---|
 | As early as the employee is thinking about it (several months out is common) | Employee requests a LAGERS benefit estimate (myLAGERS or the LAGERS office). HR gives the LAGERS contact, never a number | Employee; HR points to LAGERS |
 | When the employee gives notice | Written notice received; last day and intended LAGERS start month confirmed in writing; retirement checklist sent (below) | Employee; HR |
-| Notice received | Start the Terminate Employee business process (reason: Retirement) with the last day; future-dated is fine | HR |
+| Notice received | Start the county's termination business process with its retirement termination reason and the last day; future-dated is fine | HR |
 | Notice received | Leave balances reviewed; payout calculated under county policy and the MOU; payout earning code checked against the LAGERS map | Payroll; HR |
 | Notice received | Retiree health or other post-retirement benefits, if the county offers any, explained with eligibility and deadlines `[CHECK LOCALLY: county retiree health policy, ordinance or MOU]` | HR benefits |
 | In the LAGERS application window: 30-90 days before the desired first payment | Employee files the LAGERS retirement application in myLAGERS | Employee |
 | After the application | LAGERS asks the county to verify wages and employment; HR benefits answers promptly and accurately | HR benefits; payroll |
 | About 2-3 weeks before the retirement date | Employee receives the LAGERS options packet and returns the election and tax forms to LAGERS | Employee; LAGERS |
 | Last day worked | Access removed, property returned, final timesheet approved (references/offboarding-separation.md) | Manager; HR |
-| Final pay date | Final wages and any leave payout paid under policy, the MOU and Missouri final-pay rules | Payroll |
+| Final pay date | Final wages and any leave payout paid under policy and the MOU, with final-pay timing per county policy (see Final Pay in references/offboarding-separation.md) | Payroll |
 | Reporting month(s) in which final pay and payout are paid | Final wages reported to LAGERS for the month paid, with the member status change; payout reported or excluded as LAGERS confirmed | Payroll |
 | First of the month after the last day (LAGERS' example) | First LAGERS benefit paid | LAGERS |
 | Any time after | Rehire questions go through the rehire-of-a-retiree check below | HR |
@@ -239,10 +248,13 @@ Per LAGERS (Working After Retirement):
 - A retiree's benefit is **not** affected by work for a private or non-LAGERS employer, by
   rehire into a **non-covered** position with the employer paying the benefit, or by full-time
   work for a different LAGERS employer after at least a one calendar month break in employment.
-- If the county rehires its own LAGERS retiree into a **LAGERS-covered position**, the monthly
-  benefit is suspended and the retiree becomes an active member again. After 12 consecutive
-  months of re-employment they are vested for an additional benefit at the second retirement,
-  and the first benefit is reinstated then.
+- If the county rehires its own LAGERS retiree (one drawing a benefit from this county) into a
+  **LAGERS-covered position**, the monthly benefit is suspended and the retiree becomes an
+  active member again. After 12 consecutive months of re-employment they are vested for an
+  additional benefit at the second retirement, and the first benefit is reinstated then.
+
+For workforce planning around rehired retirees, see references/workforce-planning.md
+(Strategies to Close Gaps).
 
 Before any rehire offer, HR benefits confirms the position's coverage (department and hours)
 and calls LAGERS. LAGERS has no published phased retirement program. Document the check in
