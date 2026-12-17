@@ -32,6 +32,9 @@ jobs:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
           persist-credentials: false
+          # Full history, so the baseline-growth step below can read the
+          # target branch's facts/unledgered-baseline.json.
+          fetch-depth: 0
 
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
@@ -44,8 +47,9 @@ jobs:
           python3 -c 'import yaml' 2>/dev/null && command -v zip >/dev/null && command -v unzip >/dev/null \
             || { sudo apt-get update -q && sudo apt-get install -y -q python3-yaml zip unzip; }
 
-      # Fact ledger checker, Missouri-label lint, eval structure, and the zip
-      # build (two builds must be byte-identical and hold exactly the skill).
+      # Fact ledger checker, Missouri-label lint, unledgered-number scan, eval
+      # structure, and the zip build (two builds must be byte-identical and
+      # hold exactly the skill).
       - name: Unit tests
         run: node --test scripts/test/*.test.mjs
 
@@ -59,6 +63,30 @@ jobs:
       # saying Missouri. Allowlist: facts/mo-label-allowlist.json.
       - name: Missouri labels
         run: node scripts/check-mo-labels.mjs
+
+      # Fails when SKILL.md, references/*.md, templates/*.md or an eval
+      # expectation states a dollar amount, deadline, RSMo/CFR/U.S.C. citation
+      # or phone number that no ledger fact states, unless it is marked
+      # [VERIFY]/[CHECK LOCALLY], allowlisted in facts/not-legal.json, or (docs
+      # only) still in the shrink-only facts/unledgered-baseline.json.
+      - name: Unledgered numbers
+        run: node scripts/scan-unledgered.mjs
+
+      # On a pull request, facts/unledgered-baseline.json may only shrink: an
+      # entry that is not in the target branch's baseline, or has a higher
+      # count there, fails. A change to the extractor itself that must grow
+      # the baseline needs the "baseline-growth-approved" label (re-run the
+      # job after adding it); reviewers check every added entry.
+      - name: Unledgered-number baseline only shrinks
+        if: github.event_name == 'pull_request' && !contains(github.event.pull_request.labels.*.name, 'baseline-growth-approved')
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          if git show "origin/${BASE_REF}:facts/unledgered-baseline.json" > "$RUNNER_TEMP/base-baseline.json" 2>/dev/null; then
+            node scripts/scan-unledgered.mjs --base-baseline "$RUNNER_TEMP/base-baseline.json"
+          else
+            echo "The target branch has no facts/unledgered-baseline.json yet; nothing to compare."
+          fi
 
       # claude.ai rejects an upload when SKILL.md breaks its frontmatter rules.
       # The skill's name is workday-county-hr, so that is the folder name it
