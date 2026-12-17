@@ -4989,11 +4989,11 @@
     },
     {
       "id": "mo-public-sector-bargaining-statute",
-      "claim": "Missouri public sector collective bargaining is governed by RSMo 105.500-105.530 (called the 'Public Sector Labor Relations Act' in the skill). [Corrected 2026-12-17: **RSMo § 105.500–105.530** — Missouri Public Sector Labor Law (pre-2018 text applies; H.B. 1413 was voided in MNEA v. DOLIR, 623 S.W.3d 585 (Mo. banc 2021)); see also Mo. Const. art. I, § 29]",
+      "claim": "Missouri public sector collective bargaining is governed by RSMo 105.500-105.530 (the State Board of Mediation calls it the Public Sector Labor Law). [Corrected 2026-12-17: RSMo § 105.500–105.530 — Missouri Public Sector Labor Law, the range the Missouri State Board of Mediation says it administers. The 2018 rewrite, H.B. 1413, was declared void in its entirety in MNEA v. DOLIR, 623 S.W.3d 585 (Mo. banc 2021); see also Mo. Const. art. I, § 29]",
       "value": "(RSMo § 105.500–105.530)",
       "match": [
         "(RSMo § 105.500–105.530)",
-        "**RSMo § 105.500–105.530** — Missouri Public Sector Labor Law (pre-2018 text applies; H.B. 1413 was voided in *MNEA v. DOLIR*, 623 S.W.3d 585 (Mo. banc 2021)); see also Mo. Const. art. I, § 29"
+        "**RSMo § 105.500–105.530** — Missouri Public Sector Labor Law, the range the Missouri State Board of Mediation says it administers. The 2018 rewrite, H.B. 1413, was declared void in its entirety in *MNEA v. DOLIR*, 623 S.W.3d 585 (Mo. banc 2021); see also Mo. Const. art. I, § 29"
       ],
       "source": "https://labor.mo.gov/sbm",
       "verified_on": "2026-12-17",
@@ -5001,7 +5001,8 @@
         "references/labor-relations.md"
       ],
       "recheck_on": "2027-09-15",
-      "cycle": "mo-session"
+      "cycle": "mo-session",
+      "verification_note": "labor.mo.gov/sbm (read 2026-12-17): \"The State Board of Mediation is a quasi-judicial board that administers the Public Sector Labor Law ( RSMo. Chapter 105.500 - 105.530 )\". MNEA v. DOLIR, No. SC98412, slip op. June 1, 2021 (https://www.courts.mo.gov/file.jsp?id=177736): \"this Court is required to declare HB 1413 void in its entirety, rather than severing the offending provision.\" Reporter citation 623 S.W.3d 585 (Mo.banc) taken from the Revisor's 2021 annotations to RSMo 105.500, 105.520, 105.525, 105.530 and the H.B. 1413 sections."
     },
     {
       "id": "mo-public-employees-join-unions",
@@ -7410,6 +7411,39 @@
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
+    },
+    {
+      "id": "mo-105-500-2023-text-range",
+      "claim": "Missouri only: RSMo 105.500 as amended by H.B. 402 merged with S.B. 24 (2023), effective Aug. 28, 2023, defines terms \"For purposes of sections 105.500 to 105.598\" and keeps the definition of \"public safety labor organization\" that H.B. 1413 added in 2018, minus some job titles; the Revisor does not mark the 2023 text unconstitutional and annotates the 2021 MNEA v. DOLIR decision. RSMo 105.510 is in its 1969 text; 105.520 (repealed by H.B. 1413), 105.525 and 105.530 carry Revisor's notes that the 2018 change was declared unconstitutional on June 1, 2021, and list their 1967 text; the Revisor flags the 1967 text of 105.520 \"(all or part is unconstitutional)\" without a stated reason; the sections H.B. 1413 added (105.503, 105.505 and 105.533-105.598) are printed with annotations that H.B. 1413 was held invalid.",
+      "value": "\"For purposes of sections 105.500 to 105.598\"",
+      "match": [
+        "\"For purposes of sections 105.500 to 105.598\"",
+        "effective Aug. 28, 2023"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.500",
+      "verification_note": "Revisor, RSMo 105.500 (read 2026-12-17): \"Effective - 28 Aug 2023\"; \"105.500. Definitions. — For purposes of sections 105.500 to 105.598 , unless the context otherwise requires, the following words and phrases mean:\"; history \"(L. 1965 p. 232 § 1, A.L. 1967 p. 192, A.L. 2018 H.B. 1413, A.L. 2023 H.B. 402 merged with S.B. 24)\"; annotation \"(2021) House Bill 1413 enacted in 2018 held invalid as violation of equal protection clause of Article I, Section 2 of state constitution; section as amended by that act could not be severed from rest of bill.\" The 2023 text differs from the 2018 text (bid=34966) only in (8): it drops \"ambulance attendants, attendant drivers\" and \"emergency medical technician paramedics\". Range listing: https://revisor.mo.gov/main/OneChapterRng.aspx?tb1=105.500%20to%20105.598 (105.510 dated 8/28/1969; 105.520 not listed; others 8/28/2018). Revisor's Note on 105.520: \"On June 1, 2021, the repeal of this section was declared unconstitutional\". RSMo 105.520 1967 text (https://revisor.mo.gov/main/OneSection.aspx?section=105.520&bid=5612): header \"Effective - 28 Aug 1967, 2 histories , see footnote (all or part is unconstitutional)\"; no footnote text shown. Sections 105.505 and 105.533-105.598 each show \"(L. 2018 H.B. 1413)\" and \"Effective - 28 Aug 2018 (all or part is unconstitutional)\".",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/labor-relations.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "flsa-public-agency-volunteer-203e4",
+      "claim": "Missouri's RSMo 290.500(3)(b) volunteer exclusion covers individuals engaged in the activities of an educational, charitable, religious, or nonprofit organization; for county volunteers the FLSA public-agency volunteer rule applies: 29 U.S.C. 203(e)(4)(A) excludes from \"employee\" an individual who volunteers to perform services for a State or political subdivision if the individual receives no compensation or is paid expenses, reasonable benefits, or a nominal fee, and the services are not the same type of services the individual is employed to perform for that agency.",
+      "value": "29 U.S.C. 203(e)(4)",
+      "match": [
+        "The volunteer exclusion in RSMo 290.500(3)(b) is written for educational, charitable, religious or nonprofit organizations; for county volunteers, apply the FLSA public-agency volunteer rule (29 U.S.C. 203(e)(4))."
+      ],
+      "source": "https://www.govinfo.gov/link/uscode/29/203?link-type=html",
+      "verification_note": "29 U.S.C. 203(e)(4)(A), 2024 edition (read 2026-12-17): \"The term \\\"employee\\\" does not include any individual who volunteers to perform services for a public agency which is a State, a political subdivision of a State, or an interstate governmental agency, if— (i) the individual receives no compensation or is paid expenses, reasonable benefits, or a nominal fee to perform the services for which the individual volunteered; and (ii) such services are not the same type of services which the individual is employed to perform for such public agency.\" RSMo 290.500(3)(b) (https://revisor.mo.gov/main/OneSection.aspx?section=290.500): \"Any individual engaged in the activities of an educational, charitable, religious, or nonprofit organization where the employer-employee relationship does not, in fact, exist or where the services rendered to the organization are on a voluntary basis;\"",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     }
   ]
 }
