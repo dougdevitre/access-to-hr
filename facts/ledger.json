@@ -259,9 +259,9 @@
     {
       "id": "mo-final-pay-statute",
       "claim": "Missouri's final-pay statute is RSMo 290.110.",
-      "value": "commonly cited as RSMo 290.110",
+      "value": "Statute: RSMo 290.110",
       "match": [
-        "commonly cited as RSMo 290.110",
+        "Statute: RSMo 290.110",
         "RSMo final pay"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.110",
@@ -448,16 +448,15 @@
     {
       "id": "mo-service-letter-response-deadline",
       "claim": "The employer's response to a service letter request is time-limited (45 days under RSMo 290.140).",
-      "value": "response deadline under RSMo 290.140",
+      "value": "the employer **45 days** after receipt to respond",
       "match": [
-        "response deadline under RSMo 290.140"
+        "the employer **45 days** after receipt to respond"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.140",
       "verified_on": "2026-12-17",
       "files": [
         "references/missouri-specific.md"
       ],
-      "anchor_exempt": "The reference file states this only as a [VERIFY] placeholder, without the figure; anchored on the placeholder until the verified figure is written in (backlog item #4).",
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
     },
@@ -671,7 +670,7 @@
       "value": "May lose exemption",
       "match": [
         "May lose exemption",
-        "29 CFR 541.710 public-agency pay system rule"
+        "29 CFR 541.710 covers a public agency's partial-day deductions under a public-accountability pay system"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec541-710.xml",
       "verified_on": "2026-12-17",
@@ -769,9 +768,9 @@
     {
       "id": "pub-15b-educational",
       "claim": "Tax treatment of employer educational assistance (Section 127) is described in IRS Publication 15-B.",
-      "value": "tax treatment of educational assistance, IRS Publication 15-B",
+      "value": "tax treatment of educational assistance (Section 127), see IRS Publication 15-B",
       "match": [
-        "tax treatment of educational assistance, IRS Publication 15-B"
+        "tax treatment of educational assistance (Section 127), see IRS Publication 15-B"
       ],
       "source": "https://www.irs.gov/publications/p15b",
       "verified_on": "2026-12-17",
@@ -1416,12 +1415,12 @@
     },
     {
       "id": "mhra-6-employees",
-      "claim": "The Missouri Human Rights Act covers employers with 6 or more employees (RSMo 213.010).",
+      "claim": "The Missouri Human Rights Act covers persons engaged in an industry affecting commerce with 6 or more employees for each working day in 20 or more calendar weeks in the current or preceding calendar year, and its employer definition expressly includes the state and its political subdivisions (RSMo 213.010(8)).",
       "value": "6 or more employees in Missouri",
       "match": [
-        "6 or more employees in Missouri",
-        "6+ employees, RSMo 213.010",
-        "applies at 6+ employees"
+        "6 or more employees in Missouri for 20+ calendar weeks",
+        "covers counties and other political subdivisions, and other employers at 6+ employees",
+        "Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees for 20+ calendar weeks (this year or last) | RSMo 213.010(8)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.010",
       "verified_on": "2026-12-17",
@@ -1453,17 +1452,16 @@
     },
     {
       "id": "mhra-right-to-sue-timing",
-      "claim": "Time limits apply to filing a civil action after an MCHR right-to-sue letter (90 days after letter, 2 years after violation).",
-      "value": "Civil action timing after right-to-sue",
+      "claim": "A civil action after an MCHR right-to-sue letter must be filed within 90 days of the letter and no later than 2 years after the alleged cause occurred or its reasonable discovery (RSMo 213.111.1).",
+      "value": "Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery)",
       "match": [
-        "Civil action timing after right-to-sue"
+        "Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.111",
       "verified_on": "2026-12-17",
       "files": [
         "references/missouri-specific.md"
       ],
-      "anchor_exempt": "The reference file states this only as a [VERIFY] placeholder, without the figure; anchored on the placeholder until the verified figure is written in (backlog item #4).",
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
     },
@@ -1537,25 +1535,24 @@
     {
       "id": "owbpa-waiver",
       "claim": "OWBPA, 29 U.S.C. 626(f), sets consideration (21/45 days) and revocation (7 days) periods for a valid ADEA waiver.",
-      "value": "OWBPA consideration and revocation periods, 29 U.S.C. 626(f)",
+      "value": "at least 21 days to consider the agreement (45 days for a group exit incentive or termination program) and 7 days after signing to revoke it",
       "match": [
-        "OWBPA consideration and revocation periods, 29 U.S.C. 626(f)"
+        "at least 21 days to consider the agreement (45 days for a group exit incentive or termination program) and 7 days after signing to revoke it"
       ],
       "source": "https://www.eeoc.gov/statutes/age-discrimination-employment-act-1967",
       "verified_on": "2026-12-17",
       "files": [
         "references/offboarding-separation.md"
       ],
-      "anchor_exempt": "The reference file states this only as a [VERIFY] placeholder, without the figure; anchored on the placeholder until the verified figure is written in (backlog item #4).",
       "recheck_on": "2027-09-15",
       "cycle": "topic-rotation"
     },
     {
       "id": "anti-discrimination-laws-apply-counties",
       "claim": "Title VII, ADA, ADEA, Equal Pay Act, PWFA and the MHRA apply to county employers. [Corrected 2026-12-17: Title VII, the ADA, and the Pregnant Workers Fairness Act (15+ employees), the ADEA and the Equal Pay Act (virtually all public employers, regardless of size), and the MHRA (6+ employees)]",
-      "value": "Rights Act (6+ employees) set the rules,",
+      "value": "Rights Act (counties, and other employers at 6+ employees) set the rules,",
       "match": [
-        "Rights Act (6+ employees) set the rules,",
+        "Rights Act (counties, and other employers at 6+ employees) set the rules,",
         "Equal Pay Act (virtually all public employers, regardless of size) and the Missouri Human",
         "Title VII, the ADA and the Pregnant Workers Fairness Act (15+ employees), the ADEA and the"
       ],
@@ -1620,9 +1617,9 @@
     {
       "id": "epa-defenses",
       "claim": "EPA affirmative defenses are seniority, merit, quantity/quality of production, or a factor other than sex.",
-      "value": "production, or a factor other than sex `[VERIFY: EPA defenses at eeoc.gov]`",
+      "value": "with defenses for seniority, merit, quantity/quality of production, or a factor other than sex (EEOC)",
       "match": [
-        "production, or a factor other than sex `[VERIFY: EPA defenses at eeoc.gov]`"
+        "with defenses for seniority, merit, quantity/quality of production, or a factor other than sex (EEOC)"
       ],
       "source": "https://www.eeoc.gov/statutes/equal-pay-act-1963",
       "verified_on": "2026-12-17",
@@ -1767,14 +1764,14 @@
       "value": "four-fifths rule",
       "match": [
         "four-fifths rule",
-        "29 CFR 1607.4(D)"
+        "29 CFR 1607.4(D)",
+        "less than four-fifths (80%) of the rate for the group with the highest rate"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol4/xml/CFR-2024-title29-vol4-sec1607-4.xml",
       "verified_on": "2026-12-17",
       "files": [
         "references/recruiting.md"
       ],
-      "anchor_exempt": "The reference file states this only as a [VERIFY] placeholder, without the figure; anchored on the placeholder until the verified figure is written in (backlog item #4).",
       "recheck_on": "2027-09-15",
       "cycle": "topic-rotation"
     },
@@ -1976,9 +1973,9 @@
     {
       "id": "ada-pre-offer-limits",
       "claim": "29 CFR 1630.13-1630.14 limit medical exams and disability-related inquiries before a conditional offer.",
-      "value": "29 CFR 1630.13–1630.14 pre-offer limits",
+      "value": "only after a conditional offer (29 CFR 1630.13–1630.14)",
       "match": [
-        "29 CFR 1630.13–1630.14 pre-offer limits"
+        "only after a conditional offer (29 CFR 1630.13–1630.14)"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/pdf/CFR-2025-title29-vol4-sec1630-14.pdf",
       "verified_on": "2026-12-17",
@@ -1995,7 +1992,7 @@
       "match": [
         "*Groff v. DeJoy*, No. 22-174 (2023)",
         "*Groff v. DeJoy* (No. 22-174, decided June 29, 2023)",
-        "`[VERIFY: U.S. Reports citation — commonly cited as 600 U.S. 447]`"
+        "is not enough (reported at 600 U.S. 447)"
       ],
       "source": "https://www.supremecourt.gov/opinions/22pdf/22-174_k536.pdf",
       "verified_on": "2026-12-17",
@@ -2264,9 +2261,9 @@
     {
       "id": "fmla-cert-15-days",
       "claim": "Employees must generally return FMLA medical certification within 15 calendar days after the employer's request.",
-      "value": "15 calendar days under 29 CFR 825.305(b)",
+      "value": "Employee returns it generally within **15 calendar days** after the employer's request | 29 CFR 825.305(b)",
       "match": [
-        "15 calendar days under 29 CFR 825.305(b)"
+        "Employee returns it generally within **15 calendar days** after the employer's request | 29 CFR 825.305(b)"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
       "verified_on": "2026-12-17",
@@ -2314,9 +2311,9 @@
     {
       "id": "fmla-leave-year-change-60",
       "claim": "An employer changing its FMLA leave-year method must give at least 60 days' notice.",
-      "value": "60-day notice requirement under 29 CFR 825.200",
+      "value": "at least 60 days' notice to all employees (29 CFR 825.200(d))",
       "match": [
-        "60-day notice requirement under 29 CFR 825.200"
+        "at least 60 days' notice to all employees (29 CFR 825.200(d))"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
       "verified_on": "2026-12-17",
@@ -2422,9 +2419,9 @@
     {
       "id": "mo-jury-service",
       "claim": "Missouri jury-service employment protection is RSMo 494.460.",
-      "value": "believed RSMo 494.460",
+      "value": "RSMo 494.460",
       "match": [
-        "believed RSMo 494.460"
+        "RSMo 494.460"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=494.460",
       "verified_on": "2026-12-17",
@@ -2437,9 +2434,9 @@
     {
       "id": "mo-voting-leave",
       "claim": "Missouri time off to vote is governed by RSMo 115.639 (three hours while polls open).",
-      "value": "believed RSMo 115.639",
+      "value": "RSMo 115.639: three hours off while the polls are open",
       "match": [
-        "believed RSMo 115.639"
+        "RSMo 115.639: three hours off while the polls are open"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=115.639",
       "verified_on": "2026-12-17",
@@ -2466,17 +2463,16 @@
     },
     {
       "id": "mo-vessa",
-      "claim": "Missouri VESSA provides domestic violence leave with employer-size thresholds (20-49 employees: 1 week; 50+: 2 weeks).",
-      "value": "Domestic violence leave (Missouri VESSA)",
+      "claim": "Missouri VESSA (RSMo 285.630) provides unpaid domestic violence leave: employers with 20-49 employees, 1 workweek; employers with 50 or more employees, 2 workweeks, during any 12-month period.",
+      "value": "employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period",
       "match": [
-        "Domestic violence leave (Missouri VESSA)"
+        "employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.630",
       "verified_on": "2026-12-17",
       "files": [
         "references/missouri-specific.md"
       ],
-      "anchor_exempt": "The reference file states this only as a [VERIFY] placeholder, without the figure; anchored on the placeholder until the verified figure is written in (backlog item #4).",
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation"
     },
@@ -3233,10 +3229,10 @@
     },
     {
       "id": "cobra-election-60",
-      "claim": "COBRA qualified beneficiaries have a 60-day election period.",
-      "value": "60-day election period",
+      "claim": "COBRA qualified beneficiaries have an election period of at least 60 days, ending no earlier than 60 days after the later of loss of coverage or the date of the election notice (42 U.S.C. 300bb-5(a)(1)).",
+      "value": "At least 60 days, ending no earlier than 60 days after the later of loss of coverage or the date of the election notice (42 U.S.C. 300bb-5(a)(1))",
       "match": [
-        "60-day election period"
+        "At least 60 days, ending no earlier than 60 days after the later of loss of coverage or the date of the election notice (42 U.S.C. 300bb-5(a)(1))"
       ],
       "source": "https://www.govinfo.gov/link/uscode/42/300bb-5",
       "verified_on": "2026-12-17",
@@ -3283,7 +3279,7 @@
       "claim": "Governmental plans are generally exempt from ERISA under 29 U.S.C. 1003(b)(1).",
       "value": "29 U.S.C. 1003(b)(1)",
       "match": [
-        "29 U.S.C. 1003(b)(1)"
+        "Governmental plans are generally exempt (29 U.S.C. 1003(b)(1))"
       ],
       "source": "https://www.govinfo.gov/link/uscode/29/1003",
       "verified_on": "2026-12-17",
@@ -3332,7 +3328,7 @@
       "claim": "An ACA full-time employee averages 30 hours/week or 130 hours/month; those under 30 hours (e.g., most interns) are not full-time.",
       "value": "30 hours/week or 130 hours/month, 26 CFR 54.4980H-1",
       "match": [
-        "30 hours/week or 130 hours/month, 26 CFR 54.4980H-1",
+        "Averages at least 30 hours/week or 130 hours/month | 26 CFR 54.4980H-1",
         "averaging ≥30 hours/week",
         "Paid interns working <30 hours/week: typically not ACA-eligible"
       ],
@@ -3804,9 +3800,9 @@
     {
       "id": "section-218",
       "claim": "Public employers' Social Security coverage depends on a Section 218 agreement. [Corrected 2026-12-17: whether your county participates in Social Security (via a Section 218 agreement, or mandatory coverage since July 2, 1991 for employees not in a qualifying public retirement system)]",
-      "value": "`[VERIFY: whether your county participates in Social Security (via a Section 218 agreement, or mandatory coverage since July 2, 1991 for employees not in a qualifying public retirement system)]`",
+      "value": "Check whether your county participates in Social Security (via a Section 218 agreement, or mandatory coverage since July 2, 1991 for employees not in a qualifying public retirement system)",
       "match": [
-        "`[VERIFY: whether your county participates in Social Security (via a Section 218 agreement, or mandatory coverage since July 2, 1991 for employees not in a qualifying public retirement system)]`"
+        "Check whether your county participates in Social Security (via a Section 218 agreement, or mandatory coverage since July 2, 1991 for employees not in a qualifying public retirement system)"
       ],
       "source": "https://www.irs.gov/node/7582",
       "verified_on": "2026-12-17",
@@ -4077,7 +4073,7 @@
       "match": [
         "no later than the first day of employment",
         "signed and dated on or before Day 1",
-        "no later than first day of employment — USCIS M-274"
+        "Form I-9 Section 1 (employee) | No later than the first day of employment"
       ],
       "source": "https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf",
       "verified_on": "2026-12-17",
@@ -4222,9 +4218,9 @@
     {
       "id": "i9-rehire",
       "claim": "For rehires within 3 years of the original I-9 date, employers may use the prior I-9 (Supplement B).",
-      "value": "I-9 rehire rule — within 3 years of original I-9 date",
+      "value": "for a rehire within 3 years of the date the original Form I-9 was completed",
       "match": [
-        "I-9 rehire rule — within 3 years of original I-9 date"
+        "for a rehire within 3 years of the date the original Form I-9 was completed"
       ],
       "source": "https://www.uscis.gov/i-9-central/complete-correct-form-i-9/completing-supplement-b-reverification-and-rehires-formerly-section-3",
       "verified_on": "2026-12-17",
@@ -4239,7 +4235,6 @@
       "claim": "Under RSMo 285.530, Missouri public employers (including counties) must enroll and participate in a federal work authorization program (E-Verify); federal contractors also must use it.",
       "value": "RSMo 285.530 requirement and scope for counties",
       "match": [
-        "RSMo 285.530 requirement and scope for counties",
         "RSMo 285.530",
         "Required for federal contractors and, under Missouri law, for public employers such as counties",
         "public employers must participate in a federal work authorization program"
@@ -4273,9 +4268,9 @@
     {
       "id": "everify-case-3-days",
       "claim": "E-Verify cases must be created no later than the third business day after the employee starts work.",
-      "value": "E-Verify case creation deadline — no later than 3rd business day",
+      "value": "no later than the third business day after the employee starts work",
       "match": [
-        "E-Verify case creation deadline — no later than 3rd business day"
+        "no later than the third business day after the employee starts work"
       ],
       "source": "https://www.e-verify.gov/e-verify-user-manual-20-initial-verification/22-create-a-case",
       "verified_on": "2026-12-17",
@@ -4420,7 +4415,7 @@
       "value": "Give a stand-alone written FCRA disclosure and get the applicant's signed authorization before ordering the check",
       "match": [
         "Give a stand-alone written FCRA disclosure and get the applicant's signed authorization before ordering the check",
-        "follow FCRA notice and consent steps"
+        "give the applicant a stand-alone written FCRA disclosure and get the applicant's written authorization"
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm",
       "verified_on": "2026-12-17",
@@ -4437,13 +4432,14 @@
       "value": "Provide pre-adverse action notice if planning to deny based on results",
       "match": [
         "Provide pre-adverse action notice if planning to deny based on results",
-        "FCRA pre-adverse/adverse action steps"
+        "provide a pre-adverse action notice with a copy of the report and the Summary of Rights"
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm",
       "verified_on": "2026-12-17",
       "files": [
         "references/onboarding.md",
-        "references/vendor-hr-technology.md"
+        "references/vendor-hr-technology.md",
+        "references/recruiting.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -4454,12 +4450,15 @@
       "value": "Provide pre-adverse action notice if planning to deny based on results (with copy of report + Summary of Rights)",
       "match": [
         "Provide pre-adverse action notice if planning to deny based on results (with copy of report + Summary of Rights)",
-        "Provide adverse action notice if denying (CRA name/address/phone, statement that the CRA did not make the decision, right to a free report copy within 60 days and to dispute)"
+        "Provide adverse action notice if denying (CRA name/address/phone, statement that the CRA did not make the decision, right to a free report copy within 60 days and to dispute)",
+        "after deciding, provide an adverse action notice"
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm",
       "verified_on": "2026-12-17",
       "files": [
-        "references/vendor-hr-technology.md"
+        "references/vendor-hr-technology.md",
+        "references/recruiting.md",
+        "references/onboarding.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"

@@ -123,7 +123,9 @@ ordinance and each MOU. Check:
 
 - Draft only with county counsel.
 - For employees 40 and older, a release of age discrimination claims has specific timing and
-  disclosure requirements `[VERIFY: OWBPA consideration and revocation periods, 29 U.S.C. 626(f)]`.
+  disclosure requirements under the OWBPA (29 U.S.C. 626(f)), including at least 21 days to
+  consider the agreement (45 days for a group exit incentive or termination program) and
+  7 days after signing to revoke it.
 - Board approval may be required for any payment; check county rules.
 - Agreements may be public records under the Missouri Sunshine Law.
 

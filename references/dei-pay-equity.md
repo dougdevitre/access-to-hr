@@ -5,7 +5,7 @@
 For a county, equal employment opportunity work is grounded in law and in public trust:
 Title VII, the ADA and the Pregnant Workers Fairness Act (15+ employees), the ADEA and the
 Equal Pay Act (virtually all public employers, regardless of size) and the Missouri Human
-Rights Act (6+ employees) set the rules, and the EEO-4 report shows the public who the
+Rights Act (counties, and other employers at 6+ employees) set the rules, and the EEO-4 report shows the public who the
 county employs. This file covers the practical work — pay equity analysis, workforce
 representation review and EEO-4 data quality — using Workday data.
 
@@ -29,7 +29,7 @@ characteristic) carry legal risk and need counsel review before adoption.
 | Equal Pay Act | Virtually all employers | EEOC coverage page |
 | PWFA | 15+ employees, including state and local governments | EEOC |
 | EEO-4 report | State and local governments with 100+ employees; historically biennial (odd years). The EEOC voted Dec 8, 2026 to rescind it, effective 60 days after Federal Register publication; the EEOC had not opened a 2025 EEO-4 collection. Confirm status at eeoc.gov before any self-identification campaign | EEOC |
-| **Missouri** Human Rights Act | `[VERIFY: 6+ employees, RSMo 213.010]` | — |
+| **Missouri** Human Rights Act | Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees for 20+ calendar weeks (this year or last) | RSMo 213.010(8) |
 
 ---
 

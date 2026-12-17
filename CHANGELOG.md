@@ -4,6 +4,19 @@ All notable changes to the Access to HR skill (`workday-county-hr`). Dates are w
 
 ## Unreleased
 
+### Reference text
+- **[VERIFY] tags cleared where the ledger already verifies the claim** (backlog #4): 61 tags down to 22. The verified figure or rule is now written into the text with its citation, and each affected ledger match string was re-anchored on that text. Every edit was checked against the fact's primary source and reviewed adversarially. Notable changes:
+  - Missouri Human Rights Act coverage now says the employer definition expressly includes the state and its political subdivisions (RSMo 213.010(8)), instead of a bare "6+ employees".
+  - MHRA civil action timing: 90 days after the right-to-sue letter, no later than 2 years after the alleged cause or its discovery (RSMo 213.111.1).
+  - Service letter response: 45 days (RSMo 290.140). Whether the statute reaches counties stays tagged.
+  - Missouri VESSA: unpaid leave, 1 workweek (20–49 employees) or 2 workweeks (50+) in any 12-month period (RSMo 285.630).
+  - OWBPA 21/45-day consideration and 7-day revocation periods; four-fifths (80%) rule (29 CFR 1607.4(D)); COBRA election period of at least 60 days from the later of loss of coverage or the election notice; FMLA certification 15 calendar days; FCRA pre-adverse and adverse action steps.
+  - Comp time agreements (29 CFR 553.23) now distinguish represented employees (CBA/MOU) from unrepresented ones.
+- Tags that still need new research, or that ask a legal-application question (for example whether RSMo 290.110 or 290.140 reach counties, MHRA damage caps, jury-service remedies, voting-leave conditions, local ban-the-box ordinances), are left in place for backlog #15.
+- The five `anchor_exempt` exemptions are gone: those facts now anchor on the stated figures. Stale ledger `value` fields that quoted the old placeholder text were refreshed, and the literal `[VERIFY]` text was removed from the `groff-citation`, `epa-defenses` and `section-218` match strings.
+
+## 2026-12-17 — Privacy fix, figure anchoring, staggered rechecks (PR #10)
+
 ### Privacy
 - **Workers' comp return to work:** the skill no longer tells staff to note work restrictions in the worker profile. Physician notes go in the Confidential — Medical document category (access as set in `references/records-management.md`), supervisors get only the functional restrictions and how long they last, and the return-to-work tracker holds dates and functional restrictions only, never diagnoses. A new eval (`privacy-wc-restrictions-no-profile-notes`) checks this.
 

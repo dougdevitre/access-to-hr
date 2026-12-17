@@ -49,7 +49,7 @@ rate in Workday (Compensation > Compensation Plans) against the current rate eac
 
 ## Missouri — Final Pay
 
-Statute: `[VERIFY: section number — commonly cited as RSMo 290.110; MO DOLIR's page does not cite it]`
+Statute: RSMo 290.110 (revisor.mo.gov)
 
 Per MO DOLIR:
 - **Discharge:** "Wages are due at the time of termination."
@@ -79,7 +79,7 @@ of employment and the true reason for discharge.
 - The statute is written for corporations. Whether it reaches a county is
   `[VERIFY: RSMo 290.140 application to counties]`.
 - If a request arrives, route it to HR Director and county counselor the same day; the
-  response is time-limited `[VERIFY: response deadline under RSMo 290.140]`.
+  statute gives the employer **45 days** after receipt to respond (RSMo 290.140).
 
 ---
 
@@ -89,9 +89,9 @@ of employment and the true reason for discharge.
 |---|---|---|
 | Deadline to file with the Missouri Commission on Human Rights (MCHR) | 180 days from the alleged discrimination | Verified (MCHR) |
 | Federal comparison | 300 days to file with EEOC where a state agency enforces a similar law | Verified (EEOC) |
-| Employer size | 6 or more employees in Missouri | `[VERIFY: RSMo 213.010 employer definition]` |
+| Employer size | Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees in Missouri for 20+ calendar weeks (this year or last) | Verified (RSMo 213.010(8)) |
 | Damage caps by employer size (2017 amendments) | Caps on actual + punitive damages, scaled by headcount | `[VERIFY: RSMo 213.111.4 cap amounts]` |
-| Civil action timing after right-to-sue | Time limits apply | `[VERIFY: RSMo 213.111.1 deadlines]` |
+| Civil action timing after right-to-sue | Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery) | Verified (RSMo 213.111.1) |
 
 **HR actions:**
 - Any MCHR or EEOC charge goes to HR Director and county counselor the day it arrives.
@@ -142,13 +142,15 @@ statute text before it is used in policy or an answer.
 | Leave | Status |
 |---|---|
 | Military leave for public employees | RSMo 105.270: 160 hours per federal fiscal year paid for federal military duty (as amended by 2026 H.B. 2593, effective Aug. 28, 2026; previously 120); state duty ordered by the governor or adjutant general is paid without a time limit |
-| Jury service — protection from discipline | `[VERIFY: statute (believed RSMo 494.460), protections and remedies]` |
-| Time off to vote | `[VERIFY: statute (believed RSMo 115.639), hours and conditions]` |
+| Jury service — protection from discipline | RSMo 494.460 `[VERIFY: protections and remedies]` |
+| Time off to vote | RSMo 115.639: three hours off while the polls are open `[VERIFY: conditions]` |
 | Crime victim / witness leave | `[VERIFY: whether a Missouri statute applies to counties]` |
-| Domestic violence leave (Missouri VESSA) | `[VERIFY: statute section, employer size thresholds and leave amounts]` |
+| Domestic violence leave (Missouri VESSA) | RSMo 285.630: unpaid leave; employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period |
 
-Until these are confirmed, answer leave questions in these areas with the county's written
-policy and MOU, and route statutory questions to county counsel.
+Until the items still marked for confirmation above (jury-service protections and remedies,
+voting-leave conditions, and crime victim / witness leave) are confirmed, answer leave
+questions in those areas with the county's written policy and MOU, and route statutory
+questions to county counsel.
 
 ---
 
@@ -176,8 +178,8 @@ county elected.
 
 ## Missouri — E-Verify for Public Employers
 
-Missouri law requires public employers to enroll and participate in a federal work
-authorization program `[VERIFY: RSMo 285.530 requirement and scope for counties]`. E-Verify
+Missouri law requires public employers, including counties, to enroll and participate in a
+federal work authorization program (RSMo 285.530). E-Verify
 supplements Form I-9; it does not replace it. See references/compliance.md.
 
 ---

@@ -68,7 +68,7 @@ Build one list of every required training, with its authority and frequency.
 | Program | Description |
 |---|---|
 | Individual development plans | Manager and employee agree on 1–3 goals each year (Performance > Goals) |
-| Tuition assistance | Written policy: eligible courses, caps, repayment if the employee leaves `[VERIFY: tax treatment of educational assistance, IRS Publication 15-B]` |
+| Tuition assistance | Written policy: eligible courses, caps, repayment if the employee leaves; for tax treatment of educational assistance (Section 127), see IRS Publication 15-B |
 | Job rotation and stretch assignments | Short assignments in another department to build skills |
 | Mentoring | Pair new supervisors with experienced ones for 6–12 months |
 | Internal certifications | County-specific skills (permitting system, budgeting) |

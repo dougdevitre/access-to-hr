@@ -116,7 +116,7 @@ Per EEOC enforcement guidance:
   under Title VII, *Groff v. DeJoy* (No. 22-174, decided June 29, 2023) held that an employer
   must show the burden would result in "substantial increased costs in relation to the conduct
   of its particular business"; "more than a de minimis cost" is not enough
-  `[VERIFY: U.S. Reports citation — commonly cited as 600 U.S. 447]`
+  (reported at 600 U.S. 447)
 
 ---
 
