@@ -3158,7 +3158,8 @@
       "claim": "A work-related fatality must be reported to OSHA within 8 hours.",
       "value": "**Fatality**: Report to OSHA within **8 hours**",
       "match": [
-        "**Fatality**: Report to OSHA within **8 hours**"
+        "**Fatality**: Report to OSHA within **8 hours**",
+        "For covered employers (29 CFR 1904.39(a)):"
       ],
       "source": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.39",
       "verified_on": "2026-12-17",
@@ -3166,7 +3167,8 @@
         "references/workers-compensation.md"
       ],
       "recheck_on": "2027-11-01",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "The 29 CFR 1904.39(a) citation match was confirmed 2026-12-17 against the govinfo annual CFR edition (revised as of 2025-07-01): https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/xml/CFR-2025-title29-vol5-sec1904-39.xml"
     },
     {
       "id": "osha-hospitalization-24-hours",
@@ -4646,16 +4648,20 @@
       "value": "Give a stand-alone written FCRA disclosure and get the applicant's signed authorization before ordering the check",
       "match": [
         "Give a stand-alone written FCRA disclosure and get the applicant's signed authorization before ordering the check",
-        "give the applicant a stand-alone written FCRA disclosure and get the applicant's written authorization"
+        "give the applicant a stand-alone written FCRA disclosure and get the applicant's written authorization",
+        "a stand-alone written disclosure and the applicant's written authorization (15 U.S.C. 1681b(b)(2))",
+        "give the applicant a stand-alone written FCRA disclosure and get the applicant's written authorization (15 U.S.C. 1681b(b)(2))"
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm",
       "verified_on": "2026-12-17",
       "files": [
         "references/recruiting.md",
-        "references/vendor-hr-technology.md"
+        "references/vendor-hr-technology.md",
+        "references/onboarding.md"
       ],
       "recheck_on": "2027-07-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Citations in the match strings confirmed 2026-12-17 against the govinfo United States Code 2024 edition: https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681b.htm"
     },
     {
       "id": "fcra-pre-adverse-action",
@@ -4663,7 +4669,9 @@
       "value": "Provide pre-adverse action notice if planning to deny based on results",
       "match": [
         "Provide pre-adverse action notice if planning to deny based on results",
-        "provide a pre-adverse action notice with a copy of the report and the Summary of Rights"
+        "provide a pre-adverse action notice with a copy of the report and the Summary of Rights",
+        "provide a pre-adverse action notice with a copy of the report and the Summary of Rights (15 U.S.C. 1681b(b)(3))",
+        "Provide pre-adverse action notice if planning to deny based on results (with copy of report + Summary of Rights) (15 U.S.C. 1681b(b)(3))"
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm",
       "verified_on": "2026-12-17",
@@ -4673,7 +4681,8 @@
         "references/recruiting.md"
       ],
       "recheck_on": "2027-07-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Citations in the match strings confirmed 2026-12-17 against the govinfo United States Code 2024 edition: https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681b.htm"
     },
     {
       "id": "fcra-adverse-action-notice",
@@ -4682,7 +4691,9 @@
       "match": [
         "Provide pre-adverse action notice if planning to deny based on results (with copy of report + Summary of Rights)",
         "Provide adverse action notice if denying (CRA name/address/phone, statement that the CRA did not make the decision, right to a free report copy within 60 days and to dispute)",
-        "after deciding, provide an adverse action notice"
+        "after deciding, provide an adverse action notice",
+        "after deciding, provide an adverse action notice (15 U.S.C. 1681m(a)",
+        "statement that the CRA did not make the decision, right to a free report copy within 60 days and to dispute) (15 U.S.C. 1681m(a))"
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm",
       "verified_on": "2026-12-17",
@@ -4692,7 +4703,8 @@
         "references/onboarding.md"
       ],
       "recheck_on": "2027-07-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Citations in the match strings confirmed 2026-12-17 against the govinfo United States Code 2024 edition: https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681m.htm"
     },
     {
       "id": "fcra-dispute-period",
@@ -5190,6 +5202,121 @@
       ],
       "recheck_on": "2027-03-17",
       "cycle": "phone-180"
+    },
+    {
+      "id": "mhra-retaliation-rsmo-213-070",
+      "claim": "Missouri only: under RSMo 213.070.1(2) it is an unlawful discriminatory practice for an employer to retaliate or discriminate in any manner against any person because that person opposed a practice prohibited by the Missouri Human Rights Act (chapter 213) or filed a complaint, testified, assisted or participated in an investigation, proceeding or hearing under it.",
+      "value": "**Missouri only:** MHRA bars retaliation (RSMo 213.070).",
+      "match": [
+        "**Missouri only:** MHRA bars retaliation (RSMo 213.070)."
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.070",
+      "verified_on": "2026-12-17",
+      "files": [
+        "SKILL.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-public-employee-whistleblower-rsmo-105-055",
+      "claim": "Missouri only: RSMo 105.055.3(1) bars a supervisor or appointing authority of any public employer from taking any disciplinary action against a public employee for disclosing information the employee reasonably believes evidences a violation of law, rule or regulation, or mismanagement, a gross waste of funds, abuse of authority or a substantial and specific danger to public health or safety. 'Public employer' includes any unit or political subdivision of the state (RSMo 105.055.1(3)).",
+      "value": "RSMo 105.055 bars public employers, including political subdivisions, from disciplining employees for protected disclosures.",
+      "match": [
+        "RSMo 105.055 bars public employers, including political subdivisions, from disciplining employees for protected disclosures."
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.055",
+      "verified_on": "2026-12-17",
+      "files": [
+        "SKILL.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "osha-1904-39-reporting-skill",
+      "claim": "Under 29 CFR 1904.39(a), an employer covered by OSHA must report a work-related fatality to OSHA within 8 hours, and a work-related in-patient hospitalization, amputation or loss of an eye within 24 hours.",
+      "value": "Federal baseline under OSHA (29 CFR 1904.39)",
+      "match": [
+        "Federal baseline under OSHA (29 CFR 1904.39): a covered employer reports a **fatality within 8 hours** and an **in-patient hospitalization, amputation or loss of an eye within 24 hours**"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/xml/CFR-2025-title29-vol5-sec1904-39.xml",
+      "verified_on": "2026-12-17",
+      "verification_note": "Read from the govinfo annual CFR edition (29 CFR revised as of 2025-07-01, reached through https://www.govinfo.gov/link/cfr/29/1904?sectionnum=39&year=mostrecent); ecfr.gov could not be reached from the session.",
+      "files": [
+        "SKILL.md"
+      ],
+      "recheck_on": "2027-11-01",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "eeoc-charge-180-calendar-days-skill",
+      "claim": "In general an EEOC charge must be filed within 180 calendar days from the day the discrimination took place, extended to 300 calendar days if a state or local agency enforces a law that prohibits employment discrimination on the same basis.",
+      "value": "**EEOC 180 calendar days, extended to 300 where a state or local agency enforces a similar law**",
+      "match": [
+        "**EEOC 180 calendar days, extended to 300 where a state or local agency enforces a similar law**"
+      ],
+      "anchor_skip": [
+        "300"
+      ],
+      "anchor_skip_reason": "SKILL.md states the extension as 'extended to 300 where ...' without repeating the unit; the match string still contains the 300.",
+      "source": "https://www.eeoc.gov/time-limits-filing-charge",
+      "verified_on": "2026-12-17",
+      "files": [
+        "SKILL.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "mo-state-local-records-law-rsmo-109-200",
+      "claim": "Missouri only: RSMo 109.200 provides that sections 109.200 to 109.310 shall be known as 'The State and Local Records Law'; RSMo 109.310 provides for records to be destroyed under the rules the state records commission or local records board promulgates under those sections.",
+      "value": "State and Local Records Law (retention and disposal, RSMo 109.200 to 109.310)",
+      "match": [
+        "State and Local Records Law (retention and disposal, RSMo 109.200 to 109.310)",
+        "Local Records program (RSMo 109.200-109.310)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.200",
+      "verification_note": "RSMo 109.310 read the same day at https://revisor.mo.gov/main/OneSection.aspx?section=109.310.",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "flsa-exempt-full-day-suspension",
+      "claim": "Deductions from an exempt employee's pay may be made for unpaid disciplinary suspensions of one or more full days imposed in good faith for infractions of workplace conduct rules, under a written policy applicable to all employees (29 CFR 541.602(b)(5)).",
+      "value": "(29 CFR 541.602(b)(5))",
+      "match": [
+        "Unpaid disciplinary suspensions of exempt employees must be one or more full days, imposed in good faith for workplace conduct rule violations, under a written policy for all employees (29 CFR 541.602(b)(5))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec541-602.xml",
+      "verified_on": "2026-12-17",
+      "verification_note": "Read from the govinfo annual CFR edition (29 CFR revised as of 2025-07-01); ecfr.gov could not be reached from the session.",
+      "files": [
+        "references/performance.md"
+      ],
+      "recheck_on": "2027-08-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "i9-rehire-within-3-years",
+      "claim": "When rehiring a former employee whose Form I-9 was properly completed, the employer may inspect the prior Form I-9 instead of completing a new one: if the individual is still authorized to work and is hired within 3 years of the date the Form I-9 was first executed, the employer updates it with the rehire date; if the employment authorization has expired, the employer must reverify (8 CFR 274a.2(c)(1)).",
+      "value": "for a rehire within 3 years of the date the original Form I-9 was completed",
+      "match": [
+        "for a rehire within 3 years of the date the original Form I-9 was completed",
+        "reverify if the employee's work authorization has expired (8 CFR 274a.2(c)(1)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xml/CFR-2025-title8-vol1-sec274a-2.xml",
+      "verified_on": "2026-12-17",
+      "verification_note": "Read from the govinfo annual CFR edition (8 CFR revised as of 2025-01-01; the 2026 edition was not yet on govinfo); ecfr.gov could not be reached from the session.",
+      "files": [
+        "references/onboarding.md"
+      ],
+      "recheck_on": "2027-02-15",
+      "cycle": "topic-rotation"
     }
   ]
 }
