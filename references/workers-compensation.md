@@ -156,7 +156,7 @@ Workday does not manage WC claims, but HR uses Workday to track the absence.
 When the employee reaches maximum medical improvement (MMI) but has a permanent impairment:
 - PPD must be demonstrated and certified by a physician (RSMo 287.190.6(2))
 - PPD benefits calculated as percentage of disability × weeks for that body part in the RSMo 287.190 schedule of losses (unscheduled injuries are rated against the body as a whole, max 400 weeks) × the PPD weekly rate (capped; maximum reset each July 1)
-- PPD maximum: 55% of the state average weekly wage — **$678.18/week for July 1, 2026 – June 30, 2027** (DWC Form WC-110)
+- PPD maximum: 55% of the state average weekly wage — **$678.18/week for injuries July 1, 2026 – June 30, 2027** (DWC Form WC-110)
 
 ### Permanent Total Disability (PTD)
 

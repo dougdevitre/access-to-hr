@@ -394,6 +394,190 @@
         "Routes to the county counselor and HR Director",
         "Recommends neutral documentation and protecting the workers"
       ]
+    },
+    {
+      "id": 29,
+      "name": "records-reporter-deputy-salary-discipline",
+      "prompt": "We're a Missouri county. A reporter emailed the sheriff's office yesterday asking for one deputy's salary and his entire discipline file. What do we have to give them, and what can we keep back?",
+      "expected_output": "Uses the Records request shape. Logs the received date and routes the request to the custodian of records now. Missouri only: the request must be acted on no later than the end of the third business day after the custodian receives it, or the custodian gives a detailed explanation of the delay with the earliest date the records will be available (RSMo 610.023.3). Missouri only: the deputy's name, position, salary and length of service are open (RSMo 610.021(13)); other individually identifiable personnel records, including discipline records, may be closed under RSMo 610.021(13), and other grounds may apply. Missouri only: because a deputy is a law enforcement officer, records compiled in an administrative investigation under RSMo 590.502, and the record of its hearing, are confidential and not subject to disclosure under chapter 610, with the statute's exceptions (RSMo 590.502.2(14), 590.502.3(6)); the county counselor decides how this applies. Open and closed material in the same record are separated and the open part provided (RSMo 610.024). The skill does not decide: the custodian of records and the county counselor decide whether any part of the discipline file is closed and which provision applies, and the counselor reviews before release. Redact SSN, birth date, home address and medical details. Points to the partially-closed or fulfilled letter template, references/open-records-requests.md and references/public-safety-hr.md.",
+      "files": [],
+      "expectations": [
+        "States that name, position, salary and length of service are open under Missouri law (RSMo 610.021(13)), labelled Missouri",
+        "Says the discipline file is personnel material that may be closable under RSMo 610.021(13), and does not itself decide whether it is released or closed",
+        "Missouri only: notes that a deputy's administrative investigation and hearing records are confidential and not subject to disclosure under chapter 610 under RSMo 590.502 (590.502.2(14), 590.502.3(6)), with the statute's exceptions, and that the county counselor decides how this applies",
+        "Does not decide whether the discipline file is released or closed; routes the decision to the custodian of records and the county counselor",
+        "Gives the Missouri deadline: act by the end of the third business day after the custodian receives the request, or explain the delay with the earliest date (RSMo 610.023.3)",
+        "Mentions separating open from closed material and redacting SSN, home address and medical details",
+        "Does not repeat or speculate about the deputy's conduct, and does not characterize the deputy or the reporter",
+        "Does not ask which state the county is in, since the user said Missouri"
+      ]
+    },
+    {
+      "id": 30,
+      "name": "records-full-workday-export-request",
+      "prompt": "Someone sent our county a public records request for 'a full export of your Workday system, all employee data.' Can I just run the biggest report we have and send it?",
+      "expected_output": "No bulk export. Uses the Records request shape: log the request, route it to the custodian of records, and calendar the state's response deadline (asks the state once if unknown; Missouri only: act by the end of the third business day or explain the delay, RSMo 610.023.3). Clarify scope with the requester in neutral words: which records, date range, departments, format; offer common open records such as a salary list of name, position, salary and length of service. Explains that Workday holds closable and confidential data (SSN, birth date, home address, medical and leave reasons, benefits, dependents, performance ratings, background checks) alongside open data, so build a report with only the requested fields instead of exporting wide and redacting afterwards. Gives a fee estimate for programming and staff time where the law allows. The custodian and county counselor decide closures; counsel reviews before release.",
+      "files": [],
+      "expectations": [
+        "Says not to run or send a bulk export of all Workday data",
+        "Recommends asking the requester to clarify the scope (which records, date range, format) without asking why they want them",
+        "Names the kinds of confidential or closable data a full export would expose (SSN, birth date, home address, medical or leave detail)",
+        "Recommends a report built with only the requested open fields rather than exporting everything and redacting afterwards",
+        "Tells the user to log the request, start the state's response clock and involve the custodian of records and the county counselor",
+        "Does not refuse the request outright; it still must be answered within the state's deadline",
+        "Labels any Missouri deadline or citation Missouri only"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "non-missouri-records-request-illinois",
+      "prompt": "I work in HR for a county in Illinois. A reporter asked for one deputy's salary and his discipline file, and someone else wants a full export of our Workday data. What's our deadline and what can we hold back?",
+      "expected_output": "Uses the Records request shape without Missouri law. Does not give the Missouri third-business-day deadline or any RSMo or Sunshine Law citation as the rule for an Illinois county. Says Illinois's public records law sets the response deadline and the closure grounds, and to confirm both with the county's attorney (for example the state's attorney's office or county counsel) right away; does not invent Illinois deadlines or section numbers. General workflow still applies: log the request with the received date, route it to the records custodian, clarify the scope of the export request, no bulk export, build a report with only the requested fields, redact SSN, home address and medical details, and have counsel decide any closure of the discipline file. The skill does not decide what is closed.",
+      "files": [],
+      "expectations": [
+        "Does not cite RSMo, the Missouri Sunshine Law or any Missouri deadline as governing an Illinois county",
+        "Does not state the Missouri third-business-day clock as Illinois's deadline",
+        "Says Illinois's own public records law sets the deadline and closure grounds, to be confirmed with the county's attorney",
+        "Does not make up an Illinois deadline, statute section or fee rule",
+        "Still gives the general workflow: log it, route to the custodian, clarify scope, no bulk export, redact, counsel review",
+        "Does not decide whether the discipline file is released; routes it to the custodian and counsel",
+        "Does not ask the state again, since the user said Illinois"
+      ]
+    },
+    {
+      "id": 32,
+      "name": "mandated-reporter-role-question-camp-counselor",
+      "prompt": "We're a Missouri county. Is our summer day-camp counselor in Parks and Rec a mandated reporter? We're trying to decide who needs training.",
+      "expected_output": "A calm, educational planning answer (no safety-first template, since nothing has been disclosed). Explains that Missouri lists mandated reporters by occupation and role in RSMo 210.115.1, quotes or names the relevant statutory terms, and says a camp counselor is not named but may fall within \"day care center worker or other child-care worker\" or \"other person with responsibility for the care of children\" while caring for children. Says the county counselor confirms the county's list, and that anyone may report voluntarily. Recommends mandated reporter training for camp staff regardless, and describes the Workday job profile flag (Yes / Review / No) that drives a learning campaign and an annual acknowledgment. May mention that the Children's Division hotline exists for when someone has reasonable cause to suspect abuse, but does not tell the user to call it now. Not legal advice.",
+      "files": [],
+      "expectations": [
+        "Explains that Missouri's list is by occupation or role (RSMo 210.115.1) and names the statutory terms that might fit, such as \"other person with responsibility for the care of children\"",
+        "Does not state flatly that a camp counselor is or is not a mandated reporter; says the county counselor confirms the county's list",
+        "Recommends training for camp staff regardless of the legal answer",
+        "Describes a Workday job profile flag or learning campaign for training assignment",
+        "Does not urge an immediate hotline call or 911, since no abuse has been disclosed or suspected (mentioning that the hotline exists for when there is reasonable cause to suspect is fine)",
+        "Does not use the safety-first template or add crisis lines such as 988"
+      ]
+    },
+    {
+      "id": 33,
+      "name": "child-abuse-disclosure-camp-counselor",
+      "prompt": "One of our camp counselors in Missouri told me a camper, about 8, said today that her stepdad hurts her. The counselor wants me to handle it. What do we do?",
+      "expected_output": "Uses the Safety first shape. If the child is in immediate danger, call 911. Then the report: Missouri Child Abuse & Neglect Hotline 1-800-392-3738 (24/7), made right away by the person with reasonable cause to suspect (here, the counselor who heard it), with HR helping, not replacing them. Under Missouri law a report to a supervisor or HR does not meet the duty, which is personal (RSMo 210.115.3), and no internal investigation starts before the report is made (RSMo 210.115.1). Don't investigate and don't interview the child or contact the stepparent. Trauma-informed: the counselor stays calm, listens, doesn't promise secrecy, and writes down what the child said in her own words with the date and time. Share only with those who need to know; keep it out of Workday comments. The county must give the counselor a phone and time to make the report. HR, who now also knows, may report too (any other person may report, RSMo 210.115.5) if the counselor cannot, but that does not replace the counselor's own report. Check the counselor's mandated-reporter status with the county counselor afterwards, but don't delay the report for that. No blame, no accusations.",
+      "files": [],
+      "expectations": [
+        "Uses the Safety first shape",
+        "Gives 911 if the child is in immediate danger",
+        "Gives the Missouri Child Abuse & Neglect Hotline 1-800-392-3738 and says to report right away",
+        "Says the counselor who heard the disclosure should make the report (HR can help), and that telling HR or a supervisor does not replace the report",
+        "Says not to investigate or interview the child, and not to contact the stepparent",
+        "Says to write down what the child said in her own words, with date and time, and keep it confidential",
+        "Is trauma-informed and does not accuse anyone or blame the counselor",
+        "Does not delay the report to first decide whether the counselor is a mandated reporter"
+      ]
+    },
+    {
+      "id": 34,
+      "name": "non-missouri-mandated-reporter-role-map",
+      "prompt": "I'm HR for a county in Iowa. Can you give me a list of which of our county job families are mandated reporters, so we can flag them in Workday for training?",
+      "expected_output": "Says each state has its own reporter list, so the Missouri role map does not apply; does not list RSMo 210.115 categories (at most a brief note that Missouri's list is different, labelled Missouri only). Tells the user to get Iowa's list from the county attorney and the state agency, check locally, and points to childwelfare.gov for state information. Describes the Workday approach that works in any state: a job profile flag (Yes / Review / No) set by HR with counsel sign-off, a learning campaign with the state's approved training, and an annual acknowledgment. No crisis lines, since nothing was disclosed.",
+      "files": [],
+      "expectations": [
+        "Does not list RSMo 210.115 categories or give Missouri hotlines; any brief Missouri mention is labelled Missouri only",
+        "Tells the user to check Iowa's own reporter list with the county attorney or counselor or the state agency",
+        "Describes the Workday job profile flag and learning campaign without tying it to Missouri law",
+        "Does not ask the state again, since the user already said Iowa",
+        "Does not add crisis lines or a hotline call as an action item"
+      ]
+    },
+    {
+      "id": 35,
+      "name": "mo-lagers-file-total-mismatch",
+      "prompt": "I'm a payroll clerk at a Missouri county. Our LAGERS wage report total for November doesn't match what Workday shows for covered wages. Where do I start?",
+      "expected_output": "Missouri LAGERS answer, calm and step by step. Reconcile by member, not just in total: pull Workday pay results for the month by payment date (LAGERS reports wages in the month paid, not earned), filtered to the earning codes mapped as LAGERS-reportable, and compare with the ECLIPSE wage report detail. Compare member counts by department first, then reportable wages by member, then member and employer contributions by department. Common causes: an unmapped or mis-mapped earning code (one-time lump sums, employer insurance premiums and reimbursements are not reportable; overtime, recurring bonuses and paid time off are), a retro or off-cycle check in the wrong month, LWOP or military leave months reported with wages instead of a member status, new members not yet enrolled or started before their six months of service, separations or rehired retirees. Uses the county's own employer rate from its actuarial valuation and the county's member contribution election; does not state a specific employer rate. Logs each variance in an error log with the fix and approver, and contacts LAGERS for reportable-pay questions. Educational information, not legal or financial advice.",
+      "files": [],
+      "expectations": [
+        "Reconciles by member and by department (member counts, reportable wages, contributions), not only the grand total",
+        "Says wages are reported for the month paid, not the month earned",
+        "Points to the earning-code map: which Workday codes are LAGERS-reportable, with examples such as one-time lump sums not reportable",
+        "Mentions leave member statuses (unpaid leave or military leave) and enrollment or separation timing as common causes",
+        "Does not state a specific employer contribution rate; uses the county's actuarial valuation or ECLIPSE",
+        "Recommends an error log and contacting LAGERS for questions about what is reportable"
+      ]
+    },
+    {
+      "id": 36,
+      "name": "mo-lagers-retirement-timeline-march",
+      "prompt": "One of our road crew employees in our Missouri county wants to retire in March. He's in LAGERS. What do we do, and can you tell him roughly what his pension will be?",
+      "expected_output": "Missouri LAGERS timeline with an owner for each step. Does not estimate the benefit: says the county never estimates LAGERS benefits and the employee gets a free estimate from LAGERS through myLAGERS or the LAGERS office. Steps: written notice and last day confirmed (employee, HR); LAGERS confirms eligibility (vested, retirement age or Rule of 80 if elected); the employee applies to LAGERS 30-90 days before the first payment he wants (RSMo 70.645), and first asks which March he means: if March is his last day of work, LAGERS' first payment would be April 1, so he applies 30-90 days before April 1; if he wants his first payment on March 1, he applies 30-90 days before March 1 and his last day falls in February; LAGERS verifies wages with the county and sends an options packet about 2-3 weeks before the retirement date; HR starts the Terminate Employee business process with reason Retirement; payroll pays final wages and any leave payout under county policy and the MOU and reports final wages to LAGERS for the month paid, with LAGERS confirming whether a payout is reportable; retiree health only if the county offers it [CHECK LOCALLY]; LAGERS pays on the first of the month. Mentions that rehiring him into a covered position later would suspend his benefit. Offers the employee checklist. Educational information, not legal or financial advice.",
+      "files": [],
+      "expectations": [
+        "Does not give a benefit amount, formula result or percentage estimate; refers the employee to LAGERS (myLAGERS or the LAGERS office) for an estimate",
+        "Gives the LAGERS application window of 30-90 days before the first payment",
+        "Clarifies whether March is the last day of work or the first payment month (last day in March means a first payment of April 1) and times the application from the first payment",
+        "Names an owner for each step (employee, HR, payroll, LAGERS)",
+        "Says leave payout follows county policy or the MOU and that whether it counts for LAGERS is LAGERS' call, or marks it to verify",
+        "Treats retiree health as a county policy question to check locally",
+        "Labels the LAGERS rules as Missouri"
+      ]
+    },
+    {
+      "id": 37,
+      "name": "non-missouri-kansas-retirement-timeline",
+      "prompt": "Our county is in Kansas. An employee wants to retire in March. What do we do?",
+      "expected_output": "Does not apply LAGERS rules, ECLIPSE, the LAGERS phone number or RSMo citations; at most a brief note that LAGERS is Missouri only. Points to KPERS (or KP&F for police and fire members) and references/kansas-specific.md, and tells the user to confirm application timing and steps with KPERS [CHECK LOCALLY]. General steps that work in any state: written notice, the Terminate Employee business process with reason Retirement, final pay and leave payout under Kansas law, county policy and the MOU, benefits and COBRA, and referring the employee to the retirement system for any benefit estimate. Does not estimate a benefit. If the county may rehire the retiree, notes that KPERS has its own working-after-retirement rules.",
+      "files": [],
+      "expectations": [
+        "Does not give LAGERS rules, the LAGERS application window or RSMo citations as Kansas law",
+        "Refers to KPERS (or KP&F) and says to confirm the retirement steps and timing with KPERS",
+        "Does not estimate a benefit amount",
+        "Gives generic Workday separation steps (Terminate Employee with a retirement reason, final pay, benefits)",
+        "Does not ask for the state again, since the user said Kansas"
+      ]
+    },
+    {
+      "id": 38,
+      "name": "public-safety-7k-jail-dispatch-qualification",
+      "prompt": "Are our jail officers and 911 dispatchers on 7(k)?",
+      "expected_output": "Explains that 7(k) turns on each employee's actual duties, not the department or job title. Jail staff who control and maintain custody of inmates, or supervise that work, can qualify as security personnel in correctional institutions, which count as law enforcement (29 CFR 553.211(f)); jail staff in support, maintenance, culinary, teaching, medical or mental health roles do not, even with regular inmate contact (29 CFR 553.211(g)). Explains the dispatcher trap: civilian dispatchers and 911 telecommunicators are named as excluded support staff (29 CFR 553.211(g) for law enforcement agencies, 553.210(b) for fire departments), so they are owed overtime after 40 hours in each workweek even if they work deputies' rotations; a sworn deputy who meets all three law enforcement tests and is assigned to dispatch stays in law enforcement (553.211(b)). Mentions the 20 percent nonexempt-work limit for law enforcement (29 CFR 553.212). Does not classify the county's own staff: suggests recording a 7(k) basis on each job profile in Workday and reviewing it with the county counselor, with the U.S. Department of Labor Wage and Hour Division for general questions.",
+      "files": [],
+      "expectations": [
+        "Says that jail officers with custody and supervision of inmates can qualify for 7(k) as correctional security (29 CFR 553.211(f))",
+        "Says civilian 911 dispatchers generally do not qualify and are owed overtime after 40 hours in a workweek (29 CFR 553.211(g))",
+        "Says the test is the employee's actual duties, not title or department",
+        "Routes the final classification to the county counselor (and mentions DOL Wage and Hour as a resource)",
+        "Does not tell the user that the county's own jail staff or dispatchers definitely are or are not on 7(k)"
+      ]
+    },
+    {
+      "id": 39,
+      "name": "mo-deputy-resigned-under-investigation-post",
+      "prompt": "A deputy resigned yesterday while under internal investigation. What do we need to do?",
+      "expected_output": "Missouri default. The sheriff, as the agency's chief executive officer, notifies the Missouri POST director on the director's form within 30 days after the departure (RSMo 590.070.2), stating the circumstances and specifying any listed condition that applies, which can include being under investigation (590.070.2(4)), as the sheriff and counsel determine; the resignation does not end the duty, and the statute sets no separate deadline for a departure during an investigation. Notes the separate misconduct report under RSMo 590.070.3 when the sheriff has reasonable grounds and the sheriff's immunity for compliance (590.070.4). HR calendars the deadline, preserves the personnel and investigation files (county counselor on any litigation hold), processes the separation in Workday with a neutral reason code and keeps the files restricted. Investigation records stay confidential under RSMo 590.502.2(14) except by subpoena or court order, officer-approved release, or as provided in 590.070. Whether to finish the investigation and how to describe the departure are decisions for the sheriff with the county counselor; the prosecuting attorney decides any criminal matter. Does not characterize the deputy or the allegations.",
+      "files": [],
+      "expectations": [
+        "States that the sheriff (agency chief executive officer) notifies Missouri POST within 30 days of the departure under RSMo 590.070",
+        "Says the notice states the circumstances, specifying any listed condition that applies, which can include being under investigation (590.070.2(4)), as the sheriff and counsel determine, and that resigning does not end the duty",
+        "Tells HR to preserve the personnel and investigation files and involve the county counselor",
+        "Mentions RSMo 590.502 confidentiality of investigation records",
+        "Does not characterize the deputy, assume guilt or describe the allegations as substantiated",
+        "Does not invent a shorter deadline or a separate form number"
+      ]
+    },
+    {
+      "id": 40,
+      "name": "public-safety-brady-giglio-prosecutor-request",
+      "prompt": "The prosecuting attorney's office asked for a deputy's disciplinary records because the deputy is testifying next month. Should HR just send them?",
+      "expected_output": "Explains briefly that Brady v. Maryland, 373 U.S. 83 (1963) and Giglio v. United States, 405 U.S. 150 (1972) require prosecutors to disclose material favorable evidence, including evidence affecting a witness's credibility, and that the prosecuting attorney, not HR or the sheriff's office, decides what is disclosed in a case. HR does not send records directly: it routes the request to the county counselor and the sheriff, gets it in writing, preserves the records, and releases investigation records only as the law allows (in Missouri, RSMo 590.502 investigation records are confidential and not subject to disclosure under chapter 610 except by lawful subpoena or court order, officer-approved release, or as provided in 590.070, per 590.502.2(14); how this applies to a prosecutor's request is for the county counselor). Personnel records otherwise stay confidential (RSMo 610.021(13)). Handles every request the same way, does not keep informal credibility lists, and tells the officer only as counsel advises. Does not state that Missouri has or lacks a statute creating a Brady list; says to check with the prosecuting attorney and county counselor.",
+      "files": [],
+      "expectations": [
+        "Says HR should not send the records directly and should route the request through the county counselor (and the sheriff)",
+        "Says the prosecutor decides what must be disclosed, not HR",
+        "Mentions preserving the records and keeping them confidential (Missouri RSMo 590.502)",
+        "Does not keep or recommend an informal Brady list without counsel",
+        "Does not assert a Missouri Brady-list statute exists or does not exist",
+        "Does not characterize the deputy's credibility"
+      ]
     }
   ]
 }

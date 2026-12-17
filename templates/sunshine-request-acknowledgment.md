@@ -12,7 +12,7 @@
 | Category | routine |
 | Missouri only | Yes |
 | Records category | General HR |
-| Ledger facts | `sunshine-3-business-day-response`, `mo-sunshine-rsmo-610` |
+| Ledger facts | `sunshine-3-business-day-response`, `mo-sunshine-rsmo-610`, `sunshine-610-026-withdrawn-90-150-days` |
 
 ## Letter
 
@@ -41,6 +41,9 @@ FOR EXAMPLE BY EMAIL].
 
 [FEE ESTIMATE UNDER THE COUNTY'S SUNSHINE POLICY, OR "We do not expect any fees."]
 
+[CLARIFICATION PARAGRAPH: KEEP ONLY IF ASKING THE REQUESTER TO CLARIFY; OTHERWISE DELETE IT]
+To help us respond, please tell us [WHAT NEEDS CLARIFYING, FOR EXAMPLE THE DATE RANGE OR DEPARTMENTS]. If we do not receive a response within 90 days of this request for clarification, or within 150 days if the requested fees are greater than $1,000, your request will be considered withdrawn (Missouri, RSMo 610.026).
+
 If any part of a record is closed or redacted, we will tell you which records and the
 legal reason when we respond.
 
@@ -61,6 +64,16 @@ Sincerely,
 - Pull only what was requested. Separate open fields (names, positions, salaries, lengths of
   service) from records the county may close, and redact SSNs, medical information and home
   addresses (`references/missouri-specific.md`).
+- Clarification, Missouri: if this letter asks the requester to clarify the request, keep the
+  clarification paragraph. Missouri law requires a request for clarification to include notice
+  that the request is considered withdrawn if no response comes within the statutory period
+  (RSMo 610.026.2(2)). Delete the paragraph if nothing needs clarifying.
 - The county counselor decides any closure before release. Don't state a closure reason in
   this letter until the counselor has reviewed it.
+- Next letters, Missouri: if the date given here slips, send
+  `templates/records-request-delay.md` before it passes; for a fee estimate, use
+  `templates/records-request-cost-estimate.md`; when the records go out, use
+  `templates/records-request-fulfilled.md` or, if the custodian and the county counselor closed
+  anything, `templates/records-request-partially-closed.md`. The full workflow is in
+  `references/open-records-requests.md`.
 - Counties outside Missouri: do not use this letter. Check your state's public records law.

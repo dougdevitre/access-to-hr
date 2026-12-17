@@ -38,6 +38,32 @@ corrections to facts are the most valuable contribution.
     heading: CI fails when the claim states a number that no match string contains. Set
     `recheck_on` to the date the rule next changes and name the `cycle` (see the ledger's
     `$comment`); when you re-verify a fact, move `recheck_on` to the next cycle.
+12. **No new unledgered numbers.** `scripts/scan-unledgered.mjs` reads every dollar amount,
+    deadline ("15 calendar days", "within 24 hours", "at least 3 years", "thirty (30) days"),
+    RSMo / CFR / U.S.C. citation and phone number in SKILL.md, `references/`, `templates/` and
+    the eval expectations. Each must be one of:
+    - stated by a match string (or value) of a ledger fact that lists that file. A citation or
+      phone number counts anywhere in the file (a section covers its subsections, but
+      "RSMo Chapter 287" covers no section of chapter 287). A dollar amount or deadline counts
+      only in the paragraph, list item or table row where that match string sits: the same
+      figure elsewhere in the file needs its own match string;
+    - in a paragraph, list item or table row marked `[VERIFY: <what to check>]` or
+      `[CHECK LOCALLY: ...]` (the literal `[VERIFY: ...]` that explains the convention does
+      not count); or
+    - not a legal claim at all (a KPI target, a report window, an illustrative example) and
+      listed in `facts/not-legal.json` with a `count` and a reason. An entry covers only that
+      many occurrences, so a legal use of the same number still fails.
+
+    Numbers that predate the scan are in `facts/unledgered-baseline.json`; CI fails when a
+    token is not there or its count goes up, and also when an entry is now covered or its count
+    goes down, so the baseline only shrinks. When you ledger a baselined number, delete its
+    entry (or run `node scripts/scan-unledgered.mjs --write-baseline`, which refuses to write
+    a baseline that grows). On a pull request CI also compares the baseline with the target
+    branch's and fails on any added entry or higher count. Only a change to the extractor
+    itself may grow it (`--write-baseline --allow-growth`, and the `baseline-growth-approved`
+    label on the pull request); reviewers check every added entry and reject growth from
+    anything else. Lines with a URL under a "## Sources" heading, URLs themselves and the short
+    codes 911, 988 and 711 are not scanned.
 
 See [MAINTENANCE.md](MAINTENANCE.md) for the yearly refresh calendar.
 
@@ -54,9 +80,11 @@ CI checks all of these. Run them locally first:
 ```bash
 pip install pyyaml
 python3 .github/scripts/check-skill-references.py .
-node --test scripts/test/*.test.mjs           # ledger, Missouri-label, eval, template and zip-build tests
+node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, eval, template and zip-build tests
 node scripts/check-facts.mjs                  # fact ledger: in date, values present
 node scripts/check-mo-labels.mjs              # Missouri-only law is labelled Missouri
+node scripts/scan-unledgered.mjs              # no legal number outside the ledger (--report for per-file counts)
+node scripts/scan-unledgered.mjs --base-baseline <file>   # also fail if the baseline grew against <file> (CI does this on PRs)
 python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr
 scripts/build-skill-zip.sh                    # builds dist/workday-county-hr.zip
 ```

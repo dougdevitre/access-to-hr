@@ -16,7 +16,7 @@
 
 ## What this is
 
-This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 32 reference files that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
+This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 35 reference files that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
 
 - Step-by-step Workday navigation paths for common HR transactions
 - Government-specific rules: civil service due process, MOUs and CBAs, position control, FLSA § 7(k), EEO-4, Weingarten rights
@@ -44,16 +44,16 @@ It is written for **county and local government** HR. Private employers can use 
 |---|---|
 | Hiring and onboarding | `recruiting`, `job-classification`, `onboarding`, `seasonal-temp-workforce` |
 | Pay and time | `compensation`, `time-tracking-payroll`, `dei-pay-equity`, `hr-budget-finance` |
-| Leave and benefits | `leave-absence`, `benefits`, `workers-compensation` |
-| Performance and relations | `performance`, `employee-relations`, `labor-relations` |
+| Leave and benefits | `leave-absence`, `benefits`, `lagers-reporting-retirement` (Missouri LAGERS reporting and retirement timeline), `workers-compensation` |
+| Performance and relations | `performance`, `employee-relations`, `labor-relations`, `mandated-reporters` (Missouri role map) |
 | Separation | `offboarding-separation` |
-| Compliance and records | `compliance`, `records-management`, `missouri-specific`, `kansas-specific` |
+| Compliance and records | `compliance`, `records-management`, `open-records-requests`, `missouri-specific`, `kansas-specific` |
 | Public safety | `public-safety-hr`, `emergency-management-hr` |
 | Workday administration | `system-administration`, `implementation-optimization`, `vendor-hr-technology`, `change-management-adoption` |
 | Leadership and planning | `hr-director-playbook`, `workforce-planning`, `hr-kpi-baseline`, `learning-development`, `hr-communications` |
 | Answer format | `response-templates` |
 
-[`templates/`](templates/) holds five letter and notice drafts (interview invitation, conditional offer, accommodation meeting invitation, Missouri Sunshine Law request acknowledgment, separation benefits information). Each is a draft for HR or counsel review, not legal advice; see [`templates/README.md`](templates/README.md).
+[`templates/`](templates/) holds nine letter and notice drafts (interview invitation, conditional offer, accommodation meeting invitation, separation benefits information, and five Missouri Sunshine Law records-request letters: acknowledgment, further delay, cost estimate, fulfilled and partially closed). Each is a draft for HR or counsel review, not legal advice; see [`templates/README.md`](templates/README.md).
 
 All of these files are in [`references/`](references/). [`SKILL.md`](SKILL.md) has the full directory and tells Claude when to load each one.
 
@@ -114,7 +114,7 @@ Employment law and benefit limits change every year: IRS and ACA figures in Janu
 
 | Workflow | What it checks | Fails the build when |
 |---|---|---|
-| [CI](.github/workflows/ci.yml) | The one required check, on every pull request and push to `main`: unit tests, the fact ledger, the Missouri-label lint, the `SKILL.md` frontmatter (claude.ai upload rules) and the zip build | Any of those fails |
+| [CI](.github/workflows/ci.yml) | The one required check, on every pull request and push to `main`: unit tests, the fact ledger, the Missouri-label lint, the unledgered-number scan (a dollar amount, deadline, citation or phone number in the skill or an eval expectation that no ledger fact states, beyond the shrink-only baseline in `facts/unledgered-baseline.json`, which on a pull request may not grow against the target branch), the `SKILL.md` frontmatter (claude.ai upload rules) and the zip build | Any of those fails |
 | [Skill references](.github/workflows/skill-references.yml) | Every reference file named in `SKILL.md` exists, every file in `references/` is listed, and `evals/cases.json` is valid. Also packages the skill. | A path is missing, a file is unlisted, or an eval case is broken. Missing Checked dates and open `[VERIFY]` items show as warnings only. |
 | [Link check](.github/workflows/link-check.yml) | Every external link in the docs still works | A pull request adds a broken link. The monthly run opens an issue instead. |
 | [Skill package](.github/workflows/skill-package.yml) | Builds `workday-county-hr.zip` with `scripts/build-skill-zip.sh` and attaches it to the run; on `main` it republishes the zip on the `skill-latest` release | The build fails |
@@ -127,9 +127,10 @@ Run the same checks locally:
 ```bash
 python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr   # needs: pip install pyyaml
 python3 .github/scripts/check-skill-references.py .
-node --test scripts/test/*.test.mjs           # ledger, Missouri-label, eval and zip-build tests
+node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, eval and zip-build tests
 node scripts/check-facts.mjs                  # fact ledger: in date, values present
 node scripts/check-mo-labels.mjs              # Missouri-only law is labelled Missouri
+node scripts/scan-unledgered.mjs              # no legal number outside the ledger
 ```
 
 ## Contributing

@@ -27,6 +27,7 @@ Build one list of every required training, with its authority and frequency.
 | Commercial driver's license (CDL) and drug/alcohol program | Supervisors of CDL drivers; CDL drivers | Supervisors of CDL drivers: at least 60 minutes of training on alcohol misuse plus at least 60 minutes on controlled substances use, covering the signs supervisors use to decide on reasonable-suspicion testing; once, recurrent training not required (49 CFR 382.603). The drivers themselves must receive the employer's educational materials and policy before testing starts or when hired or transferred into a CDL position (49 CFR 382.601); confirm the program details with the county's designated employer representative (DER) |
 | Information security awareness | All system users | County IT policy; CJIS for criminal justice access |
 | Missouri Sunshine Law / records | Records custodians, supervisors | County policy |
+| Mandated reporter training (Missouri) | Roles flagged Yes or Review on the job profile | RSMo 210.115.1 and 192.2405.1(2); role map and Workday flag in references/mandated-reporters.md |
 | Grant-specific training | Grant-funded positions | Grant agreement |
 
 ---
@@ -68,7 +69,7 @@ Build one list of every required training, with its authority and frequency.
 | Program | Description |
 |---|---|
 | Individual development plans | Manager and employee agree on 1–3 goals each year (Performance > Goals) |
-| Tuition assistance | Written policy: eligible courses, caps, repayment if the employee leaves. For tax treatment of educational assistance (Section 127), see IRS Publication 15-B: up to $5,250 a year under a qualifying program can be excluded from wages, and the exclusion can cover employer payments of student loans (IRS Publication 15-B, 2026). Amounts over $5,250 are generally taxable unless another exclusion applies |
+| Tuition assistance | Written policy: eligible courses, caps, repayment if the employee leaves. For tax treatment of educational assistance (Section 127), see IRS Publication 15-B: up to $5,250 a year (2026) or $5,400 a year (2027, Rev. Proc. 2026-35) under a qualifying program can be excluded from wages, and the exclusion can cover employer payments of student loans (IRS Publication 15-B, 2026). Amounts over the annual limit are generally taxable unless another exclusion applies |
 | Job rotation and stretch assignments | Short assignments in another department to build skills |
 | Mentoring | Pair new supervisors with experienced ones for 6–12 months |
 | Internal certifications | County-specific skills (permitting system, budgeting) |

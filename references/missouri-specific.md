@@ -124,7 +124,9 @@ From the current text of RSMo Chapter 610 (revisor.mo.gov; 610.021 as effective 
 
 Workday report outputs (headcount, salary lists) are often requested. Build a "Sunshine
 salary list" report that contains only the open fields, so staff never export extra data by
-accident.
+accident. The full Missouri request playbook (fees under RSMo 610.026, separating open from
+closed material, the field spec for that report, and the letter drafts) is in
+references/open-records-requests.md, "Missouri — Sunshine Law Request Playbook".
 
 ---
 
@@ -149,7 +151,7 @@ county policy can give more, not less.
 | Jury service | An employer may not terminate, discipline, threaten or take adverse action against an employee because the employee received or responded to a jury summons. The employer may not require or request that the employee use annual, vacation, personal or sick leave for time spent responding to the summons, in jury selection or serving on a jury. The statute does not itself require paid jury leave; pay follows county policy/MOU. A discharged employee may sue within 90 days of discharge for lost wages, other damages and reinstatement, with a reasonable attorney's fee if the employee prevails. | RSMo 494.460 |
 | Time off to vote | RSMo 115.639: three hours off while the polls are open on election day. The employee must request the leave before election day; the employer may choose which 3 hours. Not required if the employee has 3 successive hours while the polls are open when not working for the employer. The absence is not a reason for discharge, and an employee who votes may not be disciplined or have pay deducted for it. A violation is a class four election offense. | RSMo 115.639 |
 | Crime victim / witness leave | An employer may not discharge or discipline a witness, victim or victim's immediate family member for honoring a subpoena to testify in, attending, or helping prepare for a criminal proceeding, or require them to use vacation, personal or sick leave for it. Applies automatically to victims of dangerous felonies, first-degree murder, voluntary manslaughter, chapter 566 offenses, attempts at those crimes, and domestic assault; for victims of other crimes and for witnesses, it applies upon written request. The section does not define "employer" and names no exemption for counties; whether it applies to the county, and what remedy is available, are questions for county counsel. Treat these requests as protected and route doubts to county counsel. | RSMo 595.209.1(14) |
-| Domestic and sexual violence leave (VESSA) | Covers the state and political subdivisions. Unpaid leave: employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period (RSMo 285.630). May be intermittent or on a reduced schedule. 48 hours' notice unless not practicable; for an unscheduled absence, no action may be taken if the employee provides certification within a reasonable time after the employer asks. Employer may require certification: a sworn statement plus professional documentation, a police or court record, or other corroborating evidence. Group health coverage continues during leave (premiums recoverable only if the employee fails to return for a reason other than the violence or circumstances beyond their control, RSMo 285.635). On return, restore the employee to the same or an equivalent position (RSMo 285.630.8). Keep all information strictly confidential unless the employee consents in writing or law requires disclosure. Employers must also make reasonable safety accommodations unless they cause undue hardship (RSMo 285.650). Give every new hire the DOLIR-approved notice summarizing these rights when employment starts (RSMo 285.665). | RSMo 285.625–285.670 |
+| Domestic and sexual violence leave (VESSA) | Covers the state and political subdivisions. Unpaid leave: employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period (RSMo 285.630). The statute sets no leave amount for an employer with fewer than 20 employees, so a county that small should ask counsel how much leave applies. May be intermittent or on a reduced schedule. 48 hours' notice unless not practicable; for an unscheduled absence, no action may be taken if the employee provides certification within a reasonable time after the employer asks. Employer may require certification: a sworn statement plus professional documentation, a police or court record, or other corroborating evidence. Group health coverage continues during leave (premiums recoverable only if the employee fails to return for a reason other than the violence or circumstances beyond their control, RSMo 285.635). On return, restore the employee to the same or an equivalent position (RSMo 285.630.8). Keep all information strictly confidential unless the employee consents in writing or law requires disclosure. Employers must also make reasonable safety accommodations unless they cause undue hardship (RSMo 285.650). Give every new hire the DOLIR-approved notice summarizing these rights when employment starts (RSMo 285.665). | RSMo 285.625–285.670 |
 
 Until county counsel answers the crime victim / witness question, handle those requests under
 the county's written policy and MOU. Route disputes, or any question about how these interact
@@ -173,7 +175,8 @@ county elected.
 - Treat LAGERS plan documents and LAGERS staff as the authority; do not restate benefit
   formulas from memory.
 - Workday tasks: correct eligibility flags on hire, accurate reporting of covered wages, and a
-  monitored integration. See references/benefits.md.
+  monitored integration. See references/benefits.md, and references/lagers-reporting-retirement.md
+  for the monthly reconciliation and the retirement timeline.
 - Current LAGERS minimum service hours for membership eligibility: the employer's election of 1,500, 1,250 or 1,000 hours per year.
 - Membership: each employer also chooses which departments to cover (at minimum a general department).
   Vesting is 5 years (60 months) of credited service (LAGERS, Eligibility).
@@ -189,14 +192,21 @@ county elected.
 
 Missouri law requires it: "All public employers shall enroll and actively participate in a
 federal work authorization program" (RSMo 285.530.3). A "public employer" is "every department, agency, or instrumentality of the state or political subdivision of the state" (RSMo 285.525(9)), so counties and all county departments and offices are covered. Contractors
-on county contracts or grants over $5,000 must give the county, at least annually, a sworn affidavit with documentation of E-Verify enrollment and participation, and an affidavit that they do not knowingly employ unauthorized aliens; the enrollment requirement is suspended for 15 working days during or immediately after an emergency such as a major storm, flood or tornado (RSMo 285.530.2). The county must keep a copy of each dated E-Verify verification report (RSMo 285.530.4). HB 2366 & 2511 (effective Aug. 28, 2026) changed only subsection 5: a general contractor or subcontractor is now liable when it knows its direct subcontractor employs unauthorized aliens, and must cooperate with Attorney General investigations. The public-employer duty (subsection 3) and the contractor affidavit (subsection 2) did not change. E-Verify
+on county contracts or grants over $5,000 must give the county a sworn affidavit with documentation of E-Verify enrollment and participation, and an affidavit that they do not knowingly employ unauthorized aliens, in each case for the employees working on the contracted services; contractors "shall only be required to provide the affidavits ... on an annual basis", so the county may require them once a year; the enrollment requirement is suspended for 15 working days during or immediately after an emergency such as a major storm, flood or tornado (RSMo 285.530.2). The county must keep a copy of each dated E-Verify verification report (RSMo 285.530.4). HB 2366 & 2511 (effective Aug. 28, 2026) changed only subsection 5: a general contractor or subcontractor is now liable when it knows its direct subcontractor employs unauthorized aliens, and must cooperate with Attorney General investigations. The public-employer duty (subsection 3) and the contractor affidavit (subsection 2) did not change. E-Verify
 supplements Form I-9; it does not replace it. See references/compliance.md.
 
 ---
 
 ## Missouri — Peace Officers (POST)
 
-Missouri POST licensing and continuing education are covered in references/public-safety-hr.md.
+Missouri POST licensing and continuing education are covered in references/public-safety-hr.md, along with
+the POST notice when an officer leaves (including during an investigation) and Brady/Giglio record requests.
+
+---
+
+## Missouri — Mandated Reporters
+
+Which county roles must report child abuse or neglect (RSMo 210.115.1) and abuse or neglect of eligible adults and facility residents (RSMo 192.2405.1, 198.070.1), and how to flag them for training in Workday, is covered in references/mandated-reporters.md.
 
 ---
 
@@ -227,6 +237,7 @@ Missouri statute sections cited in this file were re-read on revisor.mo.gov on 2
 - EEOC, Time Limits for Filing a Charge: https://www.eeoc.gov/time-limits-filing-charge
 - RSMo 610.021 (closed meetings and records): https://revisor.mo.gov/main/OneSection.aspx?section=610.021
 - RSMo 610.023 (custodian; response deadline): https://revisor.mo.gov/main/OneSection.aspx?section=610.023
+- RSMo 610.026 (fees; as effective 8/28/2025), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.026
 - Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf
 - Missouri DSS, New Hire Reporting: https://missouriemployer.dss.mo.gov/NewHireInfo.aspx
 - OSHA, State Plans: https://www.osha.gov/stateplans

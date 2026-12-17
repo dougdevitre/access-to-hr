@@ -1,0 +1,269 @@
+{
+  "$comment": "Allowlist for scripts/scan-unledgered.mjs. That scan flags dollar amounts, deadlines, RSMo/CFR/U.S.C. citations and phone numbers in SKILL.md, references/*.md, templates/*.md and the eval expectations that no ledger fact states. List a token here only when it is NOT a legal claim: a KPI target, a report window, a planning horizon, an illustrative example. Each entry needs the file, the token exactly as the scan prints it, a `count` (how many occurrences of that token in that file it covers) and a reason. Occurrences beyond the count are uncovered, so a new use of the same number (say, a legal deadline that happens to equal a KPI target) still fails the scan; raise the count only for another non-legal use, with the reason covering it. An entry that covers fewer occurrences than its count, or none, fails the scan, so lower or remove it when the text changes. Legal numbers belong in facts/ledger.json, not here.",
+  "entries": [
+    {
+      "file": "references/benefits.md",
+      "token": "5 days",
+      "count": 1,
+      "reason": "KPI target (carrier file errors resolved within 5 days), not a legal deadline."
+    },
+    {
+      "file": "references/change-management-adoption.md",
+      "token": "30 days",
+      "count": 1,
+      "reason": "Communication-plan timing (announce a go-live 30 days ahead), not a legal deadline."
+    },
+    {
+      "file": "references/change-management-adoption.md",
+      "token": "7 days",
+      "count": 1,
+      "reason": "Communication-plan timing (reminder 7 days before go-live), not a legal deadline."
+    },
+    {
+      "file": "references/emergency-management-hr.md",
+      "token": "6 months",
+      "count": 1,
+      "reason": "KPI target or report window set by the county, not a legal deadline. (emergency roster exported within 6 months)"
+    },
+    {
+      "file": "references/emergency-management-hr.md",
+      "token": "72 hours",
+      "count": 1,
+      "reason": "KPI target or report window set by the county, not a legal deadline. (EAP activation within 72 hours of a major event)"
+    },
+    {
+      "file": "references/emergency-management-hr.md",
+      "token": "24 hours",
+      "count": 1,
+      "reason": "KPI target or report window set by the county, not a legal deadline. (hazard pay activated within 24 hours of authorization)"
+    },
+    {
+      "file": "references/employee-relations.md",
+      "token": "1 business day",
+      "count": 1,
+      "reason": "KPI target or report window set by the county, not a legal deadline. (complaints acknowledged within 1 business day)"
+    },
+    {
+      "file": "references/employee-relations.md",
+      "token": "30 days",
+      "count": 2,
+      "reason": "KPI target or report window set by the county, not a legal deadline. (investigations closed and accommodation decisions made within 30 days)"
+    },
+    {
+      "file": "references/employee-relations.md",
+      "token": "3 business days",
+      "count": 1,
+      "reason": "KPI target or report window set by the county, not a legal deadline. (accommodation requests acknowledged within 3 business days)"
+    },
+    {
+      "file": "references/hr-communications.md",
+      "token": "$25",
+      "count": 1,
+      "reason": "Illustrative recognition award (a $25 gift card), not a legal figure."
+    },
+    {
+      "file": "references/hr-communications.md",
+      "token": "30 days",
+      "count": 1,
+      "reason": "KPI target or report window set by the county, not a legal deadline. (policy acknowledgments completed within 30 days)"
+    },
+    {
+      "file": "references/hr-director-playbook.md",
+      "token": "90 days",
+      "count": 3,
+      "reason": "Planning horizon (a new director's first 90 days; certifications expiring in 90 days report), not a legal deadline."
+    },
+    {
+      "file": "references/hr-director-playbook.md",
+      "token": "30 days",
+      "count": 3,
+      "reason": "Planning horizon (first 30 days; new hires under 30 days in a report), not a legal deadline."
+    },
+    {
+      "file": "references/hr-director-playbook.md",
+      "token": "5 years",
+      "count": 1,
+      "reason": "Illustrative planning horizon (retirement eligibility within 5 years), labelled in the text as not a sourced figure."
+    },
+    {
+      "file": "references/hr-kpi-baseline.md",
+      "token": "12 months",
+      "count": 1,
+      "reason": "KPI definition (first-year turnover counts separations within 12 months of hire), not a legal deadline."
+    },
+    {
+      "file": "references/hr-kpi-baseline.md",
+      "token": "5 years",
+      "count": 1,
+      "reason": "KPI definition (retirement eligibility within the next 5 years), not a legal deadline."
+    },
+    {
+      "file": "references/implementation-optimization.md",
+      "token": "30 days",
+      "count": 2,
+      "reason": "Project planning (quick wins under 30 days; a time-to-fill target), not a legal deadline."
+    },
+    {
+      "file": "references/implementation-optimization.md",
+      "token": "41 days",
+      "count": 1,
+      "reason": "Illustrative before/after cycle-time example (41 days to 30 days), not a legal figure."
+    },
+    {
+      "file": "references/job-classification.md",
+      "token": "60 days",
+      "count": 1,
+      "reason": "KPI target or report window set by the county, not a legal deadline. (reclassification requests processed within 60 days)"
+    },
+    {
+      "file": "references/job-classification.md",
+      "token": "$0",
+      "count": 1,
+      "reason": "KPI target or report window set by the county, not a legal deadline. ($0 unresolved FLSA reclassification liability)"
+    },
+    {
+      "file": "references/labor-relations.md",
+      "token": "90 days",
+      "count": 1,
+      "reason": "Negotiation planning calendar (start preparing 90 days before an MOU expires), not a legal deadline; the text defers to the MOU's own notice rule."
+    },
+    {
+      "file": "references/labor-relations.md",
+      "token": "60 days",
+      "count": 2,
+      "reason": "Negotiation planning calendar and KPI (open talks 60 days before expiry, 'or per MOU notice requirement'; audit within 60 days), not a legal deadline."
+    },
+    {
+      "file": "references/labor-relations.md",
+      "token": "30 days",
+      "count": 1,
+      "reason": "KPI target or report window set by the county, not a legal deadline. (Workday updated within 30 days of MOU ratification)"
+    },
+    {
+      "file": "references/learning-development.md",
+      "token": "14 days",
+      "count": 1,
+      "reason": "Training reminder schedule (14 days before the due date), not a legal deadline."
+    },
+    {
+      "file": "references/learning-development.md",
+      "token": "3 days",
+      "count": 1,
+      "reason": "Training reminder schedule (3 days before the due date), not a legal deadline."
+    },
+    {
+      "file": "references/learning-development.md",
+      "token": "90 days",
+      "count": 1,
+      "reason": "Report window (certifications expiring in the next 90 days), not a legal deadline."
+    },
+    {
+      "file": "references/learning-development.md",
+      "token": "6 months",
+      "count": 1,
+      "reason": "KPI target or report window set by the county, not a legal deadline. (new supervisors finish the core program within 6 months)"
+    },
+    {
+      "file": "references/onboarding.md",
+      "token": "5 business days",
+      "count": 1,
+      "reason": "Internal lead time (request IT accounts 5 business days ahead), not a legal deadline."
+    },
+    {
+      "file": "references/onboarding.md",
+      "token": "90 days",
+      "count": 1,
+      "reason": "Section heading (The First 90 Days of onboarding), not a legal deadline."
+    },
+    {
+      "file": "references/performance.md",
+      "token": "30 days",
+      "count": 1,
+      "reason": "Practice advice (remind the manager 30 days before a PIP ends; PIPs usually 30, 60 or 90 days), not a legal deadline."
+    },
+    {
+      "file": "references/performance.md",
+      "token": "90 days",
+      "count": 1,
+      "reason": "Practice advice (PIPs usually run 30, 60 or 90 days), not a legal deadline."
+    },
+    {
+      "file": "references/public-safety-hr.md",
+      "token": "4 days",
+      "count": 2,
+      "reason": "Shift-pattern description (4/10 and 48/96 schedules), not a legal deadline."
+    },
+    {
+      "file": "references/public-safety-hr.md",
+      "token": "3 days",
+      "count": 1,
+      "reason": "Shift-pattern description (3/12 and Pitman schedules), not a legal deadline."
+    },
+    {
+      "file": "references/public-safety-hr.md",
+      "token": "2 days",
+      "count": 1,
+      "reason": "Shift-pattern description (48/96: 2 days on, 4 days off), not a legal deadline."
+    },
+    {
+      "file": "references/system-administration.md",
+      "token": "5 business days",
+      "count": 1,
+      "reason": "KPI target or report window set by the county, not a legal deadline. (no integration errors unresolved after 5 business days)"
+    },
+    {
+      "file": "references/workers-compensation.md",
+      "token": "$100",
+      "count": 1,
+      "reason": "KPI unit (WC cost per $100 of payroll), not a legal figure."
+    },
+    {
+      "file": "references/workforce-planning.md",
+      "token": "60 days",
+      "count": 1,
+      "reason": "KPI target or report window set by the county, not a legal deadline. (time to fill under 60 days)"
+    },
+    {
+      "file": "references/job-classification.md",
+      "token": "3 years",
+      "count": 1,
+      "reason": "KPI target: classification specs reviewed within 3 years. An internal review cycle, not a legal deadline."
+    },
+    {
+      "file": "references/public-safety-hr.md",
+      "token": "30 days",
+      "count": 1,
+      "reason": "KPI target: psychological clearance turnaround under 30 days from the conditional offer. Not a legal deadline."
+    },
+    {
+      "file": "references/seasonal-temp-workforce.md",
+      "token": "90 days",
+      "count": 1,
+      "reason": "Report window: a report of workers whose end dates fall in the next 30/60/90 days. Not a legal deadline."
+    },
+    {
+      "file": "references/workers-compensation.md",
+      "token": "30 days",
+      "count": 1,
+      "reason": "KPI: share of claims returning to work within 30 days. A performance measure, not a legal deadline."
+    },
+    {
+      "file": "references/offboarding-separation.md",
+      "token": "1 business day",
+      "count": 1,
+      "reason": "KPI target for Workday termination processing time (Offboarding KPIs table), not a legal deadline."
+    },
+    {
+      "file": "references/public-safety-hr.md",
+      "token": "5 days",
+      "count": 1,
+      "reason": "Shift-pattern description (5/8 traditional schedule: 5 days × 8 hours), not a legal deadline."
+    },
+    {
+      "file": "references/public-safety-hr.md",
+      "token": "28 days",
+      "count": 1,
+      "reason": "Configuration practice note (14- or 28-day work periods are the most common choice), not a legal limit; the legal 7–28 day range is ledgered separately."
+    }
+  ]
+}
