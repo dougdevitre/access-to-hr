@@ -221,7 +221,7 @@ Missouri statute sections cited in this file were re-read on revisor.mo.gov on 2
 - EEOC, Time Limits for Filing a Charge: https://www.eeoc.gov/time-limits-filing-charge
 - RSMo 610.021 (closed meetings and records): https://revisor.mo.gov/main/OneSection.aspx?section=610.021
 - RSMo 610.023 (custodian; response deadline): https://revisor.mo.gov/main/OneSection.aspx?section=610.023
-- Sunshine Law booklet, 2020 edition (hosted on oa.mo.gov; predates 2022–2025 amendments): https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
+- Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf
 - Missouri DSS, New Hire Reporting: https://missouriemployer.dss.mo.gov/NewHireInfo.aspx
 - OSHA, State Plans: https://www.osha.gov/stateplans
 - RSMo 213.010 (MHRA definitions): https://revisor.mo.gov/main/OneSection.aspx?section=213.010

@@ -147,7 +147,7 @@ Checked 2026-10-23.
 - CMS, COBRA fact sheet: https://www.cms.gov/cciio/programs-and-initiatives/other-insurance-protections/cobra_fact_sheet
 - OSHA, State Plans: https://www.osha.gov/stateplans
 - IRS, January 31 wage statement deadline: https://www.irs.gov/newsroom/january-31-wage-statement-deadline-reminder-for-employers
-- Missouri Attorney General, Sunshine Law booklet (2020 edition; predates 2022–2025 amendments to RSMo 610.021 — check ago.mo.gov for the current edition): https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
+- Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf
 - RSMo 610.021 (closed records, eff. Aug. 28, 2025) and RSMo 610.023 (response time): https://revisor.mo.gov/main/OneSection.aspx?section=610.023
 - MO DOLIR, 2026 Minimum Wage: https://labor.mo.gov/dls/minimum-wage
 - MO DOLIR, Quick Guide for New Employers: https://labor.mo.gov/new-employer

@@ -117,7 +117,7 @@ Checked 2026-10-23.
 - USCIS, M-274 section 4.0, Completing Section 2: https://uscis.gov/i-9-central/form-i-9-resources/handbook-for-employers-m-274/40-completing-section-2-employer-review-and-verification
 - Missouri DSS, New Hire Reporting: https://missouriemployer.dss.mo.gov/NewHireInfo.aspx
 - DOL, Fact Sheet #28D: https://www.dol.gov/agencies/whd/fact-sheets/28d-fmla-employer%20notification
-- Missouri Attorney General, Sunshine Law booklet: https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
+- Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf
 
 - RSMo 285.530 (E-Verify, public employers), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.530
 

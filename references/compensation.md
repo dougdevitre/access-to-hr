@@ -129,7 +129,7 @@ Checked 2026-10-23.
 - EEOC, Time Limits for Filing a Charge (Equal Pay Act timing): https://www.eeoc.gov/time-limits-filing-charge
 - EEOC, Coverage — Business/Private Employers (EPA coverage): https://www.eeoc.gov/coverage-businessprivate-employers
 - MO DOLIR, "Minimum Wage Increases to $15.00 per Hour for 2026": https://labor.mo.gov/news/press-releases/minimum-wage-increases-1500-hour-2026
-- Missouri Attorney General, Sunshine Law booklet: https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
+- Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf
 
 - RSMo 290.410 (Missouri pay equity), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.410
 - RSMo 290.440 (Missouri pay equity remedy), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.440

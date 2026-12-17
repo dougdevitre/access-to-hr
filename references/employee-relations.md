@@ -153,7 +153,7 @@ Checked 2026-10-23.
 - EEOC, Enforcement Guidance on Reasonable Accommodation and Undue Hardship under the ADA: https://www.eeoc.gov/laws/guidance/enforcement-guidance-reasonable-accommodation-and-undue-hardship-under-ada
 - EEOC, Harassment (employer resources): https://www.eeoc.gov/employers/harassment
 - EEOC, What You Should Know About the PWFA: https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act
-- Missouri Attorney General, Sunshine Law booklet: https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
+- Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf
 - *Garrity v. New Jersey*, 385 U.S. 493 (1967): https://www.govinfo.gov/content/pkg/USREPORTS-385/pdf/USREPORTS-385-493.pdf
 - *Groff v. DeJoy*, No. 22-174 (2023): https://www.law.cornell.edu/supremecourt/text/22-174
 - RSMo 610.021 (Closed meetings and closed records authorized when, exceptions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021

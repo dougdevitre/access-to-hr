@@ -30,7 +30,7 @@ and leave side; WC is managed externally.
 ### Employer Options
 
 Every employer subject to Chapter 287 must insure its entire WC liability — through an authorized carrier, by self-insuring after satisfying the Division of its ability to do so, or as part of a group of employers that pool their liabilities (RSMo 287.280.1). Three or more political subdivisions may also form a joint entity to provide insurance (RSMo 537.620). County governments typically use one of:
-- **Public entity pool / group self-insurance**: e.g., a county risk pool [VERIFY: name and status of the Missouri Association of Counties pool — MAC]
+- **Public entity pool / group self-insurance**: e.g., a county risk pool; the Missouri Association of Counties lists a "MAC Trust" program on its website (mocounties.com) [CHECK LOCALLY: whether the county belongs to the MAC Trust or another pool, and what it covers]
 - **Commercial insurance**: traditional WC carrier
 - **Individual self-insurance**: requires Division approval (RSMo 287.280.1)
 
@@ -265,6 +265,7 @@ WC fraud costs county governments significant money. HR's role:
 
 Checked 2026-12-17.
 
+- Missouri Association of Counties (lists the MAC Trust), read 2026-12-17: https://www.mocounties.com/
 - RSMo 287.020 (definitions: employee, total disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.020
 - RSMo 287.030 (employer defined; counties), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.030
 - RSMo 287.090 (exempt employment), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.090

@@ -6,6 +6,13 @@ see when a rule or figure changed. Dates are when the change was made in this re
 ## Unreleased
 
 ### Content
+- **Missouri agency sources:** resolved open items against state agency pages. Missouri POST's
+  2026 CLEE rule (24 hours, with required subjects); Division of Fire Safety certification
+  (IFSAC and Pro Board accreditation; it also certifies hazmat responders); the Attorney
+  General's April 2026 Sunshine Law booklet replaces the 2020 edition in 7 files; Missouri
+  withholding follows IRC 3401(a) "wages" (RSMo 143.191.2); the MAC Trust is named, with a
+  local check. sos.mo.gov blocks automated reads, so the Code of State Regulations and
+  records-retention items still need a browser check.
 - **Missouri audit:** six agents checked every Missouri statement across the reference files
   and `SKILL.md` against the Missouri Revised Statutes (revisor.mo.gov) and other primary
   sources. They found 76 issues; each substantive one was re-read against the statute before

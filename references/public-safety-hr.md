@@ -62,7 +62,7 @@ the same section lists narrow exceptions). Other states use certification system
 ### Missouri POST Requirements
 
 - Initial licensure: complete basic training (the POST commission sets the minimum at no lower than 600 hours, with exceptions such as reserve-officer licenses — RSMo 590.040.1; basic training must include at least 30 hours on domestic and family violence — 590.040.3 — and, for officers first licensed on or after August 28, 2027, 6 hours of racial profiling, implicit bias and de-escalation training — 590.040.4) and meet the director's age, citizenship, and education (high school or GED) requirements; the director may require a qualifying score on a certification exam (RSMo 590.030.2)
-- Continuing education: a condition of licensure, under rules set by the POST commission (RSMo 590.030.5(1), 590.050.1). [VERIFY: annual CLEE hour requirement, e.g., 24 hours per calendar year — 11 CSR 75-15 / Missouri POST]. Statute adds 3 hours of racial-profiling training each three-year reporting period for officers who make traffic stops, and, from January 1, 2027 through December 31, 2031, 2 hours of sex and human trafficking training each one-year period (RSMo 590.050.1)
+- Continuing education: a condition of licensure, under rules set by the POST commission (RSMo 590.030.5(1), 590.050.1). For the 2026 calendar year, Missouri POST requires 24 hours of Continuing Law Enforcement Education (CLEE) for officers licensed before January 1, 2026, including at least 8 hours from an approved provider, 2 hours each in legal studies, technical studies, interpersonal perspectives and live firearms skill development, and 1 hour each of racial profiling, implicit bias and de-escalation within the 24; officers first licensed in 2026 start CLEE in 2027 (Missouri POST, CLEE training page). Check the POST page each year for the current period. Statute adds 3 hours of racial-profiling training each three-year reporting period for officers who make traffic stops, and, from January 1, 2027 through December 31, 2031, 2 hours of sex and human trafficking training each one-year period (RSMo 590.050.1)
 - Fingerprinting and Rap Back enrollment at each commissioning agency (RSMo 590.030.5(3), .7)
 - A license automatically expires after five consecutive years without a peace officer commission (RSMo 590.030.6)
 - Specialized certifications: taser, firearms instructor, K-9, accident reconstruction, etc.
@@ -97,9 +97,9 @@ Build a custom report:
 
 | Certification | Issuing Body | Renewal |
 |---|---|---|
-| Firefighter I / II | Missouri Division of Fire Safety runs a voluntary training and certification program "based upon nationally recognized standards" (RSMo 320.202.1(5)) [VERIFY: IFSAC / Pro Board accreditation of Missouri certificates] | Recertification fee set by rule (RSMo 320.202.1(5)) |
+| Firefighter I / II | Missouri Division of Fire Safety runs a voluntary training and certification program "based upon nationally recognized standards" (RSMo 320.202.1(5)); its certification programs are accredited by IFSAC (since 1996) and the Pro Board (since 2011) (Division of Fire Safety, Training and Certification page) | Recertification fee set by rule (RSMo 320.202.1(5)) |
 | EMT / Paramedic | Missouri DHSS (EMS licensure) | License issued for five years (RSMo 190.142.2); relicensure effective after March 31, 2027 requires a one-time four-hour sex and human trafficking course (RSMo 190.142.2(5), expires December 31, 2032) |
-| Hazmat Operations / Technician | [VERIFY: issuing body — Division of Fire Safety or other] | Renewal training required |
+| Hazmat Operations / Technician | Missouri Division of Fire Safety (voluntary certification; its Training and Certification Unit covers hazardous-materials responders) | Renewal training required |
 | NFPA 1580 Physical (formerly NFPA 1582) [VERIFY: NFPA 1580 consolidation and edition — NFPA] | Physician | Annual [VERIFY: NFPA frequency] |
 | Incident Command (ICS 100/200/300/400) | FEMA/NIMS | [VERIFY: expiration policy — FEMA] |
 | Driver/Operator | State or department | Annual driver evaluation |
@@ -282,6 +282,8 @@ service minimum in the statute. In both cases the three-physician committee repo
 
 Checked 2026-12-17.
 
+- Missouri POST, Continuing Law Enforcement Education (CLEE) training and reporting requirements, read 2026-12-17: https://dps.mo.gov/dir/programs/post/clee-training.php
+- Missouri Division of Fire Safety, Training and Certification, read 2026-12-17: https://dfs.dps.mo.gov/programs/training/
 - 29 U.S.C. 207 (FLSA overtime, including 7(k)), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/207?link-type=html
 - 29 CFR 553.224 (work period defined), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=224&year=mostrecent
 - 29 CFR 553.230 (7(k) maximum hours standards), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=230&year=mostrecent

@@ -239,7 +239,7 @@ with special FICA rules (IRS, Election workers: reporting and withholding):
 - Issue a Form W-2 (not Form 1099) for election workers whose pay reaches the wage-reporting threshold, even if no FICA or income tax was withheld: $2,000 for 2026 and $2,100 for 2027 under P.L. 119-21 (IRS Pub. 15). The IRS election worker page still shows the old $600 figure; confirm with the payroll/tax advisor. If pay is subject to FICA, a W-2 is required regardless of amount (IRS election worker page)
 - Further guidance: IRS Publication 963, *Federal-State Reference Guide* (Rev. 5-2025), at
   https://www.irs.gov/pub/irs-pdf/p963.pdf
-- Missouri: verify state withholding requirements for election workers `[VERIFY: Missouri DOR guidance]`
+- Missouri: state withholding applies to "wages" as defined in IRC 3401(a) (RSMo 143.191.2). Missouri DOR's withholding pages give no separate rule for election workers, so confirm the state treatment with DOR or the county's tax advisor before setting up the pay component
 
 ### Workday Options for Election Workers
 
@@ -332,6 +332,7 @@ When using a staffing agency:
 
 Checked 2026-12-17.
 
+- RSMo 143.191 (Missouri withholding; "wages" as defined in IRC 3401(a)), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=143.191
 - 26 CFR 54.4980H-1 (ACA definitions), annual edition 2025-04-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-1&year=mostrecent
 - 26 CFR 54.4980H-2 (applicable large employer status; seasonal worker exception), annual edition 2025-04-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-2&year=mostrecent
 - 26 CFR 54.4980H-3 (look-back measurement method), annual edition 2025-04-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-3&year=mostrecent
