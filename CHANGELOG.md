@@ -5,6 +5,38 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Content (Missouri source checks)
+- **Unemployment notice at separation (offboarding):** the Missouri DES employer handbook
+  (MODES-INF-151, 10-25) describes a posting duty (MODES-B-2) and names no form to hand each
+  separating employee. The open question is now only the text of 8 CSR 10-3.070, whose title was
+  confirmed in MO DOLIR's 2022 rule review; the text sends the final call to the county counselor.
+- **Peace officer psychological evaluation:** no section of RSMo chapter 590 and no item on the
+  Missouri POST licensing eligibility list requires one. Added the RSMo 590.192.2 mental health
+  check-in (every three to five years, or a qualifying department program). Only the 11 CSR 75
+  rule text remains unverified.
+- **Background investigations:** removed the unsourced "10-year history is common"; the county
+  sets the lookback period. Fingerprinting and Rap Back apply at each commissioning with a
+  different agency (RSMo 590.030.5(3)).
+- **CLEE:** "live firearms" corrected to "firearms skill development" (Missouri POST wording).
+- **Workers' compensation medical care:** removed the claim that an employer is liable when it
+  fails or refuses to provide care after notice. Neither RSMo 287.140 nor the Revisor's one case
+  note (Sheehan, 1987) says so. The case note is now quoted with its limits, and the question is
+  a [VERIFY] for the county counselor or carrier.
+- **Weingarten:** confirmed against 420 U.S. 251 and 29 U.S.C. 152(2). SKILL.md and
+  employee-relations.md now name RSMo 590.502.2(9), which gives commissioned law enforcement
+  officers, other than the agency head, a right to an attorney or representative. "Advising
+  employees" now says only what the opinion says.
+- **MAC Trust:** the playbook org chart no longer calls it the county's workers' compensation pool,
+  because mocounties.com only links to it.
+
+### Fact ledger
+- 17 new facts, 1 re-anchored; 323 facts pass `scripts/check-facts.mjs`.
+- `facts/needs-human-check.md`: 6 rows cleared (mo-post-24-hours-ce, le-background-10-year,
+  mo-mac-wc-pool, sunshine-ag-booklet-url, weingarten-right, weingarten-employee-must-request);
+  2 rows narrowed (mo-ui-separation-notice, mo-post-psych-eval).
+
+## 2026-12-17 — Missouri source checks, Kansas coverage and merges from main (PR #8)
+
 ### Content
 - **Merged `main` (#9) into this branch.** Where both branches corrected the same sentence,
   the disputed fact was re-read against the primary source before choosing. Kept from #9: the

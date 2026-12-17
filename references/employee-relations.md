@@ -67,7 +67,7 @@ Per EEOC retaliation guidance:
 3. **Collect documents:** emails, texts on county devices, Workday records, schedules
 4. **Interview witnesses:** open questions; one at a time; no sharing of others' statements
 5. **Interview respondent:** give the allegations; let them respond fully
-6. **Weingarten:** union-represented employees may request a union representative at an investigatory interview that could lead to discipline (for a county, this right comes from the MOU or county policy, because counties are outside the NLRA) — see references/labor-relations.md
+6. **Weingarten:** union-represented employees may request a union representative at an investigatory interview that could lead to discipline (for a county, this right comes from the MOU, county policy or Missouri law, because counties are outside the NLRA; for commissioned law enforcement officers, Missouri RSMo 590.502.2(9) gives a right to an attorney or representative) — see references/labor-relations.md
 7. **Garrity (public employers):** in *Garrity v. New Jersey*, 385 U.S. 493 (1967), the Supreme Court held that the Constitution "prohibits use in subsequent criminal proceedings of statements obtained under threat of removal from office." When an employee may face criminal exposure, get counsel's guidance before compelling a statement.
 8. **Weigh the evidence:** credibility factors (consistency, corroboration, motive, plausibility)
 9. **Findings:** substantiated, not substantiated, or inconclusive — for each allegation
@@ -157,3 +157,6 @@ Checked 2026-10-23.
 - *Garrity v. New Jersey*, 385 U.S. 493 (1967): https://www.govinfo.gov/content/pkg/USREPORTS-385/pdf/USREPORTS-385-493.pdf
 - *Groff v. DeJoy*, No. 22-174 (2023): https://www.law.cornell.edu/supremecourt/text/22-174
 - Missouri RSMo 610.021 (Closed meetings and closed records authorized when, exceptions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021
+- Missouri RSMo 590.502 (Administrative investigation or questioning of law enforcement officer), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.502
+- NLRB v. J. Weingarten, Inc., 420 U.S. 251 (1975), read 2026-12-17: https://www.govinfo.gov/link/usreports/420/251
+- 29 U.S.C. 152(2) (NLRA employer definition), 2024 edition, read 2026-12-17: https://www.govinfo.gov/link/uscode/29/152?link-type=html
