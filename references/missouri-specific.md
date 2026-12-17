@@ -131,7 +131,7 @@ accident.
 ## Missouri — New Hire Reporting
 
 - Report newly hired employees **within 20 calendar days** of the hire date, or, for electronic filers, in two monthly transmissions 12–16 days apart (RSMo 285.300.1; 42 U.S.C. 653a(b)(2); Missouri DSS
-  employer site, citing RSMo 285.300–285.308 and 42 U.S.C. 653a). The hire date is the earlier of the date the employee signs the W-4 or the first day the employee reports to work, so make sure the Workday integration uses that date. Intentional failure: fine up to $25 per employee (RSMo 285.302).
+  employer site, citing RSMo 285.300–285.308 and 42 U.S.C. 653a). The hire date is the earlier of the date the employee signs the W-4 or the first day the employee reports to work, so make sure the Workday integration uses that date. Intentional failure: fine up to $25 for each failure to report (RSMo 285.302).
 - Every newly hired employee (each must complete a W-4 or equivalent form) must be reported.
 - Most Workday tenants send this through a payroll or state-reporting integration. Check the
   integration's error log monthly.
@@ -189,7 +189,7 @@ county elected.
 
 Missouri law requires it: "All public employers shall enroll and actively participate in a
 federal work authorization program" (RSMo 285.530.3). A "public employer" is "every department, agency, or instrumentality of the state or political subdivision of the state" (RSMo 285.525(9)), so counties and all county departments and offices are covered. Contractors
-on county contracts or grants over $5,000 must give the county, at least annually, a sworn affidavit with documentation of E-Verify enrollment and participation, and an affidavit that they do not knowingly employ unauthorized aliens; the enrollment requirement is suspended for 15 working days during or immediately after an emergency such as a major storm, flood or tornado (RSMo 285.530.2). The county must keep a copy of each dated E-Verify verification report (RSMo 285.530.4). HB 2366 & 2511 (effective Aug. 28, 2026) changed only subsection 5: a general contractor or subcontractor is now liable when it knows its direct subcontractor employs unauthorized aliens, and must cooperate with Attorney General investigations. The public-employer duty (subsection 3) and the contractor affidavit (subsection 2) did not change. E-Verify
+on county contracts or grants over $5,000 must give the county a sworn affidavit with documentation of E-Verify enrollment and participation, and an affidavit that they do not knowingly employ unauthorized aliens, in each case for the employees working on the contracted services; contractors "shall only be required to provide the affidavits ... on an annual basis", so the county may require them once a year; the enrollment requirement is suspended for 15 working days during or immediately after an emergency such as a major storm, flood or tornado (RSMo 285.530.2). The county must keep a copy of each dated E-Verify verification report (RSMo 285.530.4). HB 2366 & 2511 (effective Aug. 28, 2026) changed only subsection 5: a general contractor or subcontractor is now liable when it knows its direct subcontractor employs unauthorized aliens, and must cooperate with Attorney General investigations. The public-employer duty (subsection 3) and the contractor affidavit (subsection 2) did not change. E-Verify
 supplements Form I-9; it does not replace it. See references/compliance.md.
 
 ---

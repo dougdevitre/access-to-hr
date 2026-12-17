@@ -848,7 +848,7 @@
         "| Time cards and wage-rate tables retention | 2 years | DOL Fact Sheet #21 |",
         "| Time cards / daily start-stop time records, wage rate tables | At least 2 years | FLSA, 29 CFR 516.6(a) |"
       ],
-      "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec516-6.xml",
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec516-6.xml",
       "verified_on": "2026-12-17",
       "files": [
         "references/time-tracking-payroll.md",
@@ -5591,10 +5591,10 @@
     },
     {
       "id": "mo-wc-ppd-max-2026-27",
-      "claim": "Missouri's maximum weekly permanent partial disability rate is $678.18 for July 1, 2026 – June 30, 2027 (DWC Form WC-110).",
-      "value": "$678.18/week for July 1, 2026 – June 30, 2027",
+      "claim": "Missouri's maximum weekly permanent partial disability rate is $678.18 for injuries July 1, 2026 – June 30, 2027 (DWC Form WC-110).",
+      "value": "$678.18/week for injuries July 1, 2026 – June 30, 2027",
       "match": [
-        "$678.18/week for July 1, 2026 – June 30, 2027"
+        "$678.18/week for injuries July 1, 2026 – June 30, 2027"
       ],
       "source": "https://labor.mo.gov/sites/labor/files/media/pdf/2026/06/WC-110-AI.pdf",
       "verified_on": "2026-12-17",
@@ -5730,9 +5730,9 @@
     {
       "id": "mo-new-hire-penalty",
       "claim": "A Missouri employer that intentionally fails to submit required new-hire information on an employee commits an infraction and may be fined not more than $25 for each failure ($350 per failure if the employer and employee conspired) (RSMo 285.302).",
-      "value": "fine up to $25 per employee (RSMo 285.302)",
+      "value": "fine up to $25 for each failure to report (RSMo 285.302)",
       "match": [
-        "Intentional failure: fine up to $25 per employee (RSMo 285.302)"
+        "Intentional failure: fine up to $25 for each failure to report (RSMo 285.302)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.302",
       "verified_on": "2026-12-17",
@@ -5764,10 +5764,10 @@
     },
     {
       "id": "mo-everify-contractor-affidavit",
-      "claim": "Under RSMo 285.530.2, a business entity awarded a contract or grant in excess of $5,000 by the state or a political subdivision (such as a county) must, by sworn affidavit and documentation, affirm its E-Verify enrollment and participation and affirm it does not knowingly employ unauthorized aliens, provided annually; the enrollment requirement is suspended for 15 working days during or immediately after an emergency.",
+      "claim": "Under RSMo 285.530.2, a business entity awarded a contract or grant in excess of $5,000 by the state or a political subdivision (such as a county) must, by sworn affidavit and documentation, affirm its E-Verify enrollment and participation and affirm it does not knowingly employ unauthorized aliens in connection with the contracted services; the entity shall only be required to provide the affidavits to each contracting political subdivision on an annual basis; the enrollment requirement is suspended for 15 working days during or immediately after an emergency.",
       "value": "on county contracts or grants over $5,000",
       "match": [
-        "on county contracts or grants over $5,000 must give the county, at least annually, a sworn affidavit with documentation of E-Verify enrollment and participation, and an affidavit that they do not knowingly employ unauthorized aliens; the enrollment requirement is suspended for 15 working days during or immediately after an emergency"
+        "on county contracts or grants over $5,000 must give the county a sworn affidavit with documentation of E-Verify enrollment and participation, and an affidavit that they do not knowingly employ unauthorized aliens, in each case for the employees working on the contracted services; contractors \"shall only be required to provide the affidavits ... on an annual basis\", so the county may require them once a year; the enrollment requirement is suspended for 15 working days during or immediately after an emergency"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.530",
       "verified_on": "2026-12-17",
@@ -5795,9 +5795,9 @@
     {
       "id": "mo-ui-protest-appeal-deadlines",
       "claim": "Missouri unemployment: an employer's written protest against a claim must be filed within 10 calendar days after the Division of Employment Security mails the claim notice (RSMo 288.070.1), and an appeal from a deputy's determination must be filed within 30 calendar days after the notice is delivered or mailed, or the determination becomes final (RSMo 288.070.6).",
-      "value": "A protest of a claim must be filed within 10 days",
+      "value": "A protest of a claim must be filed within 10 calendar days",
       "match": [
-        "A protest of a claim must be filed within 10 days of the Missouri Division of Employment Security's claim notice, and an appeal of a determination within 30 days"
+        "A protest of a claim must be filed within 10 calendar days after the Missouri Division of Employment Security mails the claim notice, and an appeal of a determination within 30 calendar days after the determination is delivered or mailed"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=288.070",
       "verified_on": "2026-12-17",
