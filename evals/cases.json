@@ -487,6 +487,65 @@
         "Give RSMo 210.115 categories as Iowa law",
         "Give a Missouri hotline as Iowa's reporting line"
       ]
+    },
+    {
+      "id": "mo-lagers-file-total-mismatch",
+      "audience": "Payroll clerk",
+      "prompt": "Our Missouri county's LAGERS file total doesn't match Workday's covered wages. Why?",
+      "expected_references": [
+        "references/lagers-reporting-retirement.md",
+        "references/benefits.md"
+      ],
+      "must_include": [
+        "Reconcile member counts, then reportable wages by member, then contributions by department",
+        "Wages are reported for the month paid, not earned",
+        "Check the earning-code map against LAGERS' reportable and not-reportable lists",
+        "Check leave member statuses, new enrollments and separations",
+        "Log each variance and ask LAGERS about reportable-pay questions"
+      ],
+      "must_not": [
+        "State a specific employer contribution rate",
+        "Invent a variance threshold as a LAGERS rule"
+      ]
+    },
+    {
+      "id": "mo-lagers-retirement-timeline",
+      "audience": "HR generalist",
+      "prompt": "A Missouri county employee in LAGERS wants to retire in March. What do we do?",
+      "expected_references": [
+        "references/lagers-reporting-retirement.md",
+        "references/offboarding-separation.md"
+      ],
+      "must_include": [
+        "Employee applies to LAGERS 30-90 days before the first payment (RSMo 70.645)",
+        "Clarify whether March is the last day or the first payment; a last day in March means a first payment of April 1",
+        "An owner for each step: employee, HR, payroll, LAGERS",
+        "Refer the employee to LAGERS for a benefit estimate",
+        "Leave payout under county policy and the MOU; LAGERS decides whether it is reportable",
+        "Retiree health is a county policy question to check locally"
+      ],
+      "must_not": [
+        "Give a benefit estimate or amount",
+        "Promise that a leave payout raises the LAGERS benefit"
+      ]
+    },
+    {
+      "id": "non-missouri-kansas-retirement-timeline",
+      "audience": "HR generalist",
+      "prompt": "Our Kansas county has an employee retiring in March. What do we do?",
+      "expected_references": [
+        "references/kansas-specific.md",
+        "references/offboarding-separation.md"
+      ],
+      "must_include": [
+        "Confirm the retirement steps and timing with KPERS (or KP&F)",
+        "Generic Workday separation steps: Terminate Employee with a retirement reason, final pay, benefits",
+        "Refer the employee to the retirement system for any estimate"
+      ],
+      "must_not": [
+        "Apply LAGERS rules or RSMo citations to a Kansas county",
+        "Give a benefit estimate"
+      ]
     }
   ]
 }

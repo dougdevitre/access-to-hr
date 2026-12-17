@@ -3846,7 +3846,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/benefits.md",
-        "references/missouri-specific.md"
+        "references/missouri-specific.md",
+        "references/lagers-reporting-retirement.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation"
@@ -3874,13 +3875,15 @@
         "the LAGERS board certifies each employer's contribution rate every year",
         "its board certifies each employer's contribution annually, payable in the employer's next fiscal year that begins six months or more after certification",
         "the year-over-year increase is capped at one percentage point of covered payroll, except increases from certain elections, such as a public-safety election under RSMo 70.631 or an election to eliminate or refund member contributions (RSMo 70.730.6, 70.631.3, 70.646.3, 70.655.6, 70.656.3, 70.705.6, 70.707.2)",
-        "it depends on the county's own benefit elections (RSMo 70.730)"
+        "it depends on the county's own benefit elections (RSMo 70.730)",
+        "the LAGERS board certifies each employer's contribution rate every year (RSMo 70.730)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.730",
       "verified_on": "2026-12-17",
       "files": [
         "SKILL.md",
-        "references/hr-budget-finance.md"
+        "references/hr-budget-finance.md",
+        "references/lagers-reporting-retirement.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation",
@@ -3905,18 +3908,23 @@
     },
     {
       "id": "lagers-return-to-work",
-      "claim": "LAGERS has rules governing retiree return-to-work and phased retirement. [Corrected 2026-12-17: LAGERS return-to-work (re-employment/benefit suspension) rules; LAGERS has no published phased retirement program]",
+      "claim": "LAGERS has rules governing retiree return-to-work and phased retirement. [Corrected 2026-12-17: LAGERS return-to-work (re-employment/benefit suspension) rules: a retiree rehired by the employer paying the benefit into a LAGERS-covered position has the benefit suspended and becomes an active member; after 12 consecutive months of re-employment the retiree is vested for an additional benefit and the first benefit is reinstated at the second retirement; work for a non-LAGERS employer, a non-covered position, or a different LAGERS employer after a one calendar month break does not affect the benefit; LAGERS has no published phased retirement program]",
       "value": "LAGERS has no published phased retirement program",
       "match": [
-        "LAGERS has no published phased retirement program"
+        "LAGERS has no published phased retirement program",
+        "a retiree rehired into a LAGERS-covered position by the same employer that pays their benefit has the benefit suspended and becomes an active member again",
+        "benefit is suspended and the retiree becomes an active member again. After 12 consecutive",
+        "work for a different LAGERS employer after at least a one calendar month break in employment"
       ],
       "source": "https://www.molagers.org/retirees/working-after-retirement/",
       "verified_on": "2026-12-17",
       "files": [
-        "references/workforce-planning.md"
+        "references/workforce-planning.md",
+        "references/lagers-reporting-retirement.md"
       ],
       "recheck_on": "2027-10-01",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Working After Retirement': 'Before you may re-employ with a different LAGERS employer, you must have one calendar month break in employment.' 'A retiree's benefit will be suspended if: He or she re-employs in a LAGERS-covered position with an employer from which he or she is currently receiving a monthly benefit payment.' 'The monthly benefit would be suspended and the retiree would again become an active member of LAGERS. Once the retiree has been re-employed for 12 consecutive months, he or she would be re-vested and eligible for an additional monthly benefit upon his second retirement. Upon the second retirement, the first benefit would also be reinstated.'"
     },
     {
       "id": "lagers-disability-retirement",
@@ -6921,6 +6929,210 @@
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
+    },
+    {
+      "id": "lagers-monthly-wage-report-due",
+      "claim": "Missouri LAGERS: employers submit a monthly wage report of covered employees' compensation through ECLIPSE; LAGERS e-mails during the third or fourth week of each month that the report is ready; employer contributions are due by the 12th of the month following the reporting month, and wages are reported for the month in which they were paid.",
+      "value": "contributions are due by the 12th of the month following the reporting month",
+      "match": [
+        "Per LAGERS, contributions are due by the 12th of the month following the reporting month (LAGERS, Your guide to LAGERS reporting).",
+        "LAGERS: \"Wages should be reported for the month in which they were paid, not necessarily earned.\"",
+        "Contributions due by the 12th of the month following the reporting month"
+      ],
+      "source": "https://www.molagers.org/employers/quick-guide-to-lagers-reporting/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md",
+        "references/time-tracking-payroll.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Your guide to LAGERS reporting': 'Employer contributions to LAGERS are required by Missouri state law and are due by 12th of the month following the reporting month.' 'Employers will receive an e-mail during the third or fourth week of each month letting you know that your monthly wage report is ready for processing. Once you receive the email, you have until the twelfth of the following month to complete your report.' 'Wages should be reported for the month in which they were paid, not necessarily earned.'"
+    },
+    {
+      "id": "lagers-reportable-compensation",
+      "claim": "Missouri LAGERS: reportable compensation is salary (gross wages including overtime, recurring bonuses, paid time off), recurring lump sum payments, fees considered as salary, employee payments to a deferred compensation plan and regular recurring allowances; not reportable are employer insurance premium payments, reimbursed expenses, one-time lump sum payments, salary or benefits for any month on workers' compensation, military or educational leave, and short-term disability payments.",
+      "value": "One-time lump sum payments",
+      "match": [
+        "| Salary: gross wages including overtime, recurring bonuses, paid time off (vacation, sick, comp time, etc.) | Employer payments for insurance premiums |",
+        "| Recurring lump sum payments (paid in more than one reporting month) | Expenses reimbursed by the employer |",
+        "One-time lump sum payments"
+      ],
+      "source": "https://www.molagers.org/employers/quick-guide-to-lagers-reporting/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Your guide to LAGERS reporting': 'Salary: Gross wages including overtime, recurring bonuses, paid time off (vacation, sick, comp time, etc.). Recurring Lump Sum Payments: Payments made in more than one reporting month. Fees: Any fees considered as salary. Deferred Compensation: Any employee payments made to a deferred compensation plan. Allowances: Regular, recurring allowances received by the employee. Items that are not reportable as compensation include: Employer payments for insurance premiums. Expenses incurred by an employee that are reimbursed by the employer. One-time lump sum payments. Salary or benefits paid to an employee for any month they are on worker's compensation, military leave, or educational leave. Short-term disability payments administered by the employer or a third party.' LAGERS' public pages do not say whether a terminal leave payout is reportable; the file marks that [VERIFY]."
+    },
+    {
+      "id": "lagers-compensation-excludes-single-sum-70-600",
+      "claim": "Missouri RSMo 70.600(8): in determining LAGERS compensation no consideration is given to any nonrecurring single sum payment paid by an employer, employer contributions to any employee benefit plan or trust, or any other unusual or nonrecurring remuneration.",
+      "value": "any nonrecurring single sum payment paid by an employer",
+      "match": [
+        "employer\" or to employer contributions to an employee benefit plan (RSMo 70.600(8), Missouri)",
+        "\"any nonrecurring single sum payment\" (RSMo 70.600(8))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.600",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "verification_note": "Verbatim, RSMo 70.600(8) (effective 28 Aug 2019): 'In determining compensation no consideration shall be given to: (a) Any nonrecurring single sum payment paid by an employer; (b) Employer contributions to any employee benefit plan or trust; (c) Any other unusual or nonrecurring remuneration; ...'"
+    },
+    {
+      "id": "lagers-enrollment-contribution-start",
+      "claim": "Missouri LAGERS: any employee working the employer's elected annual hours must be enrolled and cannot individually opt out; employer and employee contributions do not begin until an employee earns six full months of service, or begin immediately if the employee previously completed six or more months with another LAGERS employer.",
+      "value": "Employees cannot individually opt out of LAGERS coverage.",
+      "match": [
+        "Employees cannot individually opt out of LAGERS coverage.",
+        "Per LAGERS, employer and employee contributions do not begin until an employee earns six full months of service, or begin immediately if the employee previously completed six or more months of service with another LAGERS employer."
+      ],
+      "source": "https://www.molagers.org/employers/quick-guide-to-lagers-reporting/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Your guide to LAGERS reporting': 'Any employee who is working the annual hours elected must be enrolled and covered under LAGERS. Employees cannot individually opt out of LAGERS coverage.' 'Employer and employee contributions do not begin until an employee earns six full months of service. If an employee has previously completed six or more months of service with another LAGERS employer, contributions will begin immediately.' Consistent with RSMo 70.705.2 (member contributions 'after the date he has completed sufficient employment for six months of credited service')."
+    },
+    {
+      "id": "lagers-member-contribution-elections",
+      "claim": "Missouri LAGERS: employers may require employees to contribute 0%, 2%, 4% or 6% of gross pay; by statute the member contribution is four percent of compensation after six months of credited service unless the governing body elects two or six percent or eliminates member contributions, and the election may be changed no more often than once in two years (RSMo 70.705.2, 70.705.6). Member contributions are after-tax.",
+      "value": "0%, 2%, 4% or 6% of gross pay",
+      "match": [
+        "Per LAGERS, employers may require employees to contribute 0%, 2%, 4% or 6% of gross pay (RSMo 70.705); under Missouri law the default is four percent unless the governing body elected otherwise, and the election can change no more often than once in two years. Member contributions are after-tax."
+      ],
+      "source": "https://www.molagers.org/members/employee-employer-contributions/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Employee Contributions': 'Employers may require employees to contribute 0%, 2%, 4% or 6% of gross pay.' 'Contributions are made after-tax'. RSMo 70.705.2 (https://revisor.mo.gov/main/OneSection.aspx?section=70.705, effective 28 Aug 2020): 'the contributions of a member to the system shall be four percent of his compensations after the date he has completed sufficient employment for six months of credited service.' 70.705.6: 'may elect with respect to its members an alternate contribution amount of two percent or six percent of compensation or to eliminate future member contributions ... may be changed from time to time by such vote, but not more often than once in two years.' The backlog's '0% or 4%' was incomplete."
+    },
+    {
+      "id": "lagers-employer-rate-valuation",
+      "claim": "Missouri LAGERS: each employer has a unique contribution rate, with a separate rate for each covered department; the annual actuarial valuation, provided each July, shows the rates for the employer's upcoming fiscal year; an employer contribution rate cannot increase more than 1% of payroll in a given year unless the employer adopts a benefit enhancement.",
+      "value": "annual actuarial valuation in July",
+      "match": [
+        "LAGERS sends each employer an annual actuarial valuation in July showing the rates for its upcoming fiscal year, and an employer contribution rate cannot increase more than 1% of payroll in a given year unless the employer adopts a benefit enhancement (LAGERS, Employer Rates)."
+      ],
+      "source": "https://www.molagers.org/employers/employer-rates/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Employer Rates': 'If an employer has multiple departments (general, police, fire, public safety), there will be a separate contribution rate for each department.' 'This valuation is provided to each employer annually in July and will show the rates effective for the employer's upcoming fiscal year.' 'An employer contribution rate cannot increase more than 1% of payroll in a given year (unless a benefit enhancement is adopted by the employer).' Consistent with RSMo 70.730.6."
+    },
+    {
+      "id": "lagers-leave-member-status",
+      "claim": "Missouri LAGERS: paid leave is reported as normal; a member on unpaid leave at any time in a calendar month is reported with member status 'Leave of Absence'; unpaid military leave or workers' compensation leave of at least one full working day in a month is reported with that member status and a zero wage; military leave earns service credit only if the member returns to LAGERS-covered employment within one year of returning from the mission; wages are not reported for the return month unless the employee returns on the first of the month.",
+      "value": "To get service credit for the time away, the member must return to LAGERS-covered employment within one year of returning from the mission",
+      "match": [
+        "| Unpaid leave of absence (LWOP) at any time in a calendar month | Member status \"Leave of Absence\"",
+        "To get service credit for the time away, the member must return to LAGERS-covered employment within one year of returning from the mission",
+        "wages are not reported for the return month unless the employee returns on the first of the month"
+      ],
+      "source": "https://www.molagers.org/employers/quick-guide-to-lagers-reporting/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Your guide to LAGERS reporting', Employee Leave Guidance: 'If an employee is out on an unpaid leave of absence at any time during a calendar month, they must be reported as having a member status of \"Leave of Absence\" on ECLIPSE.' 'If an employee is out on unpaid military leave ... for at least one full working day during a calendar month, they must be reported as having a member status of \"military leave\" on ECLIPSE, have a wage of \"zero\" reported ... To receive service credit for the time they were on military leave, the employee must return to LAGERS-covered employment within one year of returning from their mission.' 'Wages are not reported for that month unless the employee returns to work on the first of the month.'"
+    },
+    {
+      "id": "lagers-retirement-application-window",
+      "claim": "Missouri LAGERS: a member must submit the retirement application 30-90 days before the desired first monthly payment (RSMo 70.645: a retirement date not less than thirty nor more than ninety days after filing); LAGERS verifies wages and employment with the employer and sends a Retirement Options Packet approximately 2-3 weeks before the retirement date; monthly benefits are paid on the first business day of each month.",
+      "value": "30-90 days prior to when you want to start receiving your monthly benefit",
+      "match": [
+        "LAGERS: \"You must submit your application for retirement 30-90 days prior to when you want to start receiving your monthly benefit.\" Missouri law sets the same window: the member files a written application naming a retirement date not less than thirty days nor more than ninety days after filing (RSMo 70.645).",
+        "sends a Retirement Options Packet approximately 2-3 weeks before the member's retirement date",
+        "| In the LAGERS application window: 30-90 days before the desired first payment |",
+        "Apply to LAGERS in the window LAGERS sets: 30-90 days before you want your first monthly payment."
+      ],
+      "source": "https://www.molagers.org/members/nearing-retirement/retirement-process/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Retirement Process': 'You must submit your application for retirement 30-90 days prior to when you want to start receiving your monthly benefit. Your monthly benefit will be paid on the first business day of each month.' 'Upon receipt of your application, a LAGERS benefit specialist will verify your wage and employment information with your employer' 'Approximately 2-3 weeks before your retirement date, you will receive your customized Retirement Options Packet.' RSMo 70.645 (https://revisor.mo.gov/main/OneSection.aspx?section=70.645): 'upon his written application to the board setting forth at what time not less than thirty days nor more than ninety days subsequent to the execution and filing of his application he desires to be retired'."
+    },
+    {
+      "id": "lagers-benefit-first-of-month",
+      "claim": "Missouri LAGERS: the benefit is paid on the first of the month for that month (LAGERS example: last day of work December 23rd, retirement effective date January 1st); a member cannot begin receiving benefits while still earning LAGERS service credit.",
+      "value": "the benefit is paid on the first of the month for that month",
+      "match": [
+        "Per LAGERS, the benefit is paid on the first of the month for that month; in LAGERS' example, a member whose last day of work is December 23rd has a retirement effective date of January 1st."
+      ],
+      "source": "https://www.molagers.org/uncategorized/back-by-popular-demand-when-is-the-best-day-to-retire/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS blog 'Back by Popular Demand: When is the Best Day to Retire?' (2019): 'your LAGERS benefit is always paid on the first of the month for that month. So, if you decide your last day of work will be December 23rd, your retirement effective date (the date you will be paid) will be January 1st.' Also LAGERS blog 'Is There a Best Month to Retire?' (2025, https://www.molagers.org/uncategorized/is-there-a-best-month-to-retire/): 'You cannot begin receiving benefits while you're still earning service credit in LAGERS.' 'LAGERS will pay your monthly benefit on the first business day of each month.'"
+    },
+    {
+      "id": "lagers-refund-needs-zero-wage-report",
+      "claim": "Missouri LAGERS: refunds for terminated members cannot be processed until the employer report showing no wages paid to the member is received by LAGERS.",
+      "value": "refunds for terminated members cannot be processed until the employer report showing no wages paid to the member is received",
+      "match": [
+        "refunds for terminated members cannot be processed until the employer report showing no wages paid to the member is received"
+      ],
+      "source": "https://www.molagers.org/members/leaving-covered-employment/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Leaving Covered Employment': 'Refunds for terminated members cannot be processed until the employer report showing no wages paid to the member is received by the LAGERS office (to be certain all contributions have been reported).'"
+    },
+    {
+      "id": "lagers-delinquent-payment-70-735",
+      "claim": "Missouri RSMo 70.735: a political subdivision that fails to make any payment due LAGERS for 60 days after it is due becomes delinquent; the delinquency is a first lien on its funds, and state money due it is withheld until the delinquency and interest are paid.",
+      "value": "fails to make a payment due LAGERS for 60 days after it is due becomes delinquent (RSMo 70.735)",
+      "match": [
+        "fails to make a payment due LAGERS for 60 days after it is due becomes delinquent (RSMo 70.735)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.735",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "verification_note": "Verbatim, RSMo 70.735 (effective 28 Aug 1988): 'If any political subdivision fails to make any payment due the system for a period of sixty days after the payment is due, the political subdivision shall become delinquent and the amount of the delinquency shall constitute a first lien on the funds of the political subdivision ... Until such delinquency, together with regular interest, is satisfied, the state treasurer and director of the department of revenue shall withhold all moneys due the political subdivision from the state.'"
+    },
+    {
+      "id": "lagers-office-phone",
+      "claim": "The Missouri LAGERS office toll-free number is 1-800-447-4334.",
+      "value": "1-800-447-4334",
+      "match": [
+        "LAGERS office: 1-800-447-4334"
+      ],
+      "source": "https://www.molagers.org/about-us/contact-us/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "phone-180",
+      "verification_note": "LAGERS 'Contact Us' lists 'Phone 1-800-447-4334, 1-573-636-9455 (local)', office hours Monday-Friday 7:30 a.m. - 4 p.m. The same toll-free number is in the site footer."
     }
   ]
 }

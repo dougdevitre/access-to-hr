@@ -87,6 +87,7 @@ Full configuration guidance: references/public-safety-hr.md.
 | Form W-2/W-3 to SSA | By January 31 (next business day if a weekend or holiday; February 1, 2027 for tax-year 2026 forms); Form 8809 extension is not automatic | IRS |
 | Missouri new hire report | Within 20 calendar days of hire, or two monthly electronic transmissions 12–16 days apart | RSMo 285.300.1; Missouri DSS |
 | ACA Forms 1094-C/1095-C | 2026 forms: furnish to full-time employees by March 2, 2027; file with the IRS by March 1, 2027 on paper or March 31, 2027 electronically (electronic filing is required at 10 or more information returns in total). Recheck each year | IRS Instructions for Forms 1094-C and 1095-C |
+| Missouri LAGERS monthly wage report and contributions | Contributions due by the 12th of the month following the reporting month; wages reported for the month paid | LAGERS, Your guide to LAGERS reporting; Missouri reconciliation in references/lagers-reporting-retirement.md |
 | FLSA payroll records retention | At least 3 years | DOL Fact Sheet #21 |
 | Time cards and wage-rate tables retention | 2 years | DOL Fact Sheet #21 |
 

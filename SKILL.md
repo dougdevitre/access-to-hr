@@ -61,6 +61,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Performance management, PIPs, discipline | references/performance.md |
 | Compensation, merit, pay equity | references/compensation.md |
 | Benefits, COBRA, ACA, open enrollment | references/benefits.md |
+| LAGERS monthly reporting reconciliation and retirement timeline (Missouri only) | references/lagers-reporting-retirement.md |
 | Time tracking, FLSA, comp time, payroll | references/time-tracking-payroll.md |
 | Compliance calendar, EEO, I-9, OSHA | references/compliance.md |
 | Learning, development, certifications | references/learning-development.md |
@@ -161,7 +162,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 - **EEO-4** — historically filed biennially by counties with 100+ employees; the EEOC voted Dec 8, 2026 to rescind it (effective 60 days after Federal Register publication). Confirm status at eeoc.gov before any self-ID campaign
 - **Weingarten rights** — a private-sector NLRA rule; counties are outside the NLRA (29 U.S.C. 152(2)), so a union rep at investigative interviews is usually a right under the MOU or county policy; for commissioned law enforcement officers, Missouri law gives a right to an attorney or representative during questioning that may lead to discipline (RSMo 590.502.2(9)). Check the MOU
 - **Sunshine Law (MO RSMo 610)** — names, positions, salaries and lengths of service are open; other individually identifiable personnel records, performance ratings and applicant records may be closed (RSMo 610.021(13)); medical and health records may be closed (610.021(5)); act on each request by the end of the third business day, or explain the delay in detail (610.023.3); ask the county counselor before closing or releasing anything else
-- **LAGERS (Missouri)** — the LAGERS board certifies each employer's contribution rate every year, and it depends on the county's own benefit elections (RSMo 70.730); report covered wages each period and coordinate with LAGERS
+- **LAGERS (Missouri)** — the LAGERS board certifies each employer's contribution rate every year, and it depends on the county's own benefit elections (RSMo 70.730); report covered wages each period and coordinate with LAGERS (monthly reconciliation and retirement timeline: references/lagers-reporting-retirement.md)
 - **MHRA** — Missouri Human Rights Act; covers counties and other political subdivisions, and other employers at 6+ employees; compensatory and punitive damages are capped by employer size (2017 amendments); 180-day charge deadline
 - **Kansas counties** — KAAD covers counties (6-month KHRC deadline); KORA keeps names, positions, salaries and lengths of service open; final pay by the next regular payday (K.S.A. 44-315); see references/kansas-specific.md
 - **FEMA documentation** — during disasters, Public Assistance labor costs need records of the actual hours worked and the work performed, coded to the FEMA project
