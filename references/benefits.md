@@ -127,9 +127,12 @@ employment status. Employees request changes in Workday (Me > Benefits > Change 
   per year for membership eligibility). Per LAGERS, a position that requires work above the
   county's annual-hours election in a covered department must be covered; use the county's own
   election. Vesting is 5 years (60 months) of credited service.
-- Report covered wages accurately each period; check the LAGERS integration for errors
+- Report covered wages accurately each period; check the LAGERS integration for errors. The
+  monthly pre-submission checklist, earning-code map, Workday-to-LAGERS reconciliation and error
+  log are in references/lagers-reporting-retirement.md (Missouri only)
 - Do not quote benefit estimates; refer employees to LAGERS
 - Retirement timing affects final pay and leave payout — see references/offboarding-separation.md
+  and the Missouri LAGERS retirement timeline in references/lagers-reporting-retirement.md
 
 ### Deferred Compensation (457(b))
 

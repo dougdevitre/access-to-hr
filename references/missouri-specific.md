@@ -175,7 +175,8 @@ county elected.
 - Treat LAGERS plan documents and LAGERS staff as the authority; do not restate benefit
   formulas from memory.
 - Workday tasks: correct eligibility flags on hire, accurate reporting of covered wages, and a
-  monitored integration. See references/benefits.md.
+  monitored integration. See references/benefits.md, and references/lagers-reporting-retirement.md
+  for the monthly reconciliation and the retirement timeline.
 - Current LAGERS minimum service hours for membership eligibility: the employer's election of 1,500, 1,250 or 1,000 hours per year.
 - Membership: each employer also chooses which departments to cover (at minimum a general department).
   Vesting is 5 years (60 months) of credited service (LAGERS, Eligibility).

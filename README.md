@@ -44,7 +44,7 @@ It is written for **county and local government** HR. Private employers can use 
 |---|---|
 | Hiring and onboarding | `recruiting`, `job-classification`, `onboarding`, `seasonal-temp-workforce` |
 | Pay and time | `compensation`, `time-tracking-payroll`, `dei-pay-equity`, `hr-budget-finance` |
-| Leave and benefits | `leave-absence`, `benefits`, `workers-compensation` |
+| Leave and benefits | `leave-absence`, `benefits`, `lagers-reporting-retirement` (Missouri LAGERS reporting and retirement timeline), `workers-compensation` |
 | Performance and relations | `performance`, `employee-relations`, `labor-relations`, `mandated-reporters` (Missouri role map) |
 | Separation | `offboarding-separation` |
 | Compliance and records | `compliance`, `records-management`, `open-records-requests`, `missouri-specific`, `kansas-specific` |

@@ -20,7 +20,7 @@ the reason documented accurately.
 | Type | Key questions before processing |
 |---|---|
 | Voluntary resignation | Written notice received? Last day confirmed? Rehire-eligible? |
-| Retirement | LAGERS in Missouri (or other plan) application timing coordinated? Leave payout rules? |
+| Retirement | LAGERS in Missouri (or other plan) application timing coordinated? Leave payout rules? Missouri: follow the LAGERS retirement timeline, owners and employee checklist in references/lagers-reporting-retirement.md |
 | Involuntary — performance or conduct | Civil service and MOU steps complete? Pre-termination notice and opportunity to respond given? Counsel reviewed? |
 | Layoff / reduction in force | Board action? Seniority and bumping rules in MOU or civil service rules? Recall list? |
 | End of temporary or seasonal appointment | End date in Workday? Any ACA measurement implications? See references/seasonal-temp-workforce.md |
@@ -60,7 +60,7 @@ the reason documented accurately.
 1. Process termination in Workday (below)
 2. Confirm final paycheck and leave payout were correct
 3. Confirm COBRA notice was issued on time (see references/benefits.md)
-4. Report the separation to LAGERS (Missouri) or other retirement plan as required
+4. Report the separation to LAGERS (Missouri) or other retirement plan as required (Missouri: final wages for the month paid, member status change; see references/lagers-reporting-retirement.md)
 5. File separation documents in the personnel file
 6. Remove from security groups (see references/system-administration.md)
 

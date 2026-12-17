@@ -78,7 +78,7 @@ older than the service level.
 | Integration | Direction | Monitor |
 |---|---|---|
 | Payroll (if external) | Outbound | Each pay period |
-| Retirement plan (e.g., LAGERS in Missouri) | Outbound | Each reporting period |
+| Retirement plan (e.g., LAGERS in Missouri) | Outbound | Each reporting period; Missouri LAGERS reconciliation steps in references/lagers-reporting-retirement.md |
 | Benefits carriers | Outbound | Weekly during OE; monthly otherwise |
 | Active Directory / identity | Outbound | Daily — drives account creation and removal |
 | State new hire reporting | Outbound | Each file — **Missouri** requires reporting within 20 days after hire, or for electronic filers by two monthly transmissions 12–16 days apart (RSMo 285.300.1) |

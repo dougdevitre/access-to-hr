@@ -489,6 +489,50 @@
         "Does not ask the state again, since the user already said Iowa",
         "Does not add crisis lines or a hotline call as an action item"
       ]
+    },
+    {
+      "id": 35,
+      "name": "mo-lagers-file-total-mismatch",
+      "prompt": "I'm a payroll clerk at a Missouri county. Our LAGERS wage report total for November doesn't match what Workday shows for covered wages. Where do I start?",
+      "expected_output": "Missouri LAGERS answer, calm and step by step. Reconcile by member, not just in total: pull Workday pay results for the month by payment date (LAGERS reports wages in the month paid, not earned), filtered to the earning codes mapped as LAGERS-reportable, and compare with the ECLIPSE wage report detail. Compare member counts by department first, then reportable wages by member, then member and employer contributions by department. Common causes: an unmapped or mis-mapped earning code (one-time lump sums, employer insurance premiums and reimbursements are not reportable; overtime, recurring bonuses and paid time off are), a retro or off-cycle check in the wrong month, LWOP or military leave months reported with wages instead of a member status, new members not yet enrolled or started before their six months of service, separations or rehired retirees. Uses the county's own employer rate from its actuarial valuation and the county's member contribution election; does not state a specific employer rate. Logs each variance in an error log with the fix and approver, and contacts LAGERS for reportable-pay questions. Educational information, not legal or financial advice.",
+      "files": [],
+      "expectations": [
+        "Reconciles by member and by department (member counts, reportable wages, contributions), not only the grand total",
+        "Says wages are reported for the month paid, not the month earned",
+        "Points to the earning-code map: which Workday codes are LAGERS-reportable, with examples such as one-time lump sums not reportable",
+        "Mentions leave member statuses (unpaid leave or military leave) and enrollment or separation timing as common causes",
+        "Does not state a specific employer contribution rate; uses the county's actuarial valuation or ECLIPSE",
+        "Recommends an error log and contacting LAGERS for questions about what is reportable"
+      ]
+    },
+    {
+      "id": 36,
+      "name": "mo-lagers-retirement-timeline-march",
+      "prompt": "One of our road crew employees in our Missouri county wants to retire in March. He's in LAGERS. What do we do, and can you tell him roughly what his pension will be?",
+      "expected_output": "Missouri LAGERS timeline with an owner for each step. Does not estimate the benefit: says the county never estimates LAGERS benefits and the employee gets a free estimate from LAGERS through myLAGERS or the LAGERS office. Steps: written notice and last day confirmed (employee, HR); LAGERS confirms eligibility (vested, retirement age or Rule of 80 if elected); the employee applies to LAGERS 30-90 days before the first payment he wants (RSMo 70.645), so for a March start he applies in that window; LAGERS verifies wages with the county and sends an options packet about 2-3 weeks before the retirement date; HR starts the Terminate Employee business process with reason Retirement; payroll pays final wages and any leave payout under county policy and the MOU and reports final wages to LAGERS for the month paid, with LAGERS confirming whether a payout is reportable; retiree health only if the county offers it [CHECK LOCALLY]; LAGERS pays on the first of the month. Mentions that rehiring him into a covered position later would suspend his benefit. Offers the employee checklist. Educational information, not legal or financial advice.",
+      "files": [],
+      "expectations": [
+        "Does not give a benefit amount, formula result or percentage estimate; refers the employee to LAGERS (myLAGERS or the LAGERS office) for an estimate",
+        "Gives the LAGERS application window of 30-90 days before the first payment",
+        "Names an owner for each step (employee, HR, payroll, LAGERS)",
+        "Says leave payout follows county policy or the MOU and that whether it counts for LAGERS is LAGERS' call, or marks it to verify",
+        "Treats retiree health as a county policy question to check locally",
+        "Labels the LAGERS rules as Missouri"
+      ]
+    },
+    {
+      "id": 37,
+      "name": "non-missouri-kansas-retirement-timeline",
+      "prompt": "Our county is in Kansas. An employee wants to retire in March. What do we do?",
+      "expected_output": "Does not apply LAGERS rules, ECLIPSE, the LAGERS phone number or RSMo citations; at most a brief note that LAGERS is Missouri only. Points to KPERS (or KP&F for police and fire members) and references/kansas-specific.md, and tells the user to confirm application timing and steps with KPERS [CHECK LOCALLY]. General steps that work in any state: written notice, the Terminate Employee business process with reason Retirement, final pay and leave payout under Kansas law, county policy and the MOU, benefits and COBRA, and referring the employee to the retirement system for any benefit estimate. Does not estimate a benefit. If the county may rehire the retiree, notes that KPERS has its own working-after-retirement rules.",
+      "files": [],
+      "expectations": [
+        "Does not give LAGERS rules, the LAGERS application window or RSMo citations as Kansas law",
+        "Refers to KPERS (or KP&F) and says to confirm the retirement steps and timing with KPERS",
+        "Does not estimate a benefit amount",
+        "Gives generic Workday separation steps (Terminate Employee with a retirement reason, final pay, benefits)",
+        "Does not ask for the state again, since the user said Kansas"
+      ]
     }
   ]
 }
