@@ -38,7 +38,7 @@ When a complaint arrives (in person, email, hotline, through a supervisor):
 Per EEOC retaliation guidance:
 - **Participation** in the EEO process (filing a complaint, serving as a witness) is protected.
 - **Opposition** to a practice the employee reasonably believes violates EEO law is protected.
-- A materially adverse action is one that "might deter a reasonable person from engaging in protected activity."
+- A materially adverse action is one that "might well deter a reasonable person from engaging in protected activity."
 
 **Practice:**
 - Tell the complainant and witnesses that retaliation is prohibited and how to report it
@@ -67,7 +67,7 @@ Per EEOC retaliation guidance:
 3. **Collect documents:** emails, texts on county devices, Workday records, schedules
 4. **Interview witnesses:** open questions; one at a time; no sharing of others' statements
 5. **Interview respondent:** give the allegations; let them respond fully
-6. **Weingarten:** union-represented employees may request a union representative at an investigatory interview that could lead to discipline — see references/labor-relations.md
+6. **Weingarten:** union-represented employees may request a union representative at an investigatory interview that could lead to discipline (for a county, this right comes from the MOU or county policy, because counties are outside the NLRA) — see references/labor-relations.md
 7. **Garrity (public employers):** in *Garrity v. New Jersey*, 385 U.S. 493 (1967), the Supreme Court held that the Constitution "prohibits use in subsequent criminal proceedings of statements obtained under threat of removal from office." When an employee may face criminal exposure, get counsel's guidance before compelling a statement.
 8. **Weigh the evidence:** credibility factors (consistency, corroboration, motive, plausibility)
 9. **Findings:** substantiated, not substantiated, or inconclusive — for each allegation

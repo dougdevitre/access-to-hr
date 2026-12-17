@@ -20,8 +20,8 @@ and leave side; WC is managed externally.
 ### Coverage
 
 - All county employees are covered (full-time, part-time, seasonal, temporary)
-- Volunteer firefighters and EMS: covered under Missouri WC if receiving some compensation
-- Elected officials: coverage depends on whether they are "employees" under RSMo 287
+- Volunteer firefighters and EMS: may be covered under Missouri WC depending on their status as "employees" (RSMo 287.020, 287.090, 287.243); confirm with your carrier or pool
+- Elected officials: generally covered; RSMo 287.020.1 defines "employee" to include persons serving "under any appointment or election"
 
 ### Employer Options
 
@@ -44,27 +44,28 @@ County governments typically use one of:
 **Supervisor responsibilities:**
 1. Ensure employee receives immediate medical attention (send to ER if serious; urgent care for non-emergency)
 2. Notify HR same day
-3. Complete First Report of Injury form (FROI) — Missouri Form WC-1 (Report of Injury)
+3. Complete First Report of Injury form (FROI) — Missouri Report of Injury, Form WC-1-EDI (filed electronically with DWC via IAIABC EDI, usually by your carrier/pool/TPA within 30 days of knowledge, RSMo 287.380); report the injury to your carrier/TPA within 5 days
 4. Preserve the scene; document what happened
 
 **HR responsibilities:**
 1. Notify WC carrier or self-insurance administrator within **24 hours** (carriers prefer same-day)
-2. Provide employee with panel of physicians (list of approved treating doctors)
+2. Tell the employee which authorized provider to see (the employer or insurer selects the treating physician)
 3. Determine whether FMLA runs concurrently (if serious health condition — see FMLA note below)
 4. Notify employee of WC rights in writing
 
-### Panel of Physicians
+### Directing Medical Care
 
-Missouri law (RSMo § 287.140) allows the employer to direct initial medical care by providing
-a panel of at least one physician (some jurisdictions require a panel of 3+). If the county
-does not provide a panel, the employee may choose their own treating physician and the county
-loses control of treatment.
+Missouri law (RSMo § 287.140) allows the employer to direct medical care: the employer (or its
+insurer) selects the treating physician; Missouri has no physician-panel requirement. The
+employee may choose their own physician at any time, but at their own expense unless the
+employer/insurer authorizes the care (the employer may be liable for reasonable care if it
+fails or refuses to provide treatment after notice).
 
-**Maintain a current panel of physicians** and provide it to every injured employee.
+**Keep a current list of authorized providers** (from your carrier or pool) so injured employees know where to go for authorized care.
 
 ### First Report of Injury (FROI)
 
-Employers must report every injury to their WC carrier or third-party administrator within **5 days**, and the
+Employers must report every injury to their WC carrier or third-party administrator within **5 days** (from the injury or from the employee's report to the employer, whichever is later), and the
 First Report of Injury must be filed with the Division of Workers' Compensation within **30 days** of knowledge
 of a work-related injury or death.
 
@@ -111,22 +112,22 @@ Workday does not manage WC claims, but HR uses Workday to track the absence.
 
 - All necessary and reasonable medical treatment is covered
 - No copays or deductibles for the employee
-- Mileage reimbursement for medical travel (current IRS mileage rate)
+- Mileage reimbursement for medical travel: necessary and reasonable travel expenses when treatment or an exam is outside the local/metropolitan area of the employee's principal place of employment (up to 250 miles each way; the statute sets no per-mile rate, though insurers commonly use the IRS rate)
 - Prescription drugs covered
 - Durable medical equipment covered
 
 ### Wage Replacement (Temporary Total Disability — TTD)
 
 - Rate: **66.67% of employee's average weekly wage (AWW)**
-- AWW calculated from last 13 weeks of earnings before injury
+- AWW for hourly/daily/piece-rate workers is calculated from the last 13 calendar weeks before the injury week; salaried workers use the weekly salary, monthly salary × 12 / 52, or annual salary / 52 (RSMo 287.250)
 - TTD begins on the 4th day of disability (3-day waiting period); if disability exceeds 14 days, the first 3 days are also paid retroactively
-- TTD maximum rate is set by DWC annually
+- TTD maximum is 105% of the state average weekly wage (RSMo 287.170), with a $40/week minimum; DWC publishes the resulting dollar maximum annually, and the rate in effect on the date of injury applies
 
 ### Permanent Partial Disability (PPD)
 
 When the employee reaches maximum medical improvement (MMI) but has a permanent impairment:
 - Rated by treating physician as a % impairment
-- PPD benefits calculated by impairment rating × body part schedule in RSMo 287
+- PPD benefits calculated as percentage of disability × weeks for that body part in the RSMo 287.190 schedule of losses (unscheduled injuries are rated against the body as a whole, max 400 weeks) × the PPD weekly rate (capped; maximum reset each July 1)
 
 ### Permanent Total Disability (PTD)
 
@@ -195,12 +196,13 @@ Missouri has **no OSHA-approved State Plan**, so federal OSHA standards and reco
 
 ### Recordable Injuries (OSHA 300 Log)
 
-A work-related injury is OSHA recordable if it results in:
+A work-related injury or illness is OSHA recordable if it results in:
+- Death
 - Days away from work
 - Restricted work or job transfer
 - Medical treatment beyond first aid
 - Loss of consciousness
-- Diagnosis of a significant condition by a healthcare professional
+- A significant injury or illness diagnosed by a physician or other licensed health care professional
 
 ### OSHA 300, 300A, and 301
 
@@ -236,7 +238,7 @@ WC fraud costs county governments significant money. HR's role:
 
 | KPI | Target | Source |
 |---|---|---|
-| FROI filed within 5 days | 100% | WC carrier log |
+| Injury reported to carrier/TPA within 5 days (carrier/TPA then files the FROI with DWC within 30 days) | 100% | WC carrier log |
 | OSHA recordable rate (per 100 FTEs) | <3.0 | OSHA 300 log |
 | Lost time injury rate (per 100 FTEs) | <1.5 | WC carrier report |
 | Average days away per lost-time claim | Track trend | WC carrier report |

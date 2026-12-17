@@ -19,10 +19,10 @@ supports each one.
 | When | Item | Source / Notes |
 |---|---|---|
 | January | Update pay rates for the new Missouri minimum wage, if changed ($15.00 for 2026) | MO DOLIR |
-| By January 31 | Furnish Forms W-2 to employees and file W-2/W-3 with SSA | IRS |
+| By January 31 (next business day if a weekend or holiday; February 1, 2027 for tax-year 2026 forms) | Furnish Forms W-2 to employees and file W-2/W-3 with SSA; a Form 8809 extension to file with SSA is not automatic and does not extend the deadline to furnish employees (that needs Form 15397) | IRS |
 | Early in year | Furnish and file ACA Forms 1095-C / 1094-C | `[VERIFY: current-year due dates at irs.gov]` |
 | Annually | Review required federal and Missouri workplace posters | MO DOLIR posters page via labor.mo.gov/new-employer |
-| Biennially (2025 cycle current) | EEO-4 report — state and local governments with 100+ employees | EEOC |
+| Historically biennial (odd years); EEOC voted Dec 8, 2026 to rescind | EEO-4 report — state and local governments with 100+ employees; rescission is effective 60 days after Federal Register publication, and the EEOC had not opened a 2025 EEO-4 collection. Confirm status at eeoc.gov before any self-identification campaign | EEOC |
 | Annually | FLSA exempt status audit | references/time-tracking-payroll.md |
 | Annually | Accrual plan audit against MOUs | references/leave-absence.md |
 | Annually | I-9 self-audit | references/records-management.md |
@@ -64,8 +64,10 @@ supports each one.
 
 ## EEO-4 Report
 
-- Required of state and local governments with 100 or more employees; a mandatory biennial
-  data collection (EEOC)
+- Historically required of state and local governments with 100 or more employees as a biennial
+  (odd-year) data collection (EEOC). The EEOC voted Dec 8, 2026 to rescind the EEO-4 report,
+  effective 60 days after Federal Register publication; the EEOC had not opened a 2025 EEO-4
+  collection. Confirm status at eeoc.gov before running any self-identification campaign
 - Data: full-time, part-time and new hires by job category, salary band, sex and race/ethnicity
   `[VERIFY: current EEO-4 data elements and snapshot date in the EEOC instruction booklet]`
 - Workday: Reports > Equal Employment Opportunity; job category mapping must be set on every

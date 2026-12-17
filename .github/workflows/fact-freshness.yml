@@ -1,0 +1,83 @@
+name: Fact freshness
+
+# The fact gate in skill-package.yml only runs when a pull request or push
+# touches the skill. A hotline number can pass its recheck date with no edit
+# at all, so this runs the same gate on a schedule:
+#   - "today": facts already past their recheck date, missing files, or drift
+#   - "in 30 days": facts that will be overdue within a month, so someone can
+#     re-verify them against the primary source before CI starts failing
+# If either finds anything, it opens (or comments on) ONE issue titled
+# "Fact ledger: facts due for recheck" instead of failing silently.
+on:
+  schedule:
+    - cron: "23 13 * * 1" # 13:23 UTC every Monday
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fact-freshness
+  cancel-in-progress: true
+
+jobs:
+  ledger:
+    name: Check fact ledger dates
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write # only to open or comment on the tracking issue
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "22"
+
+      - name: Check today and 30 days ahead
+        id: check
+        run: |
+          mkdir -p out
+          ahead="$(date -u -d '+30 days' +%F)"
+          set +e
+          node scripts/check-facts.mjs > out/today.txt 2>&1;                          today=$?
+          CHECK_DATE="$ahead" node scripts/check-facts.mjs > out/ahead.txt 2>&1;      soon=$?
+          set -e
+          cat out/today.txt out/ahead.txt
+          echo "today=$today" >> "$GITHUB_OUTPUT"
+          echo "soon=$soon" >> "$GITHUB_OUTPUT"
+          echo "ahead=$ahead" >> "$GITHUB_OUTPUT"
+
+      - name: Open or update the tracking issue
+        if: steps.check.outputs.today != '0' || steps.check.outputs.soon != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          AHEAD: ${{ steps.check.outputs.ahead }}
+          TODAY_FAILED: ${{ steps.check.outputs.today != '0' }}
+        run: |
+          title="Fact ledger: facts due for recheck"
+          {
+            if [ "$TODAY_FAILED" = "true" ]; then
+              echo "**Overdue now.** Pull requests that touch the skill will fail until these are re-verified ([run]($RUN_URL))."
+            else
+              echo "Nothing is overdue yet, but these facts will be by **$AHEAD** ([run]($RUN_URL))."
+            fi
+            echo
+            echo "For each fact: open its \`source\`, confirm the value, then update \`verified_on\` in \`facts/ledger.json\` (and the text, if it changed)."
+            echo
+            echo "### As of today"
+            echo '```'; cat out/today.txt; echo '```'
+            echo "### As of $AHEAD"
+            echo '```'; cat out/ahead.txt; echo '```'
+          } > out/issue.md
+          number="$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')"
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body-file out/issue.md
+          else
+            gh issue create --title "$title" --body-file out/issue.md
+          fi
+
+      - name: Fail the run when facts are overdue now
+        if: steps.check.outputs.today != '0'
+        run: exit 1

@@ -1,0 +1,41 @@
+# Changelog
+
+All notable changes to the Access to HR skill (`workday-county-hr`). Dates are when the change was merged or verified.
+
+## Unreleased — 2026-12-17
+
+### Accuracy
+- **Every checkable fact was verified.** 328 claims (thresholds, deadlines, rates, citations, phone numbers) in SKILL.md and all 31 reference files were checked against primary sources by two independent passes: a verifier and an adversarial challenger. 194 were already correct.
+- **78 claims corrected.** Highlights:
+  - **EEO-4:** the EEOC voted on Dec 8, 2026 to rescind the EEO-1 through EEO-6 reports, effective 60 days after Federal Register publication. EEO-4 is no longer described as a current biennial filing.
+  - **Election workers:** FICA thresholds are now $2,500 (2026) and $2,700 (2027). The W-2 threshold is $2,000 (2026) and $2,100 (2027) under P.L. 119-21. The section is relabelled as FICA, not FLSA.
+  - **Missouri military leave (RSMo 105.270):** 160 hours per federal fiscal year (2026 H.B. 2593; previously 120).
+  - **Missouri labor relations:** the State Board of Mediation has no ULP or impasse process for public employers. H.B. 1413 was voided (*MNEA v. DOLIR*, 2021).
+  - **Weingarten:** counties are outside the NLRA (29 U.S.C. 152(2)), so representation rights come from the MOU or county policy.
+  - **Workers' comp:** Missouri has no physician-panel requirement. Also corrected: the form name (WC-1-EDI), the 5-day and 30-day reporting split, the AWW, TTD and PPD methods, and the mileage rule.
+  - **Records retention:** ERISA does not apply to county plans. 29 CFR 1602.31 sets a 2-year rule, not 3 years. Missouri retention comes from RSMo ch. 109 and the Secretary of State schedules, not the Sunshine Law.
+  - **Missouri POST:** grounds for discipline, CEO reporting duty (RSMo 590.070), and the EMT license term (5 years).
+  - **Also corrected:** FLSA comp time and 7(j)/7(k) details, the I-9 3-business-day rule, FCRA notice contents, COBRA durations, the W-2 due date (Feb 1, 2027 for tax-year 2026), and that EEOC AI guidance was withdrawn in Jan 2025.
+- **`facts/ledger.json`:** 305 verified facts, each with its source, verification date, recheck interval (180 days for phone numbers, at most 365 days otherwise) and the files that carry it. `scripts/check-facts.mjs` fails CI when a fact is overdue or its text drifts.
+- **`facts/needs-human-check.md`:** 30 claims that neither pass could confirm. They are deliberately left out of the ledger.
+
+### Safety
+- **Escalation table in SKILL.md:** a safety step comes before any HR process for:
+  - workplace violence
+  - an employee in crisis (988, including the Spanish line)
+  - harassment and discrimination complaints
+  - retaliation and whistleblower concerns
+  - child abuse disclosures
+  - elder abuse disclosures
+  - domestic violence affecting the workplace
+  - serious injury or fatality
+
+  It also adds a "don't over-escalate" rule for routine questions and a privacy rule for pasted medical details.
+- **`evals/evals.json`:** 14 behavioral evals covering each escalation trigger, over-escalation guards, non-Missouri state labelling, out-of-scope legal decisions and privacy.
+
+### Packaging and CI
+- Reproducible skill zip (`scripts/build-skill-zip.sh`), published as `workday-county-hr.zip` on the `skill-latest` release.
+- Tests run in CI: `node --test scripts/test/*.test.mjs` covers the ledger checker and eval structure, and checks that every toll-free number in SKILL.md and the evals is in the ledger.
+- Weekly fact-freshness workflow: opens one issue when facts come due within 30 days.
+- Added an issue template for outdated facts, a bug report template, a PR template, SECURITY.md and CONTRIBUTING.md.
+- README rewritten to describe what the repo actually is: a Claude skill, not an npm app.

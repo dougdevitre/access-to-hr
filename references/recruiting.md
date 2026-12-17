@@ -92,7 +92,7 @@ Apply the preference exactly as written and document how it was applied on each 
 
 ## Records and EEO
 
-- Applicant data and selection records: retain per references/records-management.md `[VERIFY: 2-year retention for state and local governments, 29 CFR 1602.31]`
+- Applicant data and selection records: retain per references/records-management.md (state and local governments: 2 years from the date the record was made or the personnel action, whichever is later; for an involuntarily terminated employee, 2 years from the termination date; if a charge or lawsuit is filed, keep all related records until final disposition, 29 CFR 1602.31)
 - Voluntary self-identification data stays separate from the hiring manager's view
 - Candidate dispositions with accurate reasons support EEO-4 reporting and adverse impact review
 

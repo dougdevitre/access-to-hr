@@ -31,7 +31,7 @@ for law enforcement and fire.
 ### Adopting § 7(k)
 
 Requirements:
-- Formal adoption — must be reflected in MOU or written policy
+- Established work period — must be a fixed, regularly recurring 7–28 day period; document it in a written policy or MOU (best practice and key evidence, not an express regulatory requirement)
 - Consistent application — cannot switch work periods to avoid overtime
 - Documentation — county must maintain records of work period start dates
 
@@ -51,16 +51,19 @@ Requirements:
 
 ## POST Certification Management
 
-Peace Officer Standards and Training (POST) certification is required for all sworn law
-enforcement officers in Missouri (and most states).
+A Peace Officer Standards and Training (POST) peace officer license is required for nearly all
+commissioned peace officers in Missouri, with narrow statutory exceptions (RSMo 590.020.3).
 
 ### Missouri POST Requirements
 
-- Initial certification: complete a POST-approved academy + pass written/physical exam
+- Initial licensure: complete POST-approved basic training (at least 600 hours for the standard class) and pass the state licensing exam; meet the director's age, citizenship and high school/GED requirements
 - Continuing education: 24 hours of continuing law enforcement education (CLEE) each calendar year (Missouri POST)
 - Specialized certifications: taser, firearms instructor, K-9, accident reconstruction, etc.
-- Decertification: felony conviction, dishonesty findings, certain terminations trigger POST
-  to revoke certification — county HR must report qualifying events to Missouri POST
+- Discipline: criminal offenses (felony or misdemeanor; no conviction required), moral turpitude/dishonesty,
+  misrepresentation, gross misconduct and similar conduct are grounds for POST discipline (RSMo 590.080)
+- Reporting: the agency's chief executive officer (e.g., sheriff), typically with HR support, must notify
+  Missouri POST within 30 days of any commissioning and any separation (stating circumstances), and must
+  report suspected 590.080 misconduct (RSMo 590.070)
 
 ### Tracking in Workday
 
@@ -79,7 +82,7 @@ Build a custom report:
 - Fields: Name, Certification Name, Certification Number, Expiration Date, Hours Completed
 - Schedule: Quarterly, to HR and Police Chief
 
-> ⚠️ A lapsed POST certification means the officer cannot legally function as a peace officer.
+> ⚠️ A lapsed POST license means the officer (unless a statutory exception applies) cannot legally function as a peace officer.
   An officer working without valid certification creates enormous liability. Track this obsessively.
 
 ---
@@ -91,7 +94,7 @@ Build a custom report:
 | Certification | Issuing Body | Renewal |
 |---|---|---|
 | Firefighter I / II | IFSAC or ProBoard / state fire academy | Varies by state |
-| EMT / Paramedic | State EMS office | 2–3 year recertification |
+| EMT / Paramedic | State EMS office | MO license: 5-year term (RSMo 190.142); NREMT certification: 2-year recertification cycle |
 | Hazmat Operations / Technician | State fire marshal | Renewal training required |
 | NFPA 1580 Physical (formerly NFPA 1582) | Physician | Annual (NFPA recommendation) |
 | Incident Command (ICS 100/200/300/400) | FEMA/NIMS | No expiration but update if NIMS changes |
@@ -181,7 +184,7 @@ Sworn officers require the most extensive pre-employment screening of any county
 
 | Check | Requirement | Notes |
 |---|---|---|
-| Criminal history | Felony disqualifier; misdemeanor review | Missouri POST standards + county policy |
+| Criminal history | Any criminal offense (felony or misdemeanor) or prior license revocation/surrender is cause for denial; director may deny or grant on probation; applicant may appeal to the AHC within 30 days (RSMo 590.100) | Missouri POST standards + county policy |
 | Psychological evaluation | Required by most POST standards | Licensed psychologist; confidential |
 | Polygraph | Optional; many departments use | Not admissible in court but usable for employment |
 | Physical fitness test | Required at hire | POPAT or department-specific |

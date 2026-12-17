@@ -100,7 +100,7 @@ A typical sequence (your civil service rules or MOU control):
 | 1 | Documented verbal warning | Note to file |
 | 2 | Written reprimand | Copy to employee and personnel file |
 | 3 | Suspension | Unpaid suspensions of exempt employees need FLSA review `[VERIFY: 29 CFR 541.710 public-agency pay system rule]` |
-| 4 | Demotion or termination | Pre-disciplinary notice and opportunity to respond for employees with property interest (*Loudermill*) — see references/offboarding-separation.md |
+| 4 | Demotion or termination | Pre-termination notice and opportunity to respond for employees with property interest (*Loudermill*); for suspensions and lesser discipline, process depends on circumstances (*Gilbert v. Homar*, 520 U.S. 924 (1997)) and county merit rules — see references/offboarding-separation.md |
 
 ### Just Cause Checklist (Common in Labor Arbitration)
 

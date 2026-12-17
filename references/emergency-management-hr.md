@@ -120,7 +120,7 @@ If hazard pay is authorized during the emergency:
 During disasters, overtime is frequently unavoidable. Key rules:
 
 - Non-exempt employees: FLSA overtime applies regardless of emergency
-- Public safety employees: FLSA § 7(k) thresholds apply
+- Fire protection / law enforcement employees on an established 7(k) work period: FLSA § 7(k) thresholds apply; other public safety staff (e.g., most dispatchers, EMS not meeting 553.210/553.211 definitions, emergency management) use the 40-hour rule
 - No FLSA exception for emergency conditions — overtime must be paid
 
 #### Workday Time Tracking During Emergency

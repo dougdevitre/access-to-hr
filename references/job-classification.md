@@ -215,7 +215,7 @@ When no existing classification fits a new role:
 | Department admin assistant to director | Treated as exempt | Non-exempt unless performing exempt-level work |
 | Working supervisor (supervisor who also does frontline work) | Exempt assumed | May be non-exempt if management is not primary duty |
 | IT analyst | Often misclassified non-exempt | Likely exempt under computer professional exemption if salary threshold met |
-| Social worker / case manager | Varies | Learned professional exemption applies if advanced degree required for the work |
+| Social worker / case manager | Varies | Learned professional exemption applies if the primary duty requires advanced knowledge in a field of science or learning customarily acquired by a prolonged course of specialized intellectual instruction, and the salary test is met |
 | Engineer | Exempt | Professional exemption — verify degree requirement in class spec |
 
 > When in doubt on FLSA status, consult county counsel. Misclassifying a non-exempt employee
