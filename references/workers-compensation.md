@@ -3,7 +3,8 @@
 ## Overview
 
 Workers' compensation (WC) is a no-fault insurance system that provides medical benefits and
-wage replacement for employees injured in the course and scope of employment. County government
+wage replacement for employees injured in the course and scope of employment (in Missouri the
+employer is liable "irrespective of negligence" — RSMo 287.120.1). County government
 HR plays a central coordination role — between the injured employee, department supervisor,
 WC carrier or self-insurance pool, and return-to-work programs. Workday tracks the absence
 and leave side; WC is managed externally.
@@ -19,21 +20,23 @@ and leave side; WC is managed externally.
 
 ### Coverage
 
-- All county employees are covered (full-time, part-time, seasonal, temporary)
-- Volunteer firefighters and EMS: covered under Missouri WC if receiving some compensation
-- Elected officials: coverage depends on whether they are "employees" under RSMo 287
+- Counties are "employers" under Chapter 287 (RSMo 287.030.1(2)); the five-or-more-employees threshold in 287.030.1(3) applies to all employers
+- "Employee" means every person in the service of an employer "under any contract of hire ... or under any appointment or election" (RSMo 287.020.1). The statute does not distinguish full-time, part-time, seasonal or temporary workers
+- Exclusions that can matter to counties: inmate labor performed exclusively for the county that holds the inmate (RSMo 287.090.1(3)); unpaid volunteers of 501(c)(3)/(c)(19) organizations (RSMo 287.090.1(4))
+- Volunteer firefighters and EMS: the Line of Duty Compensation Act (RSMo 287.243) covers line-of-duty deaths of firefighters, "including a volunteer firefighter", and EMTs. [VERIFY: whether county volunteer firefighters/EMS are "employees" for regular WC benefits, paid or unpaid — county counselor / carrier]
+- Elected officials: 287.020.1 includes persons serving "under any appointment or election"; confirm how this applies to a specific officeholder with the county counselor
 
 ### Employer Options
 
-County governments typically use one of:
-- **Self-insurance pool** (most common): Missouri Association of Counties (MAC) risk pool or similar
+Every employer subject to Chapter 287 must insure its entire WC liability — through an authorized carrier, by self-insuring after satisfying the Division of its ability to do so, or as part of a group of employers that pool their liabilities (RSMo 287.280.1). Three or more political subdivisions may also form a joint entity to provide insurance (RSMo 537.620). County governments typically use one of:
+- **Public entity pool / group self-insurance**: e.g., a county risk pool [VERIFY: name and status of the Missouri Association of Counties pool — MAC]
 - **Commercial insurance**: traditional WC carrier
-- **Individual self-insurance**: very large counties only; requires DWC approval
+- **Individual self-insurance**: requires Division approval (RSMo 287.280.1)
 
 ### Statute of Limitations
 
-- Employee must give the employer written notice of the injury within **30 days**
-- Employee must file a WC claim with the Division within **2 years** of injury (some exceptions extend this; verify with an attorney)
+- Employee must give the employer written notice of the time, place and nature of the injury no later than **30 days** after the accident (for occupational disease or repetitive trauma, 30 days after diagnosis), unless the employer was not prejudiced (RSMo 287.420)
+- Employee must file a claim with the Division within **2 years** after the injury, death, or last payment of compensation; **3 years** if the employer did not file the report required by 287.380 (RSMo 287.430). Second Injury Fund claims have their own deadline (same section)
 
 ---
 
@@ -44,39 +47,43 @@ County governments typically use one of:
 **Supervisor responsibilities:**
 1. Ensure employee receives immediate medical attention (send to ER if serious; urgent care for non-emergency)
 2. Notify HR same day
-3. Complete First Report of Injury form (FROI) — Missouri Form WC-1 (Report of Injury)
+3. Complete the county's internal incident report (the carrier/TPA uses it for the First Report of Injury below)
 4. Preserve the scene; document what happened
 
 **HR responsibilities:**
-1. Notify WC carrier or self-insurance administrator within **24 hours** (carriers prefer same-day)
-2. Provide employee with panel of physicians (list of approved treating doctors)
-3. Determine whether FMLA runs concurrently (if serious health condition — see FMLA note below)
-4. Notify employee of WC rights in writing
+1. Report the injury to the WC carrier or third-party administrator — the law allows **5 days** (RSMo 287.380.1); same day is best practice
+2. Direct the employee to the county's designated treating provider (see below)
+3. Determine whether FMLA runs concurrently (if serious health condition — 29 CFR 825.207(e))
+4. Make sure the required WC notice is posted, and give it in writing to employees who would not reasonably see the posting (RSMo 287.127.1)
 
-### Panel of Physicians
+### Employer-Selected Treating Provider
 
-Missouri law (RSMo § 287.140) allows the employer to direct initial medical care by providing
-a panel of at least one physician (some jurisdictions require a panel of 3+). If the county
-does not provide a panel, the employee may choose their own treating physician and the county
-loses control of treatment.
+Missouri law gives the employer "the right to select the licensed treating physician, surgeon,
+chiropractic physician, or other health care provider" (RSMo 287.140.10). An employee who wants
+a different provider may select one "at his own expense" (RSMo 287.140.1). The statute does not
+require a "panel" of a set size. [VERIFY: what happens if the employer fails or refuses to provide
+care — case law; county counselor / carrier]
 
-**Maintain a current panel of physicians** and provide it to every injured employee.
+**Keep a current list of designated providers** and give it to every injured employee.
 
 ### First Report of Injury (FROI)
 
-Employers must report every injury to their WC carrier or third-party administrator within **5 days**, and the
-First Report of Injury must be filed with the Division of Workers' Compensation within **30 days** of knowledge
-of a work-related injury or death.
+Employers must report every injury to their WC carrier or third-party administrator within **5 days** of the
+injury or of the employee's report, whichever is later. The employer or insurer must file a report with the
+Division of Workers' Compensation within **30 days** after knowledge of the injury, for every injury other
+than immediate first aid with no further treatment or lost time. When the employer reports to its insurer or
+TPA, the insurer or TPA files the Division report (RSMo 287.380.1).
 
-Fields required:
-- Employee name, DOB, SSN, hire date
-- Date, time, and location of injury
-- Description of how injury occurred
-- Body part injured
-- Medical treatment provided
-- Employer information
+The statute requires the report to include (RSMo 287.380.1):
+- Employee name, address, date of birth, and wages
+- Time and cause of the accident
+- Nature and extent of the injury
+- Attorneys of record, if any
+- Medical cost incurred and lost work time
+- Other information the Division requires (its electronic format also calls for items such as SSN and body part)
 
-> File via the Missouri Division of Workers' Compensation online portal or designated fax number.
+> The FROI is filed electronically with the Division (EDI vendor, SFTP, or web-based filing; a signed Trading
+> Partner Agreement is required first). Knowingly failing to report is a misdemeanor (RSMo 287.380.4).
 
 ---
 
@@ -95,8 +102,9 @@ Workday does not manage WC claims, but HR uses Workday to track the absence.
    - Notify employee in writing that FMLA is running
 
 3. **Track pay during WC leave**:
-   - WC pays wage replacement (typically 66.67% of average weekly wage in Missouri)
-   - County policy may allow employee to supplement WC pay with accrued sick/vacation
+   - WC pays wage replacement (66 2/3% of average weekly earnings, subject to a cap — RSMo 287.170.1)
+   - County policy may allow employee to supplement WC pay with accrued sick/vacation (FMLA rules allow this by agreement where state law permits — 29 CFR 825.207(e))
+   - The employer may allow or require use of accrued paid leave for medical treatment, rehab, or evaluations during work time (RSMo 287.140.14)
    - Configure time rules accordingly
 
 4. **Process return to work** in Workday when employee returns:
@@ -109,35 +117,35 @@ Workday does not manage WC claims, but HR uses Workday to track the absence.
 
 ### Medical Benefits
 
-- All necessary and reasonable medical treatment is covered
-- No copays or deductibles for the employee
-- Mileage reimbursement for medical travel (current IRS mileage rate)
-- Prescription drugs covered
-- Durable medical equipment covered
+- The employer provides medical, surgical, chiropractic, and hospital treatment, including nursing, ambulance and medicines, "as may reasonably be required ... to cure and relieve from the effects of the injury" (RSMo 287.140.1)
+- Once a provider has written notice of a covered injury, it may not bill the employee for employer-authorized care (RSMo 287.140.13)
+- Travel: when exams or treatment are outside the local or metropolitan area of the employee's principal place of employment, the employer advances or reimburses necessary and reasonable expenses (RSMo 287.140.1). The Division publishes a mileage rate: **69.5 cents/mile for July 1, 2026 – June 30, 2027** (DWC Form WC-110)
+- Artificial limbs, eyes, and braces may be ordered when needed (RSMo 287.140.8)
 
 ### Wage Replacement (Temporary Total Disability — TTD)
 
-- Rate: **66.67% of employee's average weekly wage (AWW)**
-- AWW calculated from last 13 weeks of earnings before injury
-- TTD begins on the 4th day of disability (3-day waiting period); if disability exceeds 14 days, the first 3 days are also paid retroactively
-- TTD maximum rate is set by DWC annually
+- Rate: **66 2/3% of the employee's average weekly earnings** as of the date of injury (RSMo 287.170.1(4)), for up to 400 weeks
+- Average weekly wage: for hourly, daily, or output-based pay, total wages in the last 13 calendar weeks before the injury week ÷ 13; weekly, monthly, and annual salaries use their own formulas (RSMo 287.250.1)
+- 3-day waiting period: no compensation for the first three days or less of disability (days the employer is open for business) unless the disability lasts longer than 14 days; then the first 3 days are paid retroactively (RSMo 287.160.1)
+- Maximum: 105% of the state average weekly wage (RSMo 287.170.1(4)). The Division publishes the figure each fiscal year: **$1,294.71/week for injuries July 1, 2026 – June 30, 2027**; minimum $40/week (DWC Form WC-110)
 
 ### Permanent Partial Disability (PPD)
 
 When the employee reaches maximum medical improvement (MMI) but has a permanent impairment:
-- Rated by treating physician as a % impairment
-- PPD benefits calculated by impairment rating × body part schedule in RSMo 287
+- PPD must be demonstrated and certified by a physician (RSMo 287.190.6(2))
+- Paid for loss or proportionate loss of use under the schedule of losses (weeks per body part) or for body-as-a-whole injuries (RSMo 287.190.1, .3)
+- PPD maximum: 55% of the state average weekly wage — **$678.18/week for July 1, 2026 – June 30, 2027** (DWC Form WC-110)
 
 ### Permanent Total Disability (PTD)
 
-If the employee is unable to perform any work:
-- Weekly benefits for life (or until able to return to work)
-- Second Injury Fund may contribute
+If the employee is unable to return to any employment (RSMo 287.020.6):
+- Weekly benefits from MMI for the employee's lifetime, during the continuance of the disability (RSMo 287.200.1)
+- The Second Injury Fund may pay part of PTD when a qualifying preexisting disability combines with the work injury (RSMo 287.220)
 
 ### Death Benefits
 
-- Burial expenses up to $5,000
-- Weekly benefits to surviving spouse and dependent children
+- Burial expenses up to $5,000 (RSMo 287.240(1))
+- Weekly benefits to dependents, including a spouse and children under 18 (or older in listed cases) (RSMo 287.240(2)–(3))
 
 ---
 
@@ -160,6 +168,7 @@ A strong RTW program reduces WC costs and supports employee recovery.
 **Step 2: Assess modified duty availability**
 - HR and department determine if restrictions can be accommodated
 - Modified duty examples: desk assignment for a field worker; no lifting for a maintenance worker; seated work for someone with foot injury
+- Why it matters for benefits: an employee offered suitable light duty may not be eligible for TTD; light duty at less than full pay brings temporary partial disability benefits instead (DWC, Benefits Available; RSMo 287.180). TTD/TPD also stop if the employee voluntarily quits while compliant work was available, or is fired for post-injury misconduct (RSMo 287.170.4–.5)
 
 **Step 3: Document in Workday**
 - Update leave of absence end date
@@ -187,15 +196,16 @@ If no modified duty is available:
 
 ## OSHA Recordkeeping (County Government)
 
-Federal OSHA does not cover state and local government employees in states without an OSHA-approved State Plan.
+The OSH Act's definition of "employer" excludes "any State or political subdivision of a State" (29 U.S.C. 652(5)). State and local government workers are covered only through an OSHA-approved State Plan.
 
 ### Missouri OSHA Coverage
 
-Missouri has **no OSHA-approved State Plan**, so federal OSHA standards and recordkeeping rules do not legally cover county government employees in Missouri. Many counties keep OSHA-style logs as a best practice; confirm your obligations with county counsel.
+Missouri has **no OSHA-approved State Plan** — it is not listed among the approved plans in 29 CFR Part 1952 (2025-07-01 edition) — so federal OSHA standards and recordkeeping rules do not legally cover county government employees in Missouri. Many counties keep OSHA-style logs as a best practice; confirm your obligations with county counsel. The rules below (29 CFR Part 1904) describe the federal model if you follow it voluntarily.
 
 ### Recordable Injuries (OSHA 300 Log)
 
-A work-related injury is OSHA recordable if it results in:
+A work-related injury is OSHA recordable if it results in (29 CFR 1904.7(a)):
+- Death
 - Days away from work
 - Restricted work or job transfer
 - Medical treatment beyond first aid
@@ -207,17 +217,19 @@ A work-related injury is OSHA recordable if it results in:
 | Form | Purpose | Retention |
 |---|---|---|
 | OSHA 300 | Log of work-related injuries and illnesses | 5 years |
-| OSHA 300A | Summary posted Feb 1 – Apr 30 annually | 5 years |
+| OSHA 300A | Summary posted Feb 1 – Apr 30 annually (29 CFR 1904.32) | 5 years |
 | OSHA 301 | Incident report for each recordable injury | 5 years |
 
-HR maintains these records; WC carrier often provides the data.
+Retention is five years following the end of the calendar year the records cover (29 CFR 1904.33). HR maintains these records; WC carrier often provides the data.
 
 ### Severe Injury Reporting
+
+For covered employers (29 CFR 1904.39(a)):
 
 **Fatality**: Report to OSHA within **8 hours**
 **Inpatient hospitalization, amputation, eye loss**: Report within **24 hours**
 
-Contact OSHA via 1-800-321-OSHA.
+Report by phone or in person to the nearest OSHA Area Office, via 1-800-321-OSHA (1-800-321-6742), or online at osha.gov.
 
 ---
 
@@ -236,7 +248,7 @@ WC fraud costs county governments significant money. HR's role:
 
 | KPI | Target | Source |
 |---|---|---|
-| FROI filed within 5 days | 100% | WC carrier log |
+| Injury reported to carrier/TPA within 5 days (RSMo 287.380.1) | 100% | WC carrier log |
 | OSHA recordable rate (per 100 FTEs) | <3.0 | OSHA 300 log |
 | Lost time injury rate (per 100 FTEs) | <1.5 | WC carrier report |
 | Average days away per lost-time claim | Track trend | WC carrier report |
@@ -245,3 +257,37 @@ WC fraud costs county governments significant money. HR's role:
 | Return-to-work within 30 days | >70% of claims | WC carrier report |
 | OSHA recordables with accurate OSHA 300 log | 100% | Annual OSHA 300 audit |
 | Severe injury OSHA reporting compliance | 100% | HR log |
+
+---
+
+## Sources
+
+Checked 2026-12-17.
+
+- RSMo 287.020 (definitions: employee, total disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.020
+- RSMo 287.030 (employer defined; counties), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.030
+- RSMo 287.090 (exempt employment), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.090
+- RSMo 287.120 (employer liability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.120
+- RSMo 287.127 (required employer notice), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.127
+- RSMo 287.140 (medical treatment, employer selects provider), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.140
+- RSMo 287.160 (waiting period), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.160
+- RSMo 287.170 (temporary total disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.170
+- RSMo 287.180 (temporary partial disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.180
+- RSMo 287.190 (permanent partial disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.190
+- RSMo 287.200 (permanent total disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.200
+- RSMo 287.220 (Second Injury Fund), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.220
+- RSMo 287.240 (death and burial benefits), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.240
+- RSMo 287.243 (Line of Duty Compensation Act), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.243
+- RSMo 287.250 (average weekly wage), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.250
+- RSMo 287.280 (insurance and self-insurance), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.280
+- RSMo 287.380 (employer reports of injury), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.380
+- RSMo 287.420 (30-day written notice), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.420
+- RSMo 287.430 (claim filing limits), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.430
+- RSMo 537.620 (political subdivision insurance pools), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=537.620
+- Missouri DWC, Injury Reporting Responsibilities, read 2026-12-17: https://labor.mo.gov/dwc/employers/reporting-responsibilities
+- Missouri DWC, Benefits Available, read 2026-12-17: https://labor.mo.gov/dwc/injured-workers/benefits-available
+- Missouri DWC, Form WC-110 Disability Schedule and Benefit Limits (rev. 06-26), read 2026-12-17: https://labor.mo.gov/sites/labor/files/media/pdf/2026/06/WC-110-AI.pdf
+- 29 U.S.C. 652 (OSH Act definitions), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/652?link-type=html
+- 29 CFR Part 1952 (approved State Plans), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1952?year=mostrecent&link-type=xml
+- 29 CFR 1904.7, 1904.32, 1904.33, 1904.39 (OSHA recordkeeping and reporting), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1904?sectionnum=7&year=mostrecent
+- 29 CFR 825.207 (FMLA and workers' compensation), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=207&year=mostrecent

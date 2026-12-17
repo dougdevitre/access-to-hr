@@ -15,11 +15,13 @@ dedicated Workday configuration and HR practices.
 
 ## FLSA § 7(k) — Public Safety Overtime
 
-Public safety employers may use a **work period** (7–28 days) instead of a standard 40-hour
-workweek for overtime calculation. This is one of the most consequential Workday configurations
+Public safety employers may use a **work period** (7–28 consecutive days) instead of a standard 40-hour
+workweek for overtime calculation (29 U.S.C. 207(k); 29 CFR 553.224(a)). This is one of the most consequential Workday configurations
 for law enforcement and fire.
 
 ### Overtime Thresholds by Work Period
+
+Overtime is owed for hours worked **over** these maximums (29 CFR 553.230(c), which lists every length from 7 to 28 days):
 
 | Work Period | Law Enforcement OT Threshold | Fire OT Threshold |
 |---|---|---|
@@ -28,12 +30,14 @@ for law enforcement and fire.
 | 21 days | 128 hours | 159 hours |
 | 28 days | 171 hours | 212 hours |
 
+The law enforcement column includes security personnel in correctional institutions (29 CFR 553.230(b)).
+
 ### Adopting § 7(k)
 
 Requirements:
-- Formal adoption — must be reflected in MOU or written policy
-- Consistent application — cannot switch work periods to avoid overtime
-- Documentation — county must maintain records of work period start dates
+- Established period — the work period must be an "established and regularly recurring period of work" (29 CFR 553.224(a)). The regulation does not name a required form of adoption; reflecting it in written policy or the MOU is best practice
+- Consistent application — the start and end may be changed only if the change is intended to be permanent and is not designed to evade overtime (29 CFR 553.224(a))
+- Documentation — payroll records must note each employee's work period, its length, and its starting time (29 CFR 553.51)
 
 ### Configuring in Workday
 
@@ -51,16 +55,19 @@ Requirements:
 
 ## POST Certification Management
 
-Peace Officer Standards and Training (POST) certification is required for all sworn law
-enforcement officers in Missouri (and most states).
+In Missouri, Peace Officer Standards and Training (POST) credentials are a **license**: "No person
+shall hold a commission as a peace officer without a valid peace officer license" (RSMo 590.020.1;
+the same section lists narrow exceptions). Other states use certification systems.
 
 ### Missouri POST Requirements
 
-- Initial certification: complete a POST-approved academy + pass written/physical exam
-- Continuing education: 24 hours of continuing law enforcement education (CLEE) each calendar year (Missouri POST)
+- Initial licensure: complete basic training (the POST commission sets the minimum at no lower than 600 hours, with exceptions such as reserve-officer licenses — RSMo 590.040.1) and meet the director's age, citizenship, and education requirements; the director may require a qualifying score on a certification exam (RSMo 590.030.2)
+- Continuing education: a condition of licensure, under rules set by the POST commission (RSMo 590.030.5(1), 590.050.1). [VERIFY: annual CLEE hour requirement, e.g., 24 hours per calendar year — 11 CSR 75-15 / Missouri POST]. Statute adds 3 hours of racial-profiling training each three-year reporting period for officers who make traffic stops, and, from January 1, 2027 through December 31, 2031, 2 hours of sex and human trafficking training each one-year period (RSMo 590.050.1)
+- Fingerprinting and Rap Back enrollment at each commissioning agency (RSMo 590.030.5(3), .7)
+- A license automatically expires after five consecutive years without a peace officer commission (RSMo 590.030.6)
 - Specialized certifications: taser, firearms instructor, K-9, accident reconstruction, etc.
-- Decertification: felony conviction, dishonesty findings, certain terminations trigger POST
-  to revoke certification — county HR must report qualifying events to Missouri POST
+- Discipline: the POST director has cause to discipline a licensee for, among other things, any criminal offense (charged or not), acts of moral turpitude, misrepresenting facts to obtain a commission or license, or gross misconduct (RSMo 590.080.2)
+- Agency reporting: the agency's **chief executive officer** must notify the POST director within 30 days after commissioning an officer and within 30 days after a licensed officer departs, stating the circumstances, and must report reasonable grounds to believe an officer is subject to discipline (RSMo 590.070). HR supports the chief with records
 
 ### Tracking in Workday
 
@@ -79,7 +86,7 @@ Build a custom report:
 - Fields: Name, Certification Name, Certification Number, Expiration Date, Hours Completed
 - Schedule: Quarterly, to HR and Police Chief
 
-> ⚠️ A lapsed POST certification means the officer cannot legally function as a peace officer.
+> ⚠️ Without a valid license, a person may not hold a commission as a peace officer (RSMo 590.020.1).
   An officer working without valid certification creates enormous liability. Track this obsessively.
 
 ---
@@ -90,16 +97,16 @@ Build a custom report:
 
 | Certification | Issuing Body | Renewal |
 |---|---|---|
-| Firefighter I / II | IFSAC or ProBoard / state fire academy | Varies by state |
-| EMT / Paramedic | State EMS office | 2–3 year recertification |
-| Hazmat Operations / Technician | State fire marshal | Renewal training required |
-| NFPA 1580 Physical (formerly NFPA 1582) | Physician | Annual (NFPA recommendation) |
-| Incident Command (ICS 100/200/300/400) | FEMA/NIMS | No expiration but update if NIMS changes |
+| Firefighter I / II | Missouri Division of Fire Safety runs a voluntary training and certification program "based upon nationally recognized standards" (RSMo 320.202.1(5)) [VERIFY: IFSAC / Pro Board accreditation of Missouri certificates] | Recertification fee set by rule (RSMo 320.202.1(5)) |
+| EMT / Paramedic | Missouri DHSS (EMS licensure) | License issued for five years (RSMo 190.142.2) |
+| Hazmat Operations / Technician | [VERIFY: issuing body — Division of Fire Safety or other] | Renewal training required |
+| NFPA 1580 Physical (formerly NFPA 1582) [VERIFY: NFPA 1580 consolidation and edition — NFPA] | Physician | Annual [VERIFY: NFPA frequency] |
+| Incident Command (ICS 100/200/300/400) | FEMA/NIMS | [VERIFY: expiration policy — FEMA] |
 | Driver/Operator | State or department | Annual driver evaluation |
 
 ### Annual Physical Requirements
 
-Many fire departments require annual physicals per NFPA 1580 (the 2025 standard that absorbed NFPA 1582). HR should:
+Many fire departments require annual physicals per NFPA medical standards [VERIFY: NFPA 1580 as successor to NFPA 1582 and its year — NFPA]. HR should:
 - Track due dates in Workday certifications
 - Coordinate with department for scheduling
 - Flag any officer who fails the physical — triggers accommodation / light duty / disability retirement review
@@ -113,7 +120,7 @@ Many fire departments require annual physicals per NFPA 1580 (the 2025 standard 
 | Type | Description | Configuration |
 |---|---|---|
 | Sworn Officer (full-time) | Budgeted, classified position | Full position in position management |
-| Reserve / Part-Time Officer | Variable hours; may be POST certified | Part-time position; track certification separately |
+| Reserve / Part-Time Officer | Variable hours; may hold a POST license (reserve classes allowed — RSMo 590.020.2, 590.040.1(2)) | Part-time position; track certification separately |
 | Detention Officer | Often non-sworn but specialized | Separate job profile; check if POST required |
 | Civilian Support | Dispatch, records, evidence | Standard HCM position |
 | School Resource Officer (SRO) | Full-time assignment to school district | Track interagency agreement; may be funded by school |
@@ -149,7 +156,7 @@ Fire departments typically use 24-hour shift schedules:
 ### Kelly Days
 
 Many fire MOUs include "Kelly days" — scheduled days off that reduce the average work week
-below the 212-hour/28-day FLSA threshold. Configure Kelly days as:
+below the 212-hour/28-day FLSA threshold (29 CFR 553.230). Configure Kelly days as:
 - Scheduled days off in the work schedule, or
 - Automatically-generated comp time offsets
 
@@ -173,6 +180,10 @@ County HR is not the primary owner of use-of-force reports, but HR must:
 - Log any discipline resulting from the investigation per the standard discipline workflow
 - Coordinate with the department — HR should not receive raw investigation materials directly
 
+### Missouri Officer Investigation Rights (RSMo 590.502)
+
+RSMo 590.502 sets conditions for administrative investigations or questioning of a "law enforcement officer," a term that expressly includes officers employed by any county (but not the agency's highest-ranking officer). Among them: written notice of the alleged violation and a copy of the complaint at least 24 hours before an interview; complaints supported by a written statement that identifies the complainant; questioning by up to two investigators, generally on duty; a Garrity advisement before the interview; and the right to an attorney or representative (RSMo 590.502.1–.2). Read the full section with county counsel before an investigation starts — it continues with suspension, due process, and remedy provisions.
+
 ---
 
 ## Law Enforcement Background & Pre-Employment
@@ -181,14 +192,14 @@ Sworn officers require the most extensive pre-employment screening of any county
 
 | Check | Requirement | Notes |
 |---|---|---|
-| Criminal history | Felony disqualifier; misdemeanor review | Missouri POST standards + county policy |
-| Psychological evaluation | Required by most POST standards | Licensed psychologist; confidential |
-| Polygraph | Optional; many departments use | Not admissible in court but usable for employment |
-| Physical fitness test | Required at hire | POPAT or department-specific |
-| Medical examination | Required | NFPA 1580 (formerly NFPA 1582) or department physical standards |
-| Background investigation | 10-year employment/residential history | Investigator interviews; weeks-long process |
-| Drug testing | Required; random ongoing | DOT-standard for some positions |
-| Credit check | Optional; some departments | FCRA compliance required |
+| Criminal history | Any criminal offense — charged or not — is cause for POST to deny a license (RSMo 590.100.1, 590.080.2(2)); the director may deny or grant on probation, so it is not automatic | Missouri POST standards + county policy; officers are fingerprinted for Rap Back at commissioning (RSMo 590.030.5(3)) |
+| Psychological evaluation | [VERIFY: whether Missouri POST rules require one — 11 CSR 75] | Licensed psychologist; confidential |
+| Polygraph | Optional; many departments use | The federal Employee Polygraph Protection Act does not apply to state or local government employers (29 U.S.C. 2006(a)). [VERIFY: court admissibility in Missouri — county counselor] |
+| Physical fitness test | Department standard at hire | POPAT or department-specific |
+| Medical examination | Department standard | NFPA 1580 (formerly NFPA 1582) [VERIFY: NFPA] or department physical standards |
+| Background investigation | Department standard (10-year employment/residential history is common) | Investigator interviews; weeks-long process |
+| Drug testing | Department policy; random ongoing | Federal DOT testing (49 CFR Part 382) applies to drivers required to hold a CDL, not to drivers a State waives from CDL rules (49 CFR 382.103) |
+| Credit check | Optional; some departments | FCRA: written stand-alone disclosure and written authorization before obtaining the report (15 U.S.C. 1681b(b)(2)) |
 
 ### Workday Process
 
@@ -229,15 +240,21 @@ Following a traumatic incident (officer-involved shooting, line-of-duty death, m
 Law enforcement officers and firefighters injured on duty or who develop qualifying disabilities
 may be eligible for disability retirement through LAGERS or the county pension system.
 
+Under the LAGERS statute, a member who is totally and permanently incapacitated may be retired by the
+LAGERS board on a written application filed by or on behalf of the member, after a three-physician
+medical committee reports to the board. Non-duty disability requires five or more years of credited
+service; duty disability (arising out of and in the course of actual performance of duty) has no such
+service minimum in the statute (RSMo 70.680.1, .3).
+
 ### HR Process
 
 1. Employee or supervisor notifies HR of disability/injury claim
 2. HR coordinates with Workers' Comp and pension system
-3. HR initiates FMLA concurrently if injury qualifies
-4. Pension system initiates disability retirement application process
+3. HR initiates FMLA concurrently if injury qualifies (WC absence can count as FMLA leave — 29 CFR 825.207(e))
+4. The member (or someone on their behalf) files the written disability retirement application with the pension board (RSMo 70.680 for LAGERS)
 5. HR processes Workday leave while application is pending
 6. Upon approval: process retirement in Workday (reason: Disability Retirement)
-7. Coordinate COBRA notification + any service-connected health benefits
+7. Coordinate continuation-coverage notice (for county group health plans, the Public Health Service Act version of COBRA — 42 U.S.C. 300bb-1) + any service-connected health benefits
 
 > Public safety disability retirements are governed by the pension plan documents, not just
   HR policy. Engage LAGERS (or applicable pension) early.
@@ -258,3 +275,30 @@ may be eligible for disability retirement through LAGERS or the county pension s
 | Psychological clearance turnaround | <30 days from conditional offer | HR case tracking |
 | Use-of-force incidents requiring discipline | Track per department policy | IA + HR records |
 | EAP utilization rate | Track (no target; trend matters) | EAP vendor report |
+
+---
+
+## Sources
+
+Checked 2026-12-17.
+
+- 29 U.S.C. 207 (FLSA overtime, including 7(k)), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/207?link-type=html
+- 29 CFR 553.224 (work period defined), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=224&year=mostrecent
+- 29 CFR 553.230 (7(k) maximum hours standards), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=230&year=mostrecent
+- 29 CFR 553.51 (7(k) recordkeeping), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=51&year=mostrecent
+- RSMo 590.020 (peace officer license required; classes), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.020
+- RSMo 590.030 (licensure conditions, Rap Back, expiration), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.030
+- RSMo 590.040 (minimum basic training hours), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.040
+- RSMo 590.050 (continuing education), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.050
+- RSMo 590.070 (agency notice of commissioning and departure), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.070
+- RSMo 590.080 (grounds for discipline), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.080
+- RSMo 590.100 (denial of license application), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.100
+- RSMo 590.502 (administrative investigation of law enforcement officers), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.502
+- RSMo 320.202 (Division of Fire Safety; voluntary certification), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=320.202
+- RSMo 190.142 (EMT licensure, five-year license), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=190.142
+- RSMo 70.680 (LAGERS disability retirement), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.680
+- 29 U.S.C. 2006 (EPPA exemptions), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/2006?link-type=html
+- 15 U.S.C. 1681b (FCRA permissible purposes; employment disclosures), read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681b?link-type=html
+- 49 CFR 382.103 (DOT drug and alcohol testing applicability), annual edition 2025-10-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/49/382?sectionnum=103&year=mostrecent
+- 29 CFR 825.207 (FMLA and workers' compensation), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=207&year=mostrecent
+- 42 U.S.C. 300bb-1 (continuation coverage, state and local plans), read 2026-12-17: https://www.govinfo.gov/link/uscode/42/300bb-1?link-type=html
