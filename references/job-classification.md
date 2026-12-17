@@ -129,7 +129,7 @@ The PDQ is the foundation of classification analysis. HR should maintain a stand
 **Section 3 — Essential Functions**
 - List each major duty with estimated % of time
 - Each duty should be specific enough that a stranger could understand what is done
-- ADA NOTE: these are the essential functions for reasonable accommodation analysis
+- ADA NOTE: these are the essential functions for reasonable accommodation analysis. Under the EEOC's ADA rules, "written job descriptions prepared before advertising or interviewing applicants for the job" are evidence of whether a function is essential, alongside the employer's judgment, time spent, and other factors (29 CFR 1630.2(n)(3)) — so keep PDQs and class specs current before you recruit
 
 **Section 4 — Minimum Qualifications**
 - Education, experience, licensure, certifications required to perform the job
@@ -211,15 +211,25 @@ When no existing classification fits a new role:
 
 | Role | Common Error | Correct Analysis |
 |---|---|---|
-| "Senior Clerk" | Classified exempt based on title | Non-exempt unless duties + salary test met |
+| "Senior Clerk" | Classified exempt based on title | Non-exempt unless duties + salary tests met; "Job titles do not determine exempt status" (DOL Fact Sheet #17A) |
 | Department admin assistant to director | Treated as exempt | Non-exempt unless performing exempt-level work |
-| Working supervisor (supervisor who also does frontline work) | Exempt assumed | May be non-exempt if management is not primary duty |
-| IT analyst | Often misclassified non-exempt | Likely exempt under computer professional exemption if salary threshold met |
-| Social worker / case manager | Varies | Learned professional exemption applies if advanced degree required for the work |
-| Engineer | Exempt | Professional exemption — verify degree requirement in class spec |
+| Working supervisor (supervisor who also does frontline work) | Exempt assumed | May be non-exempt if management is not primary duty; a working supervisor whose primary duty is nonexempt work "does not become exempt merely because" they sometimes direct others (29 CFR 541.106(c)) |
+| IT analyst | Often misclassified non-exempt | May be exempt under the computer employee exemption if the primary duty is systems analysis, programming or similar work listed in 29 CFR 541.400(b), and pay is on a salary or fee basis at the 541.600 level or hourly at not less than $27.63 an hour (29 CFR 541.400(b)) |
+| Social worker / case manager | Varies | Learned professional exemption requires a primary duty of work requiring advanced knowledge in a field of science or learning "customarily acquired by a prolonged course of specialized intellectual instruction"; the appropriate academic degree is the "best prima facie evidence" (29 CFR 541.301(a), (d)). Check whether the class spec requires a specialized degree, plus the salary test |
+| Engineer | Exempt | Engineering is listed as a "field of science or learning" (29 CFR 541.301(c)); verify the degree requirement in the class spec and the salary test |
+
+**Salary level — check before relying on any exemption.** As of 2026-12-17 the sources disagree:
+- The annual CFR edition (2025-07-01) of 29 CFR 541.600(a) prints $844/week from July 1, 2024 and
+  $1,128/week from January 1, 2025 — figures from the 2024 overtime rule, which has been reported
+  as vacated by a federal court `[VERIFY: court decision vacating the 2024 overtime rule and the salary level DOL currently enforces — dol.gov/agencies/whd/overtime]`
+- DOL WHD Fact Sheet #17A (revised September 2019, read 2026-12-17) states the standard salary level
+  as "not less than $684 per week"
+
+Confirm the current enforced figure with the county counselor before classifying a position as exempt.
 
 > When in doubt on FLSA status, consult county counsel. Misclassifying a non-exempt employee
-  as exempt means unpaid overtime claims going back 2–3 years under FLSA.
+  as exempt means unpaid overtime claims going back 2 years, or 3 years for a willful violation
+  (29 U.S.C. 255(a)).
 
 ---
 
@@ -233,3 +243,17 @@ When no existing classification fits a new role:
 | Classification specs last reviewed | Within 3 years for all specs | Classification spec log |
 | Positions where job profile doesn't match actual duties | 0 (ongoing audit) | Annual desk audit results |
 | FLSA reclassification liability identified | $0 (resolved) | FLSA audit |
+
+---
+
+## Sources
+
+Checked 2026-12-17.
+
+- 29 CFR 541.600 (amount of salary required), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/541?sectionnum=600&year=mostrecent
+- 29 CFR 541.400 (computer employees), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/541?sectionnum=400&year=mostrecent
+- 29 CFR 541.301 (learned professionals), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/541?sectionnum=301&year=mostrecent
+- 29 CFR 541.106 (concurrent duties), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/541?sectionnum=106&year=mostrecent
+- 29 CFR 1630.2 (ADA definitions; essential functions), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1630?sectionnum=2&year=mostrecent
+- 29 U.S.C. 255 (FLSA statute of limitations), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/255?link-type=html
+- DOL WHD, Fact Sheet #17A (revised September 2019), read 2026-12-17: https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime

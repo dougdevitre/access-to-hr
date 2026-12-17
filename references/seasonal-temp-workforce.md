@@ -63,8 +63,13 @@ This is the most complex compliance issue for temp/seasonal workers.
 
 ### ACA Employer Mandate (Applicable Large Employers)
 
-Counties with 50+ FTEs must offer minimum essential coverage to full-time employees
-(those averaging ≥30 hours/week). This applies to temp and seasonal workers too.
+A county is an **applicable large employer** for a calendar year if it employed an average of at
+least 50 full-time employees (including full-time equivalent employees) on business days during the
+preceding calendar year (26 CFR 54.4980H-1(a)(4)). An applicable large employer that fails to offer
+its full-time employees (and their dependents) the opportunity to enroll in minimum essential
+coverage can owe an assessable payment (26 U.S.C. 4980H(a)). A full-time employee is one employed
+"an average of at least 30 hours of service per week" (26 CFR 54.4980H-1(a)(21)). The definition
+does not carve out temp or seasonal workers; the rules below control how their hours are measured.
 
 ### Measurement Periods for Variable-Hour Employees
 
@@ -73,9 +78,12 @@ to determine full-time status:
 
 | Period | Definition |
 |---|---|
-| Standard Measurement Period | 3–12 months to measure average hours |
-| Administrative Period | Up to 90 days after measurement period; determine eligibility; enroll |
-| Stability Period | Period during which employee is offered coverage (regardless of hours during this period) |
+| Standard Measurement Period | At least 3 but not more than 12 consecutive months to measure average hours (26 CFR 54.4980H-1(a)(46)) |
+| Administrative Period | Optional; no longer than 90 days after the measurement period; determine eligibility; enroll (26 CFR 54.4980H-1(a)(1); 54.4980H-3(d)) |
+| Stability Period | Period during which the employee's status (full-time or not) holds regardless of hours worked in it; must be at least 6 consecutive calendar months and no shorter than the standard measurement period (26 CFR 54.4980H-3(d)) |
+
+A **seasonal employee** for these rules is one "hired into a position for which the customary annual
+employment is six months or less" (26 CFR 54.4980H-1(a)(38)).
 
 **Most common setup:** 12-month standard measurement period with 90-day administrative period
 and 12-month stability period.
@@ -88,15 +96,20 @@ and 12-month stability period.
 4. Run ACA Eligibility Report at end of each measurement period
 5. Offer coverage to any seasonal employee who averaged ≥30 hours/week
 
-> ⚠️ Many counties miss ACA obligations for seasonal workers. A seasonal employee who works
-  full-time for 6 months may trigger ACA eligibility in the following year's stability period.
+> ⚠️ Seasonal workers are easy to miss. Whether a seasonal employee who works full-time for part
+  of the year averages 30+ hours depends on the measurement period the county chose — the same
+  hours can fall above 30/week over a short measurement period and below it over a 12-month one.
   Get your benefits broker involved in the configuration.
 
 ### Seasonal Worker ACA Exception
 
-The ACA provides a **seasonal worker exception**: if your workforce exceeds 50 FTEs for
-no more than 120 days and the excess is attributable to seasonal workers, those workers
-are excluded from the ALE calculation. Document this if applicable.
+The ACA provides a **seasonal worker exception** to applicable-large-employer status: if the
+county's full-time employees plus FTEs exceeded 50 for 120 days or less during the preceding
+calendar year, and the employees in excess of 50 during that period were seasonal workers, the
+county is not an applicable large employer for the current year (26 CFR 54.4980H-2(b)(2)). Note
+that "seasonal worker" here (54.4980H-1(a)(39)) is a different definition from "seasonal employee"
+in the measurement rules. Most counties large enough to run Workday will exceed 50 year-round, so
+this rarely applies; document it if it does.
 
 ---
 
@@ -104,36 +117,53 @@ are excluded from the ALE calculation. Document this if applicable.
 
 ### Minimum Wage and Overtime
 
-Seasonal, temp, and intermittent workers are fully covered by FLSA:
+Seasonal, temp, and intermittent workers are generally covered by FLSA:
 - Minimum wage applies
-- Overtime (>40 hours/week) must be paid at 1.5x for non-exempt workers
-- No exception for seasonal workers under FLSA
+- Overtime: hours over 40 in a workweek at not less than 1.5 times the regular rate for non-exempt
+  workers (29 U.S.C. 207(a)(1)); a public agency may give compensatory time off at 1.5 hours per
+  overtime hour instead, under the conditions in 29 U.S.C. 207(o)
+- Seasonal status by itself is not an exemption. FLSA 13(a)(3) (29 U.S.C. 213(a)(3)) does exempt
+  employees of an "amusement or recreational establishment, organized camp, or religious or
+  non-profit educational conference center" that operates no more than seven months a year or meets
+  a receipts test. The statute's text does not say whether a county parks or pool operation
+  qualifies — ask the county counselor before relying on it.
 
 ### Youth Employment (Under 18)
 
 For summer youth programs and parks/rec:
 
-| Age | Work Hours | Restrictions |
+| Age | Work Hours (federal) | Restrictions |
 |---|---|---|
-| 14–15 | Max 8 hrs/day; 40 hrs/week when school not in session | No hazardous occupations |
-| 16–17 | No hour restrictions | No hazardous occupations (FLSA Hazardous Occupation Orders) |
-| Under 14 | Very limited; effectively not employed in most county roles | Agricultural exceptions only |
+| 14–15 | Outside school hours only; max 8 hrs/day and 40 hrs/week when school is not in session; max 3 hrs/day and 18 hrs/week when school is in session; between 7 a.m. and 7 p.m. (9 p.m. from June 1 through Labor Day) (29 CFR 570.35(a)) | Only permitted occupations (29 CFR 570 subpart C); no hazardous occupations |
+| 16–17 | No federal hours limits (the 570.35 limits apply to ages 14–15) | No occupations declared hazardous — 18 is the minimum age for those (29 CFR 570.2(a)(1)(ii); subpart E Hazardous Occupations Orders) |
+| Under 14 | Generally not permitted outside agriculture; 16 is the general FLSA minimum, with 14–15 allowed under subpart C (29 CFR 570.2) | Narrow exceptions (e.g., agriculture, employment by a parent) — not relevant to most county roles |
 
-Missouri child labor law (RSMo Chapter 294) may impose additional restrictions.
-Work permits may be required for 14–15 year olds.
+**Missouri (RSMo Chapter 294)** adds its own rules for a "child" (under 16, RSMo 294.011):
+- No child under 14 may be employed except as the chapter provides (RSMo 294.021)
+- Hours: no more than 3 hours on a school day, 8 hours on a nonschool day, 6 days or 40 hours a
+  week; not before 7 a.m. or after 7 p.m. (9 p.m. from June 1 to Labor Day) (RSMo 294.030)
+- A work certificate or permit is required to employ a child during the regular school term
+  (RSMo 294.024); certificates are issued by school officials (RSMo 294.045)
+- A child under 16 may not work with power-driven machinery, ladders or scaffolding, or operate a
+  motor vehicle, among other listed occupations (RSMo 294.040) — relevant to parks and road crews
+- RSMo 294.040 is phrased as applying to "any person, firm, or corporation"; the sections read here
+  do not say expressly whether Chapter 294 reaches a county as employer. Apply the stricter rule and
+  confirm with the county counselor.
 
 ### Subminimum Wage Certificate Programs
 
 Some counties operate work programs for individuals with disabilities under FLSA § 14(c)
-subminimum wage certificates. This is specialized and controversial — consult county counsel
+(29 U.S.C. 214(c)) subminimum wage certificates. This is specialized and controversial — consult county counsel
 and the Missouri Division of Developmental Disabilities before establishing.
 
 ---
 
 ## Summer Youth Programs
 
-Many counties run summer employment programs for youth (ages 14–21), often funded through
-WIOA Youth Formula funds or county general fund.
+Many counties run summer employment programs for youth, often funded through WIOA Youth Formula
+funds or county general fund. WIOA defines in-school youth as ages 14 to 21 (older for some
+students with disabilities) and out-of-school youth as ages 16 to 24, each with further eligibility
+criteria (29 U.S.C. 3164(a)(1)).
 
 ### HR Processing in Workday
 
@@ -148,7 +178,7 @@ WIOA Youth Formula funds or county general fund.
 
 - Youth workers are employees — full payroll processing, W-2 issuance
 - FICA applies (unless a specific exception applies — consult payroll/tax advisor)
-- Workers' comp applies — youth workers are covered
+- Workers' comp: treat youth workers as covered employees `[VERIFY: Missouri workers' compensation coverage of minors — RSMo Chapter 287; county counselor]`
 
 ---
 
@@ -156,10 +186,16 @@ WIOA Youth Formula funds or county general fund.
 
 ### Paid vs. Unpaid Internships
 
-Under FLSA, unpaid internships in the private sector are very restricted. For government:
-- Public agency internships can be unpaid if the intern receives academic credit and the arrangement is primarily for the intern's benefit
-- However, unpaid internships at government agencies are scrutinized more than at nonprofits
-- **Best practice**: Pay interns at least minimum wage; it eliminates legal risk and improves candidate quality
+Under FLSA, unpaid internships with for-profit employers are judged by the courts' "primary
+beneficiary" test (DOL Fact Sheet #71). For government:
+- DOL Fact Sheet #71 says unpaid internships "for public sector and non-profit charitable
+  organizations, where the intern volunteers without expectation of compensation, are generally
+  permissible"
+- The FLSA volunteer rule for public agencies requires that the person receive no compensation
+  (or only expenses, reasonable benefits, or a nominal fee) and not perform the same type of
+  services the person is employed to perform for that agency (29 U.S.C. 203(e)(4)(A);
+  29 CFR 553.101). Academic credit alone does not decide the question
+- **Best practice**: Pay interns at least minimum wage; it removes the volunteer question and improves candidate quality
 
 ### Workday Processing for Interns
 
@@ -170,32 +206,47 @@ Under FLSA, unpaid internships in the private sector are very restricted. For go
 
 ### Intern Benefits Eligibility
 
-- Paid interns working <30 hours/week: typically not ACA-eligible
+- Paid interns working <30 hours/week on average: not full-time under the ACA definition (26 CFR 54.4980H-1(a)(21))
 - Interns in MOU-covered positions: check union contract for applicability
-- Retirement: typically excluded from LAGERS for temporary workers — verify with LAGERS
+- Retirement: LAGERS covers a person "regularly employed" by the political subdivision (RSMo 70.600);
+  whether temporary interns count is set by LAGERS rules and the county's election
+  `[VERIFY: LAGERS membership rules for temporary/seasonal workers — LAGERS]`
 
 ---
 
 ## Election Workers
 
-### Special FLSA Status
+### Special Tax Status
 
-Election workers (poll workers, precinct election judges) are subject to a special FICA
-exclusion: election workers paid less than $2,000/year (indexed) are not subject to
-Social Security and Medicare (FICA) taxes. Some states have additional exemptions.
+The IRS says election workers (poll workers, precinct election judges) "are common-law employees,"
+with special FICA rules (IRS, Election workers: reporting and withholding):
+- If the workers are covered by the state's Section 218 Agreement with SSA, the agreement decides
+  whether their pay is subject to Social Security and Medicare
+- Without a Section 218 Agreement, pay below the federal threshold in a calendar year is not subject
+  to mandatory Social Security and Medicare (26 U.S.C. 3121(b)(7)(F)(iv)). The IRS states the
+  threshold as "$2,000 from January 1, 2021, to present, adjusted for inflation"
+  `[VERIFY: 2026 election worker threshold amount — IRS / SSA]`. Once a worker reaches the threshold,
+  FICA applies from the first dollar
+- Missouri's Section 218 Agreement coverage of election workers:
+  `[VERIFY: SSA "Section 218 Agreements – Election Worker FICA Coverage" page for Missouri]`
 
 ### IRS Reporting
 
-- If election worker earns ≥$600: issue Form W-2, not Form 1099-MISC (IRS election worker guidance)
-- Social Security / Medicare: consult county tax advisor and IRS Publication 963
-- Missouri: verify state withholding requirements for election workers
+- Election worker pay is not subject to federal income tax withholding, though a worker may request
+  voluntary withholding with a Form W-4 (IRS election worker page)
+- Issue a Form W-2 (not Form 1099) for election workers paid $600 or more, even if no FICA or income
+  tax was withheld; if pay is subject to FICA, a W-2 is required regardless of amount (IRS election worker page)
+- Further guidance: IRS Publication 963 `[VERIFY: current Publication 963 location on irs.gov]`
+- Missouri: verify state withholding requirements for election workers `[VERIFY: Missouri DOR guidance]`
 
 ### Workday Options for Election Workers
 
 Given the special tax treatment and low volume, many counties process election workers
-outside Workday:
-- Process through Accounts Payable as contract payments (if true independent contractor status applies)
-- Or hire as temporary workers in Workday with special tax designation
+outside Workday's regular payroll:
+- Because the IRS treats election workers as common-law employees, paying them as independent
+  contractors through Accounts Payable on a Form 1099 is not consistent with the IRS guidance above
+- Options are a separate election-worker pay run or hiring as temporary workers in Workday with a
+  special tax designation
 
 > Get explicit guidance from your county auditor/tax advisor on election worker classification
   before processing in Workday.
@@ -204,7 +255,12 @@ outside Workday:
 
 ## Independent Contractor vs. Employee Test
 
-### IRS 20-Factor Test (Key Factors)
+### IRS Common-Law Test (Key Factors)
+
+The IRS groups the evidence into three categories — behavioral control, financial control, and type
+of relationship — and says there is no "magic" or set number of factors; look at the entire
+relationship (IRS, Independent contractor (self-employed) or employee?). The table shows typical
+indicators.
 
 | Factor | Indicates Employee | Indicates IC |
 |---|---|---|
@@ -219,16 +275,19 @@ outside Workday:
 
 ### DOL Economic Reality Test (FLSA)
 
-The DOL uses a multi-factor "economic reality" test focused on economic dependence:
-- Is the work integral to the business?
-- Does the worker invest in their own equipment/facilities?
-- Can the worker profit or lose money?
-- Is the relationship permanent?
-- Does the employer exercise control?
+The DOL uses an "economic reality" test focused on whether the worker is economically dependent on
+the county for work or in business for themself (29 CFR 795.105(b)). The rule is changing:
+- **Through January 21, 2027**: the current CFR text (2025-07-01 edition) lists six factors as a
+  totality-of-the-circumstances guide — opportunity for profit or loss, investments by the worker
+  and the potential employer, permanence of the relationship, nature and degree of control, whether
+  the work is integral to the employer's business, and skill and initiative (29 CFR 795.110)
+- **From January 22, 2027**: DOL published a final rule on November 23, 2026, with two "core"
+  factors (nature and degree of control; opportunity for profit or loss) and three other factors
+  (skill required; permanence; whether the work is part of an integrated unit of production)
+  (DOL WHD, Misclassification of Employees as Independent Contractors)
 
-> ⚠️ County governments have been subject to significant IC misclassification audits. The
-  default should be: if in doubt, it's an employee. Consult county counsel before engaging
-  any long-term IC arrangement.
+> ⚠️ Both the IRS and DOL can review worker classification. The default should be: if in doubt,
+  it's an employee. Consult county counsel before engaging any long-term IC arrangement.
 
 ---
 
@@ -264,3 +323,35 @@ When using a staffing agency:
 | Contractor conversion rate (temp-to-perm) | Track | HR tracking |
 | IC misclassification findings | 0 | Legal / audit |
 | Election worker tax compliance issues | 0 | Auditor / tax advisor report |
+
+---
+
+## Sources
+
+Checked 2026-12-17.
+
+- 26 CFR 54.4980H-1 (ACA definitions), annual edition 2025-04-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-1&year=mostrecent
+- 26 CFR 54.4980H-2 (applicable large employer status; seasonal worker exception), annual edition 2025-04-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-2&year=mostrecent
+- 26 CFR 54.4980H-3 (look-back measurement method), annual edition 2025-04-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-3&year=mostrecent
+- 26 U.S.C. 4980H (employer shared responsibility), read 2026-12-17: https://www.govinfo.gov/link/uscode/26/4980H?link-type=html
+- 26 U.S.C. 3121 (FICA definitions; election worker exclusion), read 2026-12-17: https://www.govinfo.gov/link/uscode/26/3121?link-type=html
+- 29 U.S.C. 203 (FLSA definitions; public agency volunteers), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/203?link-type=html
+- 29 U.S.C. 207 (FLSA overtime; public agency comp time), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/207?link-type=html
+- 29 U.S.C. 213 (FLSA exemptions), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/213?link-type=html
+- 29 U.S.C. 214 (FLSA special certificates), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/214?link-type=html
+- 29 U.S.C. 3164 (WIOA youth eligibility), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/3164?link-type=html
+- 29 CFR 553.101 (volunteer defined, public agencies), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=101&year=mostrecent
+- 29 CFR 570.2 (child labor minimum ages), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/570?sectionnum=2&year=mostrecent
+- 29 CFR 570.35 (hours for minors 14 and 15), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/570?sectionnum=35&year=mostrecent
+- 29 CFR 795.105 and 795.110 (employee or independent contractor), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/795?sectionnum=110&year=mostrecent
+- DOL WHD, Misclassification of Employees as Independent Contractors (final rule published 2026-11-23, effective 2027-01-22), read 2026-12-17: https://www.dol.gov/agencies/whd/flsa/misclassification
+- DOL WHD, Fact Sheet #71: Internship Programs Under the FLSA, read 2026-12-17: https://www.dol.gov/agencies/whd/fact-sheets/71-flsa-internships
+- IRS, Election workers: reporting and withholding, read 2026-12-17: https://www.irs.gov/government-entities/federal-state-local-governments/election-workers-reporting-and-withholding
+- IRS, Independent contractor (self-employed) or employee?, read 2026-12-17: https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee
+- RSMo 70.600 (LAGERS definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.600
+- RSMo 294.011 (child labor definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.011
+- RSMo 294.021 (minors under fourteen), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.021
+- RSMo 294.024 (work certificate required), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.024
+- RSMo 294.030 (hours of work for minors), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.030
+- RSMo 294.040 (occupations prohibited under sixteen), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.040
+- RSMo 294.045 (who issues work certificates), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.045

@@ -89,7 +89,7 @@ Pull these reports and document findings:
 - Workforce planning report (retirement risk, succession, gap analysis)
 - Pay equity analysis
 - Classification audit (job profiles, FLSA status, EEO categories)
-- EEO-4 preparation and filing (survey years)
+- EEO-4 preparation and filing (survey years): the EEO-4 is filed biennially by political jurisdictions with 100 or more employees (and by those with 15 or more when the EEOC asks), and a copy of the most recently filed report is kept for 3 years (29 CFR 1602.32). The EEOC's page says the 2023 collection is closed and 2025 updates will be posted as available
 - MOU compliance audit (each bargaining unit)
 - Records retention review
 - Workday security group audit
@@ -131,7 +131,7 @@ WORKFORCE SNAPSHOT
 TURNOVER
   Voluntary turnover YTD:     X.X%
   Involuntary turnover YTD:   X.X%
-  Departments of concern:     [name any >15% voluntary]
+  Departments of concern:     [name any above the county's threshold, e.g., >15% voluntary]
 
 RECRUITING
   Open requisitions:          XX
@@ -171,7 +171,7 @@ ITEMS FOR BOARD ACTION
 
 **Mid-Size County (200–1,000 employees)**
 - HR Director
-- HR Generalists (1 per 150–200 employees)
+- HR Generalists (planning assumption: 1 per 150–200 employees `[VERIFY: staffing-ratio benchmark source]`)
 - Benefits Specialist (1)
 - Payroll Coordinator (may sit in Finance)
 - HRIS/Workday Admin (may be IT or HR)
@@ -208,7 +208,7 @@ Gaps in skills → training, cross-training, or hiring.
 
 ### 1. Retirement Wave Preparation
 
-- 30–50% of senior county workers are retirement-eligible within 5 years in many departments
+- A large share of senior county workers may be retirement-eligible within 5 years in some departments — measure your own with a Workday retirement-eligibility report `[VERIFY: any published percentage before quoting one — e.g., a public-sector workforce survey]`
 - Build succession plans; invest in internal pipeline; accelerate knowledge transfer
 - Workday: succession plans for all critical positions; retirement risk report
 
@@ -232,7 +232,7 @@ Gaps in skills → training, cross-training, or hiring.
 
 ### 5. Workday Optimization
 
-- Most counties use 30–50% of Workday's capabilities
+- Many counties use only part of Workday's capabilities `[VERIFY: any usage percentage before quoting one]`
 - Progressive rollout: self-service → reporting → analytics → succession → learning
 - Workday: track self-service adoption; schedule implementation-optimization.md audit
 
@@ -304,3 +304,12 @@ Use annually to identify personal development areas:
 | Leadership | Is my team growing? Is morale strong? Am I developing my successor? |
 | Board relationships | Do board members trust my judgment? Do I know their priorities? |
 | Communication | Are my reports clear? Do employees trust HR? |
+
+---
+
+## Sources
+
+Checked 2026-12-17.
+
+- 29 CFR 1602.32 (EEO-4 filing and copy retention), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1602?sectionnum=32&year=mostrecent
+- EEOC, EEO Data Collections (EEO-4), read 2026-12-17: https://www.eeoc.gov/data/eeo-data-collections
