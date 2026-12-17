@@ -178,7 +178,7 @@ criteria (29 U.S.C. 3164(a)(1)).
 
 - Youth workers are employees — full payroll processing, W-2 issuance
 - FICA applies (unless a specific exception applies — consult payroll/tax advisor)
-- Workers' comp: treat youth workers as covered employees `[VERIFY: Missouri workers' compensation coverage of minors — RSMo Chapter 287; county counselor]`
+- Workers' comp: youth workers are covered employees. Missouri's definition of "employee" includes "minors who work for an employer, whether or not such minors are employed in violation of law" (RSMo 287.020.1)
 
 ---
 
@@ -208,9 +208,12 @@ beneficiary" test (DOL Fact Sheet #71). For government:
 
 - Paid interns working <30 hours/week on average: not full-time under the ACA definition (26 CFR 54.4980H-1(a)(21))
 - Interns in MOU-covered positions: check union contract for applicability
-- Retirement: LAGERS covers a person "regularly employed" by the political subdivision (RSMo 70.600);
-  whether temporary interns count is set by LAGERS rules and the county's election
-  `[VERIFY: LAGERS membership rules for temporary/seasonal workers — LAGERS]`
+- Retirement: LAGERS covers a person "regularly employed" by the political subdivision (RSMo 70.600(10)).
+  Each employer elects the annual hours an employee must work to be covered, and "any employee who is
+  working the annual hours elected must be enrolled" (LAGERS, *Quick Guide to LAGERS Reporting*, read
+  2026-12-17). The guide does not carve out temporary or seasonal titles, so compare each intern's
+  expected annual hours with the county's election (shown in ECLIPSE under Agency Details > Profile)
+  and ask LAGERS about any borderline case
 
 ---
 
@@ -236,7 +239,8 @@ with special FICA rules (IRS, Election workers: reporting and withholding):
   voluntary withholding with a Form W-4 (IRS election worker page)
 - Issue a Form W-2 (not Form 1099) for election workers paid $600 or more, even if no FICA or income
   tax was withheld; if pay is subject to FICA, a W-2 is required regardless of amount (IRS election worker page)
-- Further guidance: IRS Publication 963 `[VERIFY: current Publication 963 location on irs.gov]`
+- Further guidance: IRS Publication 963, *Federal-State Reference Guide* (Rev. 5-2025), at
+  https://www.irs.gov/pub/irs-pdf/p963.pdf
 - Missouri: verify state withholding requirements for election workers `[VERIFY: Missouri DOR guidance]`
 
 ### Workday Options for Election Workers

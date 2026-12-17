@@ -34,6 +34,18 @@ see when a rule or figure changed. Dates are when the change was made in this re
   - **Seasonal/temp:** election workers are employees (IRS); DOL independent-contractor rule
     published 2026-11-23, effective 2027-01-22.
   - **Exempt salary level:** flagged as unresolved; confirm the enforced figure with counsel.
+- Resolved five more `[VERIFY]` items and narrowed a sixth:
+  - **E-Verify timing:** "not later than the end of 3 working days" after hire (IIRIRA
+    § 403(a)(3)(A), note to 8 U.S.C. 1324a).
+  - **ACA records:** no fixed retention period; kept while "material" to tax administration
+    (26 CFR 1.6001-1(e)).
+  - **Minors and workers' comp:** minors are covered employees, even if employed in violation
+    of law (RSMo 287.020.1).
+  - **LAGERS and temporary workers:** coverage turns on the hours the county elected, not the
+    job's label (LAGERS reporting guide).
+  - **IRS Publication 963** location and revision (Rev. 5-2025).
+  - **2024 overtime rule:** vacatur confirmed from the court's order (*Texas v. DOL*, E.D. Tex.,
+    Nov. 15, 2024); the salary level DOL now enforces is still marked `[VERIFY]`.
 
 ### Repository
 - README rewritten to describe the skill, its install steps and its quality checks.

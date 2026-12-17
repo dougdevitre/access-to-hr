@@ -220,8 +220,9 @@ When no existing classification fits a new role:
 
 **Salary level — check before relying on any exemption.** As of 2026-12-17 the sources disagree:
 - The annual CFR edition (2025-07-01) of 29 CFR 541.600(a) prints $844/week from July 1, 2024 and
-  $1,128/week from January 1, 2025 — figures from the 2024 overtime rule, which has been reported
-  as vacated by a federal court `[VERIFY: court decision vacating the 2024 overtime rule and the salary level DOL currently enforces — dol.gov/agencies/whd/overtime]`
+  $1,128/week from January 1, 2025 — figures from the 2024 overtime rule. That rule was "SET ASIDE and VACATED" nationwide on
+  November 15, 2024 (*State of Texas v. U.S. Department of Labor*, No. 4:24-cv-499-SDJ (E.D. Tex.),
+  Dkt. 76, read on govinfo.gov 2026-12-17) `[VERIFY: any later appeal, rulemaking or CFR correction, and the salary level DOL currently enforces — dol.gov/agencies/whd/overtime]`
 - DOL WHD Fact Sheet #17A (revised September 2019, read 2026-12-17) states the standard salary level
   as "not less than $684 per week"
 

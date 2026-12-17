@@ -37,7 +37,7 @@ employee is productive and knows their rights and obligations.
 |---|---|---|
 | Form I-9 Section 1 (employee) | Employee completes it "at the time of hire" (8 CFR 274a.2(b)(1)(i)(A)). Practice: have it done by the end of the first day of work for pay | 8 CFR 274a.2 |
 | Form I-9 Section 2 (employer) | Within 3 business days of the first day of employment; first day if the job lasts less than 3 business days | USCIS M-274 |
-| E-Verify case (if enrolled) | `[VERIFY: E-Verify case creation deadline — no later than 3rd business day]` | — |
+| E-Verify case (if enrolled) | "Not later than the end of 3 working days (as specified by the Secretary of Homeland Security) after the date of the hiring" (IIRIRA § 403(a)(3)(A), printed as a note to 8 U.S.C. 1324a). The county's E-Verify MOU sets the operational details | IIRIRA § 403(a)(3)(A); E-Verify MOU |
 | **Missouri** new hire report | Within 20 calendar days of hire | Missouri DSS |
 | FMLA general notice | At hire, if not in a handbook | DOL Fact Sheet #28D |
 | W-4 and Missouri withholding form | Before first payroll | IRS / Missouri DOR |
