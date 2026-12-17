@@ -62,7 +62,8 @@ Per DOL Fact Sheet #8:
 - Shorter periods are prorated — for example, 14 days = **106 hours** (fire) or **86 hours** (law enforcement)
 - Agencies with fewer than 5 employees in law enforcement, or fewer than 5 in fire protection (each activity counted separately, workweek by workweek, counting part-time staff and staff on leave but not volunteers or elected officials), are exempt from overtime for those employees (Section 13(b)(20))
 
-Full configuration guidance: references/public-safety-hr.md.
+Who qualifies for 7(k), including correctional security staff and the civilian dispatcher trap:
+references/public-safety-hr.md, "Who Qualifies for 7(k)". Full configuration guidance is in the same file.
 
 ---
 

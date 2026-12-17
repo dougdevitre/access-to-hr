@@ -63,6 +63,7 @@ the reason documented accurately.
 4. Report the separation to LAGERS (Missouri) or other retirement plan as required (Missouri: final wages for the month paid, member status change; see references/lagers-reporting-retirement.md)
 5. File separation documents in the personnel file
 6. Remove from security groups (see references/system-administration.md)
+7. Missouri peace officers (deputies and other licensed officers): the sheriff or agency head notifies Missouri POST of every departure, including a resignation during an investigation; see references/public-safety-hr.md, "Missouri: POST Notice When an Officer Leaves"
 
 ---
 

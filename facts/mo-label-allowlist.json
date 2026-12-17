@@ -3,7 +3,7 @@
   "entries": [
     {
       "file": "references/public-safety-hr.md",
-      "match": "| Detention Officer | Often non-sworn but specialized | Separate job profile; check if POST required |",
+      "match": "| Detention Officer | Often non-sworn but specialized | Separate job profile; check if POST required.",
       "reason": "Generic: tells the reader to check whether their state's POST board requires certification. No Missouri rule is stated."
     },
     {

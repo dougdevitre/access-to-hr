@@ -58,7 +58,7 @@ Per EEOC retaliation guidance:
 | Harassment or discrimination allegation | Senior HR or outside investigator |
 | Allegation against department head, elected official or HR | Outside investigator through county counsel |
 | Possible crime | Pause; counsel and law enforcement decide sequence |
-| Law enforcement officer conduct | Internal affairs process; see references/public-safety-hr.md |
+| Law enforcement officer conduct | Internal affairs process; see references/public-safety-hr.md (Missouri: officer investigation rights and the POST notice when an officer leaves; prosecutor requests for officer records: Brady/Giglio section) |
 
 ### Investigation Steps
 
