@@ -16,8 +16,8 @@
 ## Letter
 
 ```letter
-Draft for HR or counsel review — not legal advice. Remove this line before sending.
-Have the county counselor review this draft before it is sent.
+Draft for HR or counsel review — not legal advice.
+Have the county counselor review this draft before it is sent. Remove these lines before sending.
 
 [DATE]
 

@@ -3963,7 +3963,8 @@
         "| § 610.023.3 | Respond as soon as possible, no later than the **end of the third b",
         "RSMo 610.023.3",
         "3-day response",
-        "within 3 business days"
+        "within 3 business days",
+        "no later than the end of the third business day after the custodian receives the request"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.023",
       "verified_on": "2026-12-17",

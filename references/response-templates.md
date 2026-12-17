@@ -272,7 +272,10 @@ Sincerely,
 ```
 
 Rules:
-- Keep the banner "Draft for HR or counsel review — not legal advice" on every draft.
+- Keep the banner "Draft for HR or counsel review — not legal advice" on every draft, as the
+  first line of the letter. A discipline or separation letter puts the counsel-review line
+  right under it and ends that line with "Remove these lines before sending." Put no other
+  instructions for HR inside the letter.
 - Placeholders only, in [UPPER CASE BRACKETS]. Never fill in a real name, SSN, email address
   or phone number, even if the user pasted one; ask them to add it after copying the draft.
 - Don't recreate official forms (the DOL FMLA notices WH-381 and WH-382, Form I-9, a COBRA

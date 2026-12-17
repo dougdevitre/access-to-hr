@@ -46,12 +46,12 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 
 | Field | Rule |
 |---|---|
-| Banner | The line "Draft for HR or counsel review — not legal advice" appears in the file, and inside every `letter` block in `references/`. |
+| Banner | The line "Draft for HR or counsel review — not legal advice" appears in the file, and as the first line inside every `letter` block. The internal lines at the top of a letter (the banner, and the counsel-review line when there is one) come first, together, and the last of them ends with "Remove this line before sending." or, when there are two, "Remove these lines before sending." Put no other instructions inside the letter. |
 | Who signs | A role (HR Director, Hiring Manager, Custodian of Records). Never a person's name. |
 | Category | `routine`, `discipline` or `separation`. A discipline or separation template also carries the counsel-review line: "Have the county counselor review this draft before it is sent." |
 | Missouri only | `Yes` when the template cites Missouri law (RSMo, the Sunshine Law, LAGERS, MHRA, MCHR, POST). Such a template says "Missouri" in its title and inside the letter itself, because the letter is copied out without its heading. |
 | Records category | One of the Document Categories in `references/records-management.md`: General HR, Confidential — Medical, Confidential — Investigation, Disciplinary, Recruiting, Benefits, Certifications or Payroll. |
-| Ledger facts | Every deadline, figure and legal citation in the template is a fact in `facts/ledger.json`, and that fact lists the template in its `files`, so `scripts/check-facts.mjs` catches any drift. Write `none` when the template states no figure or citation. |
+| Ledger facts | Every deadline, figure and legal citation in the template is a fact in `facts/ledger.json`, and that fact lists the template in its `files`, so `scripts/check-facts.mjs` catches any drift. One of the fact's match strings must be the template's own wording of the figure or deadline (a bare citation is not enough), and a spelled-out deadline such as "the third business day" counts as the figure 3. Write `none` when the template states no figure or citation. |
 
 ### Placeholder rules
 

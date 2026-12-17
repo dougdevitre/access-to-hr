@@ -10,7 +10,7 @@ Thank you for helping. People use this skill to make real decisions about pay, l
 - **Safety first.** Don't weaken or move the 911/988 and escalation guidance in `SKILL.md`. Add an eval when you change it.
 - **Neutral, respectful tone.** Describe conduct, not people. No accusations.
 - **No real people.** Use roles ("the employee", "the deputy") and made-up examples only.
-- **Letter templates follow `templates/README.md`.** Every template carries the standard header, the "Draft for HR or counsel review — not legal advice" banner and [PLACEHOLDER] fields only; its figures and citations come from ledger facts that list the template in their `files`. `scripts/test/templates.test.mjs` checks this. Don't recreate official forms (FMLA WH-381/WH-382, Form I-9, COBRA notices); point to them.
+- **Letter templates follow `templates/README.md`.** Every template carries the standard header, the "Draft for HR or counsel review — not legal advice" banner and [PLACEHOLDER] fields only; its figures and citations come from ledger facts that list the template in their `files`, and one match string of each such fact is the template's own wording of the figure or deadline. The banner and any counsel-review line open the letter and end with "Remove this line (or these lines) before sending." `scripts/test/templates.test.mjs` checks this. Don't recreate official forms (FMLA WH-381/WH-382, Form I-9, COBRA notices); point to them.
 - **Keep the safety notice.** The disclaimer blocks are synced from [dougdevitre/access-to](https://github.com/dougdevitre/access-to). Edit them there.
 
 ## Before you open a pull request

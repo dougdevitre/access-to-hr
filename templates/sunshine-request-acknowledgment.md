@@ -18,7 +18,6 @@
 
 ```letter
 Draft for HR or counsel review — not legal advice. Remove this line before sending.
-Missouri only: use this letter only for a county in Missouri.
 
 [DATE]
 
