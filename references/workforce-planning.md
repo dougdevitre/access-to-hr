@@ -29,7 +29,7 @@ budget cycle, because every position change runs through position control.
 |---|---|
 | Headcount and FTE by job family and department | Headcount by Organization report |
 | Age and service distribution | Worker report (aggregate only) |
-| Retirement eligibility in 1, 3, 5 years | For **Missouri** LAGERS counties: vesting at 5 years (60 months) of credited LAGERS service. Normal (unreduced) retirement is age 60 for general employees and age 55 for police and fire; jailors, emergency telecommunicators and EMS count as public safety personnel (age 55) only if the county elected public safety coverage under RSMo 70.631. Early retirement, reduced 0.5% for each month under normal retirement age, permanently, is ages 55–59 for general employees and 50–54 for police, fire and public safety. If the county elected the Rule of 80, an employee may retire unreduced when age plus service equals 80, if they work up to that date (RSMo 70.600, 70.645, 70.670). Confirm the county's elections and the current LAGERS eligibility rules with LAGERS |
+| Retirement eligibility in 1, 3, 5 years | For **Missouri** LAGERS counties: vesting at 5 years (60 months) of credited LAGERS service. Normal (unreduced) retirement is age 60 for general employees and age 55 for police and fire; jailors, emergency telecommunicators and EMS count as public safety personnel (age 55) only if the county elected public safety coverage under RSMo 70.631. Early retirement, reduced 0.5% for each month under normal retirement age, permanently, is ages 55–59 for general employees and 50–54 for police, fire and public safety. If the county elected the Rule of 80, an employee may retire unreduced when age plus service equals 80, if they work up to that date (RSMo 70.600, 70.645, 70.646, 70.670). Confirm the county's elections and the current LAGERS eligibility rules with LAGERS |
 | Turnover by job family | Terminations report ÷ average headcount |
 | Time to fill by job family | Recruiting report |
 | Internal bench | Employees in feeder jobs with required certifications |
@@ -124,3 +124,4 @@ Checked 2026-10-23.
 - Missouri LAGERS, Working After Retirement, read 2026-12-17: https://www.molagers.org/retirees/working-after-retirement/
 - Missouri RSMo 70.600 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.600
 - Missouri RSMo 70.631 (Addition of public safety personnel members to the system, how), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.631
+- Missouri RSMo 70.646 (Alternate election, system may provide for, how), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.646

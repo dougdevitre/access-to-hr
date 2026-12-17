@@ -148,3 +148,5 @@ Checked 2026-10-23; entries dated 2026-12-17 were read on that date.
 - Missouri RSMo 285.630 (VESSA leave), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.630
 - 29 CFR 825.305 (FMLA certification), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=305&year=mostrecent
 - 29 CFR 825.200 (FMLA leave year), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=200&year=mostrecent
+- Missouri RSMo 285.625 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.625
+- Missouri RSMo 285.670 (Federal, state, or local law, effect on), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.670

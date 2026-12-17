@@ -146,3 +146,4 @@ Checked 2026-10-23; entries dated 2026-12-17 were read on that date.
 - 29 CFR 1607.4 (Uniform Guidelines, four-fifths rule), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1607?sectionnum=4&year=mostrecent
 - EEOC newsroom, rescission of EEO-1 through EEO-6 reports (vote Dec 8, 2026), read 2026-12-17: https://www.eeoc.gov/newsroom/eeoc-rescinds-annual-race-and-sex-reporting-requirements
 - EEOC newsroom, rescission of Uniform Guidelines selection standards (vote Dec 8, 2026), read 2026-12-17: https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures
+- Missouri RSMo 36.020 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=36.020

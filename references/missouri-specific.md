@@ -133,7 +133,7 @@ references/open-records-requests.md, "Missouri — Sunshine Law Request Playbook
 ## Missouri — New Hire Reporting
 
 - Report newly hired employees **within 20 calendar days** of the hire date, or, for electronic filers, in two monthly transmissions 12–16 days apart (RSMo 285.300.1; 42 U.S.C. 653a(b)(2); Missouri DSS
-  employer site, citing RSMo 285.300–285.308 and 42 U.S.C. 653a). The hire date is the earlier of the date the employee signs the W-4 or the first day the employee reports to work, so make sure the Workday integration uses that date. Intentional failure: fine up to $25 for each failure to report (RSMo 285.302).
+  employer site, citing RSMo 285.300–285.308 and 42 U.S.C. 653a). The hire date is the earlier of the date the employee signs the W-4 or the first day the employee reports to work, so make sure the Workday integration uses that date. Intentional failure: an infraction, fine up to $25 for each failure to submit the information; $350 for each failure or false or incomplete report if employer and employee conspired (RSMo 285.302).
 - Every newly hired employee (each must complete a W-4 or equivalent form) must be reported.
 - Most Workday tenants send this through a payroll or state-reporting integration. Check the
   integration's error log monthly.
@@ -267,3 +267,9 @@ Missouri statute sections cited in this file were re-read on revisor.mo.gov on 2
 - RSMo 285.635 (Group health coverage during leave), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.635
 - RSMo 285.650 (Safety accommodations), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.650
 - RSMo 290.600 (earned paid sick time definitions; repealed 2025, and the prior text excluded political subdivisions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.600
+- Missouri RSMo 285.308 (False statement, penalty), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.308
+- Missouri RSMo 285.625 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.625
+- Missouri RSMo 285.670 (Federal, state, or local law, effect on), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.670
+- Missouri RSMo 290.517 (Learners and apprentices, wage rate, determined by director, how), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.517
+- Missouri RSMo 290.642 (Repealed L. 2025 H.B. 567, et al.), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.642
+- Missouri RSMo 70.670 (Early retirement, application — requirements — option — benefits, how computed), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.670
