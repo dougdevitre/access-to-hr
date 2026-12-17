@@ -54,6 +54,7 @@ it produces an accepted edition. `[VERIFY: current Form I-9 edition and accepted
 The rule allows an "alternative procedure authorized by the Secretary" instead of physical
 examination (8 CFR 274a.2(b)(1)(ii)(A), (b)(1)(ix)). USCIS says: "If you participate in E-Verify in good standing, you are qualified to remotely examine" documents. Under that procedure the employer must:
 
+- "Examine copies (front and back, if the document is two-sided) of Form I-9 documents" (or an acceptable receipt);
 - "Conduct a live video interaction with the individual presenting the document(s)";
 - "Retain a clear and legible copy of the documentation (front and back if the documentation is two-sided)";
 - "check the box to indicate that you used an alternative procedure" in Section 2 (or Supplement B); and
@@ -74,10 +75,12 @@ must be in good standing. `[VERIFY: the alternative procedure's current conditio
 - Asking for "more or different documents than are required," or refusing documents that "on
   their face reasonably appear to be genuine," is an unfair immigration-related employment
   practice when done with intent to discriminate (8 U.S.C. 1324b(a)(6)).
-- Do not reject an acceptable document because it will expire later, and do not ask for
+- The instructions also say: "Employers should not reject acceptable documentation due to a future expiration date." Do not ask for
   proof of citizenship or immigration status.
-- If the county photocopies documents, do it for all employees or none (outside E-Verify
-  photo matching and the remote procedure), and keep the copies with the Form I-9.
+- If the county photocopies documents, a consistent practice for all employees is recommended
+  practice (E-Verify employers must keep copies of certain documents, and the remote procedure
+  requires copies). The instructions say: "You must retain any photocopies you make with Form I-9"; USCIS also allows
+  copies to be stored "with the employee's Form I-9 or with the employees' records."
 - Questions about discrimination: the Department of Justice Civil Rights Division, Immigrant and
   Employee Rights Section (IER), justice.gov/ier.
 
@@ -100,7 +103,7 @@ or List C document. The instructions say: "You must allow employees to choose wh
 | Situation | Why |
 |---|---|
 | U.S. citizens and noncitizen nationals | "You should not reverify the employment authorization of U.S. citizens and noncitizen nationals, or lawful permanent residents (including conditional residents) who presented a Permanent Resident Card (Form I-551)" |
-| A Permanent Resident Card (green card) that expires | Same rule: the card's expiration does not end work authorization for I-9 purposes |
+| A Permanent Resident Card (green card) that expires | Same rule: do not reverify when a Form I-551 card expires (Form I-9 instructions; USCIS Supplement B page) |
 | List B identity documents (e.g., a driver's license) | "Reverification does not apply to List B documentation" |
 | An unrestricted Social Security card | It is "not subject to reverification" |
 
@@ -129,10 +132,10 @@ Use the existing rule (references/onboarding.md): complete a new I-9, or, for a 
 ## Retention and storage
 
 - Keep each Form I-9 for 3 years after hire or 1 year after separation, whichever is later (8 CFR 274a.2(b)(2)(i)(A)). Calculate the date at separation and record it.
-- Kept **separate from the personnel file** (recommended practice, not a federal mandate; it lets
-  the county produce I-9s on inspection without the rest of the file). See
+- Kept **separate from the personnel file** (USCIS recommendation, not a legal mandate: "USCIS recommends that employers keep Form I-9 separate from personnel records to facilitate an inspection request"). See
   references/records-management.md and references/privacy-and-redaction.md.
-- Copies of documents, if the county makes them, stay with the I-9. Do not store document
+- Copies of documents, if the county makes them, are best kept with the I-9 (USCIS also allows
+  the employee's records). Do not store document
   images in Workday worker documents, email or shared drives unless county policy says so
   and access is restricted. `[CHECK LOCALLY: county I-9 copy policy and where copies are stored]`
 - Never dispose of a current employee's I-9 or its Supplement B pages.
@@ -145,7 +148,6 @@ E-Verify supplements Form I-9; it does not replace it. Complete the I-9 first, t
 case.
 
 - **Create the case** no later than the third business day after the employee starts work for pay (E-Verify User Manual 2.2).
-  Do not create cases for applicants before hire.
 - **Tentative Nonconfirmation (Mismatch).** E-Verify now calls a tentative nonconfirmation a
   "mismatch." The e-verify.gov employer page says to:
   - "Notify your employee of their mismatch result as soon as possible within 10 federal government working days," and
@@ -214,7 +216,7 @@ Filter to active workers whose expiration date falls in the first alert band or 
 no Supplement B date after it. Share the report only with the HR security group that handles
 I-9s; do not share it with managers.
 
-**The alert.** Schedule the report to run weekly (Report > Schedule) and deliver it to the
+**The alert.** Schedule the report to run weekly (the Schedule Report related action on the custom report) and deliver it to the
 HR I-9 group, or build a Workday custom notification on the report if the tenant uses them.
 `[CHECK LOCALLY: scheduled report or custom notification options in the tenant]` At the first
 band, HR sends the employee a private, neutral notice that reverification is due by the date and
@@ -255,6 +257,7 @@ Checked 2026-12-17.
 - USCIS, Instructions for Form I-9 (edition 01/20/25), read 2026-12-17: https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf
 - USCIS I-9 Central, Completing Supplement B (reverification and rehires), read 2026-12-17: https://www.uscis.gov/i-9-central/complete-correct-form-i-9/completing-supplement-b-reverification-and-rehires-formerly-section-3
 - USCIS I-9 Central, Remote examination of documents, read 2026-12-17: https://www.uscis.gov/i-9-central/remote-examination-of-documents
+- USCIS I-9 Central, Retention and storage, read 2026-12-17: https://www.uscis.gov/i-9-central/completing-form-i-9/retention-and-storage
 - USCIS, M-274 section 10.2, Retaining copies of Form I-9 documents, read 2026-12-17: https://www.uscis.gov/i-9-central/form-i-9-resources/handbook-for-employers-m-274/100-retaining-form-i-9/102-retaining-copies-of-form-i-9-documents
 - 8 CFR 274a.2 (Form I-9 rules), annual edition 2025-01-01, read 2026-12-17: https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xml/CFR-2025-title8-vol1-sec274a-2.xml
 - 8 U.S.C. 1324b (unfair immigration-related employment practices), read 2026-12-17: https://www.govinfo.gov/content/pkg/USCODE-2024-title8/html/USCODE-2024-title8-chap12-subchapII-partVIII-sec1324b.htm

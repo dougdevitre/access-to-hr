@@ -4460,7 +4460,7 @@
       "match": [
         "Kept **separate from the personnel file**",
         "Kept **separate from the personnel file** (USCIS-recommended best practice, not a legal mandate; ICE inspectors see I-9s only — not the rest of the personnel file)",
-        "Kept **separate from the personnel file** (recommended practice, not a federal mandate"
+        "Kept **separate from the personnel file** (USCIS recommendation, not a legal mandate"
       ],
       "source": "https://www.uscis.gov/i-9-central/completing-form-i-9/retention-and-storage",
       "verified_on": "2026-12-17",
@@ -4469,7 +4469,8 @@
         "references/i9-everify.md"
       ],
       "recheck_on": "2027-07-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "USCIS retention-and-storage page, read 2026-12-17: \"USCIS recommends that employers keep Form I-9 separate from personnel records to facilitate an inspection request.\""
     },
     {
       "id": "i9-document-lists",
