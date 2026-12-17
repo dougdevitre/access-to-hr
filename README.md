@@ -14,7 +14,7 @@
 
 ## What it is
 
-Access to HR is a [Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude), not an app: a `SKILL.md` plus 30 reference guides that Claude reads before answering. It covers the HR lifecycle in a county government, from position control and hiring through leave, discipline and separation, plus Workday administration, labor relations, public-safety HR, and the HR director's strategic playbook.
+Access to HR is a [Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude), not an app: a `SKILL.md` plus 31 reference guides that Claude reads before answering. It covers the HR lifecycle in a county government, from position control and hiring through leave, discipline and separation, plus Workday administration, labor relations, public-safety HR, and the HR director's strategic playbook.
 
 - **Government context built in:** civil service due process, MOUs/CBAs, position control, FLSA §7(k), EEO-4, Weingarten rights.
 - **Missouri by default:** LAGERS, the Missouri Human Rights Act, the Sunshine Law, RSMo final pay, Missouri POST and Missouri workers' compensation. For a county in another state, the skill labels Missouri law **"Missouri only"** and gives the federal rule.

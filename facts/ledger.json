@@ -3852,7 +3852,7 @@
         "Missouri Sunshine Law (public disclosure)",
         "may be public records under the Missouri Sunshine Law",
         "dashboards shared with the board may become public records",
-        "Sunshine Law note (Missouri)"
+        "Missouri counties only: whether the output could be requested under the Sunshine Law (RSMo 610)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.010",
       "verified_on": "2026-12-17",
@@ -4926,6 +4926,38 @@
         "SKILL.md"
       ],
       "recheck_on": "2027-06-15",
+      "cycle": "phone-180"
+    },
+    {
+      "id": "phone-rainn-national-sexual-assault-hotline",
+      "claim": "RAINN National Sexual Assault Hotline: 800.656.HOPE (4673), free, confidential, 24/7, with online chat at rainn.org.",
+      "value": "1-800-656-4673",
+      "match": [
+        "RAINN National Sexual Assault Hotline 1-800-656-4673** (800.656.HOPE; 24/7, free and confidential; online chat at rainn.org)"
+      ],
+      "source": "https://rainn.org/help-and-healing/hotline/",
+      "verification_note": "Number, 24/7 hours and online chat confirmed on 2026-12-17 through search results from rainn.org and agreeing secondary sources; the source page itself could not be opened from the verifying session (host not reachable). Open the source page and confirm directly at the next recheck, or sooner.",
+      "verified_on": "2026-12-17",
+      "files": [
+        "SKILL.md"
+      ],
+      "recheck_on": "2027-03-17",
+      "cycle": "phone-180"
+    },
+    {
+      "id": "phone-national-human-trafficking-hotline",
+      "claim": "National Human Trafficking Hotline: call 1-888-373-7888 or text 233733, 24/7, confidential.",
+      "value": "1-888-373-7888",
+      "match": [
+        "National Human Trafficking Hotline 1-888-373-7888** (24/7, confidential; text 233733)"
+      ],
+      "source": "https://humantraffickinghotline.org/en/get-help",
+      "verification_note": "Number, text line 233733 and 24/7 hours confirmed on 2026-12-17 through search results from humantraffickinghotline.org, acf.gov and agreeing secondary sources; the source page itself could not be opened from the verifying session (host not reachable). The hotline operator is reported to be changing, so the recheck is set at 90 days. Open the source page and confirm directly.",
+      "verified_on": "2026-12-17",
+      "files": [
+        "SKILL.md"
+      ],
+      "recheck_on": "2027-03-17",
       "cycle": "phone-180"
     }
   ]
