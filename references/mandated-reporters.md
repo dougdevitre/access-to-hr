@@ -41,6 +41,13 @@ The duty basics, Missouri only:
 - **The duty is personal.** Telling a supervisor does not meet it. "The reporting requirements
   under this section are individual, and no supervisor or administrator may impede or inhibit
   any reporting under this section." (RSMo 210.115.3)
+- **One narrow exception, medical teams:** "If two or more members of a medical institution
+  who are required to report jointly have knowledge of a known or suspected instance of child
+  abuse or neglect, a single report may be made by a designated member of that medical team.
+  Any member who has knowledge that the member designated to report has failed to do so shall
+  thereafter immediately make the report." (RSMo 210.115.2, Missouri). This can matter for
+  county clinic and health department teams; it does not let a supervisor outside the
+  medical team report for someone else.
 - **What the county as employer must do:** "Every employer shall ensure that any employee
   required to report pursuant to subsection 1 of this section has immediate and unrestricted
   access to communications technology necessary to make an immediate report and is temporarily
@@ -83,8 +90,10 @@ human needs" (RSMo 192.2400(6), Missouri).
 - **Penalty:** a listed reporter who "knowingly fails to make a report" commits a class A
   misdemeanor (RSMo 565.188, Missouri).
 
-**Residents of long-term care facilities: RSMo 198.070.1.** The list is nearly the same, and
-also covers any "other person with the care of a person sixty years of age or older or an
+**Residents of long-term care facilities: RSMo 198.070.1.** The list is similar but not the
+same: it does not include "emergency medical technician", "firefighter" or "first responder",
+and its clinic term is "hospital and clinic personnel engaged in examination, care, or
+treatment of persons". It also covers any "other person with the care of a person sixty years of age or older or an
 eligible adult" who "has reasonable cause to believe that a resident of a facility has been
 abused or neglected" (RSMo 198.070.1, Missouri). Knowingly failing to report "within a
 reasonable time after the act of abuse or neglect" is a class A misdemeanor (RSMo 198.070.3,
@@ -99,10 +108,14 @@ Missouri).
 **Missouri only.** "Likely category" means the statutory term a role most often fits. It
 depends on what the person actually does, not the job title. **The county counselor confirms
 the county's list.** Where a cell says "not a listed category", the person may still report
-voluntarily (RSMo 210.115.5 for children; RSMo 192.2405.2 for eligible adults), and the
-every-person duty in RSMo 192.2405.1(1) still applies.
+voluntarily (RSMo 210.115.5 for children; RSMo 192.2405.2 for eligible adults). The
+every-person duty in RSMo 192.2405.1(1) still applies, but only where an eligible adult
+"presents a likelihood of suffering serious physical harm, or bullying ... and is in need of
+protective services". The adult column uses the RSMo 192.2405.1(2) list; for facility
+residents, check the RSMo 198.070.1 list above, which leaves out EMS, fire and "first
+responder".
 
-| County role (Missouri) | Child abuse, RSMo 210.115.1 — likely category | Eligible adult / facility resident, RSMo 192.2405.1(2) and 198.070.1 — likely category |
+| County role (Missouri) | Child abuse, RSMo 210.115.1 — likely category | Eligible adult, RSMo 192.2405.1(2) — likely category (facility residents: see RSMo 198.070.1 note above) |
 |---|---|---|
 | Health department nurse | "nurse" | "nurse" |
 | Health department physician | "physician" | "physician" |
@@ -111,15 +124,15 @@ every-person duty in RSMo 192.2405.1(1) still applies.
 | Other health department staff (clerical, environmental health) | Not a listed category unless the work fits "any other health practitioner"; check with the county counselor; may still report voluntarily | The statute lists "employee of the departments of social services, mental health, or health and senior services"; whether that reaches a county (not state) health department employee is a question for the county counselor |
 | Juvenile office / juvenile officer | "juvenile officer" | Not a listed category; check with the county counselor; may still report voluntarily |
 | Sheriff's deputy, other peace officer | "peace officer or law enforcement official" | "law enforcement officer", "peace officer" |
-| Jail or detention staff | "jail or detention center personnel" | Not a listed category unless the person is a "peace officer"; check with the county counselor |
+| Jail or detention staff | "jail or detention center personnel" | Not a listed category unless the person is a "peace officer" or "law enforcement officer"; check with the county counselor |
 | Probation or parole officer (county-employed) | "probation or parole officer" | "probation or parole officer" |
 | Senior services staff (meals, in-home, case management) | Not a listed category; check with the county counselor; may still report voluntarily | "employee of a local area agency on aging or an organized area agency on aging program" if the program is one; "in-home services operator or employee" for in-home services; otherwise possibly "other person with the responsibility for the care of an eligible adult"; the county counselor confirms |
 | Parks and recreation youth staff (camp counselor, coach, day-camp staff) | Not named. May fit "day care center worker or other child-care worker" or "other person with responsibility for the care of children" while caring for children; the county counselor confirms | Not a listed category; check with the county counselor |
-| School-adjacent county roles (school resource officer, school-based nurse, after-school program staff) | Use the role's own category: "peace officer or law enforcement official", "nurse", or "other child-care worker". "teacher, principal or other school official" is the school's own staff | Use the role's own category ("peace officer", "nurse") |
+| School-adjacent county roles (school resource officer, school-based nurse, after-school program staff) | Use the role's own category where one fits: "peace officer or law enforcement official" or "nurse". After-school program staff are not named; they may fit "day care center worker or other child-care worker" or "other person with responsibility for the care of children"; the county counselor confirms. "teacher, principal or other school official" is the school's own staff | Use the role's own category ("peace officer", "nurse") |
 | Library staff, including children's programs | Not a listed category; check with the county counselor; may still report voluntarily | Not a listed category; check with the county counselor |
 | Public administrator (guardian or conservator) | Not a listed category unless serving as "other person with responsibility for the care of children"; the county counselor confirms | Possibly "other person with the responsibility for the care of an eligible adult"; the county counselor confirms |
-| EMS (EMT, paramedic) | Not named; may fit "any other health practitioner"; the county counselor confirms | "emergency medical technician", "first responder" |
-| Fire | Not a listed category; check with the county counselor; may still report voluntarily | "firefighter", "first responder" |
+| EMS (EMT, paramedic) | Not named; may fit "any other health practitioner"; the county counselor confirms | "emergency medical technician", "first responder" (RSMo 192.2405 only; not listed in RSMo 198.070.1) |
+| Fire | Not a listed category; check with the county counselor; may still report voluntarily | "firefighter", "first responder" (RSMo 192.2405 only; not listed in RSMo 198.070.1) |
 | Emergency dispatch (911 telecommunicator) | Not a listed category; check with the county counselor; may still report voluntarily | Not named. "first responder" covers a person "trained and authorized by law or rule to render emergency medical assistance or treatment"; whether a dispatcher's role fits is for the county counselor |
 | Coroner or medical examiner | "medical examiner, coroner" (RSMo 210.115.6 adds a duty on child deaths) | "coroner", "medical examiner" |
 | Mental health staff | "mental health professional", "psychologist" | "mental health professional", "psychologist" |

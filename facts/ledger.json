@@ -5907,7 +5907,7 @@
     },
     {
       "id": "mo-child-report-individual-duty-210115-3",
-      "claim": "Missouri RSMo 210.115.3: the reporting requirements are individual, and no supervisor or administrator may impede or inhibit any reporting; no sanction, including adverse employment action, for making a report; every employer shall ensure a required reporter has immediate and unrestricted access to communications technology and is temporarily relieved of other work duties to make the report. RSMo 210.115.5: any other person may report. RSMo 210.115.7: a report to law enforcement or the juvenile office does not take the place of reporting to the division.",
+      "claim": "Missouri RSMo 210.115.3: the reporting requirements are individual, and no supervisor or administrator may impede or inhibit any reporting; no sanction, including adverse employment action, for making a report; every employer shall ensure a required reporter has immediate and unrestricted access to communications technology and is temporarily relieved of other work duties to make the report. RSMo 210.115.2: when two or more members of a medical institution required to report jointly have knowledge, a single report may be made by a designated member of that medical team, and any member who knows the designated member failed to report shall thereafter immediately make the report. RSMo 210.115.5: any other person may report. RSMo 210.115.7: a report to law enforcement or the juvenile office does not take the place of reporting to the division.",
       "value": "RSMo 210.115.3",
       "match": [
         "\"The reporting requirements\n  under this section are individual, and no supervisor or administrator may impede or inhibit\n  any reporting under this section.\" (RSMo 210.115.3)",
@@ -5915,7 +5915,8 @@
         "\"Such report shall not, however, take the place of reporting to the\n  division.\" (RSMo 210.115.7)",
         "Under RSMo 210.115.5, \"any other person may report\"",
         "(RSMo 210.115.6 adds a duty on child deaths)",
-        "the duty is personal, so telling HR or a supervisor does not replace the report"
+        "the duty is personal, so telling HR or a supervisor does not replace the report",
+        "Any member who has knowledge that the member designated to report has failed to do so shall\n  thereafter immediately make the report.\" (RSMo 210.115.2, Missouri)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=210.115",
       "verified_on": "2026-12-17",
@@ -5981,7 +5982,7 @@
         "RSMo 192.2405.1(1) (Missouri) requires",
         "(RSMo 192.2405.4, Missouri)",
         "RSMo 192.2405.2 for eligible adults",
-        "RSMo 192.2405.1(2) and 198.070.1",
+        "Eligible adult, RSMo 192.2405.1(2) — likely category",
         "RSMo 192.2405.1, 198.070.1",
         "RSMo 210.115.1 and 192.2405.1(2)"
       ],
@@ -6012,13 +6013,14 @@
     },
     {
       "id": "mo-facility-resident-reporters-198070",
-      "claim": "Missouri RSMo 198.070.1: listed persons, and any other person with the care of a person sixty years of age or older or an eligible adult, who have reasonable cause to believe a resident of a facility has been abused or neglected shall immediately report or cause a report to be made to the department; 198.070.3: knowingly failing to report within a reasonable time after the act of abuse or neglect is a class A misdemeanor.",
+      "claim": "Missouri RSMo 198.070.1: listed persons, and any other person with the care of a person sixty years of age or older or an eligible adult, who have reasonable cause to believe a resident of a facility has been abused or neglected shall immediately report or cause a report to be made to the department; 198.070.3: knowingly failing to report within a reasonable time after the act of abuse or neglect is a class A misdemeanor. The 198.070.1 list does not include emergency medical technician, firefighter or first responder (those appear in 192.2405.1(2)).",
       "value": "RSMo 198.070.1",
       "match": [
         "(RSMo 198.070.1, Missouri)",
         "is a class A misdemeanor (RSMo 198.070.3,\nMissouri)",
         "**Residents of long-term care facilities: RSMo 198.070.1.**",
-        "eligible adults and facility residents (RSMo 192.2405.1, 198.070.1)"
+        "eligible adults and facility residents (RSMo 192.2405.1, 198.070.1)",
+        "(RSMo 192.2405 only; not listed in RSMo 198.070.1)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=198.070",
       "verified_on": "2026-12-17",
