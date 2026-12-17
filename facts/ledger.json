@@ -148,10 +148,11 @@
     },
     {
       "id": "mo-tipped-wage",
-      "claim": "Missouri tipped employees must be paid at least 50% of the minimum wage ($7.50/hour in 2026), with the employer making up any shortfall.",
+      "claim": "Missouri tipped employees must be paid at least 50% of the minimum wage ($7.50/hour in 2026), with the employer making up any shortfall so total pay reaches the $15.00 minimum wage (RSMo 290.512.1).",
       "value": "At least half the minimum wage ($7.50/hour) plus tips",
       "match": [
-        "At least half the minimum wage ($7.50/hour) plus tips"
+        "At least half the minimum wage ($7.50/hour) plus tips",
+        "At least half the minimum wage ($7.50/hour) plus tips; employer makes up any shortfall to $15.00"
       ],
       "source": "https://labor.mo.gov/faq/topic/minimum-wage",
       "verified_on": "2026-12-17",
@@ -644,15 +645,18 @@
       "value": "2. Confirm each salary is at or above $684/week",
       "match": [
         "2. Confirm each salary is at or above $684/week",
-        "$684 per week ($35,568 per year)"
+        "$684 per week ($35,568 per year)",
+        "as \"not less than $684 per week\""
       ],
       "source": "https://www.dol.gov/agencies/whd/overtime/salary-levels",
       "verified_on": "2026-12-17",
       "files": [
-        "references/time-tracking-payroll.md"
+        "references/time-tracking-payroll.md",
+        "references/job-classification.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "dol-rulemaking"
+      "cycle": "dol-rulemaking",
+      "verification_note": "Also read in DOL WHD Fact Sheet #17A (Revised September 2019), https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime, on 2026-12-17."
     },
     {
       "id": "flsa-hce-threshold",
@@ -823,7 +827,8 @@
       "match": [
         "At least 3 years",
         "3 years for FLSA payroll under 29 CFR 516.5",
-        "FLSA, 29 CFR 516.5(a)"
+        "FLSA, 29 CFR 516.5(a)",
+        "FLSA payroll and FMLA records are kept at least 3 years"
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/516?sectionnum=5&year=mostrecent",
       "verified_on": "2026-12-17",
@@ -832,22 +837,26 @@
         "references/time-tracking-payroll.md"
       ],
       "recheck_on": "2027-03-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "FMLA part read in 29 CFR 825.500(b), 2025-07-01 edition (govinfo): \"no less than three years\"."
     },
     {
       "id": "flsa-timecards-2-years",
       "claim": "Time cards and wage-rate tables must be retained for 2 years.",
       "value": "| Time cards and wage-rate tables retention | 2 years | DOL Fact Sheet #21 |",
       "match": [
-        "| Time cards and wage-rate tables retention | 2 years | DOL Fact Sheet #21 |"
+        "| Time cards and wage-rate tables retention | 2 years | DOL Fact Sheet #21 |",
+        "| Time cards / daily start-stop time records, wage rate tables | At least 2 years | FLSA, 29 CFR 516.6(a) |"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec516-6.xml",
       "verified_on": "2026-12-17",
       "files": [
-        "references/time-tracking-payroll.md"
+        "references/time-tracking-payroll.md",
+        "references/records-management.md"
       ],
       "recheck_on": "2027-03-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Re-read in 29 CFR 516.6(a), 2025-07-01 edition: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec516-6.xml ('shall preserve for a period of at least 2 years ... daily starting and stopping time ... (2) Wage rate tables')."
     },
     {
       "id": "w2-jan-31",
@@ -1276,7 +1285,8 @@
       "match": [
         "A work period may be 7 to 28 consecutive days",
         "Public safety employers may use a **work period** (7–28 days) instead of a standard 40-hour",
-        "work periods (any fixed, recurring period of 7–28 days, e.g., 14 or 28); different OT thresholds"
+        "work periods (any fixed, recurring period of 7–28 days, e.g., 14 or 28); different OT thresholds",
+        "(29 CFR 553.230(c), which lists every length from 7 to 28 days)"
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters",
       "verified_on": "2026-12-17",
@@ -1286,7 +1296,8 @@
         "references/time-tracking-payroll.md"
       ],
       "recheck_on": "2027-04-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "The 7-to-28-day table was also read in 29 CFR 553.230(c), 2025 annual edition: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec553-230.xml"
     },
     {
       "id": "7k-public-safety-applies",
@@ -1507,7 +1518,8 @@
         "180 days to MCHR",
         "r it) (eeoc.gov/time-limits-filing-charge). **Missouri only:** **MCHR 180 days** (RSMo 213.075). |",
         "180 days from the alleged discrimination",
-        "| Employee's deadline to file EEOC charge | 180 days; 300 days where a state agency enforces a similar law | EEOC |"
+        "| Employee's deadline to file EEOC charge | 180 days; 300 days where a state agency enforces a similar law | EEOC |",
+        "180 days from the alleged act; jurisdictional (late complaints must be dismissed)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.075",
       "verified_on": "2026-12-17",
@@ -1577,10 +1589,11 @@
     },
     {
       "id": "mhra-right-to-sue-timing",
-      "claim": "A civil action after an MCHR right-to-sue letter must be filed within 90 days of the letter and no later than 2 years after the alleged cause occurred or its reasonable discovery (RSMo 213.111.1).",
+      "claim": "Once 180 days have passed since an MCHR complaint was filed, if MCHR has not completed processing, the complainant may request a right-to-sue letter in writing; the civil action must then be filed within 90 days of the letter and no later than 2 years after the alleged cause occurred or its reasonable discovery (RSMo 213.111.1).",
       "value": "Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery)",
       "match": [
-        "Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery)"
+        "Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery)",
+        "Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery); the employee may request the letter once 180 days have passed since filing the complaint"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.111",
       "verified_on": "2026-12-17",
@@ -1809,14 +1822,23 @@
         "collection. Confirm status at eeoc.gov before running any self-identification campaign",
         "State and local governments with 100+ employees; historically biennial (odd years). The EEOC voted Dec 8, 2026 to rescind it, effective 60 days after Federal Register publication; the EEOC had not opened a 2025 EEO-4 collection. Confirm status at eeoc.gov before any self-identification campaign",
         "effective 60 days after Federal Register publication; the EEOC had not opened a 2025 EEO-4",
-        "(odd-year) data collection (EEOC). The EEOC voted Dec 8, 2026 to rescind the EEO-4 report,"
+        "(odd-year) data collection (EEOC). The EEOC voted Dec 8, 2026 to rescind the EEO-4 report,",
+        "rescission is effective 60 days after Federal Register publication, and the EEOC had not opened a 2025 EEO-4 collection",
+        "the EEOC voted to rescind the EEO-1 through EEO-6 reports and their recordkeeping, effective 60 days after Federal Register publication",
+        "the EEOC voted Dec 8, 2026 to rescind the EEO-4 and its related recordkeeping requirements, effective 60 days after Federal Register publication",
+        "EEOC voted Dec 8, 2026 to rescind EEO-4, effective 60 days after Federal Register publication",
+        "the EEOC voted 2-1 to approve a final rule rescinding the EEO-1 through EEO-6 reports, EEO-4 included, and the recordkeeping tied to them, effective 60 days after Federal Register publication",
+        "the EEOC voted Dec 8, 2026 to rescind it (effective 60 days after Federal Register publication)"
       ],
       "source": "https://www.eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements",
       "verified_on": "2026-12-17",
       "files": [
         "references/compliance.md",
         "references/dei-pay-equity.md",
-        "references/hr-director-playbook.md"
+        "references/hr-director-playbook.md",
+        "references/recruiting.md",
+        "references/hr-communications.md",
+        "SKILL.md"
       ],
       "recheck_on": "2027-03-01",
       "cycle": "federal-register"
@@ -2916,10 +2938,11 @@
     },
     {
       "id": "mo-wc-retro-14-days",
-      "claim": "If disability exceeds 14 days, the waiting-period days are paid retroactively.",
+      "claim": "If Missouri TTD disability lasts longer than 14 days, the first 3 days are paid retroactively (RSMo 287.160.1).",
       "value": "if disability exceeds 14 days",
       "match": [
-        "if disability exceeds 14 days"
+        "if disability exceeds 14 days",
+        "if disability exceeds 14 days, the first 3 days are also paid retroactively (RSMo 287.160.1)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.160",
       "verified_on": "2026-12-17",
@@ -3970,7 +3993,8 @@
       "claim": "2026 governmental 457(b) limits: $24,500 elective deferral limit; $8,000 age-50+ catch-up; $11,250 ages 60-63 catch-up (instead of $8,000) if the plan permits (IR-2025-111, Notice 2025-67).",
       "value": "Governmental 457(b) elective deferral limit: $24,500 for 2026 and $25,500 for 2027. Age-50+ catch-up: $8,000 for 2026 and $8,500 for 2027. Ages 60–63 catch-up, if the plan allows it: $11,250 for 2026 and $11,750 for 2027",
       "match": [
-        "Governmental 457(b) elective deferral limit: $24,500 for 2026 and $25,500 for 2027. Age-50+ catch-up: $8,000 for 2026 and $8,500 for 2027. Ages 60–63 catch-up, if the plan allows it: $11,250 for 2026 and $11,750 for 2027"
+        "Governmental 457(b) elective deferral limit: $24,500 for 2026 and $25,500 for 2027. Age-50+ catch-up: $8,000 for 2026 and $8,500 for 2027. Ages 60–63 catch-up, if the plan allows it: $11,250 for 2026 and $11,750 for 2027",
+        "With the age-50+ catch-up, the 2026 total is $32,500"
       ],
       "source": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
       "verified_on": "2026-12-17",
@@ -4511,7 +4535,8 @@
         "**within 20 calendar days**",
         "Within 20 calendar days of hire",
         "requires reporting within 20 days after hire",
-        "two monthly transmissions 12–16 days apart"
+        "two monthly transmissions 12–16 days apart",
+        "Missouri new hire reports within 20 days"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.300",
       "verified_on": "2026-12-17",
@@ -5455,14 +5480,16 @@
       "value": "RSMo 590.502.2(9)",
       "match": [
         "RSMo 590.502.2(9) gives a right to an attorney or representative during questioning the officer reasonably believes may result in discipline, with questioning suspended up to 24 hours on request",
-        "RSMo 590.502.2(9)"
+        "RSMo 590.502.2(9)",
+        "the right to an attorney or representative, with questioning suspended up to 24 hours if the officer asks for one"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.502",
       "verified_on": "2026-12-17",
       "files": [
         "references/labor-relations.md",
         "SKILL.md",
-        "references/employee-relations.md"
+        "references/employee-relations.md",
+        "references/public-safety-hr.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -5545,6 +5572,315 @@
       ],
       "recheck_on": "2027-03-15",
       "cycle": "topic-rotation"
+    },
+    {
+      "id": "mo-wc-ttd-max-2026-27",
+      "claim": "Missouri's maximum weekly temporary total disability rate is $1,294.71 for injuries July 1, 2026 – June 30, 2027 (DWC Form WC-110).",
+      "value": "$1,294.71/week for injuries July 1, 2026 – June 30, 2027",
+      "match": [
+        "$1,294.71/week for injuries July 1, 2026 – June 30, 2027"
+      ],
+      "source": "https://labor.mo.gov/sites/labor/files/media/pdf/2026/06/WC-110-AI.pdf",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "mo-dwc-july",
+      "verification_note": "WC-110 (06-26) row 7-1-2026 to 6-30-2027: TTD/PTD max 105% SAWW $1,294.71 (prior year $1,280.84)."
+    },
+    {
+      "id": "mo-wc-ppd-max-2026-27",
+      "claim": "Missouri's maximum weekly permanent partial disability rate is $678.18 for July 1, 2026 – June 30, 2027 (DWC Form WC-110).",
+      "value": "$678.18/week for July 1, 2026 – June 30, 2027",
+      "match": [
+        "$678.18/week for July 1, 2026 – June 30, 2027"
+      ],
+      "source": "https://labor.mo.gov/sites/labor/files/media/pdf/2026/06/WC-110-AI.pdf",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "mo-dwc-july",
+      "verification_note": "WC-110 (06-26) row 7-1-2026 to 6-30-2027: PPD max 55% SAWW $678.18 (prior year $670.92)."
+    },
+    {
+      "id": "mo-line-of-duty-100000",
+      "claim": "Missouri's Line of Duty Compensation Act pays survivors of a public safety officer killed in the line of duty $100,000, subject to appropriation (RSMo 287.243.3(2)).",
+      "value": "pays survivors $100,000, subject to appropriation",
+      "match": [
+        "the Line of Duty Compensation Act (RSMo 287.243, as amended 2025) pays survivors $100,000, subject to appropriation"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.243",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-line-of-duty-claim-2-years",
+      "claim": "A Line of Duty Compensation Act claim must be filed by survivors with the Missouri Division of Workers' Compensation within 2 years of the public safety officer's death (RSMo 287.243.3(1)).",
+      "value": "within 2 years of the death (287.243.3)",
+      "match": [
+        "Survivors must file with the Division within 2 years of the death (287.243.3)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.243",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-ttd-400-weeks",
+      "claim": "Missouri temporary total disability is payable for not more than 400 weeks during the continuance of the disability (RSMo 287.170.1).",
+      "value": "for up to 400 weeks",
+      "match": [
+        "66 2/3% of average weekly earnings as of the date of injury (RSMo 287.170.1(4)), for up to 400 weeks"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.170",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "election-worker-fica-base-2000",
+      "claim": "The IRS states the election-worker FICA threshold (26 U.S.C. 3121(b)(7)(F)(iv)) as $2,000 from January 1, 2021, adjusted for inflation; once pay reaches the threshold, FICA applies from the first dollar.",
+      "value": "$2,000 from January 1, 2021, to present, adjusted for inflation",
+      "match": [
+        "The IRS states the threshold as \"$2,000 from January 1, 2021, to present, adjusted for inflation\""
+      ],
+      "source": "https://www.irs.gov/government-entities/federal-state-local-governments/election-workers-reporting-and-withholding",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-11-15",
+      "cycle": "irs-annual"
+    },
+    {
+      "id": "mo-child-labor-hours-294-030",
+      "claim": "Missouri law bars employing a child (under 16, RSMo 294.011) more than 3 hours on a school day, 8 hours on a nonschool day, or more than 6 days or 40 hours in a week (RSMo 294.030.1).",
+      "value": "no more than 3 hours on a school day, 8 hours on a nonschool day, 6 days or 40 hours a week",
+      "match": [
+        "no more than 3 hours on a school day, 8 hours on a nonschool day, 6 days or 40 hours a week"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=294.030",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "educational-assistance-127-limit",
+      "claim": "Up to $5,250 a year (2026) of educational assistance under a qualifying section 127 program, including employer payments of student loans, can be excluded from an employee's wages; for taxable years beginning in 2027 the exclusion is $5,400 (Rev. Proc. 2026-35).",
+      "value": "$5,250",
+      "match": [
+        "up to $5,250 a year (2026) or $5,400 a year (2027, Rev. Proc. 2026-35) under a qualifying program can be excluded from wages"
+      ],
+      "source": "https://www.irs.gov/publications/p15b",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/learning-development.md"
+      ],
+      "recheck_on": "2027-11-15",
+      "cycle": "irs-annual",
+      "verification_note": "The 2027 amount of $5,400 was read in Rev. Proc. 2026-35 sec. 3.17, https://www.irs.gov/pub/irs-drop/rp-26-35.pdf: 'For taxable years beginning in 2027, the amount that can be excluded from an employee's gross income under § 127(a) for educational assistance is $5,400.'"
+    },
+    {
+      "id": "far-everify-clause-threshold",
+      "claim": "The FAR E-Verify clause (48 CFR 52.222-54) goes in federal solicitations and contracts that exceed $150,000, except those only for work performed outside the United States, those with a period of performance of less than 120 days, and those only for commercially available off-the-shelf items (48 CFR 22.1803).",
+      "value": "48 CFR 22.1803",
+      "match": [
+        "goes in federal contracts over $150,000, with exceptions such as work only outside the U.S., performance under 120 days, or only commercially available off-the-shelf items (48 CFR 22.1803)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol1/xml/CFR-2025-title48-vol1-sec22-1803.xml",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180",
+      "verification_note": "48 CFR revised as of 2025-10-01 (govinfo annual edition). ecfr.gov and acquisition.gov FAR-overhaul deviation text not checked."
+    },
+    {
+      "id": "iirira-403-everify-3-working-days",
+      "claim": "IIRIRA § 403(a)(3)(A) (note to 8 U.S.C. 1324a) requires an E-Verify participant to make the confirmation inquiry not later than the end of 3 working days (as specified by DHS) after the date of hiring.",
+      "value": "not later than the end of 3 working days",
+      "match": [
+        "not later than the end of 3 working days (as specified by the Secretary of Homeland Security) after the date of the hiring"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title8/html/USCODE-2024-title8-chap12-subchapII-partVIII-sec1324a.htm",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/onboarding.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "mo-new-hire-penalty",
+      "claim": "A Missouri employer that intentionally fails to submit required new-hire information on an employee commits an infraction and may be fined not more than $25 for each failure ($350 per failure if the employer and employee conspired) (RSMo 285.302).",
+      "value": "fine up to $25 per employee (RSMo 285.302)",
+      "match": [
+        "Intentional failure: fine up to $25 per employee (RSMo 285.302)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.302",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "anchor_skip": [
+        "350"
+      ],
+      "anchor_skip_reason": "The file states only the $25 ordinary fine; the $350 conspiracy fine is context in the claim."
+    },
+    {
+      "id": "lagers-early-retirement-statutory",
+      "claim": "Missouri LAGERS: a member may take early retirement when within 5 years of the minimum service retirement age (with 5 or more years of credited service), with the allowance reduced by 0.5% for each month the member is younger than that age (RSMo 70.670).",
+      "value": "within 5 years of that age, reduced by 0.5% per month early",
+      "match": [
+        "within 5 years of that age, reduced by 0.5% per month early"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.670",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Also consistent with https://www.molagers.org/members/eligibility/ ('The reduction in your monthly benefit for choosing an early retirement is 0.5% for every month (6% per year) you are younger than your normal retirement age')."
+    },
+    {
+      "id": "mo-everify-contractor-affidavit",
+      "claim": "Under RSMo 285.530.2, a business entity awarded a contract or grant in excess of $5,000 by the state or a political subdivision (such as a county) must, by sworn affidavit and documentation, affirm its E-Verify enrollment and participation and affirm it does not knowingly employ unauthorized aliens, provided annually; the enrollment requirement is suspended for 15 working days during or immediately after an emergency.",
+      "value": "on county contracts or grants over $5,000",
+      "match": [
+        "on county contracts or grants over $5,000 must give the county, at least annually, a sworn affidavit with documentation of E-Verify enrollment and participation, and an affidavit that they do not knowingly employ unauthorized aliens; the enrollment requirement is suspended for 15 working days during or immediately after an emergency"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.530",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-child-support-termination-notice",
+      "claim": "Missouri: when an employee subject to a Family Support Division income withholding order leaves employment, the employer must notify the division within 10 days of the termination and give the employee's last known address and new employer's name and address, if known (RSMo 454.505.11).",
+      "value": "notify the Division within 10 days of the separation",
+      "match": [
+        "notify the Division within 10 days of the separation, with the last known address and new employer if known (RSMo 454.505.11)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=454.505",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/offboarding-separation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-ui-protest-appeal-deadlines",
+      "claim": "Missouri unemployment: an employer's written protest against a claim must be filed within 10 calendar days after the Division of Employment Security mails the claim notice (RSMo 288.070.1), and an appeal from a deputy's determination must be filed within 30 calendar days after the notice is delivered or mailed, or the determination becomes final (RSMo 288.070.6).",
+      "value": "A protest of a claim must be filed within 10 days",
+      "match": [
+        "A protest of a claim must be filed within 10 days of the Missouri Division of Employment Security's claim notice, and an appeal of a determination within 30 days"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=288.070",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/offboarding-separation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-leo-investigation-notice-24-hours-590502",
+      "claim": "Missouri RSMo 590.502.2(1) requires that a law enforcement officer under administrative investigation get written notice of the alleged violation, with a copy of the complaint, at least 24 hours before any interrogation or interview.",
+      "value": "a copy of the complaint at least 24 hours before an interview",
+      "match": [
+        "written notice of the alleged violation and a copy of the complaint at least 24 hours before an interview"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.502",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-leo-investigation-90-days-590502",
+      "claim": "Missouri RSMo 590.502.2(11) gives the law enforcement agency 90 days from receipt of a citizen complaint to complete the investigation and render a disciplinary decision, if any; any extension requires action by the authority overseeing discipline.",
+      "value": "The agency has 90 days from receipt of a citizen complaint to finish the investigation and decide on discipline",
+      "match": [
+        "The agency has 90 days from receipt of a citizen complaint to finish the investigation and decide on discipline, with extensions only from the administering authority (590.502.2(11))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.502",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-leo-investigation-findings-5-days-590502",
+      "claim": "Missouri RSMo 590.502.2(12) requires the investigator to inform the law enforcement officer in writing of the investigative findings and any recommended action within 5 days of the conclusion of the administrative investigation.",
+      "value": "The officer must get written findings within 5 days of the conclusion",
+      "match": [
+        "The officer must get written findings within 5 days of the conclusion (590.502.2(12))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.502",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-post-basic-training-dv-30-hours",
+      "claim": "Missouri RSMo 590.040.3 requires the basic training of every peace officer (except conservation commission agents) to include at least 30 hours of training on domestic and family violence cases.",
+      "value": "at least 30 hours on domestic and family violence (590.040.3)",
+      "match": [
+        "basic training must include at least 30 hours on domestic and family violence (590.040.3)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.040",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "eeoc-ugesp-rescission-30-days",
+      "claim": "On December 8, 2026 the EEOC voted to approve a final rule rescinding the selection standards of the Uniform Guidelines on Employee Selection Procedures (29 CFR Part 1607), keeping the recordkeeping provisions; the rule takes effect 30 days after Federal Register publication.",
+      "value": "effective 30 days after Federal Register publication; it kept the recordkeeping provisions",
+      "match": [
+        "on December 8, 2026 the EEOC voted to rescind the selection standards of the Uniform Guidelines (29 CFR Part 1607), including the four-fifths rule, effective 30 days after Federal Register publication; it kept the recordkeeping provisions"
+      ],
+      "source": "https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/recruiting.md"
+      ],
+      "recheck_on": "2027-03-01",
+      "cycle": "federal-register"
     }
   ]
 }

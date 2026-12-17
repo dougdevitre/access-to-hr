@@ -5,6 +5,36 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Baseline figures ledgered
+Each figure below was read on its primary source on 2026-12-17 and checked by a second, independent pass. The unledgered-number baseline went from 283 uncovered occurrences (247 entries) to 226 (197 entries). `--write-baseline` only removed entries; no count went up.
+- **Text correction (1):**
+  - learning-development.md, tuition assistance (section 127): "up to $5,250 a year … Amounts over $5,250 are generally taxable" -> "up to $5,250 a year (2026) or $5,400 a year (2027, Rev. Proc. 2026-35) … Amounts over the annual limit are generally taxable". The $5,250 figure is correct for 2026 (IRS Publication 15-B (2026); P.L. 119-21 made the exclusion permanent and indexes it after 2026). Rev. Proc. 2026-35 sec. 3.17 sets $5,400 for taxable years beginning in 2027. Without the year, the unlabeled sentence would have been wrong on January 1, 2027. New fact `educational-assistance-127-limit`.
+- **New facts (20):**
+  - Missouri workers' compensation (workers-compensation.md): `mo-wc-ttd-max-2026-27` (TTD/PTD maximum $1,294.71/week for injuries July 1, 2026 – June 30, 2027) and `mo-wc-ppd-max-2026-27` (PPD maximum $678.18/week), both from DWC Form WC-110 (06-26), with recheck 2027-07-15 on the July rate cycle; `mo-wc-ttd-400-weeks` (RSMo 287.170.1); `mo-line-of-duty-100000` and `mo-line-of-duty-claim-2-years` (Line of Duty Compensation Act, RSMo 287.243.3).
+  - Missouri statutes: `mo-child-labor-hours-294-030` (3 hours on a school day, 6 days or 40 hours a week; RSMo 294.030.1, with "child" defined in 294.011); `mo-new-hire-penalty` ($25 fine, RSMo 285.302); `lagers-early-retirement-statutory` (within 5 years of the minimum service retirement age, 0.5% a month reduction; RSMo 70.670); `mo-everify-contractor-affidavit` (contracts or grants over $5,000, suspension for 15 working days after an emergency; RSMo 285.530.2 as in effect Aug. 28, 2026); `mo-child-support-termination-notice` (10 days, RSMo 454.505.11); `mo-ui-protest-appeal-deadlines` (protest within 10 days, appeal within 30 days; RSMo 288.070.1 and .6).
+  - Missouri law enforcement officer investigations, RSMo 590.502 (public-safety-hr.md): `mo-leo-investigation-notice-24-hours-590502` (2(1)), `mo-leo-investigation-90-days-590502` (2(11)) and `mo-leo-investigation-findings-5-days-590502` (2(12)); `mo-post-basic-training-dv-30-hours` (RSMo 590.040.3).
+  - Federal: `election-worker-fica-base-2000` (IRS election-worker page); `far-everify-clause-threshold` ($150,000 and 120 days; 48 CFR 22.1803, govinfo 2025 edition, on a 180-day recheck because FAR-overhaul deviations were not checked); `iirira-403-everify-3-working-days` (IIRIRA § 403(a)(3)(A), note to 8 U.S.C. 1324a, govinfo); `eeoc-ugesp-rescission-30-days` (EEOC press release of Dec 8, 2026: the Uniform Guidelines selection standards are rescinded, effective 30 days after Federal Register publication).
+- **Existing facts extended** (new match strings and/or files):
+  - `mo-wc-retro-14-days` now also anchors "first 3 days" (RSMo 287.160.1).
+  - `457b-limits-2026` covers the 2026 total of $32,500 (IR-2025-111).
+  - `flsa-salary-level-684` adds job-classification.md (DOL Fact Sheet #17A).
+  - `flsa-payroll-records-3-years` adds the FLSA/FMLA 3-year sentence (29 CFR 516.5, 825.500(b)).
+  - `flsa-timecards-2-years` adds the records-management.md row (29 CFR 516.6(a), 2025 edition).
+  - `mo-new-hire-20-days` adds the onboarding and compliance KPI rows: the 20 days is the RSMo 285.300.1 deadline.
+  - `mhra-180-day-filing` adds the jurisdictional MCHR row (RSMo 213.075.1).
+  - `mhra-right-to-sue-timing` adds the 180-day request rule (RSMo 213.111.1).
+  - `mo-tipped-wage` adds the $15.00 shortfall rule (RSMo 290.512.1; MO DOLIR FAQ).
+  - `mo-leo-representation-590502` adds public-safety-hr.md (590.502.2(9)). This also covers the bare "RSMo 590.502" citations in that file.
+  - `7k-work-period-7-28-days` adds the 29 CFR 553.230(c) sentence.
+  - `eeo4-biennial` adds the 60-day rescission sentences in SKILL.md, compliance.md, recruiting.md, hr-director-playbook.md and hr-communications.md (EEOC press release and final-rule page).
+- **Allowlisted as not legal (facts/not-legal.json):**
+  - offboarding-separation.md "1 business day" (Workday termination KPI).
+  - public-safety-hr.md "5 days" (the 5/8 shift pattern).
+  - public-safety-hr.md "28 days" ("14 or 28 days most common", a configuration note).
+  - Removed the `evals/evals.json` "3 days" allowlist entry. A ledger fact now states "3 days" (`mo-wc-retro-14-days`), and eval tokens count as covered by any fact, so the scan reported that entry as unused.
+- **Still baselined:** every item researched in this batch was confirmed and is now ledgered. None was refuted or left unverifiable. The 197 remaining entries were not part of this batch and stay baselined until they are researched.
+- **Not changed (optional wording left as is):** the RSMo 285.302 fine still reads "per employee" (the statute counts each failure to report). The unemployment protest and appeal deadlines still read "10 days" and "30 days" (the statute says calendar days) and cite MO DOLIR. Both figures are correct.
+
 ### Unledgered-number scan (backlog #5)
 - **New CI gate, `scripts/scan-unledgered.mjs`** (step "Unledgered numbers" in the CI job). It extracts dollar amounts, deadlines ("N calendar/business/working days", "N days", and "N hours/weeks/months/years" after "within", "at least", "up to", "no later than", "not more than", "no more than" or "at most"; "thirty (30) days" reads as 30 days), RSMo / CFR / U.S.C. citations (one spelling per citation, so "29 C.F.R. § 516.5" equals "29 CFR 516.5" and "RSMo 287" equals "RSMo Chapter 287"; letter and hyphen suffixes such as 26 CFR 54.4980H-1 and 42 U.S.C. 300bb-1 are kept) and phone numbers (one spelling, without the leading 1) from SKILL.md, `references/*.md` and `templates/*.md`. A bare "§ 610.023" or "section 70.645" is read as RSMo when its paragraph says RSMo.
 - **Coverage.** A token passes when:
