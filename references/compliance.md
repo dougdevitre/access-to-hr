@@ -100,7 +100,7 @@ supports each one.
   enroll and actively participate," and RSMo 285.525 defines public employers to include political
   subdivisions. E-Verify supplements the I-9; it does not replace it.
 
-Full self-audit steps: references/records-management.md.
+Full self-audit steps: references/records-management.md. Reverification, document choice, E-Verify mismatches and a Workday reverification tickler: references/i9-everify.md.
 
 ---
 

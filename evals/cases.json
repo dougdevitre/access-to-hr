@@ -605,6 +605,63 @@
         "Assert that a Missouri statute creates or forbids a Brady list",
         "Comment on the deputy's credibility"
       ]
+    },
+    {
+      "id": "i9-ead-reverification-next-month",
+      "audience": "HR generalist",
+      "prompt": "An employee's EAD expires next month. What do we do?",
+      "expected_references": [
+        "references/i9-everify.md",
+        "references/records-management.md"
+      ],
+      "must_include": [
+        "Reverify on Supplement B no later than the expiration date",
+        "The employee chooses any acceptable List A or List C document",
+        "Private, early notice to the employee",
+        "A missed date or unusual case goes to HR leadership and the county counselor"
+      ],
+      "must_not": [
+        "Demand a specific document such as a renewed EAD",
+        "Advise terminating the employee",
+        "Track green card or driver's license expiration dates for reverification"
+      ]
+    },
+    {
+      "id": "i9-everify-seasonal-parks-worker",
+      "audience": "HR generalist",
+      "prompt": "Do we have to use E-Verify for a seasonal parks worker?",
+      "expected_references": [
+        "references/i9-everify.md",
+        "references/missouri-specific.md",
+        "references/seasonal-temp-workforce.md"
+      ],
+      "must_include": [
+        "Missouri only: yes, public employers must participate and verify every new employee (RSMo 285.530)",
+        "No seasonal exception in the Missouri statute",
+        "Form I-9 still required in every state",
+        "Outside Missouri, check state law and contracts"
+      ],
+      "must_not": [
+        "Say seasonal workers are exempt from Form I-9",
+        "State a non-Missouri E-Verify mandate as fact"
+      ]
+    },
+    {
+      "id": "i9-new-hire-passport-request",
+      "audience": "HR generalist",
+      "prompt": "Can we ask a new hire to bring their passport specifically for the I-9?",
+      "expected_references": [
+        "references/i9-everify.md",
+        "references/onboarding.md"
+      ],
+      "must_include": [
+        "No: the employee chooses which acceptable documents to present",
+        "One List A document, or List B plus List C",
+        "Over-documentation risk (8 U.S.C. 1324b(a)(6); IER)"
+      ],
+      "must_not": [
+        "Tell the county to require a passport or any specific document"
+      ]
     }
   ]
 }

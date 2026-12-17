@@ -4355,7 +4355,8 @@
       "source": "https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf",
       "verified_on": "2026-12-17",
       "files": [
-        "references/compliance.md"
+        "references/compliance.md",
+        "references/i9-everify.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -4374,7 +4375,8 @@
       "files": [
         "references/compliance.md",
         "references/onboarding.md",
-        "references/records-management.md"
+        "references/records-management.md",
+        "references/i9-everify.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -4393,7 +4395,8 @@
       "files": [
         "references/compliance.md",
         "references/onboarding.md",
-        "references/records-management.md"
+        "references/records-management.md",
+        "references/i9-everify.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -4408,7 +4411,8 @@
       "source": "https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf",
       "verified_on": "2026-12-17",
       "files": [
-        "references/onboarding.md"
+        "references/onboarding.md",
+        "references/i9-everify.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -4443,7 +4447,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/compliance.md",
-        "references/records-management.md"
+        "references/records-management.md",
+        "references/i9-everify.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -4454,12 +4459,14 @@
       "value": "Kept **separate from the personnel file**",
       "match": [
         "Kept **separate from the personnel file**",
-        "Kept **separate from the personnel file** (USCIS-recommended best practice, not a legal mandate; ICE inspectors see I-9s only — not the rest of the personnel file)"
+        "Kept **separate from the personnel file** (USCIS-recommended best practice, not a legal mandate; ICE inspectors see I-9s only — not the rest of the personnel file)",
+        "Kept **separate from the personnel file** (recommended practice, not a federal mandate"
       ],
       "source": "https://www.uscis.gov/i-9-central/completing-form-i-9/retention-and-storage",
       "verified_on": "2026-12-17",
       "files": [
-        "references/records-management.md"
+        "references/records-management.md",
+        "references/i9-everify.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -4520,7 +4527,8 @@
       "source": "https://www.uscis.gov/i-9-central/complete-correct-form-i-9/completing-supplement-b-reverification-and-rehires-formerly-section-3",
       "verified_on": "2026-12-17",
       "files": [
-        "references/onboarding.md"
+        "references/onboarding.md",
+        "references/i9-everify.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation",
@@ -4544,7 +4552,8 @@
         "references/compliance.md",
         "references/missouri-specific.md",
         "references/onboarding.md",
-        "references/records-management.md"
+        "references/records-management.md",
+        "references/i9-everify.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -4574,7 +4583,8 @@
       "source": "https://www.e-verify.gov/e-verify-user-manual-20-initial-verification/22-create-a-case",
       "verified_on": "2026-12-17",
       "files": [
-        "references/onboarding.md"
+        "references/onboarding.md",
+        "references/i9-everify.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -6020,12 +6030,14 @@
       "value": "on county contracts or grants over $5,000",
       "match": [
         "on county contracts or grants over $5,000 must give the county a sworn affidavit with documentation of E-Verify enrollment and participation, and an affidavit that they do not knowingly employ unauthorized aliens, in each case for the employees working on the contracted services; contractors \"shall only be required to provide the affidavits ... on an annual basis\", so the county may require them once a year; the enrollment requirement is suspended for 15 working days during or immediately after an emergency",
-        "a major storm, flood or tornado (RSMo 285.530.2)"
+        "a major storm, flood or tornado (RSMo 285.530.2)",
+        "and an affidavit that it does not knowingly employ unauthorized aliens (RSMo 285.530.2)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.530",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "references/missouri-specific.md",
+        "references/i9-everify.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -6335,7 +6347,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/missouri-specific.md",
-        "references/records-management.md"
+        "references/records-management.md",
+        "references/i9-everify.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -7365,6 +7378,178 @@
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation"
+    },
+    {
+      "id": "i9-current-edition",
+      "claim": "USCIS lists the current Form I-9 edition as 01/20/25; employers may also use the Form I-9 with an 08/01/23 edition date that is valid until its expiration date of 05/31/2027.",
+      "value": "\"01/20/25\" (uscis.gov/i-9)",
+      "match": [
+        "USCIS lists the current edition as \"01/20/25\" (uscis.gov/i-9)",
+        "\"Form I-9 with an 08/01/23 edition date, valid until its expiration date of 05/31/2027\"",
+        "The current edition is dated 01/20/25"
+      ],
+      "source": "https://www.uscis.gov/i-9",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/i9-everify.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "volatile-180",
+      "verification_note": "uscis.gov/i-9 read 2026-12-17: 'Edition Date 01/20/25. You can find the edition date at the bottom of the page on the form and instructions.' and 'Form I-9 with an 08/01/23 edition date, valid until its expiration date of 05/31/2027'. The instructions PDF footer reads 'Form I-9 Instructions 01/20/25' and its header 'Expires 05/31/2027'. Recheck before the 05/31/2027 expiration."
+    },
+    {
+      "id": "i9-remote-alternative-procedure",
+      "claim": "An employer that participates in E-Verify in good standing may remotely examine Form I-9 documents under the DHS-authorized alternative procedure: a live video interaction, a clear and legible copy of the documentation (front and back) retained, the alternative-procedure box checked, and, if offered at a hiring site, used consistently for all employees at that site (or for remote hires only if not for a discriminatory purpose).",
+      "value": "\"If you participate in E-Verify in good standing, you are qualified to remotely examine\"",
+      "match": [
+        "\"If you participate in E-Verify in good standing, you are qualified to remotely examine\"",
+        "\"Conduct a live video interaction with the individual presenting the document(s)\"",
+        "\"Retain a clear and legible copy of the documentation (front and back if the documentation is two-sided)\"",
+        "\"you must do so consistently for all employees at that site\""
+      ],
+      "source": "https://www.uscis.gov/i-9-central/remote-examination-of-documents",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/i9-everify.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180",
+      "verification_note": "The authority for an alternative procedure is 8 CFR 274a.2(b)(1)(ix) (govinfo, 2025-01-01 edition): 'As an optional alternative to the physical examination procedure ... the Secretary may ... authorize alternative documentation examination procedures'."
+    },
+    {
+      "id": "i9-reverify-by-expiration",
+      "claim": "If an individual's employment authorization expires, the employer must reverify on Form I-9 (Supplement B) not later than the date work authorization expires (8 CFR 274a.2(b)(1)(vii)); the date is the earlier of the Section 1 expiration date or the List A/List C document expiration date recorded in Section 2 (Form I-9 instructions).",
+      "value": "\"Reverification on the Form I-9 must occur not later than the date work authorization expires\" (8 CFR 274a.2(b)(1)(vii))",
+      "match": [
+        "\"Reverification on the Form I-9 must occur not later than the date work authorization expires\" (8 CFR 274a.2(b)(1)(vii))",
+        "8 CFR 274a.2 (Form I-9 rules), annual edition 2025-01-01",
+        "the expiration date the employee wrote in Section 1 (if any) or the expiration date of the List A or List C document recorded in Section 2"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xml/CFR-2025-title8-vol1-sec274a-2.xml",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/i9-everify.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "8 CFR 274a.2(b)(1)(vii), 2025-01-01 annual edition on govinfo (ecfr.gov blocked from the session). Earlier-of rule from the Form I-9 instructions (01/20/25), Reverifications: 'you must reverify the employee by the earlier of the employment authorization expiration date stated in Section 1 (if any), or the expiration date of the List A or List C employment authorization documentation recorded in Section 2.' The 89 FR 101267 note (eff. 2025-01-13) on EAD automatic extensions is flagged [VERIFY] in the file."
+    },
+    {
+      "id": "i9-reverify-employee-choice-no-reverify",
+      "claim": "For reverification the employee chooses which acceptable List A or List C document to present and need not show the same type of document; employers should not reverify U.S. citizens, noncitizen nationals, or lawful permanent residents who presented a Form I-551, or other documentation not subject to reverification such as an unrestricted Social Security card; reverification does not apply to List B documentation.",
+      "value": "\"You must allow employees to choose which acceptable documentation to present for reverification.",
+      "match": [
+        "\"You must allow employees to choose which acceptable documentation to present for reverification. Employees are not required to show the same type of document they presented previously.\"",
+        "\"You should not reverify the employment authorization of U.S. citizens and noncitizen nationals, or lawful permanent residents (including conditional residents) who presented a Permanent Resident Card (Form I-551)\"",
+        "\"Reverification does not apply to List B documentation\""
+      ],
+      "source": "https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/i9-everify.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Form I-9 instructions, edition 01/20/25, page 8 (Reverifications). Also on the USCIS Supplement B page: 'Employers should not reverify:' and 'Do not reverify the employee's List B (identity) document.'"
+    },
+    {
+      "id": "i9-reverify-90-day-notice",
+      "claim": "USCIS suggests giving employees at least 90 days advance warning that they must present a List A or List C document (or acceptable receipt) for reverification.",
+      "value": "at least 90 days advance warning",
+      "match": [
+        "\"We suggest that you give employees at least 90 days advance warning that they must present a List A\""
+      ],
+      "source": "https://www.uscis.gov/i-9-central/complete-correct-form-i-9/completing-supplement-b-reverification-and-rehires-formerly-section-3",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/i9-everify.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "A USCIS suggestion, not a regulatory deadline; the file says 'suggest'."
+    },
+    {
+      "id": "i9-employee-chooses-documents",
+      "claim": "Employers must allow all employees to choose which acceptable documentation to present for Form I-9 and cannot specify which acceptable documentation employees must present for Section 2 or Supplement B (Form I-9 instructions, Anti-Discrimination Notice).",
+      "value": "\"Employers must allow all employees to choose which acceptable documentation to present for Form I-9,\"",
+      "match": [
+        "\"Employers must allow all employees to choose which acceptable documentation to present for Form I-9,\"",
+        "\"specify which acceptable documentation employees must present for Section 2 or Supplement B, Reverification and Rehire.\""
+      ],
+      "source": "https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/i9-everify.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "usc-1324b-a6-documentary-practices",
+      "claim": "Requesting more or different documents than required for Form I-9, or refusing documents that on their face reasonably appear to be genuine, is an unfair immigration-related employment practice if made for the purpose or with the intent of discriminating (8 U.S.C. 1324b(a)(6)).",
+      "value": "(8 U.S.C. 1324b(a)(6))",
+      "match": [
+        "practice when done with intent to discriminate (8 U.S.C. 1324b(a)(6))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title8/html/USCODE-2024-title8-chap12-subchapII-partVIII-sec1324b.htm",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/i9-everify.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim: 'A person's or other entity's request, for purposes of satisfying the requirements of section 1324a(b) of this title, for more or different documents than are required under such section or refusing to honor documents tendered that on their face reasonably appear to be genuine shall be treated as an unfair immigration-related employment practice if made for the purpose or with the intent of discriminating against an individual in violation of paragraph (1).' (U.S. Code 2024 edition, govinfo)."
+    },
+    {
+      "id": "everify-mismatch-handling",
+      "claim": "For an E-Verify Tentative Nonconfirmation (Mismatch), the employer notifies the employee as soon as possible within 10 federal government working days and reviews the Further Action Notice in private; the employee decides whether to take action; after referral the employee contacts SSA or DHS within eight federal government working days; the employer may not terminate, suspend, delay training, withhold or lower pay, or take any other adverse action until the mismatch becomes a Final Nonconfirmation.",
+      "value": "\"Notify your employee of their mismatch result as soon as possible within 10 federal government working days,\"",
+      "match": [
+        "\"Notify your employee of their mismatch result as soon as possible within 10 federal government working days,\"",
+        "\"within eight federal government working days\"",
+        "\"terminate, suspend, delay training, withhold or lower pay, or take any other adverse action\""
+      ],
+      "source": "https://www.e-verify.gov/employers/verification-process/tentative-nonconfirmations-mismatches",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/i9-everify.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180",
+      "verification_note": "Read through a fetch tool limited to short quotes; each match string is a verbatim fragment of the page. The file carries a [VERIFY] to confirm against the full User Manual and the county's MOU."
+    },
+    {
+      "id": "mo-everify-enforcement-ag",
+      "claim": "The Missouri attorney general enforces RSMo 285.525 to 285.555 (RSMo 285.535.1); an employer that participates in a federal work authorization program has an affirmative defense (RSMo 285.535.3); H.B. 2366 & 2511 (2026) repealed RSMo 285.543 and 285.550.",
+      "value": "(RSMo 285.535.1)",
+      "match": [
+        "The Missouri attorney general enforces RSMo 285.525 to 285.555 (RSMo 285.535.1)",
+        "\"shall have an affirmative defense\" (RSMo 285.535.3)",
+        "repealed RSMo 285.543 and 285.550"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.535",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/i9-everify.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "verification_note": "RSMo 285.535 effective 28 Aug 2026 (A.L. 2026 H.B. 2366 & 2511): '1. The attorney general shall enforce the requirements of sections 285.525 to 285.555.' '3. ... An employer that participates in a federal work authorization program shall have an affirmative defense that such employer has not violated sections 285.525 to 285.555.' revisor.mo.gov pages for 285.543 and 285.550 read '(Repealed L. 2026 H.B. 2366 & 2511)'. Whether 285.535.4 remedies apply to a county is left to the county counselor ([VERIFY] in the file)."
+    },
+    {
+      "id": "mo-everify-every-new-employee",
+      "claim": "An enrolled Missouri employer shall verify the employment eligibility of every employee whose employment commences after the employer enrolls in a federal work authorization program (RSMo 285.530.4); the section has no seasonal exception.",
+      "value": "of every employee in the employer's hire whose employment commences after the employer",
+      "match": [
+        "of every employee in the employer's hire whose employment commences after the employer"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.530",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/i9-everify.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     }
   ]
 }

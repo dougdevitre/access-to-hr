@@ -47,6 +47,8 @@ employee is productive and knows their rights and obligations.
 (E-Verify). All public employers, including counties, must enroll and actively participate
 (RSMo 285.530.3; "public employer" includes political subdivisions, RSMo 285.525).
 
+Reverification, document choice, E-Verify mismatches and the Workday reverification tickler: references/i9-everify.md.
+
 ---
 
 ## Workday Onboarding Tasks
