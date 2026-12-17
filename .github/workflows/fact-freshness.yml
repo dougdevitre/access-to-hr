@@ -1,8 +1,8 @@
 name: Fact freshness
 
-# The fact gate in skill-package.yml only runs when a pull request or push
-# touches the skill. A hotline number can pass its recheck date with no edit
-# at all, so this runs the same gate on a schedule:
+# The fact gate in ci.yml only runs when a pull request is opened or main is
+# pushed. A hotline number can pass its recheck date with no edit at all, so
+# this runs the same gate on a schedule:
 #   - "today": facts already past their recheck date, missing files, or drift
 #   - "in 30 days": facts that will be overdue within a month, so someone can
 #     re-verify them against the primary source before CI starts failing

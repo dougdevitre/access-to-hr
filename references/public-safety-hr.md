@@ -3,7 +3,7 @@
 ## Overview
 
 Public safety HR is the most specialized area of county government HR. Law enforcement and
-fire departments operate under distinct FLSA rules, POST certification requirements, pension
+fire departments operate under distinct FLSA rules, state POST certification requirements (Missouri POST for Missouri counties), pension
 systems, use-of-force documentation obligations, and mental health considerations that require
 dedicated Workday configuration and HR practices.
 
@@ -49,7 +49,7 @@ Requirements:
 
 ---
 
-## POST Certification Management
+## POST Certification Management (Missouri)
 
 A Peace Officer Standards and Training (POST) peace officer license is required for nearly all
 commissioned peace officers in Missouri, with narrow statutory exceptions (RSMo 590.020.3).
@@ -70,7 +70,7 @@ commissioned peace officers in Missouri, with narrow statutory exceptions (RSMo 
 Navigate: Worker Profile > Skills & Experience > Certifications
 
 For each officer, track:
-- POST basic certification number and date
+- POST basic certification number and date (Missouri POST, or your state's equivalent)
 - Academy completion date
 - Firearms qualification dates (typically annual)
 - Continuing education hours completed / remaining in cycle
@@ -82,7 +82,7 @@ Build a custom report:
 - Fields: Name, Certification Name, Certification Number, Expiration Date, Hours Completed
 - Schedule: Quarterly, to HR and Police Chief
 
-> ⚠️ A lapsed POST license means the officer (unless a statutory exception applies) cannot legally function as a peace officer.
+> ⚠️ A lapsed Missouri POST license means the officer (unless a statutory exception applies) cannot legally function as a peace officer.
   An officer working without valid certification creates enormous liability. Track this obsessively.
 
 ---
@@ -185,7 +185,7 @@ Sworn officers require the most extensive pre-employment screening of any county
 | Check | Requirement | Notes |
 |---|---|---|
 | Criminal history | Any criminal offense (felony or misdemeanor) or prior license revocation/surrender is cause for denial; director may deny or grant on probation; applicant may appeal to the AHC within 30 days (RSMo 590.100) | Missouri POST standards + county policy |
-| Psychological evaluation | Required by most POST standards | Licensed psychologist; confidential |
+| Psychological evaluation | May be required by state POST rules or agency policy; check your state's POST rules and county policy | Licensed psychologist; confidential |
 | Polygraph | Optional; many departments use | Not admissible in court but usable for employment |
 | Physical fitness test | Required at hire | POPAT or department-specific |
 | Medical examination | Required | NFPA 1580 (formerly NFPA 1582) or department physical standards |
@@ -230,7 +230,7 @@ Following a traumatic incident (officer-involved shooting, line-of-duty death, m
 ## Disability Retirement — Public Safety
 
 Law enforcement officers and firefighters injured on duty or who develop qualifying disabilities
-may be eligible for disability retirement through LAGERS or the county pension system.
+may be eligible for disability retirement through LAGERS (Missouri) or the county pension system.
 
 ### HR Process
 
@@ -243,7 +243,7 @@ may be eligible for disability retirement through LAGERS or the county pension s
 7. Coordinate COBRA notification + any service-connected health benefits
 
 > Public safety disability retirements are governed by the pension plan documents, not just
-  HR policy. Engage LAGERS (or applicable pension) early.
+  HR policy. Engage LAGERS in Missouri (or the applicable pension) early.
 
 ---
 

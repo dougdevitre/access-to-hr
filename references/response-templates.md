@@ -130,7 +130,7 @@ Rules:
 **PII flag:** [Contains SSN / DOB / home address / medical? Restrict sharing.]
 
 **Public records note:** [Missouri counties only: whether the output could be requested
-under the Sunshine Law (RSMo 610). Other states: "check your state's public records law."]
+under the Missouri Sunshine Law (RSMo 610). Other states: "check your state's public records law."]
 
 **Next step:** [schedule it, share it, or save as a dashboard]
 ```
@@ -231,7 +231,7 @@ Rules:
 |---|---|
 | Workday navigation path | Any task done in Workday |
 | Compliance note | Any time legal exposure exists |
-| Government caveat | Civil service, MOU/CBA, position control, Sunshine Law |
+| Government caveat | Civil service, MOU/CBA, position control, Sunshine Law (Missouri) |
 | PII flag | Any report or data export |
 | Next step | Every answer |
 

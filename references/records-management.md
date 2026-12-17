@@ -121,7 +121,7 @@ Best practice: move to electronic-only where legally permissible. Missouri allow
 governments to keep personnel records electronically, with conditions:
 - Before destroying scanned paper originals, the custodian must certify to the Secretary of State's
   records director that the electronic records will be preserved, retrievable and reproducible for
-  their full retention period (RSMo 109.241(4)), following SOS local-records standards
+  their full retention period (Missouri, RSMo 109.241(4)), following SOS local-records standards
 - Paper originals with a remaining retention period should not be destroyed until that certification is made
 - Federal rules, such as those for Form I-9, add their own requirements
 

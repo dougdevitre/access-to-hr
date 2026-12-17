@@ -1,0 +1,70 @@
+name: CI
+
+# The one required status check. It runs every gate on every pull request (no
+# path filter, so a PR that only touches README.md or .github/ is still
+# checked) and on every push to main. One green "CI" check means the skill is
+# safe to publish. Set branch protection on main to require the "CI" check
+# (see CONTRIBUTING.md, "Branch protection").
+#
+# CI replaces skill-frontmatter.yml and the old "Fact ledger" job in
+# skill-package.yml, which ran the same checks only on path-filtered events.
+# The other workflows keep their own jobs: skill-package.yml attaches the zip
+# to PR runs and publishes the skill-latest release from main, fact-freshness.yml
+# checks the ledger on a schedule, and link-check.yml checks external links.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    name: CI
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "22"
+
+      # The frontmatter check and the zip build read SKILL.md with PyYAML, and
+      # the build test needs zip and unzip.
+      - name: Make sure PyYAML, zip and unzip are available
+        run: |
+          python3 -c 'import yaml' 2>/dev/null && command -v zip >/dev/null && command -v unzip >/dev/null \
+            || { sudo apt-get update -q && sudo apt-get install -y -q python3-yaml zip unzip; }
+
+      # Fact ledger checker, Missouri-label lint, eval structure, and the zip
+      # build (two builds must be byte-identical and hold exactly the skill).
+      - name: Unit tests
+        run: node --test scripts/test/*.test.mjs
+
+      # Fails when a fact is past its recheck date, a listed file is missing,
+      # or the text drifted from the ledger.
+      - name: Fact ledger
+        run: node scripts/check-facts.mjs
+
+      # Fails when SKILL.md or references/*.md mentions Missouri-only law
+      # (RSMo, LAGERS, MHRA, MCHR, Sunshine Law, POST, 1-800-392-) without
+      # saying Missouri. Allowlist: facts/mo-label-allowlist.json.
+      - name: Missouri labels
+        run: node scripts/check-mo-labels.mjs
+
+      # claude.ai rejects an upload when SKILL.md breaks its frontmatter rules.
+      # The skill's name is workday-county-hr, so that is the folder name it
+      # must be uploaded under (the repo name differs).
+      - name: SKILL.md frontmatter
+        run: python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr
+
+      - name: Build the skill zip
+        run: scripts/build-skill-zip.sh | tee -a "$GITHUB_STEP_SUMMARY"
