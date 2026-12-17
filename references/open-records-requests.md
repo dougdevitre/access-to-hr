@@ -76,7 +76,8 @@ the requester to clarify, in neutral words, without asking why they want the rec
 - Ask which format they want.
 - Do not refuse a request because it is inconvenient; ask, estimate the cost, and respond.
 - Note each clarification in the log. **Missouri only:** a clarification request must carry
-  the withdrawal notice described in the Missouri section below.
+  the withdrawal notice described in the Missouri section below ("Missouri — Asking for
+  Clarification" has model wording).
 
 ### "Send us a full Workday export"
 
@@ -101,8 +102,9 @@ dependents, background checks and performance ratings.
 Every state sets its own deadline and its own rule for what counts as a business day.
 
 - Calendar the deadline the day the custodian receives the request.
-- If the records can't be ready by the deadline, most laws require a written response by the
-  deadline that explains the delay. Send it on time; don't let the clock run out silently.
+- If the records can't be ready by the deadline, many laws require a written response by the
+  deadline that explains the delay. Whether yours does is a [CHECK LOCALLY] item (below). Either
+  way, send a notice on time; don't let the clock run out silently.
 - Track the date given to the requester. If that date slips, send another notice before it
   passes.
 
@@ -124,6 +126,7 @@ counselor.]
 - Log when the estimate was sent and when it was paid.
 
 **Missouri:** see "Missouri — Fees and Cost Estimates" below.
+**Kansas:** see references/kansas-specific.md (Kansas Open Records Act).
 **Other states:** [CHECK LOCALLY: what your state's law and county policy let the county
 charge, whether it may ask for payment first, and what happens if the requester doesn't pay.]
 
@@ -232,8 +235,12 @@ Missouri's stated policy is that records of public governmental bodies are open 
 otherwise provided by law, and the Sunshine Law's exceptions are strictly construed (RSMo
 610.011). A public record includes records "written or electronically stored", which covers
 Workday data and report output (RSMo 610.010(6)). The closure grounds in RSMo 610.021 let a
-county close a record ("is authorized to close"); they do not require it. The custodian and
-the county counselor decide.
+county close a record ("is authorized to close"); 610.021 by itself does not require closure.
+Other laws may require confidentiality, though: 610.021 begins "Except to the extent
+disclosure is otherwise required by law", and some records are made confidential by other
+statutes (for example, a Missouri law enforcement officer's investigation and hearing
+records, below) or by federal rules such as the ADA's medical-file rules. The custodian and the
+county counselor decide.
 
 ### Missouri — Custodian
 
@@ -267,12 +274,26 @@ grounds in RSMo 610.021 that HR records most often raise (Missouri):
 | RSMo 610.021(5) | Nonjudicial mental or physical health proceedings involving identifiable persons, including medical diagnosis or treatment | — |
 | RSMo 610.021(1) | Legal actions, causes of action or litigation involving the county, and privileged communications with its attorneys | Minutes, votes and settlement agreements are made public on final disposition, with exceptions in the statute |
 | RSMo 610.021(14) | Records protected from disclosure by law | — |
-| RSMo 610.021(3) | Closed meetings on hiring, firing, disciplining or promoting particular employees | See references/missouri-specific.md |
+| RSMo 610.021(3) | Meetings, records and votes on hiring, firing, disciplining or promoting particular employees, when personal information about the employee is discussed or recorded | A final vote to hire, fire, promote or discipline is made available, as the statute provides; see references/missouri-specific.md |
 
 When a record holds both open and closed material, separate them and make the open material
 available (Missouri, RSMo 610.024). For a deputy's or other employee's file, that usually
 means the name, position, salary and length of service are released even when the county
 closes the rest; the county counselor decides.
+
+### Missouri — Law Enforcement Officer Investigation Records
+
+For deputies and other commissioned peace officers (not the agency's highest-ranking officer),
+a separate statute applies on top of 610.021. All records compiled as a result of an
+administrative investigation under RSMo 590.502 are held confidential and are not subject to
+disclosure under chapter 610, except by lawful subpoena or court order, by release approved by
+the officer, or as provided in section 590.070 (Missouri, RSMo 590.502.2(14)). The entire
+record of a due-process hearing under that section also remains confidential and is not
+subject to disclosure under chapter 610, except by lawful subpoena or court order (Missouri,
+RSMo 590.502.3(6)). So a request for a deputy's "discipline file" is not only a 610.021(13)
+question. The county counselor decides how 590.502 applies to each record; see
+references/public-safety-hr.md, "Missouri Officer Investigation Rights". The deputy's name,
+position, salary and length of service stay open under 610.021(13).
 
 ### Missouri — Fees and Cost Estimates
 
@@ -292,12 +313,23 @@ From RSMo 610.026 (Missouri):
   programming) and the medium. Programming beyond the customary and usual level may be charged
   at its actual cost.
 - Payment may be requested before the request is fulfilled.
-- Missouri only: a request is considered withdrawn if the requester fails to remit all fees within 90 days, or within 150 days if the requested fees are greater than $1,000, of the county's request for payment, and the request for payment must say so. The same 90-day and 150-day rule, and the same notice, applies when the county asks for clarification and gets no answer (RSMo 610.026.2(2)).
+- Missouri only: a request is considered withdrawn if the requester fails to remit all fees within 90 days, or within 150 days if the requested fees are greater than $1,000, of the county's request for payment, and the request for payment must say so. The same 90-day and 150-day rule, and the same notice, applies when the county asks for clarification and gets no answer (RSMo 610.026.2(2)). The withdrawal rule does not apply if a lawsuit has been filed against the county about the records that are the subject of the request.
 - The Revisor's annotation to RSMo 610.026 notes that the section does not authorize charging
   attorney review time as research time (Gross v. Parson, Missouri Supreme Court, 2021). Don't
   bill the county counselor's review to the requester.
 
 Use `templates/records-request-cost-estimate.md` for the estimate letter.
+
+### Missouri — Asking for Clarification
+
+A Missouri request for clarification must include the withdrawal notice (RSMo 610.026.2(2)).
+Model wording for the clarification letter or email, for HR or counsel review:
+
+> To help us respond, please tell us [WHAT NEEDS CLARIFYING, FOR EXAMPLE THE DATE RANGE OR
+> DEPARTMENTS]. If we do not receive a response within 90 days of this request for clarification, or within 150 days if the requested fees are greater than $1,000, your request will be considered withdrawn (Missouri, RSMo 610.026).
+
+Log the date the clarification request was sent. The same paragraph can be added to
+`templates/sunshine-request-acknowledgment.md` when that letter also asks for clarification.
 
 ### Missouri — "Sunshine Salary List" Workday Report
 
@@ -311,7 +343,7 @@ list.
 | Report type | Advanced custom report (Reports > Create Custom Report; standard HCM, your tenant may differ) |
 | Data source | All active workers as of an effective date (for example the delivered "All Active and Terminated Workers" source filtered to active). Former employees only if the counselor says they are in scope |
 | Prompts | As-of date (required); Organization or department (optional) |
-| Filters | Employees only, or employees and appointed officials, as the counselor directs; exclude contingent workers unless the counselor says they are covered |
+| Filters | Officers and employees, including elected and appointed officials (RSMo 610.021(13) covers "officers and employees"), as the counselor directs; exclude contingent workers unless the counselor says they are covered |
 | Output | Spreadsheet, sorted by department then position |
 | Security | Shared only with the custodian of records security group (and the HRIS administrators who maintain it); not shared with all users; not scheduled to a distribution list |
 
@@ -333,7 +365,7 @@ a separate request and run the full workflow above.
 
 Once a summons or petition in a suit to enforce the Sunshine Law is served, the custodian may
 not transfer custody of, alter, destroy or otherwise dispose of the record at issue, even if an
-exemption may apply, until the court directs otherwise (Missouri, RSMo 610.027.1). A court that finds a knowing violation may impose a civil penalty up to $1,000, and for a purposeful violation up to $5,000, with costs and attorney fees (Missouri, RSMo 610.027.3 and 610.027.4). A body in doubt about closing a record may ask the court, the attorney general or its own attorney (Missouri, RSMo 610.027.6). Send every such question to the county counselor.
+exemption may apply, until the court directs otherwise (Missouri, RSMo 610.027.1). A court that finds a knowing violation may impose a civil penalty up to $1,000, and for a purposeful violation up to $5,000, and the court may order payment of costs and reasonable attorney fees for a knowing violation and shall order them for a purposeful one (Missouri, RSMo 610.027.3 and 610.027.4). A body in doubt about closing a record may ask the court, the attorney general or its own attorney (Missouri, RSMo 610.027.6). Send every such question to the county counselor.
 
 ### Missouri — Letter Drafts
 
@@ -360,3 +392,4 @@ Checked 2026-12-17.
 - Missouri RSMo 610.024 (separating exempt and nonexempt material), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.024
 - Missouri RSMo 610.026 (fees; as effective 8/28/2025), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.026
 - Missouri RSMo 610.027 (remedies and penalties), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.027
+- Missouri RSMo 590.502 (law enforcement officer investigations; confidentiality of investigation and hearing records), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.502

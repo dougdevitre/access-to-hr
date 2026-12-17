@@ -73,6 +73,11 @@ Sincerely,
 - Keep the withdrawal sentence whenever the county asks for payment before fulfilling the
   request; Missouri law requires the request for payment to include that notice
   (RSMo 610.026). Delete the whole sentence only if no payment is requested in advance.
+  When this letter itself asks for payment before work begins, you may state it plainly:
+  "If we do not receive all fees within 90 days of this request for payment, or within 150 days if the fees are greater than $1,000, your request will be considered withdrawn (Missouri, RSMo 610.026)."
+- The withdrawal rule does not apply if a lawsuit has been filed against the county about the
+  records that are the subject of the request (RSMo 610.026.2(2)); ask the counselor before
+  sending the notice in that situation.
 - Copies may be free or reduced when the county determines that is in the public interest
   under RSMo 610.026; follow the county's written Sunshine policy.
 - Log the date the estimate went out and the date of any payment

@@ -12,7 +12,7 @@
 | Category | routine |
 | Missouri only | Yes |
 | Records category | General HR |
-| Ledger facts | `mo-sunshine-rsmo-610`, `sunshine-610-024-separate-exempt`, `sunshine-denial-statement-610-023-4` |
+| Ledger facts | `mo-sunshine-rsmo-610`, `sunshine-610-024-separate-exempt`, `sunshine-denial-statement-610-023-4`, `mo-leo-investigation-records-confidential-590502` |
 
 ## Letter
 
@@ -39,7 +39,7 @@ ATTACHED, OR AVAILABLE FOR INSPECTION AT A PLACE AND TIME]:
 
   [LIST OF RECORDS AND FIELDS PROVIDED]
 
-Some records, or parts of records, are closed. Where a record holds both open and closed material, we separated them and are providing the open material (Missouri, RSMo 610.024). Redacted places are marked.
+Some records, or parts of records, are closed. Where a record holds both open and closed material, we separated them and are providing the open material (Missouri, RSMo 610.024). [REDACTION MARKING: "Redacted places are marked." OR DELETE IF THE COUNSELOR DIRECTED THAT REDACTIONS NOT BE MARKED]
 
   Record or field closed: [DESCRIPTION, WITHOUT REVEALING THE CLOSED CONTENT]
   Provision of law: [SPECIFIC PROVISION SELECTED BY THE CUSTODIAN AND THE COUNTY COUNSELOR]
@@ -63,13 +63,20 @@ Sincerely,
   HR gathers the records and flags fields that may be closable; HR and this skill do not decide.
   Fill the "Provision of law" lines only with what the counselor approved.
 - Missouri: when a record contains both open and closed material, the county separates them
-  and makes the open material available, and generally describes what was withheld unless the
-  description would reveal the closed content (RSMo 610.024).
+  and makes the open material available. For a record designed to separate open from closed
+  material, where the separation is readily apparent to the requester, the county
+  generally describes what was withheld unless the description would reveal the closed content (RSMo 610.024).
+  For other records, a general description of what was withheld is good practice; the counselor decides.
 - Missouri: if the requester asks for a written statement of the grounds for a denial, it
   must cite the specific provision of law and be furnished no later than the end of the third business day after that request is received (RSMo 610.023.4). This letter, with a provision
   on each closed item, can serve as that statement; check with the counselor.
 - For a personnel file, the names, positions, salaries and lengths of service of officers and
   employees stay open in Missouri, even when the rest of the file is closed; see
+  `references/open-records-requests.md`.
+- Law enforcement officers, Missouri: records compiled in an administrative investigation of a
+  deputy or other officer under RSMo 590.502, and the record of its hearing, are confidential
+  and not subject to disclosure under chapter 610, with the statute's exceptions
+  (RSMo 590.502.2(14), 590.502.3(6)). The counselor decides how this applies; see
   `references/open-records-requests.md`.
 - Describe closed records in general terms. Don't confirm an investigation or a medical
   matter in the description unless the counselor approves.

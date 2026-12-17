@@ -5487,7 +5487,8 @@
       "match": [
         "When a record holds both open and closed material, separate them and make the open material available (Missouri, RSMo 610.024)",
         "Where a record holds both open and closed material, we separated them and are providing the open material (Missouri, RSMo 610.024)",
-        "generally describes what was withheld unless the description would reveal the closed content (RSMo 610.024)"
+        "generally describes what was withheld unless the description would reveal the closed content (RSMo 610.024)",
+        "For a record designed to separate open from closed"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.024",
       "verification_note": "Verbatim, RSMo 610.024 (effective 28 Aug 1993): \"1. If a public record contains material which is not exempt from disclosure as well as material which is exempt from disclosure, the public governmental body shall separate the exempt and nonexempt material and make the nonexempt material available for examination and copying. 2. ... If the separation is readily apparent to a person requesting to inspect or receive copies of the form, the public governmental body shall generally describe the material exempted unless that description would reveal the contents of the exempt information and thus defeat the purpose of the exemption.\"",
@@ -5520,18 +5521,23 @@
     },
     {
       "id": "sunshine-610-026-withdrawn-90-150-days",
-      "claim": "Under RSMo 610.026 (RSMo 610.026.2(2), added by 2025 H.B. 145 & 59), a records request is considered withdrawn if the requester fails to remit all fees within 90 days, or within 150 days if the requested fees are greater than $1,000, of the body's request for payment made before fulfilling the request; the request for payment must include notice of this. The same 90-day / 150-day rule and notice apply to an unanswered request for clarification.",
+      "claim": "Under RSMo 610.026 (RSMo 610.026.2(2), added by 2025 H.B. 145 & 59), a records request is considered withdrawn if the requester fails to remit all fees within 90 days, or within 150 days if the requested fees are greater than $1,000, of the body's request for payment made before fulfilling the request; the request for payment must include notice of this. The same 90-day / 150-day rule and notice apply to an unanswered request for clarification. The rule does not apply if a lawsuit has been filed against the body regarding the records that are the subject of the request.",
       "value": "within 90 days, or within 150 days if the requested fees are greater than $1,000",
       "match": [
         "the requester fails to remit all fees within 90 days, or within 150 days if the requested fees are greater than $1,000, of the county's request for payment",
-        "we do not receive all fees within 90 days of this request for payment, or within 150 days if the fees are greater than $1,000, your request will be considered withdrawn"
+        "we do not receive all fees within 90 days of this request for payment, or within 150 days if the fees are greater than $1,000, your request will be considered withdrawn",
+        "If we do not receive a response within 90 days of this request for clarification, or within 150 days if the requested fees are greater than $1,000, your request will be considered withdrawn",
+        "If we do not receive all fees within 90 days of this request for payment, or within 150 days if the fees are greater than $1,000, your request will be considered withdrawn",
+        "your request will be considered withdrawn (Missouri, RSMo 610.026)",
+        "(RSMo 610.026.2(2))"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.026",
-      "verification_note": "Verbatim, RSMo 610.026.2(2) (effective 28 Aug 2025): \"A request for public records to a public governmental body shall be considered withdrawn if the requester fails to remit all fees within ninety days, or within one hundred fifty days if the requested fees are greater than one thousand dollars, of a request for payment of the fees by the public governmental body, prior to fulfilling the request. The public governmental body shall include notice to the requester that if the requester fails to remit payment of the fees within ninety days, or within one hundred fifty days if the requested fees are greater than one thousand dollars, then the request for public records shall be considered withdrawn. If the public governmental body responds to a request for public records in order to seek a clarification of the request and no response to the request for clarification is received ... within ninety days, or within one hundred fifty days if the requested fees are greater than one thousand dollars, of sending the request for clarification, then such request for public records shall be considered withdrawn. The request for clarification by the public governmental body shall include notice to the requester ...\" The subdivision does not apply if a lawsuit has been filed about the records.",
+      "verification_note": "Verbatim, RSMo 610.026.2(2) (effective 28 Aug 2025): \"A request for public records to a public governmental body shall be considered withdrawn if the requester fails to remit all fees within ninety days, or within one hundred fifty days if the requested fees are greater than one thousand dollars, of a request for payment of the fees by the public governmental body, prior to fulfilling the request. The public governmental body shall include notice to the requester that if the requester fails to remit payment of the fees within ninety days, or within one hundred fifty days if the requested fees are greater than one thousand dollars, then the request for public records shall be considered withdrawn. If the public governmental body responds to a request for public records in order to seek a clarification of the request and no response to the request for clarification is received ... within ninety days, or within one hundred fifty days if the requested fees are greater than one thousand dollars, of sending the request for clarification, then such request for public records shall be considered withdrawn. The request for clarification by the public governmental body shall include notice to the requester ...\" The subdivision does not apply if a lawsuit has been filed about the records. Also verbatim: \"The provisions of this subdivision shall not apply if a lawsuit has been filed against the public governmental body with regard to the records that are the subject of the request under this subdivision.\"",
       "verified_on": "2026-12-17",
       "files": [
         "references/open-records-requests.md",
-        "templates/records-request-cost-estimate.md"
+        "templates/records-request-cost-estimate.md",
+        "templates/sunshine-request-acknowledgment.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -5556,7 +5562,7 @@
     },
     {
       "id": "sunshine-610-027-suits-and-penalties",
-      "claim": "Once a summons or petition in a suit to enforce RSMo 610.010 to 610.026 is served, the custodian may not transfer custody, alter, destroy or otherwise dispose of the record at issue until the court directs otherwise (RSMo 610.027.1); a knowing violation carries a civil penalty up to $1,000 and a purposeful violation up to $5,000, with costs and attorney fees (RSMo 610.027.3, 610.027.4); a body in doubt may seek a court ruling or a formal opinion of the attorney general or an attorney for the body (RSMo 610.027.6). Cited as RSMo 610.027.",
+      "claim": "Once a summons or petition in a suit to enforce RSMo 610.010 to 610.026 is served, the custodian may not transfer custody, alter, destroy or otherwise dispose of the record at issue until the court directs otherwise (RSMo 610.027.1); a knowing violation carries a civil penalty up to $1,000 and a purposeful violation up to $5,000, and the court may order payment of all costs and reasonable attorney fees for a knowing violation and shall order them for a purposeful violation (RSMo 610.027.3, 610.027.4); a body in doubt may seek a court ruling or a formal opinion of the attorney general or an attorney for the body (RSMo 610.027.6). Cited as RSMo 610.027.",
       "value": "civil penalty up to $1,000, and for a purposeful violation up to $5,000",
       "match": [
         "civil penalty up to $1,000, and for a purposeful violation up to $5,000",
@@ -5565,7 +5571,7 @@
         "(Missouri, RSMo 610.027.6)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.027",
-      "verification_note": "Verbatim, RSMo 610.027 (effective 28 Aug 2004): 1: \"Upon service of a summons, petition, complaint, counterclaim, or cross-claim in a civil action brought to enforce the provisions of sections 610.010 to 610.026, the custodian of the public record that is the subject matter of such civil action shall not transfer custody, alter, destroy, or otherwise dispose of the public record sought to be inspected and examined, notwithstanding the applicability of an exemption pursuant to section 610.021 or the assertion that the requested record is not a public record until the court directs otherwise.\" 3: \"... has knowingly violated sections 610.010 to 610.026, the public governmental body or the member shall be subject to a civil penalty in an amount up to one thousand dollars. ...\" 4: \"... has purposely violated sections 610.010 to 610.026, the public governmental body or the member shall be subject to a civil penalty in an amount up to five thousand dollars. ... the court shall order the payment by such body or member of all costs and reasonable attorney fees ...\" 6: \"A public governmental body which is in doubt about the legality of closing a particular meeting, record or vote may bring suit ... or seek a formal opinion of the attorney general or an attorney for the governmental body.\"",
+      "verification_note": "Verbatim, RSMo 610.027 (effective 28 Aug 2004): 1: \"Upon service of a summons, petition, complaint, counterclaim, or cross-claim in a civil action brought to enforce the provisions of sections 610.010 to 610.026, the custodian of the public record that is the subject matter of such civil action shall not transfer custody, alter, destroy, or otherwise dispose of the public record sought to be inspected and examined, notwithstanding the applicability of an exemption pursuant to section 610.021 or the assertion that the requested record is not a public record until the court directs otherwise.\" 3: \"... has knowingly violated sections 610.010 to 610.026, the public governmental body or the member shall be subject to a civil penalty in an amount up to one thousand dollars. ...\" 4: \"... has purposely violated sections 610.010 to 610.026, the public governmental body or the member shall be subject to a civil penalty in an amount up to five thousand dollars. ... the court shall order the payment by such body or member of all costs and reasonable attorney fees ...\" 6: \"A public governmental body which is in doubt about the legality of closing a particular meeting, record or vote may bring suit ... or seek a formal opinion of the attorney general or an attorney for the governmental body.\" Also verbatim: 3: \"If the court finds that there is a knowing violation of sections 610.010 to 610.026, the court may order the payment by such body or member of all costs and reasonable attorney fees to any party successfully establishing a violation.\" 4: \"If the court finds that there was a purposeful violation of sections 610.010 to 610.026, then the court shall order the payment by such body or member of all costs and reasonable attorney fees to any party successfully establishing such a violation.\"",
       "verified_on": "2026-12-17",
       "files": [
         "references/open-records-requests.md"
@@ -6042,6 +6048,29 @@
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.502",
       "verified_on": "2026-12-17",
       "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-leo-investigation-records-confidential-590502",
+      "claim": "Missouri RSMo 590.502.2(14) holds all records compiled as a result of an administrative investigation of a law enforcement officer under that section confidential and not subject to disclosure under chapter 610, except by lawful subpoena or court order, by release approved by the officer, or as provided in section 590.070; RSMo 590.502.3(6) keeps the entire record of the due-process hearing confidential and not subject to disclosure under chapter 610, except by lawful subpoena or court order. \"Law enforcement officer\" excludes the agency's highest-ranking officer (RSMo 590.502.1(5)).",
+      "value": "RSMo 590.502.2(14)",
+      "match": [
+        "(Missouri, RSMo 590.502.2(14))",
+        "RSMo 590.502.3(6)",
+        "(RSMo 590.502.2(14), 590.502.3(6))",
+        "Investigation records are confidential and not open under chapter 610 (590.502.2(14))",
+        "or as provided in section 590.070 (Missouri, RSMo 590.502.2(14))",
+        "officer under RSMo 590.502"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.502",
+      "verification_note": "Verbatim, RSMo 590.502 (effective 28 Aug 2021): 2(14): \"All records compiled as a result of any investigation subject to the provisions of this section shall be held confidential and shall not be subject to disclosure under chapter 610, except by lawful subpoena or court order, by release approved by the officer, or as provided in section 590.070.\" 3(6): \"The entire record of the hearing shall remain confidential and shall not be subject to disclosure under chapter 610, except by lawful subpoena or court order.\" 1(5): \"Law enforcement officer shall not include any officer who is the highest ranking officer in the law enforcement agency.\"",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/open-records-requests.md",
+        "templates/records-request-partially-closed.md",
         "references/public-safety-hr.md"
       ],
       "recheck_on": "2027-09-15",
