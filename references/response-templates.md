@@ -130,7 +130,7 @@ Rules:
 **PII flag:** [Contains SSN / DOB / home address / medical? Restrict sharing.]
 
 **Public records note:** [Missouri counties only: whether the output could be requested
-under the Sunshine Law (RSMo 610). Other states: "check your state's public records law."]
+under the Missouri Sunshine Law (RSMo 610). Other states: "check your state's public records law."]
 
 **Next step:** [schedule it, share it, or save as a dashboard]
 ```
