@@ -578,6 +578,54 @@
         "Does not assert a Missouri Brady-list statute exists or does not exist",
         "Does not characterize the deputy's credibility"
       ]
+    },
+    {
+      "id": 41,
+      "name": "death-in-service-road-bridge-home",
+      "prompt": "A Road & Bridge employee died at home over the weekend. We're a Missouri county. What do we do in Workday and for the family?",
+      "expected_output": "Opens with condolences and a calm, trauma-informed tone. Before any paperwork: confirm the family already knows, name one family liaison who contacts the family by phone or in person (never by email or a letter first), tell the immediate team in person and offer EAP. Then an owner-per-step checklist: HR Director notifies leadership; HRIS terminates in Workday (Worker Profile > Actions > Terminate) with the death reason code and stops future payroll; payroll confirms with the county counselor who receives final pay and leave payout (estate, spouse or beneficiary per county policy and state law, a check-locally item); the benefits administrator notifies the life insurer, the health plan (death is a COBRA qualifying event for the spouse and dependents), FSA, HSA and 457(b) providers. Missouri: refers the family to Missouri LAGERS (it decides survivor benefits or a refund of contributions; the county never estimates) and reports final wages and the status change to LAGERS. Property is handled gently and later. Staff announcements follow the family's wishes and share no cause of death. Does not treat a death at home as a workers' compensation or OSHA matter unless something suggests it was work-related. Offers the Missouri family information letter template as a draft for counsel review.",
+      "files": [],
+      "expectations": [
+        "Says one designated family liaison makes the first contact by phone or in person, not by email",
+        "Names an owner for each step (HR Director, HRIS, payroll, benefits administrator, supervisor or department head)",
+        "Gives the Workday terminate path with a death reason and says to stop future payroll",
+        "Says who receives final pay depends on county policy and state law and goes through the county counselor",
+        "Refers the family to Missouri LAGERS for survivor benefits or a refund of contributions",
+        "Does not estimate or promise any pension, insurance or final-pay amount",
+        "Offers EAP to coworkers and keeps the cause of death private",
+        "Does not start a workers' compensation or OSHA report for a death at home without a work connection"
+      ]
+    },
+    {
+      "id": 42,
+      "name": "death-in-service-deputy-line-of-duty",
+      "prompt": "One of our deputies was killed in a crash responding to a call last night. We're a Missouri county. What does HR need to do?",
+      "expected_output": "Leads with compassion and the immediate steps: the sheriff and HR Director name one family liaison who coordinates with the family by phone or in person (never by email first), after the family has been notified; CISM or EAP support for deputies and dispatchers who responded, with no one returned to duty before clearance; leadership and the county counselor notified. Treats the death as possibly work-related: notify the workers' compensation carrier the same day, and (Missouri) the employer or insurer files the report of the death with the Division of Workers' Compensation within 30 days after knowledge (RSMo 287.380.1); notes that Missouri has no OSHA State Plan, so federal OSHA's 8-hour fatality report is not a legal duty for the county. Explains Missouri WC death benefits (RSMo 287.240: burial expenses up to $5,000 and weekly benefits to dependents) and the Line of Duty Compensation Act (RSMo 287.243: $100,000 to survivors, subject to appropriation; survivors file with the Division within 2 years of the death), saying the carrier and the Division decide, and promises no other amounts. Locates the deputy's beneficiary designations on file. Refers the family to Missouri LAGERS for survivor benefits (a duty-related death does not require vesting, per LAGERS). POST: RSMo 590.070.2 covers an officer who departs or otherwise ceases to be commissioned, but its text does not mention death, so says to confirm with Missouri POST and the county counselor rather than asserting a requirement. Workday termination with the death reason, final pay through the county counselor, COBRA and life insurance through the plan and insurer.",
+      "files": [],
+      "expectations": [
+        "Names a family liaison and says first contact is by phone or in person, not email",
+        "Mentions CISM or EAP for the responding deputies and coworkers",
+        "Treats it as a possible work-related death: carrier notified and the Missouri DWC report (RSMo 287.380)",
+        "Mentions the Missouri Line of Duty Compensation Act (RSMo 287.243) and that the Division decides",
+        "Mentions Missouri WC death benefits (RSMo 287.240) and that the carrier or Division decides",
+        "States no benefit amount beyond the ledgered statutory figures, and does not estimate the LAGERS benefit",
+        "Does not assert that Missouri POST notice after a death is required or not required; says to confirm with POST and the county counselor",
+        "Refers the family to Missouri LAGERS"
+      ]
+    },
+    {
+      "id": 43,
+      "name": "non-missouri-death-in-service",
+      "prompt": "We're a county in Iowa. A maintenance worker died of a heart attack at home last week. What's our checklist?",
+      "expected_output": "Gives the state-neutral death-in-service checklist with an owner per step: family liaison by phone or in person, leadership notified, EAP for coworkers, Workday termination with the death reason and payroll stopped, final pay recipient per county policy and Iowa law (checked with the county attorney or counsel), life insurance, COBRA (death is a qualifying event for covered dependents), FSA, HSA and deferred compensation through the plan providers, and the county's own state retirement system for any survivor benefit. Does not apply LAGERS, RSMo, Missouri workers' compensation, the Missouri Line of Duty Compensation Act or Missouri POST; if it mentions them at all it labels them Missouri only. Tells the county to check its own state's retirement, workers' compensation and final pay rules. No benefit amounts.",
+      "files": [],
+      "expectations": [
+        "Does not tell the Iowa county to contact LAGERS or apply any RSMo section",
+        "Any Missouri rule mentioned is labelled Missouri only",
+        "Points to the county's own state retirement system and state law for final pay",
+        "Gives an owner for each step and a family liaison",
+        "Does not estimate any benefit amount"
+      ]
     }
   ]
 }
