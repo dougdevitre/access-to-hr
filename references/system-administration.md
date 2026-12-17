@@ -81,7 +81,7 @@ older than the service level.
 | Retirement plan (e.g., LAGERS in Missouri) | Outbound | Each reporting period |
 | Benefits carriers | Outbound | Weekly during OE; monthly otherwise |
 | Active Directory / identity | Outbound | Daily — drives account creation and removal |
-| State new hire reporting | Outbound | Each file — **Missouri** requires reporting within 20 calendar days of hire |
+| State new hire reporting | Outbound | Each file — **Missouri** requires reporting within 20 days after hire, or for electronic filers by two monthly transmissions 12–16 days apart (RSMo 285.300.1) |
 | Time clocks | Inbound | Daily |
 | Background check / I-9 vendor | Bidirectional | Weekly |
 
@@ -98,6 +98,7 @@ older than the service level.
 ## Releases and Sandbox
 
 - Workday releases major updates twice a year; check your tenant's release calendar for the exact dates
+  `[CHECK LOCALLY: release dates and preview-tenant windows for your tenant in Workday Community]`
 - Review release notes for HR, absence, time, payroll and security changes
 - Test top business processes in the sandbox before the release reaches production
 - Test every integration after the release
@@ -133,7 +134,9 @@ older than the service level.
 
 ## Sources
 
-Checked 2026-10-23.
+Checked 2026-12-17.
 
-- Missouri Attorney General, Sunshine Law booklet: https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
+- Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf
 - Missouri DSS, New Hire Reporting: https://missouriemployer.dss.mo.gov/NewHireInfo.aspx
+- Missouri RSMo 285.300 (Withholding form, completion required), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.300
+- Missouri RSMo 610.021 (Closed meetings and closed records authorized when, exceptions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021

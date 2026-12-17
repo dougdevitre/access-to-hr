@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you. Please don't include names, case numbers or other details that identify a person.
+        Thanks for flagging this. Please **don't include names, employee IDs, case numbers or medical details**. Describe the rule, not a person.
   - type: input
     id: where
     attributes:
@@ -17,7 +17,8 @@ body:
   - type: textarea
     id: current
     attributes:
-      label: What it says now
+      label: What the skill says now
+      description: Quote the line or summarize it.
     validations:
       required: true
   - type: textarea
@@ -30,7 +31,20 @@ body:
     id: source
     attributes:
       label: Primary source
-      description: The statute, regulation or agency page (for example revisor.mo.gov, ecfr.gov, dol.gov, eeoc.gov, irs.gov). Blogs and vendor pages are not enough on their own.
+      description: The statute, regulation or agency page (for example revisor.mo.gov, ksrevisor.gov, ecfr.gov, dol.gov, eeoc.gov, irs.gov). Blogs and vendor pages are not enough on their own.
       placeholder: "https://"
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - Federal
+        - Missouri
+        - Kansas
+        - Another state
+        - Workday (product behavior)
+        - Not sure
     validations:
       required: true

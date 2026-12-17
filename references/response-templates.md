@@ -243,3 +243,11 @@ Rules:
 - Never tell a user what decision to make about hiring, discipline or termination; lay out
   the process and the risks, and route the decision to HR leadership and counsel.
 - Leave out names, case numbers, addresses and other identifying details from examples.
+
+---
+
+## Sources
+
+Checked 2026-12-17.
+
+- No legal or numeric claims requiring a source.

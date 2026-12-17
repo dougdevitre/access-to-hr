@@ -66,7 +66,7 @@ Do the highest totals first. Anything scoring high on risk goes first regardless
 |---|---|
 | Workday Learning for required training | If licensed; replaces spreadsheets |
 | Succession planning module | If licensed; critical positions first |
-| Time tracking for all hourly staff (replacing paper or legacy clocks) | Needs union notice where scheduling or timekeeping changes affect working conditions |
+| Time tracking for all hourly staff (replacing paper or legacy clocks) | May need union notice or meet-and-confer where timekeeping changes affect working conditions — see references/labor-relations.md |
 | Pay equity analysis built as a repeatable report | With counsel |
 | Integrations with retirement plan and carriers fully automated | Fewer manual files |
 
@@ -113,8 +113,16 @@ The example numbers are illustrations only, not benchmarks. Use your own baselin
 
 | KPI | Target | Source |
 |---|---|---|
-| Quick wins completed per quarter | 3–5 | Optimization log |
+| Quick wins completed per quarter | 3–5 (a local planning choice) | Optimization log |
 | Self-service rate | Up each quarter | Business process report |
 | Manual workarounds remaining | Falling | Workaround inventory |
 | Average business process cycle time (top 5 processes) | Falling | BP report |
 | Payroll corrections per pay period | Falling | Payroll log |
+
+---
+
+## Sources
+
+Checked 2026-12-17.
+
+- No legal or numeric claims requiring a source.

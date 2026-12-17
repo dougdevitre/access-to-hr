@@ -24,7 +24,7 @@ Build one list of every required training, with its authority and frequency.
 | Workplace safety and job-specific safety | Field, maintenance, public works | County safety program, WC carrier or pool requirements |
 | Peace officer continuing education | Licensed peace officers | **Missouri** POST — see references/public-safety-hr.md |
 | Firefighter / EMS certifications | Fire, EMS | State and national certifying bodies |
-| Commercial driver's license (CDL) and drug/alcohol program | CDL drivers | `[VERIFY: FMCSA drug and alcohol testing training requirements for supervisors, 49 CFR 382.603]` |
+| Commercial driver's license (CDL) and drug/alcohol program | CDL drivers | Supervisors of CDL drivers: at least 60 minutes on alcohol misuse plus 60 minutes on controlled substances, once; recurrent training not required (49 CFR 382.603) |
 | Information security awareness | All system users | County IT policy; CJIS for criminal justice access |
 | Missouri Sunshine Law / records | Records custodians, supervisors | County policy |
 | Grant-specific training | Grant-funded positions | Grant agreement |
@@ -68,7 +68,7 @@ Build one list of every required training, with its authority and frequency.
 | Program | Description |
 |---|---|
 | Individual development plans | Manager and employee agree on 1–3 goals each year (Performance > Goals) |
-| Tuition assistance | Written policy: eligible courses, caps, repayment if the employee leaves; for tax treatment of educational assistance (Section 127), see IRS Publication 15-B |
+| Tuition assistance | Written policy: eligible courses, caps, repayment if the employee leaves. For tax treatment of educational assistance (Section 127), see IRS Publication 15-B: up to $5,250 a year under a qualifying program can be excluded from wages, and the exclusion can cover employer payments of student loans (IRS Publication 15-B, 2026). Amounts over $5,250 are generally taxable unless another exclusion applies |
 | Job rotation and stretch assignments | Short assignments in another department to build skills |
 | Mentoring | Pair new supervisors with experienced ones for 6–12 months |
 | Internal certifications | County-specific skills (permitting system, budgeting) |
@@ -103,3 +103,14 @@ Target: complete within the supervisor's first 6 months.
 | Employees with a development goal | Track; aim to increase | Goals report |
 | Internal promotion rate | Track trend | Workday job change report |
 | Training spend per employee | Track trend | Finance |
+
+Targets are local choices, not published benchmarks.
+
+---
+
+## Sources
+
+Checked 2026-12-17.
+
+- 49 CFR 382.603 (supervisor training), annual edition 2025-10-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/49/382?sectionnum=603&year=mostrecent
+- IRS, Publication 15-B (2026), read 2026-12-17: https://www.irs.gov/publications/p15b

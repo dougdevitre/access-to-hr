@@ -1,20 +1,58 @@
-# Contributing to Access to HR
+# Contributing
 
-Thank you for helping. People use this skill to make real decisions about pay, leave and discipline, so accuracy comes first.
+Thanks for helping keep this skill accurate. County HR teams act on what it says, so
+corrections to facts are the most valuable contribution.
 
-## Ground rules
+## Quick ways to help
 
-- **Primary sources only for legal facts.** Every dollar amount, threshold, deadline, rate, statute citation and phone number needs a primary source: the statute (revisor.mo.gov, uscode.house.gov), the regulation (ecfr.gov) or the agency (dol.gov, eeoc.gov, osha.gov, irs.gov, uscis.gov, labor.mo.gov, molagers.org). Add or update its entry in `facts/ledger.json` with today's date. Anchor its `match` strings on the text that holds the figure itself, not a heading: CI fails when the claim states a number that no match string contains. Set `recheck_on` to the date the rule next changes and name the `cycle` (see the ledger's `$comment`); when you re-verify a fact, move `recheck_on` to the next cycle.
-- **Educational, not legal advice.** Describe what the law generally requires and route decisions to HR leadership and the county counselor. Never decide whether to hire, discipline or terminate someone.
-- **Label Missouri law.** Missouri is the default. Keep Missouri-only rules clearly marked so a county in another state isn't misled. `scripts/check-mo-labels.mjs` enforces this: a line that mentions RSMo, LAGERS, MHRA, MCHR, the Sunshine Law, POST or a 1-800-392- number fails CI unless that line (or its wrapped list item or paragraph), its table header or any heading above it says Missouri or MO. Because every sub-heading under a Missouri heading is treated as Missouri, don't put another state's rules (or a generic, all-states section) under a Missouri heading; give them their own heading at the same level. Add the label to the text. Only a true false positive (the term used generically, stating no Missouri rule) goes in `facts/mo-label-allowlist.json`, with a reason.
-- **Safety first.** Don't weaken or move the 911/988 and escalation guidance in `SKILL.md`. Add an eval when you change it.
-- **Neutral, respectful tone.** Describe conduct, not people. No accusations.
-- **No real people.** Use roles ("the employee", "the deputy") and made-up examples only.
-- **Keep the safety notice.** The disclaimer blocks are synced from [dougdevitre/access-to](https://github.com/dougdevitre/access-to). Edit them there.
+- **Report an outdated fact or broken source.** Use the
+  [Outdated fact](https://github.com/dougdevitre/access-to-hr/issues/new?template=outdated-fact.yml) issue form.
+- **Report a Workday path that is wrong** in current releases. Use the
+  [Workday path](https://github.com/dougdevitre/access-to-hr/issues/new?template=workday-path.yml) issue form.
+- **Close an open `[VERIFY]` item.** The latest
+  [Skill references](https://github.com/dougdevitre/access-to-hr/actions/workflows/skill-references.yml) run lists them by file.
 
-## Before you open a pull request
+## Ground rules for content
+
+1. **Primary sources only.** A statute (revisor.mo.gov, uscode.house.gov, govinfo.gov), a
+   regulation (ecfr.gov or govinfo.gov), or the agency's own page (IRS, DOL, EEOC, USCIS,
+   MO DOLIR, LAGERS). Not news stories, vendor blogs, or memory.
+2. **Cite the section** next to the fact, and add the link to the file's Sources section with
+   the date you read it.
+3. **Never invent a citation.** If you can't confirm it, write `[VERIFY: what — where]`.
+4. **County-specific answers** (plan documents, ordinances, LAGERS elections) get
+   `[CHECK LOCALLY: what]`, not a guess.
+5. **Year-specific numbers carry their year** ("2026 limit: $24,500").
+6. **Unclear reach to counties** goes to the county counselor. Don't resolve legal questions
+   by inference.
+7. **Tone:** calm, practical, plain language. Describe behavior, not people. Keep the
+   "educational information, not legal advice" framing.
+8. **No personal data** in examples: no names, employee IDs, case numbers, or medical details.
+9. **Label Missouri law.** Missouri is the default. Keep Missouri-only rules clearly marked so a county in another state isn't misled. `scripts/check-mo-labels.mjs` enforces this: a line that mentions RSMo, LAGERS, MHRA, MCHR, the Sunshine Law, POST or a 1-800-392- number fails CI unless that line (or its wrapped list item or paragraph), its table header or any heading above it says Missouri or MO. Because every sub-heading under a Missouri heading is treated as Missouri, don't put another state's rules (or a generic, all-states section) under a Missouri heading; give them their own heading at the same level. Add the label to the text. Only a true false positive (the term used generically, stating no Missouri rule) goes in `facts/mo-label-allowlist.json`, with a reason.
+10. **Safety first.** Don't weaken or move the 911/988 escalation guidance in `SKILL.md`. Add an
+   eval in `evals/evals.json` when you change it.
+11. **Ledger facts.** A legal number, deadline, rate or phone number tracked in
+    `facts/ledger.json` must be changed in the ledger too, with its source and the date you
+    checked it. Anchor its `match` strings on the text that states the figure itself, not a
+    heading: CI fails when the claim states a number that no match string contains. Set
+    `recheck_on` to the date the rule next changes and name the `cycle` (see the ledger's
+    `$comment`); when you re-verify a fact, move `recheck_on` to the next cycle.
+
+See [MAINTENANCE.md](MAINTENANCE.md) for the yearly refresh calendar.
+
+## Structure rules
+
+- Every file in `references/` must be listed in the directory table in `SKILL.md`.
+- Every `references/*.md` path mentioned anywhere must exist.
+- The `SKILL.md` frontmatter must meet the claude.ai upload rules (name up to 64 characters of
+  `a-z0-9-`; description up to 1,024 characters, no XML tags).
+- Eval cases in `evals/cases.json` may only point to reference files that exist.
+
+CI checks all of these. Run them locally first:
 
 ```bash
+pip install pyyaml
+python3 .github/scripts/check-skill-references.py .
 node --test scripts/test/*.test.mjs           # ledger, Missouri-label, eval and zip-build tests
 node scripts/check-facts.mjs                  # fact ledger: in date, values present
 node scripts/check-mo-labels.mjs              # Missouri-only law is labelled Missouri
@@ -38,6 +76,11 @@ To make CI required (a repository admin does this once):
 
 Actions in every workflow are pinned to a full commit SHA, with the version in a comment. `.github/dependabot.yml` opens a weekly pull request to update them; CI must pass before it is merged.
 
-## Found an outdated fact?
+## Pull requests
 
-Open an **Outdated or wrong fact** issue with the file, the line and the primary source.
+- Open them against `main`. Keep each one to one topic, such as "2027 IRS limits".
+- Add a line to [CHANGELOG.md](CHANGELOG.md) under **Unreleased**.
+- The disclaimer blocks marked `BEGIN DISCLAIMER` / `END DISCLAIMER` are synced from
+  [dougdevitre/access-to](https://github.com/dougdevitre/access-to). Edit them there, not here.
+
+Report security or privacy problems privately: see [SECURITY.md](SECURITY.md).
