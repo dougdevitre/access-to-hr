@@ -16,7 +16,7 @@
 
 ## What this is
 
-This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 30 reference files that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
+This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 32 reference files that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
 
 - Step-by-step Workday navigation paths for common HR transactions
 - Government-specific rules: civil service due process, MOUs and CBAs, position control, FLSA § 7(k), EEO-4, Weingarten rights
@@ -112,10 +112,10 @@ Employment law and benefit limits change every year: IRS and ACA figures in Janu
 
 | Workflow | What it checks | Fails the build when |
 |---|---|---|
-| [Skill frontmatter](.github/workflows/skill-frontmatter.yml) | `SKILL.md` meets the claude.ai upload rules (name, description length, no XML tags) | A rule is broken |
+| [CI](.github/workflows/ci.yml) | The one required check, on every pull request and push to `main`: unit tests, the fact ledger, the Missouri-label lint, the `SKILL.md` frontmatter (claude.ai upload rules) and the zip build | Any of those fails |
 | [Skill references](.github/workflows/skill-references.yml) | Every reference file named in `SKILL.md` exists, every file in `references/` is listed, and `evals/cases.json` is valid. Also packages the skill. | A path is missing, a file is unlisted, or an eval case is broken. Missing Checked dates and open `[VERIFY]` items show as warnings only. |
 | [Link check](.github/workflows/link-check.yml) | Every external link in the docs still works | A pull request adds a broken link. The monthly run opens an issue instead. |
-| [Skill package](.github/workflows/skill-package.yml) | Runs the fact-ledger check and tests, builds `workday-county-hr.zip` with `scripts/build-skill-zip.sh`; on `main` it republishes the zip on the `skill-latest` release | A fact is overdue, the text drifts from the ledger, a test fails or the build fails |
+| [Skill package](.github/workflows/skill-package.yml) | Builds `workday-county-hr.zip` with `scripts/build-skill-zip.sh` and attaches it to the run; on `main` it republishes the zip on the `skill-latest` release | The build fails |
 | [Fact freshness](.github/workflows/fact-freshness.yml) | Weekly: facts past or within 30 days of their recheck date | Never fails; it opens or comments on one issue |
 | [Annual refresh reminder](.github/workflows/annual-refresh.yml) | Opens a checklist issue each January for the yearly figures | Never fails; it only opens an issue |
 | [Release](.github/workflows/release.yml) | On a `v*` tag, reruns the reference check, builds `workday-county-hr.zip` and publishes a GitHub Release with it attached | The reference check fails, so nothing is published |
@@ -125,8 +125,9 @@ Run the same checks locally:
 ```bash
 python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr   # needs: pip install pyyaml
 python3 .github/scripts/check-skill-references.py .
+node --test scripts/test/*.test.mjs           # ledger, Missouri-label, eval and zip-build tests
 node scripts/check-facts.mjs                  # fact ledger: in date, values present
-node --test scripts/test/*.test.mjs           # ledger and eval structure tests
+node scripts/check-mo-labels.mjs              # Missouri-only law is labelled Missouri
 ```
 
 ## Contributing

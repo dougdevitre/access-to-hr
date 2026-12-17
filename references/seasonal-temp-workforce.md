@@ -137,19 +137,19 @@ For summer youth programs and parks/rec:
 |---|---|---|
 | 14–15 | Outside school hours only; Max 8 hrs/day; 40 hrs/week when school not in session; max 3 hrs/day and 18 hrs/week when school is in session; between 7 a.m. and 7 p.m. (9 p.m. from June 1 through Labor Day) (29 CFR 570.35(a)) | Only permitted occupations (29 CFR 570 subpart C); no hazardous occupations |
 | 16–17 | No hour restrictions under federal law (the 570.35 limits apply to ages 14–15) | No hazardous occupations (FLSA Hazardous Occupation Orders, 29 CFR 570 subpart E) — 18 is the minimum age for those (29 CFR 570.2(a)(1)(ii)) |
-| Under 14 | Very limited; effectively not employed in most county roles (16 is the general FLSA minimum, with 14–15 allowed under subpart C; 29 CFR 570.2) | Generally prohibited (limited agricultural and statutory exemptions such as newspaper delivery, performing, and parental employment; RSMo 294.021) |
+| Under 14 | Very limited; effectively not employed in most county roles (16 is the general FLSA minimum, with 14–15 allowed under subpart C; 29 CFR 570.2) | Generally prohibited (limited agricultural and statutory exemptions such as newspaper delivery, performing, and parental employment; Missouri, RSMo 294.021) |
 
 **Missouri (RSMo Chapter 294)** adds its own rules for a "child" (under 16, RSMo 294.011):
-- No child under 14 may be employed except as the chapter provides (RSMo 294.021)
+- No child under 14 may be employed except as the chapter provides (Missouri, RSMo 294.021)
 - Hours: no more than 3 hours on a school day, 8 hours on a nonschool day, 6 days or 40 hours a
-  week; not before 7 a.m. or after 7 p.m. (9 p.m. from June 1 to Labor Day) (RSMo 294.030)
+  week; not before 7 a.m. or after 7 p.m. (9 p.m. from June 1 to Labor Day) (Missouri, RSMo 294.030)
 - Work certificates are required for 14–15 year olds (RSMo 294.024; separate school-term and summer certificates).
   The statute itself requires a certificate or permit to employ a child during the regular school
   term (RSMo 294.024); Missouri DOLIR also directs employers to a separate non-school-term (summer)
   certificate. Certificates are issued by school officials (RSMo 294.045)
 - A child under 16 may not work with power-driven machinery, ladders or scaffolding, or operate a
-  motor vehicle, among other listed occupations (RSMo 294.040) — relevant to parks and road crews
-- RSMo 294.040 is phrased as applying to "any person, firm, or corporation"; the sections read here
+  motor vehicle, among other listed occupations (Missouri, RSMo 294.040) — relevant to parks and road crews
+- Missouri RSMo 294.040 is phrased as applying to "any person, firm, or corporation"; the sections read here
   do not say expressly whether Chapter 294 reaches a county as employer. Apply the stricter rule and
   confirm with the county counselor.
 
@@ -207,7 +207,7 @@ beneficiary" test (DOL Fact Sheet #71). For government:
 
 - Paid interns working <30 hours/week on average: not full-time under the ACA definition (26 CFR 54.4980H-1(a)(21))
 - Interns in MOU-covered positions: check union contract for applicability
-- Retirement: typically excluded from LAGERS when the position does not meet the employer's elected annual hours threshold (confirm with LAGERS; the 'temporary' label alone does not decide it).
+- Retirement (Missouri LAGERS): typically excluded from LAGERS when the position does not meet the employer's elected annual hours threshold (confirm with LAGERS; the 'temporary' label alone does not decide it).
   LAGERS covers a person "regularly employed" by the political subdivision (RSMo 70.600(10)).
   Each employer elects the annual hours an employee must work to be covered, and "any employee who is
   working the annual hours elected must be enrolled" (LAGERS, *Quick Guide to LAGERS Reporting*, read
@@ -357,16 +357,16 @@ Checked 2026-12-17.
 - DOL WHD, Fact Sheet #71: Internship Programs Under the FLSA, read 2026-12-17: https://www.dol.gov/agencies/whd/fact-sheets/71-flsa-internships
 - IRS, Election workers: reporting and withholding, read 2026-12-17: https://www.irs.gov/government-entities/federal-state-local-governments/election-workers-reporting-and-withholding
 - IRS, Independent contractor (self-employed) or employee?, read 2026-12-17: https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee
-- RSMo 70.600 (LAGERS definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.600
-- RSMo 70.630 (LAGERS membership; board decides status questions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.630
+- Missouri RSMo 70.600 (LAGERS definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.600
+- Missouri RSMo 70.630 (LAGERS membership; board decides status questions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.630
 - Missouri DOLIR, Work Certificates and Work Permits (school-term and non-school-term certificates for ages 14 and 15), read 2026-12-17: https://labor.mo.gov/dls/youth-employment/work-certificates-permits
 - DOL WHD, Employment of Workers with Disabilities (Section 14(c); December 23, 2024 proposed rule, withdrawn by Federal Register notice of July 7, 2025), read 2026-12-17: https://www.dol.gov/agencies/whd/workers-with-disabilities
-- RSMo 287.020 (workers' compensation definitions; minors), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.020
+- Missouri RSMo 287.020 (workers' compensation definitions; minors), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.020
 - IRS Publication 15 (2027), election workers and W-2 threshold: https://www.irs.gov/publications/p15
 - IRS Publication 15 (2026): https://www.irs.gov/pub/irs-prior/p15--2026.pdf
-- RSMo 294.011 (child labor definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.011
-- RSMo 294.021 (minors under fourteen), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.021
-- RSMo 294.024 (work certificate required), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.024
-- RSMo 294.030 (hours of work for minors), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.030
-- RSMo 294.040 (occupations prohibited under sixteen), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.040
-- RSMo 294.045 (who issues work certificates), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.045
+- Missouri RSMo 294.011 (child labor definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.011
+- Missouri RSMo 294.021 (minors under fourteen), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.021
+- Missouri RSMo 294.024 (work certificate required), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.024
+- Missouri RSMo 294.030 (hours of work for minors), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.030
+- Missouri RSMo 294.040 (occupations prohibited under sixteen), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.040
+- Missouri RSMo 294.045 (who issues work certificates), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.045

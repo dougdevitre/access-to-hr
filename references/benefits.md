@@ -22,7 +22,7 @@ integration errors.
 |---|---|---|
 | ERISA | Usually applies | Governmental plans are generally exempt (29 U.S.C. 1003(b)(1)): ERISA Title I does not cover plans a county maintains for its employees ("governmental plan" defined at 29 U.S.C. 1002(32)) |
 | COBRA | DOL / ERISA | Public Health Service Act; CMS has jurisdiction for state and local government employers |
-| Retirement | 401(k) common | Defined benefit plan (e.g., LAGERS) plus 457(b) deferred comp common |
+| Retirement | 401(k) common | Defined benefit plan (e.g., LAGERS in Missouri) plus 457(b) deferred comp common |
 | Plan changes | Employer decision | Often needs board or commission approval and budget action |
 | Union contracts | Sometimes | Premium share and plan design may be bargained |
 
@@ -168,7 +168,7 @@ Checked 2026-10-23.
 
 - CMS, COBRA Continuation Coverage fact sheet: https://www.cms.gov/cciio/programs-and-initiatives/other-insurance-protections/cobra_fact_sheet
 - IRS, ACA Information Center for Applicable Large Employers: https://www.irs.gov/affordable-care-act/employers/aca-information-center-for-applicable-large-employers-ales
-- RSMo 610.021 (closed records; (13) personnel records), current version effective 2025-08-28, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021
+- Missouri RSMo 610.021 (closed records; (13) personnel records), current version effective 2025-08-28, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021
 
 - 29 U.S.C. 1003 (ERISA coverage exceptions), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/1003
 - 29 U.S.C. 1002(32) (governmental plan), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/1002
@@ -179,4 +179,4 @@ Checked 2026-10-23.
 - IRS, Instructions for Forms 1094-C and 1095-C (2026), read 2026-12-17: https://www.irs.gov/instructions/i109495c
 - IRS, Rev. Proc. 2025-25 (2026 required contribution percentage), read 2026-12-17: https://www.irs.gov/pub/irs-drop/rp-25-25.pdf
 - IRS, 2026 retirement plan limits news release, read 2026-12-17: https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500
-- LAGERS, Eligibility, read 2026-12-17: https://www.molagers.org/members/eligibility/
+- Missouri LAGERS, Eligibility, read 2026-12-17: https://www.molagers.org/members/eligibility/

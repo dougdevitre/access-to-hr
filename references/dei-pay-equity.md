@@ -152,4 +152,4 @@ Checked 2026-10-23.
 - EEOC, EEO Data Collections (EEO-4): https://www.eeoc.gov/data/eeo-data-collections
 - EEOC, Time Limits for Filing a Charge: https://www.eeoc.gov/time-limits-filing-charge
 - EEOC, press release "EEOC Rescinds Annual Race and Sex Reporting Requirements" (Dec. 8, 2026), read 2026-12-17: https://www.eeoc.gov/newsroom/eeoc-rescinds-annual-race-and-sex-reporting-requirements
-- RSMo 213.010 (MHRA employer definition), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=213.010
+- Missouri RSMo 213.010 (MHRA employer definition), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=213.010

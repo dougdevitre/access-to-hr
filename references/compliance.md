@@ -152,15 +152,15 @@ Checked 2026-10-23.
 - OSHA, State Plans: https://www.osha.gov/stateplans
 - IRS, January 31 wage statement deadline: https://www.irs.gov/newsroom/january-31-wage-statement-deadline-reminder-for-employers
 - Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf
-- RSMo 610.021 (closed records, eff. Aug. 28, 2025) and RSMo 610.023 (response time): https://revisor.mo.gov/main/OneSection.aspx?section=610.023
+- Missouri RSMo 610.021 (closed records, eff. Aug. 28, 2025) and RSMo 610.023 (response time): https://revisor.mo.gov/main/OneSection.aspx?section=610.023
 - MO DOLIR, 2026 Minimum Wage: https://labor.mo.gov/dls/minimum-wage
 - MO DOLIR, Quick Guide for New Employers: https://labor.mo.gov/new-employer
-- RSMo 213.010 (MHRA employer definition), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=213.010
-- RSMo 285.530 (E-Verify, public employers), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.530
+- Missouri RSMo 213.010 (MHRA employer definition), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=213.010
+- Missouri RSMo 285.530 (E-Verify, public employers), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.530
 - IRS, Instructions for Forms 1094-C and 1095-C (2026), read 2026-12-17: https://www.irs.gov/instructions/i109495c
 - 8 CFR 274a.2 (Form I-9 rules), annual edition 2025-01-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/8/274a?sectionnum=2&year=mostrecent
-- RSMo 213.075 (Complaints to commission, how filed, when), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=213.075
-- RSMo 285.300 (Withholding form, completion required), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.300
-- RSMo 285.525 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.525
-- RSMo 290.502 (Minimum wage rate), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.502
-- RSMo 290.522 (Summary of law and wage rate, employer to post, how), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.522
+- Missouri RSMo 213.075 (Complaints to commission, how filed, when), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=213.075
+- Missouri RSMo 285.300 (Withholding form, completion required), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.300
+- Missouri RSMo 285.525 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.525
+- Missouri RSMo 290.502 (Minimum wage rate), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.502
+- Missouri RSMo 290.522 (Summary of law and wage rate, employer to post, how), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.522

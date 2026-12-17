@@ -143,7 +143,7 @@ Checked 2026-10-23; entries dated 2026-12-17 were read on that date.
 - EEOC, What You Should Know About the Pregnant Workers Fairness Act: https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act
 - DOL, Fact Sheet #73, FLSA Protections to Pump at Work: https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers
 - MO DOLIR, Wages, Hours & Dismissal Rights FAQ: https://labor.mo.gov/faq/topic/wages-hours-dismissal-rights
-- RSMo 105.270 (military leave, public employees), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.270
-- RSMo 285.630 (VESSA leave), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.630
+- Missouri RSMo 105.270 (military leave, public employees), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.270
+- Missouri RSMo 285.630 (VESSA leave), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.630
 - 29 CFR 825.305 (FMLA certification), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=305&year=mostrecent
 - 29 CFR 825.200 (FMLA leave year), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=200&year=mostrecent

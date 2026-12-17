@@ -193,7 +193,7 @@ ITEMS FOR BOARD ACTION
 
 Evaluate your team annually on:
 - Workday proficiency (self-rate + manager observation)
-- Employment law knowledge (FMLA, ADA, FLSA, MHRA)
+- Employment law knowledge (FMLA, ADA, FLSA; MHRA in Missouri)
 - Labor relations / union knowledge (if applicable)
 - Compensation analysis skills
 - Investigation skills
@@ -208,7 +208,7 @@ Gaps in skills → training, cross-training, or hiring.
 
 ### 1. Retirement Wave Preparation
 
-- A large share of senior county workers may be retirement-eligible within 5 years in some departments — measure your own with a Workday retirement-eligibility report `[VERIFY: any published percentage before quoting one — e.g., a public-sector workforce survey]`
+- Many county departments expect a large share of senior workers to become retirement-eligible within 5 years (illustrative, not a sourced figure); use your county's own Workday retirement-eligibility data
 - Build succession plans; invest in internal pipeline; accelerate knowledge transfer
 - Workday: succession plans for all critical positions; retirement risk report
 
@@ -232,7 +232,7 @@ Gaps in skills → training, cross-training, or hiring.
 
 ### 5. Workday Optimization
 
-- Many counties use only part of Workday's capabilities `[VERIFY: any usage percentage before quoting one]`
+- Many counties use only part of Workday's capabilities (an illustrative, unsourced observation, not a survey figure; measure your own adoption)
 - Progressive rollout: self-service → reporting → analytics → succession → learning
 - Workday: track self-service adoption; schedule implementation-optimization.md audit
 
@@ -278,7 +278,7 @@ County HR Director
 │   └── Department Heads (business partners)
 │
 ├── Coordinates with:
-│   ├── LAGERS / Pension System
+│   ├── LAGERS (Missouri) / Pension System
 │   ├── Benefits Broker
 │   ├── WC Carrier / MAC Pool
 │   ├── Union Leaders (multiple units)
@@ -296,7 +296,7 @@ Use annually to identify personal development areas:
 
 | Competency | Questions to Ask Yourself |
 |---|---|
-| Legal knowledge | Am I current on FMLA, ADA, FLSA, MHRA changes? |
+| Legal knowledge | Am I current on FMLA, ADA, FLSA and (in Missouri) MHRA changes? |
 | Labor relations | Do I understand our MOUs deeply? Am I trusted by union leadership? |
 | Workday proficiency | Can I run any report our team needs? Do I understand our config? |
 | Financial acumen | Can I defend our HR budget? Can I cost a union proposal? |

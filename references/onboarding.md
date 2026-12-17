@@ -58,8 +58,8 @@ Configure the onboarding business process to assign:
 3. Direct deposit
 4. Form I-9 Section 1 (if using Workday I-9) or link to the I-9 system
 5. Benefits enrollment event (new hire window) — see references/benefits.md
-6. Retirement enrollment (LAGERS or other plan) where the position is eligible
-7. Policy acknowledgments: handbook, harassment policy, computer use, Sunshine Law awareness, safety
+6. Retirement enrollment (LAGERS in Missouri, or other plan) where the position is eligible
+7. Policy acknowledgments: handbook, harassment policy, computer use, Sunshine Law awareness (Missouri), safety
 8. Required training assignments — see references/learning-development.md
 9. Self-identification forms (voluntary): race/ethnicity, disability, veteran status
 
@@ -94,7 +94,7 @@ Configure the onboarding business process to assign:
 ## Rehires and Transfers
 
 - Rehire: check rehire eligibility on the prior termination record; complete a new I-9, or, for a rehire within 3 years of the date the original Form I-9 was completed, use Supplement B of the prior I-9 to record the rehire date instead; reverify if the employee's work authorization has expired (8 CFR 274a.2(c)(1); USCIS I-9 Central)
-- Internal transfer: Change Job business process, not a new hire; check whether the new position changes FLSA status, union unit or LAGERS eligibility
+- Internal transfer: Change Job business process, not a new hire; check whether the new position changes FLSA status, union unit or LAGERS eligibility (Missouri)
 
 ---
 
@@ -119,16 +119,16 @@ Checked 2026-12-17.
 - Missouri DSS, New Hire Reporting: https://missouriemployer.dss.mo.gov/NewHireInfo.aspx
 - DOL, Fact Sheet #28D: https://www.dol.gov/agencies/whd/fact-sheets/28d-fmla-employer%20notification
 - Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf
-- RSMo 285.530 (E-Verify, public employers), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.530
+- Missouri RSMo 285.530 (E-Verify, public employers), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.530
 - 15 U.S.C. 1681b(b) (FCRA, employment reports), read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681b
 - 15 U.S.C. 1681m(a) (FCRA adverse action notice), read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681m
 - 29 CFR 1630.14 (ADA permitted exams), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1630?sectionnum=14&year=mostrecent
 - 8 CFR 274a.2 (Form I-9 rules), annual edition 2025-01-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/8/274a?sectionnum=2&year=mostrecent
 - 5 U.S.C. 1501–1502 (Hatch Act, state and local employees), read 2026-12-17: https://www.govinfo.gov/link/uscode/5/1502
-- RSMo 285.525 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.525
-- RSMo 285.625 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.625
-- RSMo 285.665 (Notice to employees summarizing requirements for leave due to domestic or sexual violence), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.665
-- RSMo 285.300 (new hire reporting; date of hire), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.300
+- Missouri RSMo 285.525 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.525
+- Missouri RSMo 285.625 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.625
+- Missouri RSMo 285.665 (Notice to employees summarizing requirements for leave due to domestic or sexual violence), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.665
+- Missouri RSMo 285.300 (new hire reporting; date of hire), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.300
 - USCIS, Form I-9 instructions: https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf
 - USCIS I-9 Central, Completing Supplement B (reverification and rehires): https://www.uscis.gov/i-9-central/complete-correct-form-i-9/completing-supplement-b-reverification-and-rehires-formerly-section-3
 - E-Verify User Manual 2.2, Create a Case: https://www.e-verify.gov/e-verify-user-manual-20-initial-verification/22-create-a-case

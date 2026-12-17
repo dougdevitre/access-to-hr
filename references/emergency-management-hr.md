@@ -25,10 +25,10 @@ In most counties, the EOC is activated during declared emergencies. HR's EOC fun
 ### NIMS/ICS Requirements
 
 Most county HR directors and key HR staff should complete:
-- Introduction to the Incident Command System (100-level)
-- Basic Incident Command System (200-level)
-- National Incident Management System (NIMS) introduction (700-level)
-- National Response Framework introduction (800-level)
+- IS-100: Introduction to the Incident Command System (ICS 100)
+- IS-200: Basic Incident Command System for Initial Response (ICS 200)
+- IS-700: An Introduction to the National Incident Management System (NIMS)
+- IS-800: National Response Framework, An Introduction
 
 These are offered online through FEMA's Emergency Management Institute. `[VERIFY: current course numbers (IS-/ICS-), titles, cost and length — training.fema.gov]`
 
@@ -250,10 +250,10 @@ Targets are local choices, not published benchmarks.
 
 ## Sources
 
-- RSMo 44.010 (definitions, scope 44.010–44.130), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=44.010
-- RSMo 44.020 (SEMA created), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=44.020
-- RSMo 44.023 (disaster volunteer program), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=44.023
-- RSMo 44.100 (governor's emergency powers), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=44.100
+- Missouri RSMo 44.010 (definitions, scope 44.010–44.130), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=44.010
+- Missouri RSMo 44.020 (SEMA created), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=44.020
+- Missouri RSMo 44.023 (disaster volunteer program), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=44.023
+- Missouri RSMo 44.100 (governor's emergency powers), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=44.100
 - U.S. Department of Labor, Hazard Pay, read 2026-12-17: https://www.dol.gov/general/topic/wages/hazardpay
 - 29 CFR 778.207 (premiums in regular rate), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/778?sectionnum=207&year=mostrecent
 - 29 U.S.C. 207 (FLSA overtime, including 7(k)), 2024 edition, read 2026-12-17: https://www.govinfo.gov/link/uscode/29/207?link-type=html

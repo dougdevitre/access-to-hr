@@ -3,7 +3,7 @@
 ## Overview
 
 Public safety HR is the most specialized area of county government HR. Law enforcement and
-fire departments operate under distinct FLSA rules, POST certification requirements, pension
+fire departments operate under distinct FLSA rules, state POST certification requirements (Missouri POST for Missouri counties), pension
 systems, use-of-force documentation obligations, and mental health considerations that require
 dedicated Workday configuration and HR practices.
 
@@ -53,7 +53,7 @@ Requirements:
 
 ---
 
-## POST Certification Management
+## POST Certification Management (Missouri)
 
 A Peace Officer Standards and Training (POST) peace officer license is required for nearly all
 commissioned peace officers in Missouri, with narrow statutory exceptions (RSMo 590.020.3).
@@ -82,7 +82,7 @@ peace officer license" (RSMo 590.020.1). Other states use certification systems.
 Navigate: Worker Profile > Skills & Experience > Certifications
 
 For each officer, track:
-- POST basic certification number and date
+- POST basic certification number and date (Missouri POST, or your state's equivalent)
 - Academy completion date
 - Firearms qualification dates (typically annual)
 - Continuing education hours completed / remaining in cycle
@@ -94,7 +94,7 @@ Build a custom report:
 - Fields: Name, Certification Name, Certification Number, Expiration Date, Hours Completed
 - Schedule: Quarterly, to HR and Police Chief
 
-> ⚠️ A lapsed POST license means the officer (unless a statutory exception applies) cannot legally function as a peace officer.
+> ⚠️ A lapsed Missouri POST license means the officer (unless a statutory exception applies) cannot legally function as a peace officer.
 > Without a valid license, a person may not hold a commission as a peace officer (RSMo 590.020.1).
 > An officer working without valid certification creates enormous liability. Track this obsessively.
 
@@ -129,7 +129,7 @@ Many fire departments require annual physicals per NFPA medical standards [VERIF
 | Type | Description | Configuration |
 |---|---|---|
 | Sworn Officer (full-time) | Budgeted, classified position | Full position in position management |
-| Reserve / Part-Time Officer | Variable hours; may hold a POST license (reserve classes allowed — RSMo 590.020.2, 590.040.1(2)) | Part-time position; track certification separately |
+| Reserve / Part-Time Officer | Variable hours; may hold a POST license (reserve classes allowed — Missouri RSMo 590.020.2, 590.040.1(2)) | Part-time position; track certification separately |
 | Detention Officer | Often non-sworn but specialized | Separate job profile; check if POST required |
 | Civilian Support | Dispatch, records, evidence | Standard HCM position |
 | School Resource Officer (SRO) | Full-time assignment to school district | Track interagency agreement; may be funded by school |
@@ -247,9 +247,9 @@ Following a traumatic incident (officer-involved shooting, line-of-duty death, m
 ## Disability Retirement — Public Safety
 
 Law enforcement officers and firefighters injured on duty or who develop qualifying disabilities
-may be eligible for disability retirement through LAGERS or the county pension system.
+may be eligible for disability retirement through LAGERS (Missouri) or the county pension system.
 
-Under the LAGERS statute, a member who is totally and permanently incapacitated may be retired by the
+Under the Missouri LAGERS statute, a member who is totally and permanently incapacitated may be retired by the
 LAGERS board on a written application filed by or on behalf of the member, after a three-physician
 medical committee reports to the board. Non-duty disability requires a member in service with five or more years of credited
 service who has not yet met the normal-retirement age and service requirements of section 70.645; duty disability (arising out of and in the course of actual performance of duty) has no such
@@ -260,13 +260,13 @@ service minimum in the statute. In both cases the three-physician committee repo
 1. Employee or supervisor notifies HR of disability/injury claim
 2. HR coordinates with Workers' Comp and pension system
 3. HR initiates FMLA concurrently if injury qualifies (WC absence can count as FMLA leave — 29 CFR 825.207(e))
-4. The member (or someone on their behalf) files the written disability retirement application with the pension board (RSMo 70.680 for LAGERS)
+4. The member (or someone on their behalf) files the written disability retirement application with the pension board (Missouri, RSMo 70.680 for LAGERS)
 5. HR processes Workday leave while application is pending
 6. Upon approval: process retirement in Workday (reason: Disability Retirement)
 7. Coordinate COBRA notification (for county group health plans, the Public Health Service Act version of COBRA — 42 U.S.C. 300bb-1) + any service-connected health benefits
 
 > Public safety disability retirements are governed by the pension plan documents, not just
-  HR policy. Engage LAGERS (or applicable pension) early.
+  HR policy. Engage LAGERS in Missouri (or the applicable pension) early.
 
 ---
 
@@ -297,17 +297,17 @@ Checked 2026-12-17.
 - 29 CFR 553.224 (work period defined), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=224&year=mostrecent
 - 29 CFR 553.230 (7(k) maximum hours standards), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=230&year=mostrecent
 - 29 CFR 553.51 (7(k) recordkeeping), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=51&year=mostrecent
-- RSMo 590.020 (peace officer license required; classes), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.020
-- RSMo 590.030 (licensure conditions, Rap Back, expiration), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.030
-- RSMo 590.040 (minimum basic training hours), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.040
-- RSMo 590.050 (continuing education), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.050
-- RSMo 590.070 (agency notice of commissioning and departure), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.070
-- RSMo 590.080 (grounds for discipline), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.080
-- RSMo 590.100 (denial of license application), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.100
-- RSMo 590.502 (administrative investigation of law enforcement officers), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.502
-- RSMo 320.202 (Division of Fire Safety; voluntary certification), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=320.202
-- RSMo 190.142 (EMT licensure, five-year license), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=190.142
-- RSMo 70.680 (LAGERS disability retirement), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.680
+- Missouri RSMo 590.020 (peace officer license required; classes), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.020
+- Missouri RSMo 590.030 (licensure conditions, Rap Back, expiration), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.030
+- Missouri RSMo 590.040 (minimum basic training hours), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.040
+- Missouri RSMo 590.050 (continuing education), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.050
+- Missouri RSMo 590.070 (agency notice of commissioning and departure), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.070
+- Missouri RSMo 590.080 (grounds for discipline), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.080
+- Missouri RSMo 590.100 (denial of license application), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.100
+- Missouri RSMo 590.502 (administrative investigation of law enforcement officers), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.502
+- Missouri RSMo 320.202 (Division of Fire Safety; voluntary certification), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=320.202
+- Missouri RSMo 190.142 (EMT licensure, five-year license), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=190.142
+- Missouri RSMo 70.680 (LAGERS disability retirement), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.680
 - 29 U.S.C. 2006 (EPPA exemptions), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/2006?link-type=html
 - 15 U.S.C. 1681b (FCRA permissible purposes; employment disclosures), read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681b?link-type=html
 - 49 CFR 382.103 (DOT drug and alcohol testing applicability), annual edition 2025-10-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/49/382?sectionnum=103&year=mostrecent

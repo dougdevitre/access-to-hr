@@ -286,12 +286,12 @@ Targets are local choices, not published benchmarks. Set them from your own grie
 Checked 2026-12-17.
 
 - Missouri Constitution art. I, § 29, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=I%20%20%20%2029
-- RSMo 105.500 (definitions, with Revisor's note on the 2021 decision), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.500
-- RSMo 105.510 (right to join; exceptions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.510
-- RSMo 105.520 (meet, confer and discuss), 1967 text, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.520&bid=5612
-- RSMo 105.525 (State Board of Mediation; units and representation), 1967 text, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.525&bid=5613
-- RSMo 105.530 (no right to strike granted), 1967 text, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.530&bid=5614
+- Missouri RSMo 105.500 (definitions, with Revisor's note on the 2021 decision), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.500
+- Missouri RSMo 105.510 (right to join; exceptions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.510
+- Missouri RSMo 105.520 (meet, confer and discuss), 1967 text, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.520&bid=5612
+- Missouri RSMo 105.525 (State Board of Mediation; units and representation), 1967 text, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.525&bid=5613
+- Missouri RSMo 105.530 (no right to strike granted), 1967 text, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.530&bid=5614
 - Missouri State Board of Mediation, terminology (secret ballot elections; 30% showing of interest), read 2026-12-17: https://labor.mo.gov/SBM/terminology
 - 29 U.S.C. 152(2) (NLRA employer definition), 2024 edition, read 2026-12-17: https://www.govinfo.gov/link/uscode/29/152?link-type=html
 - NLRB v. J. Weingarten, Inc., 420 U.S. 251 (1975), read 2026-12-17: https://www.govinfo.gov/link/usreports/420/251
-- RSMo 590.502 (Administrative investigation or questioning of law enforcement officer), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.502
+- Missouri RSMo 590.502 (Administrative investigation or questioning of law enforcement officer), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.502

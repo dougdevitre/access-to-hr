@@ -47,7 +47,7 @@ These are federal floors, plus one Missouri statutory floor: payroll and related
   of ... except as provided by law" (RSMo 109.270). County charter or ordinance may add requirements.
   Consult the county counselor and records management officer.
 
-> **Sunshine Law and personnel records.** A public governmental body may close "individually
+> **Missouri Sunshine Law and personnel records.** A public governmental body may close "individually
   identifiable personnel records, performance ratings or records pertaining to employees or
   applicants for employment," but not "the names, positions, salaries and lengths of service" of
   employees (RSMo 610.021(13)). Requests must be acted on no later than the end of the third
@@ -144,11 +144,11 @@ Best practice: move to electronic-only where legally permissible. Missouri allow
 governments to keep personnel records electronically, with conditions:
 - The head of a county department may transfer records to "photographic, video, or electronic
   processes," provided the reproduction meets standards set by the state records commission
-  (RSMo 109.120). A reproduction is "deemed to be an original record for all purposes" if it is
+  (Missouri, RSMo 109.120). A reproduction is "deemed to be an original record for all purposes" if it is
   equal in resolution to the standards referenced in RSMo 109.241(4) (RSMo 109.130)
 - Before destroying scanned paper originals, the custodian must certify to the Secretary of State's
   records director that the electronic records will be preserved, retrievable and reproducible for
-  their full retention period (RSMo 109.241(4)), following SOS local-records standards
+  their full retention period (Missouri, RSMo 109.241(4)), following SOS local-records standards
 - Paper originals with a remaining retention period should not be destroyed until that certification
   is made, and then only as the local records schedule allows `[VERIFY: Missouri local records schedule / Secretary of State imaging standards — sos.mo.gov]`
 - Federal rules, such as those for Form I-9, add their own requirements
@@ -290,16 +290,16 @@ Checked 2026-12-17.
 - 29 U.S.C. 1002 (ERISA definitions, governmental plan), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/1002?link-type=html
 - 29 U.S.C. 1003 (ERISA coverage exceptions), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/1003?link-type=html
 - 42 U.S.C. 300bb-1 (continuation coverage, state and local government plans), read 2026-12-17: https://www.govinfo.gov/link/uscode/42/300bb-1?link-type=html
-- RSMo 610.021 (closed records), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021
-- RSMo 610.023 (custodian; response time), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.023
-- RSMo 109.120 (records reproduced electronically), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=109.120
-- RSMo 109.130 (reproduced records deemed original), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=109.130
-- RSMo 109.200 (State and Local Records Law), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=109.200
-- RSMo 109.255 (local records board; destruction directives), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=109.255
-- RSMo 109.270 (records not to be destroyed except as provided by law), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=109.270
-- RSMo 285.525 (E-Verify definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.525
-- RSMo 285.530 (E-Verify, public employers), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.530
-- RSMo 109.241 (Local agency head, duties of), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=109.241
-- RSMo 288.130 (Employer records), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=288.130
+- Missouri RSMo 610.021 (closed records), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021
+- Missouri RSMo 610.023 (custodian; response time), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.023
+- Missouri RSMo 109.120 (records reproduced electronically), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=109.120
+- Missouri RSMo 109.130 (reproduced records deemed original), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=109.130
+- Missouri RSMo 109.200 (State and Local Records Law), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=109.200
+- Missouri RSMo 109.255 (local records board; destruction directives), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=109.255
+- Missouri RSMo 109.270 (records not to be destroyed except as provided by law), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=109.270
+- Missouri RSMo 285.525 (E-Verify definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.525
+- Missouri RSMo 285.530 (E-Verify, public employers), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.530
+- Missouri RSMo 109.241 (Local agency head, duties of), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=109.241
+- Missouri RSMo 288.130 (Employer records), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=288.130
 - 48 CFR 22.1803 (E-Verify clause prescription), read 2026-12-17: https://www.govinfo.gov/link/cfr/48/22?sectionnum=1803&year=mostrecent
 - 48 CFR 52.222-54 (Employment Eligibility Verification clause), read 2026-12-17: https://www.govinfo.gov/link/cfr/48/52?sectionnum=222-54&year=mostrecent

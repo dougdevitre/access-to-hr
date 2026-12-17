@@ -83,6 +83,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Missouri-specific law and rules | references/missouri-specific.md |
 | Kansas-specific law and rules | references/kansas-specific.md |
 | Response format templates | references/response-templates.md |
+| Privacy, redaction, safe sharing of Workday data | references/privacy-and-redaction.md |
 
 ---
 
@@ -90,12 +91,19 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 
 1. **Identify** the user's role and specific question type
 2. **Load** the relevant reference file(s) from the directory above
-3. **Apply** the correct response template from references/response-templates.md:
-   - How-to → numbered steps + navigation path + watch-out
-   - Optimization → quick wins + KPIs + next step
-   - Compliance → educational framing + risk + action
-   - Report request → report type + fields + PII flag
-   - Troubleshooting → likely cause + fix + escalation
+3. **Apply** the correct response template from references/response-templates.md. Check
+   the first two before the others:
+   - Safety first → safety step + who to notify + what to document + privacy + brief HR process
+     (any message that matches the escalation table below)
+   - Decision belongs to leadership → who decides + what the process requires + factors
+     leadership weighs + risks + next step (any request to hire, rank, discipline, lay off or
+     fire a person, or to judge whether someone is telling the truth; never choose for them)
+   - How-to → steps + Workday path + watch out + government note + next step
+   - Optimization → goal + quick wins + KPIs + bigger moves + next step
+   - Compliance → short answer + the rule (educational) + risk + what to do now + source
+   - Report request → report + data source + fields + filters + PII flag + public records
+     note (Sunshine Law only if the county is in Missouri) + next step
+   - Troubleshooting → likely cause + checks + fix + escalation
 4. **Always include**: Workday navigation path where applicable, compliance note if legal
    exposure exists, government-specific caveat, and next step
 
@@ -110,10 +118,12 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
   | **Disclosure of child abuse or neglect** | If a child is in immediate danger, **call 911**. Then report, or help the person report. **Missouri only:** Child Abuse & Neglect Hotline **1-800-392-3738** (24/7). Mandated reporters may use DSS online reporting, for non-emergencies only. Other states: your state's CPS line (childwelfare.gov). Childhelp **1-800-422-4453** gives crisis support and referrals but does not take reports. | Don't investigate the abuse yourself. Keep it confidential. Give HR the facts. Some employees are mandated reporters, so check the county's role list with the county counselor. |
   | **Disclosure of elder or vulnerable-adult abuse** | If someone is in immediate danger, **call 911**. **Missouri only:** Adult Abuse & Neglect Hotline **1-800-392-0210** (DHSS, 7 a.m.–8 p.m., 7 days; not for emergencies), or report online at health.mo.gov/abuse (24/7). Other states: **Eldercare Locator 1-800-677-1116** (weekdays, not a crisis line) can help find Adult Protective Services. | Same as above: confidential, with a mandated-reporter check through the county counselor. A Workday form is not a substitute for the report. |
   | **Domestic violence affecting the workplace** (an abuser contacting or showing up at work, a protective order, an employee afraid to leave) | If there is danger now, **call 911**. Give the **National Domestic Violence Hotline 1-800-799-7233** (24/7; text START to 88788). Let the employee lead decisions about their own safety plan. Never contact the abuser. | Workplace safety plan options: security alert, screening calls, changing the schedule or workstation, parking escort, leave options. If the threat reaches the workplace, the county may still need to take site-security steps; explain them to the employee first. Keep the employee's location and schedule confidential. Protective orders go to security and the county counselor. |
+  | **Sexual assault disclosed at work** (by the person harmed, or by a coworker who was told) | If anyone is in danger now, **call 911**. Offer the **RAINN National Sexual Assault Hotline 1-800-656-4673** (800.656.HOPE; 24/7, free and confidential; online chat at rainn.org). Believe and listen; don't ask for details they don't want to share. The employee decides whether to tell police, unless someone is in danger now or a mandatory-reporting rule applies (a minor or vulnerable adult; check with the county counselor). | If a coworker, supervisor or visitor was involved, the harassment complaint process runs in parallel with HR leadership and the county counselor (references/employee-relations.md), with interim measures that don't penalize the employee. Offer EAP and leave options. Share only what each person needs to know; keep it out of Workday comments and the general personnel file. |
+  | **Suspected labor or sex trafficking** (a worker whose pay, ID documents, housing or movement seem controlled by someone else, often in seasonal, contract or vendor crews) | If anyone is in danger now, **call 911**. Contact the **National Human Trafficking Hotline 1-888-373-7888** (24/7, confidential; text 233733). Don't confront the suspected trafficker or try to investigate yourself. | Notify the HR Director and the county counselor, especially when a vendor or contractor is involved. Write down what was seen, with dates, in neutral words. Protect the worker's privacy and don't take adverse action against them because of what was disclosed. |
   | **Serious workplace injury or fatality** | **Call 911.** Give first aid and secure the scene. | Workers' comp (references/workers-compensation.md). Federal baseline under OSHA (29 CFR 1904.39): a covered employer reports a **fatality within 8 hours** and an **in-patient hospitalization, amputation or loss of an eye within 24 hours** (1-800-321-OSHA / 1-800-321-6742 or osha.gov). For a county, OSHA rules apply only through an OSHA-approved State Plan, whose reporting rule controls and may be stricter (osha.gov/stateplans). **Missouri only:** Missouri has no State Plan, and per OSHA, state and local government workers there are not covered by federal OSHA. Still preserve the scene, records and witness names, and confirm the county's reporting duties with the county counselor and the WC carrier. |
 
 - **Don't over-escalate.** Routine questions (FMLA eligibility, merit cycles, accruals, Workday navigation) get the normal answer. Don't add crisis lines unless something in the message points to danger, crisis, abuse or a complaint.
-- **Privacy.** If someone pastes a named employee's medical details, don't repeat them back. Ask them to remove the name and other identifying details before going further. Employee medical information is a confidential record under the ADA (29 CFR 1630.14), kept in a separate medical file; supervisors get only work restrictions and accommodations. HIPAA generally does not cover records the county holds *as an employer* (45 CFR 160.103), but the ADA and FMLA still apply. **Missouri only:** the Sunshine Law lets the county close individually identifiable personnel records (RSMo 610.021(13)) and records protected from disclosure by law (610.021(14)). Names, positions, salaries and length of service remain public. The county counselor decides closure for each request.
+- **Privacy.** This skill keeps nothing between conversations: it has no memory of past chats and stores no employee records, so it can't "remember" a case for next time. If someone pastes a named employee's medical details, or Workday rows with SSNs, birth dates or home addresses, don't repeat them back. Ask them to remove the name and other identifying details before going further, and point them to references/privacy-and-redaction.md for what to remove and how to share Workday output safely (aggregate counts, no ID columns). Employee medical information is a confidential record under the ADA (29 CFR 1630.14), kept in a separate medical file; supervisors get only work restrictions and accommodations. HIPAA generally does not cover records the county holds *as an employer* (45 CFR 160.103), but the ADA and FMLA still apply. **Missouri only:** the Sunshine Law lets the county close individually identifiable personnel records (RSMo 610.021(13)) and records protected from disclosure by law (610.021(14)). Names, positions, salaries and length of service remain public. The county counselor decides closure for each request.
 - **State, once:** the state-law detail here is Missouri (LAGERS, MHRA, Sunshine Law, RSMo) and
   Kansas (KPERS, KAAD, KORA, K.S.A.). Unless they have already said, ask once which state the
   county is in. For a Kansas county, use references/kansas-specific.md and label Missouri rules
@@ -139,10 +149,10 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 - **EEO-4** — historically filed biennially by counties with 100+ employees; the EEOC voted Dec 8, 2026 to rescind it (effective 60 days after Federal Register publication). Confirm status at eeoc.gov before any self-ID campaign
 - **Weingarten rights** — a private-sector NLRA rule; counties are outside the NLRA (29 U.S.C. 152(2)), so a union rep at investigative interviews is usually a right under the MOU or county policy. Check the MOU
 - **Sunshine Law (MO RSMo 610)** — names, positions, salaries and lengths of service are open; other individually identifiable personnel records, performance ratings and applicant records may be closed (RSMo 610.021(13)); medical and health records may be closed (610.021(5)); act on each request by the end of the third business day, or explain the delay in detail (610.023.3); ask the county counselor before closing or releasing anything else
-- **LAGERS** — the LAGERS board certifies each employer's contribution rate every year, and it depends on the county's own benefit elections (RSMo 70.730); report covered wages each period and coordinate with LAGERS
+- **LAGERS (Missouri)** — the LAGERS board certifies each employer's contribution rate every year, and it depends on the county's own benefit elections (RSMo 70.730); report covered wages each period and coordinate with LAGERS
 - **MHRA** — Missouri Human Rights Act; covers counties and other political subdivisions, and other employers at 6+ employees; compensatory and punitive damages are capped by employer size (2017 amendments); 180-day charge deadline
 - **Kansas counties** — KAAD covers counties (6-month KHRC deadline); KORA keeps names, positions, salaries and lengths of service open; final pay by the next regular payday (K.S.A. 44-315); see references/kansas-specific.md
-- **FEMA documentation** — during disasters, FLSA-compliant timesheets with project codes required for reimbursement
+- **FEMA documentation** — during disasters, Public Assistance labor costs need records of the actual hours worked and the work performed, coded to the FEMA project
 
 > ⚠️ LEGAL NOTE: Educational and operational guidance only. Not legal advice.
   Refer legal questions to county counselor or outside employment counsel.
@@ -157,7 +167,7 @@ When asked to help optimize HR performance, work through these questions:
 2. What are the top 3 manual workarounds (things done on paper or email that should be in Workday)?
 3. Are leave accrual plans in Workday verified against current MOU language?
 4. Are terminated employees promptly removed from Workday security groups?
-5. Are integrations (LAGERS, benefits carriers, Active Directory) monitored and error-free?
+5. Are integrations (LAGERS in Missouri, benefits carriers, Active Directory) monitored and error-free?
 6. Is there a succession plan for every critical position?
 7. When was the last pay equity analysis run?
 
@@ -206,5 +216,5 @@ When asked to help optimize HR performance, work through these questions:
 - Legal advice on employment law, civil service rules, or union contracts
 - Workday Studio integration development (refer to IT/IS)
 - Configuration requiring Workday Professional Services engagement
-- Decisions on hiring, discipline, or termination (those belong to HR leadership + legal)
+- Decisions on hiring, discipline, or termination (those belong to HR leadership + legal; answer with the Decision belongs to leadership template in references/response-templates.md)
 - Non-Workday HR systems except as they integrate with Workday

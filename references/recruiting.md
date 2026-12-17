@@ -133,7 +133,7 @@ Checked 2026-10-23; entries dated 2026-12-17 were read on that date.
 
 - EEOC, Enforcement Guidance on Reasonable Accommodation and Undue Hardship under the ADA: https://www.eeoc.gov/laws/guidance/enforcement-guidance-reasonable-accommodation-and-undue-hardship-under-ada
 - EEOC, EEO Data Collections (EEO-4): https://www.eeoc.gov/data/eeo-data-collections
-- RSMo 36.220 (veterans' preference, state merit system), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=36.220
+- Missouri RSMo 36.220 (veterans' preference, state merit system), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=36.220
 - 29 CFR 1630.13 (ADA prohibited exams), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1630?sectionnum=13&year=mostrecent
 - 29 CFR 1630.14 (ADA permitted post-offer exams), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1630?sectionnum=14&year=mostrecent
 - 15 U.S.C. 1681b(b), 1681m(a) (FCRA), read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681b

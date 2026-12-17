@@ -83,7 +83,7 @@ must follow the rules for temporary assignments and pay.
 
 | Gap | Options |
 |---|---|
-| Retirement wave in one job family | Overlap hiring (budget approval), trainee classifications, knowledge transfer, return-to-work within LAGERS re-employment rules. Under LAGERS, a retiree rehired into a LAGERS-covered position by the same employer that pays their benefit has the benefit suspended and becomes an active member again; rehire into a non-covered position, by a non-LAGERS employer, or by a different LAGERS employer after at least a one-calendar-month break does not affect it (LAGERS, Working After Retirement). LAGERS has no published phased retirement program |
+| Retirement wave in one job family | Overlap hiring (budget approval), trainee classifications, knowledge transfer, return-to-work within Missouri LAGERS re-employment rules. Under LAGERS, a retiree rehired into a LAGERS-covered position by the same employer that pays their benefit has the benefit suspended and becomes an active member again; rehire into a non-covered position, by a non-LAGERS employer, or by a different LAGERS employer after at least a one-calendar-month break does not affect it (LAGERS, Working After Retirement). LAGERS has no published phased retirement program |
 | Hard-to-fill technical jobs | Market pay review (references/compensation.md), apprenticeships, tuition assistance, partnerships with community colleges |
 | High first-year turnover | Onboarding and supervisor fixes (references/onboarding.md), realistic job previews |
 | Grant-funded positions ending | Plan transition or end date early; communicate with employees |
@@ -119,8 +119,8 @@ See references/hr-director-playbook.md for the board report format.
 Checked 2026-10-23.
 
 - *Mount Lemmon Fire District v. Guido*, No. 17-587 (U.S. Nov. 6, 2018) (ADEA applies to political subdivisions regardless of size): https://www.supremecourt.gov/opinions/18pdf/17-587_n7ip.pdf
-- RSMo 70.645 (LAGERS normal retirement), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.645
-- RSMo 70.670 (LAGERS early retirement), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.670
-- LAGERS, Working After Retirement, read 2026-12-17: https://www.molagers.org/retirees/working-after-retirement/
-- RSMo 70.600 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.600
-- RSMo 70.631 (Addition of public safety personnel members to the system, how), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.631
+- Missouri RSMo 70.645 (LAGERS normal retirement), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.645
+- Missouri RSMo 70.670 (LAGERS early retirement), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.670
+- Missouri LAGERS, Working After Retirement, read 2026-12-17: https://www.molagers.org/retirees/working-after-retirement/
+- Missouri RSMo 70.600 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.600
+- Missouri RSMo 70.631 (Addition of public safety personnel members to the system, how), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.631

@@ -53,10 +53,10 @@ Every employer subject to Chapter 287 must insure its entire WC liability — th
 4. Preserve the scene; document what happened
 
 **HR responsibilities:**
-1. Notify WC carrier or self-insurance administrator within **24 hours** (carriers prefer same-day). This is an internal standard; the law allows **5 days** (RSMo 287.380.1)
+1. Notify WC carrier or self-insurance administrator within **24 hours** (carriers prefer same-day). This is an internal standard; the law allows **5 days** (Missouri, RSMo 287.380.1)
 2. Direct the employee to the county's designated treating provider (see below)
 3. Determine whether FMLA runs concurrently (if serious health condition — 29 CFR 825.207(e))
-4. Make sure the required WC notice is posted, and give it in writing to employees who would not reasonably see the posting (RSMo 287.127.1)
+4. Make sure the required WC notice is posted, and give it in writing to employees who would not reasonably see the posting (Missouri, RSMo 287.127.1)
 
 ### Directing Medical Care
 
@@ -78,9 +78,9 @@ Employers must report every injury to their WC carrier or third-party administra
 injury or of the employee's report, whichever is later. The employer or insurer must file a report with the
 Division of Workers' Compensation within **30 days** after knowledge of the injury, for every injury other
 than immediate first aid with no further treatment or lost time. When the employer reports to its insurer or
-TPA, the insurer or TPA files the Division report (RSMo 287.380.1).
+TPA, the insurer or TPA files the Division report (Missouri, RSMo 287.380.1).
 
-The statute requires the report to include (RSMo 287.380.1):
+The statute requires the report to include (Missouri, RSMo 287.380.1):
 - Employee name, address, date of birth, and wages
 - Time and cause of the accident
 - Nature and extent of the injury
@@ -89,7 +89,7 @@ The statute requires the report to include (RSMo 287.380.1):
 - Other information the Division requires (see the Division's EDI Missouri Data Dictionary for required FROI data elements)
 
 > The FROI is filed electronically with the Division (EDI vendor, SFTP, or web-based filing; a signed Trading
-> Partner Agreement is required first). Knowingly failing to report is a misdemeanor (RSMo 287.380.4).
+> Partner Agreement is required first). Knowingly failing to report is a misdemeanor (Missouri, RSMo 287.380.4).
 
 ---
 
@@ -108,9 +108,9 @@ Workday does not manage WC claims, but HR uses Workday to track the absence.
    - Notify employee in writing that FMLA is running
 
 3. **Track pay during WC leave**:
-   - WC pays wage replacement (66 2/3% of average weekly earnings, subject to a cap — RSMo 287.170.1)
+   - WC pays wage replacement (66 2/3% of average weekly earnings, subject to a cap — Missouri RSMo 287.170.1)
    - County policy may allow employee to supplement WC pay with accrued sick/vacation (FMLA rules allow this by agreement where state law permits — 29 CFR 825.207(e))
-   - The employer may allow or require use of accrued paid leave for medical treatment, rehab, or evaluations during work time (RSMo 287.140.14)
+   - The employer may allow or require use of accrued paid leave for medical treatment, rehab, or evaluations during work time (Missouri, RSMo 287.140.14)
    - Configure time rules accordingly
 
 4. **Process return to work** in Workday when employee returns:
@@ -178,7 +178,7 @@ A strong RTW program reduces WC costs and supports employee recovery.
 **Step 2: Assess modified duty availability**
 - HR and department determine if restrictions can be accommodated
 - Modified duty examples: desk assignment for a field worker; no lifting for a maintenance worker; seated work for someone with foot injury
-- Why it matters for benefits: an employee offered suitable light duty may not be eligible for TTD; light duty at less than full pay brings temporary partial disability benefits instead (DWC, Benefits Available; RSMo 287.180). TTD/TPD also stop if the employee voluntarily quits while compliant work was available, or is fired for post-injury misconduct (RSMo 287.170.4–.5)
+- Why it matters for benefits: an employee offered suitable light duty may not be eligible for TTD; light duty at less than full pay brings temporary partial disability benefits instead (DWC, Benefits Available; RSMo 287.180). TTD/TPD also stop if the employee voluntarily quits while compliant work was available, or is fired for post-injury misconduct (Missouri, RSMo 287.170.4–.5)
 
 **Step 3: Document in Workday**
 - Update leave of absence end date
@@ -263,7 +263,7 @@ WC fraud costs county governments significant money. HR's role:
 
 | KPI | Target | Source |
 |---|---|---|
-| Injury reported to carrier/TPA within 5 days (RSMo 287.380.1; carrier/TPA then files the FROI with DWC within 30 days) | 100% | WC carrier log |
+| Injury reported to carrier/TPA within 5 days (Missouri, RSMo 287.380.1; carrier/TPA then files the FROI with DWC within 30 days) | 100% | WC carrier log |
 | OSHA recordable rate (per 100 FTEs) | <3.0 | OSHA 300 log |
 | Lost time injury rate (per 100 FTEs) | <1.5 | WC carrier report |
 | Average days away per lost-time claim | Track trend | WC carrier report |
@@ -280,26 +280,26 @@ WC fraud costs county governments significant money. HR's role:
 Checked 2026-12-17.
 
 - Missouri Association of Counties (lists the MAC Trust), read 2026-12-17: https://www.mocounties.com/
-- RSMo 287.020 (definitions: employee, total disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.020
-- RSMo 287.030 (employer defined; counties), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.030
-- RSMo 287.090 (exempt employment), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.090
-- RSMo 287.120 (employer liability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.120
-- RSMo 287.127 (required employer notice), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.127
-- RSMo 287.140 (medical treatment, employer selects provider), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.140
-- RSMo 287.160 (waiting period), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.160
-- RSMo 287.170 (temporary total disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.170
-- RSMo 287.180 (temporary partial disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.180
-- RSMo 287.190 (permanent partial disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.190
-- RSMo 287.200 (permanent total disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.200
-- RSMo 287.220 (Second Injury Fund), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.220
-- RSMo 287.240 (death and burial benefits), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.240
-- RSMo 287.243 (Line of Duty Compensation Act), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.243
-- RSMo 287.250 (average weekly wage), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.250
-- RSMo 287.280 (insurance and self-insurance), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.280
-- RSMo 287.380 (employer reports of injury), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.380
-- RSMo 287.420 (30-day written notice), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.420
-- RSMo 287.430 (claim filing limits), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.430
-- RSMo 537.620 (political subdivision insurance pools), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=537.620
+- Missouri RSMo 287.020 (definitions: employee, total disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.020
+- Missouri RSMo 287.030 (employer defined; counties), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.030
+- Missouri RSMo 287.090 (exempt employment), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.090
+- Missouri RSMo 287.120 (employer liability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.120
+- Missouri RSMo 287.127 (required employer notice), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.127
+- Missouri RSMo 287.140 (medical treatment, employer selects provider), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.140
+- Missouri RSMo 287.160 (waiting period), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.160
+- Missouri RSMo 287.170 (temporary total disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.170
+- Missouri RSMo 287.180 (temporary partial disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.180
+- Missouri RSMo 287.190 (permanent partial disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.190
+- Missouri RSMo 287.200 (permanent total disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.200
+- Missouri RSMo 287.220 (Second Injury Fund), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.220
+- Missouri RSMo 287.240 (death and burial benefits), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.240
+- Missouri RSMo 287.243 (Line of Duty Compensation Act), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.243
+- Missouri RSMo 287.250 (average weekly wage), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.250
+- Missouri RSMo 287.280 (insurance and self-insurance), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.280
+- Missouri RSMo 287.380 (employer reports of injury), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.380
+- Missouri RSMo 287.420 (30-day written notice), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.420
+- Missouri RSMo 287.430 (claim filing limits), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.430
+- Missouri RSMo 537.620 (political subdivision insurance pools), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=537.620
 - Missouri DWC, Injury Reporting Responsibilities, read 2026-12-17: https://labor.mo.gov/dwc/employers/reporting-responsibilities
 - Missouri DWC, Benefits Available, read 2026-12-17: https://labor.mo.gov/dwc/injured-workers/benefits-available
 - Missouri DWC, Form WC-110 Disability Schedule and Benefit Limits (rev. 06-26), read 2026-12-17: https://labor.mo.gov/sites/labor/files/media/pdf/2026/06/WC-110-AI.pdf

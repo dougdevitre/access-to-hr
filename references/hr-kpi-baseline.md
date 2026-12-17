@@ -117,5 +117,5 @@ Report). Send to a restricted distribution, not to all managers, when a report c
 ## Sources
 
 - 29 CFR 825.300 (FMLA employer notices), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=300&year=mostrecent
-- RSMo 610.010 (Sunshine Law definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.010
+- Missouri RSMo 610.010 (Sunshine Law definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.010
 - BLS, how to compute a firm's incidence rate (200,000-hour base): https://www.bls.gov/iif/overview/compute-nonfatal-incidence-rates.htm (verified 2026-12-17 per facts/ledger.json `osha-incidence-rate`)

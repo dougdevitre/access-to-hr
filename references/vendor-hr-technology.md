@@ -169,7 +169,7 @@ AI is rapidly entering HR practice. County HR leaders need to evaluate these too
 | Performance review drafting | AI assistants | Manager must review; cannot fully delegate accountability |
 | Pay equity analysis | Workday, Syndio, Trusaic | Useful tool; results must be reviewed by HR + legal |
 | Scheduling optimization | Various | Good for complex shift scheduling; verify FLSA compliance |
-| Benefits recommendation | AI chatbots | Should explain plan terms, not recommend coverage choices (vendor/broker tools may implicate insurance producer licensing, RSMo 375.014) |
+| Benefits recommendation | AI chatbots | Should explain plan terms, not recommend coverage choices (vendor/broker tools may implicate insurance producer licensing; in Missouri, RSMo 375.014) |
 
 ### AI Procurement Checklist for County HR
 
@@ -244,4 +244,4 @@ Checked 2026-12-17.
 - 15 U.S.C. 1681b (FCRA permissible purposes; employment reports), 2024 edition, read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681b?link-type=html
 - 15 U.S.C. 1681m (FCRA adverse action duties), 2024 edition, read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681m?link-type=html
 - 45 CFR 164.502 (HIPAA uses and disclosures; business associates), annual edition 2025-10-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/45/164?sectionnum=502&year=mostrecent
-- RSMo 375.014 (insurance producer license required), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=375.014
+- Missouri RSMo 375.014 (insurance producer license required), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=375.014

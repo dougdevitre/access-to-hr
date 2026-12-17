@@ -135,7 +135,7 @@ Targets are local choices, not published benchmarks.
 Checked 2026-12-17.
 
 - RSMo 70.605 (Missouri Local Government Employees' Retirement System created), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.605
-- RSMo 70.730 (LAGERS employer contributions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.730
-- RSMo 105.300 (Definitions (Social Security coverage of public employees)), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.300
-- RSMo 105.310 (Section 218 agreement with the federal government, sections 105.300 to 105.430), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.310
-- RSMo 70.631 (Addition of public safety personnel members to the system, how), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.631
+- Missouri RSMo 70.730 (LAGERS employer contributions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.730
+- Missouri RSMo 105.300 (Definitions (Social Security coverage of public employees)), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.300
+- Missouri RSMo 105.310 (Section 218 agreement with the federal government, sections 105.300 to 105.430), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.310
+- Missouri RSMo 70.631 (Addition of public safety personnel members to the system, how), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.631

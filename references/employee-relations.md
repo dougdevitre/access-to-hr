@@ -156,4 +156,4 @@ Checked 2026-10-23.
 - Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf
 - *Garrity v. New Jersey*, 385 U.S. 493 (1967): https://www.govinfo.gov/content/pkg/USREPORTS-385/pdf/USREPORTS-385-493.pdf
 - *Groff v. DeJoy*, No. 22-174 (2023): https://www.law.cornell.edu/supremecourt/text/22-174
-- RSMo 610.021 (Closed meetings and closed records authorized when, exceptions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021
+- Missouri RSMo 610.021 (Closed meetings and closed records authorized when, exceptions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021

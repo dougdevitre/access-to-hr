@@ -136,8 +136,8 @@ Checked 2026-10-23.
 - RSMo 290.440 (Missouri pay equity remedy), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.440
 
 - 29 U.S.C. 206(d) (Equal Pay Act), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/206
-- RSMo 290.400 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.400
-- RSMo 290.450 (Actions to be instituted in circuit court), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.450
-- RSMo 290.500 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.500
-- RSMo 290.502 (Minimum wage rate), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.502
-- RSMo 610.021 (Closed meetings and closed records authorized when, exceptions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021
+- Missouri RSMo 290.400 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.400
+- Missouri RSMo 290.450 (Actions to be instituted in circuit court), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.450
+- Missouri RSMo 290.500 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.500
+- Missouri RSMo 290.502 (Minimum wage rate), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.502
+- Missouri RSMo 610.021 (Closed meetings and closed records authorized when, exceptions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021

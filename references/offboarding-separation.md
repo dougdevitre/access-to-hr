@@ -20,7 +20,7 @@ the reason documented accurately.
 | Type | Key questions before processing |
 |---|---|
 | Voluntary resignation | Written notice received? Last day confirmed? Rehire-eligible? |
-| Retirement | LAGERS (or other plan) application timing coordinated? Leave payout rules? |
+| Retirement | LAGERS in Missouri (or other plan) application timing coordinated? Leave payout rules? |
 | Involuntary — performance or conduct | Civil service and MOU steps complete? Pre-termination notice and opportunity to respond given? Counsel reviewed? |
 | Layoff / reduction in force | Board action? Seniority and bumping rules in MOU or civil service rules? Recall list? |
 | End of temporary or seasonal appointment | End date in Workday? Any ACA measurement implications? See references/seasonal-temp-workforce.md |
@@ -60,7 +60,7 @@ the reason documented accurately.
 1. Process termination in Workday (below)
 2. Confirm final paycheck and leave payout were correct
 3. Confirm COBRA notice was issued on time (see references/benefits.md)
-4. Report the separation to LAGERS or other retirement plan as required
+4. Report the separation to LAGERS (Missouri) or other retirement plan as required
 5. File separation documents in the personnel file
 6. Remove from security groups (see references/system-administration.md)
 
@@ -184,10 +184,10 @@ Checked 2026-10-23.
 - CMS, COBRA Continuation Coverage fact sheet (state and local government plans): https://www.cms.gov/cciio/programs-and-initiatives/other-insurance-protections/cobra_fact_sheet
 - MO DOLIR, Quick Guide for New Employers (unemployment insurance): https://labor.mo.gov/new-employer
 
-- RSMo 290.110 (final pay), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.110
+- Missouri RSMo 290.110 (final pay), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.110
 
 - 29 CFR 553.27 (comp time payout), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=27&year=mostrecent
 - 29 U.S.C. 626(f) (OWBPA waivers), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/626
-- RSMo 288.130 (employer posting of unemployment benefit statements), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=288.130
+- Missouri RSMo 288.130 (employer posting of unemployment benefit statements), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=288.130
 - MO DOLIR, Required Posters (MODES-B-2), read 2026-12-17: https://labor.mo.gov/posters
-- RSMo 454.505 (Garnishment of wages, when, procedure, limitations), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=454.505
+- Missouri RSMo 454.505 (Garnishment of wages, when, procedure, limitations), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=454.505

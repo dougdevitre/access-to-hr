@@ -26,7 +26,7 @@ Build one list of every required training, with its authority and frequency.
 | Firefighter / EMS certifications | Fire, EMS | State and national certifying bodies |
 | Commercial driver's license (CDL) and drug/alcohol program | CDL drivers | Supervisors of CDL drivers: at least 60 minutes on alcohol misuse plus 60 minutes on controlled substances, once; recurrent training not required (49 CFR 382.603) |
 | Information security awareness | All system users | County IT policy; CJIS for criminal justice access |
-| Sunshine Law / records | Records custodians, supervisors | County policy |
+| Missouri Sunshine Law / records | Records custodians, supervisors | County policy |
 | Grant-specific training | Grant-funded positions | Grant agreement |
 
 ---
@@ -81,7 +81,7 @@ New supervisors in county government often move up from technical roles. A core 
 
 | Module | Topics |
 |---|---|
-| The county employment framework | Civil service, MOUs, position control, Sunshine Law |
+| The county employment framework | Civil service, MOUs, position control, Sunshine Law (Missouri) |
 | Hiring | Structured interviews, questions to avoid — references/recruiting.md |
 | Performance and discipline | Coaching, PIPs, just cause — references/performance.md |
 | Leave and accommodation | When to call HR — references/leave-absence.md, references/employee-relations.md |
