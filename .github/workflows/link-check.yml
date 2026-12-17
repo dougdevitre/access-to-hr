@@ -42,11 +42,16 @@ jobs:
           # runners with 403 (bot blocking) or 429 (rate limiting) even when the page
           # is up, so those codes say nothing about the link. A 404, 410, DNS or
           # connection failure, or a 5xx that survives the retries still fails.
+          # Per-host limits: revisor.mo.gov (75+ statute links) is slow and timed out
+          # from GitHub's runners when lychee sent it 8 requests at once. Two at a time,
+          # 500 ms apart, with a 30 s timeout keeps one slow host from failing the run.
           args: >-
             --no-progress
             --max-concurrency 8
+            --host-concurrency 2
+            --host-request-interval 500ms
             --max-retries 3
-            --timeout 20
+            --timeout 30
             --accept 200..=299,403,429
             --exclude-loopback
             './**/*.md'

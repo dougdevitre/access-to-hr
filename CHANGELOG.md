@@ -48,6 +48,8 @@ see when a rule or figure changed. Dates are when the change was made in this re
     Nov. 15, 2024); the salary level DOL now enforces is still marked `[VERIFY]`.
 
 ### Repository
+- Link check: at most 2 requests at a time per host, 500 ms apart, 30 s timeout, so the
+  slow Missouri Revisor site no longer times out the run.
 - README rewritten to describe the skill, its install steps and its quality checks.
 - New Skill references workflow: checks that `SKILL.md`, the reference files and the evals
   agree; reports Checked dates and open `[VERIFY]` items; packages the skill for upload.
