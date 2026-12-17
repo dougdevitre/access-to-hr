@@ -125,9 +125,11 @@ ordinance and each MOU. Check:
   the poster should be told they are covered by unemployment insurance. DES mails the
   "Information for Workers" pamphlet (MODES-INF-170-11) to a worker who files a new claim; the
   DES guide names no separate form for the employer to hand out at separation. RSMo 288.130.3
-  also requires employers to "supply to workers copies of any printed statements relating to claims for benefits when and as the division may by regulation prescribe." Whether a separate written
-  notice must be handed to each separating employee: `[VERIFY: whether current 8 CSR 10-3.070 (Missouri Code of State Regulations, sos.mo.gov) requires any notice or booklet for separated workers]`
-  Giving separating employees the labor.mo.gov unemployment link is good practice.
+  also requires employers to "supply to workers copies of any printed statements relating to claims for benefits when and as the division may by regulation prescribe." Whether Missouri rule
+  8 CSR 10-3.070, titled "Notices to Workers Concerning Unemployment Benefits" (title confirmed in MO DOLIR's 2022 periodic rule review), requires anything more, such
+  as a notice handed to each separating employee: `[VERIFY: text of current 8 CSR 10-3.070 (Missouri
+  Code of State Regulations, sos.mo.gov)]`. Ask the county counselor before treating the poster as
+  the county's whole duty. Giving separating employees the labor.mo.gov unemployment link is good practice.
 
 ---
 
@@ -198,3 +200,5 @@ Checked 2026-10-23.
 - Missouri RSMo 288.130 (employer posting of unemployment benefit statements), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=288.130
 - MO DOLIR, Required Posters (MODES-B-2), read 2026-12-17: https://labor.mo.gov/posters
 - Missouri RSMo 454.505 (Garnishment of wages, when, procedure, limitations), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=454.505
+- MO DOLIR, Missouri DES employer guide (MODES-B-2 poster duty; MODES-INF-170-11 pamphlet), read 2026-12-17: https://labor.mo.gov/media/21246/download
+- MO DOLIR, Labor Periodic Rule Review 2022 (Missouri 8 CSR 10 rule titles), read 2026-12-17: https://labor.mo.gov/media/pdf/labor-periodic-rule-review-2022

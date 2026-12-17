@@ -228,7 +228,7 @@ Many county governments have multiple bargaining units. Common structure:
 **Where the right comes from:** *NLRB v. J. Weingarten, Inc.*, 420 U.S. 251 (1975), a
 private-sector case under the National Labor Relations Act. The NLRA does not cover a county
 (29 U.S.C. 152(2)), so for county employees a similar right exists only if the MOU, county
-policy or Missouri law provides it. For commissioned law enforcement officers, Missouri law does: RSMo 590.502.2(9) gives a right to an attorney or representative during questioning the officer reasonably believes may result in discipline, with questioning suspended up to 24 hours on request. Check the MOU and ask the county counselor. Many counties
+policy or Missouri law provides it. For commissioned law enforcement officers (other than the agency's highest-ranking officer), Missouri law does: RSMo 590.502.2(9) gives a right to an attorney or representative during questioning the officer reasonably believes may result in discipline, with questioning suspended up to 24 hours on request. Check the MOU and ask the county counselor. Many counties
 follow the Weingarten practice below as policy.
 
 **What the Supreme Court described (private sector):**
@@ -248,7 +248,7 @@ meetings only to deliver a decision already made, and routine performance review
 contract claim (not an NLRB unfair labor practice, since counties are outside the NLRA), and ask
 the county counselor whether the interview results can still be used in discipline.
 
-**Advising employees of the right:** not required by *Weingarten* itself; some MOUs require it.
+**Advising employees of the right:** the Court said the right "arises only in situations where the employee requests representation"; the opinion does not say the employer must tell the employee about it. Some MOUs require it.
 
 ---
 

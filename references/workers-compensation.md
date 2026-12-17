@@ -63,12 +63,24 @@ Every employer subject to Chapter 287 must insure its entire WC liability — th
 Missouri law (RSMo § 287.140) allows the employer to direct medical care: the employer (or its
 insurer) selects the treating physician; Missouri has no physician-panel requirement. The
 employee may choose their own physician at any time, but at their own expense unless the
-employer/insurer authorizes the care (the employer may be liable for reasonable care if it
-fails or refuses to provide treatment after notice). The statute gives the employer "the right
+employer/insurer authorizes the care. The statute gives the employer "the right
 to select the licensed treating physician, surgeon, chiropractic physician, or other health care
 provider" (RSMo 287.140.10), and an employee who wants a different provider may select one "at
-his own expense" (RSMo 287.140.1). [VERIFY: employer liability when it fails or refuses to
-provide care comes from case law, not the statute text — county counselor / carrier]
+his own expense" (RSMo 287.140.1). The same subsection says the employer "shall provide" the
+treatment "as may reasonably be required after the injury or disability, to cure and relieve
+from the effects of the injury" (RSMo 287.140.1).
+
+The Missouri Revisor of Statutes' case note to RSMo 287.140 reports one case where the employer
+was held liable for providers the employee chose: "Employer is liable for medical expenses
+incurred by claimant even though claimant selected her own medical providers and employer was
+not notified of need for medical treatment until expenses had been incurred where claimant did
+not know she had suffered a compensable injury until after physician advised by letter that
+employment was suspected of causing medical condition." Sheehan v. Springfield Seed and Floral,
+733 S.W.2d 795 (Mo. App.) (1987). That case turned on the employee not knowing the injury was
+work-related, and it was decided before later amendments to the statute; it is not a general
+rule. [VERIFY: whether a Missouri employer that fails or refuses to provide care after notice
+must pay for care the employee arranges; neither the statute text nor the Revisor's case note
+says so — ask the county counselor / carrier]
 
 **Keep a current list of authorized providers** (from your carrier or pool) and give it to every injured employee.
 
@@ -285,7 +297,7 @@ Checked 2026-12-17.
 - Missouri RSMo 287.090 (exempt employment), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.090
 - Missouri RSMo 287.120 (employer liability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.120
 - Missouri RSMo 287.127 (required employer notice), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.127
-- Missouri RSMo 287.140 (medical treatment, employer selects provider), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.140
+- Missouri RSMo 287.140 (medical treatment, employer selects provider; Revisor's case note on Sheehan v. Springfield Seed and Floral), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.140
 - Missouri RSMo 287.160 (waiting period), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.160
 - Missouri RSMo 287.170 (temporary total disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.170
 - Missouri RSMo 287.180 (temporary partial disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.180

@@ -12,7 +12,7 @@ see when a rule or figure changed. Dates are when the change was made in this re
   - its paragraph, list item or table row carries `[VERIFY` or `[CHECK LOCALLY` (not the literal `[VERIFY: ...]` that explains the convention); or
   - `facts/not-legal.json` lists it with a `count` and a reason (KPI targets, report windows, illustrative figures). An entry covers only `count` occurrences, so a legal use of the same number still fails; an entry that covers fewer (or none) fails.
 - **Not scanned:** URLs, link targets, lines with a URL under a "## Sources" heading, and the short codes 911, 988 and 711.
-- **Ratchet.** The 293 uncovered occurrences (255 file/token entries) that existed when the scan was added are in `facts/unledgered-baseline.json`. CI fails on a token not in the baseline or above its count, and on a baseline entry that is now covered, gone or lower, with a "remove from baseline" / "lower its count" message. On a pull request a second step ("Unledgered-number baseline only shrinks") fails on any entry or count the target branch's baseline does not have, so a hand edit cannot grow it; only an extractor change may, with the `baseline-growth-approved` label. `--write-baseline` regenerates the file and refuses to grow it unless `--allow-growth` is passed; `--report` prints per-file counts. Every failure is printed.
+- **Ratchet.** The 283 uncovered occurrences (247 file/token entries) that existed when the scan was added (after #17 was merged) are in `facts/unledgered-baseline.json`. CI fails on a token not in the baseline or above its count, and on a baseline entry that is now covered, gone or lower, with a "remove from baseline" / "lower its count" message. On a pull request a second step ("Unledgered-number baseline only shrinks") fails on any entry or count the target branch's baseline does not have, so a hand edit cannot grow it; only an extractor change may, with the `baseline-growth-approved` label. `--write-baseline` regenerates the file and refuses to grow it unless `--allow-growth` is passed; `--report` prints per-file counts. Every failure is printed.
 - **Evals.** The same extractor runs on `evals/evals.json` (expected outputs and expectations) and `evals/cases.json` (`must_include`, `must_not`). A number there must be stated by some ledger fact (any file; the claim counts too) or be allowlisted; evals have no baseline. Failures name the eval or case id.
 - **Gaps ledgered, not baselined** (each read on its primary source on 2026-12-17):
   - SKILL.md: Missouri MHRA retaliation, RSMo 213.070 (`mhra-retaliation-rsmo-213-070`); Missouri public-employee whistleblower protection, RSMo 105.055 (`mo-public-employee-whistleblower-rsmo-105-055`); OSHA 8-hour / 24-hour reporting, 29 CFR 1904.39 (`osha-1904-39-reporting-skill`, read on govinfo because ecfr.gov was unreachable); EEOC 180 calendar days, 300 with a state or local agency (SKILL.md and its match string added to the existing `eeoc-charge-180-300-days`, whose claim now says calendar days).
@@ -21,6 +21,38 @@ see when a rule or figure changed. Dates are when the change was made in this re
   - Eval expectations: FLSA full-day disciplinary suspensions of exempt employees, 29 CFR 541.602(b)(5) (`flsa-exempt-full-day-suspension`, performance.md, rechecked with the other FLSA-exemption facts); I-9 rehire within 3 years and reverification, 8 CFR 274a.2(c)(1) (a match string and verification note on the existing `i9-rehire`); the FCRA citations 15 U.S.C. 1681b(b)(2), 1681b(b)(3) and 1681m(a) were added as match strings to the existing `fcra-disclosure-authorization`, `fcra-pre-adverse-action` and `fcra-adverse-action-notice` facts.
   - Existing facts anchored where the same verified figure appears in another block: `mo-min-wage-15-2026` (compensation.md, time-tracking-payroll.md) and `mo-wc-employer-report-5-days` (the FROI paragraph in workers-compensation.md).
 - No skill text changed. `scripts/check-mo-labels.mjs` now exports its paragraph/table context helper for the scanner. Tests: `scripts/test/scan-unledgered.test.mjs` (extractor cases and negatives such as URLs, years, version numbers, list numbering, ranges and "30-day"; citation suffixes and chapter-vs-section coverage; block-local coverage; allowlist validation and counts; ratchet new/more/stale/lower and growth against the base branch; evals).
+
+### Content (Missouri source checks)
+- **Unemployment notice at separation (offboarding):** combined with #15's wording (DES employer
+  guide: MODES-B-2 posting duty, no form to hand each separating employee). Added the title of
+  8 CSR 10-3.070, confirmed in MO DOLIR's 2022 rule review, and a line sending the final call to
+  the county counselor; only the rule text stays tagged.
+- **Peace officer psychological evaluation:** no section of RSMo chapter 590 and no item on the
+  Missouri POST licensing eligibility list requires one. Added the RSMo 590.192.2 mental health
+  check-in (every three to five years, or a qualifying department program). Only the 11 CSR 75
+  rule text remains unverified.
+- **Background investigations:** removed the unsourced "10-year history is common"; the county
+  sets the lookback period. Fingerprinting and Rap Back apply at each commissioning with a
+  different agency (RSMo 590.030.5(3)).
+- **CLEE:** "live firearms" corrected to "firearms skill development" (Missouri POST wording).
+- **Workers' compensation medical care:** removed the claim that an employer is liable when it
+  fails or refuses to provide care after notice. Neither RSMo 287.140 nor the Revisor's one case
+  note (Sheehan, 1987) says so. The case note is now quoted with its limits, and the question is
+  a [VERIFY] for the county counselor or carrier.
+- **Weingarten:** confirmed against 420 U.S. 251 and 29 U.S.C. 152(2). SKILL.md and
+  employee-relations.md now name RSMo 590.502.2(9), which gives commissioned law enforcement
+  officers, other than the agency head, a right to an attorney or representative. "Advising
+  employees" now says only what the opinion says.
+- **MAC Trust:** the playbook org chart no longer calls it the county's workers' compensation pool,
+  because mocounties.com only links to it.
+
+### Fact ledger
+- 16 new facts, 1 re-anchored; with #15 and #16 merged, 335 facts pass `scripts/check-facts.mjs`.
+- `facts/needs-human-check.md`: 6 rows cleared (mo-post-24-hours-ce, le-background-10-year,
+  mo-mac-wc-pool, sunshine-ag-booklet-url, weingarten-right, weingarten-employee-must-request);
+  2 rows narrowed (mo-ui-separation-notice, mo-post-psych-eval).
+
+## 2026-12-17 — Merged to main: letter and notice templates, remaining [VERIFY] cleanup (#15, #16)
 
 ### Letter and notice templates (backlog #9, #10)
 - **New `templates/` folder.** `templates/README.md` defines the header every template carries: purpose, when to use, who signs (a role, never a name), category (routine, discipline or separation), Missouri only (Yes/No), a records category from the Document Categories in `references/records-management.md`, and the ledger fact ids behind any deadline, figure or citation. Every template shows the "Draft for HR or counsel review — not legal advice" banner, uses [UPPER CASE] placeholders only, and keeps the letter in a fenced `letter` block so it can be copied out on its own. Discipline and separation templates carry the counsel-review line ("Have the county counselor review this draft before it is sent."). Official forms are pointed to, not recreated: the DOL FMLA notices (WH-381, WH-382), Form I-9 and COBRA election notices.
@@ -59,6 +91,8 @@ see when a rule or figure changed. Dates are when the change was made in this re
   - EEO-4 (compliance.md): rewritten to match the existing `eeo4-*` facts (no new booklet or snapshot date is expected after the Dec 8, 2026 rescission vote), plus the final rule's statement that it does not authorize destroying records (new `eeo4-rescission-keeps-records`). The prior-cycle data element list has a new `eeo4-data-elements` row in needs-human-check.md (the inline tag was replaced by PR #8's "per the last EEO-4 instruction booklet").
 - **Left as is** (legal-application questions for counsel): whether RSMo 290.110 and 290.140 reach counties, and local ban-the-box ordinances.
 - Missouri statute facts touched here now use the `mo-session` cycle (recheck 2027-09-15).
+
+## 2026-12-17 — Missouri source checks, Kansas coverage and merges from main (PR #8)
 
 ### Content
 - **Merged `main` (#9) into this branch.** Where both branches corrected the same sentence,

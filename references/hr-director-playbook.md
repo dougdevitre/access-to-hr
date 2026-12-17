@@ -280,7 +280,7 @@ County HR Director
 ├── Coordinates with:
 │   ├── LAGERS (Missouri) / Pension System
 │   ├── Benefits Broker
-│   ├── WC Carrier / MAC Pool
+│   ├── WC Carrier / Risk Pool (if the county belongs to one)
 │   ├── Union Leaders (multiple units)
 │   └── Civil Service Commission (if applicable)
 │
