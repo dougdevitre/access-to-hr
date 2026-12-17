@@ -16,7 +16,7 @@
 
 ## What this is
 
-This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 33 reference files that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
+This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 34 reference files that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
 
 - Step-by-step Workday navigation paths for common HR transactions
 - Government-specific rules: civil service due process, MOUs and CBAs, position control, FLSA § 7(k), EEO-4, Weingarten rights
@@ -45,7 +45,7 @@ It is written for **county and local government** HR. Private employers can use 
 | Hiring and onboarding | `recruiting`, `job-classification`, `onboarding`, `seasonal-temp-workforce` |
 | Pay and time | `compensation`, `time-tracking-payroll`, `dei-pay-equity`, `hr-budget-finance` |
 | Leave and benefits | `leave-absence`, `benefits`, `workers-compensation` |
-| Performance and relations | `performance`, `employee-relations`, `labor-relations` |
+| Performance and relations | `performance`, `employee-relations`, `labor-relations`, `mandated-reporters` (Missouri role map) |
 | Separation | `offboarding-separation` |
 | Compliance and records | `compliance`, `records-management`, `open-records-requests`, `missouri-specific`, `kansas-specific` |
 | Public safety | `public-safety-hr`, `emergency-management-hr` |
