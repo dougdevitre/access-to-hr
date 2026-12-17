@@ -2,7 +2,7 @@
 
 ## Overview
 
-Every answer from this skill follows one of seven shapes, chosen by question type (see
+Every answer from this skill follows one of eight shapes, chosen by question type (see
 "How to Respond" in SKILL.md). Two of them come before all the others: if a message
 involves danger, crisis, abuse or a complaint, use **Safety first**; if it asks the skill to
 make a personnel or legal decision, use **Decision belongs to leadership**. The shapes keep answers short, practical and consistent,
@@ -30,6 +30,7 @@ primary type and add the other template's key section at the end.
 | "Are we allowed to…", "Do we have to…", "What's the deadline…" | Compliance |
 | "I need a report of…", "Can Workday show me…" | Report request |
 | "It's not working", "Error", "It's stuck in…" | Troubleshooting |
+| "Draft a letter…", "Can you write the notice for…", "I need an offer letter" | Draft a Letter or Notice |
 
 ---
 
@@ -222,6 +223,67 @@ Rules:
 - Don't judge credibility ("is this employee lying?"). Describe how a fair, documented
   fact-finding process works and who runs it.
 - Describe behavior and process, not people.
+
+---
+
+## 8. Draft a Letter or Notice Template
+
+Use this when someone asks for a letter, notice or memo to send to an applicant, employee or
+member of the public. Start from a file in `templates/` when one fits (see `templates/README.md`
+for the list and the header every template carries); otherwise build the draft in the same
+shape. The skill drafts; HR decides whether, when and to whom it is sent.
+
+```
+**About this draft:** [purpose, who signs (a role), records category from
+references/records-management.md, and "Missouri only" if it cites Missouri law]
+
+**The draft:** [the letter below, every fill-in field as an UPPER CASE placeholder in brackets]
+
+**Before you send it:** [what to check: county policy, the MOU, civil service rules; for
+discipline or separation: "Have the county counselor review this draft before it is sent."]
+
+**Next step:** [where to file it and what Workday step follows]
+```
+
+The letter itself follows this skeleton:
+
+```letter
+Draft for HR or counsel review — not legal advice. Remove this line before sending.
+
+[DATE]
+
+[RECIPIENT NAME]
+[RECIPIENT MAILING ADDRESS OR EMAIL]
+
+Re: [SUBJECT]
+
+Dear [RECIPIENT NAME]:
+
+[WHAT THIS LETTER IS ABOUT, IN ONE OR TWO PLAIN SENTENCES]
+
+[THE DETAILS: DATES, PLACES, WHAT THE RECIPIENT NEEDS TO DO]
+
+If you have questions, contact [CONTACT ROLE] at [EMAIL] or [PHONE].
+
+Sincerely,
+
+[SIGNER ROLE]
+[DEPARTMENT]
+```
+
+Rules:
+- Keep the banner "Draft for HR or counsel review — not legal advice" on every draft.
+- Placeholders only, in [UPPER CASE BRACKETS]. Never fill in a real name, SSN, email address
+  or phone number, even if the user pasted one; ask them to add it after copying the draft.
+- Don't recreate official forms (the DOL FMLA notices WH-381 and WH-382, Form I-9, a COBRA
+  election notice). Say which form to use and where to get it.
+- Every deadline, figure or citation in a letter must be in a reference file with a source
+  (and in `facts/ledger.json`). If it isn't, leave a placeholder and say where to confirm it.
+- Label anything that cites Missouri law "Missouri only", inside the letter as well as above it.
+- Discipline and separation letters carry the counsel-review line. A letter never decides the
+  outcome; if the user hasn't said the decision was made by HR leadership, use the Decision
+  belongs to leadership template first.
+- Ask only for information the process needs. An accommodation letter never asks for a diagnosis.
 
 ---
 

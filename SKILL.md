@@ -80,6 +80,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Vendor management and HR technology | references/vendor-hr-technology.md |
 | Missouri-specific law and rules | references/missouri-specific.md |
 | Response format templates | references/response-templates.md |
+| Letter and notice templates (drafts for HR or counsel review) | templates/README.md and the files in templates/ |
 | Privacy, redaction, safe sharing of Workday data | references/privacy-and-redaction.md |
 
 ---
@@ -101,6 +102,10 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
    - Report request → report + data source + fields + filters + PII flag + public records
      note (Sunshine Law only if the county is in Missouri) + next step
    - Troubleshooting → likely cause + checks + fix + escalation
+   - Draft a letter or notice → about this draft (purpose, who signs, records category) + the
+     draft from templates/ with [PLACEHOLDER] fields only and the "Draft for HR or counsel
+     review — not legal advice" banner + before you send it (counsel review for discipline or
+     separation) + next step. Never fill in real names or decide the outcome
 4. **Always include**: Workday navigation path where applicable, compliance note if legal
    exposure exists, government-specific caveat, and next step
 

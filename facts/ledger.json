@@ -1855,7 +1855,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/employee-relations.md",
-        "references/recruiting.md"
+        "references/recruiting.md",
+        "templates/interview-invitation.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation"
@@ -1870,7 +1871,8 @@
       "source": "https://www.eeoc.gov/laws/guidance/enforcement-guidance-reasonable-accommodation-and-undue-hardship-under-ada",
       "verified_on": "2026-12-17",
       "files": [
-        "references/employee-relations.md"
+        "references/employee-relations.md",
+        "templates/accommodation-meeting-invitation.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation"
@@ -1949,7 +1951,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/employee-relations.md",
-        "references/response-templates.md"
+        "references/response-templates.md",
+        "templates/accommodation-meeting-invitation.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation"
@@ -1965,7 +1968,8 @@
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/pdf/CFR-2025-title29-vol4-sec1630-14.pdf",
       "verified_on": "2026-12-17",
       "files": [
-        "references/onboarding.md"
+        "references/onboarding.md",
+        "templates/conditional-offer-letter.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation"
@@ -3080,7 +3084,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/benefits.md",
-        "references/offboarding-separation.md"
+        "references/offboarding-separation.md",
+        "templates/separation-benefits-information-letter.md"
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation"
@@ -3839,7 +3844,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "SKILL.md",
-        "references/missouri-specific.md"
+        "references/missouri-specific.md",
+        "templates/sunshine-request-acknowledgment.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -3964,7 +3970,8 @@
       "files": [
         "SKILL.md",
         "references/compliance.md",
-        "references/missouri-specific.md"
+        "references/missouri-specific.md",
+        "templates/sunshine-request-acknowledgment.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"

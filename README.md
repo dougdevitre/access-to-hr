@@ -54,6 +54,9 @@ SKILL.md                 routing, government context, safety rules, Workday path
 references/              30 topic guides (leave, FLSA and payroll, compensation,
                          employee relations, labor relations, public safety,
                          workers' comp, records, Missouri-specific law, ...)
+templates/               letter and notice drafts (interview invitation, offer,
+                         accommodation meeting, Missouri Sunshine Law reply,
+                         separation benefits letter), each marked for HR review
 facts/ledger.json        every legal number, deadline and phone number, with its
                          primary source and the date it was checked
 evals/evals.json         test cases for escalation, scope and Missouri labeling

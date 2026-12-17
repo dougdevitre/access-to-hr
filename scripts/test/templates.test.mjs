@@ -1,0 +1,378 @@
+// Lint for the letter and notice templates (templates/README.md defines the format).
+// Run: node --test scripts/test/templates.test.mjs
+//
+// Scans every templates/*.md file except README.md, and every fenced block in
+// references/*.md whose info string is `letter` (```letter), and checks:
+//   - the "Draft for HR or counsel review — not legal advice" banner is present
+//     (in the file and inside every letter block);
+//   - templates carry the standard header (purpose, when to use, who signs,
+//     category, Missouri only, records category, ledger facts), the records
+//     category is one of the Document Categories in references/records-management.md,
+//     and there is a ## Letter section with a letter block;
+//   - fill-in fields are [UPPER CASE IN BRACKETS] only: no {curly} or <angle>
+//     fields, no XXX, no underscore blanks;
+//   - no realistic names, no SSN-shaped numbers other than 000-00-0000, no email
+//     addresses, and no phone number that is not a fact value in facts/ledger.json;
+//   - Missouri-only terms (RSMo, the Sunshine Law, LAGERS, ...) carry a Missouri
+//     label, using checkMoLabels from scripts/check-mo-labels.mjs, on the whole file
+//     and on each letter block alone (a letter is copied out without its heading);
+//     a template citing Missouri law says "Missouri only: Yes" and the reverse;
+//   - discipline and separation templates (by header category or filename) carry
+//     the counsel-review line, in the file and inside each letter block;
+//   - every figure (figuresIn from scripts/check-facts.mjs) and every RSMo / CFR /
+//     U.S.C. citation comes from a ledger fact listed in the template's header
+//     (for a block in references/: a fact that lists that reference file);
+//   - each header fact id exists in the ledger and lists the template in its
+//     `files` (so check-facts.mjs catches drift), and every fact that lists the
+//     template is named in its header.
+// The lint functions are tested against inline fixtures first, so a check that
+// stopped matching anything would fail rather than pass vacuously.
+
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync, readdirSync, existsSync } from "node:fs";
+import { checkMoLabels, TERMS } from "../check-mo-labels.mjs";
+import { figuresIn } from "../check-facts.mjs";
+
+const root = new URL("../../", import.meta.url);
+const read = (rel) => readFileSync(new URL(rel, root), "utf8");
+
+export const BANNER = "Draft for HR or counsel review — not legal advice";
+export const COUNSEL_LINE = "Have the county counselor review this draft before it is sent.";
+const HEADER_FIELDS = ["purpose", "when to use", "who signs", "category", "missouri only", "records category", "ledger facts"];
+const CATEGORIES = ["routine", "discipline", "separation"];
+const DS_FILENAME = /discipl|separat|terminat|dismiss|suspen|layoff|reduction-in-force|demotion/i;
+const DS_WORDS = /\b(?:suspension|termination|dismissal|discipline|disciplinary|separation|layoff|demotion)\b/i;
+// Common placeholder-style names; a template uses [EMPLOYEE NAME] instead.
+const COMMON_NAMES = ["John", "Jane", "Doe", "Smith", "Johnson", "Williams", "Jones", "Garcia", "Miller", "Davis", "Mary", "Michael", "Robert", "Jennifer", "Linda", "Patricia", "Maria", "Jose"];
+const CITATION = /\bRSMo\s+(?:Chapter\s+|ch\.\s+|§\s*)?\d+(?:\.\d+)*(?:\(\d+\))*|\b\d+\s+CFR\s+(?:Part\s+)?\d+(?:\.\d+)*(?:\([a-z0-9]+\))*|\b\d+\s+U\.S\.C\.\s+\d+[\w-]*(?:\([a-z0-9]+\))*/g;
+const PHONE = /(?:\b1[-. ])?(?:\(\d{3}\)\s?|\b\d{3}[-. ])\d{3}[-. ]\d{4}\b/g;
+const norm = (s) => String(s).replace(/\s+/g, " ").trim();
+
+// Fenced blocks with the info string `letter`: [{ line, body }].
+export function letterBlocks(text) {
+  const lines = text.split("\n");
+  const out = [];
+  for (let i = 0; i < lines.length; i++) {
+    const open = lines[i].match(/^\s*(`{3,}|~{3,})\s*([^\s`]*)/);
+    if (!open) continue;
+    const fence = open[1];
+    let j = i + 1;
+    while (j < lines.length && !lines[j].trim().startsWith(fence)) j++;
+    if (open[2] === "letter") out.push({ line: i + 1, body: lines.slice(i + 1, j).join("\n") });
+    i = j;
+  }
+  return out;
+}
+
+// The header table: "| Field | Value |" rows before the first "## " heading.
+export function parseHeader(text) {
+  const fields = new Map();
+  for (const line of text.split("\n")) {
+    if (/^##\s/.test(line)) break;
+    const m = line.match(/^\|\s*([^|]+?)\s*\|\s*(.*?)\s*\|\s*$/);
+    if (m && !/^-+$/.test(m[1]) && m[1].toLowerCase() !== "field") fields.set(m[1].toLowerCase(), m[2]);
+  }
+  return fields;
+}
+
+// The Document Categories table in references/records-management.md.
+export function recordsCategories(text) {
+  const at = text.indexOf("### Document Categories Setup");
+  const section = at >= 0 ? text.slice(at).split(/\n### /)[0] : "";
+  return section
+    .split("\n")
+    .map((l) => l.match(/^\|\s*([^|]+?)\s*\|/)?.[1])
+    .filter((c) => c && c !== "Category" && !/^-+$/.test(c));
+}
+
+// Checks shared by templates and reference blocks. `facts` are the ledger facts
+// the text may draw figures and citations from; `ledger` is the whole ledger (for phones).
+export function contentErrors(where, text, { facts, ledger }) {
+  const errors = [];
+  const lines = text.split("\n");
+  lines.forEach((line, i) => {
+    const at = `${where}:${i + 1}`;
+    for (const m of line.matchAll(/\{[^}]*\}/g)) errors.push(`${at}: use [BRACKETS] for placeholders, not ${m[0]}`);
+    for (const m of line.matchAll(/<[^>]+>/g)) errors.push(`${at}: use [BRACKETS] for placeholders, not ${m[0]}`);
+    if (/\b[Xx]{3,}\b/.test(line)) errors.push(`${at}: use a [BRACKETED] placeholder, not XXX`);
+    if (/_{3,}/.test(line)) errors.push(`${at}: use a [BRACKETED] placeholder (for example [SIGNATURE]), not a blank line of underscores`);
+    for (const m of line.matchAll(/\[([^\]]*)\]/g)) {
+      const after = line[m.index + m[0].length];
+      if (after === "(") continue; // a Markdown link
+      if (/^[ xX]$/.test(m[1]) && /^\s*[-*]\s*$/.test(line.slice(0, m.index))) continue; // a checklist box
+      const inner = m[1].replace(/"[^"]*"/g, "");
+      if (!/^[A-Z0-9][^a-z]*$/.test(inner.trim())) errors.push(`${at}: placeholder ${m[0]} must be UPPER CASE in brackets, for example [EMPLOYEE NAME]`);
+    }
+    for (const m of line.matchAll(/\b\d{3}-\d{2}-\d{4}\b/g)) if (m[0] !== "000-00-0000") errors.push(`${at}: SSN-shaped number ${m[0]}; use [SSN]`);
+    for (const m of line.matchAll(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g)) errors.push(`${at}: email address ${m[0]}; use [EMAIL]`);
+    for (const m of line.matchAll(PHONE)) {
+      if (!ledger.facts.some((f) => String(f.value).includes(m[0].trim()))) errors.push(`${at}: phone number ${m[0].trim()} is not a fact value in facts/ledger.json; use [PHONE]`);
+    }
+    for (const m of line.matchAll(/\b(?:Dear|Mr\.|Mrs\.|Ms\.|Mx\.|Dr\.)\s+(?!\[)([A-Z][a-z]+)/g)) errors.push(`${at}: "${m[0]}" looks like a real name; use [EMPLOYEE NAME] or a role`);
+    for (const n of COMMON_NAMES) if (new RegExp(`\\b${n}\\b`).test(line)) errors.push(`${at}: "${n}" looks like a real name; use a [PLACEHOLDER] or a role`);
+  });
+
+  const factText = norm(facts.flatMap((f) => [f.claim, f.value, ...(f.match ?? [])]).join(" "));
+  const allowed = new Set(facts.flatMap((f) => [f.claim, f.value, ...(f.match ?? [])].flatMap(figuresIn)));
+  for (const fig of figuresIn(text)) {
+    if (!allowed.has(fig)) errors.push(`${where}: states the figure ${fig}, which is in none of its ledger facts (${facts.map((f) => f.id).join(", ") || "none listed"})`);
+  }
+  for (const m of text.matchAll(CITATION)) {
+    if (!factText.includes(norm(m[0]))) errors.push(`${where}: cites ${norm(m[0])}, which is in none of its ledger facts (${facts.map((f) => f.id).join(", ") || "none listed"})`);
+  }
+
+  const mo = checkMoLabels(new Map([[where, text]]));
+  for (const h of mo.hits) errors.push(`${where}:${h.line}: ${h.term} without a Missouri label`);
+  return errors;
+}
+
+const missouriTerms = (text) => TERMS.some((t) => t.re.test(text));
+
+// Lint one template file. `file` is its repo path (templates/x.md).
+export function lintTemplate({ file, text, ledger, categories }) {
+  const errors = [];
+  const header = parseHeader(text);
+  for (const f of HEADER_FIELDS) {
+    if (!(header.get(f) ?? "").trim()) errors.push(`${file}: header is missing "${f}"`);
+  }
+  if (!text.includes(BANNER)) errors.push(`${file}: missing the banner "${BANNER}"`);
+  if (!/^#\s+\S/m.test(text)) errors.push(`${file}: missing a # title`);
+  if (!/^## Letter\s*$/m.test(text)) errors.push(`${file}: missing the ## Letter section`);
+
+  const category = (header.get("category") ?? "").trim().toLowerCase();
+  if (header.has("category") && !CATEGORIES.includes(category)) errors.push(`${file}: category "${category}" must be one of ${CATEGORIES.join(", ")}`);
+  const records = (header.get("records category") ?? "").trim();
+  if (records && !categories.includes(records)) errors.push(`${file}: records category "${records}" is not a Document Category in references/records-management.md (${categories.join(", ")})`);
+
+  const ids = /^none$/i.test((header.get("ledger facts") ?? "").trim()) ? [] : [...(header.get("ledger facts") ?? "").matchAll(/`([^`]+)`/g)].map((m) => m[1]);
+  if (header.get("ledger facts") && !/^none$/i.test(header.get("ledger facts").trim()) && !ids.length) errors.push(`${file}: ledger facts must be backticked fact ids or "none"`);
+  const facts = [];
+  for (const id of ids) {
+    const f = ledger.facts.find((x) => x.id === id);
+    if (!f) errors.push(`${file}: ledger fact \`${id}\` does not exist in facts/ledger.json`);
+    else {
+      facts.push(f);
+      if (!f.files.includes(file)) errors.push(`${file}: ledger fact \`${id}\` does not list ${file} in its files, so check-facts.mjs can't verify it`);
+    }
+  }
+  for (const f of ledger.facts) {
+    if (f.files.includes(file) && !ids.includes(f.id)) errors.push(`${file}: ledger fact \`${f.id}\` lists this template, but its header doesn't name it`);
+  }
+
+  const blocks = letterBlocks(text);
+  if (!blocks.length) errors.push(`${file}: no \`\`\`letter block`);
+  const ds = category === "discipline" || category === "separation" || DS_FILENAME.test(file);
+  if (ds && !text.includes(COUNSEL_LINE)) errors.push(`${file}: a discipline or separation template must carry the counsel-review line "${COUNSEL_LINE}"`);
+
+  const moOnly = (header.get("missouri only") ?? "").trim().toLowerCase();
+  if (header.has("missouri only") && !["yes", "no"].includes(moOnly)) errors.push(`${file}: "Missouri only" must be Yes or No`);
+  if (missouriTerms(text) && moOnly !== "yes") errors.push(`${file}: cites Missouri law, so its header must say "Missouri only | Yes"`);
+  if (moOnly === "yes" && !/^#\s.*\bMissouri\b/m.test(text)) errors.push(`${file}: a Missouri-only template must say Missouri in its title`);
+
+  for (const b of blocks) {
+    const where = `${file} (letter at line ${b.line})`;
+    if (!b.body.includes(BANNER)) errors.push(`${where}: the letter must carry the banner "${BANNER}"`);
+    if (ds && !b.body.includes(COUNSEL_LINE)) errors.push(`${where}: the letter must carry the counsel-review line`);
+    if (moOnly === "yes" && !/\bMissouri\b/.test(b.body)) errors.push(`${where}: a Missouri-only letter must say Missouri inside the letter`);
+    for (const h of checkMoLabels(new Map([[where, b.body]])).hits) errors.push(`${where}:${h.line}: ${h.term} without a Missouri label inside the letter`);
+  }
+  errors.push(...contentErrors(file, text, { facts, ledger }));
+  return errors;
+}
+
+// Lint the ```letter blocks of one reference file.
+export function lintReferenceBlocks({ file, text, ledger }) {
+  const errors = [];
+  const facts = ledger.facts.filter((f) => f.files.includes(file));
+  for (const b of letterBlocks(text)) {
+    const where = `${file} (letter at line ${b.line})`;
+    if (!b.body.includes(BANNER)) errors.push(`${where}: the letter must carry the banner "${BANNER}"`);
+    if (DS_WORDS.test(b.body) && !b.body.includes(COUNSEL_LINE)) errors.push(`${where}: a discipline or separation letter must carry the counsel-review line "${COUNSEL_LINE}"`);
+    errors.push(...contentErrors(where, b.body, { facts, ledger }));
+  }
+  return errors;
+}
+
+// ---------------------------------------------------------------------------
+// Fixtures: the lint must catch each problem it claims to catch.
+
+const FILE = "templates/example-letter.md";
+const fixtureLedger = (files = [FILE]) => ({
+  facts: [
+    { id: "fixture-15-days", claim: "Return the form within 15 calendar days (29 CFR 825.305(b)).", value: "within 15 calendar days", match: ["within 15 calendar days", "29 CFR 825.305(b)"], files },
+    { id: "fixture-phone", claim: "A verified hotline.", value: "1-800-799-7233", files: ["SKILL.md"] },
+    { id: "fixture-mo", claim: "Missouri response rule, RSMo 610.023.3.", value: "RSMo 610.023.3", match: ["RSMo 610.023.3"], files: ["templates/missouri-letter.md"] },
+  ],
+});
+const CATS = ["General HR", "Confidential — Medical", "Disciplinary"];
+const good = ({ category = "routine", mo = "No", facts = "`fixture-15-days`", body = "", notes = "", title = "Example Letter" } = {}) => `# ${title}
+
+> **${BANNER}.** Check it first.
+
+| Field | Value |
+|---|---|
+| Purpose | Ask for a form. |
+| When to use | When a form is needed. |
+| Who signs | HR Partner |
+| Category | ${category} |
+| Missouri only | ${mo} |
+| Records category | General HR |
+| Ledger facts | ${facts} |
+
+## Letter
+
+\`\`\`letter
+${BANNER}. Remove this line before sending.
+
+[DATE]
+
+Dear [EMPLOYEE NAME]:
+
+Please return the form within 15 calendar days. Contact [CONTACT ROLE] at [EMAIL] or [PHONE].
+${body}
+Sincerely,
+
+[SIGNER ROLE]
+\`\`\`
+
+## Notes for HR
+
+- The rule is 29 CFR 825.305(b).
+- [ ] Filed in Workday
+${notes}`;
+const lint = (text, opts = {}) => lintTemplate({ file: opts.file ?? FILE, text, ledger: opts.ledger ?? fixtureLedger(), categories: CATS });
+const expectError = (text, re, opts) => {
+  const errs = lint(text, opts);
+  assert.ok(errs.some((e) => re.test(e)), `expected an error matching ${re}, got:\n${errs.join("\n") || "(none)"}`);
+};
+
+test("fixture: a well-formed template is clean", () => {
+  assert.deepEqual(lint(good()), []);
+});
+
+test("fixture: missing banner, header field, letter block or records category fail", () => {
+  expectError(good().replaceAll(BANNER, "Draft"), /missing the banner/);
+  expectError(good().replace("| Who signs | HR Partner |\n", ""), /missing "who signs"/);
+  expectError(good().replace("```letter", "```text"), /no ```letter block/);
+  expectError(good().replace("| Records category | General HR |", "| Records category | Misc |"), /not a Document Category/);
+  expectError(good({ category: "urgent" }), /category "urgent" must be one of/);
+});
+
+test("fixture: placeholders must be [UPPER CASE BRACKETS]", () => {
+  expectError(good({ body: "Your start date is {start_date}." }), /not \{start_date\}/);
+  expectError(good({ body: "Your start date is <start date>." }), /not <start date>/);
+  expectError(good({ body: "Your ID is XXX." }), /not XXX/);
+  expectError(good({ body: "Signed: ____________" }), /underscores/);
+  expectError(good({ body: "Your start date is [start date]." }), /\[start date\] must be UPPER CASE/);
+  assert.deepEqual(lint(good({ body: 'Status: [BARGAINING UNIT, OR "Not represented"]' })), [], "quoted default text inside a placeholder is allowed");
+});
+
+test("fixture: no realistic names, SSNs, emails or unverified phone numbers", () => {
+  expectError(good().replace("Dear [EMPLOYEE NAME]", "Dear Pat"), /"Dear Pat" looks like a real name/);
+  expectError(good({ body: "Copy to Ms. Alvarez." }), /looks like a real name/);
+  expectError(good({ body: "Employee: Jane Doe" }), /"Jane" looks like a real name/);
+  expectError(good({ body: "SSN: 123-45-6789" }), /SSN-shaped number 123-45-6789/);
+  assert.ok(!lint(good({ body: "SSN: 000-00-0000" })).some((e) => /SSN/.test(e)), "000-00-0000 is the allowed placeholder");
+  expectError(good({ body: "Email hr@example.gov with questions." }), /email address hr@example.gov/);
+  expectError(good({ body: "Call 314-555-0100." }), /phone number 314-555-0100 is not a fact value/);
+  expectError(good({ body: "Call (314) 555-0100." }), /phone number \(314\) 555-0100 is not a fact value/);
+  assert.ok(!lint(good({ body: "Call 1-800-799-7233." })).some((e) => /phone/.test(e)), "a ledger phone number is allowed");
+});
+
+test("fixture: Missouri law needs a Missouri label and a Missouri-only header", () => {
+  const file = "templates/missouri-letter.md";
+  const opts = { file, ledger: fixtureLedger([FILE, file]) };
+  const facts = "`fixture-15-days`, `fixture-mo`";
+  // Unlabelled RSMo citation, and the header says No.
+  const bad = good({ facts, notes: "- Respond under RSMo 610.023.3." });
+  expectError(bad, /RSMo without a Missouri label/, opts);
+  expectError(bad, /must say "Missouri only \| Yes"/, opts);
+  expectError(good({ facts, mo: "Yes" }), /must say Missouri in its title/, opts);
+  // Labelled by the title only: the letter itself still needs the label, because it is copied out alone.
+  const titled = good({ facts, mo: "Yes", title: "Missouri Example (Missouri only)", body: "We will respond under RSMo 610.023.3." });
+  expectError(titled, /without a Missouri label inside the letter/, opts);
+  expectError(titled, /Missouri-only letter must say Missouri inside the letter/, opts);
+  const fixed = titled.replace("We will respond under RSMo 610.023.3.", "Missouri only: we will respond under RSMo 610.023.3.");
+  assert.deepEqual(lint(fixed, opts), []);
+});
+
+test("fixture: discipline and separation templates carry the counsel-review line", () => {
+  expectError(good({ category: "separation" }), /must carry the counsel-review line/);
+  expectError(good(), /must carry the counsel-review line/, { file: "templates/written-warning-discipline.md", ledger: fixtureLedger(["templates/written-warning-discipline.md"]) });
+  const withLine = good({ category: "separation", body: COUNSEL_LINE });
+  assert.deepEqual(lint(withLine), []);
+  expectError(good({ category: "separation", notes: COUNSEL_LINE }), /the letter must carry the counsel-review line/);
+});
+
+test("fixture: figures and citations must come from the header's ledger facts", () => {
+  expectError(good({ body: "Your appeal is due in 30 days." }), /states the figure 30/);
+  expectError(good({ body: "Pay is $1,500." }), /states the figure 1500/);
+  expectError(good({ facts: "none" }), /states the figure 15/);
+  expectError(good({ body: "See 29 CFR 1630.14(b)." }), /cites 29 CFR 1630.14\(b\)/);
+  expectError(good({ body: "See RSMo 290.110." }), /cites RSMo 290.110/);
+});
+
+test("fixture: header fact ids must exist and list the template, both ways", () => {
+  expectError(good({ facts: "`fixture-15-days`, `no-such-fact`" }), /`no-such-fact` does not exist/);
+  expectError(good(), /does not list templates\/example-letter.md/, { ledger: fixtureLedger(["references/leave-absence.md"]) });
+  const ledger = fixtureLedger();
+  ledger.facts[1].files.push(FILE);
+  expectError(good(), /`fixture-phone` lists this template, but its header doesn't name it/, { ledger });
+  expectError(good({ facts: "fixture-15-days" }), /backticked fact ids/);
+});
+
+test("fixture: letter blocks in references are linted too", () => {
+  const ledger = fixtureLedger();
+  const ref = (body) => `# Ref\n\nText with [lowercase placeholders] outside a letter is fine.\n\n\`\`\`letter\n${body}\n\`\`\`\n\n\`\`\`\nNot a letter: {curly} is fine here.\n\`\`\`\n`;
+  const okBody = `${BANNER}.\n\nDear [RECIPIENT NAME]:\n\n[DETAILS]`;
+  assert.deepEqual(lintReferenceBlocks({ file: "references/x.md", text: ref(okBody), ledger }), []);
+  const errs = (body) => lintReferenceBlocks({ file: "references/x.md", text: ref(body), ledger });
+  assert.ok(errs("Dear [RECIPIENT NAME]:").some((e) => /must carry the banner/.test(e)));
+  assert.ok(errs(`${okBody}\n{name}`).some((e) => /not \{name\}/.test(e)));
+  assert.ok(errs(`${okBody}\nThis suspension starts [DATE].`).some((e) => /counsel-review line/.test(e)));
+  assert.ok(errs(`${okBody}\nWithin 10 business days.`).some((e) => /states the figure 10/.test(e)));
+  assert.ok(errs(`${okBody}\nUnder the Sunshine Law.`).some((e) => /without a Missouri label/.test(e)));
+  assert.equal(letterBlocks(ref(okBody)).length, 1, "only ```letter fences count");
+});
+
+// ---------------------------------------------------------------------------
+// The real files.
+
+const ledger = JSON.parse(read("facts/ledger.json"));
+const categories = recordsCategories(read("references/records-management.md"));
+const templateFiles = existsSync(new URL("templates/", root))
+  ? readdirSync(new URL("templates/", root)).filter((f) => f.endsWith(".md") && f !== "README.md").sort()
+  : [];
+
+test("records-management.md lists the document categories templates use", () => {
+  for (const c of ["General HR", "Confidential — Medical", "Disciplinary", "Recruiting"]) assert.ok(categories.includes(c), `missing category ${c}`);
+});
+
+test("templates/ has a README and at least four templates, each listed in the README", () => {
+  const readme = read("templates/README.md");
+  assert.ok(readme.includes(BANNER), "templates/README.md must show the banner");
+  assert.ok(readme.includes(COUNSEL_LINE), "templates/README.md must define the counsel-review line");
+  assert.ok(templateFiles.length >= 4, `expected at least 4 templates, found ${templateFiles.length}`);
+  for (const f of templateFiles) assert.ok(readme.includes(`templates/${f}`), `templates/README.md does not list templates/${f}`);
+});
+
+for (const f of templateFiles) {
+  test(`template ${f} passes the lint`, () => {
+    const errs = lintTemplate({ file: `templates/${f}`, text: read(`templates/${f}`), ledger, categories });
+    assert.deepEqual(errs, []);
+  });
+}
+
+test("letter blocks in references/ pass the lint (and at least one exists)", () => {
+  const refs = readdirSync(new URL("references/", root)).filter((f) => f.endsWith(".md")).sort();
+  let blocks = 0;
+  const errs = [];
+  for (const f of refs) {
+    const text = read(`references/${f}`);
+    blocks += letterBlocks(text).length;
+    errs.push(...lintReferenceBlocks({ file: `references/${f}`, text, ledger }));
+  }
+  assert.ok(blocks >= 1, "expected the letter skeleton in references/response-templates.md to be a ```letter block");
+  assert.deepEqual(errs, []);
+});
