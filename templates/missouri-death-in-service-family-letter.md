@@ -47,8 +47,8 @@ Final pay
 Health coverage
   If you or other family members were covered by the county's health plan, that coverage ends
   on [COVERAGE END DATE]. You may be able to continue it. The plan administrator,
-  [PLAN ADMINISTRATOR NAME], will mail a separate continuation coverage (COBRA) notice that
-  explains your options and deadlines. Please keep it when it arrives.
+  [PLAN ADMINISTRATOR NAME], will send any continuation coverage (COBRA) notice that applies.
+  It explains your options and deadlines. Please keep it when it arrives.
 
 Life insurance
   [EMPLOYEE NAME] had life insurance through [INSURER NAME]. The insurer decides claims and
@@ -64,8 +64,8 @@ Deferred compensation and other accounts
   [457(B) PLAN PROVIDER, HSA TRUSTEE OR FLEXIBLE SPENDING PLAN, WITH CONTACTS, OR "None"]
 
 Workers' compensation
-  Because [EMPLOYEE NAME] died [AT WORK OR IN THE COURSE OF WORK], Missouri workers'
-  compensation benefits may be available to family members. The county's workers'
+  Because [EMPLOYEE NAME]'s death may be related to [HIS, HER OR THEIR] work, Missouri
+  workers' compensation benefits may be available to family members. The county's workers'
   compensation [CARRIER OR ADMINISTRATOR], [CARRIER NAME], and the Missouri Division of
   Workers' Compensation decide whether benefits are payable. You can reach [CARRIER NAME] at
   [PHONE]. You may also wish to speak with a lawyer of your choice.

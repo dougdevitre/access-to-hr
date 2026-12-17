@@ -3300,12 +3300,14 @@
       "claim": "COBRA covers group health plans of employers with 20 or more employees in the prior year.",
       "value": "20 or more employees in the prior year",
       "match": [
-        "20 or more employees in the prior year"
+        "20 or more employees in the prior year",
+        "employers with 20 or more employees in the prior year; references/benefits.md"
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm",
       "verified_on": "2026-12-17",
       "files": [
-        "references/benefits.md"
+        "references/benefits.md",
+        "references/death-in-service.md"
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation"
@@ -7394,14 +7396,15 @@
     },
     {
       "id": "lagers-preretirement-death-70661",
-      "claim": "Missouri LAGERS: under RSMo 70.661, if a member with 5 or more years of credited service dies before retirement while an employee, survivor benefits are paid as applicable; the surviving spouse must have been married to the member for not less than two years before the death unless the board finds the death was a non-duty accident, the service requirement is extended for a duty-related death, dependent children receive benefits when no spouse benefit is payable, and remaining accumulated contributions go to the member's designated beneficiary or estate.",
+      "claim": "Missouri LAGERS: under RSMo 70.661, if a member with 5 or more years of credited service dies before retirement while an employee, survivor benefits are paid as applicable; the surviving spouse must have been married to the member for not less than two years before the death unless the board finds the death was a non-duty accident; for a duty-related death the service requirement is extended and the spouse must have been married to the member on the date of the injury or onset of the disease that caused the death; dependent children receive benefits when no spouse benefit is payable, and remaining accumulated contributions go to the member's designated beneficiary or estate.",
       "value": "a member with 5 or more years of credited service dies before retirement while an employee",
       "match": [
-        "Missouri law (RSMo 70.661): if a member with 5 or more years of credited service dies before retirement while an employee, survivor benefits may be paid"
+        "Missouri law (RSMo 70.661): if a member with 5 or more years of credited service dies before retirement while an employee, survivor benefits may be paid",
+        "the spouse must have been married to the member on the date of the injury, or the onset of the illness, that caused the death (RSMo 70.661.3(2))"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.661",
       "verified_on": "2026-12-17",
-      "verification_note": "Verbatim, RSMo 70.661.1 (effective 28 Aug 2003): \"If a member with five or more years of credited service dies before retirement while an employee, the benefits provided in subsections 2, 3, 4 and 5 of this section shall be paid, as applicable.\" 70.661.2(1): the surviving spouse \"to whom the member was married for not less than two years immediately preceding the time of the member's death\"; 70.661.2(2): that requirement does not apply if \"the member's death was the result of an accident that did not arise out of and in the course of his or her actual performance of duty\"; 70.661.3(1): for a duty-related death, credited service includes the period to age sixty \"or the date he or she would have acquired five years of credited service, if later\"; 70.661.4: dependent children when no spouse benefit is payable; 70.661.5: the difference between accumulated contributions and allowances paid goes to the designated person or the estate.",
+      "verification_note": "Verbatim, RSMo 70.661.1 (effective 28 Aug 2003): \"If a member with five or more years of credited service dies before retirement while an employee, the benefits provided in subsections 2, 3, 4 and 5 of this section shall be paid, as applicable.\" 70.661.2(1): the surviving spouse \"to whom the member was married for not less than two years immediately preceding the time of the member's death\"; 70.661.2(2): that requirement does not apply if \"the member's death was the result of an accident that did not arise out of and in the course of his or her actual performance of duty\"; 70.661.3(1): for a duty-related death, credited service includes the period to age sixty \"or the date he or she would have acquired five years of credited service, if later\"; 70.661.4: dependent children when no spouse benefit is payable; 70.661.5: the difference between accumulated contributions and allowances paid goes to the designated person or the estate. 70.661.3(2): for a duty-related death, \"In order to be eligible for spouse benefits, the surviving spouse and the deceased member must have been married on the date of the personal injury resulting in the member's death or on the date of onset of the disease resulting in the member's death.\"",
       "files": [
         "references/death-in-service.md"
       ],
@@ -7413,11 +7416,12 @@
       "claim": "Missouri LAGERS says, for an active member's non-duty death, that the two-year marriage requirement for a surviving spouse is waived if the death was an accident, and, for a duty/job-related death, that the member does not need to be vested for survivors to receive a benefit; with no surviving spouse or dependent children, remaining contributions plus interest are refunded to the named beneficiary or estate.",
       "value": "is waived if your death was an accident",
       "match": [
-        "LAGERS says that requirement \"is waived if your death was an accident.\" For a duty-related death, LAGERS says \"you don't need to be vested for your survivors to receive a benefit.\""
+        "LAGERS says that requirement \"is waived if your death was an accident\" (RSMo 70.661.2(2))",
+        "LAGERS says \"you don't need to be vested for your survivors to receive a benefit.\""
       ],
       "source": "https://www.molagers.org/life-events/",
       "verified_on": "2026-12-17",
-      "verification_note": "Verbatim, LAGERS 'Life Events', Survivors & Beneficiaries: \"Your spouse will be eligible to receive a survivor benefit if he or she had been married to you for at least two years prior to the member's death. The two year requirement is waived if your death was an accident.\" \"For a duty/job-related death, you don't need to be vested for your survivors to receive a benefit.\" \"If, however, you made contributions to the LAGERS system, and there is no surviving spouse or dependent children, any of your remaining contributions plus interest would be refunded to your named beneficiary or estate.\" The page also says: \"It is important to notify the LAGERS office should a member or beneficiary pass away to ensure that maximum benefits have been paid.\"",
+      "verification_note": "Verbatim, LAGERS 'Life Events', Survivors & Beneficiaries: \"Your spouse will be eligible to receive a survivor benefit if he or she had been married to you for at least two years prior to the member's death. The two year requirement is waived if your death was an accident.\" \"For a duty/job-related death, you don't need to be vested for your survivors to receive a benefit.\" \"If, however, you made contributions to the LAGERS system, and there is no surviving spouse or dependent children, any of your remaining contributions plus interest would be refunded to your named beneficiary or estate.\" The page also says: \"It is important to notify the LAGERS office should a member or beneficiary pass away to ensure that maximum benefits have been paid.\" For a duty/job-related death: \"Your spouse would be eligible to receive a survivor benefit if he or she was married to you at the onset of your injury or illness that caused your death.\"",
       "files": [
         "references/death-in-service.md"
       ],
