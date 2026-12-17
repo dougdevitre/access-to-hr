@@ -22,8 +22,8 @@ technology stack optimization, and how to evaluate new HR tech — including AI 
 | EAP | Optum, ComPsych, Magellan Health | No integration; referral tracking only |
 | LMS (if external) | Cornerstone, Bridge, TalentLMS | Bidirectional: employees + completions |
 | I-9 / E-Verify | I9Advantage, Tracker I-9, WorkBright | May integrate with Workday onboarding |
-| Applicant Tracking (supplement) | NeoGov (most common in govt), Governmentjobs.com | Bidirectional or replace with Workday Recruiting |
-| Compensation Benchmarking | Mercer, Willis Towers Watson, SUTA/public salary surveys | Manual data pull |
+| Applicant Tracking (supplement) | NeoGov / GovernmentJobs.com | Bidirectional or replace with Workday Recruiting |
+| Compensation Benchmarking | Mercer, Willis Towers Watson, public-sector salary surveys | Manual data pull |
 | Payroll (if separate) | Tyler Munis, SAP, Oracle | Bidirectional payroll feed |
 | Time Clock Hardware | Kronos (UKG), Swipeclock, ADP | Integration with Workday Time |
 | Survey / Engagement | Qualtrics, Culture Amp, Gallup | Manual or API integration |
@@ -50,7 +50,7 @@ Maintain a vendor registry spreadsheet or in your procurement system:
 | Integration Status | How data flows between vendor and Workday |
 | SLA / Uptime | Key performance guarantees |
 | Data Classification | What county data the vendor holds (PHI, PII, financial) |
-| BAA Required | Business Associate Agreement (if PHI involved) |
+| BAA Required | Business Associate Agreement, where the vendor handles protected health information for a HIPAA covered entity such as the county's group health plan; the assurances must be in a written contract or other written arrangement (45 CFR 164.502(e)) |
 | Security Certification | SOC 2 Type II, ISO 27001, etc. |
 
 ### Annual Vendor Review
@@ -66,9 +66,9 @@ For each significant HR vendor:
 
 ## NeoGov / GovernmentJobs.com
 
-NeoGov is the most widely used applicant tracking and NEOGOV system in government. Many counties
-use it for recruiting because it integrates with state civil service systems and is familiar to
-government job seekers.
+NeoGov is an applicant tracking system widely used in government. Many counties use it for
+recruiting because of its civil service features and because government job seekers know
+GovernmentJobs.com. Confirm any integration with your state or civil service systems with the vendor.
 
 ### NeoGov + Workday Integration
 
@@ -83,8 +83,8 @@ If your county uses both:
 | Factor | NeoGov Advantage | Workday Recruiting Advantage |
 |---|---|---|
 | Civil service / eligibility list management | Strong | Limited |
-| Integration with state testing systems | Yes | No |
-| Job seeker familiarity (govt) | High | Low |
+| Integration with state testing systems | Ask vendor | Ask vendor |
+| Job seeker familiarity (govt) | Often high | Varies |
 | Cost | Additional license | Included in Workday |
 | Single platform (no double entry) | No | Yes |
 | Reporting and analytics | Limited | Strong |
@@ -98,11 +98,11 @@ Counties without civil service testing → consider migrating to Workday Recruit
 
 ### Key Compliance Requirements
 
-Background check vendors are regulated by the **Fair Credit Reporting Act (FCRA)**:
-- Require signed authorization from applicant before ordering check
-- Provide pre-adverse action notice if planning to deny based on results
-- Provide adverse action notice if denying (with copy of report + Summary of Rights)
-- Allow applicant time to dispute inaccuracies (typically 5 business days minimum)
+Background checks from a consumer reporting agency are covered by the **Fair Credit Reporting Act (FCRA)**:
+- Before ordering: a clear written disclosure, in a stand-alone document, that a report may be obtained, and the applicant's written authorization (15 U.S.C. 1681b(b)(2))
+- Before any adverse action based on the report: give the applicant a copy of the report and the written summary of rights (15 U.S.C. 1681b(b)(3)) — the "pre-adverse action" step
+- After the adverse action: give notice of it, the consumer reporting agency's contact details, a statement that the agency did not make the decision, and notice of the right to a free copy within 60 days and to dispute accuracy (15 U.S.C. 1681m(a))
+- Allow time between the pre-adverse and final steps for the applicant to respond. The statute text read does not set a number of days; set your waiting period with the county counselor
 
 ### Workday Integration with Background Check Vendor
 
@@ -114,16 +114,18 @@ Most major vendors (HireRight, Sterling) have Workday integrations:
 
 ### Turnaround Time SLAs
 
-Negotiate SLAs with your vendor:
-- Standard check (criminal, employment verification): 3–5 business days
-- Law enforcement (with psychological eval): 30–45 days total
-- Credit check (if applicable): 1–2 days
+Negotiate SLAs with your vendor for each check type (standard criminal and employment
+verification, law enforcement background with psychological evaluation, credit check if used).
+Base the targets on the vendor's own reported turnaround and your past experience; the county
+has no published benchmark to rely on here.
 
 ---
 
 ## EAP (Employee Assistance Program) Management
 
 ### What to Look for in an EAP Contract
+
+The "Standard" and "Better" columns are planning assumptions for comparing bids, not published benchmarks.
 
 | Feature | Standard | Better |
 |---|---|---|
@@ -136,18 +138,18 @@ Negotiate SLAs with your vendor:
 | Legal consultation | Basic | Full access |
 | Work-life services | Basic | Child care referrals, elder care |
 | Reporting | Basic utilization | Department-level (anonymous) |
-| Cost (PEPM) | $1.50–$3.00/employee/month | $3.00–$6.00 |
+| Cost (PEPM) | Get quotes; compare per-employee-per-month price against services included | — |
 
 ### EAP Utilization Reports
 
 Request quarterly from your EAP:
 - Total utilization rate (number of employees using services / total eligible)
-- Anonymous utilization by department (if 10+ users — anonymity threshold)
+- Anonymous utilization by department (only above a minimum group size you set with the EAP, to protect anonymity)
 - Issues categories (work stress, family, financial, substance use) — no names
 - Critical incident activations and responses
 
 > Use EAP utilization data to identify departments or periods of elevated stress. A department
-  with 3x normal EAP utilization may have a management or workload problem.
+  with utilization well above the county's normal level may have a management or workload problem.
 
 ---
 
@@ -159,7 +161,7 @@ AI is rapidly entering HR practice. County HR leaders need to evaluate these too
 
 | Application | Vendors | Considerations |
 |---|---|---|
-| Resume screening | Workday AI, HireVue, Eightfold | Bias risk; EEOC guidance on AI screening; require human review |
+| Resume screening | Workday AI, HireVue, Eightfold | Bias risk; check eeoc.gov for any current EEOC technical assistance; require human review |
 | Job description writing | Workday AI, Textio, ChatGPT | Review for exclusionary language; ensure ADA-compliant |
 | Chatbot / HR self-service | Various | Good for routine FAQs; must not give inaccurate policy guidance |
 | Predictive attrition | Workday Illuminate, Qualtrics | Privacy concerns; use to guide retention — not punish employees |
@@ -174,10 +176,10 @@ AI is rapidly entering HR practice. County HR leaders need to evaluate these too
 Before adopting any AI HR tool:
 
 - [ ] **Bias audit**: Has the vendor conducted a bias audit? Can they provide results?
-- [ ] **EEOC compliance**: Does the tool comply with current EEOC guidance on AI in employment decisions?
+- [ ] **Anti-discrimination review**: Has the county counselor reviewed the tool against federal and Missouri anti-discrimination law and any current EEOC technical assistance?
 - [ ] **Data privacy**: What employee data does the tool ingest? Is it stored in the US? Is it used to train the vendor's model?
 - [ ] **County data ownership**: County owns its data; vendor cannot use county employee data for model training
-- [ ] **Transparency**: Can the tool explain its recommendations? (Explainability requirement for adverse employment decisions)
+- [ ] **Transparency**: Can the tool explain its recommendations? (Important if an adverse employment decision is challenged)
 - [ ] **Human review requirement**: AI should augment human decisions, not replace them — especially for adverse actions
 - [ ] **IT security**: Vendor must meet county cybersecurity standards; SOC 2 Type II minimum
 - [ ] **Legal review**: County counselor should review AI vendor terms before contract
@@ -222,10 +224,22 @@ Before purchasing any new HR technology:
 
 | KPI | Target | Source |
 |---|---|---|
-| Vendor SLA compliance | >99% uptime for critical systems | IT monitoring |
+| Vendor SLA compliance | Meets contracted uptime for critical systems | IT monitoring |
 | Integration error rate (weekly) | <1% per integration run | Integration monitoring log |
-| Background check turnaround time | <5 days (standard) | Vendor SLA report |
-| EAP utilization rate | >5% (indicates access; not stigma) | EAP quarterly report |
-| HR technology spend as % of HR budget | Track trend; 10–20% of HR budget | Finance + HR budget |
+| Background check turnaround time | Meets negotiated SLA | Vendor SLA report |
+| EAP utilization rate | Track trend; set a local target | EAP quarterly report |
+| HR technology spend as % of HR budget | Track trend; set a local target | Finance + HR budget |
 | Contracts auto-renewing without review | 0 | Vendor registry |
 | Vendors without current SOC 2 | 0 (for vendors holding PII) | Security review |
+
+Targets are local choices, not published benchmarks.
+
+---
+
+## Sources
+
+Checked 2026-12-17.
+
+- 15 U.S.C. 1681b (FCRA permissible purposes; employment reports), 2024 edition, read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681b?link-type=html
+- 15 U.S.C. 1681m (FCRA adverse action duties), 2024 edition, read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681m?link-type=html
+- 45 CFR 164.502 (HIPAA uses and disclosures; business associates), annual edition 2025-10-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/45/164?sectionnum=502&year=mostrecent

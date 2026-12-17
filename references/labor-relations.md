@@ -8,8 +8,10 @@ must be configured to reflect the current MOU — not HR's preference, not past 
 a prior MOU. Labor relations missteps trigger grievances, unfair labor practice (ULP) charges,
 and arbitration.
 
-> ⚠️ LEGAL NOTE: Collective bargaining is governed by Missouri public sector labor law
-  (RSMo § 105.500–105.530), federal law where applicable, and the specific MOU language.
+> ⚠️ LEGAL NOTE: Collective bargaining is governed by the Missouri Constitution (art. I, § 29),
+  Missouri public sector labor law (RSMo § 105.500–105.530), Missouri case law, and the specific
+  MOU language. The federal National Labor Relations Act does not cover a county: its definition
+  of "employer" excludes any State or political subdivision (29 U.S.C. 152(2)).
   All bargaining strategy and ULP responses must involve the county counselor or labor counsel.
   This guide covers the operational/Workday dimensions — not bargaining strategy.
 
@@ -17,21 +19,31 @@ and arbitration.
 
 ## Missouri Public Sector Labor Law
 
-### Governing Statute
-**RSMo § 105.500–105.530** — Missouri Public Sector Labor Relations Act
+### Governing Law
+**Missouri Constitution, art. I, § 29** — "employees shall have the right to organize and to
+bargain collectively through representatives of their own choosing."
 
-### Key Provisions
+**RSMo § 105.500–105.530** — Missouri public sector labor law. The Revisor of Statutes notes
+that the 2018 amendments (H.B. 1413) were held invalid in *Missouri National Education
+Association v. Missouri Department of Labor and Industrial Relations*, 623 S.W.3d 585 (Mo. banc
+2021), and shows the 1967 text of sections 105.520–105.530 alongside. Confirm with the county
+counselor which version of each section applies.
+
+### Key Provisions (as read in the statute text)
 
 | Provision | Summary |
 |---|---|
-| Right to organize | Public employees may form and join labor organizations |
-| Duty to bargain | County must bargain in good faith over wages, hours, and conditions |
-| No strike | Public employees prohibited from striking |
-| Impasse resolution | Mediation through State Board of Mediation; no binding arbitration mandate in MO |
-| ULP process | Unfair labor practice charges filed with State Board of Mediation |
-| Recognition | Union certified as exclusive representative through election or card check |
+| Right to organize | Public employees may form and join labor organizations and present proposals on salaries and other conditions of employment; no discharge or discrimination for doing so (RSMo 105.510). **The statute excepts police, deputy sheriffs, Missouri State Highway Patrol, Missouri National Guard and teachers** (RSMo 105.510); how the constitutional right applies to those groups is a question for the county counselor |
+| Meet and confer | The public body must "meet, confer and discuss" proposals with the exclusive bargaining representative; results are put in writing and presented to the governing body for adoption, modification or rejection (RSMo 105.520, 1967 text). Whether there is also a duty to bargain in good faith toward a binding agreement comes from Missouri case law — ask the county counselor |
+| Strikes | The law does not grant covered employees a right to strike (RSMo 105.530). The Revisor's annotations cite Missouri cases treating public employee strikes as illegal; confirm with counsel |
+| Impasse resolution | The sections reviewed (105.500–105.530) set no impasse procedure and no binding interest arbitration. Follow any MOU impasse clause and consult counsel |
+| Unit and representation disputes | The State Board of Mediation resolves issues of appropriate bargaining units and majority representative status, with appeal to circuit court (RSMo 105.525) |
+| Unfair labor practice process | The sections reviewed do not set a ULP charge procedure. Ask the county counselor how retaliation or interference claims are brought in Missouri |
 
-### What Must Be Bargained ("Mandatory Subjects")
+### Topics Commonly Covered in MOUs
+
+RSMo 105.510 and 105.520 speak of "salaries and other conditions of employment." Which topics
+the county must discuss is a question for the county counselor; MOUs commonly cover:
 
 - Wages and salary schedules
 - Hours of work (schedules, shifts, overtime rules)
@@ -51,7 +63,8 @@ Most MOUs include a management rights clause preserving the county's right to:
 - Discipline for just cause
 
 > Management rights are not unlimited — exercise of rights that affects wages, hours, or
-  conditions may trigger the duty to bargain before implementation (i.e., notice and meet-and-confer).
+  conditions may require notice and meet-and-confer before implementation under the MOU or
+  Missouri law (RSMo 105.520). Ask the county counselor before acting.
 
 ---
 
@@ -124,22 +137,26 @@ At minimum, maintain a grievance log with:
 
 ### Statute of Limitations for Grievances
 
-Most MOUs require the grievance to be filed within **5–10 calendar days** of the incident or
-when the employee should have known about it. HR must know and enforce this timeline — late
-grievances may be dismissed.
+Each MOU sets its own filing window (often short, counted from the incident or from when the
+employee should have known about it). HR must know and apply each MOU's timeline — late
+grievances may be dismissed if the MOU allows it.
 
 ---
 
 ## Unfair Labor Practice (ULP) Prevention
 
-### Common County Government ULPs
+### Common County Government ULP Risks
+
+The labels below come from private-sector (NLRA) practice and are used here as a checklist of
+risky actions. Whether a given action is unlawful for a Missouri county depends on Missouri law
+(see RSMo 105.510) and the MOU — ask the county counselor.
 
 | Action | ULP Risk | Prevention |
 |---|---|---|
-| Making a change to wages/hours without bargaining | Failure to bargain — most common ULP | Trigger notice + meet-and-confer before any policy change affecting represented employees |
+| Making a change to wages/hours without bargaining | Failure to meet and confer — a frequent source of disputes | Trigger notice + meet-and-confer before any policy change affecting represented employees |
 | Threatening employees who engage in protected activity | Interference with organizing rights | Manager training; zero tolerance |
 | Bypassing the union to deal directly with employees on bargaining topics | Surface bargaining / bypass | All communication on mandatory subjects goes through the union table |
-| Denying Weingarten rights (union rep at investigative interview) | ULP | Train all supervisors on Weingarten |
+| Denying a requested union rep at an investigative interview where the MOU, policy or Missouri law gives one | Grievance; possible legal claim | Train all supervisors (see the Weingarten card below) |
 | Retaliating against a union steward for their representation activities | Discrimination | Document all actions; consult legal before any discipline of a steward |
 | Unilaterally changing past practice | Failure to bargain | Before changing any longstanding practice affecting represented employees, notice union and meet-and-confer |
 
@@ -147,9 +164,9 @@ grievances may be dismissed.
 
 Before implementing any policy that could affect wages, hours, or conditions for represented employees:
 
-1. Provide written notice to the union (typically 30 days)
+1. Provide written notice to the union (use the MOU's notice period; if none, set a reasonable one with counsel)
 2. Offer to meet and confer (discuss, but not necessarily agree)
-3. If union requests bargaining, you must bargain before implementing
+3. If the union asks to bargain, check the MOU and ask the county counselor before implementing
 4. Document all communications in the labor relations file
 
 ---
@@ -184,7 +201,7 @@ When the union proposes a wage increase, Workday data enables accurate costing:
 
 ## Multi-Unit Environments
 
-Most county governments have multiple bargaining units. Common structure:
+Many county governments have multiple bargaining units. Common structure:
 
 | Unit | Union | Key Issues |
 |---|---|---|
@@ -206,27 +223,26 @@ Most county governments have multiple bargaining units. Common structure:
 
 > Print this and include in manager onboarding.
 
-**What they are:** Union employees have the right to have a union representative present at any investigative interview they reasonably believe could result in discipline.
+**Where the right comes from:** *NLRB v. J. Weingarten, Inc.*, 420 U.S. 251 (1975), a
+private-sector case under the National Labor Relations Act. The NLRA does not cover a county
+(29 U.S.C. 152(2)), so for county employees a similar right exists only if the MOU, county
+policy or Missouri law provides it. Check the MOU and ask the county counselor. Many counties
+follow the Weingarten practice below as policy.
 
-**When they apply:** Any interview conducted by a supervisor or HR where the employee could reasonably believe discipline might result.
+**What the Supreme Court described (private sector):**
+- The right applies to an investigatory interview the employee reasonably believes will result in discipline, measured by objective standards — not to run-of-the-mill conversations such as instructions, training or corrections of work technique
+- The right arises only when the employee requests representation; the employee may choose to go ahead without a rep
+- Exercise of the right may not interfere with legitimate employer prerogatives: the employer may decline to hold the interview and act on information from other sources, leaving the employee to choose between an interview without a rep or no interview
 
-**Trigger:** Employee must request the representative — the employer does not have to offer proactively (though best practice is to advise the employee of the right).
-
-**What happens when requested:**
-- Allow the employee to contact their union rep
+**Practical steps when a rep is requested (follow your MOU):**
+- Allow the employee to contact their union rep, or end the interview and proceed on other information
 - Give the rep a brief explanation of the subject matter
-- Allow the rep to clarify questions and assist the employee
-- The rep cannot answer questions for the employee or obstruct the interview
+- Let the rep assist and clarify; do not let the interview be obstructed
 
-**What happens if you deny the request:**
-- Employee can refuse to answer without their rep
-- County commits a ULP
-- Investigation results may be unusable in discipline proceedings
+**Situations to check with the county counselor and the MOU:** witness-only interviews,
+meetings only to deliver a decision already made, and routine performance reviews.
 
-**What Weingarten does NOT require:**
-- A rep present at a witness interview (non-investigative)
-- A rep at a termination notification (decision already made)
-- A rep at a performance review (not an investigation)
+**Advising employees of the right:** not required by *Weingarten* itself; some MOUs require it.
 
 ---
 
@@ -236,10 +252,10 @@ Most county governments have multiple bargaining units. Common structure:
 |---|---|---|
 | 90 days before MOU expiration | Begin preparation for negotiations | Pull costing data from Workday; identify county priorities |
 | 60 days before expiration | Open negotiations (or per MOU notice requirement) | First bargaining session |
-| MOU expiration | If no agreement: status quo or impasse | Notify State Board of Mediation if impasse |
+| MOU expiration | If no agreement: status quo or impasse | Follow the MOU's impasse clause; consult counsel |
 | MOU ratification | New contract signed | Immediate Workday config audit (see above) |
 | Annually (January) | Review all grievance outcomes | Update training; identify patterns |
-| Annually (March) | Update manager Weingarten training | Incorporate any new case law |
+| Annually (March) | Update manager Weingarten training | Incorporate any MOU or Missouri law changes |
 
 ---
 
@@ -247,10 +263,27 @@ Most county governments have multiple bargaining units. Common structure:
 
 | KPI | Target | Source |
 |---|---|---|
-| ULP charges filed | 0 per year | State Board of Mediation records |
+| ULP charges or legal claims filed | 0 per year | Labor relations log; county counselor |
 | Grievances filed per 100 represented employees | <5/year | Grievance log |
 | Grievances resolved at Step 1 or 2 | >70% | Grievance log |
 | Arbitrations lost | <30% of cases that go to arbitration | Grievance log |
 | Workday config updated within 30 days of MOU ratification | 100% | HR project log |
 | Manager Weingarten training completion | 100% of supervisors annually | Learning campaign report |
 | MOU compliance audit completed within 60 days of ratification | Yes/No | HR project log |
+
+Targets are local choices, not published benchmarks. Set them from your own grievance history.
+
+---
+
+## Sources
+
+Checked 2026-12-17.
+
+- Missouri Constitution art. I, § 29, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=I%20%20%20%2029
+- RSMo 105.500 (definitions, with Revisor's note on the 2021 decision), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.500
+- RSMo 105.510 (right to join; exceptions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.510
+- RSMo 105.520 (meet, confer and discuss), 1967 text, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.520&bid=5612
+- RSMo 105.525 (State Board of Mediation; units and representation), 1967 text, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.525&bid=5613
+- RSMo 105.530 (no right to strike granted), 1967 text, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.530&bid=5614
+- 29 U.S.C. 152(2) (NLRA employer definition), 2024 edition, read 2026-12-17: https://www.govinfo.gov/link/uscode/29/152?link-type=html
+- NLRB v. J. Weingarten, Inc., 420 U.S. 251 (1975), read 2026-12-17: https://www.govinfo.gov/link/usreports/420/251

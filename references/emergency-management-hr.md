@@ -25,12 +25,12 @@ In most counties, the EOC is activated during declared emergencies. HR's EOC fun
 ### NIMS/ICS Requirements
 
 Most county HR directors and key HR staff should complete:
-- ICS-100: Introduction to Incident Command System
-- ICS-200: Basic Incident Command System
-- ICS-700: National Incident Management System (NIMS)
-- ICS-800: National Response Framework
+- Introduction to the Incident Command System (100-level)
+- Basic Incident Command System (200-level)
+- National Incident Management System (NIMS) introduction (700-level)
+- National Response Framework introduction (800-level)
 
-These are free online at training.fema.gov and typically take 1–2 hours each.
+These are offered online through FEMA's Emergency Management Institute. `[VERIFY: current course numbers (IS-/ICS-), titles, cost and length — training.fema.gov]`
 
 ---
 
@@ -80,12 +80,12 @@ When the county closes or restricts operations:
 ### Disaster Leave (If Offered)
 
 Some counties allow employees affected by the disaster (home damage, family care) additional paid leave:
-- Typically 1–5 days authorized by CAO or board action
+- A set number of days (a local policy choice) authorized by CAO or board action
 - Configure in Workday as a one-time leave event triggered by an emergency declaration
 
 ### Voluntary Emergency Response Leave
 
-Missouri's civil defense law (RSMo Chapter 44) governs state emergency response. Some provisions may apply to employees who are licensed emergency responders (firefighters, EMTs, medical professionals) volunteering during a disaster.
+**Missouri:** the state emergency management law (RSMo 44.010–44.130) creates the State Emergency Management Agency (RSMo 44.020), sets the governor's emergency powers (RSMo 44.100) and sets up a SEMA disaster volunteer program for licensed architects and engineers, certified building inspectors, construction contractors and equipment operators (RSMo 44.023). The sections reviewed do not say whether a county must give leave to employees who volunteer during a disaster. Ask the county counselor before setting a volunteer-leave rule.
 
 ---
 
@@ -93,11 +93,11 @@ Missouri's civil defense law (RSMo Chapter 44) governs state emergency response.
 
 ### Hazard Pay
 
-Hazard pay is additional compensation for work performed in hazardous conditions. Not required by FLSA but may be required by MOU or authorized by county policy during emergency.
+Hazard pay is additional compensation for work performed in hazardous conditions. The U.S. Department of Labor says the FLSA does not address hazard pay (DOL, Hazard Pay topic page), so it is not required by the FLSA, but it may be required by MOU or authorized by county policy during an emergency. When it is paid, a premium for hazardous, arduous or dirty work must be included in the regular rate used to compute overtime (29 CFR 778.207(b)).
 
-Common hazard pay structures:
-- Flat dollar amount per hour worked in hazardous conditions (e.g., +$5/hr)
-- Percentage premium on base pay (e.g., +25% for specific assignments)
+Common hazard pay structures (amounts are local choices, not benchmarks):
+- Flat dollar amount per hour worked in hazardous conditions
+- Percentage premium on base pay for specific assignments
 
 #### Workday Configuration
 
@@ -119,9 +119,9 @@ If hazard pay is authorized during the emergency:
 
 During disasters, overtime is frequently unavoidable. Key rules:
 
-- Non-exempt employees: FLSA overtime applies regardless of emergency
-- Public safety employees: FLSA § 7(k) thresholds apply
-- No FLSA exception for emergency conditions — overtime must be paid
+- Non-exempt employees: plan on FLSA overtime (29 U.S.C. 207) being owed during an emergency, and include any hazard premium in the regular rate (29 CFR 778.207(b))
+- Fire protection and law enforcement employees on a 7(k) work period: overtime starts after the 7(k) maximum (29 U.S.C. 207(k); for example, 212 hours for fire and 171 hours for law enforcement in a 28-day period, 29 CFR 553.230)
+- If anyone suggests an emergency exception, volunteer arrangement or mutual-aid rule changes overtime, get the county counselor's answer in writing first
 
 #### Workday Time Tracking During Emergency
 
@@ -138,9 +138,18 @@ During an emergency, normal time-entry workflows may be disrupted. Options:
 ## FEMA Public Assistance — HR Documentation Requirements
 
 If the county receives FEMA Public Assistance grants after a federally declared disaster,
-FEMA requires extremely detailed documentation of labor costs.
+labor costs must be documented in detail. FEMA's allowable-cost rule points to the federal cost
+principles in 2 CFR part 200, subpart E (44 CFR 206.228). Those principles require payroll
+charges to rest on records that accurately reflect the work performed, show how pay is split
+among activities, and, for nonexempt employees, show total hours worked each day
+(2 CFR 200.430(g)).
 
-### What FEMA Requires
+**Force account labor:** for emergency protective measures, the straight-time pay of
+permanently employed staff is not eligible, except for host-state evacuation and sheltering
+costs (44 CFR 206.228(a)(2)(iii)), so for that work the overtime records carry the claim. Get the current FEMA Public Assistance program guide from
+your FEMA PA coordinator or SEMA before the disaster.
+
+### Records to Keep
 
 For every employee who worked on the disaster:
 - **Name and title**
@@ -160,10 +169,10 @@ During the emergency:
 
 | Error | Impact | Prevention |
 |---|---|---|
-| Missing supervisor signature on timesheet | Ineligible for reimbursement | Require all timesheets to have supervisor sign-off |
-| Hours not attributed to specific FEMA project | FEMA disallows the cost | Establish project codes before work begins |
+| Missing supervisor signature on timesheet | Weaker support; risk of disallowance | Require all timesheets to have supervisor sign-off |
+| Hours not attributed to specific FEMA project | Risk that the cost is disallowed | Establish project codes before work begins |
 | Including unrelated work in FEMA claim | Audit finding; repayment | Train supervisors on what qualifies |
-| No description of work performed | Disallowed | Require brief description on all FEMA-coded time |
+| No description of work performed | Risk of disallowance | Require brief description on all FEMA-coded time |
 | Overtime calculated incorrectly | Disallowed or underclaimed | Workday calculates; verify against FEMA requirements |
 
 > FEMA audit risk is significant. Engage your county emergency management office and FEMA
@@ -191,7 +200,7 @@ If an employee's home or family is affected by the disaster:
 
 Following a major disaster (especially one involving employee deaths, community casualties, or traumatic response):
 - Activate CISM (Critical Incident Stress Management) team
-- Schedule group debriefing within 24–72 hours
+- Schedule group debriefing on the timing your CISM team or EAP provider recommends
 - Notify EAP of elevated need
 - Provide information about ongoing counseling resources
 - Track employee leave during recovery period — spikes in sick leave post-disaster are a sign of need
@@ -219,7 +228,7 @@ Following a major disaster (especially one involving employee deaths, community 
 - [ ] HR Director and backup have mobile access to Workday (mobile app)
 - [ ] Payroll Director and HR Director have each other's personal cell numbers
 - [ ] FEMA project code setup procedure documented
-- [ ] IT has offline backup of Workday data (part of Workday's SLA — verify)
+- [ ] IT has an offline backup of critical Workday data (check what your Workday contract covers)
 - [ ] Employee emergency alert system (text/phone) configured and tested
 
 ---
@@ -234,3 +243,20 @@ Following a major disaster (especially one involving employee deaths, community 
 | Employee welfare accountability (all employees) | 100% accounted for within 24 hrs | EOC records |
 | EAP activation within 72 hours of major event | Yes | HR/EAP log |
 | Hazard pay activation within 24 hours of authorization | Yes | Workday compensation records |
+
+Targets are local choices, not published benchmarks.
+
+---
+
+## Sources
+
+- RSMo 44.010 (definitions, scope 44.010–44.130), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=44.010
+- RSMo 44.020 (SEMA created), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=44.020
+- RSMo 44.023 (disaster volunteer program), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=44.023
+- RSMo 44.100 (governor's emergency powers), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=44.100
+- U.S. Department of Labor, Hazard Pay, read 2026-12-17: https://www.dol.gov/general/topic/wages/hazardpay
+- 29 CFR 778.207 (premiums in regular rate), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/778?sectionnum=207&year=mostrecent
+- 29 U.S.C. 207 (FLSA overtime, including 7(k)), 2024 edition, read 2026-12-17: https://www.govinfo.gov/link/uscode/29/207?link-type=html
+- 29 CFR 553.230 (7(k) maximum hours), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=230&year=mostrecent
+- 44 CFR 206.228 (FEMA allowable costs; force account labor), annual edition 2025-10-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/44/206?sectionnum=228&year=mostrecent
+- 2 CFR 200.430 (documentation of personnel expenses), annual edition 2026-01-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/2/200?sectionnum=430&year=mostrecent

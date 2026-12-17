@@ -2,7 +2,7 @@
 
 ## Overview
 
-Personnel costs are usually the largest part of a county's operating budget. That makes HR
+Personnel costs are often the largest part of a county's operating budget. That makes HR
 and Finance partners: HR owns the position, pay and benefits data; Finance owns the budget,
 position control and the fund structure. Most budget surprises come from the gap between the
 two — a position funded at the wrong step, a benefit rate that changed mid-year, or overtime
@@ -18,7 +18,7 @@ that nobody forecast.
 | Scheduled increases | Step increases, MOU increases, merit pool | Effective dates matter — partial-year cost |
 | Overtime | Prior 3 years by department, adjusted for vacancies and events | Separate public safety |
 | Employer taxes | Social Security/Medicare where applicable, unemployment | `[CHECK LOCALLY: whether your county's positions are covered by Social Security under the state's Section 218 agreement (RSMo 105.300–105.430)]` |
-| Retirement | LAGERS (**Missouri**) or other plan employer rate × covered payroll | Rates set by the plan; confirm each year |
+| Retirement | LAGERS (**Missouri**) or other plan employer rate × covered payroll | LAGERS (Missouri Local Government Employees' Retirement System, RSMo 70.605) — its board certifies each employer's contribution annually, payable in the employer's next fiscal year that begins six months or more after certification (RSMo 70.730); confirm each year |
 | Health and other benefits | Employer premium share × enrolled tiers | Use renewal rates; plan for mid-year changes |
 | Workers' compensation | Pool or carrier premium | See references/workers-compensation.md |
 | Leave payouts | Retirements and separations expected | Large one-time costs; estimate from eligibility |
@@ -119,9 +119,20 @@ Labor proposal costing: see references/labor-relations.md.
 
 | KPI | Target | Source |
 |---|---|---|
-| Personnel spend vs. budget | Within ±2% | Finance |
+| Personnel spend vs. budget | Within a tolerance set locally (for example, ±2%) | Finance |
 | Position control mismatches | 0 after reconciliation | Reconciliation log |
 | Overtime as % of payroll by department | Track trend; set local target | Payroll results |
 | Turnover cost estimate updated | Annually | HR analytics |
 | Board requests with full multi-year costing | 100% | Board packet review |
 | Accrued leave liability | Track trend | Finance year-end |
+
+Targets are local choices, not published benchmarks.
+
+---
+
+## Sources
+
+Checked 2026-12-17.
+
+- RSMo 70.605 (Missouri Local Government Employees' Retirement System created), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.605
+- RSMo 70.730 (LAGERS employer contributions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.730

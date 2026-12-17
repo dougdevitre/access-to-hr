@@ -33,8 +33,8 @@ create confusion, grievances, and EEOC exposure.
 | Month | Communication | Channel | Audience |
 |---|---|---|---|
 | January | New year HR priorities; any policy updates | Email + manager cascade | All employees |
-| January | W-2 distribution notice | Workday inbox + email | All employees |
-| February | OSHA 300A posting reminder | Manager cascade; bulletin boards | All departments |
+| January | W-2 distribution notice (W-2s must be furnished by January 31 — 26 CFR 31.6051-1(d)(1)) | Workday inbox + email | All employees |
+| February | Injury summary posting reminder (see note below) | Manager cascade; bulletin boards | All departments |
 | March | Performance review cycle launch | Workday inbox + manager briefing | Managers + employees |
 | April | EAP awareness (stress awareness month) | Email + intranet | All employees |
 | April | Merit cycle opening (if spring cycle) | Workday + email | Managers |
@@ -43,12 +43,16 @@ create confusion, grievances, and EEOC exposure.
 | July | Mid-year performance check-in reminder | Workday inbox | Managers |
 | August | Open enrollment preparation | Manager briefing | Managers |
 | September | Open enrollment LAUNCH | Workday inbox + email + bulletin boards + roll call | All employees |
-| September | EEO-4 employee self-identification campaign | Workday inbox + email | All employees |
+| September | EEO-4 employee self-identification campaign (see note below) | Workday inbox + email | All employees |
 | October | Open enrollment closes + confirmation notices | Workday inbox | All employees |
 | October | Year-end performance review launch | Workday inbox + manager briefing | Managers + employees |
 | November | Leave balance reminder (use-it-or-lose-it warnings if applicable) | Workday inbox + email | All employees |
 | December | Year-end HR updates; holiday schedule | Email + manager cascade | All employees |
 | December | Merit cycle (if winter cycle) | Workday + email | Managers |
+
+**Notes on the legal items:**
+- **OSHA 300A:** where the federal rule applies, the annual summary is posted from February 1 to April 30 (29 CFR 1904.32(b)(6)). The federal OSH Act's definition of "employer" excludes a State or political subdivision of a State (29 U.S.C. 652(5)), so ask the county counselor or your workers' compensation pool whether the posting applies to your county; posting it anyway is a reasonable practice.
+- **EEO-4:** every political jurisdiction with 15 or more employees must keep the records needed for the EEO-4 report (29 CFR 1602.30). Jurisdictions with 100 or more employees (and others the EEOC asks) file the EEO-4 every two years (29 CFR 1602.32). Confirm the current filing year and deadline with the EEOC before each cycle; the September timing above is a planning choice.
 
 ---
 
@@ -154,8 +158,8 @@ If your county conducts an annual engagement survey:
 
 **Frequency**: Annual (or biennial for small counties)
 **Vendor options**: Gallup, Qualtrics, Culture Amp, or county-built (Google Forms for small orgs)
-**Length**: 20–30 questions; response time ≤10 minutes
-**Anonymity**: Must be anonymous to get honest responses; report results at department level (10+ respondents) only
+**Length**: Short enough to finish in one sitting; set the question count locally and test the completion time
+**Anonymity**: Must be anonymous to get honest responses; report department results only above a minimum group size you set in advance (a local choice)
 
 **Core dimensions to measure:**
 - Manager effectiveness
@@ -219,3 +223,17 @@ Workday has a built-in recognition feature (in some configurations):
 | HR email open rate | >60% | Email analytics (if tracked) |
 | Workday adoption rate | >85% self-service | Workday audit log |
 | Employee recognition participation | >50% of employees give or receive recognition | Workday recognition report |
+
+Targets are local choices, not published benchmarks. Set them from your own baseline.
+
+---
+
+## Sources
+
+Checked 2026-12-17.
+
+- 26 CFR 31.6051-1 (W-2 furnishing deadline), annual edition 2025-04-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/26/31?sectionnum=6051-1&year=mostrecent
+- 29 CFR 1904.32 (OSHA annual summary posting), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1904?sectionnum=32&year=mostrecent
+- 29 U.S.C. 652 (OSH Act definitions), 2024 edition, read 2026-12-17: https://www.govinfo.gov/link/uscode/29/652?link-type=html
+- 29 CFR 1602.30 (EEO-4 records), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1602?sectionnum=30&year=mostrecent
+- 29 CFR 1602.32 (EEO-4 filing), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1602?sectionnum=32&year=mostrecent
