@@ -12,8 +12,23 @@ see when a rule or figure changed. Dates are when the change was made in this re
   deadline; $2,000 KHRC cap), KORA (salaries open, personnel records closed, 3 business days),
   records preservation, new hire reporting, leave laws, workers' compensation, KPERS and KP&F
   (including working after retirement), PEERA (counties only if they elect in) and KS-CPOST.
-  Rules whose reach to counties is unclear are routed to the county counselor; 11 items remain
+  Rules whose reach to counties is unclear are routed to the county counselor; 10 items remain
   `[VERIFY]`.
+- **Kansas file audit:** an independent check of every statement against the statute text
+  found 57 issues, all now fixed. The substantive ones:
+  - KAAD "regarded as" disability coverage excludes impairments that are transitory **or**
+    minor (the file had copied the ADA's "and").
+  - The 40-hour annual training rule applies to full-time officers only.
+  - The PEERA 14-day impasse rule is a required term of a memorandum of agreement, not a
+    general rule.
+  - Wage deductions by signed agreement (any paycheck) are now separate from final-pay
+    withholding after written notice.
+  - Accrued vacation promised by policy is treated as earned wages at separation (case
+    annotations to K.S.A. 44-313 and 44-315).
+  - Workers' comp notice and reporting triggers corrected (44-520, 44-557), as are the KP&F
+    rehire limit (calendar-year pay), KORA exemption limits and penalties, voting-leave make-up
+    time, the 44-1127 civil action for military-status discrimination, and the KADEA defenses.
+  - Every cited section is now linked in Sources.
 - `SKILL.md`: Kansas added to the description, directory and "State, once" rule. Kansas
   counties now get Kansas law; Missouri rules are labeled Missouri only.
 - `SKILL.md`: new "Unconfirmed facts" rule. Text marked `[VERIFY]` is not stated as fact;
