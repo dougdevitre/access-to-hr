@@ -3874,7 +3874,7 @@
       "match": [
         "the LAGERS board certifies each employer's contribution rate every year",
         "its board certifies each employer's contribution annually, payable in the employer's next fiscal year that begins six months or more after certification",
-        "the year-over-year increase is capped at one percentage point of covered payroll, except increases from certain elections, such as a public-safety election under RSMo 70.631 or an election to eliminate or refund member contributions (RSMo 70.730.6, 70.631.3, 70.646.3, 70.655.6, 70.656.3, 70.705.6, 70.707.2)",
+        "capped at one percentage point of covered payroll (RSMo 70.730.6), but the cap does not apply to increases from certain Missouri LAGERS employer elections, including public-safety coverage (RSMo 70.631.3), the rule of 80 (RSMo 70.646.3), a benefit program or final average salary that provides larger allowances (RSMo 70.655.6, 70.656.3) and eliminating or refunding member contributions (RSMo 70.705.6, 70.707.2)",
         "it depends on the county's own benefit elections (RSMo 70.730)",
         "the LAGERS board certifies each employer's contribution rate every year (RSMo 70.730)"
       ],
@@ -5984,7 +5984,7 @@
       "claim": "A Missouri employer that intentionally fails to submit required new-hire information on an employee commits an infraction and may be fined not more than $25 for each failure ($350 per failure if the employer and employee conspired) (RSMo 285.302).",
       "value": "fine up to $25 for each failure to report (RSMo 285.302)",
       "match": [
-        "Intentional failure: fine up to $25 for each failure to report (RSMo 285.302)"
+        "fine up to $25 for each failure to submit the information; $350 for each failure or false or incomplete report if employer and employee conspired (RSMo 285.302)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.302",
       "verified_on": "2026-12-17",
@@ -6765,7 +6765,7 @@
       "value": "RSMo 70.600",
       "match": [
         "Statutory baseline (RSMo 70.600, 70.645, 70.670)",
-        "if they work up to that date (RSMo 70.600, 70.645, 70.670)",
+        "if they work up to that date (RSMo 70.600, 70.645, 70.646, 70.670)",
         "LAGERS covers a person \"regularly employed\" by the political subdivision (RSMo 70.600(10))."
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.600",
@@ -6785,7 +6785,7 @@
       "match": [
         "the county elected that coverage under RSMo 70.631",
         "only if the county elected public safety coverage under RSMo 70.631",
-        "a public-safety election under RSMo 70.631"
+        "public-safety coverage (RSMo 70.631.3)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.631",
       "verified_on": "2026-12-17",
@@ -6892,7 +6892,7 @@
       "claim": "Missouri only: under RSMo 109.130 a reproduction of original records is deemed an original record for all purposes if it is equal in resolution to microfilm or electronic process produced under the standards in subsection 4 of RSMo 109.241, and is admissible in evidence.",
       "value": "RSMo 109.130",
       "match": [
-        "equal in resolution to the standards referenced in RSMo 109.241(4) (RSMo 109.130)"
+        "equal in resolution to microfilm or electronic process produced under the standards in subsection 4 of RSMo 109.241"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.130",
       "verified_on": "2026-12-17",
@@ -7365,6 +7365,51 @@
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation"
+    },
+    {
+      "id": "mo-105-300-430-section-218-law",
+      "claim": "Missouri's Social Security (Section 218) coverage law for state and political-subdivision employees is RSMo sections 105.300 to 105.430; 105.300 defines political subdivision to include any county.",
+      "value": "Missouri's Section 218 agreement law is RSMo 105.300–105.430",
+      "match": [
+        "Missouri's Section 218 agreement law is RSMo 105.300–105.430"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.300",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/hr-budget-finance.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-109-200-310-state-local-records-law",
+      "claim": "Missouri's State and Local Records Law on retention and destruction is RSMo sections 109.200 to 109.310 (109.310 refers to rules for destruction of records adopted pursuant to sections 109.200 to 109.310).",
+      "value": "State and Local Records Law, RSMo 109.200 to 109.310",
+      "match": [
+        "the State and Local Records Law (retention and disposal, RSMo 109.200 to 109.310)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.310",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-child-labor-child-under-16",
+      "claim": "Missouri child labor law (RSMo Chapter 294) defines a \"child\" as an individual under 16 (RSMo 294.011).",
+      "value": "\"child\" (under 16, RSMo 294.011)",
+      "match": [
+        "\"child\" (under 16, RSMo 294.011)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=294.011",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     }
   ]
 }

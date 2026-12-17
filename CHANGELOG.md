@@ -5,6 +5,33 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Missouri statute sweep
+Every Missouri RSMo section the skill cited without a ledger fact or Sources link (43 sections)
+was read on revisor.mo.gov on 2026-12-17, and each claim was checked against the statute text.
+- **New-hire reporting penalty (missouri-specific.md):** "$25 per employee" corrected. The fine
+  is up to $25 for each failure to submit the information, and $350 for each failure or false
+  report if employer and employee conspired (RSMo 285.302).
+- **LAGERS rate cap (hr-budget-finance.md):** the one-percentage-point cap on yearly rate
+  increases (RSMo 70.730.6) has more exceptions than the one listed: public safety (70.631.3),
+  rule of 80 (70.646.3), larger benefit programs or final average salary (70.655.6, 70.656.3)
+  and eliminating or refunding member contributions (70.705.6, 70.707.2). The list is now marked as partial, and the
+  text says to ask LAGERS how a planned election would change the rate.
+- **SEMA disaster volunteers (emergency-management-hr.md):** the five-consecutive-day limit applies
+  to in-state deployments only (RSMo 44.023).
+- **Records reproductions (records-management.md):** worded to match RSMo 109.130. A reproduction
+  must be equal in resolution to microfilm or electronic process produced under the standards in
+  RSMo 109.241(4), and it is admissible in evidence.
+- **Rule of 80 (workforce-planning.md):** now also cites RSMo 70.646, where the election is.
+- The rest were confirmed accurate. 52.222 is a FAR clause (48 CFR 52.222-54), not a Missouri
+  statute, and was left as is.
+- Reconciled with #22 (Missouri citation pass), which checked most of the same sections. #22's
+  ledger facts are kept, and their match strings now point at the more precise wording above.
+  This branch adds only three facts #22 lacks (RSMo 105.300–105.430 range, RSMo 109.200–109.310
+  range, Missouri child-labor "child" definition). The LAGERS cap list keeps #22's 70.707.2 refund
+  exception. 447 facts pass.
+
+## 2026-12-17 — Merged to main: #18–#24 (ledger CI, Sunshine playbook, mandated reporters, Missouri citation pass, LAGERS reporting, public safety gaps)
+
 ### Public safety gaps: 7(k) coverage, POST separation reporting, Brady/Giglio (backlog #50)
 Federal text was read on govinfo.gov (29 U.S.C. 203, 207; 29 CFR 553.210, 553.211, 553.212, 2025-07-01 annual edition; U.S. Reports volumes 373 and 405) and dol.gov (Fact Sheet #8); Missouri text on revisor.mo.gov (RSMo 590.070, 590.180). All read 2026-12-17 and ledgered.
 - **Who qualifies for 7(k)** (references/public-safety-hr.md, new subsection): the fire protection definition (29 U.S.C. 203(y), 29 CFR 553.210(a)), the three law enforcement tests (553.211(a)–(c)), correctional security staff in county jails (553.211(f)), rescue and ambulance staff integral to a law enforcement agency (553.211(b)), and who does not qualify: civilian support staff including dispatchers (553.211(g), 553.210(b)), correctional support, medical and culinary staff, inspectors and building guards (553.211(e)), and EMS staff outside a fire department (routed to counsel). The 20 percent nonexempt-work limit now applies to law enforcement only (553.212(a), amended 2011); DOL Fact Sheet #8 says fire protection has no limit. A "dispatcher trap" callout explains why civilian dispatchers on a deputies' rotation are still on the 40-hour workweek. The 7(k) threshold table is not repeated. The staffing-models table now notes 7(k) status for detention officers and civilian support.
@@ -117,6 +144,8 @@ Each figure below was read on its primary source on 2026-12-17 and checked by a 
   - Eval expectations: FLSA full-day disciplinary suspensions of exempt employees, 29 CFR 541.602(b)(5) (`flsa-exempt-full-day-suspension`, performance.md, rechecked with the other FLSA-exemption facts); I-9 rehire within 3 years and reverification, 8 CFR 274a.2(c)(1) (a match string and verification note on the existing `i9-rehire`); the FCRA citations 15 U.S.C. 1681b(b)(2), 1681b(b)(3) and 1681m(a) were added as match strings to the existing `fcra-disclosure-authorization`, `fcra-pre-adverse-action` and `fcra-adverse-action-notice` facts.
   - Existing facts anchored where the same verified figure appears in another block: `mo-min-wage-15-2026` (compensation.md, time-tracking-payroll.md) and `mo-wc-employer-report-5-days` (the FROI paragraph in workers-compensation.md).
 - No skill text changed. `scripts/check-mo-labels.mjs` now exports its paragraph/table context helper for the scanner. Tests: `scripts/test/scan-unledgered.test.mjs` (extractor cases and negatives such as URLs, years, version numbers, list numbering, ranges and "30-day"; citation suffixes and chapter-vs-section coverage; block-local coverage; allowlist validation and counts; ratchet new/more/stale/lower and growth against the base branch; evals).
+
+## 2026-12-17 — Missouri source checks: POST, unemployment notice, workers' comp, Weingarten (PR #17)
 
 ### Content (Missouri source checks)
 - **Unemployment notice at separation (offboarding):** combined with #15's wording (DES employer
