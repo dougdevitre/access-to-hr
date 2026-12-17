@@ -25,6 +25,8 @@ than a year old.
 | **January** | Missouri minimum wage (no automatic CPI increase since HB 567, 2025; check for new legislation) | MO DOLIR | `missouri-specific.md`, `compensation.md`, `compliance.md` |
 | **January** | Educational assistance exclusion and fringe benefit rules | IRS Publication 15-B (new edition) | `learning-development.md` |
 | **July 1** | Missouri workers' comp maximum/minimum rates and mileage rate for the new fiscal year | MO Division of Workers' Compensation, Form WC-110 | `workers-compensation.md` |
+| **July 1** | New Kansas laws take effect | ksrevisor.gov (session laws and updated statutes); Kansas DOL | `kansas-specific.md` |
+| **KPERS valuation (annually)** | KPERS and KP&F employer contribution rates for local employers | kspers.gov | `kansas-specific.md` |
 | **July** | New annual CFR editions (Title 29 on July 1; Title 26 on April 1; Title 49 on October 1) | govinfo.gov | Files that cite CFR sections |
 | **August 28** | New Missouri laws take effect | revisor.mo.gov ("Recent Sections"); MO DOLIR | `missouri-specific.md` and any file citing RSMo |
 | **EEO-4 cycle years** | EEO-4 snapshot date, data elements and deadline | EEOC EEO-4 instruction booklet | `compliance.md`, `dei-pay-equity.md` |

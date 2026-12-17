@@ -5,7 +5,7 @@
 > **Educational information only.** Access to HR is not legal, medical, mental health, financial or safety advice, and using it creates no professional relationship. **In danger now? Call 911. For crisis support, call or text 988.** Confirm anything important with the official source or a licensed professional. Read the full [disclaimer](DISCLAIMER.md).
 <!-- END DISCLAIMER -->
 
-> A Claude skill that coaches county government HR teams through Workday HR workflows, from hiring through separation, with Missouri-specific guidance.
+> A Claude skill that coaches county government HR teams through Workday HR workflows, from hiring through separation, with Missouri- and Kansas-specific guidance.
 > Part of **[Access To](https://dougdevitre.github.io/access-to/)** — open-source tools for the access gaps that matter most. [See all projects →](https://dougdevitre.github.io/access-to/about.html#pillars)
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -21,6 +21,7 @@ This repository is a **[Claude skill](https://support.claude.com/en/articles/125
 - Step-by-step Workday navigation paths for common HR transactions
 - Government-specific rules: civil service due process, MOUs and CBAs, position control, FLSA § 7(k), EEO-4, Weingarten rights
 - Missouri detail: LAGERS, the Missouri Human Rights Act, the Sunshine Law (RSMo 610), final pay, Missouri POST and Missouri workers' compensation (RSMo 287)
+- Kansas detail: KPERS and KP&F, the Kansas Act Against Discrimination, the Open Records Act (KORA), the Wage Payment Act (final pay), PEERA, workers' compensation and KS-CPOST
 - Response templates, so answers come back in a consistent shape: steps, a navigation path, a compliance note and a next step
 
 **Skill name:** `workday-county-hr`. The repository name is different. When you upload the skill, the folder must be named `workday-county-hr`. See [Install](#install).
@@ -46,7 +47,7 @@ It is written for **county and local government** HR. Private employers can use 
 | Leave and benefits | `leave-absence`, `benefits`, `workers-compensation` |
 | Performance and relations | `performance`, `employee-relations`, `labor-relations` |
 | Separation | `offboarding-separation` |
-| Compliance and records | `compliance`, `records-management`, `missouri-specific` |
+| Compliance and records | `compliance`, `records-management`, `missouri-specific`, `kansas-specific` |
 | Public safety | `public-safety-hr`, `emergency-management-hr` |
 | Workday administration | `system-administration`, `implementation-optimization`, `vendor-hr-technology`, `change-management-adoption` |
 | Leadership and planning | `hr-director-playbook`, `workforce-planning`, `hr-kpi-baseline`, `learning-development`, `hr-communications` |
@@ -95,13 +96,13 @@ Claude Code picks up skills in `~/.claude/skills/` (for you) or `.claude/skills/
 - **It's educational, not legal advice.** For legal questions, check with the county counselor or outside employment counsel.
 - **Leave out identifying details.** Don't paste names, employee IDs, Social Security numbers, medical details or home addresses. Describe the situation instead ("a deputy on intermittent leave").
 - **Check your own tenant.** Workday navigation paths follow standard Workday HCM. Your tenant may be configured differently.
-- **Check your own state.** The legal detail is Missouri. The skill asks which state you're in and labels Missouri-only rules. Outside Missouri, confirm the rule for your state.
+- **Check your own state.** The state-law detail is Missouri and Kansas. The skill asks which state you're in, uses that state's file and labels the other state's rules. In any other state, confirm the rule for your state.
 - **Contracts control.** Where an MOU or CBA says something different from policy, the contract usually governs. The skill will remind you of this.
 - **Safety comes first.** If someone may be in danger, call 911. For crisis support, call or text 988.
 
 ## How current the content is
 
-Employment law and benefit limits change every year: IRS and ACA figures in January, new Missouri laws on August 28.
+Employment law and benefit limits change every year: IRS and ACA figures in January, new Kansas laws on July 1, new Missouri laws on August 28.
 
 - Reference files that have been checked against official sources end with a **`Checked YYYY-MM-DD.`** line and a list of sources.
 - Facts that could not yet be confirmed are marked **`[VERIFY: ...]`**. Confirm them before you rely on them.

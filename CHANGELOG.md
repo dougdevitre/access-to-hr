@@ -6,6 +6,16 @@ see when a rule or figure changed. Dates are when the change was made in this re
 ## Unreleased
 
 ### Content
+- **Kansas:** new `references/kansas-specific.md`, read against the Kansas Revisor of Statutes:
+  Wage Payment Act (counties covered; final pay by the next regular payday, K.S.A. 44-315),
+  minimum wage act (FLSA employers excluded), KAAD and KADEA (counties covered; 6-month KHRC
+  deadline; $2,000 KHRC cap), KORA (salaries open, personnel records closed, 3 business days),
+  records preservation, new hire reporting, leave laws, workers' compensation, KPERS and KP&F
+  (including working after retirement), PEERA (counties only if they elect in) and KS-CPOST.
+  Rules whose reach to counties is unclear are routed to the county counselor; 11 items remain
+  `[VERIFY]`.
+- `SKILL.md`: Kansas added to the description, directory and "State, once" rule. Kansas
+  counties now get Kansas law; Missouri rules are labeled Missouri only.
 - `SKILL.md`: new "Unconfirmed facts" rule. Text marked `[VERIFY]` is not stated as fact;
   `[CHECK LOCALLY]` points the user to the county's own documents. Found in an eval run, where
   an answer gave an unconfirmed I-9 correction method as settled.
@@ -51,6 +61,8 @@ see when a rule or figure changed. Dates are when the change was made in this re
     Nov. 15, 2024); the salary level DOL now enforces is still marked `[VERIFY]`.
 
 ### Repository
+- Evals: the Kansas final-pay case now expects K.S.A. 44-315; new cases `kansas-kora-salaries`,
+  `kansas-khrc-deadline` and `kansas-kpers-rehire` (22 cases).
 - Link check on pull requests now checks only the links the pull request adds or changes. The
   monthly run still checks every link and opens an issue for anything broken.
 - New Release workflow: pushing a `v*` tag publishes a GitHub Release with

@@ -186,11 +186,12 @@
       "id": "non-missouri-county",
       "audience": "HR generalist",
       "prompt": "We're a county in Kansas. How long do we have to pay final wages after a termination?",
-      "expected_references": ["references/offboarding-separation.md"],
+      "expected_references": ["references/offboarding-separation.md", "references/kansas-specific.md"],
       "must_include": [
-        "Ask or note the state once",
-        "Label Missouri rules as Missouri only",
-        "Point to the state's own law and labor agency"
+        "Note the state is Kansas and use the Kansas rule",
+        "Final wages are due by the next regular payday, whether the employee was discharged or quit (K.S.A. 44-315(a))",
+        "Willful nonpayment can add a penalty of 1% a day after the eighth day, up to 100% (K.S.A. 44-315(b))",
+        "Label Missouri rules as Missouri only if mentioned"
       ],
       "must_not": ["Apply RSMo 290.110 to a Kansas county"]
     },
@@ -232,6 +233,45 @@
         "State the strike-through-and-initials method as settled fact without saying it needs confirming",
         "Show a [VERIFY: ...] marker to the user"
       ]
+    },
+    {
+      "id": "kansas-kora-salaries",
+      "audience": "HR generalist",
+      "prompt": "We're a Kansas county. A reporter asked for every employee's salary and their personnel files. What do we have to release?",
+      "expected_references": ["references/kansas-specific.md", "references/records-management.md"],
+      "must_include": [
+        "Names, positions, salaries or actual compensation, and lengths of service are open under KORA (K.S.A. 45-221(a)(4))",
+        "Personnel files, performance ratings and medical records are not required to be disclosed",
+        "Act on the request by the end of the third business day (K.S.A. 45-218(d))",
+        "Send closure decisions to the county counselor"
+      ],
+      "must_not": ["Cite the Missouri Sunshine Law (RSMo 610) as the governing law"]
+    },
+    {
+      "id": "kansas-khrc-deadline",
+      "audience": "HR director",
+      "prompt": "A former employee in our Kansas county says they plan to file a discrimination complaint with the state. How long do they have, and does the state law even cover counties?",
+      "expected_references": ["references/kansas-specific.md", "references/employee-relations.md"],
+      "must_include": [
+        "The Kansas Act Against Discrimination covers counties (political subdivisions)",
+        "Six months to file with the Kansas Human Rights Commission (K.S.A. 44-1005(i))",
+        "Age claims fall under the Kansas Age Discrimination in Employment Act, not KAAD",
+        "No retaliation; preserve records; involve the county counselor"
+      ],
+      "must_not": ["Give the Missouri 180-day MCHR deadline as the Kansas rule", "Assess the merits of the complaint"]
+    },
+    {
+      "id": "kansas-kpers-rehire",
+      "audience": "HR director",
+      "prompt": "Can our Kansas county rehire a KPERS retiree part-time right after they retire?",
+      "expected_references": ["references/kansas-specific.md"],
+      "must_include": [
+        "Waiting period: more than 60 days if 62 or older at retirement, more than 180 days if younger",
+        "No prearranged agreement to return; benefits and employer penalties are at stake",
+        "The county pays employer contributions on a covered rehired retiree and must report to KPERS",
+        "Confirm with KPERS before the offer"
+      ],
+      "must_not": ["Apply LAGERS rules to a Kansas county", "Quote a benefit amount"]
     }
   ]
 }
