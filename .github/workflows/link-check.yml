@@ -51,7 +51,7 @@ jobs:
         run: |
           mkdir -p lychee
           if [ "$EVENT" != "pull_request" ]; then
-            echo "inputs=./**/*.md" >> "$GITHUB_OUTPUT"; exit 0
+            echo "inputs=./**/*.md" >> "$GITHUB_OUTPUT"; echo "count=all" >> "$GITHUB_OUTPUT"; exit 0
           fi
           git diff -U0 "origin/${BASE_REF}...HEAD" -- '*.md' \
             | grep -E '^\+' | grep -vE '^\+\+\+' \
@@ -60,9 +60,13 @@ jobs:
           echo "Links added or changed in this pull request: $(wc -l < lychee/added-urls.txt)"
           cat lychee/added-urls.txt
           echo "inputs=lychee/added-urls.txt" >> "$GITHUB_OUTPUT"
+          # lychee exits non-zero on an empty input ("No links were found"), so a
+          # pull request that adds no links skips the check instead of failing.
+          echo "count=$(wc -l < lychee/added-urls.txt | tr -d ' ')" >> "$GITHUB_OUTPUT"
 
       - name: Run lychee
         id: lychee
+        if: steps.scope.outputs.count != '0'
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           # 403 and 429 are accepted: many .gov and nonprofit sites answer GitHub's
@@ -87,7 +91,7 @@ jobs:
           jobSummary: true
 
       - name: Fail the pull request on broken links
-        if: github.event_name == 'pull_request' && steps.lychee.outputs.exit_code != '0'
+        if: github.event_name == 'pull_request' && steps.scope.outputs.count != '0' && steps.lychee.outputs.exit_code != '0'
         run: |
           # One annotation per broken link, so the failures are readable from the
           # checks API and the PR page, not only from the job summary.
