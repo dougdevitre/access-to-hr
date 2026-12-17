@@ -2848,12 +2848,11 @@
     },
     {
       "id": "mo-wc-employee-chooses-if-not-directed",
-      "claim": "If the employer does not direct care, the employee may choose their own treating physician. [Corrected 2026-12-17: the employee may choose their own physician at any time, but at their own expense unless the employer/insurer authorizes the care (the employer may be liable for reasonable care if it fails or refuses to provide treatment after notice)]",
-      "value": "fails or refuses to provide treatment after notice).",
+      "claim": "If the employer does not direct care, the employee may choose their own treating physician. [Corrected 2026-12-17: the employee may choose their own physician at any time, but at their own expense unless the employer/insurer authorizes the care. Corrected 2026-12-17: the earlier parenthetical (employer liable if it fails or refuses to provide treatment after notice) is not in the statute text or the Revisor's case note; it is now a VERIFY item]",
+      "value": "employee may choose their own physician at any time, but at their own expense unless the",
       "match": [
-        "fails or refuses to provide treatment after notice).",
         "employee may choose their own physician at any time, but at their own expense unless the",
-        "employer/insurer authorizes the care (the employer may be liable for reasonable care if it"
+        "employer/insurer authorizes the care. The statute gives the employer \"the right"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.140",
       "verified_on": "2026-12-17",
@@ -5190,6 +5189,264 @@
       ],
       "recheck_on": "2027-03-17",
       "cycle": "phone-180"
+    },
+    {
+      "id": "mo-ui-8csr10-3070-title",
+      "claim": "Missouri rule 8 CSR 10-3.070 is titled \"Notices to Workers Concerning Unemployment Benefits\" (MO DOLIR Labor Periodic Rule Review 2022).",
+      "value": "8 CSR 10-3.070, titled \"Notices to Workers Concerning Unemployment Benefits\"",
+      "match": [
+        "8 CSR 10-3.070, titled \"Notices to Workers Concerning Unemployment Benefits\""
+      ],
+      "source": "https://labor.mo.gov/media/pdf/labor-periodic-rule-review-2022",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/offboarding-separation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-ui-posting-288-130",
+      "claim": "Missouri RSMo 288.130.3 requires employers to post printed statements concerning benefit rights in places readily accessible to workers, and to supply workers copies of printed statements relating to claims for benefits when and as the division prescribes by regulation.",
+      "value": "RSMo 288.130.3",
+      "match": [
+        "workers can readily see them (RSMo 288.130.3)",
+        "\"supply to workers copies of any printed statements relating to claims for benefits when and as the division may by regulation prescribe.\""
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=288.130",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/offboarding-separation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-post-no-statutory-psych-eval",
+      "claim": "No section of Missouri RSMo chapter 590 (all sections linked from the revisor's chapter index) requires a pre-hire psychological evaluation for a peace officer license; the only chapter 590 mention of psychological matters is the Critical Incident Stress Management Program, RSMo 590.192.",
+      "value": "no section of RSMo chapter 590 requires a pre-hire psychological evaluation for a peace officer license",
+      "match": [
+        "no section of RSMo chapter 590 requires a pre-hire psychological evaluation for a peace officer license"
+      ],
+      "source": "https://revisor.mo.gov/main/OneChapter.aspx?chapter=590",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-post-licensing-eligibility",
+      "claim": "Missouri POST lists licensing eligibility as: age 21, U.S. citizen, high school diploma or equivalent, graduate of a basic law enforcement training center, passed the Missouri Peace Officer License Exam, and no criminal history as outlined in RSMo 590.080.1 and 590.100.1; the list does not include a psychological evaluation.",
+      "value": "Missouri POST's licensing eligibility list",
+      "match": [
+        "Missouri POST's licensing eligibility list (age 21, U.S. citizen, high school diploma or equivalent, basic training graduate, passed the license exam, no disqualifying criminal history) does not include one"
+      ],
+      "source": "https://dps.mo.gov/dir/programs/post/licensing.php",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180"
+    },
+    {
+      "id": "mo-peace-officer-mental-health-checkin",
+      "claim": "All Missouri peace officers and first responders must meet with a Critical Incident Stress Management program service provider once every three to five years for a mental health check-in, or participate in a qualifying department behavioral or mental health program (RSMo 590.192.2).",
+      "value": "once every three to five years",
+      "match": [
+        "mental health check-in with a Critical Incident Stress Management program service provider once every three to five years, or take part in a qualifying department behavioral or mental health program (RSMo 590.192.2)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.192",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-post-background-no-lookback",
+      "claim": "Missouri RSMo chapter 590 sets no employment/residential lookback period for peace officer background investigations; RSMo 590.030.5(3) requires a fingerprint-based state and FBI criminal history check and Rap Back enrollment each time an officer is commissioned with a different law enforcement agency.",
+      "value": "RSMo chapter 590 sets no lookback period",
+      "match": [
+        "Missouri: RSMo chapter 590 sets no lookback period; it requires a fingerprint-based state and FBI criminal history check and Rap Back enrollment each time an officer is commissioned with a different law enforcement agency (RSMo 590.030.5(3))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.030",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-political-subdivision-insurance-pool",
+      "claim": "Under RSMo 537.620, three or more Missouri political subdivisions may form a business entity to provide liability and all other insurance for any of them; such an entity is not deemed an insurance company.",
+      "value": "Three or more political subdivisions may also form a joint entity to provide insurance (RSMo 537.620)",
+      "match": [
+        "Three or more political subdivisions may also form a joint entity to provide insurance (RSMo 537.620)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=537.620",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-mac-trust-listed",
+      "claim": "The Missouri Association of Counties website (mocounties.com) lists a 'MAC Trust' program, linked to macwctrust.com. What the program covers is not stated on mocounties.com and was not verified.",
+      "value": "the Missouri Association of Counties lists a \"MAC Trust\" program on its website (mocounties.com)",
+      "match": [
+        "the Missouri Association of Counties lists a \"MAC Trust\" program on its website (mocounties.com)"
+      ],
+      "source": "https://www.mocounties.com/",
+      "verification_note": "Home page menu lists 'MAC Trust' with href https://macwctrust.com. macwctrust.com was not reachable from the verifying session (proxy 403), so the program's coverage and membership are left to the county's CHECK LOCALLY.",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180"
+    },
+    {
+      "id": "mo-sunshine-ag-booklet",
+      "claim": "The Missouri Attorney General publishes the Missouri Sunshine Law booklet (April 2026 edition; the PDF is dated April 24, 2026 and issued under AG Catherine L. Hanaway) at https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf, linked from the AG's Sunshine Law page.",
+      "value": "https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf",
+      "match": [
+        "Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf"
+      ],
+      "source": "https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf",
+      "verification_note": "PDF returned HTTP 200 (84 pages) and is linked from https://ago.mo.gov/get-help/sunshine-law/. The booklet does not print an edition date; 'April 2026' comes from its PDF metadata (CreationDate 24 Apr 2026) and fits its citation of 2026 case law. Replaces the earlier oa.mo.gov 2020 link, which no file cites any more.",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/compensation.md",
+        "references/compliance.md",
+        "references/employee-relations.md",
+        "references/missouri-specific.md",
+        "references/onboarding.md",
+        "references/performance.md",
+        "references/system-administration.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180"
+    },
+    {
+      "id": "mo-post-clee-2026-hours",
+      "claim": "For the January 1 to December 31, 2026 reporting period, Missouri POST requires peace officers licensed before January 1, 2026 to obtain 24 hours of CLEE, with at least 8 hours from an approved provider, 2 hours each in legal studies, technical studies, interpersonal perspectives and firearms skill development, and 1 hour each of racial profiling, implicit bias and de-escalation within the 24; officers licensed in 2026 start CLEE in 2027.",
+      "value": "Missouri POST requires 24 hours of Continuing Law Enforcement Education (CLEE)",
+      "match": [
+        "Missouri POST requires 24 hours of Continuing Law Enforcement Education (CLEE) for officers licensed before January 1, 2026, including at least 8 hours from an approved provider, 2 hours each in legal studies, technical studies, interpersonal perspectives and firearms skill development, and 1 hour each of racial profiling, implicit bias and de-escalation within the 24"
+      ],
+      "source": "https://dps.mo.gov/dir/programs/post/clee-training.php",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-01-15",
+      "cycle": "volatile-180"
+    },
+    {
+      "id": "mo-post-590-050-statutory-ce",
+      "claim": "RSMo 590.050.1 requires peace officers who make traffic stops to receive 3 hours of racial-profiling training in each three-year CLEE reporting period, and from January 1, 2027 through December 31, 2031 requires each peace officer to receive 2 hours of sex and human trafficking training in each one-year reporting period.",
+      "value": "Statute adds 3 hours of racial-profiling training each three-year reporting period",
+      "match": [
+        "Statute adds 3 hours of racial-profiling training each three-year reporting period for officers who make traffic stops, and, from January 1, 2027 through December 31, 2031, 2 hours of sex and human trafficking training each one-year period (RSMo 590.050.1)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.050",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-sheehan-case-note",
+      "claim": "The Missouri Revisor's case note to RSMo 287.140 reports Sheehan v. Springfield Seed and Floral, 733 S.W.2d 795 (Mo. App.) (1987): the employer was liable for medical expenses from providers the claimant selected, though not notified until the expenses were incurred, where the claimant did not know she had a compensable injury until a physician advised her by letter.",
+      "value": "Sheehan v. Springfield Seed and Floral, 733 S.W.2d 795 (Mo. App.) (1987)",
+      "match": [
+        "Sheehan v. Springfield Seed and Floral, 733 S.W.2d 795 (Mo. App.) (1987)",
+        "\"Employer is liable for medical expenses incurred by claimant even though claimant selected her own medical providers and employer was not notified of need for medical treatment until expenses had been incurred where claimant did not know she had suffered a compensable injury until after physician advised by letter that employment was suspected of causing medical condition.\""
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.140",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-employer-shall-provide-care",
+      "claim": "RSMo 287.140.1 (Missouri) says the employee shall receive and the employer shall provide medical treatment as may reasonably be required after the injury to cure and relieve from its effects.",
+      "value": "\"as may reasonably be required after the injury or disability, to cure and relieve from the effects of the injury\" (RSMo 287.140.1)",
+      "match": [
+        "The same subsection says the employer \"shall provide\" the treatment \"as may reasonably be required after the injury or disability, to cure and relieve from the effects of the injury\" (RSMo 287.140.1)."
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.140",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "weingarten-right",
+      "claim": "In NLRB v. J. Weingarten, Inc., 420 U.S. 251 (1975), the Court upheld the NLRB's holding that an employer's denial of an employee's request for a union representative at an investigatory interview she reasonably believed might result in discipline was an unfair labor practice under NLRA section 8(a)(1). The NLRA's definition of employer excludes any State or political subdivision (29 U.S.C. 152(2)), so for county employees a similar right comes from the MOU, county policy or Missouri law.",
+      "value": "*NLRB v. J. Weingarten, Inc.*, 420 U.S. 251 (1975)",
+      "match": [
+        "*NLRB v. J. Weingarten, Inc.*, 420 U.S. 251 (1975), a private-sector case under the National Labor Relations Act. The NLRA does not cover a county (29 U.S.C. 152(2)), so for county employees a similar right exists only if the MOU, county policy or Missouri law provides it.",
+        "a private-sector NLRA rule; counties are outside the NLRA (29 U.S.C. 152(2))",
+        "(for a county, this right comes from the MOU, county policy or Missouri law, because counties are outside the NLRA;"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/USREPORTS-420/pdf/USREPORTS-420-251.pdf",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/labor-relations.md",
+        "SKILL.md",
+        "references/employee-relations.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "weingarten-employee-must-request",
+      "claim": "Under Weingarten (420 U.S. 251), the right arises only in situations where the employee requests representation, and the employee may forgo it; the opinion does not state a duty for the employer to tell the employee about the right.",
+      "value": "The right arises only when the employee requests representation",
+      "match": [
+        "The right arises only when the employee requests representation; the employee may choose to go ahead without a rep",
+        "the Court said the right \"arises only in situations where the employee requests representation\"; the opinion does not say the employer must tell the employee about it."
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/USREPORTS-420/pdf/USREPORTS-420-251.pdf",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/labor-relations.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "mo-leo-representation-590502",
+      "claim": "Missouri RSMo 590.502.2(9) entitles a law enforcement officer under investigation (a commissioned peace officer, other than the agency's highest-ranking officer) to an attorney or representative during questioning the officer reasonably believes may result in discipline, and questioning is suspended for up to 24 hours if the officer requests representation.",
+      "value": "RSMo 590.502.2(9)",
+      "match": [
+        "RSMo 590.502.2(9) gives a right to an attorney or representative during questioning the officer reasonably believes may result in discipline, with questioning suspended up to 24 hours on request",
+        "RSMo 590.502.2(9)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.502",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/labor-relations.md",
+        "SKILL.md",
+        "references/employee-relations.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     }
   ]
 }

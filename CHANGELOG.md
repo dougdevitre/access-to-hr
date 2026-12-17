@@ -5,6 +5,38 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Content (Missouri source checks)
+- **Unemployment notice at separation (offboarding):** combined with #15's wording (DES employer
+  guide: MODES-B-2 posting duty, no form to hand each separating employee). Added the title of
+  8 CSR 10-3.070, confirmed in MO DOLIR's 2022 rule review, and a line sending the final call to
+  the county counselor; only the rule text stays tagged.
+- **Peace officer psychological evaluation:** no section of RSMo chapter 590 and no item on the
+  Missouri POST licensing eligibility list requires one. Added the RSMo 590.192.2 mental health
+  check-in (every three to five years, or a qualifying department program). Only the 11 CSR 75
+  rule text remains unverified.
+- **Background investigations:** removed the unsourced "10-year history is common"; the county
+  sets the lookback period. Fingerprinting and Rap Back apply at each commissioning with a
+  different agency (RSMo 590.030.5(3)).
+- **CLEE:** "live firearms" corrected to "firearms skill development" (Missouri POST wording).
+- **Workers' compensation medical care:** removed the claim that an employer is liable when it
+  fails or refuses to provide care after notice. Neither RSMo 287.140 nor the Revisor's one case
+  note (Sheehan, 1987) says so. The case note is now quoted with its limits, and the question is
+  a [VERIFY] for the county counselor or carrier.
+- **Weingarten:** confirmed against 420 U.S. 251 and 29 U.S.C. 152(2). SKILL.md and
+  employee-relations.md now name RSMo 590.502.2(9), which gives commissioned law enforcement
+  officers, other than the agency head, a right to an attorney or representative. "Advising
+  employees" now says only what the opinion says.
+- **MAC Trust:** the playbook org chart no longer calls it the county's workers' compensation pool,
+  because mocounties.com only links to it.
+
+### Fact ledger
+- 16 new facts, 1 re-anchored; with #15 and #16 merged, 335 facts pass `scripts/check-facts.mjs`.
+- `facts/needs-human-check.md`: 6 rows cleared (mo-post-24-hours-ce, le-background-10-year,
+  mo-mac-wc-pool, sunshine-ag-booklet-url, weingarten-right, weingarten-employee-must-request);
+  2 rows narrowed (mo-ui-separation-notice, mo-post-psych-eval).
+
+## 2026-12-17 — Merged to main: letter and notice templates, remaining [VERIFY] cleanup (#15, #16)
+
 ### Letter and notice templates (backlog #9, #10)
 - **New `templates/` folder.** `templates/README.md` defines the header every template carries: purpose, when to use, who signs (a role, never a name), category (routine, discipline or separation), Missouri only (Yes/No), a records category from the Document Categories in `references/records-management.md`, and the ledger fact ids behind any deadline, figure or citation. Every template shows the "Draft for HR or counsel review — not legal advice" banner, uses [UPPER CASE] placeholders only, and keeps the letter in a fenced `letter` block so it can be copied out on its own. Discipline and separation templates carry the counsel-review line ("Have the county counselor review this draft before it is sent."). Official forms are pointed to, not recreated: the DOL FMLA notices (WH-381, WH-382), Form I-9 and COBRA election notices.
 - **Starter set of five low-risk templates:** interview invitation (with a plain-language accommodation line), conditional offer letter (a medical-exam condition only if required of everyone in the job category, per the existing `ada-post-offer-exam` fact), accommodation interactive-process meeting invitation (asks for no diagnosis or records), Missouri Sunshine Law records-request acknowledgment (Missouri only; uses the existing `sunshine-3-business-day-response` and `mo-sunshine-rsmo-610` facts), and a non-disciplinary separation benefits letter with an HR checklist that says a COBRA election notice will follow rather than reproducing it. No new legal facts: seven existing, already-verified ledger facts now list the template that states them in their `files`, so `check-facts.mjs` catches drift there too. No discipline templates yet; they need counsel review before they are added.
@@ -42,6 +74,8 @@ see when a rule or figure changed. Dates are when the change was made in this re
   - EEO-4 (compliance.md): rewritten to match the existing `eeo4-*` facts (no new booklet or snapshot date is expected after the Dec 8, 2026 rescission vote), plus the final rule's statement that it does not authorize destroying records (new `eeo4-rescission-keeps-records`). The prior-cycle data element list has a new `eeo4-data-elements` row in needs-human-check.md (the inline tag was replaced by PR #8's "per the last EEO-4 instruction booklet").
 - **Left as is** (legal-application questions for counsel): whether RSMo 290.110 and 290.140 reach counties, and local ban-the-box ordinances.
 - Missouri statute facts touched here now use the `mo-session` cycle (recheck 2027-09-15).
+
+## 2026-12-17 — Missouri source checks, Kansas coverage and merges from main (PR #8)
 
 ### Content
 - **Merged `main` (#9) into this branch.** Where both branches corrected the same sentence,
