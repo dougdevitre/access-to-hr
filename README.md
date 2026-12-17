@@ -68,7 +68,8 @@ All of these files are in [`references/`](references/). [`SKILL.md`](SKILL.md) h
 ### claude.ai (Pro, Max, Team or Enterprise)
 
 1. Get the skill folder:
-   - **Easiest:** open the latest successful [Skill references](https://github.com/dougdevitre/access-to-hr/actions/workflows/skill-references.yml) run on `main` and download the `workday-county-hr` artifact. It is already a ZIP file with the right folder inside. Artifacts are kept for 30 days.
+   - **Easiest:** download `workday-county-hr.zip` from the newest release on the [Releases page](https://github.com/dougdevitre/access-to-hr/releases). No GitHub account needed, and the file doesn't expire.
+   - **Latest unreleased changes:** open the latest successful [Skill references](https://github.com/dougdevitre/access-to-hr/actions/workflows/skill-references.yml) run on `main` and download the `workday-county-hr` artifact. It is already a ZIP file with the right folder inside. Artifacts are kept for 30 days.
    - **Or build it yourself:**
      ```bash
      git clone https://github.com/dougdevitre/access-to-hr.git
@@ -114,6 +115,7 @@ Employment law and benefit limits change every year: IRS and ACA figures in Janu
 | [Skill references](.github/workflows/skill-references.yml) | Every reference file named in `SKILL.md` exists, every file in `references/` is listed, and `evals/cases.json` is valid. Also packages the skill. | A path is missing, a file is unlisted, or an eval case is broken. Missing Checked dates and open `[VERIFY]` items show as warnings only. |
 | [Link check](.github/workflows/link-check.yml) | Every external link in the docs still works | A pull request adds a broken link. The monthly run opens an issue instead. |
 | [Annual refresh reminder](.github/workflows/annual-refresh.yml) | Opens a checklist issue each January for the yearly figures | Never fails; it only opens an issue |
+| [Release](.github/workflows/release.yml) | On a `v*` tag, reruns the reference check, builds `workday-county-hr.zip` and publishes a GitHub Release with it attached | The reference check fails, so nothing is published |
 
 Run the same checks locally:
 

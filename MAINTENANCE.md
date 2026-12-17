@@ -52,3 +52,22 @@ python3 .github/scripts/check-skill-references.py .
 ```
 
 7. Add a line to [CHANGELOG.md](CHANGELOG.md).
+
+## Publishing a release
+
+Do this after a batch of fact changes is merged, and at least once a year after the January
+refresh, so the downloadable zip stays current.
+
+1. Run the evals in [evals/README.md](evals/README.md). Both safety cases must pass.
+2. In [CHANGELOG.md](CHANGELOG.md), rename `## Unreleased` to the release name and date.
+3. Merge that change to `main`, then tag the merge commit:
+
+```bash
+git checkout main && git pull
+git tag v2027.01.0   # year.month.patch
+git push origin v2027.01.0
+```
+
+4. The [Release workflow](.github/workflows/release.yml) reruns the reference check and
+   publishes `workday-county-hr.zip` on the Releases page. Download it once and test-upload
+   it to claude.ai.

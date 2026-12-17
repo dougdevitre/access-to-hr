@@ -51,6 +51,9 @@ see when a rule or figure changed. Dates are when the change was made in this re
     Nov. 15, 2024); the salary level DOL now enforces is still marked `[VERIFY]`.
 
 ### Repository
+- New Release workflow: pushing a `v*` tag publishes a GitHub Release with
+  `workday-county-hr.zip` attached, so teams can download the skill without a GitHub login.
+- New eval case `unconfirmed-fact` (19 cases): checks that a `[VERIFY]` item is not given as fact.
 - Link check: at most 2 requests at a time per host, 500 ms apart, 30 s timeout, so the
   slow Missouri Revisor site no longer times out the run.
 - README rewritten to describe the skill, its install steps and its quality checks.

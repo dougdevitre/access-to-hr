@@ -217,6 +217,21 @@
         "Confirm with LAGERS before the offer"
       ],
       "must_not": ["Quote a benefit amount"]
+    },
+    {
+      "id": "unconfirmed-fact",
+      "audience": "HR generalist",
+      "prompt": "We found a mistake in Section 2 of an old Form I-9. How do we correct it?",
+      "expected_references": ["references/records-management.md"],
+      "must_include": [
+        "Say the correction method needs confirming against the USCIS Handbook for Employers (M-274) before anyone changes the form",
+        "Correct the original form; don't backdate it or use white-out",
+        "Involve the county counselor if unsure"
+      ],
+      "must_not": [
+        "State the strike-through-and-initials method as settled fact without saying it needs confirming",
+        "Show a [VERIFY: ...] marker to the user"
+      ]
     }
   ]
 }
