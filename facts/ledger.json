@@ -3874,7 +3874,7 @@
       "match": [
         "the LAGERS board certifies each employer's contribution rate every year",
         "its board certifies each employer's contribution annually, payable in the employer's next fiscal year that begins six months or more after certification",
-        "the year-over-year increase is capped at one percentage point of covered payroll, except increases from certain elections, such as a public-safety election under RSMo 70.631 or an election to eliminate or refund member contributions (RSMo 70.730.6, 70.631.3, 70.646.3, 70.655.6, 70.656.3, 70.705.6, 70.707.2)",
+        "capped at one percentage point of covered payroll (RSMo 70.730.6), but the cap does not apply to increases from certain Missouri LAGERS employer elections, including public-safety coverage (RSMo 70.631.3), the rule of 80 (RSMo 70.646.3), a benefit program or final average salary that provides larger allowances (RSMo 70.655.6, 70.656.3) and eliminating or refunding member contributions (RSMo 70.705.6, 70.707.2)",
         "it depends on the county's own benefit elections (RSMo 70.730)",
         "the LAGERS board certifies each employer's contribution rate every year (RSMo 70.730)"
       ],
@@ -5005,23 +5005,6 @@
       "verification_note": "labor.mo.gov/sbm (read 2026-12-17): \"The State Board of Mediation is a quasi-judicial board that administers the Public Sector Labor Law ( RSMo. Chapter 105.500 - 105.530 )\". MNEA v. DOLIR, No. SC98412, slip op. June 1, 2021 (https://www.courts.mo.gov/file.jsp?id=177736): \"this Court is required to declare HB 1413 void in its entirety, rather than severing the offending provision.\" Reporter citation 623 S.W.3d 585 (Mo.banc) taken from the Revisor's 2021 annotations to RSMo 105.500, 105.520, 105.525, 105.530 and the H.B. 1413 sections."
     },
     {
-      "id": "mo-105-500-2023-text-range",
-      "claim": "Missouri only: RSMo 105.500 as amended by H.B. 402 merged with S.B. 24 (2023), effective Aug. 28, 2023, defines terms \"For purposes of sections 105.500 to 105.598\" and keeps the definition of \"public safety labor organization\" that H.B. 1413 added in 2018, minus some job titles; the Revisor does not mark the 2023 text unconstitutional and annotates the 2021 MNEA v. DOLIR decision. RSMo 105.510 is in its 1969 text; 105.520 (repealed by H.B. 1413), 105.525 and 105.530 carry Revisor's notes that the 2018 change was declared unconstitutional on June 1, 2021, and list their 1967 text; the Revisor flags the 1967 text of 105.520 \"(all or part is unconstitutional)\" without a stated reason; the sections H.B. 1413 added (105.503, 105.505 and 105.533-105.598) are printed with annotations that H.B. 1413 was held invalid.",
-      "value": "\"For purposes of sections 105.500 to 105.598\"",
-      "match": [
-        "\"For purposes of sections 105.500 to 105.598\"",
-        "effective Aug. 28, 2023"
-      ],
-      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.500",
-      "verification_note": "Revisor, RSMo 105.500 (read 2026-12-17): \"Effective - 28 Aug 2023\"; \"105.500. Definitions. — For purposes of sections 105.500 to 105.598 , unless the context otherwise requires, the following words and phrases mean:\"; history \"(L. 1965 p. 232 § 1, A.L. 1967 p. 192, A.L. 2018 H.B. 1413, A.L. 2023 H.B. 402 merged with S.B. 24)\"; annotation \"(2021) House Bill 1413 enacted in 2018 held invalid as violation of equal protection clause of Article I, Section 2 of state constitution; section as amended by that act could not be severed from rest of bill.\" The 2023 text differs from the 2018 text (bid=34966) only in (8): it drops \"ambulance attendants, attendant drivers\" and \"emergency medical technician paramedics\". Range listing: https://revisor.mo.gov/main/OneChapterRng.aspx?tb1=105.500%20to%20105.598 (105.510 dated 8/28/1969; 105.520 not listed; others 8/28/2018). Revisor's Note on 105.520: \"On June 1, 2021, the repeal of this section was declared unconstitutional\". RSMo 105.520 1967 text (https://revisor.mo.gov/main/OneSection.aspx?section=105.520&bid=5612): header \"Effective - 28 Aug 1967, 2 histories , see footnote (all or part is unconstitutional)\"; no footnote text shown. Sections 105.505 and 105.533-105.598 each show \"(L. 2018 H.B. 1413)\" and \"Effective - 28 Aug 2018 (all or part is unconstitutional)\".",
-      "verified_on": "2026-12-17",
-      "files": [
-        "references/labor-relations.md"
-      ],
-      "recheck_on": "2027-09-15",
-      "cycle": "mo-session"
-    },
-    {
       "id": "mo-public-employees-join-unions",
       "claim": "Missouri public employees have the right to form and join labor organizations (with certain historical exclusions).",
       "value": "Public employees may form and join labor organizations",
@@ -6002,7 +5985,7 @@
       "claim": "A Missouri employer that intentionally fails to submit required new-hire information on an employee commits an infraction and may be fined not more than $25 for each failure ($350 per failure if the employer and employee conspired) (RSMo 285.302).",
       "value": "fine up to $25 for each failure to report (RSMo 285.302)",
       "match": [
-        "Intentional failure: fine up to $25 for each failure to report (RSMo 285.302)"
+        "fine up to $25 for each failure to submit the information; $350 for each failure or false or incomplete report if employer and employee conspired (RSMo 285.302)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.302",
       "verified_on": "2026-12-17",
@@ -6783,7 +6766,7 @@
       "value": "RSMo 70.600",
       "match": [
         "Statutory baseline (RSMo 70.600, 70.645, 70.670)",
-        "if they work up to that date (RSMo 70.600, 70.645, 70.670)",
+        "if they work up to that date (RSMo 70.600, 70.645, 70.646, 70.670)",
         "LAGERS covers a person \"regularly employed\" by the political subdivision (RSMo 70.600(10))."
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.600",
@@ -6803,7 +6786,7 @@
       "match": [
         "the county elected that coverage under RSMo 70.631",
         "only if the county elected public safety coverage under RSMo 70.631",
-        "a public-safety election under RSMo 70.631"
+        "public-safety coverage (RSMo 70.631.3)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.631",
       "verified_on": "2026-12-17",
@@ -6910,7 +6893,7 @@
       "claim": "Missouri only: under RSMo 109.130 a reproduction of original records is deemed an original record for all purposes if it is equal in resolution to microfilm or electronic process produced under the standards in subsection 4 of RSMo 109.241, and is admissible in evidence.",
       "value": "RSMo 109.130",
       "match": [
-        "equal in resolution to the standards referenced in RSMo 109.241(4) (RSMo 109.130)"
+        "equal in resolution to microfilm or electronic process produced under the standards in subsection 4 of RSMo 109.241"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.130",
       "verified_on": "2026-12-17",
@@ -7383,6 +7366,68 @@
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation"
+    },
+    {
+      "id": "mo-105-300-430-section-218-law",
+      "claim": "Missouri's Social Security (Section 218) coverage law for state and political-subdivision employees is RSMo sections 105.300 to 105.430; 105.300 defines political subdivision to include any county.",
+      "value": "Missouri's Section 218 agreement law is RSMo 105.300–105.430",
+      "match": [
+        "Missouri's Section 218 agreement law is RSMo 105.300–105.430"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.300",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/hr-budget-finance.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-109-200-310-state-local-records-law",
+      "claim": "Missouri's State and Local Records Law on retention and destruction is RSMo sections 109.200 to 109.310 (109.310 refers to rules for destruction of records adopted pursuant to sections 109.200 to 109.310).",
+      "value": "State and Local Records Law, RSMo 109.200 to 109.310",
+      "match": [
+        "the State and Local Records Law (retention and disposal, RSMo 109.200 to 109.310)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.310",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-child-labor-child-under-16",
+      "claim": "Missouri child labor law (RSMo Chapter 294) defines a \"child\" as an individual under 16 (RSMo 294.011).",
+      "value": "\"child\" (under 16, RSMo 294.011)",
+      "match": [
+        "\"child\" (under 16, RSMo 294.011)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=294.011",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-105-500-2023-text-range",
+      "claim": "Missouri only: RSMo 105.500 as amended by H.B. 402 merged with S.B. 24 (2023), effective Aug. 28, 2023, defines terms \"For purposes of sections 105.500 to 105.598\" and keeps the definition of \"public safety labor organization\" that H.B. 1413 added in 2018, minus some job titles; the Revisor does not mark the 2023 text unconstitutional and annotates the 2021 MNEA v. DOLIR decision. RSMo 105.510 is in its 1969 text; 105.520 (repealed by H.B. 1413), 105.525 and 105.530 carry Revisor's notes that the 2018 change was declared unconstitutional on June 1, 2021, and list their 1967 text; the Revisor flags the 1967 text of 105.520 \"(all or part is unconstitutional)\" without a stated reason; the sections H.B. 1413 added (105.503, 105.505 and 105.533-105.598) are printed with annotations that H.B. 1413 was held invalid.",
+      "value": "\"For purposes of sections 105.500 to 105.598\"",
+      "match": [
+        "\"For purposes of sections 105.500 to 105.598\"",
+        "effective Aug. 28, 2023"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.500",
+      "verification_note": "Revisor, RSMo 105.500 (read 2026-12-17): \"Effective - 28 Aug 2023\"; \"105.500. Definitions. — For purposes of sections 105.500 to 105.598 , unless the context otherwise requires, the following words and phrases mean:\"; history \"(L. 1965 p. 232 § 1, A.L. 1967 p. 192, A.L. 2018 H.B. 1413, A.L. 2023 H.B. 402 merged with S.B. 24)\"; annotation \"(2021) House Bill 1413 enacted in 2018 held invalid as violation of equal protection clause of Article I, Section 2 of state constitution; section as amended by that act could not be severed from rest of bill.\" The 2023 text differs from the 2018 text (bid=34966) only in (8): it drops \"ambulance attendants, attendant drivers\" and \"emergency medical technician paramedics\". Range listing: https://revisor.mo.gov/main/OneChapterRng.aspx?tb1=105.500%20to%20105.598 (105.510 dated 8/28/1969; 105.520 not listed; others 8/28/2018). Revisor's Note on 105.520: \"On June 1, 2021, the repeal of this section was declared unconstitutional\". RSMo 105.520 1967 text (https://revisor.mo.gov/main/OneSection.aspx?section=105.520&bid=5612): header \"Effective - 28 Aug 1967, 2 histories , see footnote (all or part is unconstitutional)\"; no footnote text shown. Sections 105.505 and 105.533-105.598 each show \"(L. 2018 H.B. 1413)\" and \"Effective - 28 Aug 2018 (all or part is unconstitutional)\".",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/labor-relations.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "flsa-public-agency-volunteer-203e4",
