@@ -12,7 +12,19 @@
 //      appears in any of its listed files, or a listed file contains none of
 //      them — so a silent edit cannot drift away from the ledger;
 //   4. the ledger itself is malformed (missing fields, duplicate ids, a
-//      `verified_on` in the future, a non-https source).
+//      `verified_on` in the future, a non-https source);
+//   5. (opt-in, ledger-level `"anchor_figures": true`) a fact's claim states a
+//      figure — a dollar amount, a percentage, or a count of days, hours, weeks,
+//      months, years, employees or miles — and none of its match strings
+//      contains every one of those figures. Without this, a match anchored on a
+//      heading lets the number itself change unnoticed. When the claim carries
+//      a "[Corrected …]" note, the figures in that note are the ones checked.
+//      A fact can opt out with "anchor_exempt": "<reason>", or skip single
+//      figures with "anchor_skip": [...] plus "anchor_skip_reason";
+//   6. a recheck date is not after verified_on, is more than the ledger's
+//      optional `max_recheck_days` after it, or (when the ledger defines
+//      `cycles`) a fact's `cycle` is unknown, missing for a recheck_on, or
+//      longer than that cycle's `max_days`.
 // Every failure is printed, not just the first. A fact due within 14 days is a
 // warning. Facts verified against an annual cycle set `recheck_on` to the next
 // cycle's date instead of a day count.
@@ -44,6 +56,37 @@ const iso = (d) => d.toISOString().slice(0, 10);
 // or word is drift.
 export const normalise = (s) => String(s).replace(/[\s ]+/g, " ").trim();
 
+// Figures stated in a claim (rule 5): a dollar amount, or a number followed by
+// a unit — "%", days, hours/hrs, weeks/workweeks, months, years, employees,
+// workers, miles, x/times — allowing "24-hour", "15 or more employees",
+// "50+ employees" and "1.5x". Values are compared as numbers, so "$15.00"
+// equals "$15" and "2,500" equals "2500", but "2,500" never equals "12,500"
+// and a bare "3" inside a citation such as "290.500(3)" never counts.
+const UNIT = String.raw`(?:%|percent\b|calendar days?\b|business days?\b|calendar weeks?\b|workweeks?\b|days?\b|hours?\b|hrs\b|weeks?\b|months?\b|years?\b|employees?\b|FTEs?\b|workers?\b|miles?\b|x\b|times\b)`;
+const NUM = String.raw`\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?`;
+const FIGURE = new RegExp(String.raw`\$(?:${NUM})|(?<![\d.$])(?:${NUM})(?:\+|\s+or\s+more)?[\s\-–]?(?:full-time\s+)?${UNIT}`, "gi");
+const figureValue = (s) => String(parseFloat(s.replace(/[$,]/g, "").match(/\d[\d.]*/)?.[0] ?? "NaN"));
+export const figuresIn = (text) => [...new Set([...String(text ?? "").matchAll(FIGURE)].map((m) => figureValue(m[0])).filter((v) => v !== "NaN"))];
+
+// The figures a fact must anchor. When the claim carries "[Corrected …]"
+// notes, the last note is the current statement; if it states no figure, the
+// whole claim is used so a correction cannot silently switch the check off.
+export function claimFigures(claim) {
+  const text = String(claim ?? "");
+  const at = text.toLowerCase().lastIndexOf("[corrected");
+  const note = at >= 0 ? figuresIn(text.slice(at)) : [];
+  return note.length ? note : figuresIn(at >= 0 ? text.slice(0, at) : text);
+}
+
+// Every figure must appear, as a figure, in at least one match string,
+// except values listed in the fact's anchor_skip (each needs a reason in
+// anchor_skip_reason). Returns the figures that are missing.
+export function unanchoredFigures(fact, needles) {
+  const have = new Set(needles.flatMap(figuresIn));
+  const skip = new Set((fact.anchor_skip ?? []).map(String));
+  return claimFigures(fact.claim).filter((f) => !have.has(f) && !skip.has(f));
+}
+
 export function dueDate(fact, defaultDays) {
   if (fact.recheck_on !== undefined) return isISODate(fact.recheck_on) ? utc(fact.recheck_on) : null;
   const days = fact.recheck_days ?? defaultDays;
@@ -64,6 +107,8 @@ export function validateFact(fact, defaultDays) {
   if (fact.source !== undefined && !/^https:\/\/\S+$/.test(String(fact.source))) errors.push(`${tag}: source must be an https URL`);
   if (fact.files !== undefined && (!Array.isArray(fact.files) || fact.files.length === 0 || !fact.files.every((f) => typeof f === "string" && f))) errors.push(`${tag}: files must be a non-empty array of paths`);
   if (fact.match !== undefined && (!Array.isArray(fact.match) || fact.match.length === 0 || !fact.match.every((m) => typeof m === "string" && m.trim()))) errors.push(`${tag}: match must be a non-empty array of strings`);
+  if (fact.anchor_exempt !== undefined && !(typeof fact.anchor_exempt === "string" && fact.anchor_exempt.trim())) errors.push(`${tag}: anchor_exempt must be a non-empty reason`);
+  if (fact.anchor_skip !== undefined && (!Array.isArray(fact.anchor_skip) || !fact.anchor_skip.length || !(typeof fact.anchor_skip_reason === "string" && fact.anchor_skip_reason.trim()))) errors.push(`${tag}: anchor_skip must be a non-empty array with an anchor_skip_reason`);
   return errors;
 }
 
@@ -94,11 +139,22 @@ export function evaluateLedger({ ledger, today, files }) {
       continue;
     }
     const due = dueDate(fact, defaultDays);
+    if (due && due <= verified) errors.push(`${id}: recheck date ${iso(due)} is not after verified_on ${fact.verified_on}`);
+    if (due && Number.isInteger(ledger.max_recheck_days) && (due - verified) / DAY > ledger.max_recheck_days) errors.push(`${id}: recheck date ${iso(due)} is more than max_recheck_days (${ledger.max_recheck_days}) after verified_on ${fact.verified_on}`);
+    if (ledger.cycles && typeof ledger.cycles === "object") {
+      if (fact.recheck_on !== undefined && fact.cycle === undefined) errors.push(`${id}: recheck_on needs a cycle (one of: ${Object.keys(ledger.cycles).join(", ")})`);
+      if (fact.cycle !== undefined && !Object.hasOwn(ledger.cycles, fact.cycle)) errors.push(`${id}: unknown cycle "${fact.cycle}" (one of: ${Object.keys(ledger.cycles).join(", ")})`);
+      if (fact.cycle !== undefined && Number.isInteger(ledger.cycles[fact.cycle]?.max_days) && due && (due - verified) / DAY > ledger.cycles[fact.cycle].max_days) errors.push(`${id}: cycle "${fact.cycle}" allows at most ${ledger.cycles[fact.cycle].max_days} days between verified_on and the recheck date`);
+    }
     if (!due) errors.push(`${id}: cannot work out a recheck date`);
     else if (today > due) errors.push(`${id}: past due — verified ${fact.verified_on}, recheck was due ${iso(due)} (${Math.floor((today - due) / DAY)}d ago). Re-verify at ${fact.source} and update verified_on.`);
     else if (due - today <= WARN_WINDOW_DAYS * DAY) warnings.push(`${id}: recheck due ${iso(due)} (${Math.ceil((due - today) / DAY)}d) — ${fact.source}`);
 
     const needles = (fact.match ?? [fact.value]).map(normalise);
+    if (ledger.anchor_figures === true && fact.anchor_exempt === undefined) {
+      const missing = unanchoredFigures(fact, needles);
+      if (missing.length) errors.push(`${id}: the claim states ${missing.join(", ")} but no match string contains it as a figure — anchor the ledger on the text that states the figure, not a heading (or list it in "anchor_skip" with an "anchor_skip_reason", or set "anchor_exempt" with a reason)`);
+    }
     const texts = new Map();
     for (const rel of fact.files) {
       const text = files.get(rel);
