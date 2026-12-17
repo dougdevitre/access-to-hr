@@ -24,7 +24,7 @@ Build one list of every required training, with its authority and frequency.
 | Workplace safety and job-specific safety | Field, maintenance, public works | County safety program, WC carrier or pool requirements |
 | Peace officer continuing education | Licensed peace officers | **Missouri** POST — see references/public-safety-hr.md |
 | Firefighter / EMS certifications | Fire, EMS | State and national certifying bodies |
-| Commercial driver's license (CDL) and drug/alcohol program | Supervisors of CDL drivers | At least 60 minutes of training on alcohol misuse plus at least 60 minutes on controlled substances use, covering the signs supervisors use to decide on reasonable-suspicion testing; recurrent training is not required (49 CFR 382.603) |
+| Commercial driver's license (CDL) and drug/alcohol program | Supervisors of CDL drivers | At least 60 minutes of training on alcohol misuse plus at least 60 minutes on controlled substances use, covering the signs supervisors use to decide on reasonable-suspicion testing; recurrent training is not required (49 CFR 382.603). The drivers themselves must receive the employer's educational materials and policy before testing starts or when hired or transferred into a CDL position (49 CFR 382.601); confirm the program details with the county's designated employer representative (DER) |
 | Information security awareness | All system users | County IT policy; CJIS for criminal justice access |
 | Missouri Sunshine Law / records | Records custodians, supervisors | County policy |
 | Grant-specific training | Grant-funded positions | Grant agreement |

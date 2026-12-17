@@ -91,7 +91,7 @@ Workday report: compa-ratio and range penetration by job profile and by tenure b
 - Filing deadline under the EPA: two years from the last discriminatory paycheck, three years
   for willful violations; no EEOC charge is required (EEOC)
 - **Missouri** has its own pay equity statute, RSMo 290.400–290.450 (1963), which protects female
-  employees. It bars paying a female employee less than male employees in the same establishment
+  employees aged 18 or over (RSMo 290.400). It bars paying a female employee less than male employees in the same establishment
   for the same quantity and quality of the same classification of work; defenses include
   seniority, ability, skill, shift and factors other than sex applied in good faith (RSMo 290.410).
   She may file a complaint with the Missouri Labor and Industrial Relations Commission, which

@@ -477,11 +477,42 @@
       "cycle": "mo-session"
     },
     {
+      "id": "mo-pay-equity-female-definition",
+      "claim": "Missouri's pay equity statute defines \"female\" as a woman aged 18 or over, so its protections reach female employees aged 18 or over (RSMo 290.400).",
+      "value": "employees aged 18 or over (RSMo 290.400)",
+      "match": [
+        "which protects female employees aged 18 or over (RSMo 290.400)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.400",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "cdl-driver-educational-materials",
+      "claim": "Each employer must provide educational materials explaining the FMCSA drug and alcohol testing requirements and the employer's policies and procedures, distributed to each driver before testing starts and to each driver later hired or transferred into a CMV driving position (49 CFR 382.601).",
+      "value": "(49 CFR 382.601)",
+      "match": [
+        "The drivers themselves must receive the employer's educational materials and policy before testing starts or when hired or transferred into a CDL position (49 CFR 382.601)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-sec382-601.pdf",
+      "verified_on": "2026-12-17",
+      "verification_note": "Read from the govinfo annual CFR edition (49 CFR revised as of 10-1-25); ecfr.gov could not be reached from the session.",
+      "files": [
+        "references/learning-development.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
+    },
+    {
       "id": "mo-pay-equity-statute",
       "claim": "Missouri's pay equity statute (RSMo 290.400-290.450) bars an employer from paying a female employee less than male employees in the same establishment for the same quantity and quality of the same classification of work, with defenses including seniority, ability, skill, shift and factors other than sex exercised in good faith (RSMo 290.410).",
       "value": "**Missouri** has its own pay equity statute, RSMo 290.400–290.450 (1963)",
       "match": [
-        "**Missouri** has its own pay equity statute, RSMo 290.400–290.450 (1963), which protects female employees",
+        "**Missouri** has its own pay equity statute, RSMo 290.400–290.450 (1963), which protects female employees aged 18 or over (RSMo 290.400)",
         "seniority, ability, skill, shift and factors other than sex applied in good faith (RSMo 290.410)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.410",
