@@ -58,7 +58,7 @@ supports each one.
 | ADEA (age 40+) | For private employers, 20 or more employees; for states and political subdivisions, the 20-employee threshold does not apply | EEOC coverage page; *Mount Lemmon Fire District v. Guido* (2018) |
 | Equal Pay Act | Virtually all employers | EEOC coverage page |
 | PWFA | 15 or more employees, including state and local governments | EEOC |
-| Missouri Human Rights Act (Missouri only) | Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees for 20+ calendar weeks (this year or last) | RSMo 213.010(8) |
+| Missouri Human Rights Act (Missouri only) | Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees for each working day in each of 20 or more calendar weeks (this year or last), or employing 6 or more persons in Missouri; employers owned or operated by religious or sectarian organizations are excluded; see references/missouri-specific.md | RSMo 213.010(8) |
 
 ---
 

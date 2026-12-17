@@ -1540,14 +1540,12 @@
       "claim": "The Missouri Human Rights Act's employer definition expressly includes the state and any political or civil subdivision thereof (such as counties); otherwise it covers a person engaged in an industry affecting commerce with 6 or more employees for each working day in each of 20 or more calendar weeks in the current or preceding calendar year, or any person employing 6 or more persons within the state, excluding corporations and associations owned or operated by religious or sectarian organizations (RSMo 213.010(8)).",
       "value": "6+ employees",
       "match": [
-        "other employers at 6+ employees",
-        "other employers at 6 or more employees for 20+ calendar weeks",
-        "6 or more employees for each working day in each of 20 or more calendar weeks"
+        "6 or more employees for each working day in each of 20 or more calendar weeks",
+        "owned or operated by religious or sectarian organizations"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.010",
       "verified_on": "2026-12-17",
       "files": [
-        "SKILL.md",
         "references/compliance.md",
         "references/dei-pay-equity.md",
         "references/missouri-specific.md"
