@@ -20,8 +20,8 @@ employee is productive and knows their rights and obligations.
 |---|---|---|
 | Confirm position is approved and funded | HR + Finance | Position control — never hire into an unfunded position |
 | Offer letter issued and accepted | HR | Contingencies stated (background check, license, drug test if required for the job) |
-| Background check | HR | Use FCRA-compliant process with a consumer reporting agency `[VERIFY: FCRA pre-adverse/adverse action steps at ftc.gov or consumerfinance.gov]` |
-| Medical exam (if job requires) | HR | Only after a conditional offer, and only if required of everyone in the job category `[VERIFY: ADA post-offer medical exam rule, 29 CFR 1630.14(b)]` |
+| Background check | HR | Use a consumer reporting agency. Before ordering: a stand-alone written disclosure and the applicant's written authorization. Before acting on the report: give a copy of the report and the summary of rights. After deciding: send the adverse action notice (15 U.S.C. 1681b(b), 1681m(a)) |
+| Medical exam (if job requires) | HR | Only after a conditional offer, and only if all entering employees in the same job category get it; keep results in a separate confidential medical file (29 CFR 1630.14(b)) |
 | Hire business process | HR | Staffing > Hire > Select Position > Hire |
 | Onboarding tasks assigned | Workday | Personal data, tax forms, direct deposit, policy acknowledgments |
 | IT account and equipment | IT | Request at least 5 business days ahead |
@@ -119,3 +119,7 @@ Checked 2026-10-23.
 - Missouri Attorney General, Sunshine Law booklet: https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
 
 - RSMo 285.530 (E-Verify, public employers), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.530
+
+- 15 U.S.C. 1681b(b) (FCRA, employment reports), read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681b
+- 15 U.S.C. 1681m(a) (FCRA adverse action notice), read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681m
+- 29 CFR 1630.14 (ADA permitted exams), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1630?sectionnum=14&year=mostrecent

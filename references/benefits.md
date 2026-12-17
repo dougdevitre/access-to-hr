@@ -20,7 +20,7 @@ integration errors.
 
 | Topic | Private employer | County government |
 |---|---|---|
-| ERISA | Usually applies | Governmental plans are generally exempt `[VERIFY: ERISA governmental plan exemption, 29 U.S.C. 1003(b)(1)]` |
+| ERISA | Usually applies | Governmental plans, including plans a county maintains for its employees, are exempt from ERISA Title I (29 U.S.C. 1003(b)(1); "governmental plan" defined at 29 U.S.C. 1002(32)) |
 | COBRA | DOL / ERISA | Public Health Service Act; CMS has jurisdiction for state and local government employers |
 | Retirement | 401(k) common | Defined benefit plan (e.g., LAGERS) plus 457(b) deferred comp common |
 | Plan changes | Employer decision | Often needs board or commission approval and budget action |
@@ -43,14 +43,18 @@ Per the CMS COBRA fact sheet:
 | Administrator → beneficiaries | Within 14 days after the administrator receives notice |
 | Beneficiary notice of divorce or similar event | Within 60 days |
 | First premium | Within 45 days after the COBRA election |
-| Election period | `[VERIFY: 60-day election period — not stated on the CMS fact sheet]` |
+| Election period | At least 60 days, ending no earlier than 60 days after the later of loss of coverage or the election notice (42 U.S.C. 300bb-5(1)) |
 
 ### COBRA in Workday
 
 - The termination or reduction-in-hours event should start the COBRA event in Workday or in
   the COBRA vendor feed. Check the integration log weekly.
-- When the county is both employer and plan administrator, the combined notice timeline is
-  `[VERIFY: 44-day combined deadline when employer is plan administrator]`.
+- When the county is both employer and plan administrator: the statute for county plans (PHSA,
+  42 U.S.C. 300bb-6) states the 30-day employer notice and the administrator's duty to notify,
+  but does not itself set a combined deadline. The 44-day combined deadline comes from the DOL
+  rule for ERISA plans (29 CFR 2590.606-4(b)(2)), which does not govern county plans directly.
+  Safe practice: send the election notice within 44 days of the qualifying event, and confirm
+  the county's timeline with benefits counsel or the COBRA vendor.
 - Keep proof of mailing for every COBRA notice.
 
 ---
@@ -60,7 +64,7 @@ Per the CMS COBRA fact sheet:
 | Item | Rule | Source |
 |---|---|---|
 | Applicable large employer (ALE) | At least 50 full-time employees, including full-time equivalents, on average in the prior year | IRS ALE Information Center |
-| Full-time employee | `[VERIFY: 30 hours/week or 130 hours/month, 26 CFR 54.4980H-1]` | — |
+| Full-time employee | An average of at least 30 hours of service per week in a calendar month (130 hours of service in a month is treated as the monthly equivalent) | 26 CFR 54.4980H-1(a)(21) |
 | Reporting | Form 1094-C (transmittal) and Form 1095-C (per employee) | IRS ALE Information Center |
 | Due dates | `[VERIFY: current-year furnishing and filing deadlines at irs.gov]` | — |
 | Affordability percentage | `[VERIFY: 2026 affordability percentage — IRS Revenue Procedure for 2026]` | — |
@@ -159,3 +163,9 @@ Checked 2026-10-23.
 - CMS, COBRA Continuation Coverage fact sheet: https://www.cms.gov/cciio/programs-and-initiatives/other-insurance-protections/cobra_fact_sheet
 - IRS, ACA Information Center for Applicable Large Employers: https://www.irs.gov/affordable-care-act/employers/aca-information-center-for-applicable-large-employers-ales
 - Missouri Attorney General, Sunshine Law booklet: https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
+
+- 29 U.S.C. 1003 (ERISA coverage exceptions), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/1003
+- 29 U.S.C. 1002(32) (governmental plan), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/1002
+- 42 U.S.C. 300bb-1, 300bb-5, 300bb-6 (PHSA continuation coverage for state and local plans), read 2026-12-17: https://www.govinfo.gov/link/uscode/42/300bb-1
+- 29 CFR 2590.606-4 (DOL COBRA election notice rule, ERISA plans), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/2590?sectionnum=606-4&year=mostrecent
+- 26 CFR 54.4980H-1 (ACA definitions), annual edition 2025-04-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-1&year=mostrecent

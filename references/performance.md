@@ -99,7 +99,7 @@ A typical sequence (your civil service rules or MOU control):
 |---|---|---|
 | 1 | Documented verbal warning | Note to file |
 | 2 | Written reprimand | Copy to employee and personnel file |
-| 3 | Suspension | Unpaid suspensions of exempt employees need FLSA review `[VERIFY: 29 CFR 541.710 public-agency pay system rule]` |
+| 3 | Suspension | Unpaid suspensions of exempt employees must be one or more full days, in good faith, for workplace conduct rule violations, under a written policy for all employees (29 CFR 541.602(b)(5)). Partial-day deductions are allowed only under a public-accountability pay system (29 CFR 541.710) |
 | 4 | Demotion or termination | Pre-disciplinary notice and opportunity to respond for employees with property interest (*Loudermill*) — see references/offboarding-separation.md |
 
 ### Just Cause Checklist (Common in Labor Arbitration)
@@ -159,3 +159,6 @@ Checked 2026-10-23.
 
 - *Cleveland Board of Education v. Loudermill*, 470 U.S. 532 (1985): https://law.cornell.edu/supremecourt/text/470/532
 - Missouri Attorney General, Sunshine Law booklet: https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
+
+- 29 CFR 541.602 (salary basis), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/541?sectionnum=602&year=mostrecent
+- 29 CFR 541.710 (public agency pay systems), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/541?sectionnum=710&year=mostrecent

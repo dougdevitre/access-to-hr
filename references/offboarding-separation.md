@@ -107,7 +107,8 @@ There is no federal requirement to pay out accrued leave. Payout follows county 
 ordinance and each MOU. Check:
 - Which plans pay out (vacation often does; sick leave often does not, or only at retirement)
 - Caps on payout hours
-- Comp time balances (public agencies) `[VERIFY: comp time payout rate at separation, 29 CFR 553.27]`
+- Comp time balances (public agencies): pay at no less than the higher of the employee's average
+  regular rate over the last 3 years of employment or the final regular rate (29 CFR 553.27(b))
 
 ---
 
@@ -124,7 +125,8 @@ ordinance and each MOU. Check:
 
 - Draft only with county counsel.
 - For employees 40 and older, a release of age discrimination claims has specific timing and
-  disclosure requirements `[VERIFY: OWBPA consideration and revocation periods, 29 U.S.C. 626(f)]`.
+  disclosure requirements: at least 21 days to consider (45 days in a group exit program, with
+  written disclosures) and 7 days to revoke after signing (29 U.S.C. 626(f)(1)(F)–(H)).
 - Board approval may be required for any payment; check county rules.
 - Agreements may be public records under the Missouri Sunshine Law.
 
@@ -177,3 +179,6 @@ Checked 2026-10-23.
 - MO DOLIR, Quick Guide for New Employers (unemployment insurance): https://labor.mo.gov/new-employer
 
 - RSMo 290.110 (final pay), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.110
+
+- 29 CFR 553.27 (comp time payout), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=27&year=mostrecent
+- 29 U.S.C. 626(f) (OWBPA waivers), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/626

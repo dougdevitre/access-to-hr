@@ -42,8 +42,8 @@ certain conditions:
 | Cap — public safety, emergency response, seasonal | Up to 480 hours |
 | Cap — all other employees | Up to 240 hours |
 | Use | Employees must be allowed to use comp time on the date requested unless the agency's exception applies |
-| Agreement | Comp time must be agreed to in advance `[VERIFY: agreement/MOU requirement in 29 CFR 553.23]` |
-| Payout at separation | `[VERIFY: payout rate at separation under 29 CFR 553.27]` |
+| Agreement | Comp time must be agreed to before the work: through the CBA/MOU or other agreement with the employees' representative where there is one; otherwise with each employee individually (29 CFR 553.23) |
+| Payout at separation | No less than the higher of the average regular rate over the last 3 years or the final regular rate (29 CFR 553.27(b)) |
 
 ### Workday Configuration
 
@@ -73,7 +73,7 @@ Full configuration guidance: references/public-safety-hr.md.
 | Unpaid pre-shift briefings, equipment checks | Unpaid hours worked | Pay it; build a shift start that includes it |
 | Mandatory training outside shift | Unpaid hours worked | Code as hours worked |
 | On-call with tight response restrictions | May be hours worked | Review restrictions with counsel |
-| Employees "volunteering" in their own job | Not a valid volunteer arrangement | Pay as hours worked `[VERIFY: 29 CFR 553.102 rule]` |
+| Employees "volunteering" in their own job | Not a valid volunteer arrangement | Pay as hours worked. Employees cannot volunteer for the same type of services they are employed to perform for the same public agency (29 CFR 553.102(a)) |
 | Meal breaks interrupted by calls | Break may be compensable | Track interruptions in Workday |
 | Exempt employee docked for partial day | May lose exemption | Review salary-basis rules before any deduction |
 
@@ -143,3 +143,7 @@ Checked 2026-10-23.
 - IRS, January 31 wage statement deadline reminder: https://www.irs.gov/newsroom/january-31-wage-statement-deadline-reminder-for-employers
 - Missouri DSS, New Hire Reporting: https://missouriemployer.dss.mo.gov/NewHireInfo.aspx
 - MO DOLIR, "Minimum Wage Increases to $15.00 per Hour for 2026": https://labor.mo.gov/news/press-releases/minimum-wage-increases-1500-hour-2026
+
+- 29 CFR 553.23 (comp time agreements), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=23&year=mostrecent
+- 29 CFR 553.27 (comp time payout), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=27&year=mostrecent
+- 29 CFR 553.102 (volunteers, same agency), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=102&year=mostrecent

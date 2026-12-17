@@ -69,7 +69,7 @@ the candidate can perform the essential functions, with or without reasonable ac
 
 - Offer accommodation for applications, tests and interviews in every posting
 - An applicant may ask in plain language; that starts the interactive process (EEOC ADA guidance)
-- Medical exams and disability-related questions only after a conditional offer `[VERIFY: 29 CFR 1630.13–1630.14 pre-offer limits]`
+- Medical exams and disability-related questions only after a conditional offer (29 CFR 1630.13(a), 1630.14(b))
 
 ---
 
@@ -85,7 +85,7 @@ apply it exactly as written and document how it was applied on each list.
 
 ## Background Checks
 
-- Use a consumer reporting agency and follow FCRA notice and consent steps `[VERIFY: FCRA employer steps at ftc.gov]`
+- Use a consumer reporting agency and follow FCRA steps: stand-alone written disclosure and authorization before ordering; copy of the report and summary of rights before any adverse action; then an adverse action notice (15 U.S.C. 1681b(b), 1681m(a))
 - Law enforcement and positions with access to criminal justice information have additional requirements — see references/public-safety-hr.md
 - Consider job-relatedness, time since the offense, and the nature of the job for criminal history
 - Local "ban the box" ordinances may apply in some Missouri cities `[CHECK LOCALLY: applicable local ordinances for your county and its cities]`
@@ -94,7 +94,7 @@ apply it exactly as written and document how it was applied on each list.
 
 ## Records and EEO
 
-- Applicant data and selection records: retain per references/records-management.md `[VERIFY: 2-year retention for state and local governments, 29 CFR 1602.31]`
+- Applicant data and selection records: retain per references/records-management.md. Federal floor for a political jurisdiction: 2 years from the record or personnel action, whichever is later; 2 years from an involuntary termination; and until final disposition when a charge is filed (29 CFR 1602.31)
 - Voluntary self-identification data stays separate from the hiring manager's view
 - Candidate dispositions with accurate reasons support EEO-4 reporting and adverse impact review
 
@@ -102,7 +102,7 @@ apply it exactly as written and document how it was applied on each list.
 
 After a high-volume recruitment, compare selection rates by group at each step (screen, exam,
 interview, offer). A common rule of thumb is the "four-fifths rule" in the Uniform Guidelines
-`[VERIFY: 29 CFR 1607.4(D)]`. A large gap is a signal to review the step with counsel, not a
+(29 CFR 1607.4(D)). A large gap is a signal to review the step with counsel, not a
 finding of discrimination.
 
 ---
@@ -128,3 +128,8 @@ Checked 2026-10-23.
 - EEOC, EEO Data Collections (EEO-4): https://www.eeoc.gov/data/eeo-data-collections
 
 - RSMo 36.220 (veterans' preference, state merit system), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=36.220
+
+- 29 CFR 1630.13 (ADA prohibited exams), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1630?sectionnum=13&year=mostrecent
+- 15 U.S.C. 1681b(b), 1681m(a) (FCRA), read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681b
+- 29 CFR 1602.31 (records retention, political jurisdictions), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1602?sectionnum=31&year=mostrecent
+- 29 CFR 1607.4 (Uniform Guidelines, four-fifths rule), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1607?sectionnum=4&year=mostrecent

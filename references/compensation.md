@@ -87,7 +87,7 @@ Workday report: compa-ratio and range penetration by job profile and by tenure b
 
 - The Equal Pay Act covers virtually all employers; it prohibits sex-based pay differences
   for substantially equal work, with defenses for seniority, merit, quantity/quality of
-  production, or a factor other than sex `[VERIFY: EPA defenses at eeoc.gov]`
+  production, or a differential based on any factor other than sex (29 U.S.C. 206(d)(1))
 - Filing deadline under the EPA: two years from the last discriminatory paycheck, three years
   for willful violations; no EEOC charge is required (EEOC)
 - **Missouri** has its own pay equity statute (RSMo 290.400–290.450). RSMo 290.410 bars paying a
@@ -134,3 +134,5 @@ Checked 2026-10-23.
 
 - RSMo 290.410 (Missouri pay equity), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.410
 - RSMo 290.440 (Missouri pay equity remedy), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.440
+
+- 29 U.S.C. 206(d) (Equal Pay Act), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/206

@@ -37,7 +37,7 @@ eligibility decision, the notices and the paper trail.
 | Eligibility notice | Within **5 business days** of the initial request for leave | DOL Fact Sheet #28D |
 | Rights and responsibilities notice | Each time an eligibility notice is given | DOL Fact Sheet #28D |
 | Designation notice | Within **5 business days** of having enough information to decide, absent extenuating circumstances | DOL Fact Sheet #28D |
-| Medical certification | Employee's time to return it | `[VERIFY: 15 calendar days under 29 CFR 825.305(b)]` |
+| Medical certification | Employee's time to return it | 15 calendar days after the employer's request, unless not practicable despite diligent, good-faith efforts (29 CFR 825.305(b)) |
 
 **Most common county failure:** leave is approved by a supervisor, nobody sends the
 designation notice, and the time is never counted as FMLA. Make the Workday leave request
@@ -64,8 +64,9 @@ route to HR before approval.
 
 Choose one method and apply it to everyone: calendar year, fixed year, rolling forward from
 first use, or rolling backward. Rolling backward is hardest to game and hardest to explain;
-configure it in Workday rather than tracking it by hand. Changing methods requires notice to
-employees `[VERIFY: 60-day notice requirement under 29 CFR 825.200]`.
+configure it in Workday rather than tracking it by hand. Changing methods requires at least
+60 days' notice to all employees, and employees keep the full benefit of 12 weeks under whichever
+method is better for them during the transition (29 CFR 825.200(d)).
 
 ---
 
@@ -142,3 +143,6 @@ Checked 2026-10-23.
 
 - RSMo 105.270 (military leave, public employees), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.270
 - RSMo 285.630 (VESSA leave), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.630
+
+- 29 CFR 825.305 (FMLA certification), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=305&year=mostrecent
+- 29 CFR 825.200 (FMLA leave year), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=200&year=mostrecent
