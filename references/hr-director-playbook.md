@@ -89,7 +89,7 @@ Pull these reports and document findings:
 - Workforce planning report (retirement risk, succession, gap analysis)
 - Pay equity analysis
 - Classification audit (job profiles, FLSA status, EEO categories)
-- EEO-4 status check (historically biennial, odd-year; state/local governments with 100+ employees): the EEOC voted Dec 8, 2026 to rescind it, effective 60 days after Federal Register publication, and had not opened a 2025 EEO-4 collection. Confirm status at eeoc.gov before running any self-identification campaign.
+- EEO-4 status check (historically biennial, odd-year; political jurisdictions with 100 or more employees, and those with 15 or more when the EEOC asks, with a copy of the most recently filed report kept for 3 years — 29 CFR 1602.32): the EEOC voted Dec 8, 2026 to rescind the EEO-4 and its related recordkeeping requirements, effective 60 days after Federal Register publication, and had not opened a 2025 EEO-4 collection. Confirm status at eeoc.gov before running any self-identification campaign.
 - MOU compliance audit (each bargaining unit)
 - Records retention review
 - Workday security group audit
@@ -131,7 +131,7 @@ WORKFORCE SNAPSHOT
 TURNOVER
   Voluntary turnover YTD:     X.X%
   Involuntary turnover YTD:   X.X%
-  Departments of concern:     [name any >15% voluntary]
+  Departments of concern:     [name any above the county's threshold, e.g., >15% voluntary]
 
 RECRUITING
   Open requisitions:          XX
@@ -171,7 +171,7 @@ ITEMS FOR BOARD ACTION
 
 **Mid-Size County (200–1,000 employees)**
 - HR Director
-- HR Generalists (1 per 150–200 employees)
+- HR Generalists (planning assumption: 1 per 150–200 employees `[VERIFY: staffing-ratio benchmark source]`)
 - Benefits Specialist (1)
 - Payroll Coordinator (may sit in Finance)
 - HRIS/Workday Admin (may be IT or HR)
@@ -304,3 +304,12 @@ Use annually to identify personal development areas:
 | Leadership | Is my team growing? Is morale strong? Am I developing my successor? |
 | Board relationships | Do board members trust my judgment? Do I know their priorities? |
 | Communication | Are my reports clear? Do employees trust HR? |
+
+---
+
+## Sources
+
+Checked 2026-12-17.
+
+- 29 CFR 1602.32 (EEO-4 filing and copy retention), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1602?sectionnum=32&year=mostrecent
+- EEOC, EEO Data Collections (EEO-4), read 2026-12-17: https://www.eeoc.gov/data/eeo-data-collections

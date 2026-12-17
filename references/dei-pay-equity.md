@@ -29,7 +29,7 @@ characteristic) carry legal risk and need counsel review before adoption.
 | Equal Pay Act | Virtually all employers | EEOC coverage page |
 | PWFA | 15+ employees, including state and local governments | EEOC |
 | EEO-4 report | State and local governments with 100+ employees; historically biennial (odd years). The EEOC voted Dec 8, 2026 to rescind it, effective 60 days after Federal Register publication; the EEOC had not opened a 2025 EEO-4 collection. Confirm status at eeoc.gov before any self-identification campaign | EEOC |
-| **Missouri** Human Rights Act | Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees for 20+ calendar weeks (this year or last) | RSMo 213.010(8) |
+| **Missouri** Human Rights Act | Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees for each working day in each of 20 or more calendar weeks (this year or last), or employing 6 or more persons in Missouri; employers owned or operated by religious or sectarian organizations are excluded; see references/missouri-specific.md | RSMo 213.010(8) |
 
 ---
 
@@ -99,7 +99,7 @@ self-identification data on each worker.
 | Full-time / part-time flags match actual schedules | Worker time type |
 
 - Self-identification is voluntary; invite employees to complete or update it
-- Do not assign race or ethnicity based on observation in Workday. This is county policy: the EEO-4 instructions allowed observer identification as a fallback, but the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report and its recordkeeping requirements, effective 60 days after Federal Register publication. Self-ID data is now voluntary for federal purposes, so check any state or grant reporting duty
+- Do not assign race or ethnicity based on observation in Workday. This is county policy: the EEO-4 instructions allowed observer identification as a fallback, but the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report and its recordkeeping requirements, effective 60 days after Federal Register publication. Until the rule takes effect, the EEO-4 recordkeeping requirement still applies; after that, the EEOC will no longer require this data, so check any state or grant reporting duty
 - EEO-4 instruction booklet and snapshot date: the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report (29 CFR 1602.32), effective 60 days after Federal Register publication. The EEOC had not opened a 2025 EEO-4 collection, and no new booklet or snapshot date is expected. Keep prior EEO-4 data and check any state, local or grant demographic reporting duties
 
 ---
@@ -151,3 +151,5 @@ Checked 2026-10-23.
 - EEOC, What You Should Know About the PWFA: https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act
 - EEOC, EEO Data Collections (EEO-4): https://www.eeoc.gov/data/eeo-data-collections
 - EEOC, Time Limits for Filing a Charge: https://www.eeoc.gov/time-limits-filing-charge
+- EEOC, press release "EEOC Rescinds Annual Race and Sex Reporting Requirements" (Dec. 8, 2026), read 2026-12-17: https://www.eeoc.gov/newsroom/eeoc-rescinds-annual-race-and-sex-reporting-requirements
+- Missouri RSMo 213.010 (MHRA employer definition), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=213.010

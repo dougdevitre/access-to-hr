@@ -5,33 +5,70 @@
 > **Educational information only.** Access to HR is not legal, medical, mental health, financial or safety advice, and using it creates no professional relationship. **In danger now? Call 911. For crisis support, call or text 988.** Confirm anything important with the official source or a licensed professional. Read the full [disclaimer](DISCLAIMER.md).
 <!-- END DISCLAIMER -->
 
-> A Claude skill for **county-government HR teams that use Workday**: how-to steps, compliance context and next steps for employees, managers, HR staff and HR directors.
-> Part of **[Access To](https://dougdevitre.github.io/access-to/)**, open-source tools for the access gaps that matter most. [See all projects →](https://dougdevitre.github.io/access-to/about.html#pillars)
+> A Claude skill that coaches county government HR teams through Workday HR workflows, from hiring through separation, with Missouri- and Kansas-specific guidance.
+> Part of **[Access To](https://dougdevitre.github.io/access-to/)** — open-source tools for the access gaps that matter most. [See all projects →](https://dougdevitre.github.io/access-to/about.html#pillars)
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Skill references](https://github.com/dougdevitre/access-to-hr/actions/workflows/skill-references.yml/badge.svg)](https://github.com/dougdevitre/access-to-hr/actions/workflows/skill-references.yml)
+[![Link check](https://github.com/dougdevitre/access-to-hr/actions/workflows/link-check.yml/badge.svg)](https://github.com/dougdevitre/access-to-hr/actions/workflows/link-check.yml)
 
 ---
 
-## What it is
+## What this is
 
-Access to HR is a [Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude), not an app: a `SKILL.md` plus 31 reference guides that Claude reads before answering. It covers the HR lifecycle in a county government, from position control and hiring through leave, discipline and separation, plus Workday administration, labor relations, public-safety HR, and the HR director's strategic playbook.
+This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 32 reference files that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
 
-- **Government context built in:** civil service due process, MOUs/CBAs, position control, FLSA §7(k), EEO-4, Weingarten rights.
-- **Missouri by default:** LAGERS, the Missouri Human Rights Act, the Sunshine Law, RSMo final pay, Missouri POST and Missouri workers' compensation. For a county in another state, the skill labels Missouri law **"Missouri only"** and gives the federal rule.
-- **Safety first:** a threat, workplace violence or an employee in crisis gets 911 or 988 before any HR process.
-- **Educational, not legal advice:** legal questions and decisions on hiring, discipline or termination go to the county counselor or employment counsel.
+- Step-by-step Workday navigation paths for common HR transactions
+- Government-specific rules: civil service due process, MOUs and CBAs, position control, FLSA § 7(k), EEO-4, Weingarten rights
+- Missouri detail: LAGERS, the Missouri Human Rights Act, the Sunshine Law (RSMo 610), final pay, Missouri POST and Missouri workers' compensation (RSMo 287)
+- Kansas detail: KPERS and KP&F, the Kansas Act Against Discrimination, the Open Records Act (KORA), the Wage Payment Act (final pay), PEERA, workers' compensation and KS-CPOST
+- Response templates, so answers come back in a consistent shape: steps, a navigation path, a compliance note and a next step
 
-## Who it's for
+**Skill name:** `workday-county-hr`. The repository name is different. When you upload the skill, the folder must be named `workday-county-hr`. See [Install](#install).
+
+## Who it is for
 
 | Audience | Typical questions |
 |---|---|
 | Employees | Time off, pay stubs, benefits, self-service |
-| Managers | Approvals, performance reviews, recruiting |
-| HR generalists and partners | Leave, investigations, compliance |
-| HR administrators | Workday configuration, security, reports |
+| Managers | Approvals, performance reviews, recruiting, org changes |
+| HR generalists and partners | Process workflows, compliance, employee relations |
+| HR administrators | Workday configuration, security, reports, integrations |
 | HR directors | Strategy, board reporting, labor relations, workforce planning |
 
-## Use as a Claude skill
+It is written for **county and local government** HR. Private employers can use the federal guidance, but the civil service, public records and pension content assumes a public employer.
+
+## What it covers
+
+| Area | Reference files |
+|---|---|
+| Hiring and onboarding | `recruiting`, `job-classification`, `onboarding`, `seasonal-temp-workforce` |
+| Pay and time | `compensation`, `time-tracking-payroll`, `dei-pay-equity`, `hr-budget-finance` |
+| Leave and benefits | `leave-absence`, `benefits`, `workers-compensation` |
+| Performance and relations | `performance`, `employee-relations`, `labor-relations` |
+| Separation | `offboarding-separation` |
+| Compliance and records | `compliance`, `records-management`, `missouri-specific`, `kansas-specific` |
+| Public safety | `public-safety-hr`, `emergency-management-hr` |
+| Workday administration | `system-administration`, `implementation-optimization`, `vendor-hr-technology`, `change-management-adoption` |
+| Leadership and planning | `hr-director-playbook`, `workforce-planning`, `hr-kpi-baseline`, `learning-development`, `hr-communications` |
+| Answer format | `response-templates` |
+
+[`templates/`](templates/) holds five letter and notice drafts (interview invitation, conditional offer, accommodation meeting invitation, Missouri Sunshine Law request acknowledgment, separation benefits information). Each is a draft for HR or counsel review, not legal advice; see [`templates/README.md`](templates/README.md).
+
+All of these files are in [`references/`](references/). [`SKILL.md`](SKILL.md) has the full directory and tells Claude when to load each one.
+
+## Example prompts
+
+- "An employee asked for intermittent FMLA and also mentioned a disability. How do we handle both?"
+- "We received a grievance about overtime assignment. What are our first steps under the MOU?"
+- "How do we set up a 28-day 7(k) work period for deputies in Workday?"
+- "A reporter sent a Sunshine Law request for employee salaries. What can we release, and how fast?"
+- "I'm a new HR director at a 400-employee county. What should I do in my first 90 days?"
+- "Build me a report of separated employees who still have Workday security access."
+
+## Install
+
+### claude.ai
 
 Add Access to HR to Claude at [claude.ai](https://claude.ai). It works on the Free, Pro, Max, Team and Enterprise plans.
 
@@ -47,30 +84,68 @@ These steps come from Claude's help center: [Use Skills in Claude](https://suppo
 
 The skill's name is `workday-county-hr` (the repo name differs), so that is the folder name inside the zip. Maintainers: `scripts/build-skill-zip.sh` builds the same file into `dist/`, and the Skill package workflow republishes it on every change to `main`.
 
-## What's inside
+### Claude Code
 
-```
-SKILL.md                 routing, government context, safety rules, Workday paths
-references/              30 topic guides (leave, FLSA and payroll, compensation,
-                         employee relations, labor relations, public safety,
-                         workers' comp, records, Missouri-specific law, ...)
-templates/               letter and notice drafts (interview invitation, offer,
-                         accommodation meeting, Missouri Sunshine Law reply,
-                         separation benefits letter), each marked for HR review
-facts/ledger.json        every legal number, deadline and phone number, with its
-                         primary source and the date it was checked
-evals/evals.json         test cases for escalation, scope and Missouri labeling
-scripts/                 zip builder and the fact-ledger check
+```bash
+git clone https://github.com/dougdevitre/access-to-hr.git ~/.claude/skills/workday-county-hr
 ```
 
-## Keeping it accurate
+Claude Code picks up skills in `~/.claude/skills/` (for you) or `.claude/skills/` (for one project). To update, run `git -C ~/.claude/skills/workday-county-hr pull`.
 
-Employment law numbers change: salary thresholds, wage rates, filing deadlines, indexed benefit limits. `facts/ledger.json` lists each one with its primary source and a recheck date. CI fails a pull request when a fact is overdue or the text drifts from the ledger, and a weekly job opens an issue 30 days before facts come due.
+## Using it safely
+
+- **It's educational, not legal advice.** For legal questions, check with the county counselor or outside employment counsel.
+- **Leave out identifying details.** Don't paste names, employee IDs, Social Security numbers, medical details or home addresses. Describe the situation instead ("a deputy on intermittent leave").
+- **Check your own tenant.** Workday navigation paths follow standard Workday HCM. Your tenant may be configured differently.
+- **Check your own state.** The state-law detail is Missouri and Kansas. The skill asks which state you're in, uses that state's file and labels the other state's rules. In any other state, confirm the rule for your state.
+- **Contracts control.** Where an MOU or CBA says something different from policy, the contract usually governs. The skill will remind you of this.
+- **Safety comes first.** If someone may be in danger, call 911. For crisis support, call or text 988.
+
+## How current the content is
+
+Employment law and benefit limits change every year: IRS and ACA figures in January, new Kansas laws on July 1, new Missouri laws on August 28.
+
+- Reference files that have been checked against official sources end with a **`Checked YYYY-MM-DD.`** line and a list of sources.
+- Facts that could not yet be confirmed are marked **`[VERIFY: ...]`**. Confirm them before you rely on them.
+- `facts/ledger.json` lists every legal number, deadline and phone number with its primary source and a recheck date. CI fails a pull request when a fact is overdue or the text drifts from the ledger, and a weekly job opens an issue 30 days before facts come due.
+- On every pull request and every push to `main`, the [Skill references](.github/workflows/skill-references.yml) workflow posts a table of each file's Checked date and open `[VERIFY]` items to the job summary.
+
+## Quality checks
+
+| Workflow | What it checks | Fails the build when |
+|---|---|---|
+| [CI](.github/workflows/ci.yml) | The one required check, on every pull request and push to `main`: unit tests, the fact ledger, the Missouri-label lint, the `SKILL.md` frontmatter (claude.ai upload rules) and the zip build | Any of those fails |
+| [Skill references](.github/workflows/skill-references.yml) | Every reference file named in `SKILL.md` exists, every file in `references/` is listed, and `evals/cases.json` is valid. Also packages the skill. | A path is missing, a file is unlisted, or an eval case is broken. Missing Checked dates and open `[VERIFY]` items show as warnings only. |
+| [Link check](.github/workflows/link-check.yml) | Every external link in the docs still works | A pull request adds a broken link. The monthly run opens an issue instead. |
+| [Skill package](.github/workflows/skill-package.yml) | Builds `workday-county-hr.zip` with `scripts/build-skill-zip.sh` and attaches it to the run; on `main` it republishes the zip on the `skill-latest` release | The build fails |
+| [Fact freshness](.github/workflows/fact-freshness.yml) | Weekly: facts past or within 30 days of their recheck date | Never fails; it opens or comments on one issue |
+| [Annual refresh reminder](.github/workflows/annual-refresh.yml) | Opens a checklist issue each January for the yearly figures | Never fails; it only opens an issue |
+| [Release](.github/workflows/release.yml) | On a `v*` tag, reruns the reference check, builds `workday-county-hr.zip` and publishes a GitHub Release with it attached | The reference check fails, so nothing is published |
+
+Run the same checks locally:
+
+```bash
+python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr   # needs: pip install pyyaml
+python3 .github/scripts/check-skill-references.py .
+node --test scripts/test/*.test.mjs           # ledger, Missouri-label, eval and zip-build tests
+node scripts/check-facts.mjs                  # fact ledger: in date, values present
+node scripts/check-mo-labels.mjs              # Missouri-only law is labelled Missouri
+```
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Report security or privacy problems privately: [SECURITY.md](SECURITY.md).
+Corrections are especially welcome: a changed law, an outdated figure, or a Workday path that is different in current releases.
+
+- Report one with the [Outdated fact](https://github.com/dougdevitre/access-to-hr/issues/new?template=outdated-fact.yml) or [Workday path](https://github.com/dougdevitre/access-to-hr/issues/new?template=workday-path.yml) issue form.
+- To change content, read [CONTRIBUTING.md](CONTRIBUTING.md): primary sources only, cite the section, and mark anything unconfirmed `[VERIFY: ...]` (or `[CHECK LOCALLY: ...]` when it depends on the county).
+- Report security or privacy problems privately: [SECURITY.md](SECURITY.md).
+- [MAINTENANCE.md](MAINTENANCE.md) has the yearly refresh calendar. [CHANGELOG.md](CHANGELOG.md) lists content changes.
+- Run the [evals](evals/README.md) after changing `SKILL.md` or a reference file.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). The full disclaimer is in [DISCLAIMER.md](DISCLAIMER.md).
+
+---
+
+Part of the [Access To](https://dougdevitre.github.io/access-to/) civic tech initiative — open-source tools for community access to justice, health, housing, and services.

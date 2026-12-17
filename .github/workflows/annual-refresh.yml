@@ -1,0 +1,48 @@
+name: Annual refresh reminder
+
+# Each January, opens one checklist issue for the yearly fact refresh described
+# in MAINTENANCE.md (IRS limits, ACA dates, Missouri minimum wage, and so on).
+# Does nothing if this year's issue is already open.
+on:
+  schedule:
+    - cron: "17 14 6 1 *" # 14:17 UTC on January 6
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  open-issue:
+    name: Open the yearly refresh issue
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Open or skip
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          year="$(date -u +%Y)"
+          title="Annual fact refresh: ${year}"
+          existing="$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')"
+          if [ -n "$existing" ]; then
+            echo "Issue #$existing is already open; nothing to do."
+            exit 0
+          fi
+          cat > body.md <<EOF
+          Yearly refresh for the facts that change on a schedule. See [MAINTENANCE.md](${REPO_URL}/blob/main/MAINTENANCE.md) for sources and rules.
+
+          - [ ] 457(b) deferral and catch-up limits for ${year} (IRS) → \`benefits.md\`
+          - [ ] ACA affordability percentage for plan years beginning in ${year} (IRS Rev. Proc.) → \`benefits.md\`
+          - [ ] Forms 1094-C/1095-C dates for $((year - 1)) forms (IRS instructions) → \`benefits.md\`, \`compliance.md\`, \`time-tracking-payroll.md\`
+          - [ ] Missouri minimum wage for ${year} (MO DOLIR) → \`missouri-specific.md\`, \`compensation.md\`, \`compliance.md\`
+          - [ ] IRS Publication 15-B (${year}) educational assistance and fringe rules → \`learning-development.md\`
+          - [ ] Missouri laws effective last August 28 that touch HR (revisor.mo.gov) → \`missouri-specific.md\`
+          - [ ] EEO-4: is ${year} a reporting year? Snapshot date and deadline (EEOC) → \`compliance.md\`, \`dei-pay-equity.md\`
+          - [ ] Files the Skill references job summary shows as stale (Checked date over a year old)
+          - [ ] Add a CHANGELOG.md entry
+          EOF
+          gh issue create --title "$title" --body-file body.md

@@ -1,0 +1,57 @@
+name: Release
+
+# Publishes a GitHub Release with workday-county-hr.zip attached, so county HR
+# teams can download the skill from the Releases page without a GitHub login
+# (build artifacts need one and expire after 30 days).
+#
+# To release: update CHANGELOG.md, then push a tag such as v2026.12.0:
+#   git tag v2026.12.0 && git push origin v2026.12.0
+# The reference check runs first; a structural error stops the release.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Build and publish the release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # create the release and upload the zip
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Check SKILL.md and references/ agree
+        run: python3 .github/scripts/check-skill-references.py .
+
+      # claude.ai expects a zip whose top-level folder is named after the skill
+      # (workday-county-hr), not the repo.
+      - name: Build workday-county-hr.zip
+        run: |
+          mkdir -p dist/workday-county-hr
+          cp -r SKILL.md DISCLAIMER.md LICENSE references dist/workday-county-hr/
+          (cd dist && zip -rq workday-county-hr.zip workday-county-hr)
+          unzip -l dist/workday-county-hr.zip
+
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          {
+            echo "**claude.ai:** open Settings → Capabilities, make sure skills are on, and upload \`workday-county-hr.zip\` as-is. **Claude Code:** unzip it into \`~/.claude/skills/\`. Upload steps can change; see [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)."
+            echo
+            echo "See [CHANGELOG.md](${{ github.server_url }}/${{ github.repository }}/blob/${TAG}/CHANGELOG.md) for what changed."
+            echo
+            echo "Educational information only, not legal advice. Read DISCLAIMER.md (included in the zip) before use."
+          } > dist/notes.md
+          gh release create "$TAG" dist/workday-county-hr.zip \
+            --title "workday-county-hr $TAG" \
+            --notes-file dist/notes.md \
+            --verify-tag

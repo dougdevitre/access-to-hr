@@ -29,7 +29,7 @@ budget cycle, because every position change runs through position control.
 |---|---|
 | Headcount and FTE by job family and department | Headcount by Organization report |
 | Age and service distribution | Worker report (aggregate only) |
-| Retirement eligibility in 1, 3, 5 years | Requires plan eligibility rules — for **Missouri** LAGERS counties, use LAGERS eligibility criteria for your benefit program `[VERIFY: current LAGERS normal and early retirement eligibility rules]` |
+| Retirement eligibility in 1, 3, 5 years | For **Missouri** LAGERS counties: vesting at 5 years (60 months) of credited LAGERS service. Normal (unreduced) retirement is age 60 for general employees and age 55 for police and fire; jailors, emergency telecommunicators and EMS count as public safety personnel (age 55) only if the county elected public safety coverage under RSMo 70.631. Early retirement, reduced 0.5% for each month under normal retirement age, permanently, is ages 55–59 for general employees and 50–54 for police, fire and public safety. If the county elected the Rule of 80, an employee may retire unreduced when age plus service equals 80, if they work up to that date (RSMo 70.600, 70.645, 70.670). Confirm the county's elections and the current LAGERS eligibility rules with LAGERS |
 | Turnover by job family | Terminations report ÷ average headcount |
 | Time to fill by job family | Recruiting report |
 | Internal bench | Employees in feeder jobs with required certifications |
@@ -83,7 +83,7 @@ must follow the rules for temporary assignments and pay.
 
 | Gap | Options |
 |---|---|
-| Retirement wave in one job family | Overlap hiring (budget approval), trainee classifications, knowledge transfer, return-to-work within Missouri LAGERS re-employment rules (benefits are suspended on re-employment in a covered position; LAGERS has no published phased retirement program) |
+| Retirement wave in one job family | Overlap hiring (budget approval), trainee classifications, knowledge transfer, return-to-work within Missouri LAGERS re-employment rules. Under LAGERS, a retiree rehired into a LAGERS-covered position by the same employer that pays their benefit has the benefit suspended and becomes an active member again; rehire into a non-covered position, by a non-LAGERS employer, or by a different LAGERS employer after at least a one-calendar-month break does not affect it (LAGERS, Working After Retirement). LAGERS has no published phased retirement program |
 | Hard-to-fill technical jobs | Market pay review (references/compensation.md), apprenticeships, tuition assistance, partnerships with community colleges |
 | High first-year turnover | Onboarding and supervisor fixes (references/onboarding.md), realistic job previews |
 | Grant-funded positions ending | Plan transition or end date early; communicate with employees |
@@ -119,3 +119,8 @@ See references/hr-director-playbook.md for the board report format.
 Checked 2026-10-23.
 
 - *Mount Lemmon Fire District v. Guido*, No. 17-587 (U.S. Nov. 6, 2018) (ADEA applies to political subdivisions regardless of size): https://www.supremecourt.gov/opinions/18pdf/17-587_n7ip.pdf
+- Missouri RSMo 70.645 (LAGERS normal retirement), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.645
+- Missouri RSMo 70.670 (LAGERS early retirement), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.670
+- Missouri LAGERS, Working After Retirement, read 2026-12-17: https://www.molagers.org/retirees/working-after-retirement/
+- Missouri RSMo 70.600 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.600
+- Missouri RSMo 70.631 (Addition of public safety personnel members to the system, how), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.631
