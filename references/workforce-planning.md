@@ -29,7 +29,7 @@ budget cycle, because every position change runs through position control.
 |---|---|
 | Headcount and FTE by job family and department | Headcount by Organization report |
 | Age and service distribution | Worker report (aggregate only) |
-| Retirement eligibility in 1, 3, 5 years | Requires plan eligibility rules — for **Missouri** LAGERS counties, use LAGERS eligibility criteria for your benefit program `[VERIFY: current LAGERS normal and early retirement eligibility rules]` |
+| Retirement eligibility in 1, 3, 5 years | Requires plan eligibility rules — for **Missouri** LAGERS counties, use LAGERS eligibility criteria for your benefit program. Statutory baseline: normal retirement at age 60 (55 for police, fire and public safety) with 5+ years of credited service, or the "rule of 80" if elected; early retirement within 5 years of that age (RSMo 70.600, 70.645, 70.670). Confirm the county's elections with LAGERS. |
 | Turnover by job family | Terminations report ÷ average headcount |
 | Time to fill by job family | Recruiting report |
 | Internal bench | Employees in feeder jobs with required certifications |
@@ -119,3 +119,6 @@ See references/hr-director-playbook.md for the board report format.
 Checked 2026-10-23.
 
 - *Mount Lemmon Fire District v. Guido*, No. 17-587 (U.S. Nov. 6, 2018) (ADEA applies to political subdivisions regardless of size): https://www.supremecourt.gov/opinions/18pdf/17-587_n7ip.pdf
+
+- RSMo 70.645 (LAGERS normal retirement), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.645
+- RSMo 70.670 (LAGERS early retirement), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.670

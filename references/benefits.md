@@ -107,7 +107,7 @@ for measurement periods.
 Common events: marriage, divorce, birth or adoption, loss of other coverage, change in
 employment status. Employees request changes in Workday (Me > Benefits > Change Benefits).
 
-- Enforce the plan's life-event window `[VERIFY: window length in your Section 125 plan document — commonly 30 days]`
+- Enforce the plan's life-event window `[CHECK LOCALLY: window length in your Section 125 plan document — commonly 30 days]`
 - Require documentation (marriage certificate, birth certificate)
 - Divorce: ex-spouse loses eligibility and is a COBRA qualified beneficiary
 
@@ -133,7 +133,7 @@ employment status. Employees request changes in Workday (Me > Benefits > Change 
 ## Benefits Data Privacy
 
 - Health plan enrollment and dependent information is confidential
-- Self-funded health plans may bring HIPAA privacy obligations for the plan `[VERIFY: county plan's HIPAA status with benefits counsel]`
+- Self-funded health plans may bring HIPAA privacy obligations for the plan `[CHECK LOCALLY: county plan's HIPAA status with benefits counsel]`
 - **Missouri:** personnel records may be closed under the Sunshine Law (RSMo 610.021(13));
   coordinate any request for benefits data with county counsel
 

@@ -28,7 +28,7 @@ characteristic) carry legal risk and need counsel review before adoption.
 | Equal Pay Act | Virtually all employers | EEOC coverage page |
 | PWFA | 15+ employees, including state and local governments | EEOC |
 | EEO-4 report | State and local governments with 100+ employees; biennial | EEOC |
-| **Missouri** Human Rights Act | `[VERIFY: 6+ employees, RSMo 213.010]` | — |
+| **Missouri** Human Rights Act | 6+ employees; expressly covers political subdivisions | RSMo 213.010(8) |
 
 ---
 
@@ -150,3 +150,5 @@ Checked 2026-10-23.
 - EEOC, What You Should Know About the PWFA: https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act
 - EEOC, EEO Data Collections (EEO-4): https://www.eeoc.gov/data/eeo-data-collections
 - EEOC, Time Limits for Filing a Charge: https://www.eeoc.gov/time-limits-filing-charge
+
+- RSMo 213.010 (MHRA employer definition), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=213.010

@@ -42,8 +42,8 @@ employee is productive and knows their rights and obligations.
 | FMLA general notice | At hire, if not in a handbook | DOL Fact Sheet #28D |
 | W-4 and Missouri withholding form | Before first payroll | IRS / Missouri DOR |
 
-**Missouri:** public employers must participate in a federal work authorization program
-`[VERIFY: RSMo 285.530 scope for counties]`.
+**Missouri:** public employers, including counties, must enroll and actively participate in a
+federal work authorization program such as E-Verify (RSMo 285.530.3; RSMo 285.525).
 
 ---
 
@@ -117,3 +117,5 @@ Checked 2026-10-23.
 - Missouri DSS, New Hire Reporting: https://missouriemployer.dss.mo.gov/NewHireInfo.aspx
 - DOL, Fact Sheet #28D: https://www.dol.gov/agencies/whd/fact-sheets/28d-fmla-employer%20notification
 - Missouri Attorney General, Sunshine Law booklet: https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
+
+- RSMo 285.530 (E-Verify, public employers), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.530

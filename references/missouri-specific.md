@@ -48,7 +48,7 @@ rate in Workday (Compensation > Compensation Plans) against the current rate eac
 
 ## Missouri — Final Pay
 
-Statute: `[VERIFY: section number — commonly cited as RSMo 290.110; MO DOLIR's page does not cite it]`
+Statute: RSMo 290.110. Its text applies to "any person, firm or corporation doing business in this state".
 
 Per MO DOLIR:
 - **Discharge:** "Wages are due at the time of termination."
@@ -60,8 +60,9 @@ Per MO DOLIR:
 - The state does not collect wages for individuals; claims go through private action
   (small claims under $5,000).
 
-**Public employers:** MO DOLIR's final-wage page does not say whether RSMo 290.110 reaches
-counties. `[VERIFY: whether the final-pay statute applies to Missouri counties — ask county counselor]`
+**Public employers:** neither RSMo 290.110 nor MO DOLIR's final-wage page says whether the
+statute reaches counties; its text speaks of persons, firms and corporations "doing business".
+Ask the county counselor for the county's position, and record it in the separation procedure.
 Best practice either way: pay final wages on or before the next regular payday, and pay on
 the separation date for involuntary terminations when payroll timing allows.
 
@@ -71,14 +72,16 @@ See references/offboarding-separation.md for the Workday steps.
 
 ## Missouri — Service Letter (RSMo 290.140)
 
-Per MO DOLIR, an employee who worked **more than 90 days** for a **corporation** with **seven
-or more employees** may request, by certified mail, a letter stating the type of work, length
-of employment and the true reason for discharge.
+Per RSMo 290.140, an employee of a **corporation doing business in Missouri** with **seven or
+more employees**, who served **at least 90 days**, may ask in writing **by certified mail**, within
+**one year** of leaving, for a letter stating the nature and length of their service and the true
+cause, if any, of the discharge or resignation. The employer must issue the letter **within 45 days**
+of receiving the request. Failing to issue it can lead to damages, including punitive damages.
 
-- The statute is written for corporations. Whether it reaches a county is
-  `[VERIFY: RSMo 290.140 application to counties]`.
-- If a request arrives, route it to HR Director and county counselor the same day; the
-  response is time-limited `[VERIFY: response deadline under RSMo 290.140]`.
+- The statute's text is written for corporations. Whether it reaches a county is a question for
+  the county counselor; the statute does not address it.
+- If a request arrives, route it to the HR Director and county counselor the same day and
+  calendar the 45-day date.
 
 ---
 
@@ -88,9 +91,9 @@ of employment and the true reason for discharge.
 |---|---|---|
 | Deadline to file with the Missouri Commission on Human Rights (MCHR) | 180 days from the alleged discrimination | Verified (MCHR) |
 | Federal comparison | 300 days to file with EEOC where a state agency enforces a similar law | Verified (EEOC) |
-| Employer size | 6 or more employees in Missouri | `[VERIFY: RSMo 213.010 employer definition]` |
-| Damage caps by employer size (2017 amendments) | Caps on actual + punitive damages, scaled by headcount | `[VERIFY: RSMo 213.111.4 cap amounts]` |
-| Civil action timing after right-to-sue | Time limits apply | `[VERIFY: RSMo 213.111.1 deadlines]` |
+| Employer size | 6 or more employees for each working day in 20 or more calendar weeks in the current or preceding year; expressly includes "any political or civil subdivision" of the state | Verified (RSMo 213.010(8)) |
+| Damage caps by employer size (2017 amendments) | Actual plus punitive damages, per complaining party, on top of back pay and interest: 6–100 employees $50,000; 101–200 $100,000; 201–500 $200,000; more than 500 $500,000. Whether punitive damages are available against a county at all is a separate question for counsel. | Verified (RSMo 213.111.4) |
+| Civil action timing after right-to-sue | Employee may request a right-to-sue letter after 180 days; suit must be filed within 90 days of the letter and no later than 2 years after the alleged act or its reasonable discovery | Verified (RSMo 213.111.1) |
 
 **HR actions:**
 - Any MCHR or EEOC charge goes to HR Director and county counselor the day it arrives.
@@ -133,21 +136,20 @@ accident.
 
 ---
 
-## Missouri — Leave Laws to Confirm
+## Missouri — Leave Laws
 
-These Missouri leave rules commonly affect counties. Each needs confirmation of the current
-statute text before it is used in policy or an answer.
+These Missouri leave rules commonly affect counties. Summaries of the statute text; MOUs and
+county policy can give more, not less.
 
-| Leave | Status |
-|---|---|
-| Military leave for public employees | `[VERIFY: statute (believed RSMo 105.270), hours per year and pay status]` |
-| Jury service — protection from discipline | `[VERIFY: statute (believed RSMo 494.460), protections and remedies]` |
-| Time off to vote | `[VERIFY: statute (believed RSMo 115.639), hours and conditions]` |
-| Crime victim / witness leave | `[VERIFY: whether a Missouri statute applies to counties]` |
-| Domestic violence leave (Missouri VESSA) | `[VERIFY: statute section, employer size thresholds and leave amounts]` |
+| Leave | Rule | Statute |
+|---|---|---|
+| Military leave for public employees | County employees in the National Guard or a reserve component get leave **without loss of pay, leave or other benefits**: no limit for state duty called by the governor, and up to **160 hours per federal fiscal year** for federal duty under orders. Charge only hours the employee would have worked (minimum charge 1 hour). Employee files the official military order before pay. Amended in 2026 (HB 2593, effective Aug. 28, 2026): recheck county policy against the current text. | RSMo 105.270 |
+| Jury service | No termination, discipline, threats or adverse action for responding to a jury summons. Employer may not require or request use of annual, vacation, personal or sick leave for jury time. A discharged employee may sue within 90 days for lost wages, reinstatement and attorney's fees. | RSMo 494.460 |
+| Time off to vote | **3 hours** off between poll opening and closing, without pay deduction if the employee votes. Employee must ask before election day; the employer may choose which 3 hours. Not required if the employee has 3 consecutive off-duty hours while polls are open. | RSMo 115.639 |
+| Crime victim / witness | An employer may not discharge or discipline a witness, victim or victim's immediate family member for honoring a subpoena to testify in, attending, or helping prepare for a criminal proceeding, or require them to use vacation, personal or sick leave for it. | RSMo 595.209.1(14) |
+| Domestic and sexual violence leave (VESSA) | Covers the state and political subdivisions. Unpaid leave: **2 workweeks** per 12 months at employers with 50+ employees; **1 workweek** at 20–49. May be intermittent. 48 hours' notice unless not practicable; employer may require certification (a sworn statement plus documentation). Group health coverage continues during leave. Keep all information strictly confidential. Employers must also make reasonable safety accommodations unless they cause undue hardship (RSMo 285.650). | RSMo 285.625–285.670 |
 
-Until these are confirmed, answer leave questions in these areas with the county's written
-policy and MOU, and route statutory questions to county counsel.
+Route disputes, or any question about how these interact with an MOU, to county counsel.
 
 ---
 
@@ -169,14 +171,23 @@ county elected.
   formulas from memory.
 - Workday tasks: correct eligibility flags on hire, accurate reporting of covered wages, and a
   monitored integration. See references/benefits.md.
-- `[VERIFY: current LAGERS minimum service hours for membership eligibility]`
+- `[VERIFY: current LAGERS membership hours threshold and benefit-program details at molagers.org]`
+- Statutory baseline (RSMo 70.600, 70.645, 70.670): normal retirement at the **minimum service
+  retirement age** (60, or 55 for police, fire and public safety personnel) with **5 or more years**
+  of credited service, or the "rule of 80" if the county elected it (RSMo 70.646); early retirement
+  within 5 years of that age, reduced by 0.5% per month early. Confirm the county's elections
+  with LAGERS.
 
 ---
 
 ## Missouri — E-Verify for Public Employers
 
-Missouri law requires public employers to enroll and participate in a federal work
-authorization program `[VERIFY: RSMo 285.530 requirement and scope for counties]`. E-Verify
+Missouri law requires it: "All public employers shall enroll and actively participate in a
+federal work authorization program" (RSMo 285.530.3). A "public employer" includes every
+instrumentality of a political subdivision (RSMo 285.525), so counties are covered. Contractors
+on county contracts or grants over $5,000 must also give an annual affidavit of E-Verify
+enrollment (RSMo 285.530.2). Section 285.530 was amended in 2026 (HB 2366 & 2511), so recheck
+the current text. E-Verify
 supplements Form I-9; it does not replace it. See references/compliance.md.
 
 ---
@@ -204,6 +215,8 @@ Missouri POST licensing and continuing education are covered in references/publi
 
 Checked 2026-10-23.
 
+Missouri statute sections cited in this file were re-read on revisor.mo.gov on 2026-12-17.
+
 - MO DOLIR, "Minimum Wage Increases to $15.00 per Hour for 2026": https://labor.mo.gov/news/press-releases/minimum-wage-increases-1500-hour-2026
 - MO DOLIR, 2026 Minimum Wage: https://labor.mo.gov/node/21616
 - MO DOLIR, Termination / Final Wages: https://labor.mo.gov/dls/general/termination-final-wages
@@ -213,3 +226,14 @@ Checked 2026-10-23.
 - Missouri Attorney General, Sunshine Law booklet (Chapter 610 text): https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
 - Missouri DSS, New Hire Reporting: https://missouriemployer.dss.mo.gov/NewHireInfo.aspx
 - OSHA, State Plans: https://www.osha.gov/stateplans
+- RSMo 213.010 (MHRA definitions): https://revisor.mo.gov/main/OneSection.aspx?section=213.010
+- RSMo 213.111 (MHRA civil action, damage caps): https://revisor.mo.gov/main/OneSection.aspx?section=213.111
+- RSMo 290.110 (final pay): https://revisor.mo.gov/main/OneSection.aspx?section=290.110
+- RSMo 290.140 (service letter): https://revisor.mo.gov/main/OneSection.aspx?section=290.140
+- RSMo 105.270 (military leave, public employees): https://revisor.mo.gov/main/OneSection.aspx?section=105.270
+- RSMo 494.460 (jury service): https://revisor.mo.gov/main/OneSection.aspx?section=494.460
+- RSMo 115.639 (time off to vote): https://revisor.mo.gov/main/OneSection.aspx?section=115.639
+- RSMo 595.209 (rights of victims and witnesses): https://revisor.mo.gov/main/OneSection.aspx?section=595.209
+- RSMo 285.625–285.670 (VESSA): https://revisor.mo.gov/main/OneSection.aspx?section=285.630
+- RSMo 285.525–285.530 (E-Verify): https://revisor.mo.gov/main/OneSection.aspx?section=285.530
+- RSMo 70.600, 70.645, 70.670 (LAGERS): https://revisor.mo.gov/main/OneSection.aspx?section=70.645

@@ -75,9 +75,11 @@ the candidate can perform the essential functions, with or without reasonable ac
 
 ## Veterans' Preference
 
-Some counties apply veterans' preference by ordinance or civil service rule.
-`[VERIFY: whether a Missouri statute requires veterans' preference for county employment, and its terms]`
-Apply the preference exactly as written and document how it was applied on each list.
+Some counties apply veterans' preference by ordinance or civil service rule. Missouri's
+statutory preference (RSMo 36.220) applies to positions "subject to this chapter" — the state
+merit system in RSMo Chapter 36. Whether any county position falls under it is a question for
+the county counselor. Where the county's ordinance or civil service rules adopt a preference,
+apply it exactly as written and document how it was applied on each list.
 
 ---
 
@@ -86,7 +88,7 @@ Apply the preference exactly as written and document how it was applied on each 
 - Use a consumer reporting agency and follow FCRA notice and consent steps `[VERIFY: FCRA employer steps at ftc.gov]`
 - Law enforcement and positions with access to criminal justice information have additional requirements — see references/public-safety-hr.md
 - Consider job-relatedness, time since the offense, and the nature of the job for criminal history
-- Local "ban the box" ordinances may apply in some Missouri cities `[VERIFY: applicable local ordinances for your county's cities]`
+- Local "ban the box" ordinances may apply in some Missouri cities `[CHECK LOCALLY: applicable local ordinances for your county and its cities]`
 
 ---
 
@@ -124,3 +126,5 @@ Checked 2026-10-23.
 
 - EEOC, Enforcement Guidance on Reasonable Accommodation and Undue Hardship under the ADA: https://www.eeoc.gov/laws/guidance/enforcement-guidance-reasonable-accommodation-and-undue-hardship-under-ada
 - EEOC, EEO Data Collections (EEO-4): https://www.eeoc.gov/data/eeo-data-collections
+
+- RSMo 36.220 (veterans' preference, state merit system), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=36.220

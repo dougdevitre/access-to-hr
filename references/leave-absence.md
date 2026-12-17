@@ -109,8 +109,9 @@ mirror all three.
 
 - **Paid sick time:** the Missouri earned paid sick time requirement ended August 28, 2025
   (HB 567). County policy and MOUs now control.
-- **Military, jury and voting leave:** see references/missouri-specific.md — several items
-  there are still marked `[VERIFY]`.
+- **Military, jury, voting, crime-victim and domestic violence leave:** see the Missouri leave
+  table in references/missouri-specific.md (RSMo 105.270, 494.460, 115.639, 595.209,
+  285.625–285.670).
 
 ---
 
@@ -138,3 +139,6 @@ Checked 2026-10-23.
 - EEOC, What You Should Know About the Pregnant Workers Fairness Act: https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act
 - DOL, Fact Sheet #73, FLSA Protections to Pump at Work: https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers
 - MO DOLIR, Wages, Hours & Dismissal Rights FAQ: https://labor.mo.gov/wages-hours-dismissal-rights
+
+- RSMo 105.270 (military leave, public employees), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.270
+- RSMo 285.630 (VESSA leave), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.630

@@ -127,7 +127,7 @@ Corrections are especially welcome: a changed law, an outdated figure, or a Work
 
 1. Open an issue, or a pull request against `main`.
 2. Cite a primary source for any legal or numeric fact: a statute, a regulation, or an agency page such as IRS, DOL, EEOC, MO DOLIR or LAGERS. Update the file's `Checked YYYY-MM-DD.` line.
-3. If you can't confirm a fact, mark it `[VERIFY: what to check — where]` rather than guessing.
+3. If you can't confirm a fact, mark it `[VERIFY: what to check — where]` rather than guessing. If the answer depends on the county itself (its plan documents, ordinances or elections), mark it `[CHECK LOCALLY: what to check]` instead.
 4. Keep the tone calm and practical. Describe behavior, not people.
 5. Adding a reference file? List it in the directory table in `SKILL.md`, or the reference check will fail.
 

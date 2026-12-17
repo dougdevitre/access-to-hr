@@ -97,8 +97,9 @@ Per MO DOLIR:
   can be liable for additional wages for up to **60 days**.
 - **Resignation:** no specific Missouri deadline; wages unpaid by the next regular payday can
   be pursued through legal action.
-- Whether the final-pay statute reaches counties is
-  `[VERIFY: application of Missouri's final-pay statute to counties]` — see references/missouri-specific.md.
+- Whether the final-pay statute (RSMo 290.110) reaches counties is not settled by its text, which
+  speaks of persons, firms and corporations "doing business" in Missouri. Get the county
+  counselor's position and follow it — see references/missouri-specific.md.
 
 ### Leave Payout
 
@@ -174,3 +175,5 @@ Checked 2026-10-23.
 - MO DOLIR, Wages, Hours & Dismissal Rights FAQ: https://labor.mo.gov/wages-hours-dismissal-rights
 - CMS, COBRA Continuation Coverage fact sheet (state and local government plans): https://www.cms.gov/cciio/programs-and-initiatives/other-insurance-protections/cobra_fact_sheet
 - MO DOLIR, Quick Guide for New Employers (unemployment insurance): https://labor.mo.gov/new-employer
+
+- RSMo 290.110 (final pay), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.110

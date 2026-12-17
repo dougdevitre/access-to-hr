@@ -58,7 +58,7 @@ supports each one.
 | ADEA (age 40+) | For private employers, 20 or more employees; for states and political subdivisions, the 20-employee threshold does not apply | EEOC coverage page; *Mount Lemmon Fire District v. Guido* (2018) |
 | Equal Pay Act | Virtually all employers | EEOC coverage page |
 | PWFA | 15 or more employees, including state and local governments | EEOC |
-| Missouri Human Rights Act | `[VERIFY: 6+ employees, RSMo 213.010]` | — |
+| Missouri Human Rights Act | 6+ employees; expressly covers political subdivisions | RSMo 213.010(8) |
 
 ---
 
@@ -89,8 +89,9 @@ supports each one.
   the rest of the file
 - Retention: keep until the date calculated on the form's retention line `[VERIFY: 3 years after hire or 1 year after separation, whichever is later — USCIS M-274 section 10]`
 - **Missouri:** public employers are required to participate in a federal work authorization
-  program `[VERIFY: RSMo 285.530 scope for counties]`. E-Verify supplements the I-9; it does
-  not replace it.
+  program. Counties are covered: RSMo 285.530.3 says "All public employers shall enroll and actively
+  participate," and RSMo 285.525 defines public employers to include political subdivisions.
+  E-Verify supplements the I-9; it does not replace it.
 
 Full self-audit steps: references/records-management.md.
 
@@ -149,3 +150,6 @@ Checked 2026-10-23.
 - Missouri Attorney General, Sunshine Law booklet: https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
 - MO DOLIR, 2026 Minimum Wage: https://labor.mo.gov/node/21616
 - MO DOLIR, Quick Guide for New Employers: https://labor.mo.gov/new-employer
+
+- RSMo 213.010 (MHRA employer definition), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=213.010
+- RSMo 285.530 (E-Verify, public employers), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.530

@@ -90,7 +90,12 @@ Workday report: compa-ratio and range penetration by job profile and by tenure b
   production, or a factor other than sex `[VERIFY: EPA defenses at eeoc.gov]`
 - Filing deadline under the EPA: two years from the last discriminatory paycheck, three years
   for willful violations; no EEOC charge is required (EEOC)
-- **Missouri** has its own pay equity statute `[VERIFY: Missouri pay discrimination statute section and remedies]`
+- **Missouri** has its own pay equity statute (RSMo 290.400–290.450). RSMo 290.410 bars paying a
+  woman less than men in the same establishment for the same quantity and quality of the same
+  classification of work. Differences are allowed for seniority, length of service, ability,
+  skill, duties, shift, hours, lifting restrictions, "or other reasonable differentiation, or
+  factors other than sex, when exercised in good faith." Remedy: the wage difference plus costs
+  of suit (RSMo 290.440); the employee carries the burden of proof.
 
 Full analysis method: references/dei-pay-equity.md.
 
@@ -126,3 +131,6 @@ Checked 2026-10-23.
 - EEOC, Coverage — Business/Private Employers (EPA coverage): https://www.eeoc.gov/coverage-businessprivate-employers
 - MO DOLIR, "Minimum Wage Increases to $15.00 per Hour for 2026": https://labor.mo.gov/news/press-releases/minimum-wage-increases-1500-hour-2026
 - Missouri Attorney General, Sunshine Law booklet: https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
+
+- RSMo 290.410 (Missouri pay equity), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.410
+- RSMo 290.440 (Missouri pay equity remedy), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.440
