@@ -1,0 +1,50 @@
+name: Outdated or incorrect fact
+description: A law, figure, deadline or source in the skill is wrong or out of date.
+title: "Outdated fact: "
+labels: ["content", "accuracy"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for flagging this. Please **don't include names, employee IDs, case numbers or medical details**. Describe the rule, not a person.
+  - type: input
+    id: file
+    attributes:
+      label: Reference file
+      description: Which file holds the fact? (for example, references/benefits.md)
+      placeholder: references/
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What the skill says now
+      description: Quote the line or summarize it.
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary source
+      description: Link to the statute, regulation or agency page (not a news story or blog).
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - Federal
+        - Missouri
+        - Another state
+        - Workday (product behavior)
+        - Not sure
+    validations:
+      required: true

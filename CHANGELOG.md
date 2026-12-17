@@ -1,0 +1,37 @@
+# Changelog
+
+Changes that affect what the skill tells users, newest first. County HR teams can use this to
+see when a rule or figure changed. Dates are when the change was made in this repository.
+
+## Unreleased
+
+### Content
+- Verified 62 of 68 open `[VERIFY]` items against primary sources (Missouri Revised Statutes,
+  the CFR and U.S. Code on govinfo.gov, IRS, LAGERS), with section citations and the date read.
+- **Missouri:** added a sourced leave table (military, jury, voting, crime victim/witness,
+  domestic and sexual violence leave); MHRA employer definition, damage caps and right-to-sue
+  timing; service letter (45-day response); E-Verify required for all public employers.
+- **Missouri amendments in 2026:** RSMo 105.270 (military leave) and RSMo 285.530 (E-Verify)
+  were amended; county policies should be checked against the current text.
+- **COBRA:** the 44-day combined notice deadline is an ERISA-plan rule. County plans fall
+  under the Public Health Service Act, so it is now described as safe practice, not the legal
+  deadline.
+- **2026 figures:** ACA affordability 9.96%; 457(b) $24,500 / $8,000 catch-up / $11,250
+  (ages 60–63); Forms 1095-C furnished by March 2, 2027.
+- Veterans' preference, final pay and service letter: noted that the statutes' reach to
+  counties is a county-counselor question.
+- New `[CHECK LOCALLY: ...]` marker for answers that depend on the county's own documents.
+
+### Repository
+- README rewritten to describe the skill, its install steps and its quality checks.
+- New Skill references workflow: checks that `SKILL.md`, the reference files and the evals
+  agree; reports Checked dates and open `[VERIFY]` items; packages the skill for upload.
+- New annual refresh workflow, MAINTENANCE.md, CONTRIBUTING.md, issue forms and an 18-case eval set.
+
+## October 2026
+
+- Added the license and the link to the Access To hub (2026-10-17).
+- Added the shared Access To disclaimer; corrected outdated employment-law facts and added a
+  monthly link check (2026-10-18).
+- Shortened the `SKILL.md` description to fit the claude.ai upload limit and added the
+  frontmatter check (2026-10-20).

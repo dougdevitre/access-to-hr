@@ -5,6 +5,7 @@ current the reference content is.
 Errors (exit 1), because the skill breaks without these:
   - a references/*.md path named in SKILL.md or in a reference file does not exist
   - a file in references/ is not listed in SKILL.md, so the skill never loads it
+  - evals/cases.json (if present) is invalid, or a case points to a missing reference file
 
 Warnings (shown in the job, never fail the run), because they track content work:
   - a reference file has no "Checked YYYY-MM-DD." line
@@ -64,6 +65,33 @@ def main() -> int:
     for ref in sorted(on_disk - listed_in_skill):
         annotate("error", ref, "is not listed in SKILL.md, so the skill never loads it")
         errors += 1
+
+    # 2b. Eval cases (if present) must be well formed and point to real files.
+    evals = root / "evals" / "cases.json"
+    if evals.is_file():
+        import json
+        rel_e = "evals/cases.json"
+        try:
+            cases = json.loads(evals.read_text(encoding="utf-8")).get("cases", [])
+        except json.JSONDecodeError as e:
+            annotate("error", rel_e, f"is not valid JSON: {e}")
+            errors += 1
+            cases = []
+        seen_ids = set()
+        for i, case in enumerate(cases):
+            cid = case.get("id") or f"#{i}"
+            for key in ("id", "prompt", "must_include"):
+                if not case.get(key):
+                    annotate("error", rel_e, f"case {cid}: missing {key}")
+                    errors += 1
+            if cid in seen_ids:
+                annotate("error", rel_e, f"duplicate case id {cid}")
+                errors += 1
+            seen_ids.add(cid)
+            for ref in case.get("expected_references", []):
+                if ref not in on_disk:
+                    annotate("error", rel_e, f"case {cid}: {ref} does not exist")
+                    errors += 1
 
     # 3. Freshness and open placeholders (warnings only).
     today = dt.date.today()

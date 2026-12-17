@@ -111,8 +111,9 @@ Employment law and benefit limits change every year: IRS and ACA figures in Janu
 | Workflow | What it checks | Fails the build when |
 |---|---|---|
 | [Skill frontmatter](.github/workflows/skill-frontmatter.yml) | `SKILL.md` meets the claude.ai upload rules (name, description length, no XML tags) | A rule is broken |
-| [Skill references](.github/workflows/skill-references.yml) | Every reference file named in `SKILL.md` exists, and every file in `references/` is listed. Also packages the skill. | A path is missing or a file is unlisted. Missing Checked dates and open `[VERIFY]` items show as warnings only. |
+| [Skill references](.github/workflows/skill-references.yml) | Every reference file named in `SKILL.md` exists, every file in `references/` is listed, and `evals/cases.json` is valid. Also packages the skill. | A path is missing, a file is unlisted, or an eval case is broken. Missing Checked dates and open `[VERIFY]` items show as warnings only. |
 | [Link check](.github/workflows/link-check.yml) | Every external link in the docs still works | A pull request adds a broken link. The monthly run opens an issue instead. |
+| [Annual refresh reminder](.github/workflows/annual-refresh.yml) | Opens a checklist issue each January for the yearly figures | Never fails; it only opens an issue |
 
 Run the same checks locally:
 
@@ -125,11 +126,10 @@ python3 .github/scripts/check-skill-references.py .
 
 Corrections are especially welcome: a changed law, an outdated figure, or a Workday path that is different in current releases.
 
-1. Open an issue, or a pull request against `main`.
-2. Cite a primary source for any legal or numeric fact: a statute, a regulation, or an agency page such as IRS, DOL, EEOC, MO DOLIR or LAGERS. Update the file's `Checked YYYY-MM-DD.` line.
-3. If you can't confirm a fact, mark it `[VERIFY: what to check — where]` rather than guessing. If the answer depends on the county itself (its plan documents, ordinances or elections), mark it `[CHECK LOCALLY: what to check]` instead.
-4. Keep the tone calm and practical. Describe behavior, not people.
-5. Adding a reference file? List it in the directory table in `SKILL.md`, or the reference check will fail.
+- Report one with the [Outdated fact](https://github.com/dougdevitre/access-to-hr/issues/new?template=outdated-fact.yml) or [Workday path](https://github.com/dougdevitre/access-to-hr/issues/new?template=workday-path.yml) issue form.
+- To change content, read [CONTRIBUTING.md](CONTRIBUTING.md): primary sources only, cite the section, and mark anything unconfirmed `[VERIFY: ...]` (or `[CHECK LOCALLY: ...]` when it depends on the county).
+- [MAINTENANCE.md](MAINTENANCE.md) has the yearly refresh calendar. [CHANGELOG.md](CHANGELOG.md) lists content changes.
+- Run the [evals](evals/README.md) after changing `SKILL.md` or a reference file.
 
 ## License
 

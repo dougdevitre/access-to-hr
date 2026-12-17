@@ -1,0 +1,53 @@
+# Maintenance
+
+This skill gives county HR teams dated, sourced facts. Many of those facts change on a fixed
+schedule. This file says what to recheck, when, and which reference file it touches.
+
+## How a fact is marked
+
+| Marker | Meaning | What to do |
+|---|---|---|
+| `Checked YYYY-MM-DD.` (a line of its own, in the file's Sources section) | The file's facts were checked against official sources on that date | Update the date only after you recheck the file |
+| `[VERIFY: what — where]` | Could not be confirmed against an official source | Confirm it and cite the source, or leave the marker |
+| `[CHECK LOCALLY: what]` | Depends on the county itself (plan documents, ordinances, elections) | Leave as is; the skill tells users to check |
+
+The [Skill references](.github/workflows/skill-references.yml) workflow lists every file's
+Checked date and open `[VERIFY]` count in its job summary. It warns when a Checked date is more
+than a year old.
+
+## Annual calendar
+
+| When | What changes | Where to look | Files to update |
+|---|---|---|---|
+| **October–November** | Next year's 457(b) deferral and catch-up limits | IRS newsroom (annual COLA release) | `benefits.md` |
+| **Before open enrollment** | ACA affordability percentage for the next plan year | IRS Revenue Procedure (required contribution percentage) | `benefits.md` |
+| **December–January** | Forms 1094-C/1095-C furnishing and filing dates | IRS Instructions for Forms 1094-C and 1095-C | `benefits.md`, `compliance.md`, `time-tracking-payroll.md` |
+| **January** | Missouri minimum wage (no automatic CPI increase since HB 567, 2025; check for new legislation) | MO DOLIR | `missouri-specific.md`, `compensation.md`, `compliance.md` |
+| **January** | Educational assistance exclusion and fringe benefit rules | IRS Publication 15-B (new edition) | `learning-development.md` |
+| **July** | New annual CFR editions (Title 29 on July 1; Title 26 on April 1; Title 49 on October 1) | govinfo.gov | Files that cite CFR sections |
+| **August 28** | New Missouri laws take effect | revisor.mo.gov ("Recent Sections"); MO DOLIR | `missouri-specific.md` and any file citing RSMo |
+| **EEO-4 cycle years** | EEO-4 snapshot date, data elements and deadline | EEOC EEO-4 instruction booklet | `compliance.md`, `dei-pay-equity.md` |
+| **LAGERS valuation (annually)** | Employer contribution rates | LAGERS employer rates page; county's valuation | `hr-budget-finance.md`, `benefits.md` |
+| **Each Workday release** | Navigation paths, task names | Workday release notes in the customer's tenant | `SKILL.md` Quick Navigation, `system-administration.md` |
+
+A scheduled workflow ([annual-refresh.yml](.github/workflows/annual-refresh.yml)) opens a
+checklist issue each January with this calendar.
+
+## Rules for a fact change
+
+1. Read the primary source: statute, regulation, or the agency's own page. Not a news story,
+   vendor blog, or memory.
+2. Quote or closely paraphrase it, and cite the section (for example, `29 CFR 825.305(b)`,
+   `RSMo 213.111.4`).
+3. Add the source link to the file's Sources section with the date you read it.
+4. Year-specific numbers carry their year ("2026 limits"), so a stale figure is obvious.
+5. If a rule's reach to counties is unclear from its text, say so and route it to the county
+   counselor. Don't resolve legal questions by inference.
+6. Run the checks before opening a pull request:
+
+```bash
+python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr
+python3 .github/scripts/check-skill-references.py .
+```
+
+7. Add a line to [CHANGELOG.md](CHANGELOG.md).
