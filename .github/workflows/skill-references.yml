@@ -1,0 +1,57 @@
+name: Skill references
+
+# Two jobs that keep the skill installable and its content honest:
+#   - check: fails when SKILL.md points to a reference file that does not
+#     exist, or a reference file is not listed in SKILL.md (the skill would
+#     never load it). Also reports, as warnings only, reference files with no
+#     "Checked YYYY-MM-DD." line, a Checked date over a year old, or open
+#     [VERIFY: ...] placeholders. The job summary has the full table.
+#   - package: stages the workday-county-hr folder claude.ai expects and
+#     attaches it to the run so anyone can download a ready-to-upload skill.
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: skill-references-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Check reference files
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+
+      - name: Check SKILL.md and references/ agree; report freshness
+        run: python3 .github/scripts/check-skill-references.py .
+
+  package:
+    name: Package the skill
+    needs: check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+
+      # The upload folder must be named after the skill (workday-county-hr),
+      # not the repo, or claude.ai rejects it. GitHub zips the artifact on
+      # download, so uploading dist/ yields workday-county-hr.zip with the
+      # workday-county-hr/ folder inside: ready to upload as-is.
+      - name: Stage the workday-county-hr folder
+        run: |
+          mkdir -p dist/workday-county-hr
+          cp -r SKILL.md DISCLAIMER.md LICENSE references dist/workday-county-hr/
+          find dist -type f | sort
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: workday-county-hr
+          path: dist/
+          if-no-files-found: error
+          retention-days: 30
