@@ -25,8 +25,8 @@ In most counties, the EOC is activated during declared emergencies. HR's EOC fun
 ### NIMS/ICS Requirements
 
 Most county HR directors and key HR staff should complete:
-- ICS-100: Introduction to Incident Command System
-- ICS-200: Basic Incident Command System
+- IS-100: Introduction to the Incident Command System (ICS 100)
+- IS-200: Basic Incident Command System for Initial Response (ICS 200)
 - IS-700: An Introduction to the National Incident Management System (NIMS)
 - IS-800: National Response Framework, An Introduction
 

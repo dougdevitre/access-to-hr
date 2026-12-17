@@ -6,6 +6,8 @@ name: CI
 # safe to publish. Set branch protection on main to require the "CI" check
 # (see CONTRIBUTING.md, "Branch protection").
 #
+# CI replaces skill-frontmatter.yml and the old "Fact ledger" job in
+# skill-package.yml, which ran the same checks only on path-filtered events.
 # The other workflows keep their own jobs: skill-package.yml attaches the zip
 # to PR runs and publishes the skill-latest release from main, fact-freshness.yml
 # checks the ledger on a schedule, and link-check.yml checks external links.

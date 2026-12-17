@@ -13,7 +13,7 @@
     },
     {
       "file": "references/public-safety-hr.md",
-      "match": "Commonly required by state POST rules or agency policy",
+      "match": "May be required by state POST rules or agency policy",
       "reason": "Generic by design: refers to any state's POST rules and sends the reader to their own state's rules and county policy."
     },
     {

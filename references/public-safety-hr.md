@@ -185,7 +185,7 @@ Sworn officers require the most extensive pre-employment screening of any county
 | Check | Requirement | Notes |
 |---|---|---|
 | Criminal history | Any criminal offense (felony or misdemeanor) or prior license revocation/surrender is cause for denial; director may deny or grant on probation; applicant may appeal to the AHC within 30 days (RSMo 590.100) | Missouri POST standards + county policy |
-| Psychological evaluation | Commonly required by state POST rules or agency policy; check your state's POST rules and county policy | Licensed psychologist; confidential |
+| Psychological evaluation | May be required by state POST rules or agency policy; check your state's POST rules and county policy | Licensed psychologist; confidential |
 | Polygraph | Optional; many departments use | Not admissible in court but usable for employment |
 | Physical fitness test | Required at hire | POPAT or department-specific |
 | Medical examination | Required | NFPA 1580 (formerly NFPA 1582) or department physical standards |

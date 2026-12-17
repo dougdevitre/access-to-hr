@@ -62,6 +62,15 @@ test("the nearest heading, or the heading it sits under, clears a section", () =
   assert.deepEqual(hitLines(sibling), [9]);
 });
 
+// Accepted trade-off, pinned so it stays deliberate: any heading above a line
+// counts, so a sub-section about another state under a Missouri heading is
+// treated as Missouri and its RSMo/LAGERS lines pass unlabelled. CONTRIBUTING.md
+// tells authors to keep other-state content out from under a Missouri heading.
+test("known false negative: another state's sub-section under a Missouri heading passes", () => {
+  const nested = "# Guide\n\n## Missouri Rules\n\n### Kansas comparison\n\n- KPERS differs from LAGERS.";
+  assert.deepEqual(hitLines(nested), []);
+});
+
 test("a heading that itself mentions a term must carry the label", () => {
   assert.deepEqual(hitLines("# Guide\n\n## POST Certification Management\n"), [3]);
   assert.deepEqual(hitLines("# Guide\n\n## POST Certification Management (Missouri)\n"), []);

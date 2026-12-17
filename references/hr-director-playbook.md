@@ -208,7 +208,7 @@ Gaps in skills → training, cross-training, or hiring.
 
 ### 1. Retirement Wave Preparation
 
-- Many county departments have a large share of senior workers who will be retirement-eligible within 5 years. Illustrative only: figures like "30–50%" are often quoted but are not from a published source, so use your county's own Workday retirement-eligibility data
+- Many county departments expect a large share of senior workers to become retirement-eligible within 5 years (illustrative, not a sourced figure); use your county's own Workday retirement-eligibility data
 - Build succession plans; invest in internal pipeline; accelerate knowledge transfer
 - Workday: succession plans for all critical positions; retirement risk report
 
