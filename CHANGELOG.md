@@ -21,6 +21,19 @@ see when a rule or figure changed. Dates are when the change was made in this re
 - Veterans' preference, final pay and service letter: noted that the statutes' reach to
   counties is a county-counselor question.
 - New `[CHECK LOCALLY: ...]` marker for answers that depend on the county's own documents.
+- Fact-checked the 16 reference files that had no Checked date; 14 now carry one. Unsourced
+  benchmarks are reworded as local planning choices. Highlights:
+  - **Labor relations:** Missouri public-sector law is "meet and confer" (RSMo 105.520), and
+    RSMo 105.510 excepts police and deputy sheriffs; Weingarten is an NLRA (private-sector) right.
+  - **Workers' comp:** employer chooses the treating provider (RSMo 287.140.10); 5-day carrier
+    report and electronic filing (287.380); FY2027 TTD maximum $1,294.71/week (Form WC-110).
+  - **Public safety:** POST "license", CEO reporting (RSMo 590.070), 2027–2031 trafficking
+    training (590.050), officer investigation rights (590.502).
+  - **Records:** federal retention periods corrected (29 CFR 1602.31, 516.5–516.6); federal OSHA
+    does not cover counties (29 U.S.C. 652(5)).
+  - **Seasonal/temp:** election workers are employees (IRS); DOL independent-contractor rule
+    published 2026-11-23, effective 2027-01-22.
+  - **Exempt salary level:** flagged as unresolved; confirm the enforced figure with counsel.
 
 ### Repository
 - README rewritten to describe the skill, its install steps and its quality checks.
