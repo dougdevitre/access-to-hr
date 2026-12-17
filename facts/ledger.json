@@ -125,16 +125,19 @@
     },
     {
       "id": "mo-min-wage-public-employers-covered",
-      "claim": "Missouri public employers (including counties) previously exempted are now covered by the Missouri minimum wage law (verify effect of Prop A / HB 567).",
-      "value": "Public employers previously exempted are now subject to the Missouri minimum wage law",
+      "claim": "Beginning August 28, 2025 (HB 567), the Missouri minimum wage in RSMo 290.502 applies to public employers, defined to include counties (RSMo 290.502.4).",
+      "value": "Beginning on August 28, 2025",
       "match": [
-        "Public employers previously exempted are now subject to the Missouri minimum wage law",
-        "public employers are"
+        "the minimum wage applies to public employers \"Beginning on August 28, 2025\"",
+        "public employers are covered beginning August 28, 2025, RSMo 290.502.4",
+        "the rate applies to counties from Aug. 28, 2025 under RSMo 290.502.4",
+        "public employers are now subject to it"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.502",
       "verified_on": "2026-12-17",
       "files": [
         "references/compensation.md",
+        "references/compliance.md",
         "references/missouri-specific.md",
         "references/time-tracking-payroll.md"
       ],
@@ -295,7 +298,7 @@
       "claim": "Missouri DES's employer guide requires every employer to post and maintain the poster Notice to Workers Concerning Unemployment Benefits (MODES-B-2) where all workers can see it; workers without access to it should be told they are covered by unemployment insurance; DES mails the Information for Workers pamphlet (MODES-INF-170-11) to a worker who files a new claim.",
       "value": "(Form MODES-B-2)",
       "match": [
-        "Concerning Unemployment Benefits\" (Form MODES-B-2) where all workers can see it",
+        "every employer to post and maintain it where all workers can see it",
         "\"Information for Workers\" pamphlet (MODES-INF-170-11) to a worker who files a new claim"
       ],
       "source": "https://labor.mo.gov/media/21246/download",
@@ -308,13 +311,14 @@
     },
     {
       "id": "mo-final-pay-seven-day-response",
-      "claim": "After a former employee's certified-mail written request for unpaid final wages, the employer has seven days to pay/respond.",
-      "value": "then has **seven days** to respond",
+      "claim": "After a discharged employee's written request for unpaid final wages (DOLIR advises certified mail), the employer has seven days; if payment does not arrive, wages continue as a penalty for up to 60 days (RSMo 290.110).",
+      "value": "within **seven days** of the request",
       "match": [
-        "then has **seven days** to respond",
-        "**seven days**"
+        "within **seven days** of the request",
+        "the employer has **seven days** to respond",
+        "for up to **60 days**"
       ],
-      "source": "https://labor.mo.gov/dls/general",
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.110",
       "verified_on": "2026-12-17",
       "files": [
         "references/missouri-specific.md",
@@ -325,10 +329,11 @@
     },
     {
       "id": "mo-final-pay-60-day-penalty",
-      "claim": "An employer that fails to pay final wages after demand can be liable for continued wages as a penalty for up to 60 days.",
-      "value": "additional wages for up to **60 days**",
+      "claim": "If a discharged employee's final wages do not arrive within seven days of a written request, the wages continue as a penalty at the same rate from discharge until paid, for no more than 60 days (RSMo 290.110).",
+      "value": "for up to **60 days**",
       "match": [
-        "additional wages for up to **60 days**"
+        "until paid, for up to **60 days** (RSMo 290.110)",
+        "can be liable for additional wages for up to **60 days**"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.110",
       "verified_on": "2026-12-17",
@@ -358,15 +363,17 @@
     },
     {
       "id": "mo-final-pay-county-applicability",
-      "claim": "Whether Missouri's final-pay statute applies to counties is unresolved and needs verification.",
-      "value": "application of Missouri's final-pay statute to counties",
+      "claim": "Whether Missouri's final-pay statute (RSMo 290.110), whose text reaches 'any person, firm or corporation doing business in this state', applies to counties is not settled by its text; the skill tells HR to get the county counselor's position.",
+      "value": "reaches counties",
       "match": [
-        "application of Missouri's final-pay statute to counties"
+        "Whether the final-pay statute (RSMo 290.110) reaches counties is not settled by its text",
+        "neither RSMo 290.110 nor MO DOLIR's final-wage page says whether the statute reaches counties"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.110",
       "verified_on": "2026-12-17",
       "files": [
-        "references/offboarding-separation.md"
+        "references/offboarding-separation.md",
+        "references/missouri-specific.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -481,7 +488,7 @@
       "claim": "Missouri's pay equity statute defines \"female\" as a woman aged 18 or over, so its protections reach female employees aged 18 or over (RSMo 290.400).",
       "value": "employees aged 18 or over (RSMo 290.400)",
       "match": [
-        "which protects female employees aged 18 or over (RSMo 290.400)"
+        "It protects a\n  \"female\", defined as a woman aged 18 or over (RSMo 290.400)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.400",
       "verified_on": "2026-12-17",
@@ -509,11 +516,11 @@
     },
     {
       "id": "mo-pay-equity-statute",
-      "claim": "Missouri's pay equity statute (RSMo 290.400-290.450) bars an employer from paying a female employee less than male employees in the same establishment for the same quantity and quality of the same classification of work, with defenses including seniority, ability, skill, shift and factors other than sex exercised in good faith (RSMo 290.410).",
+      "claim": "Missouri's pay equity statute (RSMo 290.400-290.450) bars an employer from paying a female employee less than male employees in the same establishment for the same quantity and quality of the same classification of work; RSMo 290.410 allows differences for seniority, length of service, ability, skill, difference in duties, shift or time of day, hours of work, lifting or moving restrictions, other reasonable differentiation, or factors other than sex, when exercised in good faith.",
       "value": "**Missouri** has its own pay equity statute, RSMo 290.400–290.450 (1963)",
       "match": [
-        "**Missouri** has its own pay equity statute, RSMo 290.400–290.450 (1963), which protects female employees aged 18 or over (RSMo 290.400)",
-        "seniority, ability, skill, shift and factors other than sex applied in good faith (RSMo 290.410)"
+        "**Missouri** has its own pay equity statute, RSMo 290.400–290.450 (1963)",
+        "Differences are allowed for seniority, length of service, ability,\n  skill, duties, shift, hours, lifting restrictions, \"or other reasonable differentiation, or\n  factors other than sex, when exercised in good faith.\""
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.410",
       "verified_on": "2026-12-17",
@@ -543,7 +550,7 @@
       "claim": "Under RSMo 290.440 the employer is liable for the wages the female employee was deprived of; she may recover the balance plus costs of suit in a civil action and bears the burden of proving the pay difference is based on sex.",
       "value": "she must prove the difference is based on sex (RSMo 290.440)",
       "match": [
-        "She may also sue for the unpaid wage difference plus costs of suit, and she must prove the difference is based on sex (RSMo 290.440)"
+        "Remedy: the wage difference plus costs of suit (RSMo 290.440); the employee carries the\n  burden of proof"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.440",
       "verified_on": "2026-12-17",
@@ -558,7 +565,7 @@
       "claim": "A Missouri pay equity action must be filed in circuit court within 6 months of the alleged violation, and the employer is not liable for pay due for more than 30 days before it receives the employee's written notice of claim (RSMo 290.450).",
       "value": "within 6 months of the alleged violation",
       "match": [
-        "circuit court within 6 months of the alleged violation, and the employer is not liable for pay due for more than 30 days before it receives her written notice of claim (RSMo 290.450)"
+        "Suit must be filed within 6 months of the violation, and back pay is\n  limited to the 30 days before the employer receives the employee's written notice of claim\n  (RSMo 290.450)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.450",
       "verified_on": "2026-12-17",
@@ -662,11 +669,11 @@
     },
     {
       "id": "flsa-duties-and-salary-test",
-      "claim": "FLSA exemption requires both the duties test and the salary level/basis test; salary or title alone does not make a position exempt.",
+      "claim": "FLSA exemption requires both the duties test and the salary level/basis test; salary or title alone does not make a position exempt (DOL Fact Sheet #17A: 'Job titles do not determine exempt status').",
       "value": "the job must meet an executive, administrative or professional duties test",
       "match": [
         "the job must meet an executive, administrative or professional duties test",
-        "Non-exempt unless duties + salary test met"
+        "Non-exempt unless duties + salary tests met"
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime",
       "verified_on": "2026-12-17",
@@ -694,12 +701,13 @@
     },
     {
       "id": "computer-professional-exemption",
-      "claim": "IT analysts may be exempt under the FLSA computer professional exemption if the salary threshold (or hourly alternative) is met.",
-      "value": "Likely exempt under computer professional exemption if salary threshold met",
+      "claim": "IT analysts may be exempt under the FLSA computer employee exemption if their primary duty is systems analysis, programming or similar work listed in 29 CFR 541.400(b) and they are paid on a salary or fee basis at the 541.600 level or hourly at not less than $27.63 an hour.",
+      "value": "$27.63 an hour",
       "match": [
-        "Likely exempt under computer professional exemption if salary threshold met"
+        "May be exempt under the computer employee exemption",
+        "hourly at not less than $27.63 an hour (29 CFR 541.400(b))"
       ],
-      "source": "https://www.dol.gov/agencies/whd/fact-sheets/17e-overtime-computer",
+      "source": "https://www.govinfo.gov/link/cfr/29/541?sectionnum=400&year=mostrecent",
       "verified_on": "2026-12-17",
       "files": [
         "references/job-classification.md"
@@ -709,13 +717,13 @@
     },
     {
       "id": "learned-professional-exemption",
-      "claim": "The FLSA learned professional exemption (e.g., engineers) depends on advanced knowledge/degree requirements for the work. [Corrected 2026-12-17: Learned professional exemption applies if the primary duty requires advanced knowledge in a field of science or learning customarily acquired by a prolonged course of specialized intellectual instruction (e.g., an engineering degree) and the salary test is met]",
-      "value": "Professional exemption — verify degree requirement in class spec",
+      "claim": "The FLSA learned professional exemption requires a primary duty of work requiring advanced knowledge in a field of science or learning customarily acquired by a prolonged course of specialized intellectual instruction; engineering is a listed field, the appropriate academic degree is the best prima facie evidence, and the salary test must also be met (29 CFR 541.300-541.301). [Corrected 2026-12-17: Learned professional exemption applies if the primary duty requires advanced knowledge in a field of science or learning customarily acquired by a prolonged course of specialized intellectual instruction (e.g., an engineering degree) and the salary test is met]",
+      "value": "29 CFR 541.301(c)",
       "match": [
-        "Professional exemption — verify degree requirement in class spec",
-        "Social worker / case manager | Varies | Learned professional exemption applies if the primary duty requires advanced knowledge in a field of science or learning customarily acquired by a prolonged course of specialized intellectual instruction, and the salary test is met"
+        "Learned professional exemption requires a primary duty of work requiring advanced knowledge in a field of science or learning \"customarily acquired by a prolonged course of specialized intellectual instruction\"",
+        "Engineering is listed as a \"field of science or learning\" (29 CFR 541.301(c))"
       ],
-      "source": "https://www.dol.gov/agencies/whd/fact-sheets/17d-overtime-professional",
+      "source": "https://www.govinfo.gov/link/cfr/29/541?sectionnum=301&year=mostrecent",
       "verified_on": "2026-12-17",
       "files": [
         "references/job-classification.md"
@@ -725,12 +733,13 @@
     },
     {
       "id": "flsa-statute-of-limitations",
-      "claim": "FLSA back-pay claims have a 2-year statute of limitations, 3 years for willful violations.",
-      "value": "unpaid overtime claims going back 2–3 years under FLSA",
+      "claim": "FLSA back-pay claims must be commenced within 2 years after the cause of action accrued, or 3 years for a willful violation (29 U.S.C. 255(a)).",
+      "value": "going back 2 years, or 3 years for a willful violation",
       "match": [
-        "unpaid overtime claims going back 2–3 years under FLSA"
+        "unpaid overtime claims going back 2 years, or 3 years for a willful violation",
+        "(29 U.S.C. 255(a))"
       ],
-      "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap9-sec255.htm",
+      "source": "https://www.govinfo.gov/link/uscode/29/255",
       "verified_on": "2026-12-17",
       "files": [
         "references/job-classification.md"
@@ -807,14 +816,14 @@
     },
     {
       "id": "flsa-payroll-records-3-years",
-      "claim": "FLSA payroll records must be retained for at least 3 years (DOL record requests typically cover 3 years).",
+      "claim": "FLSA payroll records must be preserved for at least 3 years from the last date of entry (29 CFR 516.5(a)).",
       "value": "At least 3 years",
       "match": [
         "At least 3 years",
-        "3 years | FLSA",
-        "payroll, timesheets, FMLA records for 3 years"
+        "3 years for FLSA payroll under 29 CFR 516.5",
+        "FLSA, 29 CFR 516.5(a)"
       ],
-      "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec516-5.xml",
+      "source": "https://www.govinfo.gov/link/cfr/29/516?sectionnum=5&year=mostrecent",
       "verified_on": "2026-12-17",
       "files": [
         "references/records-management.md",
@@ -875,13 +884,13 @@
     },
     {
       "id": "flsa-covers-seasonal",
-      "claim": "Seasonal, temporary and intermittent public employees are fully covered by the FLSA; there is no general seasonal-worker exemption (13(a)(3) may apply to some recreational operations). [Corrected 2026-12-17: No general seasonal-worker exemption under FLSA (but section 13(a)(3) can exempt staff of seasonal amusement or recreational establishments, such as a county pool or park open 7 months or less a year)]",
-      "value": "Seasonal, temp, and intermittent workers are fully covered by FLSA",
+      "claim": "Seasonal, temporary and intermittent public employees are generally covered by the FLSA; there is no general seasonal-worker exemption, though 29 U.S.C. 213(a)(3) can exempt staff of seasonal amusement or recreational establishments (operating no more than seven months a year or meeting a receipts test). [Corrected 2026-12-17: No general seasonal-worker exemption under FLSA (but section 13(a)(3) can exempt staff of seasonal amusement or recreational establishments, such as a county pool or park open 7 months or less a year)] [Updated 2026-12-17: text now says 'generally covered' rather than 'fully covered', reflecting the 13(a)(3) carve-out]",
+      "value": "Seasonal, temp, and intermittent workers are generally covered by FLSA",
       "match": [
-        "Seasonal, temp, and intermittent workers are fully covered by FLSA",
+        "Seasonal, temp, and intermittent workers are generally covered by FLSA",
         "No general seasonal-worker exemption under FLSA (but section 13(a)(3) can exempt staff of seasonal amusement or recreational establishments, such as a county pool or park open 7 months or less a year)"
       ],
-      "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap8-sec213.htm",
+      "source": "https://www.govinfo.gov/link/uscode/29/213?link-type=html",
       "verified_on": "2026-12-17",
       "files": [
         "references/seasonal-temp-workforce.md"
@@ -910,10 +919,11 @@
     },
     {
       "id": "child-labor-16-17-hazardous",
-      "claim": "16-17 year olds have no federal hours restrictions but FLSA Hazardous Occupations Orders bar minors under 18 from hazardous occupations.",
-      "value": "| 16–17 | No hour restrictions | No hazardous occupations (FLSA Hazardous Occupation Orders) |",
+      "claim": "Under federal law 16–17 year olds have no hours restrictions (the hour limits in 29 CFR 570.35 apply only to ages 14–15), but the FLSA Hazardous Occupations Orders (29 CFR 570 subpart E) set 18 as the minimum age for occupations declared hazardous (29 CFR 570.2(a)(1)(ii)).",
+      "value": "No hazardous occupations (FLSA Hazardous Occupation Orders, 29 CFR 570 subpart E)",
       "match": [
-        "| 16–17 | No hour restrictions | No hazardous occupations (FLSA Hazardous Occupation Orders) |"
+        "| 16–17 | No hour restrictions under federal law (the 570.35 limits apply to ages 14–15)",
+        "No hazardous occupations (FLSA Hazardous Occupation Orders, 29 CFR 570 subpart E) — 18 is the minimum age for those"
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture",
       "verified_on": "2026-12-17",
@@ -1129,12 +1139,13 @@
     },
     {
       "id": "dol-economic-reality-test",
-      "claim": "The DOL applies a multi-factor economic reality test for FLSA independent contractor status.",
-      "value": "The DOL uses a multi-factor \"economic reality\" test focused on economic dependence",
+      "claim": "Under 29 CFR 795.105, the FLSA employee-or-independent-contractor question turns on economic reality: whether the worker is economically dependent on the potential employer for work or is in business for themself; the current CFR text (29 CFR 795.110) uses six non-exhaustive factors in a totality-of-the-circumstances analysis.",
+      "value": "\"economic reality\" test",
       "match": [
-        "The DOL uses a multi-factor \"economic reality\" test focused on economic dependence"
+        "The DOL uses an \"economic reality\" test focused on whether the worker is economically dependent on",
+        "the county for work or in business for themself (29 CFR 795.105(b))"
       ],
-      "source": "https://www.dol.gov/sites/dolgov/files/WHD/flsa/RIN_1235-AA46.pdf",
+      "source": "https://www.govinfo.gov/link/cfr/29/795?sectionnum=105&year=mostrecent",
       "verified_on": "2026-12-17",
       "files": [
         "references/seasonal-temp-workforce.md"
@@ -1229,7 +1240,7 @@
       "match": [
         "average regular rate over the last 3 years of employment or their final regular rate (29 CFR 553.27(b))",
         "Payouts during employment are at the regular rate at the time of payment (29 CFR 553.27(a))",
-        "the average regular rate over the last 3 years of employment or the final regular rate (29 CFR 553.27(b))"
+        "employee's average regular rate over the last 3 years of employment or the final regular rate\n  (29 CFR 553.27(b))"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec553-27.pdf",
       "verified_on": "2026-12-17",
@@ -1245,7 +1256,7 @@
       "claim": "Employers must ensure persons designated to supervise CMV drivers receive at least 60 minutes of training on alcohol misuse and at least an additional 60 minutes on controlled substances use, covering indicators of probable misuse for reasonable-suspicion decisions under 382.307; recurrent training is not required (49 CFR 382.603).",
       "value": "recurrent training is not required (49 CFR 382.603)",
       "match": [
-        "At least 60 minutes of training on alcohol misuse plus at least 60 minutes on controlled substances use, covering the signs supervisors use to decide on reasonable-suspicion testing; recurrent training is not required (49 CFR 382.603)"
+        "at least 60 minutes of training on alcohol misuse plus at least 60 minutes on controlled substances use, covering the signs supervisors use to decide on reasonable-suspicion testing; once, recurrent training not required (49 CFR 382.603)"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-sec382-603.pdf",
       "verified_on": "2026-12-17",
@@ -1526,12 +1537,12 @@
     },
     {
       "id": "mhra-6-employees",
-      "claim": "The Missouri Human Rights Act covers persons engaged in an industry affecting commerce with 6 or more employees for each working day in 20 or more calendar weeks in the current or preceding calendar year, and its employer definition expressly includes the state and its political subdivisions (RSMo 213.010(8)).",
-      "value": "6 or more employees in Missouri",
+      "claim": "The Missouri Human Rights Act's employer definition expressly includes the state and any political or civil subdivision thereof (such as counties); otherwise it covers a person engaged in an industry affecting commerce with 6 or more employees for each working day in each of 20 or more calendar weeks in the current or preceding calendar year, or any person employing 6 or more persons within the state, excluding corporations and associations owned or operated by religious or sectarian organizations (RSMo 213.010(8)).",
+      "value": "6+ employees",
       "match": [
-        "6 or more employees in Missouri for 20+ calendar weeks",
-        "covers counties and other political subdivisions, and other employers at 6+ employees",
-        "Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees for 20+ calendar weeks (this year or last) | RSMo 213.010(8)"
+        "other employers at 6+ employees",
+        "other employers at 6 or more employees for 20+ calendar weeks",
+        "6 or more employees for each working day in each of 20 or more calendar weeks"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.010",
       "verified_on": "2026-12-17",
@@ -1551,7 +1562,7 @@
       "match": [
         "Damage caps by employer size (2017 amendments)",
         "compensatory and punitive damages are capped by employer size (2017 amendments)",
-        "capped per complaining party at back pay and interest on back pay, plus: $50,000 (6–100 employees); $100,000 (101–200); $200,000 (201–500); $500,000 (more than 500). Employees are counted in each of 20 or more calendar weeks in the current or preceding calendar year"
+        "capped per complaining party, on top of back pay and interest on back pay: $50,000 (6–100 employees); $100,000 (101–200); $200,000 (201–500); $500,000 (more than 500). Employees are counted in each of 20 or more calendar weeks in the current or preceding calendar year"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.111",
       "verified_on": "2026-12-17",
@@ -1810,11 +1821,11 @@
     },
     {
       "id": "eeo4-no-observation",
-      "claim": "Employers should not assign race/ethnicity by observation (though EEO-4 instructions permit observer identification when an employee declines to self-identify). [Corrected 2026-12-17: Do not assign race or ethnicity based on observation in Workday. This is county policy. The EEO-4 instructions allowed observer identification as a fallback, but the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report and its recordkeeping requirements, effective 60 days after Federal Register publication. Self-ID data is now voluntary for federal purposes, so check any state or grant reporting]",
+      "claim": "County policy: do not assign race or ethnicity based on observation in Workday (the EEO-4 instructions allowed observer identification as a fallback). [Corrected 2026-12-17: the EEOC voted Dec. 8, 2026 to rescind the EEO-4 report and its recordkeeping requirements, effective 60 days after Federal Register publication. Until the rule takes effect the EEO-4 recordkeeping requirement still applies; the earlier statement that self-ID data is 'now voluntary for federal purposes' was premature and has been removed.]",
       "value": "Do not assign race or ethnicity based on observation in Workday",
       "match": [
         "Do not assign race or ethnicity based on observation in Workday",
-        "Do not assign race or ethnicity based on observation in Workday. This is county policy: the EEO-4 instructions allowed observer identification as a fallback, but the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report and its recordkeeping requirements, effective 60 days after Federal Register publication. Self-ID data is now voluntary for federal purposes, so check any state or grant reporting duty"
+        "the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report and its recordkeeping requirements, effective 60 days after Federal Register publication"
       ],
       "source": "https://www.eeoc.gov/newsroom/eeoc-rescinds-annual-race-and-sex-reporting-requirements",
       "verified_on": "2026-12-17",
@@ -2532,10 +2543,11 @@
     },
     {
       "id": "mo-military-leave",
-      "claim": "Military leave for Missouri public employees is governed by RSMo 105.270 (120 hours per federal fiscal year paid). [Corrected 2026-12-17: RSMo 105.270 (160 hours per federal fiscal year paid for federal military duty, as amended by 2026 H.B. 2593 effective Aug 28, 2026; previously 120; state duty ordered by the governor/adjutant general is paid without a time limit)]",
-      "value": "Military leave for public employees | RSMo 105.270: 160 hours per federal fiscal year paid for federal military duty (as amended by 2026 H.B. 2593, effective Aug. 28, 2026; previously 120); state duty ordered by the governor or adjutant general is paid without a time limit",
+      "claim": "Military leave for Missouri public employees is governed by RSMo 105.270: leave without loss of pay for state duty ordered by the governor/adjutant general without a time limit, and up to 160 hours per federal fiscal year for federal duty under orders (raised from 120 by 2026 H.B. 2593, effective Aug. 28, 2026). [Corrected 2026-12-17: previously stated 120 hours]",
+      "value": "160 hours per federal fiscal year",
       "match": [
-        "Military leave for public employees | RSMo 105.270: 160 hours per federal fiscal year paid for federal military duty (as amended by 2026 H.B. 2593, effective Aug. 28, 2026; previously 120); state duty ordered by the governor or adjutant general is paid without a time limit"
+        "160 hours per federal fiscal year paid for federal military duty (as amended by 2026 H.B. 2593, effective Aug. 28, 2026; previously 120)",
+        "Workday leave plan still set at 120 hours"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.270",
       "verified_on": "2026-12-17",
@@ -2550,7 +2562,7 @@
       "claim": "RSMo 494.460: an employer may not terminate, discipline, threaten or take adverse action against an employee for receiving or responding to a jury summons, and may not require or request use of annual, vacation, personal or sick leave for jury time; a discharged employee may sue within 90 days of discharge for lost wages, other damages and reinstatement, with a reasonable attorney's fee if the employee prevails.",
       "value": "RSMo 494.460",
       "match": [
-        "RSMo 494.460: an employer may not terminate, discipline, threaten or take adverse action against an employee because the employee received or responded to a jury summons",
+        "An employer may not terminate, discipline, threaten or take adverse action against an employee because the employee received or responded to a jury summons",
         "A discharged employee may sue within 90 days of discharge for lost wages, other damages and reinstatement, with a reasonable attorney's fee if the employee prevails"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=494.460",
@@ -2567,7 +2579,7 @@
       "value": "RSMo 115.639: three hours off while the polls are open",
       "match": [
         "RSMo 115.639: three hours off while the polls are open on election day. The employee must request the leave before election day",
-        "The employer may choose which 3 hours"
+        "the employer may choose which 3 hours"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=115.639",
       "verified_on": "2026-12-17",
@@ -2582,8 +2594,8 @@
       "claim": "RSMo 595.209.1(14): an employer may not discharge or discipline a witness, victim or member of a victim's immediate family for honoring a subpoena to testify in, attending or participating in the preparation of a criminal proceeding, or require them to use vacation, personal or sick leave for it; the rights apply automatically to victims of listed serious crimes and domestic assault and on written request to other victims and witnesses. The section does not define 'employer'; whether it reaches counties and what remedy applies are left to county counsel.",
       "value": "RSMo 595.209.1(14)",
       "match": [
-        "Crime victim / witness leave | RSMo 595.209.1(14): an employer may not discharge or discipline a witness, a victim or a member of a victim's immediate family",
-        "on written request, to victims of other crimes and to witnesses"
+        "An employer may not discharge or discipline a witness, victim or victim's immediate family member",
+        "for victims of other crimes and for witnesses, it applies upon written request"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=595.209",
       "verified_on": "2026-12-17",
@@ -2704,10 +2716,11 @@
     },
     {
       "id": "mo-wc-self-insurance-approval",
-      "claim": "Individual WC self-insurance requires approval by the Missouri Division of Workers' Compensation.",
-      "value": "requires DWC approval",
+      "claim": "An employer may self-insure Missouri WC liability only upon satisfying the Division of Workers' Compensation of its ability to do so (RSMo 287.280.1).",
+      "value": "requires Division approval (RSMo 287.280.1)",
       "match": [
-        "requires DWC approval"
+        "requires Division approval (RSMo 287.280.1)",
+        "by self-insuring after satisfying the Division of its ability to do so"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.280",
       "verified_on": "2026-12-17",
@@ -2719,10 +2732,10 @@
     },
     {
       "id": "mo-wc-employee-notice-30-days",
-      "claim": "A Missouri employee must give the employer written notice of injury within 30 days.",
-      "value": "- Employee must give the employer written notice of the injury within **30 days**",
+      "claim": "A Missouri employee must give the employer written notice of the time, place and nature of the injury no later than 30 days after the accident (30 days after diagnosis for occupational disease or repetitive trauma), unless the employer was not prejudiced (RSMo 287.420).",
+      "value": "no later than **30 days** after the accident",
       "match": [
-        "- Employee must give the employer written notice of the injury within **30 days**"
+        "Employee must give the employer written notice of the time, place and nature of the injury and the injured person's name and address no later than **30 days** after the accident"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.420",
       "verified_on": "2026-12-17",
@@ -2734,10 +2747,10 @@
     },
     {
       "id": "mo-wc-claim-2-years",
-      "claim": "A Missouri WC claim must be filed with the Division within 2 years of injury (3 years if no report of injury was filed).",
-      "value": "- Employee must file a WC claim with the Division within **2 years** of injury (some exceptions extend this; verify with an attorney)",
+      "claim": "A Missouri WC claim must be filed with the Division within 2 years after the injury, death, or last payment of compensation, or 3 years if the employer did not file the report required by RSMo 287.380 (RSMo 287.430); Second Injury Fund claims have their own deadline.",
+      "value": "(RSMo 287.430)",
       "match": [
-        "- Employee must file a WC claim with the Division within **2 years** of injury (some exceptions extend this; verify with an attorney)"
+        "within **2 years** after the injury, death, or last payment of compensation; **3 years** if the employer did not file the report required by 287.380 (RSMo 287.430)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.430",
       "verified_on": "2026-12-17",
@@ -2768,11 +2781,11 @@
     },
     {
       "id": "wc-carrier-notice-24-hours",
-      "claim": "HR must notify the WC carrier or administrator within 24 hours of injury (internal standard; statute sets 5 days).",
+      "claim": "HR must notify the WC carrier or administrator within 24 hours of injury (internal standard; statute sets 5 days, RSMo 287.380.1).",
       "value": "1. Notify WC carrier or self-insurance administrator within **24 hours** (carriers prefer same-day)",
       "match": [
         "1. Notify WC carrier or self-insurance administrator within **24 hours** (carriers prefer same-day)",
-        "within **5 days** (from the injury or from the employee's report to the employer, whichever is later)"
+        "This is an internal standard; the law allows **5 days** (Missouri, RSMo 287.380.1)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.380",
       "verified_on": "2026-12-17",
@@ -2784,11 +2797,11 @@
     },
     {
       "id": "mo-wc-employer-report-5-days",
-      "claim": "Employers must report every injury to their WC carrier or TPA within 5 days. [Corrected 2026-12-17: Line 67: \"5 days (from the injury or from the employee's report to the employer, whichever is later)\". Line 239: \"Injury reported to carrier/TPA within 5 days (carrier/TPA then files the FROI with DWC within 30 days)\"]",
-      "value": "nowledge, RSMo 287.380); report the injury to your carrier/TPA within 5 days",
+      "claim": "Employers must report every injury to their WC carrier or TPA within 5 days. [Corrected 2026-12-17: Line 67: \"5 days (from the injury or from the employee's report to the employer, whichever is later)\". Line 239: \"Injury reported to carrier/TPA within 5 days (carrier/TPA then files the FROI with DWC within 30 days)\"] [Corrected 2026-12-17: text now reads \"report the injury to your carrier/TPA within 5 days\" and \"Injury reported to carrier/TPA within 5 days (Missouri, RSMo 287.380.1; carrier/TPA then files the FROI with DWC within 30 days)\"]",
+      "value": "report the injury to your carrier/TPA within 5 days",
       "match": [
-        "nowledge, RSMo 287.380); report the injury to your carrier/TPA within 5 days",
-        "(carrier/TPA then files the FROI with DWC within 30 days)"
+        "report the injury to your carrier/TPA within 5 days",
+        "Injury reported to carrier/TPA within 5 days (Missouri, RSMo 287.380.1; carrier/TPA then files the FROI with DWC within 30 days)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.380",
       "verified_on": "2026-12-17",
@@ -2800,10 +2813,11 @@
     },
     {
       "id": "mo-wc-froi-division-30-days",
-      "claim": "The First Report of Injury must be filed with the Division within 30 days of knowledge of a work-related injury or death.",
-      "value": "- Employee must give the employer written notice of the injury within **30 days**",
+      "claim": "The employer (or its insurer/TPA, when the employer reports to it) must file the report of injury with the Missouri Division of Workers' Compensation within 30 days after knowledge of the injury; the employer must report to its insurer/TPA within 5 days (RSMo 287.380.1).",
+      "value": "within **30 days** after knowledge of the injury",
       "match": [
-        "- Employee must give the employer written notice of the injury within **30 days**"
+        "must file a report with the Division of Workers' Compensation within **30 days** after knowledge of the injury",
+        "usually by your carrier/pool/TPA within 30 days of knowledge, RSMo 287.380); report the injury to your carrier/TPA within 5 days"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.380",
       "verified_on": "2026-12-17",
@@ -2849,11 +2863,12 @@
     },
     {
       "id": "mo-wc-ttd-two-thirds",
-      "claim": "Missouri WC temporary total disability pays 66.67% of the employee's average weekly wage.",
+      "claim": "Missouri WC temporary total disability pays 66 2/3% (66.67%) of the employee's average weekly earnings as of the date of injury, subject to the statutory maximum (RSMo 287.170.1).",
       "value": "66.67% of employee's average weekly wage (AWW)",
       "match": [
         "66.67% of employee's average weekly wage (AWW)",
-        "typically 66.67% of average weekly wage in Missouri"
+        "66 2/3% of average weekly earnings as of the date of injury (RSMo 287.170.1(4))",
+        "66 2/3% of average weekly earnings, subject to a cap — Missouri RSMo 287.170.1"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.170",
       "verified_on": "2026-12-17",
@@ -2940,10 +2955,10 @@
     },
     {
       "id": "mo-wc-mileage",
-      "claim": "Mileage for WC medical travel is reimbursed (stated as the IRS rate; statute ties it to the state employee rate outside the local area). [Corrected 2026-12-17: necessary and reasonable travel expenses when treatment or an exam is outside the local/metropolitan area of the employee's principal place of employment (up to 250 miles each way; the statute sets no per-mile rate, though insurers commonly use the IRS rate)]",
-      "value": "Mileage reimbursement for medical travel: necessary and reasonable travel expenses when treatment or an exam is outside the local/metropolitan area of the employee's principal place of employment (up to 250 miles each way; the statute sets no per-mile rate, though insurers commonly use the IRS rate)",
+      "claim": "When WC medical treatment or an exam is outside the local/metropolitan area of the employee's principal place of employment, the employer or insurer must advance or reimburse all necessary and reasonable expenses, with transportation capped at 250 miles each way; the statute sets no per-mile rate (RSMo 287.140.1). [History: earlier text stated the IRS rate; corrected 2026-12-17. The per-mile rate the text quotes comes from DWC Form WC-110, not the statute.]",
+      "value": "up to 250 miles each way (RSMo 287.140.1)",
       "match": [
-        "Mileage reimbursement for medical travel: necessary and reasonable travel expenses when treatment or an exam is outside the local/metropolitan area of the employee's principal place of employment (up to 250 miles each way; the statute sets no per-mile rate, though insurers commonly use the IRS rate)"
+        "necessary and reasonable travel expenses when treatment or an exam is outside the local/metropolitan area of the employee's principal place of employment, up to 250 miles each way (RSMo 287.140.1)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.140",
       "verified_on": "2026-12-17",
@@ -2970,10 +2985,10 @@
     },
     {
       "id": "mo-wc-ptd-life",
-      "claim": "Missouri permanent total disability pays weekly benefits for life.",
-      "value": "Weekly benefits for life",
+      "claim": "Missouri permanent total disability pays weekly benefits from maximum medical improvement for the employee's lifetime, during the continuance of the disability (RSMo 287.200.1).",
+      "value": "Weekly benefits from MMI for the employee's lifetime",
       "match": [
-        "Weekly benefits for life"
+        "Weekly benefits from MMI for the employee's lifetime, during the continuance of the disability (RSMo 287.200.1)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.200",
       "verified_on": "2026-12-17",
@@ -2985,10 +3000,10 @@
     },
     {
       "id": "mo-wc-second-injury-fund",
-      "claim": "The Missouri Second Injury Fund may contribute to PTD benefits.",
-      "value": "Second Injury Fund may contribute",
+      "claim": "The Missouri Second Injury Fund may pay part of PTD benefits when a qualifying preexisting disability combines with the work injury to cause permanent total disability (RSMo 287.220.3).",
+      "value": "Second Injury Fund may pay part of PTD",
       "match": [
-        "Second Injury Fund may contribute"
+        "The Second Injury Fund may pay part of PTD when a qualifying preexisting disability combines with the work injury (RSMo 287.220)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.220",
       "verified_on": "2026-12-17",
@@ -3015,10 +3030,10 @@
     },
     {
       "id": "mo-wc-survivor-benefits",
-      "claim": "Missouri WC death benefits include weekly benefits to the surviving spouse and dependent children.",
-      "value": "Weekly benefits to surviving spouse and dependent children",
+      "claim": "Missouri WC death benefits include weekly benefits to dependents, including a spouse and children under 18 (or older in listed cases such as incapacity or full-time study) (RSMo 287.240(2)-(3)).",
+      "value": "Weekly benefits to dependents, including a spouse and children under 18",
       "match": [
-        "Weekly benefits to surviving spouse and dependent children"
+        "Weekly benefits to dependents, including a spouse and children under 18 (or older in listed cases) (RSMo 287.240(2)–(3))"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.240",
       "verified_on": "2026-12-17",
@@ -3050,19 +3065,20 @@
     },
     {
       "id": "osha-no-coverage-public-employees",
-      "claim": "In states without an OSHA-approved State Plan, state and local government workers are not covered by federal OSHA.",
-      "value": "Not covered in non-State-Plan states",
+      "claim": "The OSH Act's definition of employer excludes any State or political subdivision of a State (29 U.S.C. 652(5)), so in states without an OSHA-approved State Plan (such as Missouri) state and local government workers are not covered by federal OSHA.",
+      "value": "any State or political subdivision of a State",
       "match": [
-        "Not covered in non-State-Plan states",
-        "Federal OSHA does not cover state and local government employees",
-        "State and local government workers",
-        "State and local government workers are not covered by"
+        "excludes \"any State or political subdivision of a State\" (29 U.S.C. 652(5))",
+        "excludes \"any State or political subdivision of a State,\" 29 U.S.C. 652(5)",
+        "State and local government workers are not covered by federal OSHA",
+        "Not covered in non-State-Plan states"
       ],
-      "source": "https://www.osha.gov/stateplans",
+      "source": "https://www.govinfo.gov/link/uscode/29/652?type=usc&year=mostrecent&link-type=html",
       "verified_on": "2026-12-17",
       "files": [
         "references/compliance.md",
         "references/missouri-specific.md",
+        "references/records-management.md",
         "references/workers-compensation.md"
       ],
       "recheck_on": "2027-11-01",
@@ -3457,14 +3473,15 @@
     },
     {
       "id": "aca-full-time-30-hours",
-      "claim": "An ACA full-time employee averages 30 hours/week or 130 hours/month; those under 30 hours (e.g., most interns) are not full-time.",
-      "value": "30 hours/week or 130 hours/month, 26 CFR 54.4980H-1",
+      "claim": "An ACA full-time employee averages at least 30 hours of service per week in a calendar month; 130 hours of service in a month is the monthly equivalent (26 CFR 54.4980H-1(a)(21)). Paid interns averaging under 30 hours/week are not full-time under that definition.",
+      "value": "30 hours of service per week",
       "match": [
-        "Averages at least 30 hours/week or 130 hours/month | 26 CFR 54.4980H-1",
+        "Averages at least 30 hours/week or 130 hours/month",
+        "an average of at least 30 hours of service per week in a calendar month; 130 hours of service in a month is treated as the monthly equivalent",
         "averaging ≥30 hours/week",
-        "Paid interns working <30 hours/week: typically not ACA-eligible"
+        "Paid interns working <30 hours/week on average: not full-time under the ACA definition (26 CFR 54.4980H-1(a)(21))"
       ],
-      "source": "https://www.irs.gov/affordable-care-act/employers/identifying-full-time-employees",
+      "source": "https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-1&year=mostrecent",
       "verified_on": "2026-12-17",
       "files": [
         "references/benefits.md",
@@ -3491,12 +3508,12 @@
     },
     {
       "id": "aca-measurement-period",
-      "claim": "The ACA look-back standard measurement period may be 3 to 12 months.",
-      "value": "3–12 months to measure average hours",
+      "claim": "The ACA look-back standard measurement period must be at least 3 but not more than 12 consecutive months (26 CFR 54.4980H-1(a)(46)).",
+      "value": "not more than 12 consecutive months",
       "match": [
-        "3–12 months to measure average hours"
+        "At least 3 but not more than 12 consecutive months to measure average hours"
       ],
-      "source": "https://www.irs.gov/pub/irs-drop/n-12-58.pdf",
+      "source": "https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-1&year=mostrecent",
       "verified_on": "2026-12-17",
       "files": [
         "references/seasonal-temp-workforce.md"
@@ -3506,12 +3523,13 @@
     },
     {
       "id": "aca-admin-period",
-      "claim": "The ACA administrative period after a measurement period may be up to 90 days.",
-      "value": "Up to 90 days after measurement period",
+      "claim": "The ACA administrative period after a standard measurement period is optional and may last no longer than 90 days (26 CFR 54.4980H-3(d)).",
+      "value": "no longer than 90 days after the measurement period",
       "match": [
-        "Up to 90 days after measurement period"
+        "no longer than 90 days after the measurement period",
+        "90-day administrative period"
       ],
-      "source": "https://www.irs.gov/irb/2014-09_IRB",
+      "source": "https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-3&year=mostrecent",
       "verified_on": "2026-12-17",
       "files": [
         "references/seasonal-temp-workforce.md"
@@ -3521,12 +3539,12 @@
     },
     {
       "id": "aca-stability-period",
-      "claim": "Under the ACA look-back method, the stability period is when a measured full-time employee is treated as full-time regardless of hours.",
-      "value": "Period during which employee is offered coverage (regardless of hours during this period)",
+      "claim": "Under the ACA look-back measurement method, an employee's full-time (or not) status determined in the standard measurement period holds for the following stability period regardless of hours worked in it; for full-time employees the stability period must be at least six consecutive calendar months and no shorter than the standard measurement period (26 CFR 54.4980H-3(d)).",
+      "value": "must be at least 6 consecutive calendar months and no shorter than the standard measurement period",
       "match": [
-        "Period during which employee is offered coverage (regardless of hours during this period)"
+        "holds regardless of hours worked in it; must be at least 6 consecutive calendar months and no shorter than the standard measurement period"
       ],
-      "source": "https://www.irs.gov/irb/2014-09_IRB",
+      "source": "https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-3&year=mostrecent",
       "verified_on": "2026-12-17",
       "files": [
         "references/seasonal-temp-workforce.md"
@@ -3551,13 +3569,12 @@
     },
     {
       "id": "aca-seasonal-worker-exception",
-      "claim": "ACA seasonal worker exception: exceeding 50 full-time employees for 120 days or fewer due to seasonal workers does not make the employer an ALE.",
-      "value": "no more than 120 days",
+      "claim": "ACA seasonal worker exception: if full-time employees plus FTEs exceeded 50 for 120 days or less in the preceding calendar year and the employees over 50 in that period were seasonal workers, the employer is not an applicable large employer for the current year (26 CFR 54.4980H-2(b)(2)).",
+      "value": "120 days or less",
       "match": [
-        "no more than 120 days",
-        "if your workforce exceeds 50 FTEs for"
+        "full-time employees plus FTEs exceeded 50 for 120 days or less during the preceding calendar year, and the employees in excess of 50 during that period were seasonal workers"
       ],
-      "source": "https://www.irs.gov/affordable-care-act/employers/questions-and-answers-on-employer-shared-responsibility-provisions-under-the-affordable-care-act",
+      "source": "https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-2&year=mostrecent",
       "verified_on": "2026-12-17",
       "files": [
         "references/seasonal-temp-workforce.md"
@@ -3586,7 +3603,7 @@
     },
     {
       "id": "aca-deadlines-annual",
-      "claim": "For calendar year 2026, an ALE must furnish Form 1095-C to each full-time employee by March 2, 2027 (automatically extended from January 31, 2027; no further extension) and file Forms 1094-C/1095-C with the IRS by March 1, 2027 on paper or March 31, 2027 electronically. Electronic filing is required at 10 or more information returns in the aggregate, and Form 8809 gives an automatic 30-day extension of time to file.",
+      "claim": "For calendar year 2026, an ALE must furnish Form 1095-C to each full-time employee by March 2, 2027 (automatically extended from January 31, 2027; no further extension) and file Forms 1094-C/1095-C with the IRS by March 1, 2027 on paper or March 31, 2027 electronically. Electronic filing is required at 10 or more information returns in the aggregate, and Form 8809 gives an automatic 30-day extension of time to file. Deadlines are set annually in the IRS instructions.",
       "value": "furnish Form 1095-C to full-time employees by March 2, 2027",
       "match": [
         "furnish Form 1095-C to full-time employees by March 2, 2027 (automatically extended from January 31; no further extension)",
@@ -3607,10 +3624,11 @@
     },
     {
       "id": "aca-affordability-2026",
-      "claim": "For plan years beginning in 2026, the ACA required contribution percentage used to decide whether employer-sponsored coverage is affordable is 9.96% (Rev. Proc. 2025-25).",
-      "value": "9.96% for plan years beginning in 2026 (IRS Rev. Proc. 2025-25)",
+      "claim": "For plan years beginning in 2026, the ACA required contribution percentage used to decide whether employer-sponsored coverage is affordable is 9.96% of household income (Rev. Proc. 2025-25).",
+      "value": "9.96% of household income for plan years beginning in 2026",
       "match": [
-        "9.96% for plan years beginning in 2026 (IRS Rev. Proc. 2025-25)"
+        "9.96% of household income for plan years beginning in 2026 (IRS Rev. Proc. 2025-25)",
+        "IRS Rev. Proc. 2025-25"
       ],
       "source": "https://www.irs.gov/pub/irs-drop/rp-25-25.pdf",
       "verified_on": "2026-12-17",
@@ -3712,12 +3730,13 @@
     },
     {
       "id": "hipaa-baa",
-      "claim": "HIPAA requires a Business Associate Agreement when a vendor handles PHI for a covered entity.",
-      "value": "Business Associate Agreement (if PHI involved)",
+      "claim": "A HIPAA covered entity (such as the county's group health plan) must obtain satisfactory assurances from a business associate that handles PHI, documented through a written contract or other written arrangement (45 CFR 164.502(e)).",
+      "value": "Business Associate Agreement",
       "match": [
-        "Business Associate Agreement (if PHI involved)"
+        "Business Associate Agreement, where the vendor handles protected health information for a HIPAA covered entity",
+        "must be in a written contract or other written arrangement (45 CFR 164.502(e))"
       ],
-      "source": "https://www.govinfo.gov/content/pkg/CFR-2013-title45-vol1/pdf/CFR-2013-title45-vol1-sec160-103.pdf",
+      "source": "https://www.govinfo.gov/link/cfr/45/164?sectionnum=502&year=mostrecent",
       "verified_on": "2026-12-17",
       "files": [
         "references/vendor-hr-technology.md"
@@ -3733,21 +3752,6 @@
         "Benefits recommendation | AI chatbots | Should explain plan terms, not recommend coverage choices (vendor/broker tools may implicate insurance producer licensing; in Missouri, RSMo 375.014)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=375.014",
-      "verified_on": "2026-12-17",
-      "files": [
-        "references/vendor-hr-technology.md"
-      ],
-      "recheck_on": "2027-05-15",
-      "cycle": "topic-rotation"
-    },
-    {
-      "id": "suta-misnamed-survey",
-      "claim": "SUTA is listed as a salary benchmarking source, but SUTA is the State Unemployment Tax Act (likely error).",
-      "value": "SUTA/public salary surveys",
-      "match": [
-        "SUTA/public salary surveys"
-      ],
-      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=288.090",
       "verified_on": "2026-12-17",
       "files": [
         "references/vendor-hr-technology.md"
@@ -3811,13 +3815,13 @@
     },
     {
       "id": "lagers-contribution-rates",
-      "claim": "LAGERS contribution rates are set by the plan and vary by benefit tier/program.",
-      "value": "contribution rates and reporting requirements vary by benefit tier",
+      "claim": "The LAGERS board annually certifies each employer's contribution, payable in the employer's next fiscal year beginning six months or more after certification; rates vary by employer and its benefit elections (RSMo 70.730).",
+      "value": "certifies each employer's contribution",
       "match": [
-        "contribution rates and reporting requirements vary by benefit tier",
-        "Rates set by the plan; confirm each year"
+        "the LAGERS board certifies each employer's contribution rate every year",
+        "its board certifies each employer's contribution annually, payable in the employer's next fiscal year that begins six months or more after certification"
       ],
-      "source": "https://www.molagers.org/employers/employer-rates/",
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.730",
       "verified_on": "2026-12-17",
       "files": [
         "SKILL.md",
@@ -4047,13 +4051,13 @@
     },
     {
       "id": "sunshine-county-records-public",
-      "claim": "County HR records, emails, documents, dashboards and report output may be public records under the Missouri Sunshine Law.",
-      "value": "Missouri Sunshine Law (public disclosure)",
+      "claim": "County HR records, emails, documents, dashboards and report output may be public records under the Missouri Sunshine Law, which defines a public record as any record, written or electronically stored, retained by or of a public governmental body (RSMo 610.010(6)).",
+      "value": "may be public records under the Missouri Sunshine Law",
       "match": [
-        "Missouri Sunshine Law (public disclosure)",
+        "Missouri Sunshine Law (public disclosure, RSMo Chapter 610)",
         "may be public records under the Missouri Sunshine Law",
         "dashboards shared with the board may become public records",
-        "Missouri counties only: whether the output could be requested under the Missouri Sunshine Law (RSMo 610)"
+        "could be requested under the Missouri Sunshine Law (RSMo 610)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.010",
       "verified_on": "2026-12-17",
@@ -4107,12 +4111,13 @@
     },
     {
       "id": "sunshine-medical-ssn-address-protected",
-      "claim": "Under the Missouri Sunshine Law most HR data is public, while medical information, SSNs and home addresses are protected. [Corrected 2026-12-17: most HR data is open; medical, SSN and home address are generally closable/confidential (RSMo 610.021(5),(13),(14); ADA confidentiality)]",
-      "value": "most HR data is open; medical, SSN and home address are generally closable/confidential (RSMo 610.021(5),(13),(14); ADA confidentiality)",
+      "claim": "Under the Missouri Sunshine Law, names, positions, salaries and lengths of service of public employees are open; other individually identifiable personnel records, performance ratings and applicant records may be closed (RSMo 610.021(13)), and medical/health records may be closed (610.021(5)). [Corrected 2026-12-17: most HR data is open; medical, SSN and home address are generally closable/confidential (RSMo 610.021(5),(13),(14); ADA confidentiality)] [Corrected again 2026-12-17: per 610.021(13) only names, positions, salaries and lengths of service are guaranteed open, and other individually identifiable personnel records may be closed; SKILL.md no longer makes an SSN/home-address claim]",
+      "value": "names, positions, salaries and lengths of service are open",
       "match": [
-        "most HR data is open; medical, SSN and home address are generally closable/confidential (RSMo 610.021(5),(13),(14); ADA confidentiality)"
+        "names, positions, salaries and lengths of service are open; other individually identifiable personnel records, performance ratings and applicant records may be closed (RSMo 610.021(13)); medical and health records may be closed (610.021(5))",
+        "Names, positions, salaries and length of service remain public"
       ],
-      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.035",
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.021",
       "verified_on": "2026-12-17",
       "files": [
         "SKILL.md"
@@ -4137,10 +4142,10 @@
     },
     {
       "id": "sunshine-closed-vote-72-hours",
-      "claim": "A final closed-meeting vote on hiring/firing/discipline/promotion must be made public within 72 hours.",
-      "value": "within **72 hours**",
+      "claim": "A final vote by a public governmental body to hire, fire, promote or discipline an employee must be made public, with how each member voted, within 72 hours of the close of the meeting; the affected employee is entitled to prompt notice during that period (RSMo 610.021(3)).",
+      "value": "within **72 hours of the close of the meeting**",
       "match": [
-        "within **72 hours**"
+        "within **72 hours of the close of the meeting**"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.021",
       "verified_on": "2026-12-17",
@@ -4152,20 +4157,21 @@
     },
     {
       "id": "sunshine-3-business-day-response",
-      "claim": "Under RSMo 610.023.3 a records custodian must respond to a Sunshine request by the end of the third business day after receipt or explain the delay.",
-      "value": "| § 610.023.3 | Respond as soon as possible, no later than the **end of the third b",
+      "claim": "Under RSMo 610.023.3 each Sunshine request must be acted on as soon as possible and no later than the end of the third business day after the custodian receives it; if access is not immediate, the custodian must give a detailed explanation of the delay and when the record will be available.",
+      "value": "end of the third business day",
       "match": [
-        "| § 610.023.3 | Respond as soon as possible, no later than the **end of the third b",
-        "RSMo 610.023.3",
-        "3-day response",
-        "within 3 business days"
+        "| § 610.023.3 | Act on the request as soon as possible, no later than the **end of the third business day** after the custodian receives the request",
+        "act on each request by the end of the third business day, or explain the delay in detail (610.023.3)",
+        "Respond by end of 3rd business day after receipt (or explain delay) | RSMo 610.023.3",
+        "Requests must be acted on no later than the end of the third business day after the custodian receives them"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.023",
       "verified_on": "2026-12-17",
       "files": [
         "SKILL.md",
         "references/compliance.md",
-        "references/missouri-specific.md"
+        "references/missouri-specific.md",
+        "references/records-management.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -4433,12 +4439,11 @@
     },
     {
       "id": "mo-everify-public-employers",
-      "claim": "Under RSMo 285.530, Missouri public employers (including counties) must enroll and participate in a federal work authorization program (E-Verify); federal contractors also must use it.",
-      "value": "RSMo 285.530 requirement and scope for counties",
+      "claim": "Under RSMo 285.530.3, all Missouri public employers must enroll and actively participate in a federal work authorization program (E-Verify); 'public employer' includes political subdivisions such as counties (RSMo 285.525(9)).",
+      "value": "RSMo 285.530.3",
       "match": [
-        "RSMo 285.530",
-        "Required for federal contractors and, under Missouri law, for public employers such as counties",
-        "public employers must participate in a federal work authorization program"
+        "\"All public employers shall enroll and actively participate",
+        "All public employers, including counties, must enroll and actively participate (RSMo 285.530.3"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.530",
       "verified_on": "2026-12-17",
@@ -4483,13 +4488,14 @@
     },
     {
       "id": "mo-new-hire-20-days",
-      "claim": "Missouri employers must report new hires within 20 calendar days of hire.",
+      "claim": "Missouri employers must report new hires within 20 days after hire, or, for electronic filers, by two monthly transmissions 12-16 days apart (RSMo 285.300.1).",
       "value": "20 calendar days",
       "match": [
         "20 calendar days",
         "**within 20 calendar days**",
         "Within 20 calendar days of hire",
-        "Missouri new hire reports within 20 days"
+        "requires reporting within 20 days after hire",
+        "two monthly transmissions 12–16 days apart"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.300",
       "verified_on": "2026-12-17",
@@ -4505,10 +4511,10 @@
     },
     {
       "id": "fed-new-hire-20-day-floor",
-      "claim": "The federal new hire reporting floor is 20 days after hire. [Corrected 2026-12-17: 20 days (federal maximum; 42 U.S.C. 653a(b)(2)(A))]",
-      "value": "| New hire report | 20 days (federal maximum; 42 U.S.C. 653a(b)(2)(A)) | 20 calendar days |",
+      "claim": "Federal law requires new hire reports no later than 20 days after hire; states may set a shorter deadline but not a longer one (electronic filers may instead use two monthly transmissions). [Corrected 2026-12-17: 20 days (federal maximum; 42 U.S.C. 653a(b)(2)(A))]",
+      "value": "20 days (federal maximum; 42 U.S.C. 653a(b)(2)(A))",
       "match": [
-        "| New hire report | 20 days (federal maximum; 42 U.S.C. 653a(b)(2)(A)) | 20 calendar days |"
+        "| New hire report | 20 days (federal maximum; 42 U.S.C. 653a(b)(2)(A)) |"
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title42/html/USCODE-2023-title42-chap7-subchapIV-partD-sec653a.htm",
       "verified_on": "2026-12-17",
@@ -4583,8 +4589,8 @@
       "claim": "RSMo 36.220 gives veterans, disabled veterans, surviving spouses and spouses of disabled veterans preference in competitive examinations and in appointment, when other job-related factors are equal, to positions subject to RSMo Chapter 36 (the state merit system).",
       "value": "RSMo 36.220",
       "match": [
-        "Missouri veterans' preference: RSMo 36.220 gives veterans, disabled veterans, surviving spouses",
-        "applies to positions in the **state** merit system under RSMo Chapter 36"
+        "Missouri's statutory preference, RSMo 36.220, gives veterans, disabled veterans, surviving\nspouses",
+        "the **state** merit system in RSMo Chapter 36"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=36.220",
       "verified_on": "2026-12-17",
@@ -4828,12 +4834,12 @@
     },
     {
       "id": "polygraph-public-employers",
-      "claim": "Polygraph results are generally inadmissible in court but public employers (EPPA-exempt) may use them for screening.",
-      "value": "Not admissible in court but usable for employment",
+      "claim": "The federal Employee Polygraph Protection Act does not apply to state or local government employers, so it does not bar counties from using polygraphs in employment screening (29 U.S.C. 2006(a)). [Corrected 2026-12-17: removed the unsourced claim that polygraph results are inadmissible in court; the text now flags it for the county counselor.]",
+      "value": "does not apply to state or local government employers",
       "match": [
-        "Not admissible in court but usable for employment"
+        "the federal Employee Polygraph Protection Act does not apply to state or local government employers (29 U.S.C. 2006(a))"
       ],
-      "source": "https://www.dol.gov/agencies/whd/fact-sheets/36-eppa",
+      "source": "https://www.govinfo.gov/link/uscode/29/2006?link-type=html",
       "verified_on": "2026-12-17",
       "files": [
         "references/public-safety-hr.md"

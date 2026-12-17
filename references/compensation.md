@@ -27,8 +27,7 @@ applied outside the rules.
 
 Step vs. broadband: see references/job-classification.md.
 
-**Missouri:** every hourly rate in the plan must be at least the Missouri minimum wage
-($15.00 per hour for 2026; public employers are now covered).
+**Missouri:** every hourly rate in the plan for covered employees must be at least the Missouri minimum wage ($15.00 per hour from January 1, 2026; public employers are covered beginning August 28, 2025, RSMo 290.502.4; no annual CPI adjustment after HB 567). Exclusions in RSMo 290.500(3), such as elected officials' personal staff and policymaking appointees, still apply; confirm them with the county counselor.
 
 ---
 
@@ -87,21 +86,24 @@ Workday report: compa-ratio and range penetration by job profile and by tenure b
 
 - The Equal Pay Act covers virtually all employers; it prohibits sex-based pay differences
   for substantially equal work, with defenses for seniority, merit, quantity/quality of
-  production, or a factor other than sex (EEOC)
+  production, or a factor other than sex (EEOC); the statute's wording is "a differential based on
+  any other factor other than sex" (29 U.S.C. 206(d)(1))
 - Filing deadline under the EPA: two years from the last discriminatory paycheck, three years
   for willful violations; no EEOC charge is required (EEOC)
-- **Missouri** has its own pay equity statute, RSMo 290.400–290.450 (1963), which protects female
-  employees aged 18 or over (RSMo 290.400). It bars paying a female employee less than male employees in the same establishment
-  for the same quantity and quality of the same classification of work; defenses include
-  seniority, ability, skill, shift and factors other than sex applied in good faith (RSMo 290.410).
-  She may file a complaint with the Missouri Labor and Industrial Relations Commission, which
-  mediates (RSMo 290.420–290.430). She may also sue for the unpaid wage difference plus costs of
-  suit, and she must prove the difference is based on sex (RSMo 290.440). Suit must be filed in
-  circuit court within 6 months of the alleged violation, and the employer is not liable for pay
-  due for more than 30 days before it receives her written notice of claim (RSMo 290.450). The
-  statute provides no liquidated damages or attorney's fees.
-  `[VERIFY with county counsel: whether the RSMo 290.400 definition of "employer" reaches counties]`
-  The federal Equal Pay Act (above) applies either way.
+- **Missouri** has its own pay equity statute, RSMo 290.400–290.450 (1963). It protects a
+  "female", defined as a woman aged 18 or over (RSMo 290.400). RSMo 290.410 bars paying a
+  woman less than men in the same establishment for the same quantity and quality of the same
+  classification of work. Differences are allowed for seniority, length of service, ability,
+  skill, duties, shift, hours, lifting restrictions, "or other reasonable differentiation, or
+  factors other than sex, when exercised in good faith." She may file a complaint with the
+  Missouri Labor and Industrial Relations Commission, which mediates (RSMo 290.420–290.430).
+  Remedy: the wage difference plus costs of suit (RSMo 290.440); the employee carries the
+  burden of proof. Suit must be filed within 6 months of the violation, and back pay is
+  limited to the 30 days before the employer receives the employee's written notice of claim
+  (RSMo 290.450). The statute provides no liquidated damages or attorney's fees. The RSMo
+  290.400 definition of "employer" does not mention counties or political subdivisions; whether
+  it reaches the county is a question for the county counselor. Send any written pay-equity
+  complaint to the county counselor at once. The federal Equal Pay Act (above) applies either way.
 
 Full analysis method: references/dei-pay-equity.md.
 
@@ -136,4 +138,14 @@ Checked 2026-10-23.
 - EEOC, Time Limits for Filing a Charge (Equal Pay Act timing): https://www.eeoc.gov/time-limits-filing-charge
 - EEOC, Coverage — Business/Private Employers (EPA coverage): https://www.eeoc.gov/coverage-businessprivate-employers
 - MO DOLIR, "Minimum Wage Increases to $15.00 per Hour for 2026": https://labor.mo.gov/news/press-releases/minimum-wage-increases-1500-hour-2026
-- Missouri Attorney General, Sunshine Law booklet: https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
+- Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf
+
+- RSMo 290.410 (Missouri pay equity), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.410
+- RSMo 290.440 (Missouri pay equity remedy), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.440
+
+- 29 U.S.C. 206(d) (Equal Pay Act), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/206
+- Missouri RSMo 290.400 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.400
+- Missouri RSMo 290.450 (Actions to be instituted in circuit court), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.450
+- Missouri RSMo 290.500 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.500
+- Missouri RSMo 290.502 (Minimum wage rate), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.502
+- Missouri RSMo 610.021 (Closed meetings and closed records authorized when, exceptions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021

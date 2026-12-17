@@ -1,5 +1,11 @@
 blank_issues_enabled: true
 contact_links:
+  - name: In danger or in crisis
+    url: https://988lifeline.org/
+    about: This repository can't respond to emergencies. In danger now, call 911. For crisis support, call or text 988.
   - name: Report a security or privacy problem privately
     url: https://github.com/dougdevitre/access-to-hr/security/advisories/new
     about: Please don't open a public issue for security or privacy reports.
+  - name: Legal question about a specific situation
+    url: https://www.mobar.org/
+    about: This project gives educational information only. For a county matter, ask your county counselor; individuals can find a lawyer through the Missouri Bar.

@@ -18,9 +18,9 @@ supports each one.
 
 | When | Item | Source / Notes |
 |---|---|---|
-| January | Update pay rates for the new Missouri minimum wage, if changed ($15.00 for 2026) | MO DOLIR |
+| January | Confirm the Missouri minimum wage ($15.00 for 2026 and 2027; RSMo 290.502.3 has no further scheduled increases, and the rate applies to counties from Aug. 28, 2025 under RSMo 290.502.4), update pay rates if it changed, and replace the LS-52 summary poster with the new year's version | RSMo 290.502; MO DOLIR |
 | By January 31 (next business day if a weekend or holiday; February 1, 2027 for tax-year 2026 forms) | Furnish Forms W-2 to employees and file W-2/W-3 with SSA; a Form 8809 extension to file with SSA is not automatic and does not extend the deadline to furnish employees (that needs Form 15397) | IRS |
-| Early in year | Furnish and file ACA Forms 1095-C / 1094-C | For calendar year 2026: furnish 1095-C to full-time employees by March 2, 2027 (automatically extended from January 31; no further extension). File with the IRS by March 1, 2027 on paper or March 31, 2027 electronically. Electronic filing is required at 10 or more information returns in total, and Form 8809 gives an automatic 30-day extension of time to file (IRS Instructions for Forms 1094-C and 1095-C (2026)) |
+| Early in year | Furnish and file ACA Forms 1095-C / 1094-C | 2026 forms: furnish 1095-C to full-time employees by March 2, 2027 (automatically extended from January 31; no further extension). File with the IRS by March 1, 2027 on paper or March 31, 2027 electronically. Electronic filing is required at 10 or more information returns in total, and Form 8809 gives an automatic 30-day extension of time to file (IRS Instructions for Forms 1094-C and 1095-C (2026)) |
 | Annually | Review required federal and Missouri workplace posters | MO DOLIR posters page via labor.mo.gov/new-employer |
 | Historically biennial (odd years); EEOC voted Dec 8, 2026 to rescind | EEO-4 report — state and local governments with 100+ employees; rescission is effective 60 days after Federal Register publication, and the EEOC had not opened a 2025 EEO-4 collection. Confirm status at eeoc.gov before any self-identification campaign | EEOC |
 | Annually | FLSA exempt status audit | references/time-tracking-payroll.md |
@@ -36,8 +36,8 @@ supports each one.
 | Event | Deadline | Source |
 |---|---|---|
 | New hire — Form I-9 Section 2 | Within 3 business days of the first day of employment (first day, if the job lasts less than 3 business days) | USCIS M-274 |
-| New hire — Form I-9 Section 1 | Employee completes and signs Section 1 no later than the first day of employment | USCIS Form I-9 instructions |
-| New hire — Missouri new hire report | Within 20 calendar days of hire | Missouri DSS |
+| New hire — Form I-9 Section 1 | Employee completes and signs Section 1 no later than the first day of employment ("at the time of hire," 8 CFR 274a.2(b)(1)(i)(A)) | USCIS Form I-9 instructions; 8 CFR 274a.2 |
+| New hire — Missouri new hire report | Within 20 calendar days of hire; hire date is the earlier of the W-4 signing or the first day of work (electronic filers may instead send two monthly transmissions 12–16 days apart) | RSMo 285.300.1; Missouri DSS new hire reporting |
 | I-9 inspection notice | Produce forms within 3 business days of the request | USCIS |
 | FMLA leave request — eligibility notice | Within 5 business days | DOL Fact Sheet #28D |
 | FMLA — designation notice | Within 5 business days of having enough information | DOL Fact Sheet #28D |
@@ -46,7 +46,7 @@ supports each one.
 | Missouri Sunshine Law request | Respond by end of 3rd business day after receipt (or explain delay) | RSMo 610.023.3 |
 | EEOC charge filed against county | Respond by date on the notice | EEOC notice |
 | Employee's deadline to file EEOC charge | 180 days; 300 days where a state agency enforces a similar law | EEOC |
-| Employee's deadline to file with MCHR (Missouri) | 180 days | MCHR |
+| Employee's deadline to file with MCHR (Missouri) | 180 days from the alleged act; jurisdictional (late complaints must be dismissed) | RSMo 213.075.1; MCHR |
 
 ---
 
@@ -69,12 +69,12 @@ supports each one.
   effective 60 days after Federal Register publication; the EEOC had not opened a 2025 EEO-4
   collection. Confirm status at eeoc.gov before running any self-identification campaign
 - Data (prior cycles): full-time, part-time and new hires by job category, salary band, sex and
-  race/ethnicity `[VERIFY: data elements against an archived EEOC EEO-4 instruction booklet]`.
-  No new EEO-4 instruction booklet or snapshot date is expected: the EEOC voted Dec 8, 2026 to
-  rescind the EEO-4 report (29 CFR 1602.32), effective 60 days after Federal Register
-  publication, and had not opened a 2025 collection. Keep prior EEO-4 data and the related
-  records (the final rule does not authorize or require the destruction of any record), and
-  check any state, local or grant demographic reporting duties
+  race/ethnicity (per the last EEO-4 instruction booklet). No new EEO-4 instruction booklet or
+  snapshot date is expected: the EEOC voted Dec 8, 2026 to rescind the EEO-4 report (29 CFR
+  1602.32), effective 60 days after Federal Register publication, and had not opened a 2025
+  collection. Keep prior EEO-4 data and the related records (the final rule does not authorize
+  or require the destruction of any record), and check any state, local or grant demographic
+  reporting duties
 - Workday: Reports > Equal Employment Opportunity; job category mapping must be set on every
   job profile
 - Self-identification is voluntary for employees; never guess race or ethnicity in Workday
@@ -94,10 +94,11 @@ supports each one.
 - Section 2 deadline: within 3 business days of the first day of employment (USCIS)
 - Store I-9s separately from personnel files so they can be produced on inspection without
   the rest of the file
-- Retention: keep until the date calculated on the form's retention line: 3 years after hire or 1 year after separation, whichever is later (USCIS Form I-9 instructions)
+- Retention: keep until the date calculated on the form's retention line: 3 years after hire or 1 year after separation, whichever is later (8 CFR 274a.2(b)(2)(i)(A); USCIS Form I-9 instructions)
 - **Missouri:** public employers are required to participate in a federal work authorization
-  program (E-Verify), and that includes counties (RSMo 285.530). E-Verify supplements the I-9; it does
-  not replace it.
+  program (E-Verify), and that includes counties: RSMo 285.530.3 says "All public employers shall
+  enroll and actively participate," and RSMo 285.525 defines public employers to include political
+  subdivisions. E-Verify supplements the I-9; it does not replace it.
 
 Full self-audit steps: references/records-management.md.
 
@@ -144,6 +145,7 @@ Checked 2026-10-23.
 - USCIS, I-9 Retention and Storage: https://uscis.gov/node/41388
 - Missouri DSS, New Hire Reporting: https://missouriemployer.dss.mo.gov/NewHireInfo.aspx
 - EEOC, EEO Data Collections (EEO-4): https://www.eeoc.gov/data/eeo-data-collections
+- EEOC, press release "EEOC Rescinds Annual Race and Sex Reporting Requirements" (Dec. 8, 2026), read 2026-12-17: https://www.eeoc.gov/newsroom/eeoc-rescinds-annual-race-and-sex-reporting-requirements
 - EEOC, Coverage — Business/Private Employers: https://www.eeoc.gov/coverage-businessprivate-employers
 - *Mount Lemmon Fire District v. Guido*, No. 17-587 (U.S. Nov. 6, 2018): https://www.supremecourt.gov/opinions/18pdf/17-587_n7ip.pdf
 - EEOC, What You Should Know About the PWFA: https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act
@@ -153,6 +155,16 @@ Checked 2026-10-23.
 - CMS, COBRA fact sheet: https://www.cms.gov/cciio/programs-and-initiatives/other-insurance-protections/cobra_fact_sheet
 - OSHA, State Plans: https://www.osha.gov/stateplans
 - IRS, January 31 wage statement deadline: https://www.irs.gov/newsroom/january-31-wage-statement-deadline-reminder-for-employers
-- Missouri Attorney General, Sunshine Law booklet: https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
-- MO DOLIR, 2026 Minimum Wage: https://labor.mo.gov/node/21616
+- Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf
+- Missouri RSMo 610.021 (closed records, eff. Aug. 28, 2025) and RSMo 610.023 (response time): https://revisor.mo.gov/main/OneSection.aspx?section=610.023
+- MO DOLIR, 2026 Minimum Wage: https://labor.mo.gov/dls/minimum-wage
 - MO DOLIR, Quick Guide for New Employers: https://labor.mo.gov/new-employer
+- Missouri RSMo 213.010 (MHRA employer definition), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=213.010
+- Missouri RSMo 285.530 (E-Verify, public employers), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.530
+- IRS, Instructions for Forms 1094-C and 1095-C (2026), read 2026-12-17: https://www.irs.gov/instructions/i109495c
+- 8 CFR 274a.2 (Form I-9 rules), annual edition 2025-01-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/8/274a?sectionnum=2&year=mostrecent
+- Missouri RSMo 213.075 (Complaints to commission, how filed, when), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=213.075
+- Missouri RSMo 285.300 (Withholding form, completion required), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.300
+- Missouri RSMo 285.525 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.525
+- Missouri RSMo 290.502 (Minimum wage rate), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.502
+- Missouri RSMo 290.522 (Summary of law and wage rate, employer to post, how), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.522

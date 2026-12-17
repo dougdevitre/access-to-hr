@@ -20,7 +20,7 @@ integration errors.
 
 | Topic | Private employer | County government |
 |---|---|---|
-| ERISA | Usually applies | Governmental plans are generally exempt (29 U.S.C. 1003(b)(1)) |
+| ERISA | Usually applies | Governmental plans are generally exempt (29 U.S.C. 1003(b)(1)): ERISA Title I does not cover plans a county maintains for its employees ("governmental plan" defined at 29 U.S.C. 1002(32)) |
 | COBRA | DOL / ERISA | Public Health Service Act; CMS has jurisdiction for state and local government employers |
 | Retirement | 401(k) common | Defined benefit plan (e.g., LAGERS in Missouri) plus 457(b) deferred comp common |
 | Plan changes | Employer decision | Often needs board or commission approval and budget action |
@@ -52,7 +52,10 @@ Per the CMS COBRA fact sheet:
 - When the county is both employer and plan administrator, the combined notice timeline is
   44 days from the qualifying event (or loss of coverage) under the DOL ERISA rule
   (29 CFR 2590.606-4(b)(2)); for a county plan this equals the PHSA's 30 + 14 days above
-  (42 U.S.C. 300bb-6).
+  (42 U.S.C. 300bb-6). The PHSA itself states the 30-day employer notice and the administrator's
+  duty to notify but does not set a combined deadline, and the DOL rule does not govern county
+  plans directly. Safe practice: send the election notice within 44 days of the qualifying event,
+  and confirm the county's timeline with benefits counsel or the COBRA vendor.
 - Keep proof of mailing for every COBRA notice.
 
 ---
@@ -62,10 +65,10 @@ Per the CMS COBRA fact sheet:
 | Item | Rule | Source |
 |---|---|---|
 | Applicable large employer (ALE) | At least 50 full-time employees, including full-time equivalents, on average in the prior year | IRS ALE Information Center |
-| Full-time employee | Averages at least 30 hours/week or 130 hours/month | 26 CFR 54.4980H-1 |
+| Full-time employee | Averages at least 30 hours/week or 130 hours/month | 26 CFR 54.4980H-1(a)(21) (an average of at least 30 hours of service per week in a calendar month; 130 hours of service in a month is treated as the monthly equivalent) |
 | Reporting | Form 1094-C (transmittal) and Form 1095-C (per employee) | IRS ALE Information Center |
-| Due dates | For calendar year 2026: furnish Form 1095-C to full-time employees by March 2, 2027 (automatically extended from January 31; no further extension). File with the IRS by March 1, 2027 on paper or March 31, 2027 electronically; electronic filing is required at 10 or more information returns in total. Recheck the dates each year | IRS Instructions for Forms 1094-C and 1095-C (2026) |
-| Affordability percentage | The required contribution percentage used to decide whether employer coverage is affordable: 9.96% for plan years beginning in 2026 (IRS Rev. Proc. 2025-25); 10.22% for plan years beginning in 2027 (IRS Rev. Proc. 2026-26). Ask the benefits advisor which affordability safe harbor the county uses | IRS |
+| Due dates | For calendar year 2026 coverage: furnish Form 1095-C to full-time employees by March 2, 2027 (automatically extended from January 31; no further extension). File with the IRS by March 1, 2027 on paper or March 31, 2027 electronically; electronic filing is required at 10 or more information returns in total. The instructions also describe an alternative: a website notice plus furnishing on request. Check the instructions for which individuals it covers. Recheck the dates each year | IRS Instructions for Forms 1094-C and 1095-C (2026) |
+| Affordability percentage | The required contribution percentage used to decide whether employer coverage is affordable: 9.96% of household income for plan years beginning in 2026 (IRS Rev. Proc. 2025-25); 10.22% for plan years beginning in 2027 (IRS Rev. Proc. 2026-26). Updated every year: check the next Revenue Procedure before open enrollment. Ask the benefits advisor which affordability safe harbor the county uses | IRS Rev. Proc. 2025-25; Rev. Proc. 2026-26 |
 
 Variable-hour, seasonal and temporary employees: see references/seasonal-temp-workforce.md
 for measurement periods.
@@ -109,7 +112,7 @@ for measurement periods.
 Common events: marriage, divorce, birth or adoption, loss of other coverage, change in
 employment status. Employees request changes in Workday (Me > Benefits > Change Benefits).
 
-- Enforce the plan's life-event window; check its length in your Section 125 plan document (commonly 30 days)
+- Enforce the plan's life-event window `[CHECK LOCALLY: window length in your Section 125 plan document — commonly 30 days]`
 - Require documentation (marriage certificate, birth certificate)
 - Divorce: ex-spouse loses eligibility and is a COBRA qualified beneficiary
 
@@ -121,14 +124,16 @@ employment status. Employees request changes in Workday (Me > Benefits > Change 
 
 - Coordinate eligibility on hire: positions that meet the county's LAGERS membership rule must
   be flagged in Workday (the county elects a minimum of 1,500, 1,250 or 1,000 service hours
-  per year for membership eligibility)
+  per year for membership eligibility). Per LAGERS, a position that requires work above the
+  county's annual-hours election in a covered department must be covered; use the county's own
+  election. Vesting is 5 years (60 months) of credited service.
 - Report covered wages accurately each period; check the LAGERS integration for errors
 - Do not quote benefit estimates; refer employees to LAGERS
 - Retirement timing affects final pay and leave payout — see references/offboarding-separation.md
 
 ### Deferred Compensation (457(b))
 
-- Annual contribution limits change each year. Governmental 457(b) elective deferral limit: $24,500 for 2026 and $25,500 for 2027. Age-50+ catch-up: $8,000 for 2026 and $8,500 for 2027. Ages 60–63 catch-up, if the plan allows it: $11,250 for 2026 and $11,750 for 2027, in place of the age-50 amount (IRS IR-2025-111 / Notice 2025-67; IR-2026-136 / Notice 2026-66)
+- Annual contribution limits change each year; the IRS usually announces the next year's figures in the fall. Update Workday deduction limits each January. Governmental 457(b) elective deferral limit: $24,500 for 2026 and $25,500 for 2027. Age-50+ catch-up: $8,000 for 2026 and $8,500 for 2027. Ages 60–63 catch-up, if the plan allows it: $11,250 for 2026 and $11,750 for 2027, in place of the age-50 amount (IRS IR-2025-111 / Notice 2025-67; IR-2026-136 / Notice 2026-66). With the age-50+ catch-up, the 2026 total is $32,500
 - Special 457(b) catch-up: in the last 3 taxable years before the plan's normal retirement age, a participant may defer up to the lesser of twice the annual limit or the unused limit from prior years. A participant cannot use both this and the age-50 catch-up in the same year; a governmental plan applies whichever gives the larger amount (IRS 457(b) catch-up issue snapshot)
 - Vendor handles investments; HR handles payroll deduction setup and eligibility
 
@@ -137,7 +142,7 @@ employment status. Employees request changes in Workday (Me > Benefits > Change 
 ## Benefits Data Privacy
 
 - Health plan enrollment and dependent information is confidential
-- Self-funded health plans may bring HIPAA privacy obligations for the plan; confirm your county plan's HIPAA status with benefits counsel
+- Self-funded health plans may bring HIPAA privacy obligations for the plan `[CHECK LOCALLY: county plan's HIPAA status with benefits counsel]`
 - **Missouri:** personnel records may be closed under the Sunshine Law (RSMo 610.021(13));
   coordinate any request for benefits data with county counsel
 
@@ -162,4 +167,15 @@ Checked 2026-10-23.
 
 - CMS, COBRA Continuation Coverage fact sheet: https://www.cms.gov/cciio/programs-and-initiatives/other-insurance-protections/cobra_fact_sheet
 - IRS, ACA Information Center for Applicable Large Employers: https://www.irs.gov/affordable-care-act/employers/aca-information-center-for-applicable-large-employers-ales
-- Missouri Attorney General, Sunshine Law booklet: https://oa.mo.gov/sites/default/files/missourisunshinelaw2020.pdf
+- Missouri RSMo 610.021 (closed records; (13) personnel records), current version effective 2025-08-28, read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021
+
+- 29 U.S.C. 1003 (ERISA coverage exceptions), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/1003
+- 29 U.S.C. 1002(32) (governmental plan), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/1002
+- 42 U.S.C. 300bb-1, 300bb-5, 300bb-6 (PHSA continuation coverage for state and local plans), read 2026-12-17: https://www.govinfo.gov/link/uscode/42/300bb-1
+- 29 CFR 2590.606-4 (DOL COBRA election notice rule, ERISA plans), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/2590?sectionnum=606-4&year=mostrecent
+- 26 CFR 54.4980H-1 (ACA definitions), annual edition 2025-04-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-1&year=mostrecent
+
+- IRS, Instructions for Forms 1094-C and 1095-C (2026), read 2026-12-17: https://www.irs.gov/instructions/i109495c
+- IRS, Rev. Proc. 2025-25 (2026 required contribution percentage), read 2026-12-17: https://www.irs.gov/pub/irs-drop/rp-25-25.pdf
+- IRS, 2026 retirement plan limits news release, read 2026-12-17: https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500
+- Missouri LAGERS, Eligibility, read 2026-12-17: https://www.molagers.org/members/eligibility/

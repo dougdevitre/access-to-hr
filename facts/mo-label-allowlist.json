@@ -3,18 +3,8 @@
   "entries": [
     {
       "file": "references/public-safety-hr.md",
-      "match": "| Reserve / Part-Time Officer | Variable hours; may be POST certified |",
-      "reason": "Generic: 'POST certified' means certified by whichever state's Peace Officer Standards and Training board applies. No Missouri rule is stated."
-    },
-    {
-      "file": "references/public-safety-hr.md",
       "match": "| Detention Officer | Often non-sworn but specialized | Separate job profile; check if POST required |",
       "reason": "Generic: tells the reader to check whether their state's POST board requires certification. No Missouri rule is stated."
-    },
-    {
-      "file": "references/public-safety-hr.md",
-      "match": "May be required by state POST rules or agency policy",
-      "reason": "Generic by design: refers to any state's POST rules and sends the reader to their own state's rules and county policy."
     },
     {
       "file": "references/public-safety-hr.md",

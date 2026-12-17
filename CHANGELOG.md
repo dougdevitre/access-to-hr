@@ -1,10 +1,18 @@
 # Changelog
 
-All notable changes to the Access to HR skill (`workday-county-hr`). Dates are when the change was merged or verified.
+Changes that affect what the skill tells users, newest first. County HR teams can use this to
+see when a rule or figure changed. Dates are when the change was made in this repository.
 
 ## Unreleased
 
-### Remaining [VERIFY] tags cleared through the ledger (backlog #15)
+### Remaining [VERIFY] tags cleared through the ledger (backlog #15), reconciled with PR #8
+- **Reconciled with PR #8**, which independently verified most of the same items. Where both stated the same rule, the more precise wording that keeps every statutory condition was kept, with PR #8's citations and Checked lines; where they differed, the primary source was re-read on 2026-12-17:
+  - MHRA employer definition (RSMo 213.010(8)): this branch said "6 or more employees in Missouri for 20+ calendar weeks"; PR #8 said "for each working day in 20 or more calendar weeks". The statute says "for each working day in each of twenty or more calendar weeks", with a second clause for "any person employing six or more persons within the state". Both clauses are now written in; `mhra-6-employees` re-anchored.
+  - MHRA damage caps (RSMo 213.111.4): the caps sit on top of back pay and interest, and cover actual (including future pecuniary and nonpecuniary) plus punitive damages. Kept this branch's employee-count rule and PR #8's Kline annotation and 180-day right-to-sue request rule.
+  - Missouri pay equity (RSMo 290.410): PR #8's fuller list of allowed differentials (length of service, duties, hours, lifting restrictions, other reasonable differentiation) replaces this branch's shorter list. The "female" definition (RSMo 290.400: a woman of 18 or over) and the Commission complaint route are kept. RSMo 290.400 defines "employer" without mentioning counties; that is now routed to the county counselor without a `[VERIFY]` tag, as PR #8 did.
+  - Crime victim leave (RSMo 595.209.1(14)) and veterans' preference (RSMo 36.220): PR #8 routed the county-reach question to county counsel; its routing is kept, and this branch's `[VERIFY]` tags are not reintroduced. The statute detail from both sides is kept. The "no Missouri statute was found" sentence on veterans' preference is dropped in favor of PR #8's counselor question.
+  - EEO-4 data elements: PR #8's "(per the last EEO-4 instruction booklet)" replaces this branch's `[VERIFY]` tag; the `eeo4-data-elements` row in needs-human-check.md stays open, because no archived booklet could be read (an EEOC search summary says salary bands apply to full-time staff only).
+  - Missouri leave table, unemployment notice, comp time, CDL training, LAGERS, ACA and 457(b): no disagreement in figures; the texts were combined (PR #8's three-column leave table, RSMo 288.130.3, 29 U.S.C. 207(o)(5), RSMo 285.300.1 and 70.6xx citations; this branch's 2027 figures, 49 CFR 382.601, 553.27(a) and LAGERS early-retirement detail).
 - **Cleared, with the figure or rule written in and a ledger fact anchored on the new text** (all verified 2026-12-17 against the primary source):
   - ACA Forms 1094-C/1095-C for calendar year 2026 (benefits.md, compliance.md, time-tracking-payroll.md): furnish to full-time employees by March 2, 2027; file by March 1, 2027 on paper or March 31, 2027 electronically; electronic filing at 10 or more returns; Form 8809 30-day filing extension (IRS Instructions for Forms 1094-C and 1095-C). `aca-deadlines-annual` rewritten.
   - ACA affordability (benefits.md): 9.96% for 2026 plan years (Rev. Proc. 2025-25) and 10.22% for 2027 (Rev. Proc. 2026-26). `aca-affordability-2026` rewritten; new `aca-affordability-2027`.
@@ -14,14 +22,153 @@ All notable changes to the Access to HR skill (`workday-county-hr`). Dates are w
   - Missouri MHRA damage caps by employer size (RSMo 213.111.4), with a note to ask county counsel whether punitive damages can be awarded against a county.
   - Missouri jury-service protections and remedies (RSMo 494.460) and voting-leave conditions (RSMo 115.639). The "until confirmed" paragraph in missouri-specific.md and the leave-absence.md sentence that pointed to these tags are updated.
   - Missouri LAGERS vesting, normal and early retirement ages, early-retirement reduction and the Rule of 80 (workforce-planning.md).
-- **Narrowed** (the verified part is written in, a smaller tag stays):
-  - Missouri pay equity statute, RSMo 290.400–290.450 (compensation.md): prohibition, defenses, Commission complaint, civil action, 6-month filing limit and 30-day back-pay limit are written in (four `mo-pay-equity-*` facts), along with the statute's definition of "female" as a woman aged 18 or over (RSMo 290.400; new `mo-pay-equity-female-definition`). Whether the statute's "employer" definition reaches counties is tagged for county counsel.
-  - Missouri crime victim / witness protection, RSMo 595.209.1(14) (missouri-specific.md): what the employer may not do and who is covered are written in. Whether it applies to the county, and the remedy, are tagged for county counsel.
-  - Missouri veterans' preference (recruiting.md): RSMo 36.220 is written in as a state merit-system rule (Chapter 36 agencies are state agencies, RSMo 36.020); no statute was found that requires it in general county hiring. County-specific statutes, charters and ordinances stay tagged.
+- **Narrowed** (the verified part is written in; the open part is routed to county counsel or stays tagged):
+  - Missouri pay equity statute, RSMo 290.400–290.450 (compensation.md): prohibition, defenses, Commission complaint, civil action, 6-month filing limit and 30-day back-pay limit are written in (four `mo-pay-equity-*` facts), along with the statute's definition of "female" as a woman aged 18 or over (RSMo 290.400; new `mo-pay-equity-female-definition`). Whether the statute's "employer" definition reaches counties is routed to county counsel (untagged after the PR #8 merge).
+  - Missouri crime victim / witness protection, RSMo 595.209.1(14) (missouri-specific.md): what the employer may not do and who is covered are written in. Whether it applies to the county, and the remedy, are routed to county counsel (untagged after the PR #8 merge).
+  - Missouri veterans' preference (recruiting.md): RSMo 36.220 is written in as a state merit-system rule (Chapter 36 agencies are state agencies, RSMo 36.020); whether any county position or other statute, charter or ordinance requires a preference is routed to the county counselor (untagged after the PR #8 merge).
   - Missouri unemployment notice (offboarding-separation.md): the MODES-B-2 poster duty and the MODES-INF-170-11 pamphlet are written in from the DES employer guide (new `mo-ui-poster-modes-b-2`). Whether 8 CSR 10-3.070 requires a notice at separation stays tagged; sos.mo.gov could not be reached. The `mo-ui-separation-notice` row in needs-human-check.md is narrowed to that question.
-  - EEO-4 (compliance.md): rewritten to match the existing `eeo4-*` facts (no new booklet or snapshot date is expected after the Dec 8, 2026 rescission vote), plus the final rule's statement that it does not authorize destroying records (new `eeo4-rescission-keeps-records`). The prior-cycle data element list is tagged and has a new `eeo4-data-elements` row in needs-human-check.md.
+  - EEO-4 (compliance.md): rewritten to match the existing `eeo4-*` facts (no new booklet or snapshot date is expected after the Dec 8, 2026 rescission vote), plus the final rule's statement that it does not authorize destroying records (new `eeo4-rescission-keeps-records`). The prior-cycle data element list has a new `eeo4-data-elements` row in needs-human-check.md (the inline tag was replaced by PR #8's "per the last EEO-4 instruction booklet").
 - **Left as is** (legal-application questions for counsel): whether RSMo 290.110 and 290.140 reach counties, and local ban-the-box ordinances.
 - Missouri statute facts touched here now use the `mo-session` cycle (recheck 2027-09-15).
+
+### Content
+- **Merged `main` (#9) into this branch.** Where both branches corrected the same sentence,
+  the disputed fact was re-read against the primary source before choosing. Kept from #9: the
+  escalation table, the fact ledger and its checks, the EEO-4 rescission (EEOC, Dec. 8, 2026)
+  and the Weingarten correction. Kept from this branch: the Sunshine Law rule (#9 still said
+  "most HR data is open"), the LAGERS rate rule and Kansas coverage.
+  - `facts/ledger.json` reconciled with the merged text: 61 facts now point at the current,
+    sourced wording (most now cite the statute or CFR section directly); two claims the skill no
+    longer makes were removed; 303 facts pass `scripts/check-facts.mjs`.
+  - Polygraph: "not admissible in court" had no supporting source (the DOL EPPA fact sheet does
+    not address admissibility). The row now states only the EPPA exemption for state and local
+    governments and sends admissibility to the county counselor.
+  - EEO-4: "Self-ID data is now voluntary" was premature. The rescission takes effect 60 days
+    after Federal Register publication; until then the recordkeeping rule still applies.
+  - Missouri minimum wage: the "volunteers" exclusion (RSMo 290.500(3)(b)) covers only
+    educational, charitable, religious and nonprofit organizations; county volunteers fall under
+    the FLSA public-agency volunteer rule.
+- **Missouri agency sources:** resolved open items against state agency pages. Missouri POST's
+  2026 CLEE rule (24 hours, with required subjects); Division of Fire Safety certification
+  (IFSAC and Pro Board accreditation; it also certifies hazmat responders); the Attorney
+  General's April 2026 Sunshine Law booklet replaces the 2020 edition in 7 files; Missouri
+  withholding follows IRC 3401(a) "wages" (RSMo 143.191.2); the MAC Trust is named, with a
+  local check. sos.mo.gov blocks automated reads, so the Code of State Regulations and
+  records-retention items still need a browser check.
+- **Missouri audit:** six agents checked every Missouri statement across the reference files
+  and `SKILL.md` against the Missouri Revised Statutes (revisor.mo.gov) and other primary
+  sources. They found 76 issues; each substantive one was re-read against the statute before
+  the fix. The most important:
+  - `SKILL.md` said "most HR data is public" under the Sunshine Law. RSMo 610.021(13) lets a
+    county close individually identifiable personnel records; only names, positions, salaries
+    and lengths of service must stay open. The SSN statute (610.035) binds state entities, not
+    counties.
+  - **2026 amendments now reflected:** POST may deny a license to an applicant whose prior
+    license was revoked or surrendered (RSMo 590.100.2); EMS relicensure after March 31, 2027
+    needs a one-time trafficking course (190.142); the military-leave cap rose from 120 to 160
+    hours (105.270, HB 2593); the E-Verify change (285.530, HB 2366 & 2511) affects only
+    contractor liability.
+  - **LAGERS:** jailers, 911 telecommunicators and EMS retire at 55 as public safety personnel
+    only if the county elected that coverage (RSMo 70.631); otherwise at 60.
+  - **Minimum wage:** counties are covered by statute from Aug. 28, 2025 (RSMo 290.502.4);
+    $15.00 continues in 2027; exclusions in 290.500(3) noted. Prop A sick time never covered
+    counties.
+  - Final pay (290.110), service letter (290.140), Sunshine response and denial rules
+    (610.023.3, .4), VESSA job restoration and new-hire notice (285.630.8, 285.665), crime
+    victim leave (595.209), new hire reporting (285.300), workers' comp billing, notice and
+    part-time wage rules, line-of-duty benefit (287.243), pay-equity filing limits (290.450),
+    payroll record retention (288.130), child-support separation notice (454.505.11), and
+    the constitutional duty to bargain (Mo. Const. art. I, § 29 annotations).
+  - Election workers: FICA threshold $2,500 for 2026 and $2,700 for 2027; W-2 threshold
+    $2,000 for 2026 under P.L. 119-21 (IRS Pub. 15).
+  - Federal contractor E-Verify clause confirmed (48 CFR 22.1803, 52.222-54).
+  - Moved DOLIR links updated; the 2020 Sunshine booklet is labeled as predating the
+    2022–2025 amendments; every newly cited section is linked in Sources.
+- **Kansas:** new `references/kansas-specific.md`, read against the Kansas Revisor of Statutes:
+  Wage Payment Act (counties covered; final pay by the next regular payday, K.S.A. 44-315),
+  minimum wage act (FLSA employers excluded), KAAD and KADEA (counties covered; 6-month KHRC
+  deadline; $2,000 KHRC cap), KORA (salaries open, personnel records closed, 3 business days),
+  records preservation, new hire reporting, leave laws, workers' compensation, KPERS and KP&F
+  (including working after retirement), PEERA (counties only if they elect in) and KS-CPOST.
+  Rules whose reach to counties is unclear are routed to the county counselor; 10 items remain
+  `[VERIFY]`.
+- **Kansas file audit:** an independent check of every statement against the statute text
+  found 57 issues, all now fixed. The substantive ones:
+  - KAAD "regarded as" disability coverage excludes impairments that are transitory **or**
+    minor (the file had copied the ADA's "and").
+  - The 40-hour annual training rule applies to full-time officers only.
+  - The PEERA 14-day impasse rule is a required term of a memorandum of agreement, not a
+    general rule.
+  - Wage deductions by signed agreement (any paycheck) are now separate from final-pay
+    withholding after written notice.
+  - Accrued vacation promised by policy is treated as earned wages at separation (case
+    annotations to K.S.A. 44-313 and 44-315).
+  - Workers' comp notice and reporting triggers corrected (44-520, 44-557), as are the KP&F
+    rehire limit (calendar-year pay), KORA exemption limits and penalties, voting-leave make-up
+    time, the 44-1127 civil action for military-status discrimination, and the KADEA defenses.
+  - Every cited section is now linked in Sources.
+- `SKILL.md`: Kansas added to the description, directory and "State, once" rule. Kansas
+  counties now get Kansas law; Missouri rules are labeled Missouri only.
+- `SKILL.md`: new "Unconfirmed facts" rule. Text marked `[VERIFY]` is not stated as fact;
+  `[CHECK LOCALLY]` points the user to the county's own documents. Found in an eval run, where
+  an answer gave an unconfirmed I-9 correction method as settled.
+- Verified 62 of 68 open `[VERIFY]` items against primary sources (Missouri Revised Statutes,
+  the CFR and U.S. Code on govinfo.gov, IRS, LAGERS), with section citations and the date read.
+- **Missouri:** added a sourced leave table (military, jury, voting, crime victim/witness,
+  domestic and sexual violence leave); MHRA employer definition, damage caps and right-to-sue
+  timing; service letter (45-day response); E-Verify required for all public employers.
+- **Missouri amendments in 2026:** RSMo 105.270 (military leave) and RSMo 285.530 (E-Verify)
+  were amended; county policies should be checked against the current text.
+- **COBRA:** the 44-day combined notice deadline is an ERISA-plan rule. County plans fall
+  under the Public Health Service Act, so it is now described as safe practice, not the legal
+  deadline.
+- **2026 figures:** ACA affordability 9.96%; 457(b) $24,500 / $8,000 catch-up / $11,250
+  (ages 60–63); Forms 1095-C furnished by March 2, 2027.
+- Veterans' preference, final pay and service letter: noted that the statutes' reach to
+  counties is a county-counselor question.
+- New `[CHECK LOCALLY: ...]` marker for answers that depend on the county's own documents.
+- Fact-checked the 16 reference files that had no Checked date; 14 now carry one. Unsourced
+  benchmarks are reworded as local planning choices. Highlights:
+  - **Labor relations:** Missouri public-sector law is "meet and confer" (RSMo 105.520), and
+    RSMo 105.510 excepts police and deputy sheriffs; Weingarten is an NLRA (private-sector) right.
+  - **Workers' comp:** employer chooses the treating provider (RSMo 287.140.10); 5-day carrier
+    report and electronic filing (287.380); FY2027 TTD maximum $1,294.71/week (Form WC-110).
+  - **Public safety:** POST "license", CEO reporting (RSMo 590.070), 2027–2031 trafficking
+    training (590.050), officer investigation rights (590.502).
+  - **Records:** federal retention periods corrected (29 CFR 1602.31, 516.5–516.6); federal OSHA
+    does not cover counties (29 U.S.C. 652(5)).
+  - **Seasonal/temp:** election workers are employees (IRS); DOL independent-contractor rule
+    published 2026-11-23, effective 2027-01-22.
+  - **Exempt salary level:** flagged as unresolved; confirm the enforced figure with counsel.
+- Resolved five more `[VERIFY]` items and narrowed a sixth:
+  - **E-Verify timing:** "not later than the end of 3 working days" after hire (IIRIRA
+    § 403(a)(3)(A), note to 8 U.S.C. 1324a).
+  - **ACA records:** no fixed retention period; kept while "material" to tax administration
+    (26 CFR 1.6001-1(e)).
+  - **Minors and workers' comp:** minors are covered employees, even if employed in violation
+    of law (RSMo 287.020.1).
+  - **LAGERS and temporary workers:** coverage turns on the hours the county elected, not the
+    job's label (LAGERS reporting guide).
+  - **IRS Publication 963** location and revision (Rev. 5-2025).
+  - **2024 overtime rule:** vacatur confirmed from the court's order (*Texas v. DOL*, E.D. Tex.,
+    Nov. 15, 2024); the salary level DOL now enforces is still marked `[VERIFY]`.
+
+### Repository
+- Evals: the Kansas final-pay case now expects K.S.A. 44-315; new cases `kansas-kora-salaries`,
+  `kansas-khrc-deadline` and `kansas-kpers-rehire` (22 cases).
+- Link check on pull requests now checks only the links the pull request adds or changes. The
+  monthly run still checks every link and opens an issue for anything broken.
+- New Release workflow: pushing a `v*` tag publishes a GitHub Release with
+  `workday-county-hr.zip` attached, so teams can download the skill without a GitHub login.
+- New eval case `unconfirmed-fact` (19 cases): checks that a `[VERIFY]` item is not given as fact.
+- Link check: at most 2 requests at a time per host, 500 ms apart, 30 s timeout, so the
+  slow Missouri Revisor site no longer times out the run.
+- README rewritten to describe the skill, its install steps and its quality checks.
+- New Skill references workflow: checks that `SKILL.md`, the reference files and the evals
+  agree; reports Checked dates and open `[VERIFY]` items; packages the skill for upload.
+- New annual refresh workflow, MAINTENANCE.md, CONTRIBUTING.md, issue forms and an 18-case eval set.
+
+## 2026-12-17 — Merged to main: [VERIFY] cleanup, safety and privacy guardrails, single CI (#11, #12, #13)
 
 ### Safety and privacy guardrails (backlog #11, #12, #13, #14, #16)
 - **Two new response shapes** in `references/response-templates.md`: *Safety first* (safety step, who to notify, what to document, privacy, then a brief note on the HR process) and *Decision belongs to leadership* (who decides, what the process requires, the factors leadership weighs, the risks, the next step). The "Choosing a Template" table and the shape count (now seven) are updated. SKILL.md "How to Respond" names both and checks them first, and step 3 now lists the same sections as each template (for example, How-to includes the government note and next step).
@@ -115,3 +262,11 @@ All notable changes to the Access to HR skill (`workday-county-hr`). Dates are w
 - Weekly fact-freshness workflow: opens one issue when facts come due within 30 days.
 - Added an issue template for outdated facts, a bug report template, a PR template, SECURITY.md and CONTRIBUTING.md.
 - README rewritten to describe what the repo actually is: a Claude skill, not an npm app.
+
+## October 2026
+
+- Added the license and the link to the Access To hub (2026-10-17).
+- Added the shared Access To disclaimer; corrected outdated employment-law facts and added a
+  monthly link check (2026-10-18).
+- Shortened the `SKILL.md` description to fit the claude.ai upload limit and added the
+  frontmatter check (2026-10-20).

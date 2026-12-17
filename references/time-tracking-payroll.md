@@ -41,8 +41,8 @@ certain conditions:
 | Rate | At least 1.5 hours of comp time per overtime hour worked |
 | Cap — public safety, emergency response, seasonal | Up to 480 hours |
 | Cap — all other employees | Up to 240 hours |
-| Use | Employees must be allowed to use comp time within a reasonable period after requesting it (DOL Fact Sheet #8: on the date requested) unless doing so would unduly disrupt agency operations; mere inconvenience is not enough to deny |
-| Agreement | Comp time must be agreed to in advance: through a collective bargaining agreement or memorandum of understanding where employees have a representative, otherwise with the individual employee (29 CFR 553.23) |
+| Use | Employees must be allowed to use comp time within a reasonable period after requesting it (DOL Fact Sheet #8: on the date requested) unless doing so would unduly disrupt agency operations; mere inconvenience is not enough to deny (29 U.S.C. 207(o)(5)) |
+| Agreement | Comp time must be agreed to in advance, before the work is performed: through the CBA/MOU or other agreement with the employees' representative where there is one; otherwise with each employee individually (29 CFR 553.23) |
 | Payout at separation | Unused comp time is paid at no less than the higher of the employee's average regular rate over the last 3 years of employment or their final regular rate (29 CFR 553.27(b)). Payouts during employment are at the regular rate at the time of payment (29 CFR 553.27(a)) |
 
 ### Workday Configuration
@@ -73,7 +73,7 @@ Full configuration guidance: references/public-safety-hr.md.
 | Unpaid pre-shift briefings, equipment checks | Unpaid hours worked | Pay it; build a shift start that includes it |
 | Mandatory training outside shift | Unpaid hours worked | Code as hours worked |
 | On-call with tight response restrictions | May be hours worked | Review restrictions with counsel |
-| Employees "volunteering" in their own job | Not a valid volunteer arrangement | Pay as hours worked; public employees cannot volunteer the same type of services they are employed to perform for the same agency (29 CFR 553.102) |
+| Employees "volunteering" in their own job | Not a valid volunteer arrangement | Pay as hours worked. Employees cannot volunteer for the same type of services they are employed to perform for the same public agency (29 CFR 553.102(a)) |
 | Meal breaks interrupted by calls | Break may be compensable | Track interruptions in Workday |
 | Exempt employee docked for partial day | May lose exemption | Review salary-basis rules before any deduction |
 
@@ -85,7 +85,7 @@ Full configuration guidance: references/public-safety-hr.md.
 |---|---|---|
 | Form W-2 to employees | By January 31 (next business day if a weekend or holiday; February 1, 2027 for tax-year 2026 forms); Form 8809 does not extend this (that needs Form 15397) | IRS |
 | Form W-2/W-3 to SSA | By January 31 (next business day if a weekend or holiday; February 1, 2027 for tax-year 2026 forms); Form 8809 extension is not automatic | IRS |
-| Missouri new hire report | Within 20 calendar days of hire | Missouri DSS |
+| Missouri new hire report | Within 20 calendar days of hire, or two monthly electronic transmissions 12–16 days apart | RSMo 285.300.1; Missouri DSS |
 | ACA Forms 1094-C/1095-C | 2026 forms: furnish to full-time employees by March 2, 2027; file with the IRS by March 1, 2027 on paper or March 31, 2027 electronically (electronic filing is required at 10 or more information returns in total). Recheck each year | IRS Instructions for Forms 1094-C and 1095-C |
 | FLSA payroll records retention | At least 3 years | DOL Fact Sheet #21 |
 | Time cards and wage-rate tables retention | 2 years | DOL Fact Sheet #21 |
@@ -143,3 +143,8 @@ Checked 2026-10-23.
 - IRS, January 31 wage statement deadline reminder: https://www.irs.gov/newsroom/january-31-wage-statement-deadline-reminder-for-employers
 - Missouri DSS, New Hire Reporting: https://missouriemployer.dss.mo.gov/NewHireInfo.aspx
 - MO DOLIR, "Minimum Wage Increases to $15.00 per Hour for 2026": https://labor.mo.gov/news/press-releases/minimum-wage-increases-1500-hour-2026
+- 29 CFR 553.23 (comp time agreements), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=23&year=mostrecent
+- 29 CFR 553.27 (comp time payout), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=27&year=mostrecent
+- 29 CFR 553.102 (volunteers, same agency), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=102&year=mostrecent
+- IRS, Instructions for Forms 1094-C and 1095-C (2026), read 2026-12-17: https://www.irs.gov/instructions/i109495c
+- RSMo 285.300 (Missouri new hire reporting), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.300

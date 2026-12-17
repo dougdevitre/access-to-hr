@@ -95,10 +95,11 @@ Per MO DOLIR:
 - **Discharge:** wages are due at the time of termination. If not paid, the former employee
   can send a written request by certified mail; the employer has **seven days** to respond, and
   can be liable for additional wages for up to **60 days**.
-- **Resignation:** no specific Missouri deadline; wages unpaid by the next regular payday can
-  be pursued through legal action.
-- Whether the final-pay statute reaches counties is
-  `[VERIFY: application of Missouri's final-pay statute to counties]` — see references/missouri-specific.md.
+- **Resignation:** no specific Missouri deadline; per MO DOLIR, wages not paid "by the next regular pay period" can be collected by legal action.
+- Whether the final-pay statute (RSMo 290.110) reaches counties is not settled by its text, which
+  speaks of persons, firms and corporations "doing business" in Missouri. Get the county
+  counselor's position and follow it — see references/missouri-specific.md.
+- Child-support income withholding: if the employee is under a Family Support Division withholding order, notify the Division within 10 days of the separation, with the last known address and new employer if known (RSMo 454.505.11).
 
 ### Leave Payout
 
@@ -106,22 +107,26 @@ There is no federal requirement to pay out accrued leave. Payout follows county 
 ordinance and each MOU. Check:
 - Which plans pay out (vacation often does; sick leave often does not, or only at retirement)
 - Caps on payout hours
-- Comp time balances (public agencies): pay unused comp time at no less than the higher of the average regular rate over the last 3 years of employment or the final regular rate (29 CFR 553.27(b))
+- Comp time balances (public agencies): pay unused comp time at no less than the higher of the
+  employee's average regular rate over the last 3 years of employment or the final regular rate
+  (29 CFR 553.27(b))
 
 ---
 
 ## Unemployment
 
-- Separated employees may apply for unemployment. Respond to Missouri Division of Employment
-  Security notices by the deadline on the notice.
+- Separated employees may apply for unemployment. A protest of a claim must be filed within 10 days of the Missouri Division of Employment Security's claim notice, and an appeal of a determination within 30 days (MO DOLIR); always check the date on the notice.
 - The termination reason code and supporting documents are the record the county will rely on.
-- Separation notice to employees (Missouri): the Missouri Division of Employment Security (DES)
-  employer guide requires every employer to post and maintain the poster "Notice to Workers
-  Concerning Unemployment Benefits" (Form MODES-B-2) where all workers can see it. Workers who
-  cannot see the poster should be told they are covered by unemployment insurance. DES mails the
-  "Information for Workers" pamphlet (MODES-INF-170-11) to a worker who files a new claim. The
-  DES guide names no separate form for the employer to hand out at separation.
-  `[VERIFY: whether current 8 CSR 10-3.070 (Missouri Code of State Regulations, sos.mo.gov) requires any notice or booklet for separated workers]`
+- Unemployment notice (Missouri): employers must post statements about unemployment benefit
+  rights where workers can readily see them (RSMo 288.130.3). MO DOLIR lists the required poster
+  as "Notice to Workers Concerning Unemployment Benefits" (MODES-B-2), in English and Spanish,
+  citing 8 CSR 10-3.070, and the Division of Employment Security (DES) employer guide requires
+  every employer to post and maintain it where all workers can see it. Workers who cannot see
+  the poster should be told they are covered by unemployment insurance. DES mails the
+  "Information for Workers" pamphlet (MODES-INF-170-11) to a worker who files a new claim; the
+  DES guide names no separate form for the employer to hand out at separation. RSMo 288.130.3
+  also requires employers to "supply to workers copies of any printed statements relating to claims for benefits when and as the division may by regulation prescribe." Whether a separate written
+  notice must be handed to each separating employee: `[VERIFY: whether current 8 CSR 10-3.070 (Missouri Code of State Regulations, sos.mo.gov) requires any notice or booklet for separated workers]`
   Giving separating employees the labor.mo.gov unemployment link is good practice.
 
 ---
@@ -132,7 +137,9 @@ ordinance and each MOU. Check:
 - For employees 40 and older, a release of age discrimination claims has specific timing and
   disclosure requirements under the OWBPA (29 U.S.C. 626(f)), including at least 21 days to
   consider the agreement (45 days for a group exit incentive or termination program) and
-  7 days after signing to revoke it.
+  7 days after signing to revoke it (29 U.S.C. 626(f)(1)(F)–(G)). A group program also
+  requires written disclosures, including the job titles and ages of those selected and not
+  selected (29 U.S.C. 626(f)(1)(H)).
 - Board approval may be required for any payment; check county rules.
 - Agreements may be public records under the Missouri Sunshine Law.
 
@@ -179,7 +186,15 @@ See references/system-administration.md for the terminated-user security audit.
 Checked 2026-10-23.
 
 - *Cleveland Board of Education v. Loudermill*, 470 U.S. 532 (1985): https://law.cornell.edu/supremecourt/text/470/532
-- MO DOLIR, Termination / Final Wages: https://labor.mo.gov/dls/general/termination-final-wages
-- MO DOLIR, Wages, Hours & Dismissal Rights FAQ: https://labor.mo.gov/wages-hours-dismissal-rights
+- MO DOLIR, Termination / Final Wages: https://labor.mo.gov/dls/general
+- MO DOLIR, Wages, Hours & Dismissal Rights FAQ: https://labor.mo.gov/faq/topic/wages-hours-dismissal-rights
 - CMS, COBRA Continuation Coverage fact sheet (state and local government plans): https://www.cms.gov/cciio/programs-and-initiatives/other-insurance-protections/cobra_fact_sheet
 - MO DOLIR, Quick Guide for New Employers (unemployment insurance): https://labor.mo.gov/new-employer
+
+- Missouri RSMo 290.110 (final pay), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.110
+
+- 29 CFR 553.27 (comp time payout), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=27&year=mostrecent
+- 29 U.S.C. 626(f) (OWBPA waivers), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/626
+- Missouri RSMo 288.130 (employer posting of unemployment benefit statements), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=288.130
+- MO DOLIR, Required Posters (MODES-B-2), read 2026-12-17: https://labor.mo.gov/posters
+- Missouri RSMo 454.505 (Garnishment of wages, when, procedure, limitations), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=454.505

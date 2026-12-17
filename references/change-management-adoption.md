@@ -72,6 +72,8 @@ Use Workday Learning to assign and track — see references/learning-development
 | HR help desk tickets by topic | Ticket system | Falling for trained topics |
 | Pay slip questions to payroll | Call/email log | Falling after go-live + 3 months |
 
+Numeric targets in this file are local choices, not published benchmarks.
+
 ---
 
 ## Retiring Paper and Workarounds
@@ -113,3 +115,11 @@ Use Workday Learning to assign and track — see references/learning-development
 | Managers trained before go-live | >95% | Learning report |
 | Employee satisfaction with HR systems | Track trend | Pulse survey |
 | Help desk tickets per 100 workers | Falling | Ticket system |
+
+---
+
+## Sources
+
+Checked 2026-12-17.
+
+- No legal or numeric claims requiring a source.

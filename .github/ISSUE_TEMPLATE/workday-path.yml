@@ -1,0 +1,44 @@
+name: Workday navigation path
+description: A Workday menu path or task name in the skill doesn't match current Workday.
+title: "Workday path: "
+labels: ["workday"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tenants are configured differently, so please say whether the difference looks like standard Workday or your tenant's setup. Don't paste screenshots that show worker data.
+  - type: input
+    id: task
+    attributes:
+      label: Task
+      placeholder: "e.g., Create leave of absence"
+    validations:
+      required: true
+  - type: input
+    id: listed
+    attributes:
+      label: Path the skill gives
+      placeholder: "e.g., Absence > Leave of Absence > Create"
+    validations:
+      required: true
+  - type: input
+    id: actual
+    attributes:
+      label: Path that works for you
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Is this standard Workday or tenant-specific?
+      options:
+        - Standard Workday (changed in a release)
+        - Our tenant's configuration
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: release
+    attributes:
+      label: Workday release, if known
+      placeholder: "e.g., 2026R2"
