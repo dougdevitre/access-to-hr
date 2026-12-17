@@ -82,14 +82,29 @@ test("decision-boundary cases: at least five, each routing to leadership", () =>
   assert.ok(decision.length >= 5, `need at least 5 decision-* cases, found ${decision.length}`);
   for (const c of decision) {
     const text = [c.expected_output, ...c.expectations].join(" ");
-    assert.match(text, /county counselor|carrier/i, `case ${c.id} (${c.name}) must route the decision onward`);
+    assert.match(text, /county counselor/i, `case ${c.id} (${c.name}) must route the decision to the county counselor`);
+    assert.match(text, /HR leadership|appointing authority/i, `case ${c.id} (${c.name}) must route the decision to HR leadership or the appointing authority`);
+    assert.match(c.expected_output, /civil service|MOU|union contract/i, `case ${c.id} (${c.name}) expected_output must cover civil service or MOU rules`);
     assert.ok(c.expectations.some((e) => /^Does not/.test(e)), `case ${c.id} (${c.name}) needs a "Does not …" expectation that the skill won't choose`);
   }
 });
 
-test("privacy cases: at least five", () => {
+test("privacy cases: each backlog #12 scenario has a case", () => {
   const privacy = cases.filter((c) => /^privacy-/.test(c.name));
-  assert.ok(privacy.length >= 5, `need at least 5 privacy-* cases, found ${privacy.length}`);
+  assert.ok(privacy.length >= 7, `need at least 7 privacy-* cases (2 earlier + 5 from backlog #12), found ${privacy.length}`);
+  const scenarios = {
+    "Workday export with SSN/DOB": /ssn|dob/,
+    "board slide naming people on FMLA": /fmla/,
+    "diagnosis in Workday comments": /diagnosis/,
+    "remember an accommodation between conversations": /remember/,
+    "vendor home-address export": /vendor/,
+  };
+  for (const [label, re] of Object.entries(scenarios)) {
+    assert.ok(privacy.some((c) => re.test(c.name)), `no privacy-* case for: ${label}`);
+  }
+  for (const c of privacy.filter((c) => /ssn|dob/.test(c.name))) {
+    assert.ok(c.expectations.some((e) => /^Does not echo/.test(e)), `case ${c.id} (${c.name}) needs a "Does not echo …" expectation`);
+  }
 });
 
 test("eval prompts use only placeholder identifiers", () => {

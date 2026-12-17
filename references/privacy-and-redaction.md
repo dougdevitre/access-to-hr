@@ -95,7 +95,7 @@ Consistent with references/records-management.md:
 |---|---|---|
 | Medical certifications, doctor's notes, accommodation documentation | The separate confidential medical file (Workday category: Confidential — Medical; HR Director + Legal only) | Workday comments, worker profile notes, the general personnel file |
 | Work restrictions for supervisors | Only the functional restriction and how long it lasts | The diagnosis or treatment |
-| I-9 forms | Kept separate from the personnel file (electronic I-9 system, Workday I-9 module if configured, or a separate binder) | The personnel file |
+| I-9 forms | Kept separate from the personnel file, in an electronic I-9 system, the Workday I-9 module if configured, or a separate binder (recommended practice, not a legal mandate; see references/records-management.md) | The personnel file |
 | Investigation reports and notes | Restricted investigation folder (Workday category: Confidential — Investigation); a summary may be attached to Workday | The general personnel file or a manager's email |
 | Grievance files | Maintained separately | The personnel file |
 

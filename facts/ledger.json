@@ -4936,11 +4936,12 @@
         "RAINN National Sexual Assault Hotline 1-800-656-4673** (800.656.HOPE; 24/7, free and confidential; online chat at rainn.org)"
       ],
       "source": "https://rainn.org/help-and-healing/hotline/",
+      "verification_note": "Number, 24/7 hours and online chat confirmed on 2026-12-17 through search results from rainn.org and agreeing secondary sources; the source page itself could not be opened from the verifying session (host not reachable). Open the source page and confirm directly at the next recheck, or sooner.",
       "verified_on": "2026-12-17",
       "files": [
         "SKILL.md"
       ],
-      "recheck_on": "2027-06-15",
+      "recheck_on": "2027-03-17",
       "cycle": "phone-180"
     },
     {
@@ -4951,11 +4952,12 @@
         "National Human Trafficking Hotline 1-888-373-7888** (24/7, confidential; text 233733)"
       ],
       "source": "https://humantraffickinghotline.org/en/get-help",
+      "verification_note": "Number, text line 233733 and 24/7 hours confirmed on 2026-12-17 through search results from humantraffickinghotline.org, acf.gov and agreeing secondary sources; the source page itself could not be opened from the verifying session (host not reachable). The hotline operator is reported to be changing, so the recheck is set at 90 days. Open the source page and confirm directly.",
       "verified_on": "2026-12-17",
       "files": [
         "SKILL.md"
       ],
-      "recheck_on": "2027-06-15",
+      "recheck_on": "2027-03-17",
       "cycle": "phone-180"
     }
   ]

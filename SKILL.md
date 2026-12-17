@@ -205,5 +205,5 @@ When asked to help optimize HR performance, work through these questions:
 - Legal advice on employment law, civil service rules, or union contracts
 - Workday Studio integration development (refer to IT/IS)
 - Configuration requiring Workday Professional Services engagement
-- Decisions on hiring, discipline, or termination (those belong to HR leadership + legal)
+- Decisions on hiring, discipline, or termination (those belong to HR leadership + legal; answer with the Decision belongs to leadership template in references/response-templates.md)
 - Non-Workday HR systems except as they integrate with Workday
