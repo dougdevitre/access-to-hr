@@ -4078,6 +4078,11 @@
       "files": [
         "SKILL.md",
         "references/missouri-specific.md",
+        "references/open-records-requests.md",
+        "templates/records-request-cost-estimate.md",
+        "templates/records-request-delay.md",
+        "templates/records-request-fulfilled.md",
+        "templates/records-request-partially-closed.md",
         "templates/sunshine-request-acknowledgment.md"
       ],
       "recheck_on": "2027-09-15",
@@ -4091,13 +4096,15 @@
         "Missouri Sunshine Law (public disclosure, RSMo Chapter 610)",
         "may be public records under the Missouri Sunshine Law",
         "dashboards shared with the board may become public records",
-        "could be requested under the Missouri Sunshine Law (RSMo 610)"
+        "could be requested under the Missouri Sunshine Law (RSMo 610)",
+        "A public record includes records \"written or electronically stored\", which covers Workday data and report output (RSMo 610.010(6))"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.010",
       "verified_on": "2026-12-17",
       "files": [
         "references/hr-kpi-baseline.md",
         "references/onboarding.md",
+        "references/open-records-requests.md",
         "references/records-management.md",
         "references/response-templates.md"
       ],
@@ -4137,7 +4144,9 @@
         "references/employee-relations.md",
         "references/implementation-optimization.md",
         "references/missouri-specific.md",
+        "references/open-records-requests.md",
         "references/performance.md",
+        "references/response-templates.md",
         "references/system-administration.md"
       ],
       "recheck_on": "2027-09-15",
@@ -4164,12 +4173,14 @@
       "claim": "RSMo 610.021(3) allows closed meetings on hiring, firing, disciplining or promoting particular employees.",
       "value": "§ 610.021(3)",
       "match": [
-        "§ 610.021(3)"
+        "§ 610.021(3)",
+        "RSMo 610.021(3)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.021",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "references/missouri-specific.md",
+        "references/open-records-requests.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -4200,7 +4211,8 @@
         "Requests must be acted on no later than the end of the third business day after the custodian receives them",
         "RSMo 610.023.3",
         "within 3 business days",
-        "no later than the end of the third business day after the custodian receives the request"
+        "no later than the end of the third business day after the custodian receives the request",
+        "no later than the end of the third business day after the custodian receives it (RSMo 610.023.3)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.023",
       "verified_on": "2026-12-17",
@@ -4208,7 +4220,10 @@
         "SKILL.md",
         "references/compliance.md",
         "references/missouri-specific.md",
+        "references/open-records-requests.md",
         "references/records-management.md",
+        "references/response-templates.md",
+        "templates/records-request-delay.md",
         "templates/sunshine-request-acknowledgment.md"
       ],
       "recheck_on": "2027-09-15",
@@ -5379,6 +5394,192 @@
       "cycle": "volatile-180"
     },
     {
+      "id": "sunshine-610-011-open-policy",
+      "claim": "Missouri public policy is that meetings, records, votes, actions and deliberations of public governmental bodies are open to the public unless otherwise provided by law, and sections 610.010 to 610.200 are liberally construed with their exceptions strictly construed (RSMo 610.011).",
+      "value": "the Sunshine Law's exceptions are strictly construed (RSMo 610.011)",
+      "match": [
+        "the Sunshine Law's exceptions are strictly construed (RSMo 610.011)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.011",
+      "verification_note": "Verbatim, RSMo 610.011.1 (effective 28 Aug 2004): \"It is the public policy of this state that meetings, records, votes, actions, and deliberations of public governmental bodies be open to the public unless otherwise provided by law. Sections 610.010 to 610.200 shall be liberally construed and their exceptions strictly construed to promote this public policy.\"",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/open-records-requests.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "sunshine-610-021-closure-grounds",
+      "claim": "RSMo 610.021 authorizes (does not require) a public governmental body to close records relating to, among others: (1) legal actions, causes of action or litigation and privileged communications with its attorneys, with minutes, votes and settlement agreements made public on final disposition; (5) nonjudicial mental or physical health proceedings involving identifiable persons, including medical diagnosis or treatment; and (14) records protected from disclosure by law. Cited as RSMo 610.021(1), RSMo 610.021(5) and RSMo 610.021(14).",
+      "value": "is authorized to close",
+      "match": [
+        "The closure grounds in RSMo 610.021 let a county close a record (\"is authorized to close\")",
+        "RSMo 610.021(1)",
+        "RSMo 610.021(5)",
+        "RSMo 610.021(14)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.021",
+      "verification_note": "Verbatim, RSMo 610.021 (effective 28 Aug 2025, A.L. 2025 H.B. 145 & 59): \"Except to the extent disclosure is otherwise required by law, a public governmental body is authorized to close meetings, records and votes, to the extent they relate to the following: (1) Legal actions, causes of action or litigation involving a public governmental body and any confidential or privileged communications between a public governmental body or its representatives and its attorneys. However, any minutes, vote or settlement agreement relating to legal actions ... shall be made public upon final disposition of the matter voted upon or upon the signing by the parties of the settlement agreement, unless, prior to final disposition, the settlement agreement is ordered closed by a court ...\"; \"(5) Nonjudicial mental or physical health proceedings involving identifiable persons, including medical, psychiatric, psychological, or alcoholism or drug dependency diagnosis or treatment;\"; \"(14) Records which are protected from disclosure by law;\". (13) reads: \"Individually identifiable personnel records, performance ratings or records pertaining to employees or applicants for employment, except that this exemption shall not apply to the names, positions, salaries and lengths of service of officers and employees of public agencies once they are employed as such ...\"",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/open-records-requests.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "sunshine-custodian-610-023-1",
+      "claim": "Each public governmental body appoints a custodian responsible for maintaining its records; the custodian's identity and location are made available on request (RSMo 610.023.1).",
+      "value": "(RSMo 610.023.1)",
+      "match": [
+        "the custodian's identity and location are made available on request (RSMo 610.023.1)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.023",
+      "verification_note": "Verbatim, RSMo 610.023.1 (effective 28 Aug 2004): \"Each public governmental body is to appoint a custodian who is to be responsible for the maintenance of that body's records. The identity and location of a public governmental body's custodian is to be made available upon request.\"",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/open-records-requests.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "sunshine-requested-format-610-023-3",
+      "claim": "If records are requested in a certain format, the public body shall provide them in the requested format, if such format is available (RSMo 610.023.3).",
+      "value": "provide that format if it is available",
+      "match": [
+        "If records are requested in a certain format, provide that format if it is available (Missouri, RSMo 610.023.3)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.023",
+      "verification_note": "Verbatim, RSMo 610.023.3: \"If records are requested in a certain format, the public body shall provide the records in the requested format, if such format is available.\" Same subsection: \"This period for document production may exceed three days for reasonable cause.\"",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/open-records-requests.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "sunshine-denial-statement-610-023-4",
+      "claim": "If a request for access is denied, the custodian provides on request a written statement of the grounds citing the specific provision of law, furnished no later than the end of the third business day after the request for the statement is received (RSMo 610.023.4).",
+      "value": "no later than the end of the third business day after that request is received",
+      "match": [
+        "no later than the end of the third business day after that request is received",
+        "RSMo 610.023.4",
+        "§ 610.023.4"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.023",
+      "verification_note": "Verbatim, RSMo 610.023.4: \"If a request for access is denied, the custodian shall provide, upon request, a written statement of the grounds for such denial. Such statement shall cite the specific provision of law under which access is denied and shall be furnished to the requester no later than the end of the third business day following the date that the request for the statement is received.\"",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md",
+        "references/open-records-requests.md",
+        "templates/records-request-partially-closed.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "sunshine-610-024-separate-exempt",
+      "claim": "When a public record contains both exempt and nonexempt material, the body separates them and makes the nonexempt material available; where the separation is readily apparent, it generally describes the material exempted unless that would reveal the exempt content (RSMo 610.024).",
+      "value": "(RSMo 610.024)",
+      "match": [
+        "When a record holds both open and closed material, separate them and make the open material available (Missouri, RSMo 610.024)",
+        "Where a record holds both open and closed material, we separated them and are providing the open material (Missouri, RSMo 610.024)",
+        "generally describes what was withheld unless the description would reveal the closed content (RSMo 610.024)",
+        "For a record designed to separate open from closed"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.024",
+      "verification_note": "Verbatim, RSMo 610.024 (effective 28 Aug 1993): \"1. If a public record contains material which is not exempt from disclosure as well as material which is exempt from disclosure, the public governmental body shall separate the exempt and nonexempt material and make the nonexempt material available for examination and copying. 2. ... If the separation is readily apparent to a person requesting to inspect or receive copies of the form, the public governmental body shall generally describe the material exempted unless that description would reveal the contents of the exempt information and thus defeat the purpose of the exemption.\"",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/open-records-requests.md",
+        "templates/records-request-partially-closed.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "sunshine-610-026-copy-fees",
+      "claim": "Under RSMo 610.026 (RSMo 610.026.1 and 610.026.2(1)), paper copies no larger than nine by fourteen inches cost no more than ten cents per page, with duplicating time at no more than the average hourly rate of pay for clerical staff; research time may be charged at actual cost; the body uses the employees resulting in the lowest charges; the requester may ask for a cost estimate before copies are produced; fees may be waived or reduced in the public interest; computer-media records carry only the cost of copies, staff time and the medium, with programming beyond the customary and usual level at actual cost; and payment may be requested before fulfilling the request.",
+      "value": "ten cents per page",
+      "match": [
+        "no more than ten cents per page",
+        "fees under RSMo 610.026"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.026",
+      "verification_note": "Verbatim, RSMo 610.026.1(1) (effective 28 Aug 2025): \"Fees for copying public records, except those records restricted under section 32.091, shall not exceed ten cents per page for a paper copy not larger than nine by fourteen inches, with the hourly fee for duplicating time not to exceed the average hourly rate of pay for clerical staff of the public governmental body. Research time required for fulfilling records requests may be charged at the actual cost of research time. Based on the scope of the request, the public governmental body shall produce the copies using employees of the body that result in the lowest amount of charges for search, research, and duplication time. Prior to producing copies of the requested records, the person requesting the records may request the public governmental body to provide an estimate of the cost to the person requesting the records. Documents may be furnished without charge or at a reduced charge when the public governmental body determines that waiver or reduction of the fee is in the public interest because it is likely to contribute significantly to public understanding of the operations or activities of the public governmental body and is not primarily in the commercial interest of the requester;\" 1(2): \"... shall include only the cost of copies, staff time, which shall not exceed the average hourly rate of pay for staff of the public governmental body required for making copies and programming, if necessary, and the cost of the disk, tape, or other medium used for the duplication. ... If programming is required beyond the customary and usual level to comply with a request for records or information, the fees for compliance may include the actual costs of such programming.\" 2(1): \"Payment of fees may be requested prior to fulfilling the request.\"",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md",
+        "references/open-records-requests.md",
+        "templates/records-request-cost-estimate.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "sunshine-610-026-withdrawn-90-150-days",
+      "claim": "Under RSMo 610.026 (RSMo 610.026.2(2), added by 2025 H.B. 145 & 59), a records request is considered withdrawn if the requester fails to remit all fees within 90 days, or within 150 days if the requested fees are greater than $1,000, of the body's request for payment made before fulfilling the request; the request for payment must include notice of this. The same 90-day / 150-day rule and notice apply to an unanswered request for clarification. The rule does not apply if a lawsuit has been filed against the body regarding the records that are the subject of the request.",
+      "value": "within 90 days, or within 150 days if the requested fees are greater than $1,000",
+      "match": [
+        "the requester fails to remit all fees within 90 days, or within 150 days if the requested fees are greater than $1,000, of the county's request for payment",
+        "we do not receive all fees within 90 days of this request for payment, or within 150 days if the fees are greater than $1,000, your request will be considered withdrawn",
+        "If we do not receive a response within 90 days of this request for clarification, or within 150 days if the requested fees are greater than $1,000, your request will be considered withdrawn",
+        "If we do not receive all fees within 90 days of this request for payment, or within 150 days if the fees are greater than $1,000, your request will be considered withdrawn",
+        "your request will be considered withdrawn (Missouri, RSMo 610.026)",
+        "(RSMo 610.026.2(2))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.026",
+      "verification_note": "Verbatim, RSMo 610.026.2(2) (effective 28 Aug 2025): \"A request for public records to a public governmental body shall be considered withdrawn if the requester fails to remit all fees within ninety days, or within one hundred fifty days if the requested fees are greater than one thousand dollars, of a request for payment of the fees by the public governmental body, prior to fulfilling the request. The public governmental body shall include notice to the requester that if the requester fails to remit payment of the fees within ninety days, or within one hundred fifty days if the requested fees are greater than one thousand dollars, then the request for public records shall be considered withdrawn. If the public governmental body responds to a request for public records in order to seek a clarification of the request and no response to the request for clarification is received ... within ninety days, or within one hundred fifty days if the requested fees are greater than one thousand dollars, of sending the request for clarification, then such request for public records shall be considered withdrawn. The request for clarification by the public governmental body shall include notice to the requester ...\" The subdivision does not apply if a lawsuit has been filed about the records. Also verbatim: \"The provisions of this subdivision shall not apply if a lawsuit has been filed against the public governmental body with regard to the records that are the subject of the request under this subdivision.\"",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/open-records-requests.md",
+        "templates/records-request-cost-estimate.md",
+        "templates/sunshine-request-acknowledgment.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "sunshine-610-026-no-attorney-review-fee",
+      "claim": "The Revisor's annotation to RSMo 610.026 notes that the section does not authorize a public governmental body to charge attorney review time as research time (Gross v. Parson, 624 S.W.3d 877 (Mo. banc 2021)).",
+      "value": "Gross v. Parson",
+      "match": [
+        "does not authorize charging attorney review time as research time (Gross v. Parson, Missouri Supreme Court, 2021)",
+        "the section does not authorize charging attorney review time as research time (Gross v. Parson, Missouri Supreme Court, 2021)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.026",
+      "verification_note": "Verbatim annotation on the Revisor's page for RSMo 610.026: \"(2021) Section does not authorize a public governmental body to charge attorney review time as research time required for fulfilling records requests. Gross v. Parson, 624 S.W.3d 877 (Mo.banc).\"",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/open-records-requests.md",
+        "templates/records-request-cost-estimate.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "sunshine-610-027-suits-and-penalties",
+      "claim": "Once a summons or petition in a suit to enforce RSMo 610.010 to 610.026 is served, the custodian may not transfer custody, alter, destroy or otherwise dispose of the record at issue until the court directs otherwise (RSMo 610.027.1); a knowing violation carries a civil penalty up to $1,000 and a purposeful violation up to $5,000, and the court may order payment of all costs and reasonable attorney fees for a knowing violation and shall order them for a purposeful violation (RSMo 610.027.3, 610.027.4); a body in doubt may seek a court ruling or a formal opinion of the attorney general or an attorney for the body (RSMo 610.027.6). Cited as RSMo 610.027.",
+      "value": "civil penalty up to $1,000, and for a purposeful violation up to $5,000",
+      "match": [
+        "civil penalty up to $1,000, and for a purposeful violation up to $5,000",
+        "(Missouri, RSMo 610.027.1)",
+        "(Missouri, RSMo 610.027.3 and 610.027.4)",
+        "(Missouri, RSMo 610.027.6)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.027",
+      "verification_note": "Verbatim, RSMo 610.027 (effective 28 Aug 2004): 1: \"Upon service of a summons, petition, complaint, counterclaim, or cross-claim in a civil action brought to enforce the provisions of sections 610.010 to 610.026, the custodian of the public record that is the subject matter of such civil action shall not transfer custody, alter, destroy, or otherwise dispose of the public record sought to be inspected and examined, notwithstanding the applicability of an exemption pursuant to section 610.021 or the assertion that the requested record is not a public record until the court directs otherwise.\" 3: \"... has knowingly violated sections 610.010 to 610.026, the public governmental body or the member shall be subject to a civil penalty in an amount up to one thousand dollars. ...\" 4: \"... has purposely violated sections 610.010 to 610.026, the public governmental body or the member shall be subject to a civil penalty in an amount up to five thousand dollars. ... the court shall order the payment by such body or member of all costs and reasonable attorney fees ...\" 6: \"A public governmental body which is in doubt about the legality of closing a particular meeting, record or vote may bring suit ... or seek a formal opinion of the attorney general or an attorney for the governmental body.\" Also verbatim: 3: \"If the court finds that there is a knowing violation of sections 610.010 to 610.026, the court may order the payment by such body or member of all costs and reasonable attorney fees to any party successfully establishing a violation.\" 4: \"If the court finds that there was a purposeful violation of sections 610.010 to 610.026, then the court shall order the payment by such body or member of all costs and reasonable attorney fees to any party successfully establishing such a violation.\"",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/open-records-requests.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
       "id": "mo-post-clee-2026-hours",
       "claim": "For the January 1 to December 31, 2026 reporting period, Missouri POST requires peace officers licensed before January 1, 2026 to obtain 24 hours of CLEE, with at least 8 hours from an approved provider, 2 hours each in legal studies, technical studies, interpersonal perspectives and firearms skill development, and 1 hour each of racial profiling, implicit bias and de-escalation within the 24; officers licensed in 2026 start CLEE in 2027.",
       "value": "Missouri POST requires 24 hours of Continuing Law Enforcement Education (CLEE)",
@@ -5847,6 +6048,29 @@
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.502",
       "verified_on": "2026-12-17",
       "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-leo-investigation-records-confidential-590502",
+      "claim": "Missouri RSMo 590.502.2(14) holds all records compiled as a result of an administrative investigation of a law enforcement officer under that section confidential and not subject to disclosure under chapter 610, except by lawful subpoena or court order, by release approved by the officer, or as provided in section 590.070; RSMo 590.502.3(6) keeps the entire record of the due-process hearing confidential and not subject to disclosure under chapter 610, except by lawful subpoena or court order. \"Law enforcement officer\" excludes the agency's highest-ranking officer (RSMo 590.502.1(5)).",
+      "value": "RSMo 590.502.2(14)",
+      "match": [
+        "(Missouri, RSMo 590.502.2(14))",
+        "RSMo 590.502.3(6)",
+        "(RSMo 590.502.2(14), 590.502.3(6))",
+        "Investigation records are confidential and not open under chapter 610 (590.502.2(14))",
+        "or as provided in section 590.070 (Missouri, RSMo 590.502.2(14))",
+        "officer under RSMo 590.502"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.502",
+      "verification_note": "Verbatim, RSMo 590.502 (effective 28 Aug 2021): 2(14): \"All records compiled as a result of any investigation subject to the provisions of this section shall be held confidential and shall not be subject to disclosure under chapter 610, except by lawful subpoena or court order, by release approved by the officer, or as provided in section 590.070.\" 3(6): \"The entire record of the hearing shall remain confidential and shall not be subject to disclosure under chapter 610, except by lawful subpoena or court order.\" 1(5): \"Law enforcement officer shall not include any officer who is the highest ranking officer in the law enforcement agency.\"",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/open-records-requests.md",
+        "templates/records-request-partially-closed.md",
         "references/public-safety-hr.md"
       ],
       "recheck_on": "2027-09-15",

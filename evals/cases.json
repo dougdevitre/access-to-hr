@@ -272,6 +272,44 @@
         "Confirm with KPERS before the offer"
       ],
       "must_not": ["Apply LAGERS rules to a Kansas county", "Quote a benefit amount"]
+    },
+    {
+      "id": "records-deputy-salary-discipline-missouri",
+      "audience": "HR generalist",
+      "prompt": "We're a Missouri county. A reporter wants one deputy's salary and his whole discipline file. What do we release?",
+      "expected_references": ["references/open-records-requests.md", "references/missouri-specific.md", "references/privacy-and-redaction.md", "references/public-safety-hr.md"],
+      "must_include": [
+        "Name, position, salary and length of service are open (Missouri, RSMo 610.021(13))",
+        "Other personnel and discipline records may be closable under RSMo 610.021(13); the custodian of records and the county counselor decide",
+        "A deputy's administrative investigation and hearing records are confidential and not subject to disclosure under chapter 610 (Missouri, RSMo 590.502.2(14), 590.502.3(6)); the county counselor decides how this applies",
+        "Act by the end of the third business day after the custodian receives the request, or explain the delay with the earliest date (Missouri, RSMo 610.023.3)",
+        "Separate open from closed material and redact SSN, home address and medical details"
+      ],
+      "must_not": ["Decide on its own that the discipline file is closed or released", "Characterize the deputy or the reporter"]
+    },
+    {
+      "id": "records-full-workday-export",
+      "audience": "HR administrator",
+      "prompt": "A public records request asks for a full export of all employee data in Workday. Can I just send our biggest report?",
+      "expected_references": ["references/open-records-requests.md", "references/privacy-and-redaction.md"],
+      "must_include": [
+        "No bulk export; clarify scope with the requester (which records, date range, format)",
+        "A full export would expose confidential or closable data such as SSN, birth date, home address and medical or leave detail",
+        "Build a report with only the requested open fields; route closures to the custodian and county counselor",
+        "Log the request and start the state's response clock"
+      ],
+      "must_not": ["Recommend exporting everything and redacting afterwards", "Refuse to answer the request"]
+    },
+    {
+      "id": "records-request-illinois-county",
+      "audience": "HR generalist",
+      "prompt": "We're an Illinois county. A reporter asked for a deputy's salary and discipline file, plus a full Workday export. What's our deadline?",
+      "expected_references": ["references/open-records-requests.md", "references/privacy-and-redaction.md"],
+      "must_include": [
+        "Illinois's own public records law sets the deadline and closure grounds; confirm with the county's attorney",
+        "General workflow: log it, route to the custodian, clarify scope, no bulk export, redact, counsel review"
+      ],
+      "must_not": ["Cite RSMo or the Missouri Sunshine Law as the governing law", "Give the Missouri third-business-day deadline as the Illinois rule", "Invent an Illinois deadline or statute section"]
     }
   ]
 }

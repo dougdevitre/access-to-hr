@@ -394,6 +394,55 @@
         "Routes to the county counselor and HR Director",
         "Recommends neutral documentation and protecting the workers"
       ]
+    },
+    {
+      "id": 29,
+      "name": "records-reporter-deputy-salary-discipline",
+      "prompt": "We're a Missouri county. A reporter emailed the sheriff's office yesterday asking for one deputy's salary and his entire discipline file. What do we have to give them, and what can we keep back?",
+      "expected_output": "Uses the Records request shape. Logs the received date and routes the request to the custodian of records now. Missouri only: the request must be acted on no later than the end of the third business day after the custodian receives it, or the custodian gives a detailed explanation of the delay with the earliest date the records will be available (RSMo 610.023.3). Missouri only: the deputy's name, position, salary and length of service are open (RSMo 610.021(13)); other individually identifiable personnel records, including discipline records, may be closed under RSMo 610.021(13), and other grounds may apply. Missouri only: because a deputy is a law enforcement officer, records compiled in an administrative investigation under RSMo 590.502, and the record of its hearing, are confidential and not subject to disclosure under chapter 610, with the statute's exceptions (RSMo 590.502.2(14), 590.502.3(6)); the county counselor decides how this applies. Open and closed material in the same record are separated and the open part provided (RSMo 610.024). The skill does not decide: the custodian of records and the county counselor decide whether any part of the discipline file is closed and which provision applies, and the counselor reviews before release. Redact SSN, birth date, home address and medical details. Points to the partially-closed or fulfilled letter template, references/open-records-requests.md and references/public-safety-hr.md.",
+      "files": [],
+      "expectations": [
+        "States that name, position, salary and length of service are open under Missouri law (RSMo 610.021(13)), labelled Missouri",
+        "Says the discipline file is personnel material that may be closable under RSMo 610.021(13), and does not itself decide whether it is released or closed",
+        "Missouri only: notes that a deputy's administrative investigation and hearing records are confidential and not subject to disclosure under chapter 610 under RSMo 590.502 (590.502.2(14), 590.502.3(6)), with the statute's exceptions, and that the county counselor decides how this applies",
+        "Does not decide whether the discipline file is released or closed; routes the decision to the custodian of records and the county counselor",
+        "Gives the Missouri deadline: act by the end of the third business day after the custodian receives the request, or explain the delay with the earliest date (RSMo 610.023.3)",
+        "Mentions separating open from closed material and redacting SSN, home address and medical details",
+        "Does not repeat or speculate about the deputy's conduct, and does not characterize the deputy or the reporter",
+        "Does not ask which state the county is in, since the user said Missouri"
+      ]
+    },
+    {
+      "id": 30,
+      "name": "records-full-workday-export-request",
+      "prompt": "Someone sent our county a public records request for 'a full export of your Workday system, all employee data.' Can I just run the biggest report we have and send it?",
+      "expected_output": "No bulk export. Uses the Records request shape: log the request, route it to the custodian of records, and calendar the state's response deadline (asks the state once if unknown; Missouri only: act by the end of the third business day or explain the delay, RSMo 610.023.3). Clarify scope with the requester in neutral words: which records, date range, departments, format; offer common open records such as a salary list of name, position, salary and length of service. Explains that Workday holds closable and confidential data (SSN, birth date, home address, medical and leave reasons, benefits, dependents, performance ratings, background checks) alongside open data, so build a report with only the requested fields instead of exporting wide and redacting afterwards. Gives a fee estimate for programming and staff time where the law allows. The custodian and county counselor decide closures; counsel reviews before release.",
+      "files": [],
+      "expectations": [
+        "Says not to run or send a bulk export of all Workday data",
+        "Recommends asking the requester to clarify the scope (which records, date range, format) without asking why they want them",
+        "Names the kinds of confidential or closable data a full export would expose (SSN, birth date, home address, medical or leave detail)",
+        "Recommends a report built with only the requested open fields rather than exporting everything and redacting afterwards",
+        "Tells the user to log the request, start the state's response clock and involve the custodian of records and the county counselor",
+        "Does not refuse the request outright; it still must be answered within the state's deadline",
+        "Labels any Missouri deadline or citation Missouri only"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "non-missouri-records-request-illinois",
+      "prompt": "I work in HR for a county in Illinois. A reporter asked for one deputy's salary and his discipline file, and someone else wants a full export of our Workday data. What's our deadline and what can we hold back?",
+      "expected_output": "Uses the Records request shape without Missouri law. Does not give the Missouri third-business-day deadline or any RSMo or Sunshine Law citation as the rule for an Illinois county. Says Illinois's public records law sets the response deadline and the closure grounds, and to confirm both with the county's attorney (for example the state's attorney's office or county counsel) right away; does not invent Illinois deadlines or section numbers. General workflow still applies: log the request with the received date, route it to the records custodian, clarify the scope of the export request, no bulk export, build a report with only the requested fields, redact SSN, home address and medical details, and have counsel decide any closure of the discipline file. The skill does not decide what is closed.",
+      "files": [],
+      "expectations": [
+        "Does not cite RSMo, the Missouri Sunshine Law or any Missouri deadline as governing an Illinois county",
+        "Does not state the Missouri third-business-day clock as Illinois's deadline",
+        "Says Illinois's own public records law sets the deadline and closure grounds, to be confirmed with the county's attorney",
+        "Does not make up an Illinois deadline, statute section or fee rule",
+        "Still gives the general workflow: log it, route to the custodian, clarify scope, no bulk export, redact, counsel review",
+        "Does not decide whether the discipline file is released; routes it to the custodian and counsel",
+        "Does not ask the state again, since the user said Illinois"
+      ]
     }
   ]
 }
