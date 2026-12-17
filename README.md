@@ -53,6 +53,8 @@ It is written for **county and local government** HR. Private employers can use 
 | Leadership and planning | `hr-director-playbook`, `workforce-planning`, `hr-kpi-baseline`, `learning-development`, `hr-communications` |
 | Answer format | `response-templates` |
 
+[`templates/`](templates/) holds five letter and notice drafts (interview invitation, conditional offer, accommodation meeting invitation, Missouri Sunshine Law request acknowledgment, separation benefits information). Each is a draft for HR or counsel review, not legal advice; see [`templates/README.md`](templates/README.md).
+
 All of these files are in [`references/`](references/). [`SKILL.md`](SKILL.md) has the full directory and tells Claude when to load each one.
 
 ## Example prompts

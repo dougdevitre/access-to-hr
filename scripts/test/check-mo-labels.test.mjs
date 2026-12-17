@@ -6,7 +6,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { checkMoLabels } from "../check-mo-labels.mjs";
+import { checkMoLabels, loadFiles } from "../check-mo-labels.mjs";
 
 const SCRIPT = new URL("../check-mo-labels.mjs", import.meta.url).pathname;
 const check = (text, allow = [], file = "references/x.md") => checkMoLabels(new Map([[file, text]]), allow);
@@ -103,4 +103,11 @@ test("an allowlisted line passes; entries need a reason and must still match", (
 test("the repo passes the lint (CLI exits 0)", () => {
   const res = spawnSync(process.execPath, [SCRIPT], { encoding: "utf8" });
   assert.equal(res.status, 0, res.stderr || res.stdout);
+});
+
+test("loadFiles checks templates/ as well as SKILL.md and references/", async () => {
+  const files = await loadFiles(new URL("../../", import.meta.url).pathname);
+  assert.ok(files.has("SKILL.md"));
+  assert.ok([...files.keys()].some((f) => f.startsWith("references/")));
+  assert.ok(files.has("templates/sunshine-request-acknowledgment.md"), "templates/*.md should be checked");
 });

@@ -6,8 +6,8 @@
 // law, so CONTRIBUTING.md makes "label Missouri law" a ground rule. This script
 // enforces it (exit 1 on any hit).
 //
-// It flags a line in SKILL.md or references/*.md that mentions a Missouri-only
-// term:
+// It flags a line in SKILL.md, references/*.md or templates/*.md that mentions a
+// Missouri-only term:
 //   RSMo, LAGERS, MHRA, MCHR, Sunshine Law, POST (Missouri's Peace Officer
 //   Standards and Training program, upper case only) or a 1-800-392- number
 //   (Missouri state agency lines)
@@ -179,6 +179,13 @@ export async function loadFiles(root) {
   files.set("SKILL.md", await readFile(join(root, "SKILL.md"), "utf8"));
   const refs = (await readdir(join(root, "references"))).filter((f) => f.endsWith(".md")).sort();
   for (const f of refs) files.set(`references/${f}`, await readFile(join(root, "references", f), "utf8"));
+  // templates/ (letter and notice drafts) is optional; check it when present.
+  const tdir = join(root, "templates");
+  const tpls = await readdir(tdir).then((l) => l.filter((f) => f.endsWith(".md")).sort(), (e) => {
+    if (e.code === "ENOENT") return [];
+    throw e;
+  });
+  for (const f of tpls) files.set(`templates/${f}`, await readFile(join(tdir, f), "utf8"));
   return files;
 }
 
