@@ -117,7 +117,12 @@ ordinance and each MOU. Check:
 - Separated employees may apply for unemployment. Respond to Missouri Division of Employment
   Security notices by the deadline on the notice.
 - The termination reason code and supporting documents are the record the county will rely on.
-- Separation notice to employees: `[VERIFY: whether Missouri requires employers to give separating employees a written notice of unemployment insurance availability, and the form number]`
+- Unemployment notice: Missouri employers must post statements about unemployment benefit rights where
+  workers can readily see them (RSMo 288.130); MO DOLIR lists the required poster as "Notice to Workers
+  Concerning Unemployment Benefits" (MODES-B-2), in English and Spanish. RSMo 288.130 also lets the
+  Division of Employment Security require other notices by regulation. Whether a separate written
+  notice must be handed to each separating employee: `[VERIFY: Division of Employment Security
+  regulations (8 CSR 10) at sos.mo.gov]`.
 
 ---
 
@@ -182,3 +187,5 @@ Checked 2026-10-23.
 
 - 29 CFR 553.27 (comp time payout), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=27&year=mostrecent
 - 29 U.S.C. 626(f) (OWBPA waivers), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/626
+- RSMo 288.130 (employer posting of unemployment benefit statements), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=288.130
+- MO DOLIR, Required Posters (MODES-B-2), read 2026-12-17: https://labor.mo.gov/posters
