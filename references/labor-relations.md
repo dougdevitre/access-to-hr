@@ -20,15 +20,25 @@ and arbitration.
 ## Missouri Public Sector Labor Law
 
 ### Governing Law
-**RSMo § 105.500–105.530** — Missouri Public Sector Labor Law (pre-2018 text applies; H.B. 1413 was voided in *MNEA v. DOLIR*, 623 S.W.3d 585 (Mo. banc 2021)); see also Mo. Const. art. I, § 29
+**RSMo § 105.500–105.530** — Missouri Public Sector Labor Law, the range the Missouri State Board of Mediation says it administers. The 2018 rewrite, H.B. 1413, was declared void in its entirety in *MNEA v. DOLIR*, 623 S.W.3d 585 (Mo. banc 2021); see also Mo. Const. art. I, § 29
 
 **Missouri Constitution, art. I, § 29** — "employees shall have the right to organize and to
 bargain collectively through representatives of their own choosing."
 
-"Pre-2018 text" is a shorthand. The Revisor of Statutes shows the 1967 text of sections
-105.520–105.530 alongside the voided 2018 text, and section 105.510 in its 1969 text. Section
-105.500 (definitions) was amended again in 2023 (H.B. 402/S.B. 24), so its current text is the
-2023 version. Confirm with the county counselor which version of each section applies.
+How the Missouri Revisor of Statutes prints these sections (read 2026-12-17): section 105.510
+is in its 1969 text, which H.B. 1413 did not amend. Sections 105.520 (repealed by H.B. 1413),
+105.525 and 105.530 carry a Revisor's note that the 2018 change was declared unconstitutional
+on June 1, 2021, and their 1967 text is listed as the earlier version. The Revisor also marks
+the 1967 text of 105.520 "(all or part is unconstitutional)" without saying why on that page.
+The sections H.B. 1413 added (105.503, 105.505 and 105.533 to 105.598) are still printed, each
+annotated that H.B. 1413 was held invalid. Section 105.500 (definitions) was amended again in
+2023 (H.B. 402 merged with S.B. 24, effective Aug. 28, 2023). That text keeps the 2018 opening,
+so its definitions apply "For purposes of sections 105.500 to 105.598", and keeps the 2018
+definition of a "public safety labor organization" with some job titles removed. The Revisor
+does not mark the 2023 text unconstitutional, and it prints the 2021 decision as an annotation.
+What, if anything, the 2023 amendment means for the voided 2018 sections is not settled in the
+sources read here. Confirm with the county counselor which version of each section applies
+before relying on any of them.
 
 ### Key Provisions (as read in the statute text)
 
