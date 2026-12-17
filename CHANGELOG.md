@@ -2,7 +2,16 @@
 
 All notable changes to the Access to HR skill (`workday-county-hr`). Dates are when the change was merged or verified.
 
-## Unreleased — 2026-12-17
+## Unreleased
+
+### Privacy
+- **Workers' comp return to work:** the skill no longer tells staff to note work restrictions in the worker profile. Physician notes go in the Confidential — Medical document category (access as set in `references/records-management.md`), supervisors get only the functional restrictions and how long they last, and the return-to-work tracker holds dates and functional restrictions only, never diagnoses. A new eval (`privacy-wc-restrictions-no-profile-notes`) checks this.
+
+### Fact ledger
+- **Anchoring:** `check-facts.mjs` has a new opt-in rule (`"anchor_figures": true`). When a fact's claim states a figure (a dollar amount, or a number with a unit such as days, hours, weeks, percent or employees, including forms like `5-day`, `50+` and `20 or more`), some match string must state that figure too — every figure, not just one. If the claim carries `[Corrected …]` notes, the figures in the last note are the ones checked. Bare numbers in citations (`29 CFR 1630.14`) are not counted. A figure the reference never states in the same words can be listed in `anchor_skip` with an `anchor_skip_reason`. This fixed facts anchored on the wrong text: the OSHA 24-hour rule (anchored on the WC carrier line), the election-worker FICA thresholds (anchored on headings), and the new-hire 20-day and COBRA 44-day facts (their match strings had lost the number). Five facts the reference text only states as `[VERIFY]` placeholders are marked `anchor_exempt` until the figure is written in.
+- **Recheck schedule:** facts no longer all come due on one day. Each has a `recheck_on` date and a `cycle` tied to when that kind of rule changes. IRS annual figures are rechecked Nov 15, the Missouri minimum wage Oct 15, Missouri statutes Sep 15 (after the Aug 28 effective date), and the WC TTD maximum Jul 15. EEO-4 rescission facts are rechecked Mar 1 to catch Federal Register publication. Other topics are spread from March to December 2027. Phone numbers and other volatile facts keep a 180-day recheck. The ledger now sets `max_recheck_days` (365) and lists its `cycles`; the checker rejects a recheck date that is not after `verified_on`, is too far out, or names an unknown cycle or one whose limit it exceeds.
+
+## 2026-12-17 — Fact verification, ledger, escalation (PR #9)
 
 ### Accuracy
 - **Every checkable fact was verified.** 328 claims (thresholds, deadlines, rates, citations, phone numbers) in SKILL.md and all 31 reference files were checked against primary sources by two independent passes: a verifier and an adversarial challenger. 194 were already correct.

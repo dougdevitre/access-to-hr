@@ -9,7 +9,7 @@ import { mkdtemp, mkdir, writeFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
-import { evaluateLedger, validateFact, dueDate, normalise } from "../check-facts.mjs";
+import { evaluateLedger, validateFact, dueDate, normalise, claimFigures, figuresIn } from "../check-facts.mjs";
 
 const utc = (s) => new Date(`${s}T00:00:00Z`);
 const SCRIPT = new URL("../check-facts.mjs", import.meta.url).pathname;
@@ -141,4 +141,62 @@ test("CLI: exit 0 when clean, exit 1 with every failure printed; --root points a
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
+});
+
+test("anchor_figures: a claim's figure must appear in a match string (opt-in)", () => {
+  const f = fact({ claim: "Election workers under $2,500 are excluded from FICA", value: "### Special FICA Status", files: ["a.md"] });
+  const text = { "a.md": "### Special FICA Status\nWorkers paid under $2,500 a year" };
+  assert.deepEqual(run(ledger([f]), "2026-11-01", text).errors, [], "off by default");
+  const on = run(ledger([f], { anchor_figures: true }), "2026-11-01", text);
+  assert.equal(on.errors.length, 1);
+  assert.match(on.errors[0], /states 2500 but no match string contains it/);
+  assert.deepEqual(run(ledger([fact({ ...f, match: ["under $2,500 a year"] })], { anchor_figures: true }), "2026-11-01", text).errors, []);
+  assert.deepEqual(run(ledger([fact({ ...f, anchor_exempt: "figure is in prose elsewhere" })], { anchor_figures: true }), "2026-11-01", text).errors, []);
+});
+
+test("anchor_figures: digits must match whole numbers, commas ignored; corrected figures win", () => {
+  assert.deepEqual(claimFigures("Report within 24 hours; burial up to $5,000; 12% rate"), ["24", "5000", "12"]);
+  assert.deepEqual(claimFigures("Old $2,000 [Corrected 2026-12-17: now $2,500 and $2,700]"), ["2500", "2700"]);
+  const f = fact({ claim: "Cap of 2,500 hours", value: "Cap of 12,500 hours", files: ["a.md"] });
+  const res = run(ledger([f], { anchor_figures: true }), "2026-11-01", { "a.md": "Cap of 12,500 hours" });
+  assert.equal(res.errors.length, 1, "12,500 must not satisfy 2,500");
+  assert.ok(validateFact(fact({ anchor_exempt: "" }), 90).some((e) => /anchor_exempt/.test(e)));
+});
+
+test("anchor_figures: units after hyphens, '+', 'or more', x/times; citations and ranges don't count", () => {
+  assert.deepEqual(figuresIn("within a 7-day period, 24-hour notice"), ["7", "24"]);
+  assert.deepEqual(figuresIn("15 or more employees; 20+ employees; 50 FTEs"), ["15", "20", "50"]);
+  assert.deepEqual(figuresIn("13 calendar weeks, 26 workweeks, 8 hrs, 1.5x, 1.5 times"), ["13", "26", "8", "1.5"]);
+  assert.deepEqual(figuresIn("$15.00 per hour equals $15"), ["15"]);
+  assert.deepEqual(figuresIn("RSMo 290.500(3), 29 CFR 1630.14, 24/7, 5th"), []);
+  assert.deepEqual(figuresIn("30,60,90 days"), ["90"], "a comma list is not one number");
+});
+
+test("anchor_figures: every figure must be anchored; anchor_skip needs a reason", () => {
+  const f = fact({ claim: "File within 2 years (3 years if no report)", value: "within **2 years** of injury", files: ["a.md"] });
+  const text = { "a.md": "file within **2 years** of injury; see 290.500(3)" };
+  const on = (x) => run(ledger([x], { anchor_figures: true }), "2026-11-01", text).errors;
+  assert.match(on(f).join(), /states 3 but/, "the second figure is still required");
+  assert.deepEqual(on(fact({ ...f, match: ["within **2 years** of injury; see 290.500(3)"] })).length, 1, "a citation digit does not anchor 3");
+  assert.deepEqual(on(fact({ ...f, anchor_skip: ["3"], anchor_skip_reason: "variant not in the text" })), []);
+  assert.ok(validateFact(fact({ anchor_skip: ["3"] }), 90).some((e) => /anchor_skip_reason/.test(e)));
+});
+
+test("anchor_figures: the last [Corrected] note wins (any case); a note without figures falls back to the claim", () => {
+  assert.deepEqual(claimFigures("A [Corrected 1: 6 days] B [corrected 2: 7 days]"), ["7"]);
+  assert.deepEqual(claimFigures("Old 3 years [Corrected 2026-12-17: wording only]"), ["3"]);
+  assert.deepEqual(claimFigures("Old 4 days [Corrected: see [VERIFY] note, then 9 days]"), ["9"], "a bracket inside the note does not cut it short");
+});
+
+test("recheck dates: after verified_on, within max_recheck_days, and cycles are validated", () => {
+  const base = fact({ verified_on: "2026-12-17", recheck_days: undefined, recheck_on: "2027-06-15", cycle: "phone-180" });
+  const files1 = { "references/aging-services.md": "Call 1-800-677-1116" };
+  const cycles = { "phone-180": { max_days: 180 }, "irs-annual": { max_days: 365 } };
+  const errs = (f, extra = {}) => run(ledger([f], { max_recheck_days: 365, cycles, ...extra }), "2026-12-20", files1).errors;
+  assert.deepEqual(errs(base), []);
+  assert.match(errs({ ...base, recheck_on: "2027-11-01" }).join(), /allows at most 180 days/);
+  assert.match(errs({ ...base, recheck_on: "2028-01-01", cycle: "irs-annual" }).join(), /more than max_recheck_days/);
+  assert.match(errs({ ...base, recheck_on: "2026-12-17" }).join(), /not after verified_on/);
+  assert.match(errs({ ...base, cycle: "made-up" }).join(), /unknown cycle/);
+  assert.match(errs({ ...base, cycle: undefined }).join(), /needs a cycle/);
 });
