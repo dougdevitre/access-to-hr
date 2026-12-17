@@ -6,6 +6,9 @@ see when a rule or figure changed. Dates are when the change was made in this re
 ## Unreleased
 
 ### Content
+- `SKILL.md`: new "Unconfirmed facts" rule. Text marked `[VERIFY]` is not stated as fact;
+  `[CHECK LOCALLY]` points the user to the county's own documents. Found in an eval run, where
+  an answer gave an unconfirmed I-9 correction method as settled.
 - Verified 62 of 68 open `[VERIFY]` items against primary sources (Missouri Revised Statutes,
   the CFR and U.S. Code on govinfo.gov, IRS, LAGERS), with section citations and the date read.
 - **Missouri:** added a sourced leave table (military, jury, voting, crime victim/witness,
