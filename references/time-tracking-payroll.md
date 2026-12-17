@@ -86,7 +86,7 @@ Full configuration guidance: references/public-safety-hr.md.
 | Form W-2 to employees | By January 31 | IRS |
 | Form W-2/W-3 to SSA | By January 31; extension requires Form 8809 and is not automatic | IRS |
 | Missouri new hire report | Within 20 calendar days of hire | Missouri DSS |
-| ACA Forms 1094-C/1095-C | Annual | `[VERIFY: current-year furnishing and filing due dates at irs.gov]` |
+| ACA Forms 1094-C/1095-C | Annual | 2026 forms: furnish by March 2, 2027; file by March 1, 2027 (paper) or March 31, 2027 (electronic) — IRS 1094-C/1095-C instructions |
 | FLSA payroll records retention | At least 3 years | DOL Fact Sheet #21 |
 | Time cards and wage-rate tables retention | 2 years | DOL Fact Sheet #21 |
 
@@ -147,3 +147,5 @@ Checked 2026-10-23.
 - 29 CFR 553.23 (comp time agreements), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=23&year=mostrecent
 - 29 CFR 553.27 (comp time payout), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=27&year=mostrecent
 - 29 CFR 553.102 (volunteers, same agency), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=102&year=mostrecent
+
+- IRS, Instructions for Forms 1094-C and 1095-C (2026), read 2026-12-17: https://www.irs.gov/instructions/i109495c

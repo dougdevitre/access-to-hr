@@ -35,7 +35,7 @@ employee is productive and knows their rights and obligations.
 
 | Item | Deadline | Source |
 |---|---|---|
-| Form I-9 Section 1 (employee) | `[VERIFY: no later than first day of employment — USCIS M-274]` | — |
+| Form I-9 Section 1 (employee) | Employee completes it "at the time of hire" (8 CFR 274a.2(b)(1)(i)(A)). Practice: have it done by the end of the first day of work for pay | 8 CFR 274a.2 |
 | Form I-9 Section 2 (employer) | Within 3 business days of the first day of employment; first day if the job lasts less than 3 business days | USCIS M-274 |
 | E-Verify case (if enrolled) | `[VERIFY: E-Verify case creation deadline — no later than 3rd business day]` | — |
 | **Missouri** new hire report | Within 20 calendar days of hire | Missouri DSS |
@@ -83,7 +83,7 @@ Configure the onboarding business process to assign:
 - **Civil service status:** explain probation, permanent status and appeal rights in plain language
 - **Union membership:** if the position is in a bargaining unit, give the MOU and union contact information as the MOU requires
 - **Public records:** emails and documents on county systems may be public records under the Missouri Sunshine Law
-- **Political activity:** county rules may restrict political activity on duty; federally funded positions may be covered by the Hatch Act `[VERIFY: Hatch Act coverage of state and local employees at osc.gov]`
+- **Political activity:** county rules may restrict political activity on duty; the federal Hatch Act covers county employees whose principal job is connected with an activity financed in whole or part by federal loans or grants (5 U.S.C. 1501(4)). They may not use official authority to affect an election, or coerce political contributions; if their salary is paid entirely by federal funds, they may not be a candidate for elective office. They keep the right to vote and to express political opinions (5 U.S.C. 1502). The U.S. Office of Special Counsel gives advisory opinions
 - **Ethics and gifts:** county ethics ordinance and Missouri ethics rules
 - **Mandatory reporting:** positions in social services, health, schools or law enforcement may carry reporting duties
 
@@ -91,7 +91,7 @@ Configure the onboarding business process to assign:
 
 ## Rehires and Transfers
 
-- Rehire: check rehire eligibility on the prior termination record; new I-9 or reverification per USCIS rules `[VERIFY: I-9 rehire rule — within 3 years of original I-9 date]`
+- Rehire: check rehire eligibility on the prior termination record; if rehired within 3 years of the original Form I-9, the employer may update the existing form with the rehire date instead of completing a new one, and must reverify if work authorization has expired (8 CFR 274a.2(c)(1))
 - Internal transfer: Change Job business process, not a new hire; check whether the new position changes FLSA status, union unit or LAGERS eligibility
 
 ---
@@ -123,3 +123,6 @@ Checked 2026-10-23.
 - 15 U.S.C. 1681b(b) (FCRA, employment reports), read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681b
 - 15 U.S.C. 1681m(a) (FCRA adverse action notice), read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681m
 - 29 CFR 1630.14 (ADA permitted exams), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1630?sectionnum=14&year=mostrecent
+
+- 8 CFR 274a.2 (Form I-9 rules), annual edition 2025-01-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/8/274a?sectionnum=2&year=mostrecent
+- 5 U.S.C. 1501–1502 (Hatch Act, state and local employees), read 2026-12-17: https://www.govinfo.gov/link/uscode/5/1502

@@ -83,7 +83,7 @@ must follow the rules for temporary assignments and pay.
 
 | Gap | Options |
 |---|---|
-| Retirement wave in one job family | Overlap hiring (budget approval), trainee classifications, knowledge transfer, phased retirement where the plan allows `[VERIFY: LAGERS return-to-work and phased retirement rules]` |
+| Retirement wave in one job family | Overlap hiring (budget approval), trainee classifications, knowledge transfer, phased retirement where the plan allows. Under LAGERS, a retiree rehired into a LAGERS-covered position by the same employer that pays their benefit has the benefit suspended and becomes an active member again; rehire into a non-covered position, or by a non-LAGERS employer, does not affect it (LAGERS, Working After Retirement) |
 | Hard-to-fill technical jobs | Market pay review (references/compensation.md), apprenticeships, tuition assistance, partnerships with community colleges |
 | High first-year turnover | Onboarding and supervisor fixes (references/onboarding.md), realistic job previews |
 | Grant-funded positions ending | Plan transition or end date early; communicate with employees |
@@ -122,3 +122,5 @@ Checked 2026-10-23.
 
 - RSMo 70.645 (LAGERS normal retirement), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.645
 - RSMo 70.670 (LAGERS early retirement), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.670
+
+- LAGERS, Working After Retirement, read 2026-12-17: https://www.molagers.org/retirees/working-after-retirement/

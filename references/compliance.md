@@ -20,7 +20,7 @@ supports each one.
 |---|---|---|
 | January | Update pay rates for the new Missouri minimum wage, if changed ($15.00 for 2026) | MO DOLIR |
 | By January 31 | Furnish Forms W-2 to employees and file W-2/W-3 with SSA | IRS |
-| Early in year | Furnish and file ACA Forms 1095-C / 1094-C | `[VERIFY: current-year due dates at irs.gov]` |
+| Early in year | Furnish and file ACA Forms 1095-C / 1094-C | 2026 forms: furnish by March 2, 2027; file by March 1, 2027 (paper) or March 31, 2027 (electronic) — IRS 1094-C/1095-C instructions |
 | Annually | Review required federal and Missouri workplace posters | MO DOLIR posters page via labor.mo.gov/new-employer |
 | Biennially (2025 cycle current) | EEO-4 report — state and local governments with 100+ employees | EEOC |
 | Annually | FLSA exempt status audit | references/time-tracking-payroll.md |
@@ -36,7 +36,7 @@ supports each one.
 | Event | Deadline | Source |
 |---|---|---|
 | New hire — Form I-9 Section 2 | Within 3 business days of the first day of employment (first day, if the job lasts less than 3 business days) | USCIS M-274 |
-| New hire — Form I-9 Section 1 | `[VERIFY: no later than the first day of employment — USCIS M-274 section 3]` | — |
+| New hire — Form I-9 Section 1 | Employee completes it "at the time of hire" (8 CFR 274a.2(b)(1)(i)(A)). Practice: have it done by the end of the first day of work for pay | 8 CFR 274a.2 |
 | New hire — Missouri new hire report | Within 20 calendar days of hire | Missouri DSS |
 | I-9 inspection notice | Produce forms within 3 business days of the request | USCIS |
 | FMLA leave request — eligibility notice | Within 5 business days | DOL Fact Sheet #28D |
@@ -87,7 +87,7 @@ supports each one.
 - Section 2 deadline: within 3 business days of the first day of employment (USCIS)
 - Store I-9s separately from personnel files so they can be produced on inspection without
   the rest of the file
-- Retention: keep until the date calculated on the form's retention line `[VERIFY: 3 years after hire or 1 year after separation, whichever is later — USCIS M-274 section 10]`
+- Retention: keep until 3 years after the date of hire or 1 year after employment ends, whichever is later (8 CFR 274a.2(b)(2)(i)(A))
 - **Missouri:** public employers are required to participate in a federal work authorization
   program. Counties are covered: RSMo 285.530.3 says "All public employers shall enroll and actively
   participate," and RSMo 285.525 defines public employers to include political subdivisions.
@@ -153,3 +153,7 @@ Checked 2026-10-23.
 
 - RSMo 213.010 (MHRA employer definition), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=213.010
 - RSMo 285.530 (E-Verify, public employers), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.530
+
+- IRS, Instructions for Forms 1094-C and 1095-C (2026), read 2026-12-17: https://www.irs.gov/instructions/i109495c
+
+- 8 CFR 274a.2 (Form I-9 rules), annual edition 2025-01-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/8/274a?sectionnum=2&year=mostrecent

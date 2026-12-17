@@ -171,7 +171,9 @@ county elected.
   formulas from memory.
 - Workday tasks: correct eligibility flags on hire, accurate reporting of covered wages, and a
   monitored integration. See references/benefits.md.
-- `[VERIFY: current LAGERS membership hours threshold and benefit-program details at molagers.org]`
+- Membership: each employer chooses which departments to cover (at minimum a general department)
+  and an annual-hours requirement of 1,000, 1,250 or 1,500 hours. Vesting is 5 years (60 months)
+  of credited service (LAGERS, Eligibility).
 - Statutory baseline (RSMo 70.600, 70.645, 70.670): normal retirement at the **minimum service
   retirement age** (60, or 55 for police, fire and public safety personnel) with **5 or more years**
   of credited service, or the "rule of 80" if the county elected it (RSMo 70.646); early retirement
@@ -237,3 +239,5 @@ Missouri statute sections cited in this file were re-read on revisor.mo.gov on 2
 - RSMo 285.625–285.670 (VESSA): https://revisor.mo.gov/main/OneSection.aspx?section=285.630
 - RSMo 285.525–285.530 (E-Verify): https://revisor.mo.gov/main/OneSection.aspx?section=285.530
 - RSMo 70.600, 70.645, 70.670 (LAGERS): https://revisor.mo.gov/main/OneSection.aspx?section=70.645
+
+- LAGERS, Eligibility, read 2026-12-17: https://www.molagers.org/members/eligibility/

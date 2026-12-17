@@ -66,8 +66,8 @@ Per the CMS COBRA fact sheet:
 | Applicable large employer (ALE) | At least 50 full-time employees, including full-time equivalents, on average in the prior year | IRS ALE Information Center |
 | Full-time employee | An average of at least 30 hours of service per week in a calendar month (130 hours of service in a month is treated as the monthly equivalent) | 26 CFR 54.4980H-1(a)(21) |
 | Reporting | Form 1094-C (transmittal) and Form 1095-C (per employee) | IRS ALE Information Center |
-| Due dates | `[VERIFY: current-year furnishing and filing deadlines at irs.gov]` | — |
-| Affordability percentage | `[VERIFY: 2026 affordability percentage — IRS Revenue Procedure for 2026]` | — |
+| Due dates | For 2026 coverage: furnish Form 1095-C to full-time employees by March 2, 2027; file with the IRS by March 1, 2027 on paper or March 31, 2027 electronically. The instructions also describe an alternative: a website notice plus furnishing on request. Check the instructions for which individuals it covers. | IRS Instructions for Forms 1094-C and 1095-C (2026) |
+| Affordability percentage | 9.96% of household income for plan years beginning in 2026. Updated every year: check the next Revenue Procedure before open enrollment. | IRS Rev. Proc. 2025-25 |
 
 Variable-hour, seasonal and temporary employees: see references/seasonal-temp-workforce.md
 for measurement periods.
@@ -122,14 +122,18 @@ employment status. Employees request changes in Workday (Me > Benefits > Change 
 ### Missouri — LAGERS
 
 - Coordinate eligibility on hire: positions that meet the county's LAGERS membership rule must
-  be flagged in Workday `[VERIFY: current LAGERS membership hours threshold]`
+  be flagged in Workday. Each LAGERS employer elected an annual-hours requirement of 1,000,
+  1,250 or 1,500 hours; positions above it in a covered department must be covered. Use the
+  county's own election. Vesting is 5 years (60 months) of credited service.
 - Report covered wages accurately each period; check the LAGERS integration for errors
 - Do not quote benefit estimates; refer employees to LAGERS
 - Retirement timing affects final pay and leave payout — see references/offboarding-separation.md
 
 ### Deferred Compensation (457(b))
 
-- Annual contribution limits change each year `[VERIFY: current-year 457(b) limits at irs.gov]`
+- 2026 limits for governmental 457(b) plans: $24,500 elective deferral; $8,000 age-50+ catch-up
+  ($32,500 total); $11,250 catch-up instead for ages 60–63. Limits change every year; the IRS
+  usually announces the next year's figures in the fall. Update Workday deduction limits each January.
 - Vendor handles investments; HR handles payroll deduction setup and eligibility
 
 ---
@@ -169,3 +173,8 @@ Checked 2026-10-23.
 - 42 U.S.C. 300bb-1, 300bb-5, 300bb-6 (PHSA continuation coverage for state and local plans), read 2026-12-17: https://www.govinfo.gov/link/uscode/42/300bb-1
 - 29 CFR 2590.606-4 (DOL COBRA election notice rule, ERISA plans), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/2590?sectionnum=606-4&year=mostrecent
 - 26 CFR 54.4980H-1 (ACA definitions), annual edition 2025-04-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-1&year=mostrecent
+
+- IRS, Instructions for Forms 1094-C and 1095-C (2026), read 2026-12-17: https://www.irs.gov/instructions/i109495c
+- IRS, Rev. Proc. 2025-25 (2026 required contribution percentage), read 2026-12-17: https://www.irs.gov/pub/irs-drop/rp-25-25.pdf
+- IRS, 2026 retirement plan limits news release, read 2026-12-17: https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500
+- LAGERS, Eligibility, read 2026-12-17: https://www.molagers.org/members/eligibility/

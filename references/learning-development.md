@@ -68,7 +68,7 @@ Build one list of every required training, with its authority and frequency.
 | Program | Description |
 |---|---|
 | Individual development plans | Manager and employee agree on 1–3 goals each year (Performance > Goals) |
-| Tuition assistance | Written policy: eligible courses, caps, repayment if the employee leaves `[VERIFY: tax treatment of educational assistance, IRS Publication 15-B]` |
+| Tuition assistance | Written policy: eligible courses, caps, repayment if the employee leaves Up to $5,250 a year of educational assistance under a qualifying program can be excluded from wages; the exclusion can cover employer payments of student loans (IRS Publication 15-B, 2026). Amounts over $5,250 are generally taxable unless another exclusion applies |
 | Job rotation and stretch assignments | Short assignments in another department to build skills |
 | Mentoring | Pair new supervisors with experienced ones for 6–12 months |
 | Internal certifications | County-specific skills (permitting system, budgeting) |
@@ -110,3 +110,5 @@ Target: complete within the supervisor's first 6 months.
 
 
 - 49 CFR 382.603 (supervisor training), annual edition 2025-10-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/49/382?sectionnum=603&year=mostrecent
+
+- IRS, Publication 15-B (2026), read 2026-12-17: https://www.irs.gov/publications/p15b

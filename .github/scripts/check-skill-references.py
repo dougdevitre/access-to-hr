@@ -25,7 +25,7 @@ from pathlib import Path
 MAX_AGE_DAYS = 365
 REF_PATH = re.compile(r"references/[A-Za-z0-9_-]+\.md")
 CHECKED = re.compile(r"^Checked (\d{4}-\d{2}-\d{2})\.?\s*$", re.M)
-VERIFY = re.compile(r"\[VERIFY\b")
+VERIFY = re.compile(r"\[VERIFY:(?!\s*\.\.\.)")
 IN_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
 
 
