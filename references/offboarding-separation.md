@@ -115,7 +115,7 @@ ordinance and each MOU. Check:
 
 ## Unemployment
 
-- Separated employees may apply for unemployment. A protest of a claim must be filed within 10 days of the Missouri Division of Employment Security's claim notice, and an appeal of a determination within 30 days (MO DOLIR); always check the date on the notice.
+- Separated employees may apply for unemployment. A protest of a claim must be filed within 10 calendar days after the Missouri Division of Employment Security mails the claim notice, and an appeal of a determination within 30 calendar days after the determination is delivered or mailed (MO DOLIR); always check the date on the notice.
 - The termination reason code and supporting documents are the record the county will rely on.
 - Unemployment notice (Missouri): employers must post statements about unemployment benefit
   rights where workers can readily see them (RSMo 288.130.3). MO DOLIR lists the required poster

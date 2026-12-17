@@ -68,7 +68,7 @@ Build one list of every required training, with its authority and frequency.
 | Program | Description |
 |---|---|
 | Individual development plans | Manager and employee agree on 1–3 goals each year (Performance > Goals) |
-| Tuition assistance | Written policy: eligible courses, caps, repayment if the employee leaves. For tax treatment of educational assistance (Section 127), see IRS Publication 15-B: up to $5,250 a year under a qualifying program can be excluded from wages, and the exclusion can cover employer payments of student loans (IRS Publication 15-B, 2026). Amounts over $5,250 are generally taxable unless another exclusion applies |
+| Tuition assistance | Written policy: eligible courses, caps, repayment if the employee leaves. For tax treatment of educational assistance (Section 127), see IRS Publication 15-B: up to $5,250 a year (2026) or $5,400 a year (2027, Rev. Proc. 2026-35) under a qualifying program can be excluded from wages, and the exclusion can cover employer payments of student loans (IRS Publication 15-B, 2026). Amounts over the annual limit are generally taxable unless another exclusion applies |
 | Job rotation and stretch assignments | Short assignments in another department to build skills |
 | Mentoring | Pair new supervisors with experienced ones for 6–12 months |
 | Internal certifications | County-specific skills (permitting system, budgeting) |

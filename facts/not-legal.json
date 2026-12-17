@@ -224,12 +224,6 @@
       "reason": "KPI target or report window set by the county, not a legal deadline. (time to fill under 60 days)"
     },
     {
-      "file": "evals/evals.json",
-      "token": "3 days",
-      "count": 1,
-      "reason": "The suspension length the user proposes in the eval prompt; the expectation is that the skill does not judge it. Not a legal figure."
-    },
-    {
       "file": "references/job-classification.md",
       "token": "3 years",
       "count": 1,
@@ -252,6 +246,24 @@
       "token": "30 days",
       "count": 1,
       "reason": "KPI: share of claims returning to work within 30 days. A performance measure, not a legal deadline."
+    },
+    {
+      "file": "references/offboarding-separation.md",
+      "token": "1 business day",
+      "count": 1,
+      "reason": "KPI target for Workday termination processing time (Offboarding KPIs table), not a legal deadline."
+    },
+    {
+      "file": "references/public-safety-hr.md",
+      "token": "5 days",
+      "count": 1,
+      "reason": "Shift-pattern description (5/8 traditional schedule: 5 days × 8 hours), not a legal deadline."
+    },
+    {
+      "file": "references/public-safety-hr.md",
+      "token": "28 days",
+      "count": 1,
+      "reason": "Configuration practice note (14- or 28-day work periods are the most common choice), not a legal limit; the legal 7–28 day range is ledgered separately."
     }
   ]
 }
