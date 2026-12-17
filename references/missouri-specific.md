@@ -25,10 +25,11 @@ on them.
 | Annual CPI adjustment | Ended — HB 567 (2025) removed the annual Consumer Price Index adjustment | MO DOLIR press release |
 | Public employers | "Public employers previously exempted are now subject to the Missouri minimum wage law" | MO DOLIR press release |
 | Tipped employees | At least half the minimum wage ($7.50/hour) plus tips; employer makes up any shortfall to $15.00 | MO DOLIR 2026 minimum wage page |
-| Retail/service exemption | Retail or service businesses with annual gross income under $500,000 are not required to pay the state minimum | MO DOLIR 2026 minimum wage page |
+| Retail/service exemption | Retail or service businesses with annual gross sales or business done under $500,000 are not required to pay the state minimum | MO DOLIR 2026 minimum wage page |
 
 **What this means for a county:** pay rates for seasonal, part-time, election-worker,
-youth and temporary positions must meet $15.00 per hour. Audit every pay grade step and hourly
+youth and temporary positions generally must meet $15.00 per hour (limited exceptions: learners under 20,
+volunteers, and other RSMo 290.500(3) exclusions). Audit every pay grade step and hourly
 rate in Workday (Compensation > Compensation Plans) against the current rate each January.
 
 > Federal minimum wage still applies too. Where Missouri's rate is higher, pay the higher rate.
@@ -58,7 +59,7 @@ Per MO DOLIR:
 - **Resignation:** Missouri law has no specific deadline; wages not paid by the next regular
   payday can be pursued through legal action.
 - The state does not collect wages for individuals; claims go through private action
-  (small claims under $5,000).
+  (small claims up to $5,000, exclusive of interest and costs).
 
 **Public employers:** MO DOLIR's final-wage page does not say whether RSMo 290.110 reaches
 counties. `[VERIFY: whether the final-pay statute applies to Missouri counties — ask county counselor]`
@@ -71,7 +72,7 @@ See references/offboarding-separation.md for the Workday steps.
 
 ## Missouri — Service Letter (RSMo 290.140)
 
-Per MO DOLIR, an employee who worked **more than 90 days** for a **corporation** with **seven
+Per MO DOLIR, an employee who worked **at least 90 days** for a **corporation** with **seven
 or more employees** may request, by certified mail, a letter stating the type of work, length
 of employment and the true reason for discharge.
 
@@ -127,7 +128,7 @@ accident.
 
 - Report newly hired employees **within 20 calendar days** of the hire date (Missouri DSS
   employer site, citing RSMo 285.300–285.308 and 42 U.S.C. 653a).
-- Anyone who completes a W-4 must be reported.
+- Every newly hired employee (each must complete a W-4 or equivalent form) must be reported.
 - Most Workday tenants send this through a payroll or state-reporting integration. Check the
   integration's error log monthly.
 
@@ -140,7 +141,7 @@ statute text before it is used in policy or an answer.
 
 | Leave | Status |
 |---|---|
-| Military leave for public employees | `[VERIFY: statute (believed RSMo 105.270), hours per year and pay status]` |
+| Military leave for public employees | RSMo 105.270: 160 hours per federal fiscal year paid for federal military duty (as amended by 2026 H.B. 2593, effective Aug. 28, 2026; previously 120); state duty ordered by the governor or adjutant general is paid without a time limit |
 | Jury service — protection from discipline | `[VERIFY: statute (believed RSMo 494.460), protections and remedies]` |
 | Time off to vote | `[VERIFY: statute (believed RSMo 115.639), hours and conditions]` |
 | Crime victim / witness leave | `[VERIFY: whether a Missouri statute applies to counties]` |
@@ -169,7 +170,7 @@ county elected.
   formulas from memory.
 - Workday tasks: correct eligibility flags on hire, accurate reporting of covered wages, and a
   monitored integration. See references/benefits.md.
-- `[VERIFY: current LAGERS minimum service hours for membership eligibility]`
+- Current LAGERS minimum service hours for membership eligibility: the employer's election of 1,500, 1,250 or 1,000 hours per year.
 
 ---
 
@@ -194,7 +195,7 @@ Missouri POST licensing and continuing education are covered in references/publi
 | Minimum wage | FLSA floor | $15.00/hour (2026); public employers now covered |
 | Discrimination charge deadline | 180 days, extended to 300 with a state agency (EEOC) | 180 days to MCHR |
 | Paid sick leave | None required | State requirement repealed Aug. 28, 2025 |
-| New hire report | 20 days (federal floor) | 20 calendar days |
+| New hire report | 20 days (federal maximum; 42 U.S.C. 653a(b)(2)(A)) | 20 calendar days |
 | Public records | — | Sunshine Law; 3 business days |
 | OSHA for county employees | Not covered in non-State-Plan states | No State Plan |
 

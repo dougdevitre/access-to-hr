@@ -63,8 +63,9 @@ This is the most complex compliance issue for temp/seasonal workers.
 
 ### ACA Employer Mandate (Applicable Large Employers)
 
-Counties with 50+ FTEs must offer minimum essential coverage to full-time employees
-(those averaging ≥30 hours/week). This applies to temp and seasonal workers too.
+Counties that are ALEs (50+ full-time employees, including full-time equivalents) must offer
+minimum essential coverage to at least 95% of full-time employees (those averaging ≥30 hours/week)
+and their dependents, or risk an IRS employer shared responsibility payment. This applies to temp and seasonal workers too.
 
 ### Measurement Periods for Variable-Hour Employees
 
@@ -106,8 +107,8 @@ are excluded from the ALE calculation. Document this if applicable.
 
 Seasonal, temp, and intermittent workers are fully covered by FLSA:
 - Minimum wage applies
-- Overtime (>40 hours/week) must be paid at 1.5x for non-exempt workers
-- No exception for seasonal workers under FLSA
+- Overtime for non-exempt workers: 1.5× regular rate for hours over 40 in a workweek (cash, or comp time at 1.5 hours per overtime hour under FLSA 7(o) for public employers; caps of 240 hours, or 480 for public safety, emergency response and seasonal employees), unless a 7(k) (fire/law enforcement) or 7(j) (hospital/residential care 8-and-80) work period applies
+- No general seasonal-worker exemption under FLSA (but section 13(a)(3) can exempt staff of seasonal amusement or recreational establishments, such as a county pool or park open 7 months or less a year)
 
 ### Youth Employment (Under 18)
 
@@ -117,14 +118,14 @@ For summer youth programs and parks/rec:
 |---|---|---|
 | 14–15 | Max 8 hrs/day; 40 hrs/week when school not in session | No hazardous occupations |
 | 16–17 | No hour restrictions | No hazardous occupations (FLSA Hazardous Occupation Orders) |
-| Under 14 | Very limited; effectively not employed in most county roles | Agricultural exceptions only |
+| Under 14 | Very limited; effectively not employed in most county roles | Generally prohibited (limited agricultural and statutory exemptions such as newspaper delivery, performing, and parental employment; RSMo 294.021) |
 
 Missouri child labor law (RSMo Chapter 294) may impose additional restrictions.
-Work permits may be required for 14–15 year olds.
+Work certificates are required for 14–15 year olds (RSMo 294.024; separate school-term and summer certificates).
 
 ### Subminimum Wage Certificate Programs
 
-Some counties operate work programs for individuals with disabilities under FLSA § 14(c)
+Some counties operate work programs for individuals with disabilities under FLSA § 14(c) (requires a WHD certificate; the Dec 2024 phase-out proposal was withdrawn July 2025)
 subminimum wage certificates. This is specialized and controversial — consult county counsel
 and the Missouri Division of Developmental Disabilities before establishing.
 
@@ -132,7 +133,7 @@ and the Missouri Division of Developmental Disabilities before establishing.
 
 ## Summer Youth Programs
 
-Many counties run summer employment programs for youth (ages 14–21), often funded through
+Many counties run summer employment programs for youth (typically ages 14–24 if WIOA-funded: in-school 14–21, out-of-school 16–24), often funded through
 WIOA Youth Formula funds or county general fund.
 
 ### HR Processing in Workday
@@ -147,7 +148,7 @@ WIOA Youth Formula funds or county general fund.
 ### Payroll Considerations
 
 - Youth workers are employees — full payroll processing, W-2 issuance
-- FICA applies (unless a specific exception applies — consult payroll/tax advisor)
+- FICA applies (unless a specific exception applies, e.g., coverage under a qualifying public retirement/FICA-replacement plan; check the county's Section 218 agreement — consult payroll/tax advisor)
 - Workers' comp applies — youth workers are covered
 
 ---
@@ -157,7 +158,7 @@ WIOA Youth Formula funds or county general fund.
 ### Paid vs. Unpaid Internships
 
 Under FLSA, unpaid internships in the private sector are very restricted. For government:
-- Public agency internships can be unpaid if the intern receives academic credit and the arrangement is primarily for the intern's benefit
+- Public agency internships can generally be unpaid if the intern volunteers without expectation of compensation and is not already employed by the agency to do the same type of work (FLSA public-agency volunteer rule, 29 U.S.C. 203(e)(4); DOL Fact Sheet #71, fn. 1). Academic credit helps but is not required.
 - However, unpaid internships at government agencies are scrutinized more than at nonprofits
 - **Best practice**: Pay interns at least minimum wage; it eliminates legal risk and improves candidate quality
 
@@ -172,21 +173,22 @@ Under FLSA, unpaid internships in the private sector are very restricted. For go
 
 - Paid interns working <30 hours/week: typically not ACA-eligible
 - Interns in MOU-covered positions: check union contract for applicability
-- Retirement: typically excluded from LAGERS for temporary workers — verify with LAGERS
+- Retirement: typically excluded from LAGERS when the position does not meet the employer's elected annual hours threshold (confirm with LAGERS; the 'temporary' label alone does not decide it)
 
 ---
 
 ## Election Workers
 
-### Special FLSA Status
+### Special FICA (Tax) Status
 
-Election workers (poll workers, precinct election judges) are subject to a special FICA
-exclusion: election workers paid less than $2,000/year (indexed) are not subject to
-Social Security and Medicare (FICA) taxes. Some states have additional exemptions.
+This is a FICA (tax) status, not an FLSA status. Election workers (poll workers, precinct
+election judges) paid less than the annual indexed threshold ($2,500 for 2026; $2,700 for 2027)
+are generally not subject to Social Security and Medicare (FICA) taxes, unless Missouri's
+Section 218 Agreement sets a lower threshold or covers them.
 
 ### IRS Reporting
 
-- If election worker earns ≥$600: issue Form W-2, not Form 1099-MISC (IRS election worker guidance)
+- Report election worker pay on Form W-2, never Form 1099-MISC. A W-2 is required for any amount if FICA or income tax was withheld; if nothing was withheld, once pay reaches the threshold ($2,000 for 2026, $2,100 for 2027; P.L. 119-21, indexed; $600 through 2025)
 - Social Security / Medicare: consult county tax advisor and IRS Publication 963
 - Missouri: verify state withholding requirements for election workers
 
@@ -204,7 +206,9 @@ outside Workday:
 
 ## Independent Contractor vs. Employee Test
 
-### IRS 20-Factor Test (Key Factors)
+### IRS Common-Law Test (Key Factors)
+
+The IRS now groups factors into behavioral control, financial control, and relationship of the parties; this replaced the 20 factors of Rev. Rul. 87-41 as the IRS's framing.
 
 | Factor | Indicates Employee | Indicates IC |
 |---|---|---|

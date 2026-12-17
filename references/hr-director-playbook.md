@@ -89,7 +89,7 @@ Pull these reports and document findings:
 - Workforce planning report (retirement risk, succession, gap analysis)
 - Pay equity analysis
 - Classification audit (job profiles, FLSA status, EEO categories)
-- EEO-4 preparation and filing (survey years)
+- EEO-4 status check (historically biennial, odd-year; state/local governments with 100+ employees): the EEOC voted Dec 8, 2026 to rescind it, effective 60 days after Federal Register publication, and had not opened a 2025 EEO-4 collection. Confirm status at eeoc.gov before running any self-identification campaign.
 - MOU compliance audit (each bargaining unit)
 - Records retention review
 - Workday security group audit

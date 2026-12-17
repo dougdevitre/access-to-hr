@@ -16,28 +16,29 @@ or legal proceeding.
 
 | Record Type | Retention Period | Authority |
 |---|---|---|
-| Personnel files (general) | 3 years after separation | Various |
+| Personnel files (general) | No single federal period; depends on record type (e.g., for state and local governments, 2 years from the record or personnel action, whichever is later, or 2 years from termination for involuntarily terminated employees, under 29 CFR 1602.31; 3 years for FLSA payroll under 29 CFR 516.5). Many employers keep files 3+ years after separation as best practice; the Missouri local-records schedule may require longer | Various |
 | Payroll records (time, pay) | 3 years | FLSA |
 | Payroll records (FMLA) | 3 years | FMLA regulations |
 | I-9 forms | Longer of: 3 years from hire OR 1 year after separation | IRCA |
-| EEO records / applicant data | 2 years from creation or action date (state and local governments) | Title VII / EEOC |
+| EEO records / applicant data | 2 years from the date the record was made or the personnel action, whichever is later (state and local governments); 2 years from termination for an involuntarily terminated employee; if a charge or lawsuit is filed, keep all related records until final disposition | Title VII / EEOC (29 CFR 1602.31) |
 | OSHA 300/300A/301 | 5 years | OSHA |
 | ACA records | 6 years recommended | IRS / ACA |
-| Benefit plan documents | 6 years | ERISA |
-| COBRA notices | 6 years | COBRA |
+| Benefit plan documents | 6 years after filing (recommended; county plans exempt from ERISA) | ERISA 29 U.S.C. 1027 |
+| COBRA notices | 6 years (recommended) | Best practice (mirrors ERISA 29 U.S.C. 1027; county plans exempt from ERISA; PHSA COBRA sets no retention period) |
 | Workers' comp records | 10 years (recommended) | State DWC + litigation risk |
-| Pension / retirement records | Permanent or life of plan + 6 years | ERISA / plan documents |
+| Pension / retirement records | Permanent (follow the Missouri Secretary of State local records retention schedule; LAGERS keeps the plan's own records) | Missouri local records schedule / plan documents (ERISA 29 U.S.C. 1027 does not apply to governmental plans such as LAGERS — 29 U.S.C. 1003(b)(1)) |
 | Union grievance records | 6 years | Best practice |
 | Investigation records | 5 years after resolution | Best practice |
 
-> ⚠️ Missouri Sunshine Law may impose longer retention for some public records. County charter
+> ⚠️ Missouri local records law (RSMo ch. 109; Secretary of State local records retention schedules) may impose longer retention for some public records. County charter
   or ordinance may have additional requirements. Consult county counselor and records management officer.
 
 ### Missouri-Specific Retention
 
-Missouri State Records Retention Schedule (Secretary of State) provides guidance for local
-governments. HR records typically fall under Series HR-xxx in the state retention schedule.
-Verify the current schedule at sos.mo.gov.
+The Missouri Secretary of State's Local Records program (RSMo 109.200-109.310) publishes retention
+schedules for local governments, including counties. Look up the HR and personnel series in the
+current county or general local-records schedule at sos.mo.gov. Do not rely on a series prefix
+without checking it.
 
 ---
 
@@ -116,11 +117,13 @@ Many counties maintain both:
 - **Workday**: transactional data + attached PDFs (primary system)
 - **Physical file**: original signed documents, I-9 (required to be available for inspection)
 
-Best practice: move to electronic-only where legally permissible. Missouri does not require
-physical personnel files — electronic is acceptable if:
-- Originals are scanned to PDF
-- System has access controls and audit trail
-- Records can be produced on demand
+Best practice: move to electronic-only where legally permissible. Missouri allows local
+governments to keep personnel records electronically, with conditions:
+- Before destroying scanned paper originals, the custodian must certify to the Secretary of State's
+  records director that the electronic records will be preserved, retrievable and reproducible for
+  their full retention period (RSMo 109.241(4)), following SOS local-records standards
+- Paper originals with a remaining retention period should not be destroyed until that certification is made
+- Federal rules, such as those for Form I-9, add their own requirements
 
 ---
 
@@ -129,10 +132,10 @@ physical personnel files — electronic is acceptable if:
 ### I-9 Storage Requirements
 
 I-9 forms must be:
-- Completed by Day 3 (employer Section 2)
+- Completed within 3 business days after the first day of employment (employer Section 2; e.g., Monday start → due Thursday)
 - Retained for: 3 years from hire date OR 1 year after separation (whichever is later)
 - Available for inspection by ICE, DHS, or DOL within **3 business days** of a request
-- Kept **separate from the personnel file** (ICE inspectors see I-9s only — not the rest of the personnel file)
+- Kept **separate from the personnel file** (USCIS-recommended best practice, not a legal mandate; ICE inspectors see I-9s only — not the rest of the personnel file)
 
 ### I-9 Storage Options
 
@@ -151,11 +154,11 @@ Conduct annually or before any anticipated inspection:
 2. Match against I-9 file — every active employee must have an I-9
 3. Review each I-9 for:
    - Section 1 completed by employee (signed and dated on or before Day 1)
-   - Section 2 completed by employer within 3 days
+   - Section 2 completed by employer within 3 business days after the first day of employment
    - Documents are acceptable per List A/B/C
    - Reverification dates are tracked for temporary work authorization
 4. Correct technical errors using proper correction procedures (strike-through + initials)
-5. Never backdate or white out — this is a federal offense
+5. Never backdate or white out — it may increase liability under federal immigration law, and a knowingly false date can be criminal fraud
 
 ### Common I-9 Errors
 
@@ -165,7 +168,7 @@ Conduct annually or before any anticipated inspection:
 | Unacceptable documents accepted | Violation | Retrain on acceptable document lists |
 | Reverification missed | Violation; employee may not be work-authorized | Set expiration alerts |
 | Missing I-9 entirely | Violation | Conduct self-audit; complete I-9 if employee still active (cannot backdate) |
-| White-out used | Willful violation | Never use white-out; use strike-through and initials |
+| White-out used | Increased liability (concealed correction) | Never use white-out; use strike-through and initials |
 
 ---
 

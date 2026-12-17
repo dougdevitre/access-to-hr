@@ -18,7 +18,7 @@ and arbitration.
 ## Missouri Public Sector Labor Law
 
 ### Governing Statute
-**RSMo § 105.500–105.530** — Missouri Public Sector Labor Relations Act
+**RSMo § 105.500–105.530** — Missouri Public Sector Labor Law (pre-2018 text applies; H.B. 1413 was voided in *MNEA v. DOLIR*, 623 S.W.3d 585 (Mo. banc 2021)); see also Mo. Const. art. I, § 29
 
 ### Key Provisions
 
@@ -27,9 +27,9 @@ and arbitration.
 | Right to organize | Public employees may form and join labor organizations |
 | Duty to bargain | County must bargain in good faith over wages, hours, and conditions |
 | No strike | Public employees prohibited from striking |
-| Impasse resolution | Mediation through State Board of Mediation; no binding arbitration mandate in MO |
-| ULP process | Unfair labor practice charges filed with State Board of Mediation |
-| Recognition | Union certified as exclusive representative through election or card check |
+| Impasse resolution | No statutory impasse procedure or binding interest arbitration in MO public sector; the governing body retains final authority (RSMo § 105.520, 1967 text). Mediation (e.g., FMCS) only if the parties agree |
+| ULP process | No ULP charge process at the State Board of Mediation for public employers; failure-to-bargain or interference disputes are litigated in circuit court (Mo. Const. art. I, § 29). The Board handles unit determinations and representation elections |
+| Recognition | Union certified as exclusive representative by State Board of Mediation secret-ballot election (petition requires 30% showing of interest); employer may also voluntarily recognize a majority-designated union |
 
 ### What Must Be Bargained ("Mandatory Subjects")
 
@@ -139,7 +139,7 @@ grievances may be dismissed.
 | Making a change to wages/hours without bargaining | Failure to bargain — most common ULP | Trigger notice + meet-and-confer before any policy change affecting represented employees |
 | Threatening employees who engage in protected activity | Interference with organizing rights | Manager training; zero tolerance |
 | Bypassing the union to deal directly with employees on bargaining topics | Surface bargaining / bypass | All communication on mandatory subjects goes through the union table |
-| Denying Weingarten rights (union rep at investigative interview) | ULP | Train all supervisors on Weingarten |
+| Denying Weingarten-style rights (union rep at investigative interview) | Grievance / contract violation where the MOU or county policy grants the right (counties are outside the NLRA) | Train all supervisors on Weingarten |
 | Retaliating against a union steward for their representation activities | Discrimination | Document all actions; consult legal before any discipline of a steward |
 | Unilaterally changing past practice | Failure to bargain | Before changing any longstanding practice affecting represented employees, notice union and meet-and-confer |
 
@@ -206,7 +206,7 @@ Most county governments have multiple bargaining units. Common structure:
 
 > Print this and include in manager onboarding.
 
-**What they are:** Union employees have the right to have a union representative present at any investigative interview they reasonably believe could result in discipline.
+**What they are:** Under *NLRB v. J. Weingarten*, 420 U.S. 251 (1975), private-sector union employees have the right to have a union representative present at any investigative interview they reasonably believe could result in discipline. Counties are excluded from the NLRA (29 U.S.C. 152(2)), so for a county this right comes from the MOU or county policy, and many counties adopt it. Check your MOU's exact wording.
 
 **When they apply:** Any interview conducted by a supervisor or HR where the employee could reasonably believe discipline might result.
 
@@ -220,7 +220,7 @@ Most county governments have multiple bargaining units. Common structure:
 
 **What happens if you deny the request:**
 - Employee can refuse to answer without their rep
-- County commits a ULP
+- County breaches the MOU or policy that grants the right (a grievance or contract issue, not an NLRB unfair labor practice)
 - Investigation results may be unusable in discipline proceedings
 
 **What Weingarten does NOT require:**
@@ -236,7 +236,7 @@ Most county governments have multiple bargaining units. Common structure:
 |---|---|---|
 | 90 days before MOU expiration | Begin preparation for negotiations | Pull costing data from Workday; identify county priorities |
 | 60 days before expiration | Open negotiations (or per MOU notice requirement) | First bargaining session |
-| MOU expiration | If no agreement: status quo or impasse | Notify State Board of Mediation if impasse |
+| MOU expiration | If no agreement: status quo or impasse | Consider voluntary mediation (e.g., FMCS) if impasse |
 | MOU ratification | New contract signed | Immediate Workday config audit (see above) |
 | Annually (January) | Review all grievance outcomes | Update training; identify patterns |
 | Annually (March) | Update manager Weingarten training | Incorporate any new case law |
@@ -247,7 +247,7 @@ Most county governments have multiple bargaining units. Common structure:
 
 | KPI | Target | Source |
 |---|---|---|
-| ULP charges filed | 0 per year | State Board of Mediation records |
+| ULP charges filed | 0 per year | Circuit court filings (via county counselor) |
 | Grievances filed per 100 represented employees | <5/year | Grievance log |
 | Grievances resolved at Step 1 or 2 | >70% | Grievance log |
 | Arbitrations lost | <30% of cases that go to arbitration | Grievance log |

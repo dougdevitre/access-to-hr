@@ -3,8 +3,9 @@
 ## Overview
 
 For a county, equal employment opportunity work is grounded in law and in public trust:
-Title VII, the ADA, the ADEA, the Equal Pay Act, the Pregnant Workers Fairness Act and the
-Missouri Human Rights Act set the rules, and the EEO-4 report shows the public who the
+Title VII, the ADA and the Pregnant Workers Fairness Act (15+ employees), the ADEA and the
+Equal Pay Act (virtually all public employers, regardless of size) and the Missouri Human
+Rights Act (6+ employees) set the rules, and the EEO-4 report shows the public who the
 county employs. This file covers the practical work — pay equity analysis, workforce
 representation review and EEO-4 data quality — using Workday data.
 
@@ -27,7 +28,7 @@ characteristic) carry legal risk and need counsel review before adoption.
 | ADEA | 20-employee threshold does not apply to states and political subdivisions | *Mount Lemmon Fire District v. Guido* (2018) |
 | Equal Pay Act | Virtually all employers | EEOC coverage page |
 | PWFA | 15+ employees, including state and local governments | EEOC |
-| EEO-4 report | State and local governments with 100+ employees; biennial | EEOC |
+| EEO-4 report | State and local governments with 100+ employees; historically biennial (odd years). The EEOC voted Dec 8, 2026 to rescind it, effective 60 days after Federal Register publication; the EEOC had not opened a 2025 EEO-4 collection. Confirm status at eeoc.gov before any self-identification campaign | EEOC |
 | **Missouri** Human Rights Act | `[VERIFY: 6+ employees, RSMo 213.010]` | — |
 
 ---
@@ -98,8 +99,8 @@ self-identification data on each worker.
 | Full-time / part-time flags match actual schedules | Worker time type |
 
 - Self-identification is voluntary; invite employees to complete or update it
-- Do not assign race or ethnicity based on observation in Workday
-- Current EEO-4 data elements and snapshot date: `[VERIFY: EEO-4 instruction booklet for the current cycle]`
+- Do not assign race or ethnicity based on observation in Workday. This is county policy: the EEO-4 instructions allowed observer identification as a fallback, but the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report and its recordkeeping requirements, effective 60 days after Federal Register publication. Self-ID data is now voluntary for federal purposes, so check any state or grant reporting duty
+- EEO-4 instruction booklet and snapshot date: the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report (29 CFR 1602.32), effective 60 days after Federal Register publication. The EEOC had not opened a 2025 EEO-4 collection, and no new booklet or snapshot date is expected. Keep prior EEO-4 data and check any state, local or grant demographic reporting duties
 
 ---
 

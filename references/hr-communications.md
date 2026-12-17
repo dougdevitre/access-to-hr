@@ -33,7 +33,7 @@ create confusion, grievances, and EEOC exposure.
 | Month | Communication | Channel | Audience |
 |---|---|---|---|
 | January | New year HR priorities; any policy updates | Email + manager cascade | All employees |
-| January | W-2 distribution notice | Workday inbox + email | All employees |
+| January | W-2 distribution notice (furnish by January 31, or the next business day if a weekend or holiday; February 1, 2027 for tax-year 2026 forms; a Form 8809 SSA filing extension is not automatic and does not extend the employee deadline, which needs Form 15397) | Workday inbox + email | All employees |
 | February | OSHA 300A posting reminder | Manager cascade; bulletin boards | All departments |
 | March | Performance review cycle launch | Workday inbox + manager briefing | Managers + employees |
 | April | EAP awareness (stress awareness month) | Email + intranet | All employees |
@@ -43,7 +43,7 @@ create confusion, grievances, and EEOC exposure.
 | July | Mid-year performance check-in reminder | Workday inbox | Managers |
 | August | Open enrollment preparation | Manager briefing | Managers |
 | September | Open enrollment LAUNCH | Workday inbox + email + bulletin boards + roll call | All employees |
-| September | EEO-4 employee self-identification campaign | Workday inbox + email | All employees |
+| September | EEO-4 status check before any self-identification campaign (EEOC voted Dec 8, 2026 to rescind EEO-4, effective 60 days after Federal Register publication; the EEOC had not opened a 2025 EEO-4 collection; confirm status at eeoc.gov) | HR internal | HR team |
 | October | Open enrollment closes + confirmation notices | Workday inbox | All employees |
 | October | Year-end performance review launch | Workday inbox + manager briefing | Managers + employees |
 | November | Leave balance reminder (use-it-or-lose-it warnings if applicable) | Workday inbox + email | All employees |

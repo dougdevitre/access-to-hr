@@ -99,10 +99,10 @@ Counties without civil service testing → consider migrating to Workday Recruit
 ### Key Compliance Requirements
 
 Background check vendors are regulated by the **Fair Credit Reporting Act (FCRA)**:
-- Require signed authorization from applicant before ordering check
-- Provide pre-adverse action notice if planning to deny based on results
-- Provide adverse action notice if denying (with copy of report + Summary of Rights)
-- Allow applicant time to dispute inaccuracies (typically 5 business days minimum)
+- Give a stand-alone written FCRA disclosure and get the applicant's signed authorization before ordering the check
+- Provide pre-adverse action notice if planning to deny based on results (with copy of report + Summary of Rights)
+- Provide adverse action notice if denying (CRA name/address/phone, statement that the CRA did not make the decision, right to a free report copy within 60 days and to dispute)
+- Allow applicant time to dispute inaccuracies (FCRA sets no fixed period; 5 business days is common practice)
 
 ### Workday Integration with Background Check Vendor
 
@@ -159,7 +159,7 @@ AI is rapidly entering HR practice. County HR leaders need to evaluate these too
 
 | Application | Vendors | Considerations |
 |---|---|---|
-| Resume screening | Workday AI, HireVue, Eightfold | Bias risk; EEOC guidance on AI screening; require human review |
+| Resume screening | Workday AI, HireVue, Eightfold | Bias risk; Title VII/ADA still apply to AI screening (EEOC withdrew its AI guidance in Jan 2025); require human review |
 | Job description writing | Workday AI, Textio, ChatGPT | Review for exclusionary language; ensure ADA-compliant |
 | Chatbot / HR self-service | Various | Good for routine FAQs; must not give inaccurate policy guidance |
 | Predictive attrition | Workday Illuminate, Qualtrics | Privacy concerns; use to guide retention — not punish employees |
@@ -167,17 +167,17 @@ AI is rapidly entering HR practice. County HR leaders need to evaluate these too
 | Performance review drafting | AI assistants | Manager must review; cannot fully delegate accountability |
 | Pay equity analysis | Workday, Syndio, Trusaic | Useful tool; results must be reviewed by HR + legal |
 | Scheduling optimization | Various | Good for complex shift scheduling; verify FLSA compliance |
-| Benefits recommendation | AI chatbots | Must not give advice that constitutes insurance advice |
+| Benefits recommendation | AI chatbots | Should explain plan terms, not recommend coverage choices (vendor/broker tools may implicate insurance producer licensing, RSMo 375.014) |
 
 ### AI Procurement Checklist for County HR
 
 Before adopting any AI HR tool:
 
 - [ ] **Bias audit**: Has the vendor conducted a bias audit? Can they provide results?
-- [ ] **EEOC compliance**: Does the tool comply with current EEOC guidance on AI in employment decisions?
+- [ ] **EEOC compliance**: Can the vendor show the tool meets Title VII/ADA duties in employment decisions? (EEOC withdrew its AI guidance in Jan 2025; the statutes still apply)
 - [ ] **Data privacy**: What employee data does the tool ingest? Is it stored in the US? Is it used to train the vendor's model?
 - [ ] **County data ownership**: County owns its data; vendor cannot use county employee data for model training
-- [ ] **Transparency**: Can the tool explain its recommendations? (Explainability requirement for adverse employment decisions)
+- [ ] **Transparency**: Can the tool explain its recommendations? (Needed for meaningful human review and to defend bias claims; no general federal or Missouri explainability mandate)
 - [ ] **Human review requirement**: AI should augment human decisions, not replace them — especially for adverse actions
 - [ ] **IT security**: Vendor must meet county cybersecurity standards; SOC 2 Type II minimum
 - [ ] **Legal review**: County counselor should review AI vendor terms before contract
