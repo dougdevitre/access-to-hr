@@ -837,9 +837,9 @@
     {
       "id": "child-labor-under-14",
       "claim": "Under federal law, children under 14 may generally only be employed under agricultural (and limited other) exceptions. [Corrected 2026-12-17: Generally prohibited (limited agricultural and statutory exemptions such as newspaper delivery, performing, and parental employment; RSMo 294.021)]",
-      "value": "Generally prohibited (limited agricultural and statutory exemptions such as newspaper delivery, performing, and parental employment; RSMo 294.021)",
+      "value": "Generally prohibited (limited agricultural and statutory exemptions such as newspaper delivery, performing, and parental employment; Missouri, RSMo 294.021)",
       "match": [
-        "Generally prohibited (limited agricultural and statutory exemptions such as newspaper delivery, performing, and parental employment; RSMo 294.021)"
+        "Generally prohibited (limited agricultural and statutory exemptions such as newspaper delivery, performing, and parental employment; Missouri, RSMo 294.021)"
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture",
       "verified_on": "2026-12-17",
@@ -3575,9 +3575,9 @@
     {
       "id": "chatbot-insurance-advice",
       "claim": "Benefits chatbots must not give insurance advice, which is regulated under state producer licensing law. [Corrected 2026-12-17: Should explain plan terms, not recommend coverage choices (vendor/broker tools may implicate insurance producer licensing, RSMo 375.014)]",
-      "value": "Benefits recommendation | AI chatbots | Should explain plan terms, not recommend coverage choices (vendor/broker tools may implicate insurance producer licensing, RSMo 375.014)",
+      "value": "Benefits recommendation | AI chatbots | Should explain plan terms, not recommend coverage choices (vendor/broker tools may implicate insurance producer licensing; in Missouri, RSMo 375.014)",
       "match": [
-        "Benefits recommendation | AI chatbots | Should explain plan terms, not recommend coverage choices (vendor/broker tools may implicate insurance producer licensing, RSMo 375.014)"
+        "Benefits recommendation | AI chatbots | Should explain plan terms, not recommend coverage choices (vendor/broker tools may implicate insurance producer licensing; in Missouri, RSMo 375.014)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=375.014",
       "verified_on": "2026-12-17",
@@ -3608,9 +3608,9 @@
       "value": "Missouri Local Government Employees Retirement",
       "match": [
         "Missouri Local Government Employees Retirement",
-        "LAGERS / Pension System",
+        "LAGERS (Missouri) / Pension System",
         "in Missouri, often LAGERS",
-        "LAGERS (or other plan) application timing coordinated?"
+        "LAGERS in Missouri (or other plan) application timing coordinated?"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.645",
       "verified_on": "2026-12-17",
@@ -3644,9 +3644,9 @@
     {
       "id": "lagers-temps-excluded",
       "claim": "Temporary workers are typically excluded from LAGERS membership. [Corrected 2026-12-17: typically excluded from LAGERS when the position does not meet the employer's elected annual hours threshold (confirm with LAGERS; the 'temporary' label alone does not decide it)]",
-      "value": "Retirement: typically excluded from LAGERS when the position does not meet the employer's elected annual hours threshold (confirm with LAGERS; the 'temporary' label alone does not decide it)",
+      "value": "Retirement (Missouri LAGERS): typically excluded from LAGERS when the position does not meet the employer's elected annual hours threshold (confirm with LAGERS; the 'temporary' label alone does not decide it)",
       "match": [
-        "Retirement: typically excluded from LAGERS when the position does not meet the employer's elected annual hours threshold (confirm with LAGERS; the 'temporary' label alone does not decide it)"
+        "Retirement (Missouri LAGERS): typically excluded from LAGERS when the position does not meet the employer's elected annual hours threshold (confirm with LAGERS; the 'temporary' label alone does not decide it)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.600",
       "verified_on": "2026-12-17",
@@ -4008,7 +4008,7 @@
       "match": [
         "Federal rules, such as those for Form I-9, add their own requirements",
         "governments to keep personnel records electronically, with conditions:",
-        "their full retention period (RSMo 109.241(4)), following SOS local-records standards",
+        "their full retention period (Missouri, RSMo 109.241(4)), following SOS local-records standards",
         "Best practice: move to electronic-only where legally permissible. Missouri allows local"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.241",
@@ -4534,7 +4534,7 @@
         "cannot legally function as a peace officer",
         "commissioned peace officers in Missouri, with narrow statutory exceptions (RSMo 590.020.3).",
         "A Peace Officer Standards and Training (POST) peace officer license is required for nearly all",
-        "> ⚠️ A lapsed POST license means the officer (unless a statutory exception applies) cannot legally function as a peace officer."
+        "> ⚠️ A lapsed Missouri POST license means the officer (unless a statutory exception applies) cannot legally function as a peace officer."
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.020",
       "verified_on": "2026-12-17",

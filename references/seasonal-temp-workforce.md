@@ -118,7 +118,7 @@ For summer youth programs and parks/rec:
 |---|---|---|
 | 14–15 | Max 8 hrs/day; 40 hrs/week when school not in session | No hazardous occupations |
 | 16–17 | No hour restrictions | No hazardous occupations (FLSA Hazardous Occupation Orders) |
-| Under 14 | Very limited; effectively not employed in most county roles | Generally prohibited (limited agricultural and statutory exemptions such as newspaper delivery, performing, and parental employment; RSMo 294.021) |
+| Under 14 | Very limited; effectively not employed in most county roles | Generally prohibited (limited agricultural and statutory exemptions such as newspaper delivery, performing, and parental employment; Missouri, RSMo 294.021) |
 
 Missouri child labor law (RSMo Chapter 294) may impose additional restrictions.
 Work certificates are required for 14–15 year olds (RSMo 294.024; separate school-term and summer certificates).
@@ -173,7 +173,7 @@ Under FLSA, unpaid internships in the private sector are very restricted. For go
 
 - Paid interns working <30 hours/week: typically not ACA-eligible
 - Interns in MOU-covered positions: check union contract for applicability
-- Retirement: typically excluded from LAGERS when the position does not meet the employer's elected annual hours threshold (confirm with LAGERS; the 'temporary' label alone does not decide it)
+- Retirement (Missouri LAGERS): typically excluded from LAGERS when the position does not meet the employer's elected annual hours threshold (confirm with LAGERS; the 'temporary' label alone does not decide it)
 
 ---
 

@@ -22,7 +22,7 @@ integration errors.
 |---|---|---|
 | ERISA | Usually applies | Governmental plans are generally exempt (29 U.S.C. 1003(b)(1)) |
 | COBRA | DOL / ERISA | Public Health Service Act; CMS has jurisdiction for state and local government employers |
-| Retirement | 401(k) common | Defined benefit plan (e.g., LAGERS) plus 457(b) deferred comp common |
+| Retirement | 401(k) common | Defined benefit plan (e.g., LAGERS in Missouri) plus 457(b) deferred comp common |
 | Plan changes | Employer decision | Often needs board or commission approval and budget action |
 | Union contracts | Sometimes | Premium share and plan design may be bargained |
 

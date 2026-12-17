@@ -136,7 +136,7 @@ Negotiate SLAs with your vendor:
 | Legal consultation | Basic | Full access |
 | Work-life services | Basic | Child care referrals, elder care |
 | Reporting | Basic utilization | Department-level (anonymous) |
-| Cost (PEPM) | $1.50–$3.00/employee/month | $3.00–$6.00 |
+| Cost (PEPM, market estimate, not sourced) | About $1.50–$3.00/employee/month | About $3.00–$6.00 |
 
 ### EAP Utilization Reports
 
@@ -167,7 +167,7 @@ AI is rapidly entering HR practice. County HR leaders need to evaluate these too
 | Performance review drafting | AI assistants | Manager must review; cannot fully delegate accountability |
 | Pay equity analysis | Workday, Syndio, Trusaic | Useful tool; results must be reviewed by HR + legal |
 | Scheduling optimization | Various | Good for complex shift scheduling; verify FLSA compliance |
-| Benefits recommendation | AI chatbots | Should explain plan terms, not recommend coverage choices (vendor/broker tools may implicate insurance producer licensing, RSMo 375.014) |
+| Benefits recommendation | AI chatbots | Should explain plan terms, not recommend coverage choices (vendor/broker tools may implicate insurance producer licensing; in Missouri, RSMo 375.014) |
 
 ### AI Procurement Checklist for County HR
 

@@ -1,0 +1,30 @@
+{
+  "$comment": "Allowlist for scripts/check-mo-labels.mjs. That lint flags a line in SKILL.md or references/*.md that mentions a Missouri-only term (RSMo, LAGERS, MHRA, MCHR, Sunshine Law, POST, a 1-800-392- number) when neither the line, its table header nor its heading says Missouri or MO. List a line here only when it is a true false positive: the term is used generically and states no Missouri rule. Each entry needs the file, a `match` substring of the flagged line and a `reason`. An entry that stops matching an unlabelled line fails the lint, so remove it when the line changes. Prefer adding a 'Missouri' label to the text over adding an entry here.",
+  "entries": [
+    {
+      "file": "references/public-safety-hr.md",
+      "match": "| Reserve / Part-Time Officer | Variable hours; may be POST certified |",
+      "reason": "Generic: 'POST certified' means certified by whichever state's Peace Officer Standards and Training board applies. No Missouri rule is stated."
+    },
+    {
+      "file": "references/public-safety-hr.md",
+      "match": "| Detention Officer | Often non-sworn but specialized | Separate job profile; check if POST required |",
+      "reason": "Generic: tells the reader to check whether their state's POST board requires certification. No Missouri rule is stated."
+    },
+    {
+      "file": "references/public-safety-hr.md",
+      "match": "Commonly required by state POST rules or agency policy",
+      "reason": "Generic by design: refers to any state's POST rules and sends the reader to their own state's rules and county policy."
+    },
+    {
+      "file": "references/public-safety-hr.md",
+      "match": "| POST certification compliance | 100% of sworn officers current |",
+      "reason": "Generic KPI: share of sworn officers with current state POST certification, whatever the state. No Missouri rule is stated."
+    },
+    {
+      "file": "references/records-management.md",
+      "match": "Professional licenses, POST certs, training records",
+      "reason": "Generic record type (any state's POST certificates) in a records-ownership table. No Missouri rule is stated."
+    }
+  ]
+}

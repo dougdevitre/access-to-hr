@@ -56,8 +56,8 @@ Configure the onboarding business process to assign:
 3. Direct deposit
 4. Form I-9 Section 1 (if using Workday I-9) or link to the I-9 system
 5. Benefits enrollment event (new hire window) — see references/benefits.md
-6. Retirement enrollment (LAGERS or other plan) where the position is eligible
-7. Policy acknowledgments: handbook, harassment policy, computer use, Sunshine Law awareness, safety
+6. Retirement enrollment (LAGERS in Missouri, or other plan) where the position is eligible
+7. Policy acknowledgments: handbook, harassment policy, computer use, Sunshine Law awareness (Missouri), safety
 8. Required training assignments — see references/learning-development.md
 9. Self-identification forms (voluntary): race/ethnicity, disability, veteran status
 
@@ -92,7 +92,7 @@ Configure the onboarding business process to assign:
 ## Rehires and Transfers
 
 - Rehire: check rehire eligibility on the prior termination record; complete a new I-9, or, for a rehire within 3 years of the date the original Form I-9 was completed, use Supplement B of the prior I-9 (USCIS I-9 Central)
-- Internal transfer: Change Job business process, not a new hire; check whether the new position changes FLSA status, union unit or LAGERS eligibility
+- Internal transfer: Change Job business process, not a new hire; check whether the new position changes FLSA status, union unit or LAGERS eligibility (Missouri)
 
 ---
 

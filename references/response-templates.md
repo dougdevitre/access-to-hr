@@ -163,7 +163,7 @@ Rules:
 |---|---|
 | Workday navigation path | Any task done in Workday |
 | Compliance note | Any time legal exposure exists |
-| Government caveat | Civil service, MOU/CBA, position control, Sunshine Law |
+| Government caveat | Civil service, MOU/CBA, position control, Sunshine Law (Missouri) |
 | PII flag | Any report or data export |
 | Next step | Every answer |
 

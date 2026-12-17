@@ -129,9 +129,9 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 - **EEO-4** — historically filed biennially by counties with 100+ employees; the EEOC voted Dec 8, 2026 to rescind it (effective 60 days after Federal Register publication). Confirm status at eeoc.gov before any self-ID campaign
 - **Weingarten rights** — a private-sector NLRA rule; counties are outside the NLRA (29 U.S.C. 152(2)), so a union rep at investigative interviews is usually a right under the MOU or county policy. Check the MOU
 - **Sunshine Law (MO RSMo 610)** — most HR data is open; medical, SSN and home address are generally closable/confidential (RSMo 610.021(5),(13),(14); ADA confidentiality); 3-day response
-- **LAGERS** — contribution rates and reporting requirements vary by benefit tier; coordinate with LAGERS
+- **LAGERS (Missouri)** — contribution rates and reporting requirements vary by benefit tier; coordinate with LAGERS
 - **MHRA** — Missouri Human Rights Act; covers counties and other political subdivisions, and other employers at 6+ employees; compensatory and punitive damages are capped by employer size (2017 amendments); 180-day charge deadline
-- **FEMA documentation** — during disasters, FLSA-compliant timesheets with project codes required for reimbursement
+- **FEMA documentation** — during disasters, Public Assistance labor costs need records of the actual hours worked and the work performed, coded to the FEMA project
 
 > ⚠️ LEGAL NOTE: Educational and operational guidance only. Not legal advice.
   Refer legal questions to county counselor or outside employment counsel.
@@ -146,7 +146,7 @@ When asked to help optimize HR performance, work through these questions:
 2. What are the top 3 manual workarounds (things done on paper or email that should be in Workday)?
 3. Are leave accrual plans in Workday verified against current MOU language?
 4. Are terminated employees promptly removed from Workday security groups?
-5. Are integrations (LAGERS, benefits carriers, Active Directory) monitored and error-free?
+5. Are integrations (LAGERS in Missouri, benefits carriers, Active Directory) monitored and error-free?
 6. Is there a succession plan for every critical position?
 7. When was the last pay equity analysis run?
 

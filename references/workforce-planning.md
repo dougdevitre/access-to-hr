@@ -83,7 +83,7 @@ must follow the rules for temporary assignments and pay.
 
 | Gap | Options |
 |---|---|
-| Retirement wave in one job family | Overlap hiring (budget approval), trainee classifications, knowledge transfer, return-to-work within LAGERS re-employment rules (benefits are suspended on re-employment in a covered position; LAGERS has no published phased retirement program) |
+| Retirement wave in one job family | Overlap hiring (budget approval), trainee classifications, knowledge transfer, return-to-work within Missouri LAGERS re-employment rules (benefits are suspended on re-employment in a covered position; LAGERS has no published phased retirement program) |
 | Hard-to-fill technical jobs | Market pay review (references/compensation.md), apprenticeships, tuition assistance, partnerships with community colleges |
 | High first-year turnover | Onboarding and supervisor fixes (references/onboarding.md), realistic job previews |
 | Grant-funded positions ending | Plan transition or end date early; communicate with employees |
