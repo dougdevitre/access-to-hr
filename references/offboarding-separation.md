@@ -114,7 +114,7 @@ ordinance and each MOU. Check:
 
 ## Unemployment
 
-- Separated employees may apply for unemployment. A protest of a claim must be filed within 10 days of the Division of Employment Security's claim notice, and an appeal of a determination within 30 days (MO DOLIR); always check the date on the notice.
+- Separated employees may apply for unemployment. A protest of a claim must be filed within 10 days of the Missouri Division of Employment Security's claim notice, and an appeal of a determination within 30 days (MO DOLIR); always check the date on the notice.
 - The termination reason code and supporting documents are the record the county will rely on.
 - Unemployment notice: Missouri employers must post statements about unemployment benefit rights where
   workers can readily see them (RSMo 288.130.3); MO DOLIR lists the required poster as "Notice to Workers
@@ -128,8 +128,11 @@ ordinance and each MOU. Check:
 
 - Draft only with county counsel.
 - For employees 40 and older, a release of age discrimination claims has specific timing and
-  disclosure requirements: at least 21 days to consider (45 days in a group exit program, with
-  written disclosures) and 7 days to revoke after signing (29 U.S.C. 626(f)(1)(F)–(H)).
+  disclosure requirements under the OWBPA (29 U.S.C. 626(f)), including at least 21 days to
+  consider the agreement (45 days for a group exit incentive or termination program) and
+  7 days after signing to revoke it (29 U.S.C. 626(f)(1)(F)–(G)). A group program also
+  requires written disclosures, including the job titles and ages of those selected and not
+  selected (29 U.S.C. 626(f)(1)(H)).
 - Board approval may be required for any payment; check county rules.
 - Agreements may be public records under the Missouri Sunshine Law.
 

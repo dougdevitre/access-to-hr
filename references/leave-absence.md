@@ -37,7 +37,7 @@ eligibility decision, the notices and the paper trail.
 | Eligibility notice | Within **5 business days** of the initial request for leave | DOL Fact Sheet #28D |
 | Rights and responsibilities notice | Each time an eligibility notice is given | DOL Fact Sheet #28D |
 | Designation notice | Within **5 business days** of having enough information to decide, absent extenuating circumstances | DOL Fact Sheet #28D |
-| Medical certification | Employee's time to return it | 15 calendar days after the employer's request, unless not practicable despite diligent, good-faith efforts (29 CFR 825.305(b)) |
+| Medical certification | Employee returns it generally within **15 calendar days** after the employer's request | 29 CFR 825.305(b); later only if not practicable despite the employee's diligent, good-faith efforts, or if the employer allows more time |
 
 **Most common county failure:** leave is approved by a supervisor, nobody sends the
 designation notice, and the time is never counted as FMLA. Make the Workday leave request
@@ -65,8 +65,8 @@ route to HR before approval.
 Choose one method and apply it to everyone: calendar year, fixed year, rolling forward from
 first use, or rolling backward. Rolling backward is hardest to game and hardest to explain;
 configure it in Workday rather than tracking it by hand. Changing methods requires at least
-60 days' notice to all employees, and employees keep the full benefit of 12 weeks under whichever
-method is better for them during the transition (29 CFR 825.200(d)).
+60 days' notice to all employees (29 CFR 825.200(d)), and employees keep the full benefit of 12 weeks
+under whichever method is better for them during the transition.
 
 ---
 
@@ -110,9 +110,12 @@ mirror all three.
 
 - **Paid sick time:** the Missouri earned paid sick time requirement ended August 28, 2025
   (HB 567). County policy and MOUs now control.
-- **Military, jury, voting, crime-victim and domestic violence leave:** see the Missouri leave
-  table in references/missouri-specific.md (RSMo 105.270, 494.460, 115.639, 595.209,
-  285.625–285.670).
+- **Military, jury, voting, crime-victim and domestic violence leave:** paid military leave for
+  public employees is RSMo 105.270; jury-service protection is RSMo 494.460; time off to vote is
+  RSMo 115.639; crime victim and witness protections are RSMo 595.209; domestic and sexual
+  violence leave (VESSA) is RSMo 285.625–285.670. See the Missouri leave table in
+  references/missouri-specific.md, and route questions about how they apply to a specific
+  employee to the county counselor.
 
 ---
 
@@ -131,7 +134,7 @@ mirror all three.
 
 ## Sources
 
-Checked 2026-10-23.
+Checked 2026-10-23; entries dated 2026-12-17 were read on that date.
 
 - DOL, Family and Medical Leave (FMLA): https://www.dol.gov/general/topic/benefits-leave/fmla
 - DOL, Fact Sheet #28 (FMLA): https://www.dol.gov/agencies/whd/fact-sheets/28-fmla
@@ -140,9 +143,7 @@ Checked 2026-10-23.
 - EEOC, What You Should Know About the Pregnant Workers Fairness Act: https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act
 - DOL, Fact Sheet #73, FLSA Protections to Pump at Work: https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers
 - MO DOLIR, Wages, Hours & Dismissal Rights FAQ: https://labor.mo.gov/faq/topic/wages-hours-dismissal-rights
-
 - RSMo 105.270 (military leave, public employees), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.270
 - RSMo 285.630 (VESSA leave), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.630
-
 - 29 CFR 825.305 (FMLA certification), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=305&year=mostrecent
 - 29 CFR 825.200 (FMLA leave year), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=200&year=mostrecent

@@ -17,7 +17,7 @@ that nobody forecast.
 | Base pay by position | Workday positions + current pay; vacant positions at budgeted step | Reconcile to Finance position control |
 | Scheduled increases | Step increases, MOU increases, merit pool | Effective dates matter — partial-year cost |
 | Overtime | Prior 3 years by department, adjusted for vacancies and events | Separate public safety |
-| Employer taxes | Social Security/Medicare where applicable, unemployment | `[VERIFY: whether your county participates in Social Security (via a Section 218 agreement, or mandatory coverage since July 2, 1991 for employees not in a qualifying public retirement system)]` Missouri's Section 218 agreement law is RSMo 105.300–105.430 |
+| Employer taxes | Social Security/Medicare where applicable, unemployment | Check whether your county participates in Social Security (via a Section 218 agreement, or mandatory coverage since July 2, 1991 for employees not in a qualifying public retirement system) `[CHECK LOCALLY: your county's Section 218 coverage — payroll/tax advisor]`. Missouri's Section 218 agreement law is RSMo 105.300–105.430 |
 | Retirement | LAGERS (**Missouri**) or other plan employer rate × covered payroll | Rates set by the plan; confirm each year. LAGERS (Missouri Local Government Employees' Retirement System, RSMo 70.605) — its board certifies each employer's contribution annually, payable in the employer's next fiscal year that begins six months or more after certification; the year-over-year increase is capped at one percentage point of covered payroll, except increases from a public-safety election under RSMo 70.631 (RSMo 70.730.6, 70.631.3) |
 | Health and other benefits | Employer premium share × enrolled tiers | Use renewal rates; plan for mid-year changes |
 | Workers' compensation | Pool or carrier premium | See references/workers-compensation.md |
@@ -137,4 +137,5 @@ Checked 2026-12-17.
 - RSMo 70.605 (Missouri Local Government Employees' Retirement System created), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.605
 - RSMo 70.730 (LAGERS employer contributions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.730
 - RSMo 105.300 (Definitions (Social Security coverage of public employees)), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.300
+- RSMo 105.310 (Section 218 agreement with the federal government, sections 105.300 to 105.430), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.310
 - RSMo 70.631 (Addition of public safety personnel members to the system, how), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.631

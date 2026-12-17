@@ -20,7 +20,7 @@ integration errors.
 
 | Topic | Private employer | County government |
 |---|---|---|
-| ERISA | Usually applies | Governmental plans, including plans a county maintains for its employees, are exempt from ERISA Title I (29 U.S.C. 1003(b)(1); "governmental plan" defined at 29 U.S.C. 1002(32)) |
+| ERISA | Usually applies | Governmental plans are generally exempt (29 U.S.C. 1003(b)(1)): ERISA Title I does not cover plans a county maintains for its employees ("governmental plan" defined at 29 U.S.C. 1002(32)) |
 | COBRA | DOL / ERISA | Public Health Service Act; CMS has jurisdiction for state and local government employers |
 | Retirement | 401(k) common | Defined benefit plan (e.g., LAGERS) plus 457(b) deferred comp common |
 | Plan changes | Employer decision | Often needs board or commission approval and budget action |
@@ -43,7 +43,7 @@ Per the CMS COBRA fact sheet:
 | Administrator → beneficiaries | Within 14 days after the administrator receives notice |
 | Beneficiary notice of divorce or similar event | Within 60 days |
 | First premium | Within 45 days after the COBRA election |
-| Election period | At least 60 days, ending no earlier than 60 days after the later of loss of coverage or the election notice (42 U.S.C. 300bb-5(1)) |
+| Election period | At least 60 days, ending no earlier than 60 days after the later of loss of coverage or the date of the election notice (42 U.S.C. 300bb-5(a)(1)); not stated on the CMS fact sheet |
 
 ### COBRA in Workday
 
@@ -65,7 +65,7 @@ Per the CMS COBRA fact sheet:
 | Item | Rule | Source |
 |---|---|---|
 | Applicable large employer (ALE) | At least 50 full-time employees, including full-time equivalents, on average in the prior year | IRS ALE Information Center |
-| Full-time employee | An average of at least 30 hours of service per week in a calendar month (130 hours of service in a month is treated as the monthly equivalent) | 26 CFR 54.4980H-1(a)(21) |
+| Full-time employee | Averages at least 30 hours/week or 130 hours/month | 26 CFR 54.4980H-1(a)(21) (an average of at least 30 hours of service per week in a calendar month; 130 hours of service in a month is treated as the monthly equivalent) |
 | Reporting | Form 1094-C (transmittal) and Form 1095-C (per employee) | IRS ALE Information Center |
 | Due dates | For 2026 coverage: furnish Form 1095-C to full-time employees by March 2, 2027; file with the IRS by March 1, 2027 on paper or March 31, 2027 electronically. The instructions also describe an alternative: a website notice plus furnishing on request. Check the instructions for which individuals it covers. | IRS Instructions for Forms 1094-C and 1095-C (2026) |
 | Affordability percentage | 9.96% of household income for plan years beginning in 2026. Updated every year: check the next Revenue Procedure before open enrollment. | IRS Rev. Proc. 2025-25 |
@@ -124,9 +124,9 @@ employment status. Employees request changes in Workday (Me > Benefits > Change 
 
 - Coordinate eligibility on hire: positions that meet the county's LAGERS membership rule must
   be flagged in Workday (the county elects a minimum of 1,500, 1,250 or 1,000 service hours
-  per year for membership eligibility). Positions at or above the county's election in a covered
-  department must be covered; use the county's own election. Vesting is 5 years (60 months) of
-  credited service.
+  per year for membership eligibility). Per LAGERS, a position that requires work above the
+  county's annual-hours election in a covered department must be covered; use the county's own
+  election. Vesting is 5 years (60 months) of credited service.
 - Report covered wages accurately each period; check the LAGERS integration for errors
 - Do not quote benefit estimates; refer employees to LAGERS
 - Retirement timing affects final pay and leave payout — see references/offboarding-separation.md
@@ -134,7 +134,7 @@ employment status. Employees request changes in Workday (Me > Benefits > Change 
 ### Deferred Compensation (457(b))
 
 - 2026 limits for governmental 457(b) plans: $24,500 elective deferral; $8,000 age-50+ catch-up
-  ($32,500 total); $11,250 catch-up instead for ages 60–63. Limits change every year; the IRS
+  ($32,500 total); $11,250 catch-up instead for ages 60–63. Annual contribution limits change each year; the IRS
   usually announces the next year's figures in the fall. Update Workday deduction limits each January.
 - Vendor handles investments; HR handles payroll deduction setup and eligibility
 

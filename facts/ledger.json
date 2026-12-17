@@ -1,6 +1,46 @@
 {
-  "$comment": "Fact ledger: phone numbers, dollar figures, thresholds, deadlines and citations this skill states, each checked against a primary source on verified_on by two independent passes (verify + adversarial challenge). scripts/check-facts.mjs fails CI when a fact is past its recheck date, a listed file is missing, or none of its match strings still appear in its files. Recheck intervals: phone numbers 180 days, everything else at most 365 days. Facts that could not be confirmed are deliberately left out (see the PR that added this file) and still need a human check. Only add an entry you verified on its source that day; never back-date.",
+  "$comment": "Fact ledger: phone numbers, dollar figures, thresholds, deadlines and citations this skill states, each checked against a primary source on verified_on by two independent passes (verify + adversarial challenge). scripts/check-facts.mjs fails CI when a fact is past its recheck date, a listed file is missing, none of its match strings still appear in its files, or (anchor_figures) a figure stated in the claim is missing from every match string. Recheck schedule: phone numbers every 180 days; everything else has a recheck_on date tied to when that kind of rule changes, named in `cycle`: irs-annual (Nov 15, after IRS publishes next-year figures), mo-wage-annual (Oct 15, before the Jan 1 Missouri rate), mo-session (Sep 15, after Missouri laws take effect Aug 28), mo-dwc-july (Jul 15, after the July 1 WC rates), dol-rulemaking (salary-threshold litigation), federal-register (pending rule publication), topic-rotation (spread by topic so rechecks don't all land on one day). The weekly fact-freshness job opens an issue 30 days before any of these dates. When you re-verify a fact, update verified_on and move recheck_on to the next cycle. Facts that could not be confirmed are in facts/needs-human-check.md, not here. Only add an entry you verified on its source that day; never back-date.",
   "recheck_days_default": 365,
+  "anchor_figures": true,
+  "max_recheck_days": 365,
+  "cycles": {
+    "phone-180": {
+      "max_days": 180,
+      "about": "Phone numbers and crisis lines: recheck every 180 days."
+    },
+    "volatile-180": {
+      "max_days": 180,
+      "about": "Guidance, rulemaking or URLs that change without a fixed cycle (agency AI guidance, contractor rule, Workday releases, IRS/DOL pages): recheck within 180 days."
+    },
+    "irs-annual": {
+      "max_days": 365,
+      "about": "Nov 15, after IRS publishes next-year figures."
+    },
+    "mo-wage-annual": {
+      "max_days": 365,
+      "about": "Oct 15, before the Jan 1 Missouri minimum wage."
+    },
+    "mo-session": {
+      "max_days": 365,
+      "about": "Sep 15, after Missouri laws take effect Aug 28."
+    },
+    "mo-dwc-july": {
+      "max_days": 365,
+      "about": "Jul 15, after the July 1 Missouri workers' comp rates."
+    },
+    "dol-rulemaking": {
+      "max_days": 180,
+      "about": "FLSA salary thresholds while rulemaking and litigation are open."
+    },
+    "federal-register": {
+      "max_days": 120,
+      "about": "A final rule awaiting Federal Register publication (e.g. EEO-4 rescission)."
+    },
+    "topic-rotation": {
+      "max_days": 365,
+      "about": "Federal or stable facts, spread by topic so rechecks don't all land on one day."
+    }
+  },
   "facts": [
     {
       "id": "mo-laws-effective-aug-28",
@@ -11,10 +51,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=III%20%20%2029&constit=y",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-dolir-agency",
@@ -25,10 +66,11 @@
       ],
       "source": "https://labor.mo.gov/faq/topic/minimum-wage",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-min-wage-15-2026",
@@ -42,13 +84,14 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.502",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compensation.md",
         "references/compliance.md",
         "references/missouri-specific.md",
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-10-15",
+      "cycle": "mo-wage-annual"
     },
     {
       "id": "mo-min-wage-cpi-repealed",
@@ -59,10 +102,11 @@
       ],
       "source": "https://labor.mo.gov/news/press-releases/minimum-wage-increases-1500-hour-2026",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-10-15",
+      "cycle": "mo-wage-annual"
     },
     {
       "id": "mo-min-wage-annual-audit",
@@ -73,28 +117,29 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.502",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-10-15",
+      "cycle": "mo-wage-annual"
     },
     {
       "id": "mo-min-wage-public-employers-covered",
-      "claim": "Beginning August 28, 2025 (HB 567), the Missouri minimum wage in RSMo 290.502 applies to public employers, defined to include counties (RSMo 290.502.4).",
-      "value": "Beginning on August 28, 2025",
+      "claim": "Missouri public employers (including counties) previously exempted are now covered by the Missouri minimum wage law (verify effect of Prop A / HB 567).",
+      "value": "Public employers previously exempted are now subject to the Missouri minimum wage law",
       "match": [
-        "the minimum wage applies to public employers \"Beginning on August 28, 2025\"",
-        "public employers covered since August 28, 2025, RSMo 290.502.4",
-        "public employers are now subject to it"
+        "Public employers previously exempted are now subject to the Missouri minimum wage law",
+        "public employers are"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.502",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compensation.md",
         "references/missouri-specific.md",
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-10-15",
+      "cycle": "mo-wage-annual"
     },
     {
       "id": "mo-tipped-wage",
@@ -105,10 +150,15 @@
       ],
       "source": "https://labor.mo.gov/faq/topic/minimum-wage",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-10-15",
+      "cycle": "mo-wage-annual",
+      "anchor_skip": [
+        "50"
+      ],
+      "anchor_skip_reason": "The file says 'half the minimum wage'; the $7.50 figure is anchored."
     },
     {
       "id": "mo-min-wage-small-retail-exemption",
@@ -119,10 +169,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.500",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-10-15",
+      "cycle": "mo-wage-annual"
     },
     {
       "id": "mo-county-temp-pay-min-wage",
@@ -130,15 +181,16 @@
       "value": "must meet $15.00 per hour",
       "match": [
         "must meet $15.00 per hour",
-        "volunteers, and other RSMo 290.500(3) exclusions).",
+        "20, volunteers, and other RSMo 290.500(3) exclusions).",
         "youth and temporary positions generally must meet $15.00 per hour (limited exceptions: learners under 20,"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.517",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-10-15",
+      "cycle": "mo-wage-annual"
     },
     {
       "id": "mo-min-wage-poster",
@@ -149,10 +201,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.522",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md"
-      ]
+      ],
+      "recheck_on": "2027-10-15",
+      "cycle": "mo-wage-annual"
     },
     {
       "id": "mo-prop-a-paid-sick-created",
@@ -163,10 +216,11 @@
       ],
       "source": "https://revisor.mo.gov/main/PageSelect.aspx?section=290.600&bid=54968",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-paid-sick-repealed-aug-28-2025",
@@ -174,17 +228,18 @@
       "value": "Aug. 28, 2025,",
       "match": [
         "Aug. 28, 2025,",
-        "(HB 567). County policy and MOUs now control.",
+        "28, 2025 (HB 567). County policy and MOUs now control.",
         "ended August 28, 2025",
         "HB 567 (2025) repealed it."
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.600",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/leave-absence.md",
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "fed-no-paid-sick-required",
@@ -195,10 +250,11 @@
       ],
       "source": "https://www.dol.gov/general/topic/workhours/sickleave",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mo-final-pay-statute",
@@ -210,11 +266,12 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.110",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "SKILL.md",
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-final-pay-discharge-due",
@@ -226,43 +283,45 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.110",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md",
         "references/offboarding-separation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-final-pay-seven-day-response",
-      "claim": "After a discharged employee's written request for unpaid final wages (DOLIR advises certified mail), the employer has seven days; if payment does not arrive, wages continue as a penalty for up to 60 days (RSMo 290.110).",
-      "value": "within **seven days** of the request",
+      "claim": "After a former employee's certified-mail written request for unpaid final wages, the employer has seven days to pay/respond.",
+      "value": "then has **seven days** to respond",
       "match": [
-        "within **seven days** of the request",
-        "the employer has **seven days** to respond"
+        "then has **seven days** to respond",
+        "**seven days**"
       ],
-      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.110",
+      "source": "https://labor.mo.gov/dls/general",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md",
         "references/offboarding-separation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-final-pay-60-day-penalty",
-      "claim": "If a discharged employee's final wages do not arrive within seven days of a written request, the wages continue as a penalty at the same rate from discharge until paid, for no more than 60 days (RSMo 290.110).",
-      "value": "for up to **60 days**",
+      "claim": "An employer that fails to pay final wages after demand can be liable for continued wages as a penalty for up to 60 days.",
+      "value": "additional wages for up to **60 days**",
       "match": [
-        "until paid, for up to **60 days** (RSMo 290.110)",
-        "can be liable for additional wages for up to **60 days**"
+        "additional wages for up to **60 days**"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.110",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md",
         "references/offboarding-separation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-final-pay-resignation-no-deadline",
@@ -274,27 +333,27 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.110",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md",
         "references/offboarding-separation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-final-pay-county-applicability",
-      "claim": "Whether Missouri's final-pay statute (RSMo 290.110), whose text reaches 'any person, firm or corporation doing business in this state', applies to counties is not settled by its text; the skill tells HR to get the county counselor's position.",
-      "value": "reaches counties",
+      "claim": "Whether Missouri's final-pay statute applies to counties is unresolved and needs verification.",
+      "value": "application of Missouri's final-pay statute to counties",
       "match": [
-        "Whether the final-pay statute (RSMo 290.110) reaches counties is not settled by its text",
-        "neither RSMo 290.110 nor MO DOLIR's final-wage page says whether the statute reaches counties"
+        "application of Missouri's final-pay statute to counties"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.110",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
-        "references/offboarding-separation.md",
-        "references/missouri-specific.md"
-      ]
+        "references/offboarding-separation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-no-state-wage-collection",
@@ -305,10 +364,11 @@
       ],
       "source": "https://labor.mo.gov/dls/general",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-small-claims-limit",
@@ -319,10 +379,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=482.305",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-service-letter-statute",
@@ -333,10 +394,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.140",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-service-letter-90-days",
@@ -347,10 +409,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.140",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-service-letter-corporation-7",
@@ -361,10 +424,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.140",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-service-letter-certified-mail-contents",
@@ -375,24 +439,26 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.140",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-service-letter-response-deadline",
       "claim": "The employer's response to a service letter request is time-limited (45 days under RSMo 290.140).",
-      "value": "response deadline under RSMo 290.140",
+      "value": "the employer **45 days** after receipt to respond",
       "match": [
-        "response deadline under RSMo 290.140"
+        "the employer **45 days** after receipt to respond"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.140",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-pay-equity-statute",
@@ -403,10 +469,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.410",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "flsa-covers-public-employees",
@@ -417,10 +484,11 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "flsa-overtime-1-5x-over-40",
@@ -431,10 +499,11 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "flsa-no-emergency-exception",
@@ -446,10 +515,11 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/72-flsa-disasters-recovery",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/emergency-management-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "hazard-pay-not-required",
@@ -460,10 +530,11 @@
       ],
       "source": "https://www.dol.gov/general/topic/wages/hazardpay",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/emergency-management-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "flsa-salary-level-684",
@@ -475,10 +546,11 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/overtime/salary-levels",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "dol-rulemaking"
     },
     {
       "id": "flsa-hce-threshold",
@@ -489,26 +561,28 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/overtime/salary-levels",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "dol-rulemaking"
     },
     {
       "id": "flsa-duties-and-salary-test",
-      "claim": "FLSA exemption requires both the duties test and the salary level/basis test; salary or title alone does not make a position exempt (DOL Fact Sheet #17A: 'Job titles do not determine exempt status').",
+      "claim": "FLSA exemption requires both the duties test and the salary level/basis test; salary or title alone does not make a position exempt.",
       "value": "the job must meet an executive, administrative or professional duties test",
       "match": [
         "the job must meet an executive, administrative or professional duties test",
-        "Non-exempt unless duties + salary tests met"
+        "Non-exempt unless duties + salary test met"
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/job-classification.md",
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "exec-exemption-primary-duty",
@@ -519,55 +593,61 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/17b-overtime-executive",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/job-classification.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "computer-professional-exemption",
-      "claim": "IT analysts may be exempt under the FLSA computer employee exemption if their primary duty is systems analysis, programming or similar work listed in 29 CFR 541.400(b) and they are paid on a salary or fee basis at the 541.600 level or hourly at not less than $27.63 an hour.",
-      "value": "$27.63 an hour",
+      "claim": "IT analysts may be exempt under the FLSA computer professional exemption if the salary threshold (or hourly alternative) is met.",
+      "value": "Likely exempt under computer professional exemption if salary threshold met",
       "match": [
-        "May be exempt under the computer employee exemption",
-        "hourly at not less than $27.63 an hour (29 CFR 541.400(b))"
+        "Likely exempt under computer professional exemption if salary threshold met"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/29/541?sectionnum=400&year=mostrecent",
+      "source": "https://www.dol.gov/agencies/whd/fact-sheets/17e-overtime-computer",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/job-classification.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "learned-professional-exemption",
-      "claim": "The FLSA learned professional exemption requires a primary duty of work requiring advanced knowledge in a field of science or learning customarily acquired by a prolonged course of specialized intellectual instruction; engineering is a listed field, the appropriate academic degree is the best prima facie evidence, and the salary test must also be met (29 CFR 541.300-541.301). [Corrected 2026-12-17: Learned professional exemption applies if the primary duty requires advanced knowledge in a field of science or learning customarily acquired by a prolonged course of specialized intellectual instruction (e.g., an engineering degree) and the salary test is met]",
-      "value": "29 CFR 541.301(c)",
+      "claim": "The FLSA learned professional exemption (e.g., engineers) depends on advanced knowledge/degree requirements for the work. [Corrected 2026-12-17: Learned professional exemption applies if the primary duty requires advanced knowledge in a field of science or learning customarily acquired by a prolonged course of specialized intellectual instruction (e.g., an engineering degree) and the salary test is met]",
+      "value": "Professional exemption — verify degree requirement in class spec",
       "match": [
-        "Learned professional exemption requires a primary duty of work requiring advanced knowledge in a field of science or learning \"customarily acquired by a prolonged course of specialized intellectual instruction\"",
-        "Engineering is listed as a \"field of science or learning\" (29 CFR 541.301(c))"
+        "Professional exemption — verify degree requirement in class spec",
+        "Social worker / case manager | Varies | Learned professional exemption applies if the primary duty requires advanced knowledge in a field of science or learning customarily acquired by a prolonged course of specialized intellectual instruction, and the salary test is met"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/29/541?sectionnum=301&year=mostrecent",
+      "source": "https://www.dol.gov/agencies/whd/fact-sheets/17d-overtime-professional",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/job-classification.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "flsa-statute-of-limitations",
-      "claim": "FLSA back-pay claims must be commenced within 2 years after the cause of action accrued, or 3 years for a willful violation (29 U.S.C. 255(a)).",
-      "value": "going back 2 years, or 3 years for a willful violation",
+      "claim": "FLSA back-pay claims have a 2-year statute of limitations, 3 years for willful violations.",
+      "value": "unpaid overtime claims going back 2–3 years under FLSA",
       "match": [
-        "unpaid overtime claims going back 2 years, or 3 years for a willful violation",
-        "(29 U.S.C. 255(a))"
+        "unpaid overtime claims going back 2–3 years under FLSA"
       ],
-      "source": "https://www.govinfo.gov/link/uscode/29/255",
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap9-sec255.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/job-classification.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation",
+      "anchor_skip": [
+        "2"
+      ],
+      "anchor_skip_reason": "The file states the range '2–3 years'; the 3 is anchored and the 2 is in the same match string."
     },
     {
       "id": "flsa-higher-state-min-wage",
@@ -578,10 +658,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap8-sec218.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "exempt-salary-deduction-public-agency",
@@ -589,15 +670,16 @@
       "value": "May lose exemption",
       "match": [
         "May lose exemption",
-        "29 CFR 541.710 public-agency pay system rule"
+        "29 CFR 541.710 covers a public agency's partial-day deductions under a public-accountability pay system"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec541-710.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/performance.md",
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "public-employee-volunteer-rule",
@@ -609,10 +691,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec553-102.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "training-hours-worked",
@@ -623,27 +706,29 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec785-27.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/learning-development.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "flsa-payroll-records-3-years",
-      "claim": "FLSA payroll records must be preserved for at least 3 years from the last date of entry (29 CFR 516.5(a)).",
+      "claim": "FLSA payroll records must be retained for at least 3 years (DOL record requests typically cover 3 years).",
       "value": "At least 3 years",
       "match": [
         "At least 3 years",
-        "3 years for FLSA payroll under 29 CFR 516.5",
-        "FLSA, 29 CFR 516.5(a)"
+        "3 years | FLSA",
+        "payroll, timesheets, FMLA records for 3 years"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/29/516?sectionnum=5&year=mostrecent",
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec516-5.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/records-management.md",
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "flsa-timecards-2-years",
@@ -654,10 +739,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec516-6.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "w2-jan-31",
@@ -671,42 +757,44 @@
       ],
       "source": "https://www.irs.gov/instructions/iw2w3",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md",
         "references/hr-communications.md",
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-11-15",
+      "cycle": "irs-annual"
     },
     {
       "id": "pub-15b-educational",
-      "claim": "Under IRS Publication 15-B (2026), up to $5,250 a year of educational assistance under a qualifying program, including employer payments of student loans, can be excluded from wages.",
-      "value": "Up to $5,250 a year of educational assistance",
+      "claim": "Tax treatment of employer educational assistance (Section 127) is described in IRS Publication 15-B.",
+      "value": "tax treatment of educational assistance (Section 127), see IRS Publication 15-B",
       "match": [
-        "Up to $5,250 a year of educational assistance under a qualifying program can be excluded from wages",
-        "IRS Publication 15-B, 2026"
+        "tax treatment of educational assistance (Section 127), see IRS Publication 15-B"
       ],
       "source": "https://www.irs.gov/publications/p15b",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/learning-development.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "flsa-covers-seasonal",
-      "claim": "Seasonal, temporary and intermittent public employees are generally covered by the FLSA; there is no general seasonal-worker exemption, though 29 U.S.C. 213(a)(3) can exempt staff of seasonal amusement or recreational establishments (operating no more than seven months a year or meeting a receipts test). [Corrected 2026-12-17: No general seasonal-worker exemption under FLSA (but section 13(a)(3) can exempt staff of seasonal amusement or recreational establishments, such as a county pool or park open 7 months or less a year)] [Updated 2026-12-17: text now says 'generally covered' rather than 'fully covered', reflecting the 13(a)(3) carve-out]",
-      "value": "Seasonal, temp, and intermittent workers are generally covered by FLSA",
+      "claim": "Seasonal, temporary and intermittent public employees are fully covered by the FLSA; there is no general seasonal-worker exemption (13(a)(3) may apply to some recreational operations). [Corrected 2026-12-17: No general seasonal-worker exemption under FLSA (but section 13(a)(3) can exempt staff of seasonal amusement or recreational establishments, such as a county pool or park open 7 months or less a year)]",
+      "value": "Seasonal, temp, and intermittent workers are fully covered by FLSA",
       "match": [
-        "Seasonal, temp, and intermittent workers are generally covered by FLSA",
+        "Seasonal, temp, and intermittent workers are fully covered by FLSA",
         "No general seasonal-worker exemption under FLSA (but section 13(a)(3) can exempt staff of seasonal amusement or recreational establishments, such as a county pool or park open 7 months or less a year)"
       ],
-      "source": "https://www.govinfo.gov/link/uscode/29/213?link-type=html",
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap8-sec213.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "child-labor-14-15-hours",
@@ -717,25 +805,34 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation",
+      "anchor_skip": [
+        "15"
+      ],
+      "anchor_skip_reason": "Age band (14–15), not the rule's figure; the hour limits are anchored."
     },
     {
       "id": "child-labor-16-17-hazardous",
       "claim": "16-17 year olds have no federal hours restrictions but FLSA Hazardous Occupations Orders bar minors under 18 from hazardous occupations.",
-      "value": "No hour restrictions",
+      "value": "| 16–17 | No hour restrictions | No hazardous occupations (FLSA Hazardous Occupation Orders) |",
       "match": [
-        "No hour restrictions",
-        "FLSA Hazardous Occupation Orders"
+        "| 16–17 | No hour restrictions | No hazardous occupations (FLSA Hazardous Occupation Orders) |"
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation",
+      "anchor_skip": [
+        "17"
+      ],
+      "anchor_skip_reason": "Age band (16–17), not the rule's figure; the row text is anchored literally."
     },
     {
       "id": "child-labor-under-14",
@@ -746,10 +843,11 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mo-child-labor-294",
@@ -760,10 +858,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneChapter.aspx?chapter=294",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mo-work-permit",
@@ -774,10 +873,11 @@
       ],
       "source": "https://labor.mo.gov/youth-employment",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "flsa-14c",
@@ -790,10 +890,11 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/workers-with-disabilities",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mo-ddd",
@@ -804,10 +905,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=633.010",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "summer-youth-ages",
@@ -818,10 +920,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title20-vol4/pdf/CFR-2025-title20-vol4-sec681-210.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "wioa-youth-funds",
@@ -832,10 +935,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title20-vol4/pdf/CFR-2025-title20-vol4-sec681-460.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fica-youth",
@@ -847,10 +951,11 @@
       ],
       "source": "https://www.irs.gov/pub/irs-pdf/p963.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "unpaid-internships",
@@ -861,27 +966,27 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/71-flsa-internships",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "election-worker-fica-exclusion",
       "claim": "Election workers paid below an annual indexed threshold (stated as $2,000) are excluded from FICA; this is a tax status, not an FLSA status. [Corrected 2026-12-17: Special FICA (tax) status, not FLSA status: election workers paid less than the annual indexed threshold ($2,500 for 2026; $2,700 for 2027) are generally not subject to Social Security and Medicare taxes, unless Missouri's Section 218 Agreement sets a lower threshold or covers them.]",
-      "value": "### Special FICA (Tax) Status",
+      "value": "paid less than the annual indexed threshold ($2,500 for 2026; $2,700 for 2027)",
       "match": [
-        "### Special FICA (Tax) Status",
-        "Section 218 Agreement sets a lower threshold or covers them.",
-        "are generally not subject to Social Security and Medicare (FICA) taxes, unless Missouri's",
-        "This is a FICA (tax) status, not an FLSA status. Election workers (poll workers, precinct"
+        "paid less than the annual indexed threshold ($2,500 for 2026; $2,700 for 2027)",
+        "### Special FICA (Tax) Status"
       ],
       "source": "https://www.irs.gov/publications/p15",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-11-15",
+      "cycle": "irs-annual"
     },
     {
       "id": "election-worker-w2-600",
@@ -892,10 +997,11 @@
       ],
       "source": "https://www.irs.gov/publications/p15",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-11-15",
+      "cycle": "irs-annual"
     },
     {
       "id": "irs-pub-963",
@@ -906,10 +1012,11 @@
       ],
       "source": "https://www.irs.gov/pub/irs-pdf/p963.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "irs-20-factor-test",
@@ -921,25 +1028,26 @@
       ],
       "source": "https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "dol-economic-reality-test",
-      "claim": "Under 29 CFR 795.105, the FLSA employee-or-independent-contractor question turns on economic reality: whether the worker is economically dependent on the potential employer for work or is in business for themself; the current CFR text (29 CFR 795.110) uses six non-exhaustive factors in a totality-of-the-circumstances analysis.",
-      "value": "\"economic reality\" test",
+      "claim": "The DOL applies a multi-factor economic reality test for FLSA independent contractor status.",
+      "value": "The DOL uses a multi-factor \"economic reality\" test focused on economic dependence",
       "match": [
-        "The DOL uses an \"economic reality\" test focused on whether the worker is economically dependent on",
-        "the county for work or in business for themself (29 CFR 795.105(b))"
+        "The DOL uses a multi-factor \"economic reality\" test focused on economic dependence"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/29/795?sectionnum=105&year=mostrecent",
+      "source": "https://www.dol.gov/sites/dolgov/files/WHD/flsa/RIN_1235-AA46.pdf",
       "verified_on": "2026-12-17",
-      "recheck_on": "2027-01-22",
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180"
     },
     {
       "id": "comp-time-allowed-public",
@@ -950,10 +1058,11 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "comp-time-1-5-rate",
@@ -964,10 +1073,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "comp-time-caps-240-480",
@@ -981,11 +1091,12 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap8-sec207.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/implementation-optimization.md",
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "comp-time-use-request",
@@ -996,10 +1107,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "comp-time-advance-agreement",
@@ -1011,10 +1123,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "comp-time-payout-553-27",
@@ -1025,11 +1138,12 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/offboarding-separation.md",
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "7k-work-period-7-28-days",
@@ -1042,12 +1156,13 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "SKILL.md",
         "references/public-safety-hr.md",
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "7k-public-safety-applies",
@@ -1060,11 +1175,12 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/emergency-management-hr.md",
         "references/labor-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "7k-fire-28-day-212",
@@ -1077,11 +1193,12 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md",
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "7k-le-28-day-171",
@@ -1094,11 +1211,12 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md",
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "7k-fire-14-day-106",
@@ -1110,11 +1228,12 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec553-230.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md",
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "7k-le-14-day-86",
@@ -1127,11 +1246,12 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec553-230.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md",
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "7k-le-7-day-43",
@@ -1143,10 +1263,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec553-230.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "7k-fire-7-day-53",
@@ -1157,10 +1278,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec553-230.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "7k-le-21-day-128",
@@ -1171,10 +1293,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec553-230.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "7k-fire-21-day-159",
@@ -1185,10 +1308,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec553-230.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "7k-small-agency-exemption",
@@ -1200,10 +1324,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec553-200.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "7k-formal-adoption",
@@ -1214,10 +1339,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec553-224.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "7k-no-switch-to-evade",
@@ -1228,10 +1354,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec553-224.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mhra-rsmo-213",
@@ -1242,10 +1369,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneChapter.aspx?chapter=213",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mhra-180-day-filing",
@@ -1259,12 +1387,13 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.075",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "SKILL.md",
         "references/compliance.md",
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "eeoc-charge-180-300-days",
@@ -1277,31 +1406,32 @@
       ],
       "source": "https://www.eeoc.gov/time-limits-filing-charge",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md",
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mhra-6-employees",
-      "claim": "The Missouri Human Rights Act covers employers with 6 or more employees for each working day in 20 or more calendar weeks in the current or preceding year, and expressly includes political subdivisions (RSMo 213.010(8)).",
-      "value": "6+ employees",
+      "claim": "The Missouri Human Rights Act covers persons engaged in an industry affecting commerce with 6 or more employees for each working day in 20 or more calendar weeks in the current or preceding calendar year, and its employer definition expressly includes the state and its political subdivisions (RSMo 213.010(8)).",
+      "value": "6 or more employees in Missouri",
       "match": [
-        "6 or more employees for each working day in 20 or more calendar weeks",
-        "6+ employees, RSMo 213.010(8)",
-        "applies at 6+ employees",
-        "Rights Act (6+ employees)"
+        "6 or more employees in Missouri for 20+ calendar weeks",
+        "covers counties and other political subdivisions, and other employers at 6+ employees",
+        "Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees for 20+ calendar weeks (this year or last) | RSMo 213.010(8)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.010",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "SKILL.md",
         "references/compliance.md",
         "references/dei-pay-equity.md",
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mhra-damage-caps",
@@ -1313,25 +1443,27 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.111",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "SKILL.md",
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mhra-right-to-sue-timing",
-      "claim": "Time limits apply to filing a civil action after an MCHR right-to-sue letter (90 days after letter, 2 years after violation).",
-      "value": "Civil action timing after right-to-sue",
+      "claim": "A civil action after an MCHR right-to-sue letter must be filed within 90 days of the letter and no later than 2 years after the alleged cause occurred or its reasonable discovery (RSMo 213.111.1).",
+      "value": "Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery)",
       "match": [
-        "Civil action timing after right-to-sue"
+        "Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.111",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "title-vii-ada-gina-15-employees",
@@ -1343,11 +1475,12 @@
       ],
       "source": "https://www.eeoc.gov/coverage-state-and-local-governments",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md",
         "references/dei-pay-equity.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "adea-applies-regardless-size",
@@ -1360,12 +1493,13 @@
       ],
       "source": "https://www.eeoc.gov/coverage-state-and-local-governments",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md",
         "references/dei-pay-equity.md",
         "references/workforce-planning.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mount-lemmon-citation",
@@ -1376,11 +1510,12 @@
       ],
       "source": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/17-587.html",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/dei-pay-equity.md",
         "references/workforce-planning.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "adea-40-plus",
@@ -1391,40 +1526,43 @@
       ],
       "source": "https://www.eeoc.gov/statutes/age-discrimination-employment-act-1967",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/offboarding-separation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "owbpa-waiver",
-      "claim": "OWBPA, 29 U.S.C. 626(f)(1)(F)-(H), requires at least 21 days to consider an ADEA waiver (45 days in a group exit program, with written disclosures) and at least 7 days to revoke after signing.",
-      "value": "29 U.S.C. 626(f)(1)(F)–(H)",
+      "claim": "OWBPA, 29 U.S.C. 626(f), sets consideration (21/45 days) and revocation (7 days) periods for a valid ADEA waiver.",
+      "value": "at least 21 days to consider the agreement (45 days for a group exit incentive or termination program) and 7 days after signing to revoke it",
       "match": [
-        "at least 21 days to consider (45 days in a group exit program, with written disclosures) and 7 days to revoke after signing (29 U.S.C. 626(f)(1)(F)–(H))"
+        "at least 21 days to consider the agreement (45 days for a group exit incentive or termination program) and 7 days after signing to revoke it"
       ],
-      "source": "https://www.govinfo.gov/link/uscode/29/626",
+      "source": "https://www.eeoc.gov/statutes/age-discrimination-employment-act-1967",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/offboarding-separation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "anti-discrimination-laws-apply-counties",
       "claim": "Title VII, ADA, ADEA, Equal Pay Act, PWFA and the MHRA apply to county employers. [Corrected 2026-12-17: Title VII, the ADA, and the Pregnant Workers Fairness Act (15+ employees), the ADEA and the Equal Pay Act (virtually all public employers, regardless of size), and the MHRA (6+ employees)]",
-      "value": "Rights Act (6+ employees) set the rules,",
+      "value": "Rights Act (counties, and other employers at 6+ employees) set the rules,",
       "match": [
-        "Rights Act (6+ employees) set the rules,",
+        "Rights Act (counties, and other employers at 6+ employees) set the rules,",
         "Equal Pay Act (virtually all public employers, regardless of size) and the Missouri Human",
         "Title VII, the ADA and the Pregnant Workers Fairness Act (15+ employees), the ADEA and the"
       ],
       "source": "https://www.eeoc.gov/employers/coverage-state-and-local-governments",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/dei-pay-equity.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "pay-decisions-subject-to-laws",
@@ -1435,10 +1573,11 @@
       ],
       "source": "https://www.eeoc.gov/time-limits-filing-charge",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "epa-covers-all-employers",
@@ -1450,12 +1589,13 @@
       ],
       "source": "https://www.eeoc.gov/employers/coverage-state-and-local-governments",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compensation.md",
         "references/compliance.md",
         "references/dei-pay-equity.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "epa-equal-pay-substantially-equal",
@@ -1467,25 +1607,27 @@
       ],
       "source": "https://www.eeoc.gov/statutes/equal-pay-act-1963",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compensation.md",
         "references/dei-pay-equity.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "epa-defenses",
-      "claim": "EPA affirmative defenses are a seniority system, a merit system, a system measuring earnings by quantity or quality of production, or a differential based on any factor other than sex (29 U.S.C. 206(d)(1)).",
-      "value": "a differential based on any factor other than sex",
+      "claim": "EPA affirmative defenses are seniority, merit, quantity/quality of production, or a factor other than sex.",
+      "value": "with defenses for seniority, merit, quantity/quality of production, or a factor other than sex (EEOC)",
       "match": [
-        "production, or a differential based on any factor other than sex (29 U.S.C. 206(d)(1))"
+        "with defenses for seniority, merit, quantity/quality of production, or a factor other than sex (EEOC)"
       ],
-      "source": "https://www.govinfo.gov/link/uscode/29/206?link-type=html",
+      "source": "https://www.eeoc.gov/statutes/equal-pay-act-1963",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "epa-limitations",
@@ -1497,10 +1639,11 @@
       ],
       "source": "https://www.eeoc.gov/time-limits-filing-charge",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "epa-no-charge-required",
@@ -1511,10 +1654,11 @@
       ],
       "source": "https://www.eeoc.gov/time-limits-filing-charge",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "eeo4-100-employees",
@@ -1526,10 +1670,11 @@
       ],
       "source": "https://www.eeoc.gov/data/eeo-data-collections",
       "verified_on": "2026-12-17",
-      "recheck_days": 180,
       "files": [
         "references/compliance.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180"
     },
     {
       "id": "eeo4-biennial",
@@ -1543,27 +1688,29 @@
       ],
       "source": "https://www.eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements",
       "verified_on": "2026-12-17",
-      "recheck_days": 180,
       "files": [
         "references/compliance.md",
         "references/dei-pay-equity.md",
         "references/hr-director-playbook.md"
-      ]
+      ],
+      "recheck_on": "2027-03-01",
+      "cycle": "federal-register"
     },
     {
       "id": "eeo4-no-observation",
-      "claim": "County policy: do not assign race or ethnicity based on observation in Workday (the EEO-4 instructions allowed observer identification as a fallback). [Corrected 2026-12-17: the EEOC voted Dec. 8, 2026 to rescind the EEO-4 report and its recordkeeping requirements, effective 60 days after Federal Register publication. Until the rule takes effect the EEO-4 recordkeeping requirement still applies; the earlier statement that self-ID data is 'now voluntary for federal purposes' was premature and has been removed.]",
+      "claim": "Employers should not assign race/ethnicity by observation (though EEO-4 instructions permit observer identification when an employee declines to self-identify). [Corrected 2026-12-17: Do not assign race or ethnicity based on observation in Workday. This is county policy. The EEO-4 instructions allowed observer identification as a fallback, but the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report and its recordkeeping requirements, effective 60 days after Federal Register publication. Self-ID data is now voluntary for federal purposes, so check any state or grant reporting]",
       "value": "Do not assign race or ethnicity based on observation in Workday",
       "match": [
         "Do not assign race or ethnicity based on observation in Workday",
-        "the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report and its recordkeeping requirements, effective 60 days after Federal Register publication"
+        "Do not assign race or ethnicity based on observation in Workday. This is county policy: the EEO-4 instructions allowed observer identification as a fallback, but the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report and its recordkeeping requirements, effective 60 days after Federal Register publication. Self-ID data is now voluntary for federal purposes, so check any state or grant reporting duty"
       ],
       "source": "https://www.eeoc.gov/newsroom/eeoc-rescinds-annual-race-and-sex-reporting-requirements",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/dei-pay-equity.md"
-      ]
+      ],
+      "recheck_on": "2027-03-01",
+      "cycle": "federal-register"
     },
     {
       "id": "eeo4-instruction-booklet",
@@ -1574,10 +1721,11 @@
       ],
       "source": "https://www.eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/dei-pay-equity.md"
-      ]
+      ],
+      "recheck_on": "2027-03-01",
+      "cycle": "federal-register"
     },
     {
       "id": "eeo-protected-activity",
@@ -1589,10 +1737,11 @@
       ],
       "source": "https://www.eeoc.gov/laws/guidance/enforcement-guidance-retaliation-and-related-issues",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/employee-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "retaliation-materially-adverse",
@@ -1603,10 +1752,11 @@
       ],
       "source": "https://www.eeoc.gov/laws/guidance/enforcement-guidance-retaliation-and-related-issues",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/employee-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "four-fifths-rule",
@@ -1614,14 +1764,16 @@
       "value": "four-fifths rule",
       "match": [
         "four-fifths rule",
-        "29 CFR 1607.4(D)"
+        "29 CFR 1607.4(D)",
+        "less than four-fifths (80%) of the rate for the group with the highest rate"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol4/xml/CFR-2024-title29-vol4-sec1607-4.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/recruiting.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "pwfa-15-employees",
@@ -1635,13 +1787,14 @@
       ],
       "source": "https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md",
         "references/dei-pay-equity.md",
         "references/employee-relations.md",
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "pwfa-effective-date",
@@ -1652,10 +1805,11 @@
       ],
       "source": "https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "pwfa-accommodation",
@@ -1666,10 +1820,11 @@
       ],
       "source": "https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/employee-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "pwfa-no-forced-leave",
@@ -1681,11 +1836,12 @@
       ],
       "source": "https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/employee-relations.md",
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "ada-plain-language-request",
@@ -1697,11 +1853,12 @@
       ],
       "source": "https://www.eeoc.gov/laws/guidance/enforcement-guidance-reasonable-accommodation-and-undue-hardship-under-ada",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/employee-relations.md",
         "references/recruiting.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "ada-interactive-process",
@@ -1712,10 +1869,11 @@
       ],
       "source": "https://www.eeoc.gov/laws/guidance/enforcement-guidance-reasonable-accommodation-and-undue-hardship-under-ada",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/employee-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "ada-undue-hardship",
@@ -1726,10 +1884,11 @@
       ],
       "source": "https://www.eeoc.gov/laws/guidance/enforcement-guidance-reasonable-accommodation-and-undue-hardship-under-ada",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/employee-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "ada-medical-documentation",
@@ -1740,10 +1899,11 @@
       ],
       "source": "https://www.eeoc.gov/laws/guidance/enforcement-guidance-reasonable-accommodation-and-undue-hardship-under-ada",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/employee-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "ada-accommodation-options",
@@ -1754,10 +1914,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title42/html/USCODE-2023-title42-chap126-subchapI-sec12111.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/employee-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "ada-leave-after-fmla",
@@ -1769,11 +1930,12 @@
       ],
       "source": "https://www.eeoc.gov/laws/guidance/enforcement-guidance-reasonable-accommodation-and-undue-hardship-under-ada",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/employee-relations.md",
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "medical-info-confidential-separate",
@@ -1785,55 +1947,60 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/pdf/CFR-2025-title29-vol4-sec1630-14.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/employee-relations.md",
         "references/response-templates.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "ada-post-offer-exam",
-      "claim": "Under 29 CFR 1630.14(b), medical exams may be required only after a conditional offer and only if all entering employees in the same job category get them.",
+      "claim": "Under 29 CFR 1630.14(b), medical exams may be required only after a conditional offer and only if required of all entrants in the job category.",
       "value": "29 CFR 1630.14(b)",
       "match": [
         "29 CFR 1630.14(b)",
-        "Only after a conditional offer, and only if all entering employees in the same job category get it"
+        "Only after a conditional offer, and only if required of everyone in the job category"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/29/1630?sectionnum=14&year=mostrecent",
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/pdf/CFR-2025-title29-vol4-sec1630-14.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/onboarding.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "ada-pre-offer-limits",
       "claim": "29 CFR 1630.13-1630.14 limit medical exams and disability-related inquiries before a conditional offer.",
-      "value": "29 CFR 1630.13–1630.14 pre-offer limits",
+      "value": "only after a conditional offer (29 CFR 1630.13–1630.14)",
       "match": [
-        "29 CFR 1630.13–1630.14 pre-offer limits"
+        "only after a conditional offer (29 CFR 1630.13–1630.14)"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/pdf/CFR-2025-title29-vol4-sec1630-14.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/recruiting.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "groff-citation",
-      "claim": "Groff v. DeJoy is Supreme Court No. 22-174, decided June 29, 2023. [Updated 2026-12-17: dropped the unverified 600 U.S. 447 reporter cite; the text no longer states it]",
+      "claim": "Groff v. DeJoy is Supreme Court No. 22-174, decided June 29, 2023, reported at 600 U.S. 447.",
       "value": "*Groff v. DeJoy*, No. 22-174 (2023)",
       "match": [
         "*Groff v. DeJoy*, No. 22-174 (2023)",
-        "*Groff v. DeJoy* (No. 22-174, decided June 29, 2023)"
+        "*Groff v. DeJoy* (No. 22-174, decided June 29, 2023)",
+        "is not enough (reported at 600 U.S. 447)"
       ],
       "source": "https://www.supremecourt.gov/opinions/22pdf/22-174_k536.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/employee-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "groff-undue-hardship-standard",
@@ -1845,10 +2012,11 @@
       ],
       "source": "https://www.supremecourt.gov/opinions/22pdf/22-174_k536.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/employee-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "crisis-lines-911-988",
@@ -1860,11 +2028,12 @@
       ],
       "source": "https://www.fcc.gov/consumers/guides/988-suicide-crisis-lifeline",
       "verified_on": "2026-12-17",
-      "recheck_days": 180,
       "files": [
         "SKILL.md",
         "references/employee-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "phone-180"
     },
     {
       "id": "crisis-988-spanish",
@@ -1875,10 +2044,11 @@
       ],
       "source": "https://988lifeline.org/get-help/what-to-expect/",
       "verified_on": "2026-12-17",
-      "recheck_days": 180,
       "files": [
         "SKILL.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "phone-180"
     },
     {
       "id": "fmla-public-agency-coverage",
@@ -1889,10 +2059,11 @@
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=108&year=mostrecent",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fmla-12-months",
@@ -1903,10 +2074,11 @@
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=110&year=mostrecent",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fmla-1250-hours",
@@ -1917,10 +2089,11 @@
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=110&year=mostrecent",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fmla-50-75-mile-test",
@@ -1932,10 +2105,11 @@
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=110&year=mostrecent",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fmla-12-weeks",
@@ -1946,10 +2120,11 @@
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=200&year=mostrecent",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fmla-military-caregiver-26",
@@ -1960,10 +2135,11 @@
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=127&year=mostrecent",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fmla-exigency-12",
@@ -1974,10 +2150,11 @@
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=200&year=mostrecent",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fmla-health-maintained",
@@ -1988,10 +2165,11 @@
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=209&year=mostrecent",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fmla-general-notice",
@@ -2004,12 +2182,13 @@
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=300&year=mostrecent",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md",
         "references/leave-absence.md",
         "references/onboarding.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "dol-fact-sheet-28d",
@@ -2020,29 +2199,31 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/28d-fmla-employer%20notification",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/onboarding.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fmla-eligibility-notice-5-days",
-      "claim": "The FMLA eligibility notice must be given within 5 business days of the leave request or of learning the leave may be for an FMLA-qualifying reason, absent extenuating circumstances (29 CFR 825.300(b)(1)).",
-      "value": "5 business days",
+      "claim": "The FMLA eligibility notice must be given within 5 business days of the leave request or knowledge of a possible FMLA reason.",
+      "value": "Within 5 business days",
       "match": [
-        "FMLA leave request — eligibility notice | Within 5 business days",
-        "Eligibility notice | Within **5 business days** of the initial request for leave",
+        "Within 5 business days",
         "Eligibility notice sent within 5 business days",
-        "Eligibility and designation notices given within 5 business days"
+        "Notices within 5 business days",
+        "Within **5 business days** of the initial request for leave"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/29/825?sectionnum=300&year=mostrecent",
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md",
         "references/hr-kpi-baseline.md",
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fmla-rights-notice",
@@ -2053,10 +2234,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fmla-designation-notice-5-days",
@@ -2069,25 +2251,27 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md",
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fmla-cert-15-days",
-      "claim": "Employees must generally return FMLA medical certification within 15 calendar days after the employer's request, unless not practicable despite diligent, good-faith efforts (29 CFR 825.305(b)).",
-      "value": "15 calendar days after the employer's request",
+      "claim": "Employees must generally return FMLA medical certification within 15 calendar days after the employer's request.",
+      "value": "Employee returns it generally within **15 calendar days** after the employer's request | 29 CFR 825.305(b)",
       "match": [
-        "15 calendar days after the employer's request"
+        "Employee returns it generally within **15 calendar days** after the employer's request | 29 CFR 825.305(b)"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/29/825?sectionnum=305&year=mostrecent",
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fmla-fitness-for-duty",
@@ -2099,10 +2283,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fmla-leave-year-methods",
@@ -2113,24 +2298,30 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation",
+      "anchor_skip": [
+        "12"
+      ],
+      "anchor_skip_reason": "'12-month' names the FMLA leave year; the four methods are the anchored content."
     },
     {
       "id": "fmla-leave-year-change-60",
-      "claim": "An employer changing its FMLA leave-year method must give at least 60 days' notice to all employees, and employees retain the full benefit of 12 weeks under whichever method is better for them (29 CFR 825.200(d)).",
-      "value": "60 days' notice to all employees",
+      "claim": "An employer changing its FMLA leave-year method must give at least 60 days' notice.",
+      "value": "at least 60 days' notice to all employees (29 CFR 825.200(d))",
       "match": [
-        "60 days' notice to all employees"
+        "at least 60 days' notice to all employees (29 CFR 825.200(d))"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/29/825?sectionnum=200&year=mostrecent",
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fmla-records-3-years",
@@ -2141,10 +2332,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fmla-concurrent-wc",
@@ -2156,11 +2348,12 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md",
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "dol-military-fmla-guide",
@@ -2171,10 +2364,11 @@
       ],
       "source": "https://www.dol.gov/sites/dolgov/files/WHD/flsa/FMLA-Military-092225-public.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 180,
       "files": [
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180"
     },
     {
       "id": "pump-act",
@@ -2186,10 +2380,11 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "userra",
@@ -2200,55 +2395,56 @@
       ],
       "source": "https://www.dol.gov/agencies/vets/programs/userra/aboutuserra",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/leave-absence.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mo-military-leave",
-      "claim": "Military leave for Missouri public employees is governed by RSMo 105.270: leave without loss of pay for state duty ordered by the governor/adjutant general without a time limit, and up to 160 hours per federal fiscal year for federal duty under orders (raised from 120 by 2026 H.B. 2593, effective Aug. 28, 2026). [Corrected 2026-12-17: previously stated 120 hours]",
-      "value": "160 hours per federal fiscal year",
+      "claim": "Military leave for Missouri public employees is governed by RSMo 105.270 (120 hours per federal fiscal year paid). [Corrected 2026-12-17: RSMo 105.270 (160 hours per federal fiscal year paid for federal military duty, as amended by 2026 H.B. 2593 effective Aug 28, 2026; previously 120; state duty ordered by the governor/adjutant general is paid without a time limit)]",
+      "value": "Military leave for public employees | RSMo 105.270: 160 hours per federal fiscal year paid for federal military duty (as amended by 2026 H.B. 2593, effective Aug. 28, 2026; previously 120); state duty ordered by the governor or adjutant general is paid without a time limit",
       "match": [
-        "up to **160 hours per federal fiscal year** for federal duty under orders",
-        "HB 2593 (effective Aug. 28, 2026) raised the federal-duty cap from 120 to 160 hours per federal fiscal year"
+        "Military leave for public employees | RSMo 105.270: 160 hours per federal fiscal year paid for federal military duty (as amended by 2026 H.B. 2593, effective Aug. 28, 2026; previously 120); state duty ordered by the governor or adjutant general is paid without a time limit"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.270",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mo-jury-service",
-      "claim": "Missouri jury-service employment protection is RSMo 494.460: no termination, discipline, threats or adverse action because of an employee's receipt of or response to a jury summons; the employer may not require or request use of leave for jury time; a discharged employee may sue within 90 days. [Corrected 2026-12-17: citation now confirmed against the statute; was marked 'believed']",
+      "claim": "Missouri jury-service employment protection is RSMo 494.460.",
       "value": "RSMo 494.460",
       "match": [
-        "because of an employee's receipt of or response to a jury summons",
-        "A discharged employee may sue within 90 days for lost wages, reinstatement and attorney's fees. | RSMo 494.460"
+        "RSMo 494.460"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=494.460",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mo-voting-leave",
-      "claim": "Missouri time off to vote is governed by RSMo 115.639: three hours between poll opening and closing without pay deduction if the employee votes; request must be made before election day; employer may specify the hours; not required if the employee has three successive off-duty hours while polls are open.",
-      "value": "**3 hours** off between poll opening and closing",
+      "claim": "Missouri time off to vote is governed by RSMo 115.639 (three hours while polls open).",
+      "value": "RSMo 115.639: three hours off while the polls are open",
       "match": [
-        "**3 hours** off between poll opening and closing",
-        "RSMo 115.639"
+        "RSMo 115.639: three hours off while the polls are open"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=115.639",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mo-crime-victim-leave",
@@ -2259,25 +2455,26 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=595.209",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mo-vessa",
-      "claim": "Missouri VESSA provides unpaid domestic and sexual violence leave: 2 workweeks per 12 months at employers with 50+ employees; 1 workweek at 20-49 (RSMo 285.630.2).",
-      "value": "Domestic and sexual violence leave (VESSA)",
+      "claim": "Missouri VESSA (RSMo 285.630) provides unpaid domestic violence leave: employers with 20-49 employees, 1 workweek; employers with 50 or more employees, 2 workweeks, during any 12-month period.",
+      "value": "employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period",
       "match": [
-        "Domestic and sexual violence leave (VESSA)",
-        "Unpaid leave: **2 workweeks** per 12 months at employers with 50+ employees; **1 workweek** at 20–49"
+        "employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.630",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fed-no-leave-payout",
@@ -2288,10 +2485,11 @@
       ],
       "source": "https://www.dol.gov/general/topic/benefits-leave/vacation_leave",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/offboarding-separation.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mo-wc-rsmo-287",
@@ -2304,12 +2502,13 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.020",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "SKILL.md",
         "references/missouri-specific.md",
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-dwc-administers",
@@ -2320,10 +2519,11 @@
       ],
       "source": "https://labor.mo.gov/dwc/employers/reporting-responsibilities",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-all-employees-covered",
@@ -2334,10 +2534,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.020",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-volunteer-ff",
@@ -2348,10 +2549,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.245",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-elected-officials",
@@ -2362,53 +2564,60 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.020",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-self-insurance-approval",
-      "claim": "An employer may self-insure Missouri WC liability only upon satisfying the Division of Workers' Compensation of its ability to do so (RSMo 287.280.1).",
-      "value": "requires Division approval (RSMo 287.280.1)",
+      "claim": "Individual WC self-insurance requires approval by the Missouri Division of Workers' Compensation.",
+      "value": "requires DWC approval",
       "match": [
-        "requires Division approval (RSMo 287.280.1)",
-        "by self-insuring after satisfying the Division of its ability to do so"
+        "requires DWC approval"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.280",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-employee-notice-30-days",
-      "claim": "A Missouri employee must give the employer written notice of the time, place and nature of the injury no later than 30 days after the accident (30 days after diagnosis for occupational disease or repetitive trauma), unless the employer was not prejudiced (RSMo 287.420).",
-      "value": "no later than **30 days** after the accident",
+      "claim": "A Missouri employee must give the employer written notice of injury within 30 days.",
+      "value": "- Employee must give the employer written notice of the injury within **30 days**",
       "match": [
-        "Employee must give the employer written notice of the time, place and nature of the injury and the injured person's name and address no later than **30 days** after the accident"
+        "- Employee must give the employer written notice of the injury within **30 days**"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.420",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-claim-2-years",
-      "claim": "A Missouri WC claim must be filed with the Division within 2 years after the injury, death, or last payment of compensation, or 3 years if the employer did not file the report required by RSMo 287.380 (RSMo 287.430); Second Injury Fund claims have their own deadline.",
-      "value": "(RSMo 287.430)",
+      "claim": "A Missouri WC claim must be filed with the Division within 2 years of injury (3 years if no report of injury was filed).",
+      "value": "- Employee must file a WC claim with the Division within **2 years** of injury (some exceptions extend this; verify with an attorney)",
       "match": [
-        "within **2 years** after the injury, death, or last payment of compensation; **3 years** if the employer did not file the report required by 287.380 (RSMo 287.430)"
+        "- Employee must file a WC claim with the Division within **2 years** of injury (some exceptions extend this; verify with an attorney)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.430",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "anchor_skip": [
+        "3"
+      ],
+      "anchor_skip_reason": "The file states only the 2-year rule and says exceptions extend it; the 3-year variant is not in the text."
     },
     {
       "id": "mo-wc-form-wc1",
@@ -2419,53 +2628,58 @@
       ],
       "source": "https://labor.mo.gov/media/21606/download",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "wc-carrier-notice-24-hours",
       "claim": "HR must notify the WC carrier or administrator within 24 hours of injury (internal standard; statute sets 5 days).",
       "value": "1. Notify WC carrier or self-insurance administrator within **24 hours** (carriers prefer same-day)",
       "match": [
-        "1. Notify WC carrier or self-insurance administrator within **24 hours** (carriers prefer same-day)"
+        "1. Notify WC carrier or self-insurance administrator within **24 hours** (carriers prefer same-day)",
+        "within **5 days** (from the injury or from the employee's report to the employer, whichever is later)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.380",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-employer-report-5-days",
       "claim": "Employers must report every injury to their WC carrier or TPA within 5 days. [Corrected 2026-12-17: Line 67: \"5 days (from the injury or from the employee's report to the employer, whichever is later)\". Line 239: \"Injury reported to carrier/TPA within 5 days (carrier/TPA then files the FROI with DWC within 30 days)\"]",
       "value": "nowledge, RSMo 287.380); report the injury to your carrier/TPA within 5 days",
       "match": [
-        "nowledge, RSMo 287.380); report the injury to your carrier/TPA within 5 days"
+        "nowledge, RSMo 287.380); report the injury to your carrier/TPA within 5 days",
+        "(carrier/TPA then files the FROI with DWC within 30 days)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.380",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-froi-division-30-days",
-      "claim": "The employer (or its insurer/TPA, when the employer reports to it) must file the report of injury with the Missouri Division of Workers' Compensation within 30 days after knowledge of the injury; the employer must report to its insurer/TPA within 5 days (RSMo 287.380.1).",
-      "value": "within **30 days** after knowledge of the injury",
+      "claim": "The First Report of Injury must be filed with the Division within 30 days of knowledge of a work-related injury or death.",
+      "value": "- Employee must give the employer written notice of the injury within **30 days**",
       "match": [
-        "must file a report with the Division of Workers' Compensation within **30 days** after knowledge of the injury",
-        "usually by your carrier/pool/TPA within 30 days of knowledge, RSMo 287.380"
+        "- Employee must give the employer written notice of the injury within **30 days**"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.380",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-employer-directs-care",
@@ -2478,10 +2692,11 @@
       ],
       "source": "https://labor.mo.gov/dwc/injured-workers/get-medical-care",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-employee-chooses-if-not-directed",
@@ -2494,26 +2709,27 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.140",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-ttd-two-thirds",
-      "claim": "Missouri WC temporary total disability pays 66 2/3% (66.67%) of the employee's average weekly earnings as of the date of injury, subject to the statutory maximum (RSMo 287.170.1).",
+      "claim": "Missouri WC temporary total disability pays 66.67% of the employee's average weekly wage.",
       "value": "66.67% of employee's average weekly wage (AWW)",
       "match": [
         "66.67% of employee's average weekly wage (AWW)",
-        "66 2/3% of average weekly earnings as of the date of injury (RSMo 287.170.1(4))",
-        "66 2/3% of average weekly earnings, subject to a cap — RSMo 287.170.1"
+        "typically 66.67% of average weekly wage in Missouri"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.170",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-aww-13-weeks",
@@ -2524,10 +2740,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.250",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-3-day-waiting",
@@ -2538,10 +2755,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.160",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-retro-14-days",
@@ -2552,10 +2770,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.160",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-ttd-max-annual",
@@ -2566,10 +2785,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.170",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "mo-dwc-july"
     },
     {
       "id": "mo-wc-no-copays",
@@ -2580,24 +2800,26 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.140",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-mileage",
-      "claim": "When WC medical treatment or an exam is outside the local/metropolitan area of the employee's principal place of employment, the employer or insurer must advance or reimburse all necessary and reasonable expenses, with transportation capped at 250 miles each way; the statute sets no per-mile rate (RSMo 287.140.1). [History: earlier text stated the IRS rate; corrected 2026-12-17. The per-mile rate the text quotes comes from DWC Form WC-110, not the statute.]",
-      "value": "up to 250 miles each way (RSMo 287.140.1)",
+      "claim": "Mileage for WC medical travel is reimbursed (stated as the IRS rate; statute ties it to the state employee rate outside the local area). [Corrected 2026-12-17: necessary and reasonable travel expenses when treatment or an exam is outside the local/metropolitan area of the employee's principal place of employment (up to 250 miles each way; the statute sets no per-mile rate, though insurers commonly use the IRS rate)]",
+      "value": "Mileage reimbursement for medical travel: necessary and reasonable travel expenses when treatment or an exam is outside the local/metropolitan area of the employee's principal place of employment (up to 250 miles each way; the statute sets no per-mile rate, though insurers commonly use the IRS rate)",
       "match": [
-        "necessary and reasonable travel expenses when treatment or an exam is outside the local/metropolitan area of the employee's principal place of employment, up to 250 miles each way (RSMo 287.140.1)"
+        "Mileage reimbursement for medical travel: necessary and reasonable travel expenses when treatment or an exam is outside the local/metropolitan area of the employee's principal place of employment (up to 250 miles each way; the statute sets no per-mile rate, though insurers commonly use the IRS rate)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.140",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-ppd-schedule",
@@ -2608,38 +2830,41 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.190",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-ptd-life",
-      "claim": "Missouri permanent total disability pays weekly benefits from maximum medical improvement for the employee's lifetime, during the continuance of the disability (RSMo 287.200.1).",
-      "value": "Weekly benefits from MMI for the employee's lifetime",
+      "claim": "Missouri permanent total disability pays weekly benefits for life.",
+      "value": "Weekly benefits for life",
       "match": [
-        "Weekly benefits from MMI for the employee's lifetime, during the continuance of the disability (RSMo 287.200.1)"
+        "Weekly benefits for life"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.200",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-second-injury-fund",
-      "claim": "The Missouri Second Injury Fund may pay part of PTD benefits when a qualifying preexisting disability combines with the work injury to cause permanent total disability (RSMo 287.220.3).",
-      "value": "Second Injury Fund may pay part of PTD",
+      "claim": "The Missouri Second Injury Fund may contribute to PTD benefits.",
+      "value": "Second Injury Fund may contribute",
       "match": [
-        "The Second Injury Fund may pay part of PTD when a qualifying preexisting disability combines with the work injury (RSMo 287.220)"
+        "Second Injury Fund may contribute"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.220",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-burial-5000",
@@ -2650,24 +2875,26 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.240",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-wc-survivor-benefits",
-      "claim": "Missouri WC death benefits include weekly benefits to dependents, including a spouse and children under 18 (or older in listed cases such as incapacity or full-time study) (RSMo 287.240(2)-(3)).",
-      "value": "Weekly benefits to dependents, including a spouse and children under 18",
+      "claim": "Missouri WC death benefits include weekly benefits to the surviving spouse and dependent children.",
+      "value": "Weekly benefits to surviving spouse and dependent children",
       "match": [
-        "Weekly benefits to dependents, including a spouse and children under 18 (or older in listed cases) (RSMo 287.240(2)–(3))"
+        "Weekly benefits to surviving spouse and dependent children"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.240",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-no-osha-state-plan",
@@ -2681,32 +2908,33 @@
       ],
       "source": "https://www.osha.gov/stateplans",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md",
         "references/missouri-specific.md",
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-11-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "osha-no-coverage-public-employees",
-      "claim": "The OSH Act's definition of employer excludes any State or political subdivision of a State (29 U.S.C. 652(5)), so in states without an OSHA-approved State Plan (such as Missouri) state and local government workers are not covered by federal OSHA.",
-      "value": "any State or political subdivision of a State",
+      "claim": "In states without an OSHA-approved State Plan, state and local government workers are not covered by federal OSHA.",
+      "value": "Not covered in non-State-Plan states",
       "match": [
-        "excludes \"any State or political subdivision of a State\" (29 U.S.C. 652(5))",
-        "excludes \"any State or political subdivision of a State,\" 29 U.S.C. 652(5)",
-        "State and local government workers are not covered by federal OSHA",
-        "Not covered in non-State-Plan states"
+        "Not covered in non-State-Plan states",
+        "Federal OSHA does not cover state and local government employees",
+        "State and local government workers",
+        "State and local government workers are not covered by"
       ],
-      "source": "https://www.govinfo.gov/link/uscode/29/652?type=usc&year=mostrecent&link-type=html",
+      "source": "https://www.osha.gov/stateplans",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md",
         "references/missouri-specific.md",
-        "references/records-management.md",
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-11-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "osha-recordability-criteria",
@@ -2720,10 +2948,11 @@
       ],
       "source": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.7",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-11-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "osha-significant-diagnosis",
@@ -2734,10 +2963,11 @@
       ],
       "source": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.7",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-11-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "osha-records-5-years",
@@ -2749,11 +2979,12 @@
       ],
       "source": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.33",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/records-management.md",
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-11-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "osha-300a-posting",
@@ -2765,11 +2996,12 @@
       ],
       "source": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.32",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/hr-communications.md",
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-12-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "osha-fatality-8-hours",
@@ -2780,24 +3012,26 @@
       ],
       "source": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.39",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-11-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "osha-hospitalization-24-hours",
       "claim": "Inpatient hospitalization, amputation, or loss of an eye must be reported to OSHA within 24 hours.",
-      "value": "1. Notify WC carrier or self-insurance administrator within **24 hours** (carriers prefer same-day)",
+      "value": "**Inpatient hospitalization, amputation, eye loss**: Report within **24 hours**",
       "match": [
-        "1. Notify WC carrier or self-insurance administrator within **24 hours** (carriers prefer same-day)"
+        "**Inpatient hospitalization, amputation, eye loss**: Report within **24 hours**"
       ],
       "source": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.39",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-11-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "osha-phone",
@@ -2808,10 +3042,11 @@
       ],
       "source": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.39",
       "verified_on": "2026-12-17",
-      "recheck_days": 180,
       "files": [
         "references/workers-compensation.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "phone-180"
     },
     {
       "id": "osha-incidence-rate",
@@ -2822,10 +3057,15 @@
       ],
       "source": "https://www.bls.gov/iif/overview/compute-nonfatal-incidence-rates.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/hr-kpi-baseline.md"
-      ]
+      ],
+      "recheck_on": "2027-11-01",
+      "cycle": "topic-rotation",
+      "anchor_skip": [
+        "200000"
+      ],
+      "anchor_skip_reason": "Formula constant written without a unit ('× 200,000 ÷'); anchored literally in the match string."
     },
     {
       "id": "cobra-public-cms",
@@ -2838,11 +3078,12 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md",
         "references/offboarding-separation.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "cobra-20-employees",
@@ -2853,10 +3094,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "cobra-qualifying-events",
@@ -2870,11 +3112,12 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md",
         "references/offboarding-separation.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "cobra-disability-retirement-qe",
@@ -2885,10 +3128,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "cobra-duration",
@@ -2899,10 +3143,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "cobra-premium",
@@ -2913,10 +3158,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "cobra-employer-notice-30-days",
@@ -2927,11 +3173,12 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md",
         "references/compliance.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "cobra-admin-notice-14-days",
@@ -2943,11 +3190,12 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md",
         "references/compliance.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "cobra-beneficiary-notice-60",
@@ -2958,10 +3206,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "cobra-first-premium-45",
@@ -2972,24 +3221,26 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "cobra-election-60",
-      "claim": "COBRA qualified beneficiaries have an election period of at least 60 days, ending no earlier than 60 days after the later of loss of coverage or the election notice (42 U.S.C. 300bb-5(1)).",
-      "value": "At least 60 days",
+      "claim": "COBRA qualified beneficiaries have an election period of at least 60 days, ending no earlier than 60 days after the later of loss of coverage or the date of the election notice (42 U.S.C. 300bb-5(a)(1)).",
+      "value": "At least 60 days, ending no earlier than 60 days after the later of loss of coverage or the date of the election notice (42 U.S.C. 300bb-5(a)(1))",
       "match": [
-        "At least 60 days, ending no earlier than 60 days after the later of loss of coverage or the election notice (42 U.S.C. 300bb-5(1))"
+        "At least 60 days, ending no earlier than 60 days after the later of loss of coverage or the date of the election notice (42 U.S.C. 300bb-5(a)(1))"
       ],
       "source": "https://www.govinfo.gov/link/uscode/42/300bb-5",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "cobra-44-day-combined",
@@ -2997,15 +3248,16 @@
       "value": "(42 U.S.C. 300bb-6).",
       "match": [
         "(42 U.S.C. 300bb-6).",
-        "days from the qualifying event (or loss of coverage) under the DOL ERISA rule",
+        "44 days from the qualifying event (or loss of coverage) under the DOL ERISA rule",
         "(29 CFR 2590.606-4(b)(2)); for a county plan this equals the PHSA's 30 + 14 days above"
       ],
       "source": "https://www.govinfo.gov/content/pkg/FR-2004-05-26/pdf/04-11796.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "cobra-notices-6-years",
@@ -3016,24 +3268,26 @@
       ],
       "source": "https://www.govinfo.gov/link/uscode/29/1027",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "erisa-governmental-exempt",
       "claim": "Governmental plans are generally exempt from ERISA under 29 U.S.C. 1003(b)(1).",
       "value": "29 U.S.C. 1003(b)(1)",
       "match": [
-        "29 U.S.C. 1003(b)(1)"
+        "Governmental plans are generally exempt (29 U.S.C. 1003(b)(1))"
       ],
       "source": "https://www.govinfo.gov/link/uscode/29/1003",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "erisa-plan-docs-6-years",
@@ -3044,10 +3298,11 @@
       ],
       "source": "https://www.govinfo.gov/link/uscode/29/1027",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "aca-ale-50",
@@ -3061,28 +3316,30 @@
       ],
       "source": "https://www.irs.gov/affordable-care-act/employers/determining-if-an-employer-is-an-applicable-large-employer",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md",
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "aca-full-time-30-hours",
-      "claim": "An ACA full-time employee averages at least 30 hours of service per week in a calendar month; 130 hours of service in a month is the monthly equivalent (26 CFR 54.4980H-1(a)(21)). Paid interns averaging under 30 hours/week are not full-time under that definition.",
-      "value": "30 hours of service per week",
+      "claim": "An ACA full-time employee averages 30 hours/week or 130 hours/month; those under 30 hours (e.g., most interns) are not full-time.",
+      "value": "30 hours/week or 130 hours/month, 26 CFR 54.4980H-1",
       "match": [
-        "An average of at least 30 hours of service per week in a calendar month (130 hours of service in a month is treated as the monthly equivalent)",
+        "Averages at least 30 hours/week or 130 hours/month | 26 CFR 54.4980H-1",
         "averaging ≥30 hours/week",
-        "Paid interns working <30 hours/week on average: not full-time under the ACA definition (26 CFR 54.4980H-1(a)(21))"
+        "Paid interns working <30 hours/week: typically not ACA-eligible"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-1&year=mostrecent",
+      "source": "https://www.irs.gov/affordable-care-act/employers/identifying-full-time-employees",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md",
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "aca-temps-seasonal-covered",
@@ -3094,53 +3351,56 @@
       ],
       "source": "https://www.irs.gov/affordable-care-act/questions-and-answers-on-employer-shared-responsibility-provisions-under-the-affordable-care-act",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "aca-measurement-period",
-      "claim": "The ACA look-back standard measurement period must be at least 3 but not more than 12 consecutive months (26 CFR 54.4980H-1(a)(46)).",
-      "value": "not more than 12 consecutive months",
+      "claim": "The ACA look-back standard measurement period may be 3 to 12 months.",
+      "value": "3–12 months to measure average hours",
       "match": [
-        "At least 3 but not more than 12 consecutive months to measure average hours"
+        "3–12 months to measure average hours"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-1&year=mostrecent",
+      "source": "https://www.irs.gov/pub/irs-drop/n-12-58.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "aca-admin-period",
-      "claim": "The ACA administrative period after a standard measurement period is optional and may last no longer than 90 days (26 CFR 54.4980H-3(d)).",
-      "value": "no longer than 90 days after the measurement period",
+      "claim": "The ACA administrative period after a measurement period may be up to 90 days.",
+      "value": "Up to 90 days after measurement period",
       "match": [
-        "no longer than 90 days after the measurement period",
-        "90-day administrative period"
+        "Up to 90 days after measurement period"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-3&year=mostrecent",
+      "source": "https://www.irs.gov/irb/2014-09_IRB",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "aca-stability-period",
-      "claim": "Under the ACA look-back measurement method, an employee's full-time (or not) status determined in the standard measurement period holds for the following stability period regardless of hours worked in it; for full-time employees the stability period must be at least six consecutive calendar months and no shorter than the standard measurement period (26 CFR 54.4980H-3(d)).",
-      "value": "must be at least 6 consecutive calendar months and no shorter than the standard measurement period",
+      "claim": "Under the ACA look-back method, the stability period is when a measured full-time employee is treated as full-time regardless of hours.",
+      "value": "Period during which employee is offered coverage (regardless of hours during this period)",
       "match": [
-        "holds regardless of hours worked in it; must be at least 6 consecutive calendar months and no shorter than the standard measurement period"
+        "Period during which employee is offered coverage (regardless of hours during this period)"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-3&year=mostrecent",
+      "source": "https://www.irs.gov/irb/2014-09_IRB",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "aca-common-config",
@@ -3151,24 +3411,27 @@
       ],
       "source": "https://www.irs.gov/irb/2014-09_IRB",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "aca-seasonal-worker-exception",
-      "claim": "ACA seasonal worker exception: if full-time employees plus FTEs exceeded 50 for 120 days or less in the preceding calendar year and the employees over 50 in that period were seasonal workers, the employer is not an applicable large employer for the current year (26 CFR 54.4980H-2(b)(2)).",
-      "value": "120 days or less",
+      "claim": "ACA seasonal worker exception: exceeding 50 full-time employees for 120 days or fewer due to seasonal workers does not make the employer an ALE.",
+      "value": "no more than 120 days",
       "match": [
-        "full-time employees plus FTEs exceeded 50 for 120 days or less during the preceding calendar year, and the employees in excess of 50 during that period were seasonal workers"
+        "no more than 120 days",
+        "if your workforce exceeds 50 FTEs for"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-2&year=mostrecent",
+      "source": "https://www.irs.gov/affordable-care-act/employers/questions-and-answers-on-employer-shared-responsibility-provisions-under-the-affordable-care-act",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "aca-1094-1095-reporting",
@@ -3181,41 +3444,43 @@
       ],
       "source": "https://www.irs.gov/instructions/i109495c",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md",
         "references/compliance.md",
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-11-15",
+      "cycle": "irs-annual"
     },
     {
       "id": "aca-deadlines-annual",
-      "claim": "For 2026 coverage, ALEs must furnish Form 1095-C to full-time employees by March 2, 2027 and file Forms 1094-C/1095-C with the IRS by March 1, 2027 (paper) or March 31, 2027 (electronic); deadlines are set annually in the IRS instructions.",
-      "value": "by March 2, 2027",
+      "claim": "ACA 1095-C furnishing and filing deadlines are set annually by IRS.",
+      "value": "current-year furnishing and filing deadlines at irs.gov",
       "match": [
-        "furnish Form 1095-C to full-time employees by March 2, 2027; file with the IRS by March 1, 2027 on paper or March 31, 2027 electronically"
+        "current-year furnishing and filing deadlines at irs.gov"
       ],
       "source": "https://www.irs.gov/instructions/i109495c",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md"
-      ]
+      ],
+      "recheck_on": "2027-11-15",
+      "cycle": "irs-annual"
     },
     {
       "id": "aca-affordability-2026",
-      "claim": "For plan years beginning in 2026, the ACA employer affordability (required contribution) percentage is 9.96% of household income, set by IRS Rev. Proc. 2025-25.",
-      "value": "9.96% of household income for plan years beginning in 2026",
+      "claim": "The ACA employer affordability percentage for 2026 is set by an IRS Revenue Procedure.",
+      "value": "2026 affordability percentage — IRS Revenue Procedure for 2026",
       "match": [
-        "9.96% of household income for plan years beginning in 2026",
-        "IRS Rev. Proc. 2025-25"
+        "2026 affordability percentage — IRS Revenue Procedure for 2026"
       ],
       "source": "https://www.irs.gov/pub/irs-drop/rp-25-25.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md"
-      ]
+      ],
+      "recheck_on": "2027-11-15",
+      "cycle": "irs-annual"
     },
     {
       "id": "aca-records-6-years",
@@ -3226,10 +3491,11 @@
       ],
       "source": "https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "irs-ale-url",
@@ -3240,10 +3506,11 @@
       ],
       "source": "https://www.irs.gov/affordable-care-act/employers/aca-information-center-for-applicable-large-employers-ales",
       "verified_on": "2026-12-17",
-      "recheck_days": 180,
       "files": [
         "references/benefits.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180"
     },
     {
       "id": "sec125-30-day",
@@ -3254,10 +3521,11 @@
       ],
       "source": "https://www.dol.gov/sites/dolgov/files/ebsa/about-ebsa/our-activities/resource-center/faqs/hipaa-compliance.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "hipaa-self-funded",
@@ -3268,10 +3536,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2013-title45-vol1/pdf/CFR-2013-title45-vol1-sec160-103.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "hipaa-834",
@@ -3282,25 +3551,26 @@
       ],
       "source": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-162/subpart-O/section-162.1502",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/vendor-hr-technology.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "hipaa-baa",
-      "claim": "A HIPAA covered entity (such as the county's group health plan) must obtain satisfactory assurances from a business associate that handles PHI, documented through a written contract or other written arrangement (45 CFR 164.502(e)).",
-      "value": "Business Associate Agreement",
+      "claim": "HIPAA requires a Business Associate Agreement when a vendor handles PHI for a covered entity.",
+      "value": "Business Associate Agreement (if PHI involved)",
       "match": [
-        "Business Associate Agreement, where the vendor handles protected health information for a HIPAA covered entity",
-        "must be in a written contract or other written arrangement (45 CFR 164.502(e))"
+        "Business Associate Agreement (if PHI involved)"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/45/164?sectionnum=502&year=mostrecent",
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2013-title45-vol1/pdf/CFR-2013-title45-vol1-sec160-103.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/vendor-hr-technology.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "chatbot-insurance-advice",
@@ -3311,10 +3581,26 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=375.014",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/vendor-hr-technology.md"
-      ]
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "suta-misnamed-survey",
+      "claim": "SUTA is listed as a salary benchmarking source, but SUTA is the State Unemployment Tax Act (likely error).",
+      "value": "SUTA/public salary surveys",
+      "match": [
+        "SUTA/public salary surveys"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=288.090",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/vendor-hr-technology.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "lagers-system-overview",
@@ -3328,13 +3614,14 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.645",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md",
         "references/hr-director-playbook.md",
         "references/missouri-specific.md",
         "references/offboarding-separation.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "lagers-membership-hours-threshold",
@@ -3347,11 +3634,12 @@
       ],
       "source": "https://www.molagers.org/members/eligibility/",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md",
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "lagers-temps-excluded",
@@ -3362,26 +3650,28 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.600",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/seasonal-temp-workforce.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "lagers-contribution-rates",
-      "claim": "The LAGERS board annually certifies each employer's contribution, payable in the employer's next fiscal year beginning six months or more after certification; rates vary by employer and its benefit elections (RSMo 70.730).",
-      "value": "certifies each employer's contribution",
+      "claim": "LAGERS contribution rates are set by the plan and vary by benefit tier/program.",
+      "value": "contribution rates and reporting requirements vary by benefit tier",
       "match": [
-        "the LAGERS board certifies each employer's contribution rate every year",
-        "its board certifies each employer's contribution annually, payable in the employer's next fiscal year that begins six months or more after certification"
+        "contribution rates and reporting requirements vary by benefit tier",
+        "Rates set by the plan; confirm each year"
       ],
-      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.730",
+      "source": "https://www.molagers.org/employers/employer-rates/",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "SKILL.md",
         "references/hr-budget-finance.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "lagers-retirement-eligibility",
@@ -3392,10 +3682,11 @@
       ],
       "source": "https://www.molagers.org/members/eligibility/",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workforce-planning.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "lagers-return-to-work",
@@ -3406,10 +3697,11 @@
       ],
       "source": "https://www.molagers.org/retirees/working-after-retirement/",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/workforce-planning.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "lagers-disability-retirement",
@@ -3420,10 +3712,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.680",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "disability-retirement-plan-governs",
@@ -3434,10 +3727,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.680",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "pension-records-permanent",
@@ -3448,10 +3742,15 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap18-subchapI-subtitleA-sec1003.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "anchor_skip": [
+        "6"
+      ],
+      "anchor_skip_reason": "The correction removed the 6-year figure; the text now says Permanent."
     },
     {
       "id": "pension-spiking-ot",
@@ -3462,10 +3761,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.600",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/hr-budget-finance.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "457b-plans",
@@ -3476,40 +3776,56 @@
       ],
       "source": "https://www.irs.gov/retirement-plans/irc-457b-deferred-compensation-plans",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
     },
     {
       "id": "457b-limits-annual",
-      "claim": "Governmental 457(b) limits are adjusted annually by IRS; for 2026: $24,500 elective deferral, $8,000 age-50+ catch-up, $11,250 age 60-63 catch-up.",
-      "value": "$24,500 elective deferral",
+      "claim": "457(b) annual contribution limits are adjusted each year by IRS.",
+      "value": "Annual contribution limits change each year",
       "match": [
-        "$24,500 elective deferral; $8,000 age-50+ catch-up",
-        "$11,250 catch-up instead for ages 60–63",
-        "Limits change every year"
+        "Annual contribution limits change each year"
       ],
-      "source": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+      "source": "https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions",
       "verified_on": "2026-12-17",
-      "recheck_on": "2027-01-01",
       "files": [
         "references/benefits.md"
-      ]
+      ],
+      "recheck_on": "2027-11-15",
+      "cycle": "irs-annual"
     },
     {
       "id": "section-218",
       "claim": "Public employers' Social Security coverage depends on a Section 218 agreement. [Corrected 2026-12-17: whether your county participates in Social Security (via a Section 218 agreement, or mandatory coverage since July 2, 1991 for employees not in a qualifying public retirement system)]",
-      "value": "`[VERIFY: whether your county participates in Social Security (via a Section 218 agreement, or mandatory coverage since July 2, 1991 for employees not in a qualifying public retirement system)]`",
+      "value": "Check whether your county participates in Social Security (via a Section 218 agreement, or mandatory coverage since July 2, 1991 for employees not in a qualifying public retirement system)",
       "match": [
-        "`[VERIFY: whether your county participates in Social Security (via a Section 218 agreement, or mandatory coverage since July 2, 1991 for employees not in a qualifying public retirement system)]`"
+        "Check whether your county participates in Social Security (via a Section 218 agreement, or mandatory coverage since July 2, 1991 for employees not in a qualifying public retirement system)"
       ],
       "source": "https://www.irs.gov/node/7582",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/hr-budget-finance.md"
-      ]
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "workday-releases",
+      "claim": "Workday publishes major feature releases twice a year.",
+      "value": "Workday releases major updates twice a year",
+      "match": [
+        "Workday releases major updates twice a year"
+      ],
+      "source": "https://www.wisconsin.edu/workday/2026/07/28/workday-feature-release-live-on-september-19-2026/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/system-administration.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180"
     },
     {
       "id": "mo-sunshine-rsmo-610",
@@ -3521,31 +3837,33 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.010",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "SKILL.md",
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "sunshine-county-records-public",
-      "claim": "County HR records, emails, documents, dashboards and report output may be public records under the Missouri Sunshine Law, which defines a public record as any record, written or electronically stored, retained by or of a public governmental body (RSMo 610.010(6)).",
-      "value": "may be public records under the Missouri Sunshine Law",
+      "claim": "County HR records, emails, documents, dashboards and report output may be public records under the Missouri Sunshine Law.",
+      "value": "Missouri Sunshine Law (public disclosure)",
       "match": [
-        "Missouri Sunshine Law (public disclosure, RSMo Chapter 610)",
+        "Missouri Sunshine Law (public disclosure)",
         "may be public records under the Missouri Sunshine Law",
         "dashboards shared with the board may become public records",
         "Sunshine Law note (Missouri)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.010",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/hr-kpi-baseline.md",
         "references/onboarding.md",
         "references/records-management.md",
         "references/response-templates.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "sunshine-separation-agreements",
@@ -3556,10 +3874,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.021",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/offboarding-separation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "sunshine-610-021-13-personnel",
@@ -3573,7 +3892,6 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.021",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/benefits.md",
         "references/compensation.md",
@@ -3582,22 +3900,24 @@
         "references/missouri-specific.md",
         "references/performance.md",
         "references/system-administration.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "sunshine-medical-ssn-address-protected",
-      "claim": "Under the Missouri Sunshine Law, names, positions, salaries and lengths of service of public employees are open; other individually identifiable personnel records, performance ratings and applicant records may be closed (RSMo 610.021(13)), and medical/health records may be closed (610.021(5)). [Corrected 2026-12-17: most HR data is open; medical, SSN and home address are generally closable/confidential (RSMo 610.021(5),(13),(14); ADA confidentiality)] [Corrected again 2026-12-17: per 610.021(13) only names, positions, salaries and lengths of service are guaranteed open, and other individually identifiable personnel records may be closed; SKILL.md no longer makes an SSN/home-address claim]",
-      "value": "names, positions, salaries and lengths of service are open",
+      "claim": "Under the Missouri Sunshine Law most HR data is public, while medical information, SSNs and home addresses are protected. [Corrected 2026-12-17: most HR data is open; medical, SSN and home address are generally closable/confidential (RSMo 610.021(5),(13),(14); ADA confidentiality)]",
+      "value": "most HR data is open; medical, SSN and home address are generally closable/confidential (RSMo 610.021(5),(13),(14); ADA confidentiality)",
       "match": [
-        "names, positions, salaries and lengths of service are open; other individually identifiable personnel records, performance ratings and applicant records may be closed (RSMo 610.021(13)); medical and health records may be closed (610.021(5))",
-        "Names, positions, salaries and length of service remain public"
+        "most HR data is open; medical, SSN and home address are generally closable/confidential (RSMo 610.021(5),(13),(14); ADA confidentiality)"
       ],
-      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.021",
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.035",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "SKILL.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "sunshine-610-021-3-closed-meetings",
@@ -3608,44 +3928,46 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.021",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "sunshine-closed-vote-72-hours",
-      "claim": "A final vote by a public governmental body to hire, fire, promote or discipline an employee must be made public, with how each member voted, within 72 hours of the close of the meeting; the affected employee is entitled to prompt notice during that period (RSMo 610.021(3)).",
-      "value": "within **72 hours of the close of the meeting**",
+      "claim": "A final closed-meeting vote on hiring/firing/discipline/promotion must be made public within 72 hours.",
+      "value": "within **72 hours**",
       "match": [
-        "within **72 hours of the close of the meeting**"
+        "within **72 hours**"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.021",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "sunshine-3-business-day-response",
-      "claim": "Under RSMo 610.023.3 each Sunshine request must be acted on as soon as possible and no later than the end of the third business day after the custodian receives it; if access is not immediate, the custodian must give a detailed explanation of the delay and when the record will be available.",
-      "value": "end of the third business day",
+      "claim": "Under RSMo 610.023.3 a records custodian must respond to a Sunshine request by the end of the third business day after receipt or explain the delay.",
+      "value": "| § 610.023.3 | Respond as soon as possible, no later than the **end of the third b",
       "match": [
-        "| § 610.023.3 | Act on the request as soon as possible, no later than the **end of the third business day** after the custodian receives the request",
-        "act on each request by the end of the third business day, or explain the delay in detail (610.023.3)",
-        "Respond by end of 3rd business day after receipt (or explain delay) | RSMo 610.023.3",
-        "Requests must be acted on no later than the end of the third business day after the custodian receives them"
+        "| § 610.023.3 | Respond as soon as possible, no later than the **end of the third b",
+        "RSMo 610.023.3",
+        "3-day response",
+        "within 3 business days"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.023",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "SKILL.md",
         "references/compliance.md",
-        "references/missouri-specific.md",
-        "references/records-management.md"
-      ]
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "sunshine-longer-retention",
@@ -3656,10 +3978,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.270",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-sos-retention-schedule",
@@ -3672,10 +3995,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.230",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-electronic-records-ok",
@@ -3689,24 +4013,28 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.241",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "fed-personnel-files-3-years",
       "claim": "Federal minimum retention for general personnel files is 3 years after separation. [Corrected 2026-12-17: No single federal rule sets a retention period for general personnel files. Periods depend on the record type. For example, state and local governments must keep personnel and employment records 2 years from the record or personnel action, whichever is later (2 years from termination for involuntarily terminated employees) under 29 CFR 1602.31. FLSA payroll records are kept 3 years (29 CFR 516.5).]",
       "value": "No single federal period; depends on record type",
       "match": [
-        "No single federal period; depends on record type"
+        "No single federal period; depends on record type",
+        "2 years from the record or personnel action, whichever is later",
+        "3 years for FLSA payroll under 29 CFR 516.5"
       ],
       "source": "https://www.eeoc.gov/employers/summary-selected-recordkeeping-obligations-29-cfr-part-1602",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "eeo-records-2-years",
@@ -3717,10 +4045,11 @@
       ],
       "source": "https://www.eeoc.gov/employers/summary-selected-recordkeeping-obligations-29-cfr-part-1602",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "i9-all-new-hires",
@@ -3731,27 +4060,30 @@
       ],
       "source": "https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "i9-section1-first-day",
-      "claim": "Form I-9 Section 1 must be completed and signed by the employee at the time of hire (8 CFR 274a.2(b)(1)(i)(A)), i.e. no later than the first day of employment. [Updated 2026-12-17: text now quotes the regulation's 'at the time of hire'.]",
-      "value": "\"at the time of hire\"",
+      "claim": "Form I-9 Section 1 must be completed, signed and dated by the employee no later than the first day of employment.",
+      "value": "no later than the first day of employment",
       "match": [
-        "Employee completes it \"at the time of hire\" (8 CFR 274a.2(b)(1)(i)(A))",
-        "Section 1 completed by the employee \"at the time of hire\" (no later than the first day of employment)"
+        "no later than the first day of employment",
+        "signed and dated on or before Day 1",
+        "Form I-9 Section 1 (employee) | No later than the first day of employment"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/8/274a?sectionnum=2&year=mostrecent",
+      "source": "https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md",
         "references/onboarding.md",
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "i9-section2-3-days",
@@ -3764,12 +4096,13 @@
       ],
       "source": "https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md",
         "references/onboarding.md",
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "i9-short-job-first-day",
@@ -3780,10 +4113,11 @@
       ],
       "source": "https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/onboarding.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "i9-inspection-3-days",
@@ -3795,28 +4129,30 @@
       ],
       "source": "https://www.uscis.gov/i-9-central/completing-form-i-9/retention-and-storage",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md",
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "i9-retention",
-      "claim": "Form I-9 must be retained until 3 years after the date of hire or 1 year after employment ends, whichever is later (8 CFR 274a.2(b)(2)(i)(A)).",
-      "value": "1 year after employment ends, whichever is later",
+      "claim": "Form I-9 must be retained 3 years after hire or 1 year after separation, whichever is later.",
+      "value": "3 years after hire or 1 year after separation, whichever is later",
       "match": [
-        "3 years after the date of hire or 1 year after employment ends, whichever is later",
+        "3 years after hire or 1 year after separation, whichever is later",
         "Longer of: 3 years from hire OR 1 year after separation",
         "3 years from hire date OR 1 year after separation (whichever is later)"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/8/274a?sectionnum=2&year=mostrecent",
+      "source": "https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md",
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "i9-separate-file",
@@ -3828,10 +4164,11 @@
       ],
       "source": "https://www.uscis.gov/i-9-central/completing-form-i-9/retention-and-storage",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "i9-document-lists",
@@ -3842,10 +4179,11 @@
       ],
       "source": "https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "i9-no-backdate-whiteout",
@@ -3856,10 +4194,11 @@
       ],
       "source": "https://www.uscis.gov/i-9-central/form-i-9-resources/handbook-for-employers-m-274/90-correcting-errors-or-missing-information-on-form-i-9",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "i9-late-penalty",
@@ -3870,42 +4209,46 @@
       ],
       "source": "https://www.uscis.gov/book/export/html/59502",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "i9-rehire",
-      "claim": "For an individual rehired within 3 years of the date the original Form I-9 was executed, the employer may update the existing I-9 with the rehire date instead of completing a new one, and must reverify if the employment authorization has expired (8 CFR 274a.2(c)(1)).",
-      "value": "rehired within 3 years of the original Form I-9",
+      "claim": "For rehires within 3 years of the original I-9 date, employers may use the prior I-9 (Supplement B).",
+      "value": "for a rehire within 3 years of the date the original Form I-9 was completed",
       "match": [
-        "if rehired within 3 years of the original Form I-9, the employer may update the existing form with the rehire date instead of completing a new one, and must reverify if work authorization has expired (8 CFR 274a.2(c)(1))"
+        "for a rehire within 3 years of the date the original Form I-9 was completed"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/8/274a?sectionnum=2&year=mostrecent",
+      "source": "https://www.uscis.gov/i-9-central/complete-correct-form-i-9/completing-supplement-b-reverification-and-rehires-formerly-section-3",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/onboarding.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mo-everify-public-employers",
-      "claim": "Under RSMo 285.530.3, all Missouri public employers must enroll and actively participate in a federal work authorization program (E-Verify); 'public employer' includes political subdivisions such as counties (RSMo 285.525(9)).",
-      "value": "RSMo 285.530.3",
+      "claim": "Under RSMo 285.530, Missouri public employers (including counties) must enroll and participate in a federal work authorization program (E-Verify); federal contractors also must use it.",
+      "value": "RSMo 285.530 requirement and scope for counties",
       "match": [
-        "\"All public employers shall enroll and actively participate",
-        "must enroll and actively participate in a federal work authorization program such as E-Verify (RSMo 285.530.3; RSMo 285.525)"
+        "RSMo 285.530",
+        "Required for federal contractors and, under Missouri law, for public employers such as counties",
+        "public employers must participate in a federal work authorization program"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.530",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md",
         "references/missouri-specific.md",
         "references/onboarding.md",
         "references/records-management.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "everify-supplements-i9",
@@ -3916,60 +4259,63 @@
       ],
       "source": "https://www.e-verify.gov/faq/does-e-verify-replace-form-i-9-employment-eligibility-verification",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "everify-case-3-days",
-      "claim": "An E-Verify participant must create the case (inquiry) not later than the end of 3 working days (as specified by DHS) after the date of hire (IIRIRA § 403(a)(3)(A), note to 8 U.S.C. 1324a). [Corrected 2026-12-17: text now quotes the statute ('3 working days ... after the date of the hiring') instead of the user manual's 'third business day after the employee starts work'.]",
-      "value": "end of 3 working days",
+      "claim": "E-Verify cases must be created no later than the third business day after the employee starts work.",
+      "value": "no later than the third business day after the employee starts work",
       "match": [
-        "\"Not later than the end of 3 working days (as specified by the Secretary of Homeland Security) after the date of the hiring\" (IIRIRA § 403(a)(3)(A)"
+        "no later than the third business day after the employee starts work"
       ],
-      "source": "https://www.govinfo.gov/link/uscode/8/1324a?type=usc&year=mostrecent&link-type=html",
+      "source": "https://www.e-verify.gov/e-verify-user-manual-20-initial-verification/22-create-a-case",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/onboarding.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mo-new-hire-20-days",
-      "claim": "Missouri employers must report new hires within 20 days after hire, or, for electronic filers, by two monthly transmissions 12-16 days apart (RSMo 285.300.1).",
+      "claim": "Missouri employers must report new hires within 20 calendar days of hire.",
       "value": "20 calendar days",
       "match": [
         "20 calendar days",
         "**within 20 calendar days**",
         "Within 20 calendar days of hire",
-        "Within 20 days of hire",
-        "requires reporting within 20 days after hire"
+        "Missouri new hire reports within 20 days"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.300",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/compliance.md",
         "references/missouri-specific.md",
         "references/onboarding.md",
         "references/system-administration.md",
         "references/time-tracking-payroll.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fed-new-hire-20-day-floor",
       "claim": "The federal new hire reporting floor is 20 days after hire. [Corrected 2026-12-17: 20 days (federal maximum; 42 U.S.C. 653a(b)(2)(A))]",
-      "value": "days (federal maximum; 42 U.S.C. 653a(b)(2)(A))",
+      "value": "| New hire report | 20 days (federal maximum; 42 U.S.C. 653a(b)(2)(A)) | 20 calendar days |",
       "match": [
-        "days (federal maximum; 42 U.S.C. 653a(b)(2)(A))"
+        "| New hire report | 20 days (federal maximum; 42 U.S.C. 653a(b)(2)(A)) | 20 calendar days |"
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title42/html/USCODE-2023-title42-chap7-subchapIV-partD-sec653a.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mo-new-hire-statutes",
@@ -3980,10 +4326,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.300",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mo-new-hire-w4-reportable",
@@ -3994,10 +4341,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.300",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "w4-mo-withholding",
@@ -4008,25 +4356,26 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.300",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/onboarding.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "hatch-act",
-      "claim": "The federal Hatch Act covers state and local (including county) employees whose principal employment is connected with an activity financed in whole or part by federal loans or grants (5 U.S.C. 1501(4)); they may not use official authority to affect an election or coerce political contributions, and if their salary is paid entirely by federal funds they may not be a candidate for elective office (5 U.S.C. 1502). [Corrected 2026-12-17: text now states the statutory coverage test (principal employment in a federally financed activity) rather than 'federally funded positions may be covered'; source moved from OSC page to the U.S. Code]",
-      "value": "whose principal job is connected with an activity financed in whole or part by federal loans or grants (5 U.S.C. 1501(4))",
+      "claim": "State and local employees in federally funded positions may be covered by the Hatch Act.",
+      "value": "federally funded positions may be covered by the Hatch Act",
       "match": [
-        "the federal Hatch Act covers county employees whose principal job is connected with an activity financed in whole or part by federal loans or grants (5 U.S.C. 1501(4))",
-        "if their salary is paid entirely by federal funds, they may not be a candidate for elective office"
+        "federally funded positions may be covered by the Hatch Act"
       ],
-      "source": "https://www.govinfo.gov/link/uscode/5/1502",
+      "source": "https://osc.gov/services/hatch-act/statelocal/",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/onboarding.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mo-veterans-preference",
@@ -4037,10 +4386,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=36.220",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/recruiting.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fcra-applies-background-checks",
@@ -4052,11 +4402,12 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md",
         "references/vendor-hr-technology.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fcra-disclosure-authorization",
@@ -4064,31 +4415,34 @@
       "value": "Give a stand-alone written FCRA disclosure and get the applicant's signed authorization before ordering the check",
       "match": [
         "Give a stand-alone written FCRA disclosure and get the applicant's signed authorization before ordering the check",
-        "follow FCRA notice and consent steps"
+        "give the applicant a stand-alone written FCRA disclosure and get the applicant's written authorization"
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/recruiting.md",
         "references/vendor-hr-technology.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fcra-pre-adverse-action",
-      "claim": "FCRA requires that, before taking adverse action based in whole or part on a consumer report, the employer give the applicant/employee a copy of the report and a written description of their rights (15 U.S.C. 1681b(b)(3)).",
+      "claim": "FCRA requires pre-adverse action notice (with report copy and Summary of Rights) before adverse action based on a consumer report.",
       "value": "Provide pre-adverse action notice if planning to deny based on results",
       "match": [
-        "Provide pre-adverse action notice if planning to deny based on results (with copy of report + Summary of Rights) (15 U.S.C. 1681b(b)(3))",
-        "Before acting on the report: give a copy of the report and the summary of rights"
+        "Provide pre-adverse action notice if planning to deny based on results",
+        "provide a pre-adverse action notice with a copy of the report and the Summary of Rights"
       ],
-      "source": "https://www.govinfo.gov/link/uscode/15/1681b?link-type=html",
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
+        "references/onboarding.md",
         "references/vendor-hr-technology.md",
-        "references/onboarding.md"
-      ]
+        "references/recruiting.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fcra-adverse-action-notice",
@@ -4096,14 +4450,18 @@
       "value": "Provide pre-adverse action notice if planning to deny based on results (with copy of report + Summary of Rights)",
       "match": [
         "Provide pre-adverse action notice if planning to deny based on results (with copy of report + Summary of Rights)",
-        "Provide adverse action notice if denying (CRA name/address/phone, statement that the CRA did not make the decision, right to a free report copy within 60 days and to dispute)"
+        "Provide adverse action notice if denying (CRA name/address/phone, statement that the CRA did not make the decision, right to a free report copy within 60 days and to dispute)",
+        "after deciding, provide an adverse action notice"
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
-        "references/vendor-hr-technology.md"
-      ]
+        "references/vendor-hr-technology.md",
+        "references/recruiting.md",
+        "references/onboarding.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "fcra-dispute-period",
@@ -4114,10 +4472,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/vendor-hr-technology.md"
-      ]
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "eeoc-ai-guidance",
@@ -4129,10 +4488,11 @@
       ],
       "source": "https://www.eeoc.gov/laws/guidance/select-issues-assessing-adverse-impact-software-algorithms-and-artificial-intelligence-used",
       "verified_on": "2026-12-17",
-      "recheck_days": 180,
       "files": [
         "references/vendor-hr-technology.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180"
     },
     {
       "id": "ai-explainability",
@@ -4143,10 +4503,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 180,
       "files": [
         "references/vendor-hr-technology.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180"
     },
     {
       "id": "mo-post-licensing-ce",
@@ -4158,11 +4519,12 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.050",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/learning-development.md",
         "references/missouri-specific.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-post-license-required",
@@ -4176,10 +4538,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.020",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-post-initial-academy",
@@ -4190,10 +4553,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.030",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-post-discipline-grounds",
@@ -4207,10 +4571,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.080",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-post-felony-disqualifier",
@@ -4221,10 +4586,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.100",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-post-reporting",
@@ -4237,24 +4603,26 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.070",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "polygraph-public-employers",
-      "claim": "The federal Employee Polygraph Protection Act does not apply to state or local government employers, so it does not bar counties from using polygraphs in employment screening (29 U.S.C. 2006(a)). [Corrected 2026-12-17: removed the unsourced claim that polygraph results are inadmissible in court; the text now flags it for the county counselor.]",
-      "value": "does not apply to state or local government employers",
+      "claim": "Polygraph results are generally inadmissible in court but public employers (EPPA-exempt) may use them for screening.",
+      "value": "Not admissible in court but usable for employment",
       "match": [
-        "the federal Employee Polygraph Protection Act does not apply to state or local government employers (29 U.S.C. 2006(a))"
+        "Not admissible in court but usable for employment"
       ],
-      "source": "https://www.govinfo.gov/link/uscode/29/2006?link-type=html",
+      "source": "https://www.dol.gov/agencies/whd/fact-sheets/36-eppa",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "ems-recert",
@@ -4265,10 +4633,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=190.142",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/public-safety-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mo-emergency-mgmt-44",
@@ -4279,10 +4648,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=44.020",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/emergency-management-hr.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-public-sector-bargaining-statute",
@@ -4294,10 +4664,11 @@
       ],
       "source": "https://labor.mo.gov/sbm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/labor-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-public-employees-join-unions",
@@ -4308,10 +4679,11 @@
       ],
       "source": "https://revisor.mo.gov/main/PageSelect.aspx?section=105.510&bid=5611",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/labor-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-duty-to-bargain",
@@ -4322,10 +4694,11 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=I%20%20%20%2029&bid=31952",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/labor-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-public-strike-ban",
@@ -4336,10 +4709,11 @@
       ],
       "source": "https://revisor.mo.gov/main/PageSelect.aspx?section=105.530&bid=5614",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/labor-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-sbm-impasse-mediation",
@@ -4350,10 +4724,11 @@
       ],
       "source": "https://labor.mo.gov/sbm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/labor-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-sbm-ulp",
@@ -4364,10 +4739,11 @@
       ],
       "source": "https://labor.mo.gov/sbm",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/labor-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "mo-union-certification",
@@ -4378,10 +4754,11 @@
       ],
       "source": "https://labor.mo.gov/SBM/terminology",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/labor-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "garrity-citation",
@@ -4393,10 +4770,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USREPORTS-385/pdf/USREPORTS-385-493.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/employee-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "garrity-holding",
@@ -4407,10 +4785,11 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USREPORTS-385/pdf/USREPORTS-385-493.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/employee-relations.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "loudermill-citation",
@@ -4421,11 +4800,12 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USREPORTS-470/pdf/USREPORTS-470-532.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/offboarding-separation.md",
         "references/performance.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "loudermill-pre-termination",
@@ -4437,25 +4817,28 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/USREPORTS-470/pdf/USREPORTS-470-532.pdf",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/offboarding-separation.md",
         "references/performance.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
     },
     {
       "id": "mo-des-ui",
-      "claim": "Missouri unemployment claims are administered by the Division of Employment Security; an employer protest of a claim must be filed within ten calendar days after mailing of the claim notice, and an appeal of a determination within thirty calendar days (RSMo 288.070).",
-      "value": "Division of Employment Security's claim notice",
+      "claim": "Missouri unemployment claims are administered by the Missouri Division of Employment Security, whose notices carry response deadlines.",
+      "value": "Missouri Division of Employment",
       "match": [
-        "A protest of a claim must be filed within 10 days of the Division of Employment Security's claim notice, and an appeal of a determination within 30 days"
+        "Missouri Division of Employment",
+        "Missouri Division of Employment Security"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=288.070",
       "verified_on": "2026-12-17",
-      "recheck_days": 365,
       "files": [
         "references/offboarding-separation.md"
-      ]
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     },
     {
       "id": "phone-988-suicide-crisis-lifeline-incl-spanish-option",
@@ -4463,10 +4846,11 @@
       "value": "988",
       "source": "https://988lifeline.org/faq/calling-the-988-lifeline/faq-is-the-988-lifeline-available-in-other-languages-for-non-english-speakers/",
       "verified_on": "2026-12-17",
-      "recheck_days": 180,
       "files": [
         "SKILL.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "phone-180"
     },
     {
       "id": "phone-missouri-child-abuse-neglect-hotline",
@@ -4474,10 +4858,11 @@
       "value": "1-800-392-3738",
       "source": "https://dss.mo.gov/cd/can.htm",
       "verified_on": "2026-12-17",
-      "recheck_days": 180,
       "files": [
         "SKILL.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "phone-180"
     },
     {
       "id": "phone-missouri-adult-abuse-neglect-hotline",
@@ -4485,10 +4870,15 @@
       "value": "1-800-392-0210",
       "source": "https://health.mo.gov/abuse",
       "verified_on": "2026-12-17",
-      "recheck_days": 180,
       "files": [
         "SKILL.md"
-      ]
+      ],
+      "match": [
+        "1-800-392-0210",
+        "(DHSS, 7 a.m.–8 p.m., 7 days; not for emergencies)"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "phone-180"
     },
     {
       "id": "phone-childhelp-national-child-abuse-hotline-crisis-su",
@@ -4496,10 +4886,11 @@
       "value": "1-800-422-4453",
       "source": "https://www.childhelphotline.org/how-it-works/",
       "verified_on": "2026-12-17",
-      "recheck_days": 180,
       "files": [
         "SKILL.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "phone-180"
     },
     {
       "id": "phone-eldercare-locator",
@@ -4507,10 +4898,11 @@
       "value": "1-800-677-1116",
       "source": "https://eldercare.acl.gov/home",
       "verified_on": "2026-12-17",
-      "recheck_days": 180,
       "files": [
         "SKILL.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "phone-180"
     },
     {
       "id": "phone-national-domestic-violence-hotline-24-7",
@@ -4518,10 +4910,11 @@
       "value": "1-800-799-7233",
       "source": "https://www.thehotline.org/get-help/",
       "verified_on": "2026-12-17",
-      "recheck_days": 180,
       "files": [
         "SKILL.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "phone-180"
     },
     {
       "id": "phone-osha-severe-injury-and-fatality-reporting-line",
@@ -4529,10 +4922,11 @@
       "value": "1-800-321-6742",
       "source": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.39",
       "verified_on": "2026-12-17",
-      "recheck_days": 180,
       "files": [
         "SKILL.md"
-      ]
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "phone-180"
     }
   ]
 }

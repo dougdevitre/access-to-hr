@@ -27,7 +27,7 @@ applied outside the rules.
 
 Step vs. broadband: see references/job-classification.md.
 
-**Missouri:** every hourly rate in the plan for covered employees must be at least the Missouri minimum wage ($15.00 per hour from January 1, 2026; public employers covered since August 28, 2025, RSMo 290.502.4; no annual CPI adjustment after HB 567). Exclusions in RSMo 290.500(3), such as elected officials' personal staff and policymaking appointees, still apply; confirm them with the county counselor.
+**Missouri:** every hourly rate in the plan for covered employees must be at least the Missouri minimum wage ($15.00 per hour from January 1, 2026; public employers are covered beginning August 28, 2025, RSMo 290.502.4; no annual CPI adjustment after HB 567). Exclusions in RSMo 290.500(3), such as elected officials' personal staff and policymaking appointees, still apply; confirm them with the county counselor.
 
 ---
 
@@ -86,7 +86,8 @@ Workday report: compa-ratio and range penetration by job profile and by tenure b
 
 - The Equal Pay Act covers virtually all employers; it prohibits sex-based pay differences
   for substantially equal work, with defenses for seniority, merit, quantity/quality of
-  production, or a differential based on any factor other than sex (29 U.S.C. 206(d)(1))
+  production, or a factor other than sex (EEOC); the statute's wording is "a differential based on
+  any other factor other than sex" (29 U.S.C. 206(d)(1))
 - Filing deadline under the EPA: two years from the last discriminatory paycheck, three years
   for willful violations; no EEOC charge is required (EEOC)
 - **Missouri** has its own pay equity statute (RSMo 290.400–290.450). RSMo 290.410 bars paying a

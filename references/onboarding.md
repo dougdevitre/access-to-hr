@@ -20,8 +20,8 @@ employee is productive and knows their rights and obligations.
 |---|---|---|
 | Confirm position is approved and funded | HR + Finance | Position control — never hire into an unfunded position |
 | Offer letter issued and accepted | HR | Contingencies stated (background check, license, drug test if required for the job) |
-| Background check | HR | Use a consumer reporting agency. Before ordering: a stand-alone written disclosure and the applicant's written authorization. Before acting on the report: give a copy of the report and the summary of rights. After deciding: send the adverse action notice (15 U.S.C. 1681b(b), 1681m(a)) |
-| Medical exam (if job requires) | HR | Only after a conditional offer, and only if all entering employees in the same job category get it; keep results in a separate confidential medical file (29 CFR 1630.14(b)) |
+| Background check | HR | Use a consumer reporting agency. Before ordering: a stand-alone written disclosure and the applicant's written authorization (15 U.S.C. 1681b(b)(2)). Before denying based on the report, provide a pre-adverse action notice with a copy of the report and the Summary of Rights (15 U.S.C. 1681b(b)(3)); after deciding, provide an adverse action notice (15 U.S.C. 1681m(a); see references/vendor-hr-technology.md) |
+| Medical exam (if job requires) | HR | Only after a conditional offer, and only if required of everyone in the job category (all entering employees in that category); keep results in a separate confidential medical file (29 CFR 1630.14(b)) |
 | Hire business process | HR | Staffing > Hire > Select Position > Hire |
 | Onboarding tasks assigned | Workday | Personal data, tax forms, direct deposit, policy acknowledgments |
 | IT account and equipment | IT | Request at least 5 business days ahead |
@@ -35,16 +35,17 @@ employee is productive and knows their rights and obligations.
 
 | Item | Deadline | Source |
 |---|---|---|
-| Form I-9 Section 1 (employee) | Employee completes it "at the time of hire" (8 CFR 274a.2(b)(1)(i)(A)). Practice: have it done by the end of the first day of work for pay | 8 CFR 274a.2 |
+| Form I-9 Section 1 (employee) | No later than the first day of employment (the rule says "at the time of hire," 8 CFR 274a.2(b)(1)(i)(A)) | USCIS Form I-9 instructions; 8 CFR 274a.2 |
 | Form I-9 Section 2 (employer) | Within 3 business days of the first day of employment; first day if the job lasts less than 3 business days | USCIS M-274 |
-| E-Verify case (if enrolled) | "Not later than the end of 3 working days (as specified by the Secretary of Homeland Security) after the date of the hiring" (IIRIRA § 403(a)(3)(A), printed as a note to 8 U.S.C. 1324a). The county's E-Verify MOU sets the operational details | IIRIRA § 403(a)(3)(A); E-Verify MOU |
-| **Missouri** new hire report | Within 20 days of hire (hire date = earlier of W-4 signing or first day of work) | RSMo 285.300.1; Missouri DSS |
+| E-Verify case (if enrolled) | Create the case no later than the third business day after the employee starts work. The statute says "not later than the end of 3 working days (as specified by the Secretary of Homeland Security) after the date of the hiring" (IIRIRA § 403(a)(3)(A), printed as a note to 8 U.S.C. 1324a); the county's E-Verify MOU sets the operational details | E-Verify User Manual 2.2; IIRIRA § 403(a)(3)(A); E-Verify MOU |
+| **Missouri** new hire report | Within 20 calendar days of hire (hire date = earlier of W-4 signing or first day of work) | RSMo 285.300.1; Missouri DSS |
 | FMLA general notice | At hire, if not in a handbook | DOL Fact Sheet #28D |
 | **Missouri** domestic and sexual violence leave notice (LS-112) | At the start of employment; may be electronic | RSMo 285.665; RSMo 285.625(6) |
 | W-4 and Missouri withholding form | Before first payroll | IRS / Missouri DOR |
 
-**Missouri:** public employers, including counties, must enroll and actively participate in a
-federal work authorization program such as E-Verify (RSMo 285.530.3; RSMo 285.525).
+**Missouri:** public employers must participate in a federal work authorization program
+(E-Verify). All public employers, including counties, must enroll and actively participate
+(RSMo 285.530.3; "public employer" includes political subdivisions, RSMo 285.525).
 
 ---
 
@@ -84,7 +85,7 @@ Configure the onboarding business process to assign:
 - **Civil service status:** explain probation, permanent status and appeal rights in plain language
 - **Union membership:** if the position is in a bargaining unit, give the MOU and union contact information as the MOU requires
 - **Public records:** emails and documents on county systems may be public records under the Missouri Sunshine Law
-- **Political activity:** county rules may restrict political activity on duty; the federal Hatch Act covers county employees whose principal job is connected with an activity financed in whole or part by federal loans or grants (5 U.S.C. 1501(4)). They may not use official authority to affect an election, or coerce political contributions; if their salary is paid entirely by federal funds, they may not be a candidate for elective office. They keep the right to vote and to express political opinions (5 U.S.C. 1502). The U.S. Office of Special Counsel gives advisory opinions
+- **Political activity:** county rules may restrict political activity on duty; federally funded positions may be covered by the Hatch Act. It covers county employees whose principal job is connected with an activity financed in whole or part by federal loans or grants (5 U.S.C. 1501(4)). They may not use official authority to affect an election, or coerce political contributions; if their salary is paid entirely by federal funds, they may not be a candidate for elective office. They keep the right to vote and to express political opinions (5 U.S.C. 1502). The U.S. Office of Special Counsel gives advisory opinions (Hatch Act guidance for state and local employees); ask counsel whether a specific position is covered
 - **Ethics and gifts:** county ethics ordinance and Missouri ethics rules
 - **Mandatory reporting:** positions in social services, health, schools or law enforcement may carry reporting duties
 
@@ -92,7 +93,7 @@ Configure the onboarding business process to assign:
 
 ## Rehires and Transfers
 
-- Rehire: check rehire eligibility on the prior termination record; if rehired within 3 years of the original Form I-9, the employer may update the existing form with the rehire date instead of completing a new one, and must reverify if work authorization has expired (8 CFR 274a.2(c)(1))
+- Rehire: check rehire eligibility on the prior termination record; complete a new I-9, or, for a rehire within 3 years of the date the original Form I-9 was completed, use Supplement B of the prior I-9 to record the rehire date instead; reverify if the employee's work authorization has expired (8 CFR 274a.2(c)(1); USCIS I-9 Central)
 - Internal transfer: Change Job business process, not a new hire; check whether the new position changes FLSA status, union unit or LAGERS eligibility
 
 ---
@@ -112,21 +113,23 @@ Configure the onboarding business process to assign:
 
 ## Sources
 
-Checked 2026-10-23.
+Checked 2026-12-17.
 
 - USCIS, M-274 section 4.0, Completing Section 2: https://uscis.gov/i-9-central/form-i-9-resources/handbook-for-employers-m-274/40-completing-section-2-employer-review-and-verification
 - Missouri DSS, New Hire Reporting: https://missouriemployer.dss.mo.gov/NewHireInfo.aspx
 - DOL, Fact Sheet #28D: https://www.dol.gov/agencies/whd/fact-sheets/28d-fmla-employer%20notification
 - Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf
-
 - RSMo 285.530 (E-Verify, public employers), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.530
-
 - 15 U.S.C. 1681b(b) (FCRA, employment reports), read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681b
 - 15 U.S.C. 1681m(a) (FCRA adverse action notice), read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681m
 - 29 CFR 1630.14 (ADA permitted exams), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1630?sectionnum=14&year=mostrecent
-
 - 8 CFR 274a.2 (Form I-9 rules), annual edition 2025-01-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/8/274a?sectionnum=2&year=mostrecent
 - 5 U.S.C. 1501–1502 (Hatch Act, state and local employees), read 2026-12-17: https://www.govinfo.gov/link/uscode/5/1502
 - RSMo 285.525 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.525
 - RSMo 285.625 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.625
 - RSMo 285.665 (Notice to employees summarizing requirements for leave due to domestic or sexual violence), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.665
+- RSMo 285.300 (new hire reporting; date of hire), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.300
+- USCIS, Form I-9 instructions: https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf
+- USCIS I-9 Central, Completing Supplement B (reverification and rehires): https://www.uscis.gov/i-9-central/complete-correct-form-i-9/completing-supplement-b-reverification-and-rehires-formerly-section-3
+- E-Verify User Manual 2.2, Create a Case: https://www.e-verify.gov/e-verify-user-manual-20-initial-verification/22-create-a-case
+- U.S. Office of Special Counsel, Hatch Act for state and local employees, read 2026-12-17: https://osc.gov/services/hatch-act/statelocal/

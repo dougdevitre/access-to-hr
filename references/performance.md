@@ -99,7 +99,7 @@ A typical sequence (your civil service rules or MOU control):
 |---|---|---|
 | 1 | Documented verbal warning | Note to file |
 | 2 | Written reprimand | Copy to employee and personnel file |
-| 3 | Suspension | Unpaid disciplinary suspensions of exempt employees must be one or more full days, in good faith, for workplace conduct rule violations, under a written policy for all employees (29 CFR 541.602(b)(5)); a partial-day disciplinary deduction may lose exemption. The 29 CFR 541.710 public-agency pay system rule covers partial-day deductions for personal, illness or injury absences when accrued leave is not used, and budget-required furloughs, not disciplinary suspensions |
+| 3 | Suspension | Unpaid disciplinary suspensions of exempt employees must be one or more full days, imposed in good faith for workplace conduct rule violations, under a written policy for all employees (29 CFR 541.602(b)(5)); a partial-day disciplinary deduction may lose exemption, so review it with HR leadership and counsel. 29 CFR 541.710 covers a public agency's partial-day deductions under a public-accountability pay system (personal, illness or injury absences when accrued leave is not used, and budget-required furloughs), not disciplinary suspensions |
 | 4 | Demotion or termination | Pre-termination notice and opportunity to respond for employees with property interest (*Loudermill*); for suspensions and lesser discipline, process depends on circumstances (*Gilbert v. Homar*, 520 U.S. 924 (1997)) and county merit rules — see references/offboarding-separation.md |
 
 ### Just Cause Checklist (Common in Labor Arbitration)

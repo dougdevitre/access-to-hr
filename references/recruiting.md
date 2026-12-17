@@ -69,7 +69,7 @@ the candidate can perform the essential functions, with or without reasonable ac
 
 - Offer accommodation for applications, tests and interviews in every posting
 - An applicant may ask in plain language; that starts the interactive process (EEOC ADA guidance)
-- Medical exams and disability-related questions only after a conditional offer (29 CFR 1630.13–1630.14 pre-offer limits: 1630.13(a), 1630.14(b))
+- Medical exams and disability-related questions only after a conditional offer (29 CFR 1630.13–1630.14): 1630.13(a) bars pre-offer medical exams and disability inquiries; 1630.14(b) allows exams after a conditional offer if all entering employees in the same job category get them
 
 ---
 
@@ -86,10 +86,10 @@ adopt a preference, apply it exactly as written and document how it was applied 
 
 ## Background Checks
 
-- Use a consumer reporting agency and follow FCRA notice and consent steps. Give a stand-alone written FCRA disclosure and get the applicant's signed authorization before ordering the check; give a copy of the report and the summary of rights before any adverse action; then send an adverse action notice (15 U.S.C. 1681b(b), 1681m(a))
+- Use a consumer reporting agency and before ordering the report, give the applicant a stand-alone written FCRA disclosure and get the applicant's written authorization (15 U.S.C. 1681b(b)(2)). Before denying based on the report, provide a pre-adverse action notice with a copy of the report and the Summary of Rights (15 U.S.C. 1681b(b)(3)); after deciding, provide an adverse action notice (15 U.S.C. 1681m(a))
 - Law enforcement and positions with access to criminal justice information have additional requirements — see references/public-safety-hr.md
 - Consider job-relatedness, time since the offense, and the nature of the job for criminal history
-- Local "ban the box" ordinances may apply in some Missouri cities `[CHECK LOCALLY: applicable local ordinances for your county and its cities]`
+- Local "ban the box" ordinances may apply in some Missouri cities `[CHECK LOCALLY: applicable local ordinances for your county and its cities]`; ask counsel whether they apply to the county as an employer
 
 ---
 
@@ -103,8 +103,10 @@ adopt a preference, apply it exactly as written and document how it was applied 
 
 After a high-volume recruitment, compare selection rates by group at each step (screen, exam,
 interview, offer). A common rule of thumb is the "four-fifths rule" in the Uniform Guidelines
-(29 CFR 1607.4(D)). A large gap is a signal to review the step with counsel, not a
-finding of discrimination. Status note: on December 8, 2026 the EEOC voted to rescind the
+(29 CFR 1607.4(D)): a selection rate for any race, sex, or ethnic group that is
+less than four-fifths (80%) of the rate for the group with the highest rate is generally
+regarded by the federal enforcement agencies as evidence of adverse impact. A large gap is a
+signal to review the step with counsel, not a finding of discrimination. Status note: on December 8, 2026 the EEOC voted to rescind the
 selection standards of the Uniform Guidelines (29 CFR Part 1607), including the four-fifths rule,
 effective 30 days after Federal Register publication; it kept the recordkeeping provisions. The
 rescission does not change Title VII's disparate impact rule, so a selection-rate comparison is
@@ -133,6 +135,7 @@ Checked 2026-10-23; entries dated 2026-12-17 were read on that date.
 - EEOC, EEO Data Collections (EEO-4): https://www.eeoc.gov/data/eeo-data-collections
 - RSMo 36.220 (veterans' preference, state merit system), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=36.220
 - 29 CFR 1630.13 (ADA prohibited exams), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1630?sectionnum=13&year=mostrecent
+- 29 CFR 1630.14 (ADA permitted post-offer exams), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1630?sectionnum=14&year=mostrecent
 - 15 U.S.C. 1681b(b), 1681m(a) (FCRA), read 2026-12-17: https://www.govinfo.gov/link/uscode/15/1681b
 - 29 CFR 1602.31 (records retention, political jurisdictions), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1602?sectionnum=31&year=mostrecent
 - 29 CFR 1607.4 (Uniform Guidelines, four-fifths rule), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1607?sectionnum=4&year=mostrecent

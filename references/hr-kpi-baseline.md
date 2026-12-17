@@ -60,10 +60,10 @@ four quarters of data), then compare with peer counties or a published survey yo
 | Metric | Formula | Workday source |
 |---|---|---|
 | I-9 timeliness | Section 2 on time ÷ hires | I-9 system |
-| FMLA notice timeliness | Eligibility and designation notices given within 5 business days, absent extenuating circumstances (29 CFR 825.300(b)(1), (d)(1)) ÷ notices due | HR leave log |
+| FMLA notice timeliness | Notices within 5 business days ÷ notices due (eligibility and designation notices are due within 5 business days, absent extenuating circumstances; 29 CFR 825.300(b)(1), (d)(1)) | HR leave log |
 | Terminated users with active access | Count | Security audit report |
 | Grievances filed | Count by unit and topic | Labor relations log |
-| WC lost-time rate (per 100 FTE) | Lost-time claims × 200,000 ÷ hours worked (200,000 = 100 full-time workers × 2,000 hours) `[VERIFY: OSHA/BLS incidence-rate formula — bls.gov/iif or osha.gov; both were not reachable from the checking environment on 2026-12-17]` | WC carrier report |
+| WC lost-time rate (per 100 FTE) | Lost-time claims × 200,000 ÷ hours worked (OSHA/BLS incidence-rate formula; 200,000 = 100 full-time workers × 2,000 hours) | WC carrier report |
 
 ## HR Operations Metrics
 
@@ -118,3 +118,4 @@ Report). Send to a restricted distribution, not to all managers, when a report c
 
 - 29 CFR 825.300 (FMLA employer notices), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=300&year=mostrecent
 - RSMo 610.010 (Sunshine Law definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.010
+- BLS, how to compute a firm's incidence rate (200,000-hour base): https://www.bls.gov/iif/overview/compute-nonfatal-incidence-rates.htm (verified 2026-12-17 per facts/ledger.json `osha-incidence-rate`)

@@ -32,7 +32,10 @@ corrections to facts are the most valuable contribution.
    eval in `evals/evals.json` when you change it.
 10. **Ledger facts.** A legal number, deadline, rate or phone number tracked in
     `facts/ledger.json` must be changed in the ledger too, with its source and the date you
-    checked it.
+    checked it. Anchor its `match` strings on the text that states the figure itself, not a
+    heading: CI fails when the claim states a number that no match string contains. Set
+    `recheck_on` to the date the rule next changes and name the `cycle` (see the ledger's
+    `$comment`); when you re-verify a fact, move `recheck_on` to the next cycle.
 
 See [MAINTENANCE.md](MAINTENANCE.md) for the yearly refresh calendar.
 

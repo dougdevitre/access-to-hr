@@ -75,13 +75,14 @@ Per RSMo 290.140, an employee who served **at least 90 days** for a **corporatio
 or more employees** may request, by certified mail to the superintendent, manager or registered agent of a
 corporation doing business in Missouri, **with specific reference to the statute**, within
 a reasonable time but **no later than one year** after leaving, a letter stating the nature and length of their service and the true
-cause, if any, of the discharge or resignation. The employer must issue the letter **within 45 days**
-of receiving the request (the response deadline under RSMo 290.140). A violation can lead to compensatory damages; if the letter is not issued at all, nominal and punitive damages are also possible (punitive damages cannot be based on the letter's content).
+cause, if any, of the discharge or resignation. A violation can lead to compensatory damages; if the letter is not issued at all, nominal and punitive damages are also possible (punitive damages cannot be based on the letter's content).
 
-- The statute's text is written for corporations. Whether it reaches a county is a question for
-  the county counselor; the statute does not address it.
-- If a request arrives, route it to the HR Director and county counselor the same day and
-  calendar the 45-day date.
+- The statute's text is written for corporations and does not address counties. Whether it
+  reaches a county is a question for the county counselor; get the county's position and
+  record it in the separation procedure.
+- If a request arrives, route it to the HR Director and county counselor the same day; the
+  statute gives the employer **45 days** after receipt to respond (RSMo 290.140), so calendar
+  that date.
 
 ---
 
@@ -91,9 +92,9 @@ of receiving the request (the response deadline under RSMo 290.140). A violation
 |---|---|---|
 | Deadline to file with the Missouri Commission on Human Rights (MCHR) | 180 days from the alleged discrimination; a jurisdictional condition precedent to suit | Verified (RSMo 213.075.1; MCHR) |
 | Federal comparison | 300 days to file with EEOC where a state agency enforces a similar law | Verified (EEOC) |
-| Employer size | 6 or more employees for each working day in 20 or more calendar weeks in the current or preceding year; expressly includes "any political or civil subdivision" of the state | Verified (RSMo 213.010(8)) |
+| Employer size | Expressly includes the state and "any political or civil subdivision thereof", such as counties; other employers at 6 or more employees for each working day in 20 or more calendar weeks in the current or preceding calendar year | Verified (RSMo 213.010(8)) |
 | Damage caps by employer size (2017 amendments) | Actual plus punitive damages, per complaining party, on top of back pay and interest: 6–100 employees $50,000; 101–200 $100,000; 201–500 $200,000; more than 500 $500,000. Whether punitive damages are available against a county at all is a separate question for counsel (see the Revisor's annotation to 213.111 citing Kline v. City of Kansas City, 175 F.3d 660 (8th Cir. 1999): statute "insufficiently explicit to overcome presumption against punitive damages when a municipality is the defendant"). | Verified (RSMo 213.111.4) |
-| Civil action timing after right-to-sue | Employee may request a right-to-sue letter after 180 days; suit must be filed within 90 days of the letter and no later than 2 years after the alleged act or its reasonable discovery | Verified (RSMo 213.111.1) |
+| Civil action timing after right-to-sue | Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery); the employee may request the letter once 180 days have passed since filing the complaint | Verified (RSMo 213.111.1) |
 
 **HR actions:**
 - Any MCHR or EEOC charge goes to HR Director and county counselor the day it arrives.
@@ -144,11 +145,11 @@ county policy can give more, not less.
 
 | Leave | Rule | Statute |
 |---|---|---|
-| Military leave for public employees | County employees in the National Guard or a reserve component get leave **without loss of pay, leave or other benefits**: no limit for state duty called by the governor, and up to **160 hours per federal fiscal year** for federal duty under orders. Charge only hours the employee would have worked (minimum charge 1 hour). Before pay, the employee files the official military order, which must include the commanding officer's certification that the duty was performed. Discharging or discriminating against a militia member is a misdemeanor (RSMo 105.270.3). HB 2593 (effective Aug. 28, 2026) raised the federal-duty cap from 120 to 160 hours per federal fiscal year; update any county policy or Workday leave plan still set at 120 hours. | RSMo 105.270 |
+| Military leave for public employees | RSMo 105.270: 160 hours per federal fiscal year paid for federal military duty (as amended by 2026 H.B. 2593, effective Aug. 28, 2026; previously 120); state duty at the call of the governor and as ordered by the adjutant general is paid without a time limit. Covers county employees in the National Guard or a reserve component, **without loss of pay, leave or other benefits**. Charge only hours the employee would have worked (minimum charge 1 hour). Before pay, the employee files the official military order, which must include the commanding officer's certification that the duty was performed. Discharging or discriminating against a militia member is a misdemeanor (RSMo 105.270.3). Update any county policy or Workday leave plan still set at 120 hours. | RSMo 105.270 |
 | Jury service | No termination, discipline, threats or adverse action because of an employee's receipt of or response to a jury summons. Employer may not require or request use of annual, vacation, personal or sick leave for jury time. The statute does not itself require paid jury leave; pay follows county policy/MOU. A discharged employee may sue within 90 days for lost wages, reinstatement and attorney's fees. | RSMo 494.460 |
-| Time off to vote | **3 hours** off between poll opening and closing, without pay deduction if the employee votes. Employee must ask before election day; the employer may choose which 3 hours. Not required if the employee has 3 consecutive off-duty hours while polls are open. | RSMo 115.639 |
+| Time off to vote | RSMo 115.639: three hours off while the polls are open, without pay deduction if the employee votes. Employee must ask before election day; the employer may choose which 3 hours. Not required if the employee has 3 consecutive off-duty hours while polls are open. | RSMo 115.639 |
 | Crime victim / witness leave | An employer may not discharge or discipline a witness, victim or victim's immediate family member for honoring a subpoena to testify in, attending, or helping prepare for a criminal proceeding, or require them to use vacation, personal or sick leave for it. Applies automatically to victims of dangerous felonies, first-degree murder, voluntary manslaughter, chapter 566 offenses, attempts at those crimes, and domestic assault; for victims of other crimes and for witnesses, it applies upon written request. Treat these requests as protected and route doubts to county counsel. | RSMo 595.209.1(14) |
-| Domestic and sexual violence leave (VESSA) | Covers the state and political subdivisions. Unpaid leave: **2 workweeks** per 12 months at employers with 50+ employees; **1 workweek** at 20–49. May be intermittent or on a reduced schedule. 48 hours' notice unless not practicable; for an unscheduled absence, no action may be taken if the employee provides certification within a reasonable time after the employer asks. Employer may require certification: a sworn statement plus professional documentation, a police or court record, or other corroborating evidence. Group health coverage continues during leave (premiums recoverable only if the employee fails to return for a reason other than the violence or circumstances beyond their control, RSMo 285.635). On return, restore the employee to the same or an equivalent position (RSMo 285.630.8). Keep all information strictly confidential unless the employee consents in writing or law requires disclosure. Employers must also make reasonable safety accommodations unless they cause undue hardship (RSMo 285.650). Give every new hire the DOLIR-approved notice summarizing these rights when employment starts (RSMo 285.665). | RSMo 285.625–285.670 |
+| Domestic and sexual violence leave (VESSA) | Covers the state and political subdivisions. Unpaid leave: employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period (RSMo 285.630). May be intermittent or on a reduced schedule. 48 hours' notice unless not practicable; for an unscheduled absence, no action may be taken if the employee provides certification within a reasonable time after the employer asks. Employer may require certification: a sworn statement plus professional documentation, a police or court record, or other corroborating evidence. Group health coverage continues during leave (premiums recoverable only if the employee fails to return for a reason other than the violence or circumstances beyond their control, RSMo 285.635). On return, restore the employee to the same or an equivalent position (RSMo 285.630.8). Keep all information strictly confidential unless the employee consents in writing or law requires disclosure. Employers must also make reasonable safety accommodations unless they cause undue hardship (RSMo 285.650). Give every new hire the DOLIR-approved notice summarizing these rights when employment starts (RSMo 285.665). | RSMo 285.625–285.670 |
 
 Route disputes, or any question about how these interact with an MOU, to county counsel.
 
@@ -241,6 +242,7 @@ Missouri statute sections cited in this file were re-read on revisor.mo.gov on 2
 - RSMo 595.209 (rights of victims and witnesses): https://revisor.mo.gov/main/OneSection.aspx?section=595.209
 - RSMo 285.625–285.670 (VESSA): https://revisor.mo.gov/main/OneSection.aspx?section=285.630
 - RSMo 285.525–285.530 (E-Verify): https://revisor.mo.gov/main/OneSection.aspx?section=285.530
+- RSMo 285.525 (E-Verify definitions, incl. "public employer"), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.525
 - RSMo 70.600, 70.645, 70.670 (LAGERS): https://revisor.mo.gov/main/OneSection.aspx?section=70.645
 - RSMo 70.646 (rule of 80 election): https://revisor.mo.gov/main/OneSection.aspx?section=70.646
 - RSMo 70.631 (public safety personnel election): https://revisor.mo.gov/main/OneSection.aspx?section=70.631

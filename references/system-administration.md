@@ -97,8 +97,8 @@ older than the service level.
 
 ## Releases and Sandbox
 
-- Workday delivers major feature releases on a published schedule `[CHECK LOCALLY: release dates and
-  preview-tenant windows for your tenant in Workday Community]`
+- Workday releases major updates twice a year; check your tenant's release calendar for the exact dates
+  `[CHECK LOCALLY: release dates and preview-tenant windows for your tenant in Workday Community]`
 - Review release notes for HR, absence, time, payroll and security changes
 - Test top business processes in the sandbox before the release reaches production
 - Test every integration after the release
@@ -134,7 +134,7 @@ older than the service level.
 
 ## Sources
 
-Checked 2026-10-23.
+Checked 2026-12-17.
 
 - Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf
 - Missouri DSS, New Hire Reporting: https://missouriemployer.dss.mo.gov/NewHireInfo.aspx

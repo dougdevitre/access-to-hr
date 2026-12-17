@@ -142,7 +142,29 @@ see when a rule or figure changed. Dates are when the change was made in this re
   agree; reports Checked dates and open `[VERIFY]` items; packages the skill for upload.
 - New annual refresh workflow, MAINTENANCE.md, CONTRIBUTING.md, issue forms and an 18-case eval set.
 
-## 2026-12-17 — fact verification, ledger and escalation (#9, merged to main)
+## 2026-12-17 — [VERIFY] cleanup (#11, merged to main)
+
+### Reference text
+- **[VERIFY] tags cleared where the ledger already verifies the claim** (backlog #4): 61 tags down to 22. The verified figure or rule is now written into the text with its citation, and each affected ledger match string was re-anchored on that text. Every edit was checked against the fact's primary source and reviewed adversarially. Notable changes:
+  - Missouri Human Rights Act coverage now says the employer definition expressly includes the state and its political subdivisions (RSMo 213.010(8)), instead of a bare "6+ employees".
+  - MHRA civil action timing: 90 days after the right-to-sue letter, no later than 2 years after the alleged cause or its discovery (RSMo 213.111.1).
+  - Service letter response: 45 days (RSMo 290.140). Whether the statute reaches counties stays tagged.
+  - Missouri VESSA: unpaid leave, 1 workweek (20–49 employees) or 2 workweeks (50+) in any 12-month period (RSMo 285.630).
+  - OWBPA 21/45-day consideration and 7-day revocation periods; four-fifths (80%) rule (29 CFR 1607.4(D)); COBRA election period of at least 60 days from the later of loss of coverage or the election notice; FMLA certification 15 calendar days; FCRA pre-adverse and adverse action steps.
+  - Comp time agreements (29 CFR 553.23) now distinguish represented employees (CBA/MOU) from unrepresented ones.
+- Tags that still need new research, or that ask a legal-application question (for example whether RSMo 290.110 or 290.140 reach counties, MHRA damage caps, jury-service remedies, voting-leave conditions, local ban-the-box ordinances), are left in place for backlog #15.
+- The five `anchor_exempt` exemptions are gone: those facts now anchor on the stated figures. Stale ledger `value` fields that quoted the old placeholder text were refreshed, and the literal `[VERIFY]` text was removed from the `groff-citation`, `epa-defenses` and `section-218` match strings.
+
+## 2026-12-17 — Privacy fix, figure anchoring, staggered rechecks (PR #10)
+
+### Privacy
+- **Workers' comp return to work:** the skill no longer tells staff to note work restrictions in the worker profile. Physician notes go in the Confidential — Medical document category (access as set in `references/records-management.md`), supervisors get only the functional restrictions and how long they last, and the return-to-work tracker holds dates and functional restrictions only, never diagnoses. A new eval (`privacy-wc-restrictions-no-profile-notes`) checks this.
+
+### Fact ledger
+- **Anchoring:** `check-facts.mjs` has a new opt-in rule (`"anchor_figures": true`). When a fact's claim states a figure (a dollar amount, or a number with a unit such as days, hours, weeks, percent or employees, including forms like `5-day`, `50+` and `20 or more`), some match string must state that figure too — every figure, not just one. If the claim carries `[Corrected …]` notes, the figures in the last note are the ones checked. Bare numbers in citations (`29 CFR 1630.14`) are not counted. A figure the reference never states in the same words can be listed in `anchor_skip` with an `anchor_skip_reason`. This fixed facts anchored on the wrong text: the OSHA 24-hour rule (anchored on the WC carrier line), the election-worker FICA thresholds (anchored on headings), and the new-hire 20-day and COBRA 44-day facts (their match strings had lost the number). Five facts the reference text only states as `[VERIFY]` placeholders are marked `anchor_exempt` until the figure is written in.
+- **Recheck schedule:** facts no longer all come due on one day. Each has a `recheck_on` date and a `cycle` tied to when that kind of rule changes. IRS annual figures are rechecked Nov 15, the Missouri minimum wage Oct 15, Missouri statutes Sep 15 (after the Aug 28 effective date), and the WC TTD maximum Jul 15. EEO-4 rescission facts are rechecked Mar 1 to catch Federal Register publication. Other topics are spread from March to December 2027. Phone numbers and other volatile facts keep a 180-day recheck. The ledger now sets `max_recheck_days` (365) and lists its `cycles`; the checker rejects a recheck date that is not after `verified_on`, is too far out, or names an unknown cycle or one whose limit it exceeds.
+
+## 2026-12-17 — Fact verification, ledger, escalation (PR #9)
 
 ### Accuracy
 - **Every checkable fact was verified.** 328 claims (thresholds, deadlines, rates, citations, phone numbers) in SKILL.md and all 31 reference files were checked against primary sources by two independent passes: a verifier and an adversarial challenger. 194 were already correct.

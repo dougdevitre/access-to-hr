@@ -36,7 +36,7 @@ supports each one.
 | Event | Deadline | Source |
 |---|---|---|
 | New hire — Form I-9 Section 2 | Within 3 business days of the first day of employment (first day, if the job lasts less than 3 business days) | USCIS M-274 |
-| New hire — Form I-9 Section 1 | Employee completes it "at the time of hire" (8 CFR 274a.2(b)(1)(i)(A)). Practice: have it done by the end of the first day of work for pay | 8 CFR 274a.2 |
+| New hire — Form I-9 Section 1 | Employee completes and signs Section 1 no later than the first day of employment ("at the time of hire," 8 CFR 274a.2(b)(1)(i)(A)) | USCIS Form I-9 instructions; 8 CFR 274a.2 |
 | New hire — Missouri new hire report | Within 20 calendar days of hire; hire date is the earlier of the W-4 signing or the first day of work (electronic filers may instead send two monthly transmissions 12–16 days apart) | RSMo 285.300.1; Missouri DSS new hire reporting |
 | I-9 inspection notice | Produce forms within 3 business days of the request | USCIS |
 | FMLA leave request — eligibility notice | Within 5 business days | DOL Fact Sheet #28D |
@@ -58,7 +58,7 @@ supports each one.
 | ADEA (age 40+) | For private employers, 20 or more employees; for states and political subdivisions, the 20-employee threshold does not apply | EEOC coverage page; *Mount Lemmon Fire District v. Guido* (2018) |
 | Equal Pay Act | Virtually all employers | EEOC coverage page |
 | PWFA | 15 or more employees, including state and local governments | EEOC |
-| Missouri Human Rights Act | 6+ employees, RSMo 213.010(8); expressly covers political subdivisions | RSMo 213.010(8) |
+| Missouri Human Rights Act (Missouri only) | Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees for 20+ calendar weeks (this year or last) | RSMo 213.010(8) |
 
 ---
 
@@ -90,11 +90,11 @@ supports each one.
 - Section 2 deadline: within 3 business days of the first day of employment (USCIS)
 - Store I-9s separately from personnel files so they can be produced on inspection without
   the rest of the file
-- Retention: keep until 3 years after the date of hire or 1 year after employment ends, whichever is later (8 CFR 274a.2(b)(2)(i)(A))
+- Retention: keep until the date calculated on the form's retention line: 3 years after hire or 1 year after separation, whichever is later (8 CFR 274a.2(b)(2)(i)(A); USCIS Form I-9 instructions)
 - **Missouri:** public employers are required to participate in a federal work authorization
-  program. Counties are covered: RSMo 285.530.3 says "All public employers shall enroll and actively
-  participate," and RSMo 285.525 defines public employers to include political subdivisions.
-  E-Verify supplements the I-9; it does not replace it.
+  program (E-Verify), and that includes counties: RSMo 285.530.3 says "All public employers shall
+  enroll and actively participate," and RSMo 285.525 defines public employers to include political
+  subdivisions. E-Verify supplements the I-9; it does not replace it.
 
 Full self-audit steps: references/records-management.md.
 

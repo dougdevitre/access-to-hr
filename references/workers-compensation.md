@@ -115,7 +115,11 @@ Workday does not manage WC claims, but HR uses Workday to track the absence.
 
 4. **Process return to work** in Workday when employee returns:
    - Absence > Return from Leave
-   - Note any work restrictions in worker profile
+   - Do **not** type work restrictions, diagnoses or doctor's notes into worker profile
+     notes, Workday comments or the general personnel file. Attach the physician's
+     documentation through Worker Profile > Documents > Add Document (Confidential — Medical
+     category; access as set in references/records-management.md), and tell the supervisor only the functional
+     restrictions and how long they last (ADA medical confidentiality, 29 CFR 1630.14)
 
 ---
 
@@ -178,8 +182,13 @@ A strong RTW program reduces WC costs and supports employee recovery.
 
 **Step 3: Document in Workday**
 - Update leave of absence end date
-- Add note to worker profile with work restrictions and duration
-- Set a calendar reminder for restriction review date (typically 30-day intervals)
+- Attach the physician's restriction note through Worker Profile > Documents > Add Document
+  (Confidential — Medical category), not as a worker profile note or Workday comment
+- Give the supervisor only the functional restrictions (e.g., "no lifting over 20 lb")
+  and their duration, never the diagnosis
+- Track the restriction review date (typically 30-day intervals) in a restricted
+  return-to-work tracker that only HR and the WC coordinator can see. The tracker holds
+  dates and functional restrictions only, never diagnoses or the physician's note
 
 **Step 4: Ongoing monitoring**
 - Regular check-ins with employee and supervisor
