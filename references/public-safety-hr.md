@@ -140,8 +140,9 @@ peace officer license" (RSMo 590.020.1). Other states use certification systems.
 
 Missouri only. Every departure of a licensed peace officer is reported to the Missouri POST
 director, whether it is a resignation, retirement, termination or any other loss of commission.
-A resignation does not end the duty, and an open internal investigation is part of what the
-notice reports.
+A resignation does not end the duty. The notice must specify whether any listed condition applies,
+which can include an investigation for violating law or for gross violations of agency regulations
+(Missouri, RSMo 590.070.2(4)); the sheriff and county counselor decide which conditions apply.
 
 - **Who files:** the chief executive officer of the law enforcement agency (for a sheriff's office,
   the sheriff). HR supplies dates and records; HR does not decide what the notice says.
@@ -164,8 +165,8 @@ notice reports.
   person who submits information to the director in good faith and without negligence is immune
   from criminal and civil liability for it (RSMo 590.180.4)
 - **Confidentiality:** records compiled in a RSMo 590.502 administrative investigation are
-  confidential and closed under chapter 610, except by lawful subpoena or court order, by release
-  the officer approves, "or as provided in section 590.070" (RSMo 590.502.2(14)), so the notice to
+  confidential and not subject to disclosure under chapter 610, except by lawful subpoena or court
+  order, by release the officer approves, "or as provided in section 590.070" (RSMo 590.502.2(14)), so the notice to
   POST is a permitted use. At POST, an officer's name, licensure status and agency are open; the
   director's other records on the officer are confidential, with listed exceptions (RSMo 590.180.2).
   See references/open-records-requests.md for Missouri Sunshine Law requests
@@ -328,8 +329,10 @@ HR's role:
 - **Route requests through counsel.** Send a prosecutor's request for an officer's personnel or
   disciplinary records to the county counselor and the sheriff (or department head) before anything
   is released, and get the request in writing. Release investigation records only as the law
-  allows; in Missouri, RSMo 590.502 investigation records open only by lawful subpoena or court
-  order, by release the officer approves, or as provided in RSMo 590.070 (RSMo 590.502.2(14))
+  allows. In Missouri, RSMo 590.502 investigation records are confidential and not subject to
+  disclosure under chapter 610 except by lawful subpoena or court order, by release the officer
+  approves, or as provided in RSMo 590.070 (RSMo 590.502.2(14)); how this applies to a
+  prosecutor's request is for the county counselor
 - **Protect confidentiality.** Personnel records stay confidential outside that process (in
   Missouri, the Sunshine Law lets the county close personnel records, RSMo 610.021(13); see
   references/open-records-requests.md)

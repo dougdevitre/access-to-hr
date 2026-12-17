@@ -7155,6 +7155,22 @@
       "cycle": "topic-rotation"
     },
     {
+      "id": "flsa-overtime-207a-general",
+      "claim": "29 U.S.C. 207(a)(1) requires overtime at not less than one and one-half times the regular rate for hours over forty in a workweek for covered non-exempt employees; the statute has no emergency exception.",
+      "value": "regardless of emergency (29 U.S.C. 207)",
+      "match": [
+        "Non-exempt employees: FLSA overtime applies regardless of emergency (29 U.S.C. 207)"
+      ],
+      "source": "https://www.govinfo.gov/link/uscode/29/207?link-type=html",
+      "verification_note": "Verbatim, 29 U.S.C. 207(a)(1) (govinfo, current U.S. Code): \"no employer shall employ any of his employees who in any workweek is engaged in commerce or in the production of goods for commerce, or is employed in an enterprise engaged in commerce or in the production of goods for commerce, for a workweek longer than forty hours unless such employee receives compensation for his employment in excess of the hours above specified at a rate not less than one and one-half times the regular rate at which he is employed\"",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/emergency-management-hr.md"
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation"
+    },
+    {
       "id": "flsa-7k-fire-protection-definition-203y",
       "claim": "FLSA section 3(y) (29 U.S.C. 203(y)), repeated in 29 CFR 553.210(a), defines an employee in fire protection activities as an employee, including a firefighter, paramedic, EMT, rescue worker, ambulance personnel or hazardous materials worker, who is trained in fire suppression, has the legal authority and responsibility to engage in fire suppression, is employed by a fire department of a municipality, county, fire district or State, and is engaged in the prevention, control and extinguishment of fires or response to emergency situations where life, property or the environment is at risk. 553.210(b) excludes civilian fire department support staff such as dispatchers, alarm operators, apparatus repair workers, camp cooks, clerks and stenographers.",
       "value": "29 U.S.C. 203(y); 29 CFR 553.210(a)",
@@ -7266,7 +7282,7 @@
     },
     {
       "id": "mo-post-separation-notice-590070-2",
-      "claim": "Missouri RSMo 590.070.2: within 30 days after any licensed peace officer departs from employment or otherwise ceases to be commissioned, the agency's chief executive officer notifies the POST director on the director's form, stating the circumstances and specifying any that apply, including that the officer \"was under investigation for violating municipal, state or federal law, or for gross violations of the law enforcement agency regulations.\" No separate deadline applies to a departure during an investigation.",
+      "claim": "Missouri RSMo 590.070.2: within 30 days after any licensed peace officer departs from employment or otherwise ceases to be commissioned, the agency's chief executive officer notifies the POST director on the director's form, stating the circumstances and specifying any that apply, including that the officer \"was under investigation for violating municipal, state or federal law, or for gross violations of the law enforcement agency regulations.\" No separate deadline applies to a departure during an investigation. (Same 30-day rule as mo-post-reporting, quoted here for the separation section.)",
       "value": "\"within thirty days after any licensed peace officer departs from employment or",
       "match": [
         "\"within thirty days after any licensed peace officer departs from employment or otherwise ceases to be commissioned\", on the director's form (Missouri, RSMo 590.070.2)",
