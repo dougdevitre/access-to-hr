@@ -85,7 +85,7 @@ Some counties allow employees affected by the disaster (home damage, family care
 
 ### Voluntary Emergency Response Leave
 
-**Missouri:** the state emergency management law (RSMo Chapter 44, sections 44.010–44.130) creates the State Emergency Management Agency (RSMo 44.020), sets the governor's emergency powers (RSMo 44.100) and sets up a SEMA disaster volunteer program for licensed architects and engineers, SEMA-certified building officials and inspectors (including those employed by local governments), construction contractors and equipment operators, for deployments of up to five consecutive days; SEMA provides workers' compensation for enrolled volunteers and the local jurisdiction served pays incidental expenses (RSMo 44.023). The sections reviewed do not say whether a county must give leave to employees who volunteer during a disaster. Ask the county counselor before setting a volunteer-leave rule.
+**Missouri:** the state emergency management law (RSMo Chapter 44, sections 44.010–44.130) creates the State Emergency Management Agency (RSMo 44.020), sets the governor's emergency powers (RSMo 44.100) and sets up a SEMA disaster volunteer program for licensed architects and engineers, SEMA-certified building officials and inspectors (including those employed by local governments), construction contractors and equipment operators, for in-state deployments of up to five consecutive days; SEMA provides workers' compensation for enrolled volunteers and the local jurisdiction served pays incidental expenses (RSMo 44.023). The sections reviewed do not say whether a county must give leave to employees who volunteer during a disaster. Ask the county counselor before setting a volunteer-leave rule.
 
 ---
 
@@ -260,3 +260,4 @@ Targets are local choices, not published benchmarks.
 - 29 CFR 553.230 (7(k) maximum hours), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=230&year=mostrecent
 - 44 CFR 206.228 (FEMA allowable costs; force account labor), annual edition 2025-10-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/44/206?sectionnum=228&year=mostrecent
 - 2 CFR 200.430 (documentation of personnel expenses), annual edition 2026-01-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/2/200?sectionnum=430&year=mostrecent
+- Missouri RSMo 44.130 (Regulations to be filed with secretary of state — violations — penalty), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=44.130

@@ -145,7 +145,7 @@ governments to keep personnel records electronically, with conditions:
 - The head of a county department may transfer records to "photographic, video, or electronic
   processes," provided the reproduction meets standards set by the state records commission
   (Missouri, RSMo 109.120). A reproduction is "deemed to be an original record for all purposes" if it is
-  equal in resolution to the standards referenced in RSMo 109.241(4) (RSMo 109.130)
+  equal in resolution to microfilm or electronic process produced under the standards in subsection 4 of RSMo 109.241, and it is admissible in evidence in all courts or administrative agencies (Missouri, RSMo 109.130)
 - Before destroying scanned paper originals, the custodian must certify to the Secretary of State's
   records director that the electronic records will be preserved, retrievable and reproducible for
   their full retention period (Missouri, RSMo 109.241(4)), following SOS local-records standards
@@ -303,3 +303,4 @@ Checked 2026-12-17.
 - Missouri RSMo 288.130 (Employer records), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=288.130
 - 48 CFR 22.1803 (E-Verify clause prescription), read 2026-12-17: https://www.govinfo.gov/link/cfr/48/22?sectionnum=1803&year=mostrecent
 - 48 CFR 52.222-54 (Employment Eligibility Verification clause), read 2026-12-17: https://www.govinfo.gov/link/cfr/48/52?sectionnum=222-54&year=mostrecent
+- Missouri RSMo 109.310 (Records, how destroyed — rules and regulations to supersede existing law and regulations), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=109.310

@@ -5447,6 +5447,516 @@
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
+    },
+    {
+      "id": "mo-105-055-public-employer-disclosure-discipline",
+      "claim": "Missouri RSMo 105.055.3 bars any supervisor or appointing authority of a public employer, defined in 105.055.1(3) to include any unit or political subdivision of the state, from taking disciplinary action against a public employee for protected disclosures.",
+      "value": "RSMo 105.055 bars public employers, including political subdivisions, from disciplining employees for protected disclosures",
+      "match": [
+        "RSMo 105.055 bars public employers, including political subdivisions, from disciplining employees for protected disclosures"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.055",
+      "verified_on": "2026-12-17",
+      "files": [
+        "SKILL.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-105-300-430-section-218-law",
+      "claim": "Missouri's Social Security (Section 218) coverage law for state and political-subdivision employees is RSMo sections 105.300 to 105.430; 105.300 defines political subdivision to include any county.",
+      "value": "Missouri's Section 218 agreement law is RSMo 105.300–105.430",
+      "match": [
+        "Missouri's Section 218 agreement law is RSMo 105.300–105.430"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.300",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/hr-budget-finance.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-105-525-sbm-units-representation",
+      "claim": "Under Missouri RSMo 105.525 (1967 text), the State Board of Mediation resolves issues of appropriate bargaining units and majority representative status, with appeal to the circuit court of the county where the administrative body is located or of Cole County.",
+      "value": "State Board of Mediation decides units and majority status, appeal to circuit court",
+      "match": [
+        "The State Board of Mediation resolves issues of appropriate bargaining units and majority representative status, with appeal to circuit court (RSMo 105.525)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.525&bid=5613",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/labor-relations.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-109-120-county-electronic-reproduction",
+      "claim": "Missouri RSMo 109.120.1 lets the head of a county department transfer records using photographic, video or electronic processes, meeting standards established by the state records commission.",
+      "value": "county department heads may reproduce records electronically under state records commission standards",
+      "match": [
+        "(Missouri, RSMo 109.120). A reproduction is \"deemed to be an original record for all purposes\" if it is",
+        "processes,\" provided the reproduction meets standards set by the state records commission"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.120",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-109-130-reproduction-deemed-original",
+      "claim": "Missouri RSMo 109.130: a reproduction is deemed an original record for all purposes if equal in resolution to microfilm or electronic process produced under the standards in subsection 4 of section 109.241, and is admissible in evidence in all courts or administrative agencies.",
+      "value": "reproduction deemed original; admissible in evidence",
+      "match": [
+        "equal in resolution to microfilm or electronic process produced under the standards in subsection 4 of RSMo 109.241, and it is admissible in evidence in all courts or administrative agencies (Missouri, RSMo 109.130)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.130",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-109-255-local-records-board-directives",
+      "claim": "Missouri RSMo 109.255: the local records board advises on what local records are retained or disposed of, and the director, with the board's advice, issues directives to guide local officials on the destruction of local records.",
+      "value": "director issues destruction directives with local records board advice",
+      "match": [
+        "without checking it. A local records board advises on what local records are kept or disposed of,",
+        "destroying local records (RSMo 109.255)."
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.255",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-109-200-310-state-local-records-law",
+      "claim": "Missouri's State and Local Records Law on retention and destruction is RSMo sections 109.200 to 109.310 (109.310 refers to rules for destruction of records adopted pursuant to sections 109.200 to 109.310).",
+      "value": "State and Local Records Law, RSMo 109.200 to 109.310",
+      "match": [
+        "the State and Local Records Law (retention and disposal, RSMo 109.200 to 109.310)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.310",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-new-hire-failure-fine",
+      "claim": "Missouri: an employer who intentionally fails to submit new hire information required by RSMo 285.300 is guilty of an infraction, fined not more than $25 for each failure; if the failure results from employer-employee conspiracy, the fine is $350 for each failure or false or incomplete report (RSMo 285.302).",
+      "value": "fine up to $25 for each failure to submit the information",
+      "match": [
+        "fine up to $25 for each failure to submit the information; $350 for each failure or false or incomplete report"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.302",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-vessa-employer-definition",
+      "claim": "Missouri VESSA defines \"employer\" to include the state, any agency of the state, and any political subdivision of the state (RSMo 285.625(6)).",
+      "value": "Covers the state and political subdivisions",
+      "match": [
+        "Covers the state and political subdivisions",
+        "RSMo 285.665; RSMo 285.625(6)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.625",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md",
+        "references/onboarding.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-vessa-premium-recovery",
+      "claim": "Missouri VESSA: the employer maintains group health coverage during leave and may recover premiums only if the employee fails to return for a reason other than the continuation, recurrence or onset of the violence or other circumstances beyond the employee's control (RSMo 285.635).",
+      "value": "Group health coverage continues during leave",
+      "match": [
+        "Group health coverage continues during leave (premiums recoverable only if the employee fails to return for a reason other than the violence or circumstances beyond their control, RSMo 285.635)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.635",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-vessa-safety-accommodation",
+      "claim": "Missouri VESSA: employers and public agencies must make reasonable safety accommodations for a victim of domestic or sexual violence (or one with a victim family or household member) unless the accommodation would impose an undue hardship (RSMo 285.650).",
+      "value": "reasonable safety accommodations unless they cause undue hardship",
+      "match": [
+        "Employers must also make reasonable safety accommodations unless they cause undue hardship (RSMo 285.650)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.650",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-vessa-new-hire-notice",
+      "claim": "Missouri VESSA: every covered employer must deliver a director-prepared or approved notice summarizing RSMo 285.625-285.670 to each person hired after October 27, 2021 upon commencement of employment; it may be electronic (RSMo 285.665).",
+      "value": "notice at the start of employment; may be electronic",
+      "match": [
+        "Give every new hire the DOLIR-approved notice summarizing these rights when employment starts (RSMo 285.665)",
+        "At the start of employment; may be electronic | RSMo 285.665"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.665",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md",
+        "references/onboarding.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-learner-wage-90-cents",
+      "claim": "Missouri: the director may by regulation allow learners and apprentices a lower wage, not less than 90 cents below the Missouri minimum wage (RSMo 290.517).",
+      "value": "never more than 90 cents below the minimum",
+      "match": [
+        "never more than 90 cents below the minimum (RSMo 290.517)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.517",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-withholding-wages-3401a",
+      "claim": "Missouri income tax withholding applies to \"wages\" as defined by IRC section 3401(a) (RSMo 143.191.2).",
+      "value": "wages as defined in IRC 3401(a)",
+      "match": [
+        "state withholding applies to \"wages\" as defined in IRC 3401(a) (RSMo 143.191.2)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=143.191",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-child-labor-child-under-16",
+      "claim": "Missouri child labor law (RSMo Chapter 294) defines a \"child\" as an individual under 16 (RSMo 294.011).",
+      "value": "\"child\" (under 16, RSMo 294.011)",
+      "match": [
+        "\"child\" (under 16, RSMo 294.011)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=294.011",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-child-labor-hours",
+      "claim": "Missouri: a child under 16 may not work more than 3 hours on a school day, 8 hours on a nonschool day, or more than 6 days or 40 hours a week, not before 7 a.m., and not after 7 p.m. (9 p.m. from June 1 to Labor Day) (RSMo 294.030).",
+      "value": "3 hours school day; 8 hours nonschool day; 6 days or 40 hours a week",
+      "match": [
+        "- Hours: no more than 3 hours on a school day, 8 hours on a nonschool day, 6 days or 40 hours a",
+        "week; not before 7 a.m. or after 7 p.m. (9 p.m. from June 1 to Labor Day) (Missouri, RSMo 294.030)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=294.030",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-child-labor-prohibited-occupations",
+      "claim": "Missouri: a child under 16 may not be employed by any person, firm, or corporation in connection with power-driven machinery, ladders or scaffolding, or the operation of any motor vehicle, among other listed occupations (RSMo 294.040).",
+      "value": "power-driven machinery, ladders or scaffolding, or operate a motor vehicle",
+      "match": [
+        "- A child under 16 may not work with power-driven machinery, ladders or scaffolding, or operate a",
+        "motor vehicle, among other listed occupations (Missouri, RSMo 294.040)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=294.040",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-mhra-retaliation-213-070",
+      "claim": "Missouri: RSMo 213.070.1(2) makes it an unlawful discriminatory practice for an employer to retaliate against a person for opposing a practice prohibited by the MHRA or for filing a complaint, testifying, assisting or participating in an MHRA proceeding.",
+      "value": "MHRA bars retaliation (RSMo 213.070)",
+      "match": [
+        "**Missouri only:** MHRA bars retaliation (RSMo 213.070)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.070",
+      "verified_on": "2026-12-17",
+      "files": [
+        "SKILL.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-county-employer-287-030",
+      "claim": "Missouri: RSMo 287.030.1(2) names counties as employers under Chapter 287, and 287.030.1(3) requires five or more employees to be deemed an employer (one or more for construction-industry employers).",
+      "value": "counties are employers; five or more employees",
+      "match": [
+        "Counties are \"employers\" under Chapter 287 (RSMo 287.030.1(2)); like other listed employers they must have five or more employees to be covered (287.030.1(3))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.030",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-no-fault-287-120",
+      "claim": "Missouri: RSMo 287.120.1 makes every employer subject to Chapter 287 liable, irrespective of negligence, to furnish compensation for injury or death by accident or occupational disease arising out of and in the course of employment.",
+      "value": "liable irrespective of negligence",
+      "match": [
+        "employer is liable \"irrespective of negligence\" — RSMo 287.120.1"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.120",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-notice-posting-287-127",
+      "claim": "Missouri: RSMo 287.127.1 requires employers to post a workers' compensation notice where all employees will reasonably see it, and to notify in writing employees who may not reasonably be expected to see the posted notice.",
+      "value": "post the WC notice; written notice to those who would not see it",
+      "match": [
+        "give it in writing to employees who would not reasonably see the posting (Missouri, RSMo 287.127.1)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.127",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-tpd-287-180",
+      "claim": "Missouri: RSMo 287.180.1 pays temporary partial disability during the disability, for not more than one hundred weeks, at two-thirds of the difference between pre-accident average earnings and what the employee can earn during the disability (so reduced-pay light duty is a TPD situation).",
+      "value": "light duty at less than full pay brings TPD",
+      "match": [
+        "light duty at less than full pay brings temporary partial disability benefits instead (DWC, Benefits Available; RSMo 287.180)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.180",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-cs-withholding-separation-454-505",
+      "claim": "Missouri: RSMo 454.505.11 requires an employer, when an obligor under a support withholding order terminates employment, to notify the Family Support Division within 10 days of the termination, with the obligor's last known address and new employer's name and address if known.",
+      "value": "notify the Division within 10 days",
+      "match": [
+        "notify the Division within 10 days of the separation, with the last known address and new employer if known (RSMo 454.505.11)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=454.505",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/offboarding-separation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-fire-safety-voluntary-certification-320-202",
+      "claim": "The Missouri Division of Fire Safety establishes and maintains a voluntary training and certification program based upon nationally recognized standards; certification testing and recertification fees are set by rule (RSMo 320.202.1(5)).",
+      "value": "voluntary training and certification program based upon nationally recognized standards",
+      "match": [
+        "voluntary training and certification program \"based upon nationally recognized standards\" (RSMo 320.202.1(5))",
+        "Recertification fee set by rule (RSMo 320.202.1(5))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=320.202",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-sema-volunteer-program-five-days-44-023",
+      "claim": "Missouri SEMA's disaster volunteer program (licensed architects and engineers, SEMA-certified individuals including building officials and inspectors employed by local governments, construction contractors and equipment owners and operators) covers in-state deployments of up to five consecutive days; SEMA provides workers' compensation for enrolled volunteers and the local jurisdiction served pays incidental expenses (RSMo 44.023.1, 44.023.3).",
+      "value": "up to five consecutive days",
+      "match": [
+        "for in-state deployments of up to five consecutive days; SEMA provides workers' compensation for enrolled volunteers and the local jurisdiction served pays incidental expenses (RSMo 44.023)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=44.023",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/emergency-management-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-post-basic-training-minimum-590-040",
+      "claim": "The Missouri POST commission sets the minimum basic training for peace officer licensure no lower than 600 hours, with exceptions including reserve-officer license classes (RSMo 590.040.1).",
+      "value": "no lower than 600 hours",
+      "match": [
+        "The POST commission sets the basic-training minimum at no lower than 600 hours, with exceptions such as reserve-officer licenses (RSMo 590.040.1)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.040",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-post-dv-training-30-hours-590-040",
+      "claim": "Missouri peace officer basic training (except conservation agents) must include at least 30 hours on investigating and managing domestic and family violence cases (RSMo 590.040.3).",
+      "value": "at least 30 hours on domestic and family violence",
+      "match": [
+        "basic training must include at least 30 hours on domestic and family violence (590.040.3)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.040",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-post-racial-profiling-basic-6-hours-590-040",
+      "claim": "For Missouri peace officers first licensed on or after August 28, 2027, basic training must include at least 6 hours of training on racial profiling, implicit bias and de-escalation (RSMo 590.040.4).",
+      "value": "6 hours of racial profiling, implicit bias and de-escalation training",
+      "match": [
+        "for officers first licensed on or after August 28, 2027, 6 hours of racial profiling, implicit bias and de-escalation training (590.040.4)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.040",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-lagers-board-decides-membership-70-630",
+      "claim": "Under Missouri RSMo 70.630.2, the LAGERS board decides any question of a person's system membership status.",
+      "value": "the board shall decide the question",
+      "match": [
+        "decides any question of membership status (RSMo 70.630.2)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.630",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-lagers-public-safety-election-70-631",
+      "claim": "Missouri LAGERS employers may elect, by majority vote, to cover telecommunicator first responders, jailors and EMS personnel as public safety personnel; without that election they are not public safety personnel for minimum service retirement age (RSMo 70.631.1).",
+      "value": "only if the county elected that coverage under RSMo 70.631",
+      "match": [
+        "only if the county elected public safety coverage under RSMo 70.631",
+        "only if the county elected that coverage under RSMo 70.631"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.631",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workforce-planning.md",
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-lagers-contribution-cap-exceptions",
+      "claim": "The Missouri LAGERS limit on year-over-year employer contribution increases in RSMo 70.730.6 does not apply to increases from a public-safety coverage election (RSMo 70.631.3), an age and service (rule of 80) election (RSMo 70.646.3), a benefit program or final average salary election providing larger allowances (RSMo 70.655.6, 70.656.3), or an election to eliminate member contributions (RSMo 70.705.6).",
+      "value": "cap does not apply to increases from certain employer elections",
+      "match": [
+        "but the cap does not apply to increases from certain Missouri LAGERS employer elections, including public-safety coverage (RSMo 70.631.3), the rule of 80 (RSMo 70.646.3), a benefit program or final average salary that provides larger allowances (RSMo 70.655.6, 70.656.3) and eliminating member contributions (RSMo 70.705.6)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.730",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/hr-budget-finance.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-lagers-rule-of-80-70-646",
+      "claim": "A Missouri LAGERS employer may elect, by majority vote, an alternate allowing unreduced retirement when attained age plus credited service total eighty or more (the rule of 80); without the election the minimum age and service requirements of RSMo 70.645 apply (RSMo 70.646.1).",
+      "value": "rule of 80 if the county elected it",
+      "match": [
+        "the \"rule of 80\" if the county elected it (RSMo 70.646)",
+        "If the county elected the Rule of 80"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.646",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md",
+        "references/workforce-planning.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-lagers-early-retirement-70-670",
+      "claim": "Missouri LAGERS early retirement is available within 5 years of the member's minimum service retirement age (with five or more years of credited service), and the allowance is reduced by 0.5% for each month the member is younger than that age (RSMo 70.670).",
+      "value": "reduced by 0.5% per month early",
+      "match": [
+        "within 5 years of that age, reduced by 0.5% per month early",
+        "Early retirement, reduced 0.5% for each month under normal retirement age"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.670",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md",
+        "references/workforce-planning.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     }
   ]
 }

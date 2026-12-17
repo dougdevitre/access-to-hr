@@ -5,6 +5,29 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Missouri statute sweep
+Every Missouri RSMo section the skill cited without a ledger fact or Sources link (43 sections)
+was read on revisor.mo.gov on 2026-12-17, and each claim was checked against the statute text.
+- **New-hire reporting penalty (missouri-specific.md):** "$25 per employee" corrected. The fine
+  is up to $25 for each failure to submit the information, and $350 for each failure or false
+  report if employer and employee conspired (RSMo 285.302).
+- **LAGERS rate cap (hr-budget-finance.md):** the one-percentage-point cap on yearly rate
+  increases (RSMo 70.730.6) has more exceptions than the one listed: public safety (70.631.3),
+  rule of 80 (70.646.3), larger benefit programs or final average salary (70.655.6, 70.656.3)
+  and eliminating member contributions (70.705.6). The list is now marked as partial, and the
+  text says to ask LAGERS how a planned election would change the rate.
+- **SEMA disaster volunteers (emergency-management-hr.md):** the five-consecutive-day limit applies
+  to in-state deployments only (RSMo 44.023).
+- **Records reproductions (records-management.md):** worded to match RSMo 109.130. A reproduction
+  must be equal in resolution to microfilm or electronic process produced under the standards in
+  RSMo 109.241(4), and it is admissible in evidence.
+- **Rule of 80 (workforce-planning.md):** now also cites RSMo 70.646, where the election is.
+- The rest were confirmed accurate. 52.222 is a FAR clause (48 CFR 52.222-54), not a Missouri
+  statute, and was left as is.
+- 33 new ledger facts (368 total pass) and Sources links added where missing.
+
+## 2026-12-17 — Missouri source checks: POST, unemployment notice, workers' comp, Weingarten (PR #17)
+
 ### Content (Missouri source checks)
 - **Unemployment notice at separation (offboarding):** combined with #15's wording (DES employer
   guide: MODES-B-2 posting duty, no form to hand each separating employee). Added the title of
