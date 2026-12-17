@@ -90,12 +90,20 @@ Workday report: compa-ratio and range penetration by job profile and by tenure b
   any other factor other than sex" (29 U.S.C. 206(d)(1))
 - Filing deadline under the EPA: two years from the last discriminatory paycheck, three years
   for willful violations; no EEOC charge is required (EEOC)
-- **Missouri** has its own pay equity statute (RSMo 290.400–290.450). RSMo 290.410 bars paying a
+- **Missouri** has its own pay equity statute, RSMo 290.400–290.450 (1963). It protects a
+  "female", defined as a woman aged 18 or over (RSMo 290.400). RSMo 290.410 bars paying a
   woman less than men in the same establishment for the same quantity and quality of the same
   classification of work. Differences are allowed for seniority, length of service, ability,
   skill, duties, shift, hours, lifting restrictions, "or other reasonable differentiation, or
-  factors other than sex, when exercised in good faith." Remedy: the wage difference plus costs
-  of suit (RSMo 290.440); the employee carries the burden of proof. Suit must be filed within six months of the violation, and back pay is limited to the 30 days before the employer receives the employee's written notice of claim (RSMo 290.450). Send any written pay-equity complaint to the county counselor at once.
+  factors other than sex, when exercised in good faith." She may file a complaint with the
+  Missouri Labor and Industrial Relations Commission, which mediates (RSMo 290.420–290.430).
+  Remedy: the wage difference plus costs of suit (RSMo 290.440); the employee carries the
+  burden of proof. Suit must be filed within 6 months of the violation, and back pay is
+  limited to the 30 days before the employer receives the employee's written notice of claim
+  (RSMo 290.450). The statute provides no liquidated damages or attorney's fees. The RSMo
+  290.400 definition of "employer" does not mention counties or political subdivisions; whether
+  it reaches the county is a question for the county counselor. Send any written pay-equity
+  complaint to the county counselor at once. The federal Equal Pay Act (above) applies either way.
 
 Full analysis method: references/dei-pay-equity.md.
 

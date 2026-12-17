@@ -107,8 +107,9 @@ There is no federal requirement to pay out accrued leave. Payout follows county 
 ordinance and each MOU. Check:
 - Which plans pay out (vacation often does; sick leave often does not, or only at retirement)
 - Caps on payout hours
-- Comp time balances (public agencies): pay at no less than the higher of the employee's average
-  regular rate over the last 3 years of employment or the final regular rate (29 CFR 553.27(b))
+- Comp time balances (public agencies): pay unused comp time at no less than the higher of the
+  employee's average regular rate over the last 3 years of employment or the final regular rate
+  (29 CFR 553.27(b))
 
 ---
 
@@ -116,11 +117,17 @@ ordinance and each MOU. Check:
 
 - Separated employees may apply for unemployment. A protest of a claim must be filed within 10 days of the Missouri Division of Employment Security's claim notice, and an appeal of a determination within 30 days (MO DOLIR); always check the date on the notice.
 - The termination reason code and supporting documents are the record the county will rely on.
-- Unemployment notice: Missouri employers must post statements about unemployment benefit rights where
-  workers can readily see them (RSMo 288.130.3); MO DOLIR lists the required poster as "Notice to Workers
-  Concerning Unemployment Benefits" (MODES-B-2), in English and Spanish, citing 8 CSR 10-3.070. RSMo 288.130.3 also requires employers to "supply to workers copies of any printed statements relating to claims for benefits when and as the division may by regulation prescribe." Whether a separate written
-  notice must be handed to each separating employee: `[VERIFY: Division of Employment Security
-  regulations (8 CSR 10) at sos.mo.gov]`.
+- Unemployment notice (Missouri): employers must post statements about unemployment benefit
+  rights where workers can readily see them (RSMo 288.130.3). MO DOLIR lists the required poster
+  as "Notice to Workers Concerning Unemployment Benefits" (MODES-B-2), in English and Spanish,
+  citing 8 CSR 10-3.070, and the Division of Employment Security (DES) employer guide requires
+  every employer to post and maintain it where all workers can see it. Workers who cannot see
+  the poster should be told they are covered by unemployment insurance. DES mails the
+  "Information for Workers" pamphlet (MODES-INF-170-11) to a worker who files a new claim; the
+  DES guide names no separate form for the employer to hand out at separation. RSMo 288.130.3
+  also requires employers to "supply to workers copies of any printed statements relating to claims for benefits when and as the division may by regulation prescribe." Whether a separate written
+  notice must be handed to each separating employee: `[VERIFY: whether current 8 CSR 10-3.070 (Missouri Code of State Regulations, sos.mo.gov) requires any notice or booklet for separated workers]`
+  Giving separating employees the labor.mo.gov unemployment link is good practice.
 
 ---
 

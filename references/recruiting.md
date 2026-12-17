@@ -75,12 +75,17 @@ the candidate can perform the essential functions, with or without reasonable ac
 
 ## Veterans' Preference
 
-Some counties apply veterans' preference by ordinance or civil service rule. Missouri's
-statutory preference (RSMo 36.220) applies to positions "subject to this chapter" — the state
-merit system in RSMo Chapter 36. Whether any county position falls under it is a question for
-the county counselor, including whether a Missouri statute requires veterans' preference for
-county employment in your situation. Where the county's ordinance or civil service rules
-adopt a preference, apply it exactly as written and document how it was applied on each list.
+Some counties apply veterans' preference by ordinance or civil service rule.
+Missouri's statutory preference, RSMo 36.220, gives veterans, disabled veterans, surviving
+spouses and spouses of disabled veterans preference in competitive examinations, and preference
+in appointment over other eligibles when all other relevant job-related factors are equal. It
+applies to positions "subject to this chapter", the **state** merit system in RSMo Chapter 36,
+which defines an agency as a department, board, commission or office of the state (RSMo
+36.020). Whether any county position falls under it, and whether any other Missouri statute,
+the county's charter, merit or personnel ordinances, or grant-funded program rules require a
+preference in your situation, are questions for the county counselor. Where the county's
+ordinance or civil service rules adopt a preference, apply it exactly as written and document
+how it was applied on each list.
 
 ---
 
