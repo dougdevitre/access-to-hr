@@ -87,7 +87,7 @@ Configure the onboarding business process to assign:
 - **Public records:** emails and documents on county systems may be public records under the Missouri Sunshine Law
 - **Political activity:** county rules may restrict political activity on duty; federally funded positions may be covered by the Hatch Act. It covers county employees whose principal job is connected with an activity financed in whole or part by federal loans or grants (5 U.S.C. 1501(4)). They may not use official authority to affect an election, or coerce political contributions; if their salary is paid entirely by federal funds, they may not be a candidate for elective office. They keep the right to vote and to express political opinions (5 U.S.C. 1502). The U.S. Office of Special Counsel gives advisory opinions (Hatch Act guidance for state and local employees); ask counsel whether a specific position is covered
 - **Ethics and gifts:** county ethics ordinance and Missouri ethics rules
-- **Mandatory reporting:** positions in social services, health, schools or law enforcement may carry reporting duties
+- **Mandatory reporting:** positions in social services, health, schools or law enforcement may carry reporting duties. Missouri: the role map, job profile flag and training campaign are in references/mandated-reporters.md
 
 ---
 

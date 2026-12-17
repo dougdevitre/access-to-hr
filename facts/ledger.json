@@ -5133,7 +5133,8 @@
       "source": "https://dss.mo.gov/cd/can.htm",
       "verified_on": "2026-12-17",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/mandated-reporters.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "phone-180"
@@ -5145,7 +5146,8 @@
       "source": "https://health.mo.gov/abuse",
       "verified_on": "2026-12-17",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/mandated-reporters.md"
       ],
       "match": [
         "1-800-392-0210",
@@ -5881,6 +5883,151 @@
       ],
       "recheck_on": "2027-03-01",
       "cycle": "federal-register"
+    },
+    {
+      "id": "mo-child-mandated-reporters-210115-1",
+      "claim": "Missouri RSMo 210.115.1 lists the persons who must report child abuse or neglect (physician, medical examiner, coroner, nurse, hospital or clinic personnel engaged in examination, care, treatment or research, any other health practitioner, mental health professional, social worker, day care center worker or other child-care worker, juvenile officer, probation or parole officer, jail or detention center personnel, teacher, principal or other school official, peace officer or law enforcement official, other person with responsibility for the care of children, and others); on reasonable cause to suspect, that person shall immediately report to the division (Children's Division); no internal investigation shall be initiated until the report has been made.",
+      "value": "RSMo 210.115.1",
+      "match": [
+        "\"When any physician, medical examiner, coroner, dentist, chiropractor, optometrist, podiatrist, resident, intern, nurse, hospital or clinic personnel that are engaged in the examination, care, treatment or research of persons, and any other health practitioner, psychologist, mental health professional, social worker, day care center worker or other child-care worker, juvenile officer, probation or parole officer, jail or detention center personnel, teacher, principal or other school official, minister as provided by section 352.400, peace officer or law enforcement official, volunteer or personnel of a community service program that offers support services for families in crisis to assist in the delegation of any powers regarding the care and custody of a child by a properly executed power of attorney pursuant to sections 475.600 to 475.604, or other person with responsibility for the care of children has reasonable cause to suspect that a child has been or may be subjected to abuse or neglect or observes a child being subjected to conditions or circumstances which would reasonably result in abuse or neglect, that person shall immediately report to the division in accordance with the provisions of sections 210.109 to 210.183.\" (RSMo 210.115.1, Missouri)",
+        "No internal investigation shall be initiated\n  until such a report has been made.\" (RSMo 210.115.1)",
+        "Child abuse, RSMo 210.115.1 — likely category",
+        "RSMo 210.115.1 and 192.2405.1(2)",
+        "(RSMo 210.115.1)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=210.115",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/mandated-reporters.md",
+        "references/learning-development.md",
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-child-report-individual-duty-210115-3",
+      "claim": "Missouri RSMo 210.115.3: the reporting requirements are individual, and no supervisor or administrator may impede or inhibit any reporting; no sanction, including adverse employment action, for making a report; every employer shall ensure a required reporter has immediate and unrestricted access to communications technology and is temporarily relieved of other work duties to make the report. RSMo 210.115.5: any other person may report. RSMo 210.115.7: a report to law enforcement or the juvenile office does not take the place of reporting to the division.",
+      "value": "RSMo 210.115.3",
+      "match": [
+        "\"The reporting requirements\n  under this section are individual, and no supervisor or administrator may impede or inhibit\n  any reporting under this section.\" (RSMo 210.115.3)",
+        "\"Every employer shall ensure that any employee\n  required to report pursuant to subsection 1 of this section has immediate and unrestricted\n  access to communications technology necessary to make an immediate report and is temporarily\n  relieved of other work duties for such time as is required to make any report required under\n  subsection 1 of this section.\"",
+        "\"Such report shall not, however, take the place of reporting to the\n  division.\" (RSMo 210.115.7)",
+        "Under RSMo 210.115.5, \"any other person may report\"",
+        "(RSMo 210.115.6 adds a duty on child deaths)",
+        "the duty is personal, so telling HR or a supervisor does not replace the report"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=210.115",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/mandated-reporters.md",
+        "SKILL.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-child-report-immunity-210135",
+      "claim": "Missouri RSMo 210.135.1: a person complying with sections 210.110 to 210.165 in making a report has immunity from any liability, civil or criminal; no immunity for intentionally filing a false report, acting in bad faith, or with ill intent.",
+      "value": "RSMo 210.135.1",
+      "match": [
+        "(RSMo 210.135.1, Missouri)",
+        "\"immunity from any liability, civil or criminal\""
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=210.135",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/mandated-reporters.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-child-report-penalty-210165",
+      "claim": "Missouri RSMo 210.165.1: any person violating any provision of sections 210.110 to 210.165 is guilty of a class A misdemeanor.",
+      "value": "RSMo 210.165.1",
+      "match": [
+        "\"Any person violating any provision of sections 210.110 to 210.165 is guilty\n  of a class A misdemeanor.\" (RSMo 210.165.1, Missouri)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=210.165",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/mandated-reporters.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-eligible-adult-definition-192-2400",
+      "claim": "Missouri RSMo 192.2400(6): \"eligible adult\" is a person sixty years of age or older, or an adult with a disability between the ages of eighteen and fifty-nine, who is unable to protect his or her own interests or adequately perform or obtain services necessary to meet essential human needs.",
+      "value": "RSMo 192.2400(6)",
+      "match": [
+        "\"a person sixty years of age or older who is unable to protect his or her own interests or adequately perform or obtain services which are necessary to meet his or her essential human needs or an adult with a disability, as defined in section 192.2005, between the ages of eighteen and fifty-nine who is unable to protect his or her own interests or adequately perform or obtain services which are necessary to meet his or her essential human needs\" (RSMo 192.2400(6), Missouri)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=192.2400",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/mandated-reporters.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-eligible-adult-reporters-192-2405",
+      "claim": "Missouri RSMo 192.2405.1: (1) any person with reasonable cause to suspect an eligible adult presents a likelihood of suffering serious physical harm, or bullying, and is in need of protective services, and (2) listed persons (including coroner, employee of the departments of social services, mental health, or health and senior services, employee of a local area agency on aging program, emergency medical technician, firefighter, first responder, in-home services operator or employee, law enforcement officer, medical examiner, nurse, peace officer, physician, probation or parole officer, social worker, or other person with the responsibility for the care of an eligible adult) shall immediately report or cause a report to be made to the department. 192.2405.2: any other person may report. 192.2405.4 defines first responder.",
+      "value": "RSMo 192.2405.1",
+      "match": [
+        "lists: \"Any adult day care worker, chiropractor, Christian Science practitioner, coroner, dentist, embalmer, employee of the departments of social services, mental health, or health and senior services, employee of a local area agency on aging or an organized area agency on aging program, emergency medical technician, firefighter, first responder, funeral director, home health agency, home health agency employee, hospital and clinic personnel engaged in the care or treatment of others, in-home services owner or provider, in-home services operator or employee, law enforcement officer, long-term care facility administrator or employee, medical examiner, medical resident or intern, mental health professional, minister, nurse, nurse practitioner, optometrist, other health practitioner, peace officer, pharmacist, physical therapist, physician, physician's assistant, podiatrist, probation or parole officer, psychologist, social worker, or other person with the responsibility for the care of an eligible adult who has reasonable cause to suspect that the eligible adult has been subjected to abuse or neglect or observes the eligible adult being subjected to conditions or circumstances which would reasonably result in abuse or neglect.\"",
+        "RSMo 192.2405.1(1) (Missouri) requires",
+        "(RSMo 192.2405.4, Missouri)",
+        "RSMo 192.2405.2 for eligible adults",
+        "RSMo 192.2405.1(2) and 198.070.1",
+        "RSMo 192.2405.1, 198.070.1",
+        "RSMo 210.115.1 and 192.2405.1(2)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=192.2405",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/mandated-reporters.md",
+        "references/missouri-specific.md",
+        "references/learning-development.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-failure-report-elder-565188",
+      "claim": "Missouri RSMo 565.188: a person required to report under RSMo 192.2405.1(2) who knowingly fails to make a report commits the offense of failure to report elder abuse or neglect, a class A misdemeanor (penalty referenced in 192.2405.3).",
+      "value": "RSMo 565.188",
+      "match": [
+        "misdemeanor (RSMo 565.188, Missouri)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=565.188",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/mandated-reporters.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-facility-resident-reporters-198070",
+      "claim": "Missouri RSMo 198.070.1: listed persons, and any other person with the care of a person sixty years of age or older or an eligible adult, who have reasonable cause to believe a resident of a facility has been abused or neglected shall immediately report or cause a report to be made to the department; 198.070.3: knowingly failing to report within a reasonable time after the act of abuse or neglect is a class A misdemeanor.",
+      "value": "RSMo 198.070.1",
+      "match": [
+        "(RSMo 198.070.1, Missouri)",
+        "is a class A misdemeanor (RSMo 198.070.3,\nMissouri)",
+        "**Residents of long-term care facilities: RSMo 198.070.1.**",
+        "eligible adults and facility residents (RSMo 192.2405.1, 198.070.1)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=198.070",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/mandated-reporters.md",
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     }
   ]
 }

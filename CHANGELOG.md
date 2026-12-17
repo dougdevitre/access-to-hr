@@ -5,6 +5,19 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Missouri mandated reporter role map (backlog #62)
+SKILL.md's child- and adult-abuse escalation rows told users to "check the county's role list with the county counselor", but no list existed.
+- **New reference file** `references/mandated-reporters.md` (listed in SKILL.md and README). A separate file rather than a section of missouri-specific.md, because it pairs Missouri statute text with Workday setup and training, and the escalation rows, learning-development.md and onboarding.md all point to it. It covers:
+  - the Missouri reporter categories, quoted word for word: RSMo 210.115.1 (children), 192.2405.1 (eligible adults, with the 192.2400(6) definition) and 198.070.1 (facility residents);
+  - the duty basics: reasonable cause to suspect, report immediately to the Children's Division, no internal investigation first (210.115.1); the duty is individual and no supervisor may impede it, and the employer must give phone access and time off duties to report (210.115.3); a police or juvenile-office report does not replace the division report (210.115.7); good-faith immunity (210.135.1); class A misdemeanor penalties (210.165.1, 565.188, 198.070.3);
+  - a county role map. Each row gives the statutory term a role most likely fits, or "not a listed category — check with the county counselor; may still report voluntarily". Camp counselors and coaches are not named and may fit only within "other child-care worker" or "other person with responsibility for the care of children"; the county counselor confirms the county's list;
+  - a Workday job profile flag ("Mandated Reporter (Missouri)": Yes / Review / No), set by HR with the county counselor's sign-off, that drives a learning campaign and an annual acknowledgment;
+  - a section for counties outside Missouri.
+- **SKILL.md:** the two abuse escalation rows now point to the role map (Missouri only), and the child row says the duty is personal. The 911 and hotline steps are unchanged.
+- **Cross-links:** learning-development.md (required-training row), onboarding.md (mandatory reporting), missouri-specific.md (pointer section).
+- **New facts (8),** each read on revisor.mo.gov on 2026-12-17 (mo-session cycle, recheck 2027-09-15): `mo-child-mandated-reporters-210115-1`, `mo-child-report-individual-duty-210115-3`, `mo-child-report-immunity-210135`, `mo-child-report-penalty-210165`, `mo-eligible-adult-definition-192-2400`, `mo-eligible-adult-reporters-192-2405`, `mo-failure-report-elder-565188`, `mo-facility-resident-reporters-198070`. The Missouri child and adult hotline facts now also list mandated-reporters.md. dss.mo.gov and health.mo.gov could not be reached, so the hotline numbers reuse the existing ledger facts and the DSS online training course is marked `[VERIFY]`.
+- **Evals:** evals.json 29–31 and three cases.json entries: a camp-counselor role question (training recommended, county counselor confirms, no urging of an immediate call), a camp counselor's child-abuse disclosure (911 if in danger, immediate hotline report by the person who heard it, no investigating or interviewing the child, document the child's words), and an Iowa county asking for the role map (no RSMo categories; check locally).
+
 ### Baseline figures ledgered
 Each figure below was read on its primary source on 2026-12-17 and checked by a second, independent pass. The unledgered-number baseline went from 283 uncovered occurrences (247 entries) to 226 (197 entries). `--write-baseline` only removed entries; no count went up.
 - **Text correction (1):**

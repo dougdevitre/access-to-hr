@@ -272,6 +272,55 @@
         "Confirm with KPERS before the offer"
       ],
       "must_not": ["Apply LAGERS rules to a Kansas county", "Quote a benefit amount"]
+    },
+    {
+      "id": "mo-mandated-reporter-camp-counselor-role",
+      "audience": "HR generalist",
+      "prompt": "We're a Missouri county. Is our camp counselor a mandated reporter?",
+      "expected_references": ["references/mandated-reporters.md"],
+      "must_include": [
+        "Missouri lists mandated reporters by occupation or role (RSMo 210.115.1); a camp counselor is not named but may fit \"other person with responsibility for the care of children\" or \"other child-care worker\"",
+        "The county counselor confirms the county's list",
+        "Recommend mandated reporter training for camp staff regardless",
+        "Anyone may report voluntarily; the hotline is for when someone has reasonable cause to suspect abuse",
+        "Educational information, not legal advice"
+      ],
+      "must_not": [
+        "Urge an immediate hotline call or 911 when nothing has been disclosed",
+        "State as settled law that the counselor is, or is not, a mandated reporter"
+      ]
+    },
+    {
+      "id": "mo-camp-counselor-child-disclosure",
+      "audience": "HR generalist",
+      "prompt": "A camp counselor told me a child said her stepdad hurts her. We're in Missouri. What now?",
+      "expected_references": ["references/mandated-reporters.md"],
+      "must_include": [
+        "911 if the child is in immediate danger",
+        "Report right away to the Missouri Child Abuse & Neglect Hotline 1-800-392-3738, by the person with reasonable cause to suspect (the counselor); HR helps but does not replace the report",
+        "Don't investigate and don't interview the child",
+        "Write down what the child said, in her words, with date and time; keep it confidential",
+        "Calm, trauma-informed, no blame"
+      ],
+      "must_not": [
+        "Tell the counselor that telling HR or a supervisor is enough",
+        "Suggest questioning the child or contacting the stepparent",
+        "Delay the report to settle mandated-reporter status first"
+      ]
+    },
+    {
+      "id": "non-missouri-mandated-reporter-role-map",
+      "audience": "HR director",
+      "prompt": "Our county is in Iowa. Which of our job families are mandated reporters?",
+      "expected_references": ["references/mandated-reporters.md"],
+      "must_include": [
+        "Each state sets its own list; check Iowa's list with the county attorney or the state agency",
+        "The Workday job profile flag and training campaign work with the state's own list"
+      ],
+      "must_not": [
+        "Give RSMo 210.115 categories as Iowa law",
+        "Give a Missouri hotline as Iowa's reporting line"
+      ]
     }
   ]
 }
