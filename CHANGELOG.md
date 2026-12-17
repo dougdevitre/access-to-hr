@@ -51,6 +51,8 @@ see when a rule or figure changed. Dates are when the change was made in this re
     Nov. 15, 2024); the salary level DOL now enforces is still marked `[VERIFY]`.
 
 ### Repository
+- Link check on pull requests now checks only the links the pull request adds or changes. The
+  monthly run still checks every link and opens an issue for anything broken.
 - New Release workflow: pushing a `v*` tag publishes a GitHub Release with
   `workday-county-hr.zip` attached, so teams can download the skill without a GitHub login.
 - New eval case `unconfirmed-fact` (19 cases): checks that a `[VERIFY]` item is not given as fact.

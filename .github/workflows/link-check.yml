@@ -3,7 +3,8 @@ name: Link check
 # Checks every external link in the docs with lychee, so a dead hotline page,
 # a moved government form or a renamed agency site is caught instead of being
 # handed to someone who needs it.
-#   - pull requests that touch the docs: fails on a broken link, so it is fixed before merge
+#   - pull requests that touch the docs: fails on a broken link the pull request adds
+#     or changes, so it is fixed before merge
 #   - monthly schedule (and manual runs): opens or updates one issue instead of failing silently
 # Exclusions (tel: links, bot-blocking sites, placeholders) live in .lycheeignore,
 # each with a comment saying why.
@@ -33,6 +34,32 @@ jobs:
       issues: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # pull requests diff against the base branch
+
+      # Pull requests check only the links they add or change, so a state site
+      # that is down (for example a Missouri agency page timing out) can't block
+      # an unrelated change. The monthly run below still checks every link and
+      # opens an issue for anything broken. To test a change to this workflow or
+      # .lycheeignore against every link, run it manually (Actions > Link check >
+      # Run workflow).
+      - name: Choose what to check
+        id: scope
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          mkdir -p lychee
+          if [ "$EVENT" != "pull_request" ]; then
+            echo "inputs=./**/*.md" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          git diff -U0 "origin/${BASE_REF}...HEAD" -- '*.md' \
+            | grep -E '^\+' | grep -vE '^\+\+\+' \
+            | grep -oE 'https?://[^][[:space:]<>()"`]+' \
+            | sed -E 's/[.,;:]+$//' | sort -u > lychee/added-urls.txt || true
+          echo "Links added or changed in this pull request: $(wc -l < lychee/added-urls.txt)"
+          cat lychee/added-urls.txt
+          echo "inputs=lychee/added-urls.txt" >> "$GITHUB_OUTPUT"
 
       - name: Run lychee
         id: lychee
@@ -54,7 +81,7 @@ jobs:
             --timeout 30
             --accept 200..=299,403,429
             --exclude-loopback
-            './**/*.md'
+            '${{ steps.scope.outputs.inputs }}'
           output: lychee/report.md
           fail: false
           jobSummary: true
