@@ -74,7 +74,7 @@
     },
     {
       "id": "mo-min-wage-15-2026",
-      "claim": "Missouri minimum wage is $15.00 per hour effective January 1, 2026 (as announced by MO DOLIR).",
+      "claim": "Missouri minimum wage is $15.00 per hour effective January 1, 2026 (as announced by MO DOLIR; RSMo 290.502.3). RSMo 290.502 schedules no increase after 2026 (its annual cost-of-living adjustment ended December 31, 2024), and the MO DOLIR minimum wage page lists 2027 as $15.00.",
       "value": "$15.00 per hour, effective January 1, 2026",
       "match": [
         "$15.00 per hour, effective January 1, 2026",
@@ -82,7 +82,9 @@
         "Minimum Wage Increases to $15.00 per Hour for 2026",
         "$15.00/hour (2026); public employers now covered",
         "Missouri minimum wage ($15.00 per hour from January 1, 2026",
-        "the state minimum wage is $15.00 per hour for 2026"
+        "the state minimum wage is $15.00 per hour for 2026",
+        "($15.00 for 2026 and 2027; RSMo 290.502.3 has no further scheduled increases",
+        "$15.00 per hour, effective January 1, 2026; DOLIR lists 2027 as $15.00 (no CPI adjustment) | RSMo 290.502.3"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.502",
       "verified_on": "2026-12-17",
@@ -93,7 +95,8 @@
         "references/time-tracking-payroll.md"
       ],
       "recheck_on": "2027-10-15",
-      "cycle": "mo-wage-annual"
+      "cycle": "mo-wage-annual",
+      "verification_note": "MO DOLIR minimum wage history (2026 $15.00, 2027 $15.00) read 2026-12-17 at https://labor.mo.gov/DLS/MinimumWage."
     },
     {
       "id": "mo-min-wage-cpi-repealed",
@@ -236,7 +239,8 @@
         "Aug. 28, 2025,",
         "28, 2025 (HB 567). County policy and MOUs now control.",
         "ended August 28, 2025",
-        "HB 567 (2025) repealed it."
+        "HB 567 (2025) repealed it.",
+        "Prop A sick time (RSMo 290.600–290.642) excluded counties and other political subdivisions; repealed for all employers Aug. 28, 2025"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.600",
       "verified_on": "2026-12-17",
@@ -523,7 +527,8 @@
       "value": "**Missouri** has its own pay equity statute, RSMo 290.400–290.450 (1963)",
       "match": [
         "**Missouri** has its own pay equity statute, RSMo 290.400–290.450 (1963)",
-        "Differences are allowed for seniority, length of service, ability,\n  skill, duties, shift, hours, lifting restrictions, \"or other reasonable differentiation, or\n  factors other than sex, when exercised in good faith.\""
+        "Differences are allowed for seniority, length of service, ability,\n  skill, duties, shift, hours, lifting restrictions, \"or other reasonable differentiation, or\n  factors other than sex, when exercised in good faith.\"",
+        "RSMo 290.410 bars paying a woman less than men in the same establishment for the same quantity and quality of the same classification of work."
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.410",
       "verified_on": "2026-12-17",
@@ -1557,7 +1562,9 @@
       "value": "6+ employees",
       "match": [
         "6 or more employees for each working day in each of 20 or more calendar weeks",
-        "owned or operated by religious or sectarian organizations"
+        "owned or operated by religious or sectarian organizations",
+        "are excluded; see references/missouri-specific.md | RSMo 213.010(8)",
+        "owned or operated by religious or sectarian organizations | Verified (RSMo 213.010(8))"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.010",
       "verified_on": "2026-12-17",
@@ -1576,7 +1583,8 @@
       "match": [
         "Damage caps by employer size (2017 amendments)",
         "compensatory and punitive damages are capped by employer size (2017 amendments)",
-        "capped per complaining party, on top of back pay and interest on back pay: $50,000 (6–100 employees); $100,000 (101–200); $200,000 (201–500); $500,000 (more than 500). Employees are counted in each of 20 or more calendar weeks in the current or preceding calendar year"
+        "capped per complaining party, on top of back pay and interest on back pay: $50,000 (6–100 employees); $100,000 (101–200); $200,000 (201–500); $500,000 (more than 500). Employees are counted in each of 20 or more calendar weeks in the current or preceding calendar year",
+        "when a municipality is the defendant\"). | Verified (RSMo 213.111.4)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.111",
       "verified_on": "2026-12-17",
@@ -1593,7 +1601,8 @@
       "value": "Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery)",
       "match": [
         "Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery)",
-        "Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery); the employee may request the letter once 180 days have passed since filing the complaint"
+        "Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery); the employee may request the letter once 180 days have passed since filing the complaint",
+        "once 180 days have passed since filing the complaint | Verified (RSMo 213.111.1)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.111",
       "verified_on": "2026-12-17",
@@ -2575,12 +2584,15 @@
       "value": "160 hours per federal fiscal year",
       "match": [
         "160 hours per federal fiscal year paid for federal military duty (as amended by 2026 H.B. 2593, effective Aug. 28, 2026; previously 120)",
-        "Workday leave plan still set at 120 hours"
+        "Workday leave plan still set at 120 hours",
+        "RSMo 105.270: 160 hours per federal fiscal year paid for federal military duty",
+        "leave for public employees is RSMo 105.270"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.270",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "references/missouri-specific.md",
+        "references/leave-absence.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation"
@@ -2591,12 +2603,14 @@
       "value": "RSMo 494.460",
       "match": [
         "An employer may not terminate, discipline, threaten or take adverse action against an employee because the employee received or responded to a jury summons",
-        "A discharged employee may sue within 90 days of discharge for lost wages, other damages and reinstatement, with a reasonable attorney's fee if the employee prevails"
+        "A discharged employee may sue within 90 days of discharge for lost wages, other damages and reinstatement, with a reasonable attorney's fee if the employee prevails",
+        "jury-service protection is RSMo 494.460"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=494.460",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "references/missouri-specific.md",
+        "references/leave-absence.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -2607,12 +2621,14 @@
       "value": "RSMo 115.639: three hours off while the polls are open",
       "match": [
         "RSMo 115.639: three hours off while the polls are open on election day. The employee must request the leave before election day",
-        "the employer may choose which 3 hours"
+        "the employer may choose which 3 hours",
+        "to vote is RSMo 115.639"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=115.639",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "references/missouri-specific.md",
+        "references/leave-absence.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -2623,12 +2639,14 @@
       "value": "RSMo 595.209.1(14)",
       "match": [
         "An employer may not discharge or discipline a witness, victim or victim's immediate family member",
-        "for victims of other crimes and for witnesses, it applies upon written request"
+        "for victims of other crimes and for witnesses, it applies upon written request",
+        "crime victim and witness protections are RSMo 595.209"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=595.209",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "references/missouri-specific.md",
+        "references/leave-absence.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -2638,7 +2656,8 @@
       "claim": "Missouri VESSA (RSMo 285.630) provides unpaid domestic violence leave: employers with 20-49 employees, 1 workweek; employers with 50 or more employees, 2 workweeks, during any 12-month period.",
       "value": "employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period",
       "match": [
-        "employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period"
+        "employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period",
+        "2 workweeks, during any 12-month period (RSMo 285.630)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.630",
       "verified_on": "2026-12-17",
@@ -2763,7 +2782,8 @@
       "claim": "A Missouri employee must give the employer written notice of the time, place and nature of the injury no later than 30 days after the accident (30 days after diagnosis for occupational disease or repetitive trauma), unless the employer was not prejudiced (RSMo 287.420).",
       "value": "no later than **30 days** after the accident",
       "match": [
-        "Employee must give the employer written notice of the time, place and nature of the injury and the injured person's name and address no later than **30 days** after the accident"
+        "Employee must give the employer written notice of the time, place and nature of the injury and the injured person's name and address no later than **30 days** after the accident",
+        "for occupational disease/repetitive trauma the employee must prove lack of prejudice (RSMo 287.420)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.420",
       "verified_on": "2026-12-17",
@@ -3047,7 +3067,8 @@
       "claim": "Missouri WC death benefits include burial expenses up to $5,000.",
       "value": "Burial expenses up to $5,000",
       "match": [
-        "Burial expenses up to $5,000"
+        "Burial expenses up to $5,000",
+        "Burial expenses up to $5,000 (RSMo 287.240(1))"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.240",
       "verified_on": "2026-12-17",
@@ -3848,11 +3869,13 @@
     },
     {
       "id": "lagers-contribution-rates",
-      "claim": "The LAGERS board annually certifies each employer's contribution, payable in the employer's next fiscal year beginning six months or more after certification; rates vary by employer and its benefit elections (RSMo 70.730).",
+      "claim": "The LAGERS board annually certifies each employer's contribution, payable in the employer's next fiscal year beginning six months or more after certification; rates vary by employer and its benefit elections (RSMo 70.730). Under RSMo 70.730.6 an employer's total contribution, as a percent of active member compensations, may not exceed the preceding fiscal year's by more than one percent, beginning with its second fiscal year as an employer; increases resulting from certain elections are excepted, including a benefit program election (70.655.6), a final average salary election (70.656.3), a rule-of-80 election (70.646.3), a public-safety election (70.631.3), and an election to eliminate member contributions (70.705.6) or to refund them (70.707.2).",
       "value": "certifies each employer's contribution",
       "match": [
         "the LAGERS board certifies each employer's contribution rate every year",
         "its board certifies each employer's contribution annually, payable in the employer's next fiscal year that begins six months or more after certification",
+        "the year-over-year increase is capped at one percentage point of covered payroll, except increases from certain elections, such as a public-safety election under RSMo 70.631 or an election to eliminate or refund member contributions (RSMo 70.730.6, 70.631.3, 70.646.3, 70.655.6, 70.656.3, 70.705.6, 70.707.2)",
+        "it depends on the county's own benefit elections (RSMo 70.730)",
         "the LAGERS board certifies each employer's contribution rate every year (RSMo 70.730)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.730",
@@ -3863,7 +3886,8 @@
         "references/lagers-reporting-retirement.md"
       ],
       "recheck_on": "2027-10-01",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "RSMo 70.705 (subsection 6) and 70.707 (subsection 2) read 2026-12-17 at https://revisor.mo.gov/main/OneSection.aspx?section=70.705 and https://revisor.mo.gov/main/OneSection.aspx?section=70.707; each says the 70.730.6 limitation does not apply to the contribution increase from that election."
     },
     {
       "id": "lagers-retirement-eligibility",
@@ -3916,210 +3940,6 @@
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation"
-    },
-    {
-      "id": "lagers-monthly-wage-report-due",
-      "claim": "Missouri LAGERS: employers submit a monthly wage report of covered employees' compensation through ECLIPSE; LAGERS e-mails during the third or fourth week of each month that the report is ready; employer contributions are due by the 12th of the month following the reporting month, and wages are reported for the month in which they were paid.",
-      "value": "contributions are due by the 12th of the month following the reporting month",
-      "match": [
-        "Per LAGERS, contributions are due by the 12th of the month following the reporting month (LAGERS, Your guide to LAGERS reporting).",
-        "LAGERS: \"Wages should be reported for the month in which they were paid, not necessarily earned.\"",
-        "Contributions due by the 12th of the month following the reporting month"
-      ],
-      "source": "https://www.molagers.org/employers/quick-guide-to-lagers-reporting/",
-      "verified_on": "2026-12-17",
-      "files": [
-        "references/lagers-reporting-retirement.md",
-        "references/time-tracking-payroll.md"
-      ],
-      "recheck_on": "2027-10-01",
-      "cycle": "topic-rotation",
-      "verification_note": "Verbatim, LAGERS 'Your guide to LAGERS reporting': 'Employer contributions to LAGERS are required by Missouri state law and are due by 12th of the month following the reporting month.' 'Employers will receive an e-mail during the third or fourth week of each month letting you know that your monthly wage report is ready for processing. Once you receive the email, you have until the twelfth of the following month to complete your report.' 'Wages should be reported for the month in which they were paid, not necessarily earned.'"
-    },
-    {
-      "id": "lagers-reportable-compensation",
-      "claim": "Missouri LAGERS: reportable compensation is salary (gross wages including overtime, recurring bonuses, paid time off), recurring lump sum payments, fees considered as salary, employee payments to a deferred compensation plan and regular recurring allowances; not reportable are employer insurance premium payments, reimbursed expenses, one-time lump sum payments, salary or benefits for any month on workers' compensation, military or educational leave, and short-term disability payments.",
-      "value": "One-time lump sum payments",
-      "match": [
-        "| Salary: gross wages including overtime, recurring bonuses, paid time off (vacation, sick, comp time, etc.) | Employer payments for insurance premiums |",
-        "| Recurring lump sum payments (paid in more than one reporting month) | Expenses reimbursed by the employer |",
-        "One-time lump sum payments"
-      ],
-      "source": "https://www.molagers.org/employers/quick-guide-to-lagers-reporting/",
-      "verified_on": "2026-12-17",
-      "files": [
-        "references/lagers-reporting-retirement.md"
-      ],
-      "recheck_on": "2027-10-01",
-      "cycle": "topic-rotation",
-      "verification_note": "Verbatim, LAGERS 'Your guide to LAGERS reporting': 'Salary: Gross wages including overtime, recurring bonuses, paid time off (vacation, sick, comp time, etc.). Recurring Lump Sum Payments: Payments made in more than one reporting month. Fees: Any fees considered as salary. Deferred Compensation: Any employee payments made to a deferred compensation plan. Allowances: Regular, recurring allowances received by the employee. Items that are not reportable as compensation include: Employer payments for insurance premiums. Expenses incurred by an employee that are reimbursed by the employer. One-time lump sum payments. Salary or benefits paid to an employee for any month they are on worker's compensation, military leave, or educational leave. Short-term disability payments administered by the employer or a third party.' LAGERS' public pages do not say whether a terminal leave payout is reportable; the file marks that [VERIFY]."
-    },
-    {
-      "id": "lagers-compensation-excludes-single-sum-70-600",
-      "claim": "Missouri RSMo 70.600(8): in determining LAGERS compensation no consideration is given to any nonrecurring single sum payment paid by an employer, employer contributions to any employee benefit plan or trust, or any other unusual or nonrecurring remuneration.",
-      "value": "any nonrecurring single sum payment paid by an employer",
-      "match": [
-        "employer\" or to employer contributions to an employee benefit plan (RSMo 70.600(8), Missouri)",
-        "\"any nonrecurring single sum payment\" (RSMo 70.600(8))"
-      ],
-      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.600",
-      "verified_on": "2026-12-17",
-      "files": [
-        "references/lagers-reporting-retirement.md"
-      ],
-      "recheck_on": "2027-09-15",
-      "cycle": "mo-session",
-      "verification_note": "Verbatim, RSMo 70.600(8) (effective 28 Aug 2019): 'In determining compensation no consideration shall be given to: (a) Any nonrecurring single sum payment paid by an employer; (b) Employer contributions to any employee benefit plan or trust; (c) Any other unusual or nonrecurring remuneration; ...'"
-    },
-    {
-      "id": "lagers-enrollment-contribution-start",
-      "claim": "Missouri LAGERS: any employee working the employer's elected annual hours must be enrolled and cannot individually opt out; employer and employee contributions do not begin until an employee earns six full months of service, or begin immediately if the employee previously completed six or more months with another LAGERS employer.",
-      "value": "Employees cannot individually opt out of LAGERS coverage.",
-      "match": [
-        "Employees cannot individually opt out of LAGERS coverage.",
-        "Per LAGERS, employer and employee contributions do not begin until an employee earns six full months of service, or begin immediately if the employee previously completed six or more months of service with another LAGERS employer."
-      ],
-      "source": "https://www.molagers.org/employers/quick-guide-to-lagers-reporting/",
-      "verified_on": "2026-12-17",
-      "files": [
-        "references/lagers-reporting-retirement.md"
-      ],
-      "recheck_on": "2027-10-01",
-      "cycle": "topic-rotation",
-      "verification_note": "Verbatim, LAGERS 'Your guide to LAGERS reporting': 'Any employee who is working the annual hours elected must be enrolled and covered under LAGERS. Employees cannot individually opt out of LAGERS coverage.' 'Employer and employee contributions do not begin until an employee earns six full months of service. If an employee has previously completed six or more months of service with another LAGERS employer, contributions will begin immediately.' Consistent with RSMo 70.705.2 (member contributions 'after the date he has completed sufficient employment for six months of credited service')."
-    },
-    {
-      "id": "lagers-member-contribution-elections",
-      "claim": "Missouri LAGERS: employers may require employees to contribute 0%, 2%, 4% or 6% of gross pay; by statute the member contribution is four percent of compensation after six months of credited service unless the governing body elects two or six percent or eliminates member contributions, and the election may be changed no more often than once in two years (RSMo 70.705.2, 70.705.6). Member contributions are after-tax.",
-      "value": "0%, 2%, 4% or 6% of gross pay",
-      "match": [
-        "Per LAGERS, employers may require employees to contribute 0%, 2%, 4% or 6% of gross pay (RSMo 70.705); under Missouri law the default is four percent unless the governing body elected otherwise, and the election can change no more often than once in two years. Member contributions are after-tax."
-      ],
-      "source": "https://www.molagers.org/members/employee-employer-contributions/",
-      "verified_on": "2026-12-17",
-      "files": [
-        "references/lagers-reporting-retirement.md"
-      ],
-      "recheck_on": "2027-10-01",
-      "cycle": "topic-rotation",
-      "verification_note": "Verbatim, LAGERS 'Employee Contributions': 'Employers may require employees to contribute 0%, 2%, 4% or 6% of gross pay.' 'Contributions are made after-tax'. RSMo 70.705.2 (https://revisor.mo.gov/main/OneSection.aspx?section=70.705, effective 28 Aug 2020): 'the contributions of a member to the system shall be four percent of his compensations after the date he has completed sufficient employment for six months of credited service.' 70.705.6: 'may elect with respect to its members an alternate contribution amount of two percent or six percent of compensation or to eliminate future member contributions ... may be changed from time to time by such vote, but not more often than once in two years.' The backlog's '0% or 4%' was incomplete."
-    },
-    {
-      "id": "lagers-employer-rate-valuation",
-      "claim": "Missouri LAGERS: each employer has a unique contribution rate, with a separate rate for each covered department; the annual actuarial valuation, provided each July, shows the rates for the employer's upcoming fiscal year; an employer contribution rate cannot increase more than 1% of payroll in a given year unless the employer adopts a benefit enhancement.",
-      "value": "annual actuarial valuation in July",
-      "match": [
-        "LAGERS sends each employer an annual actuarial valuation in July showing the rates for its upcoming fiscal year, and an employer contribution rate cannot increase more than 1% of payroll in a given year unless the employer adopts a benefit enhancement (LAGERS, Employer Rates)."
-      ],
-      "source": "https://www.molagers.org/employers/employer-rates/",
-      "verified_on": "2026-12-17",
-      "files": [
-        "references/lagers-reporting-retirement.md"
-      ],
-      "recheck_on": "2027-10-01",
-      "cycle": "topic-rotation",
-      "verification_note": "Verbatim, LAGERS 'Employer Rates': 'If an employer has multiple departments (general, police, fire, public safety), there will be a separate contribution rate for each department.' 'This valuation is provided to each employer annually in July and will show the rates effective for the employer's upcoming fiscal year.' 'An employer contribution rate cannot increase more than 1% of payroll in a given year (unless a benefit enhancement is adopted by the employer).' Consistent with RSMo 70.730.6."
-    },
-    {
-      "id": "lagers-leave-member-status",
-      "claim": "Missouri LAGERS: paid leave is reported as normal; a member on unpaid leave at any time in a calendar month is reported with member status 'Leave of Absence'; unpaid military leave or workers' compensation leave of at least one full working day in a month is reported with that member status and a zero wage; military leave earns service credit only if the member returns to LAGERS-covered employment within one year of returning from the mission; wages are not reported for the return month unless the employee returns on the first of the month.",
-      "value": "To get service credit for the time away, the member must return to LAGERS-covered employment within one year of returning from the mission",
-      "match": [
-        "| Unpaid leave of absence (LWOP) at any time in a calendar month | Member status \"Leave of Absence\"",
-        "To get service credit for the time away, the member must return to LAGERS-covered employment within one year of returning from the mission",
-        "wages are not reported for the return month unless the employee returns on the first of the month"
-      ],
-      "source": "https://www.molagers.org/employers/quick-guide-to-lagers-reporting/",
-      "verified_on": "2026-12-17",
-      "files": [
-        "references/lagers-reporting-retirement.md"
-      ],
-      "recheck_on": "2027-10-01",
-      "cycle": "topic-rotation",
-      "verification_note": "Verbatim, LAGERS 'Your guide to LAGERS reporting', Employee Leave Guidance: 'If an employee is out on an unpaid leave of absence at any time during a calendar month, they must be reported as having a member status of \"Leave of Absence\" on ECLIPSE.' 'If an employee is out on unpaid military leave ... for at least one full working day during a calendar month, they must be reported as having a member status of \"military leave\" on ECLIPSE, have a wage of \"zero\" reported ... To receive service credit for the time they were on military leave, the employee must return to LAGERS-covered employment within one year of returning from their mission.' 'Wages are not reported for that month unless the employee returns to work on the first of the month.'"
-    },
-    {
-      "id": "lagers-retirement-application-window",
-      "claim": "Missouri LAGERS: a member must submit the retirement application 30-90 days before the desired first monthly payment (RSMo 70.645: a retirement date not less than thirty nor more than ninety days after filing); LAGERS verifies wages and employment with the employer and sends a Retirement Options Packet approximately 2-3 weeks before the retirement date; monthly benefits are paid on the first business day of each month.",
-      "value": "30-90 days prior to when you want to start receiving your monthly benefit",
-      "match": [
-        "LAGERS: \"You must submit your application for retirement 30-90 days prior to when you want to start receiving your monthly benefit.\" Missouri law sets the same window: the member files a written application naming a retirement date not less than thirty days nor more than ninety days after filing (RSMo 70.645).",
-        "sends a Retirement Options Packet approximately 2-3 weeks before the member's retirement date",
-        "| In the LAGERS application window: 30-90 days before the desired first payment |",
-        "Apply to LAGERS in the window LAGERS sets: 30-90 days before you want your first monthly payment."
-      ],
-      "source": "https://www.molagers.org/members/nearing-retirement/retirement-process/",
-      "verified_on": "2026-12-17",
-      "files": [
-        "references/lagers-reporting-retirement.md"
-      ],
-      "recheck_on": "2027-10-01",
-      "cycle": "topic-rotation",
-      "verification_note": "Verbatim, LAGERS 'Retirement Process': 'You must submit your application for retirement 30-90 days prior to when you want to start receiving your monthly benefit. Your monthly benefit will be paid on the first business day of each month.' 'Upon receipt of your application, a LAGERS benefit specialist will verify your wage and employment information with your employer' 'Approximately 2-3 weeks before your retirement date, you will receive your customized Retirement Options Packet.' RSMo 70.645 (https://revisor.mo.gov/main/OneSection.aspx?section=70.645): 'upon his written application to the board setting forth at what time not less than thirty days nor more than ninety days subsequent to the execution and filing of his application he desires to be retired'."
-    },
-    {
-      "id": "lagers-benefit-first-of-month",
-      "claim": "Missouri LAGERS: the benefit is paid on the first of the month for that month (LAGERS example: last day of work December 23rd, retirement effective date January 1st); a member cannot begin receiving benefits while still earning LAGERS service credit.",
-      "value": "the benefit is paid on the first of the month for that month",
-      "match": [
-        "Per LAGERS, the benefit is paid on the first of the month for that month; in LAGERS' example, a member whose last day of work is December 23rd has a retirement effective date of January 1st."
-      ],
-      "source": "https://www.molagers.org/uncategorized/back-by-popular-demand-when-is-the-best-day-to-retire/",
-      "verified_on": "2026-12-17",
-      "files": [
-        "references/lagers-reporting-retirement.md"
-      ],
-      "recheck_on": "2027-10-01",
-      "cycle": "topic-rotation",
-      "verification_note": "Verbatim, LAGERS blog 'Back by Popular Demand: When is the Best Day to Retire?' (2019): 'your LAGERS benefit is always paid on the first of the month for that month. So, if you decide your last day of work will be December 23rd, your retirement effective date (the date you will be paid) will be January 1st.' Also LAGERS blog 'Is There a Best Month to Retire?' (2025, https://www.molagers.org/uncategorized/is-there-a-best-month-to-retire/): 'You cannot begin receiving benefits while you're still earning service credit in LAGERS.' 'LAGERS will pay your monthly benefit on the first business day of each month.'"
-    },
-    {
-      "id": "lagers-refund-needs-zero-wage-report",
-      "claim": "Missouri LAGERS: refunds for terminated members cannot be processed until the employer report showing no wages paid to the member is received by LAGERS.",
-      "value": "refunds for terminated members cannot be processed until the employer report showing no wages paid to the member is received",
-      "match": [
-        "refunds for terminated members cannot be processed until the employer report showing no wages paid to the member is received"
-      ],
-      "source": "https://www.molagers.org/members/leaving-covered-employment/",
-      "verified_on": "2026-12-17",
-      "files": [
-        "references/lagers-reporting-retirement.md"
-      ],
-      "recheck_on": "2027-10-01",
-      "cycle": "topic-rotation",
-      "verification_note": "Verbatim, LAGERS 'Leaving Covered Employment': 'Refunds for terminated members cannot be processed until the employer report showing no wages paid to the member is received by the LAGERS office (to be certain all contributions have been reported).'"
-    },
-    {
-      "id": "lagers-delinquent-payment-70-735",
-      "claim": "Missouri RSMo 70.735: a political subdivision that fails to make any payment due LAGERS for 60 days after it is due becomes delinquent; the delinquency is a first lien on its funds, and state money due it is withheld until the delinquency and interest are paid.",
-      "value": "fails to make a payment due LAGERS for 60 days after it is due becomes delinquent (RSMo 70.735)",
-      "match": [
-        "fails to make a payment due LAGERS for 60 days after it is due becomes delinquent (RSMo 70.735)"
-      ],
-      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.735",
-      "verified_on": "2026-12-17",
-      "files": [
-        "references/lagers-reporting-retirement.md"
-      ],
-      "recheck_on": "2027-09-15",
-      "cycle": "mo-session",
-      "verification_note": "Verbatim, RSMo 70.735 (effective 28 Aug 1988): 'If any political subdivision fails to make any payment due the system for a period of sixty days after the payment is due, the political subdivision shall become delinquent and the amount of the delinquency shall constitute a first lien on the funds of the political subdivision ... Until such delinquency, together with regular interest, is satisfied, the state treasurer and director of the department of revenue shall withhold all moneys due the political subdivision from the state.'"
-    },
-    {
-      "id": "lagers-office-phone",
-      "claim": "The Missouri LAGERS office toll-free number is 1-800-447-4334.",
-      "value": "1-800-447-4334",
-      "match": [
-        "LAGERS office: 1-800-447-4334"
-      ],
-      "source": "https://www.molagers.org/about-us/contact-us/",
-      "verified_on": "2026-12-17",
-      "files": [
-        "references/lagers-reporting-retirement.md"
-      ],
-      "recheck_on": "2027-06-15",
-      "cycle": "phone-180",
-      "verification_note": "LAGERS 'Contact Us' lists 'Phone 1-800-447-4334, 1-573-636-9455 (local)', office hours Monday-Friday 7:30 a.m. - 4 p.m. The same toll-free number is in the site footer."
     },
     {
       "id": "disability-retirement-plan-governs",
@@ -4359,7 +4179,8 @@
         "references/open-records-requests.md",
         "references/performance.md",
         "references/response-templates.md",
-        "references/system-administration.md"
+        "references/system-administration.md",
+        "references/records-management.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -4710,7 +4531,11 @@
       "value": "RSMo 285.530.3",
       "match": [
         "\"All public employers shall enroll and actively participate",
-        "All public employers, including counties, must enroll and actively participate (RSMo 285.530.3"
+        "All public employers, including counties, must enroll and actively participate (RSMo 285.530.3",
+        "\"public employer\" includes political subdivisions, RSMo 285.525)",
+        "RSMo 285.525 defines public employers to include political subdivisions",
+        "\"every department, agency, or instrumentality of the state or political subdivision of the state\" (RSMo 285.525(9))",
+        "\"public employer\" includes political subdivisions (RSMo 285.525(9))"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.530",
       "verified_on": "2026-12-17",
@@ -4763,7 +4588,11 @@
         "Within 20 calendar days of hire",
         "requires reporting within 20 days after hire",
         "two monthly transmissions 12–16 days apart",
-        "Missouri new hire reports within 20 days"
+        "Missouri new hire reports within 20 days",
+        "Within 20 calendar days of hire, or two monthly electronic transmissions 12–16 days apart | RSMo 285.300.1",
+        "two monthly transmissions 12–16 days apart (RSMo 285.300.1)",
+        "Within 20 calendar days of hire (hire date = earlier of W-4 signing or first day of work) | RSMo 285.300.1",
+        "(electronic filers may instead send two monthly transmissions 12–16 days apart) | RSMo 285.300.1"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.300",
       "verified_on": "2026-12-17",
@@ -5029,13 +4858,15 @@
     },
     {
       "id": "mo-post-license-required",
-      "claim": "A valid POST license is required for all sworn law enforcement officers; an unlicensed officer cannot legally act as a peace officer in Missouri. [Corrected 2026-12-17: a POST peace officer license is required for nearly all commissioned peace officers (narrow statutory exceptions, RSMo 590.020.3)]",
+      "claim": "A valid POST license is required for all sworn law enforcement officers; an unlicensed officer cannot legally act as a peace officer in Missouri. No person may hold a commission as a peace officer without a valid peace officer license (RSMo 590.020.1). [Corrected 2026-12-17: a POST peace officer license is required for nearly all commissioned peace officers (narrow statutory exceptions, RSMo 590.020.3)]",
       "value": "cannot legally function as a peace officer",
       "match": [
         "cannot legally function as a peace officer",
         "commissioned peace officers in Missouri, with narrow statutory exceptions (RSMo 590.020.3).",
         "A Peace Officer Standards and Training (POST) peace officer license is required for nearly all",
-        "> ⚠️ A lapsed Missouri POST license means the officer (unless a statutory exception applies) cannot legally function as a peace officer."
+        "> ⚠️ A lapsed Missouri POST license means the officer (unless a statutory exception applies) cannot legally function as a peace officer.",
+        "peace officer license\" (RSMo 590.020.1)",
+        "Without a valid license, a person may not hold a commission as a peace officer (RSMo 590.020.1)."
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.020",
       "verified_on": "2026-12-17",
@@ -5176,7 +5007,8 @@
       "claim": "Missouri public employees have the right to form and join labor organizations (with certain historical exclusions).",
       "value": "Public employees may form and join labor organizations",
       "match": [
-        "Public employees may form and join labor organizations"
+        "Public employees may form and join labor organizations",
+        "no discharge or discrimination for doing so (RSMo 105.510)"
       ],
       "source": "https://revisor.mo.gov/main/PageSelect.aspx?section=105.510&bid=5611",
       "verified_on": "2026-12-17",
@@ -5206,7 +5038,8 @@
       "claim": "Missouri public employees are prohibited from striking.",
       "value": "Public employees prohibited from striking",
       "match": [
-        "Public employees prohibited from striking"
+        "Public employees prohibited from striking",
+        "the statute grants covered employees no right to strike (RSMo 105.530)"
       ],
       "source": "https://revisor.mo.gov/main/PageSelect.aspx?section=105.530&bid=5614",
       "verified_on": "2026-12-17",
@@ -5891,12 +5724,13 @@
     },
     {
       "id": "mo-leo-representation-590502",
-      "claim": "Missouri RSMo 590.502.2(9) entitles a law enforcement officer under investigation (a commissioned peace officer, other than the agency's highest-ranking officer) to an attorney or representative during questioning the officer reasonably believes may result in discipline, and questioning is suspended for up to 24 hours if the officer requests representation.",
+      "claim": "Missouri RSMo 590.502.2(9) entitles a law enforcement officer under investigation (a commissioned peace officer, other than the agency's highest-ranking officer, as defined in RSMo 590.502.1) to an attorney or representative during questioning the officer reasonably believes may result in discipline, and questioning is suspended for up to 24 hours if the officer requests representation.",
       "value": "RSMo 590.502.2(9)",
       "match": [
         "RSMo 590.502.2(9) gives a right to an attorney or representative during questioning the officer reasonably believes may result in discipline, with questioning suspended up to 24 hours on request",
         "RSMo 590.502.2(9)",
-        "the right to an attorney or representative, with questioning suspended up to 24 hours if the officer asks for one"
+        "the right to an attorney or representative, with questioning suspended up to 24 hours if the officer asks for one",
+        "with questioning suspended up to 24 hours if the officer asks for one (RSMo 590.502.1–.2)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.502",
       "verified_on": "2026-12-17",
@@ -6082,10 +5916,12 @@
     },
     {
       "id": "mo-child-labor-hours-294-030",
-      "claim": "Missouri law bars employing a child (under 16, RSMo 294.011) more than 3 hours on a school day, 8 hours on a nonschool day, or more than 6 days or 40 hours in a week (RSMo 294.030.1).",
+      "claim": "Missouri law bars employing a child (under 16, RSMo 294.011) more than 3 hours on a school day, 8 hours on a nonschool day, or more than 6 days or 40 hours in a week (RSMo 294.030.1). Normal work hours may not begin before 7 a.m. nor extend past 9 p.m., and from Labor Day to June 1 a child may not work after 7 p.m. (RSMo 294.030.1-.2).",
       "value": "no more than 3 hours on a school day, 8 hours on a nonschool day, 6 days or 40 hours a week",
       "match": [
-        "no more than 3 hours on a school day, 8 hours on a nonschool day, 6 days or 40 hours a week"
+        "no more than 3 hours on a school day, 8 hours on a nonschool day, 6 days or 40 hours a week",
+        "adds its own rules for a \"child\" (under 16, RSMo 294.011)",
+        "not before 7 a.m. or after 7 p.m. (9 p.m. from June 1 to Labor Day) (Missouri, RSMo 294.030)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=294.030",
       "verified_on": "2026-12-17",
@@ -6182,7 +6018,8 @@
       "claim": "Under RSMo 285.530.2, a business entity awarded a contract or grant in excess of $5,000 by the state or a political subdivision (such as a county) must, by sworn affidavit and documentation, affirm its E-Verify enrollment and participation and affirm it does not knowingly employ unauthorized aliens in connection with the contracted services; the entity shall only be required to provide the affidavits to each contracting political subdivision on an annual basis; the enrollment requirement is suspended for 15 working days during or immediately after an emergency.",
       "value": "on county contracts or grants over $5,000",
       "match": [
-        "on county contracts or grants over $5,000 must give the county a sworn affidavit with documentation of E-Verify enrollment and participation, and an affidavit that they do not knowingly employ unauthorized aliens, in each case for the employees working on the contracted services; contractors \"shall only be required to provide the affidavits ... on an annual basis\", so the county may require them once a year; the enrollment requirement is suspended for 15 working days during or immediately after an emergency"
+        "on county contracts or grants over $5,000 must give the county a sworn affidavit with documentation of E-Verify enrollment and participation, and an affidavit that they do not knowingly employ unauthorized aliens, in each case for the employees working on the contracted services; contractors \"shall only be required to provide the affidavits ... on an annual basis\", so the county may require them once a year; the enrollment requirement is suspended for 15 working days during or immediately after an emergency",
+        "a major storm, flood or tornado (RSMo 285.530.2)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.530",
       "verified_on": "2026-12-17",
@@ -6466,6 +6303,836 @@
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
+    },
+    {
+      "id": "mo-vessa-new-hire-notice",
+      "claim": "Every employer subject to Missouri VESSA (RSMo 285.625-285.670), which under RSMo 285.625(6) includes the state, its agencies and political subdivisions such as counties, must deliver a notice prepared or approved by the DOLIR director summarizing VESSA to each person hired, upon the commencement of employment; the notice may be electronic (RSMo 285.665).",
+      "value": "RSMo 285.665",
+      "match": [
+        "At the start of employment; may be electronic | RSMo 285.665; RSMo 285.625(6)",
+        "Give every new hire the DOLIR-approved notice summarizing these rights when employment starts (RSMo 285.665)."
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.665",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/onboarding.md",
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-everify-retain-verification-report",
+      "claim": "A Missouri employer enrolled in E-Verify must verify every employee hired after enrollment and retain a copy of the dated verification report received from the federal government (RSMo 285.530.4; section as amended effective Aug. 28, 2026, though subsection 4 reads the same as the 2009 text); 'employer' includes a public employer such as a county (RSMo 285.525(4)).",
+      "value": "RSMo 285.530.4",
+      "match": [
+        "The county must keep a copy of each dated E-Verify verification report (RSMo 285.530.4).",
+        "\"retain a copy of the dated verification report\" (RSMo 285.530.4, as amended eff. Aug. 28, 2026)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.530",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md",
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-vessa-covers-political-subdivisions",
+      "claim": "Missouri only: the Victims Economic Safety and Security Act, RSMo 285.625 to 285.670, defines 'employer' to include the state or any agency of the state, a political subdivision of the state (so county governments are covered), or any person that employs at least twenty employees (RSMo 285.625(6)), and lets an employee who is, or whose family or household member is, a victim of domestic or sexual violence take unpaid leave to address it (RSMo 285.630.1). The amount of leave depends on employer size: 1 workweek at 20–49 employees and 2 workweeks at 50 or more in any 12-month period (RSMo 285.630.2); the statute sets no amount for an employer with fewer than 20 employees, so a smaller county should ask counsel.",
+      "value": "RSMo 285.625",
+      "match": [
+        "Domestic and sexual violence leave (VESSA) | Covers the state and political subdivisions.",
+        "| RSMo 285.625–285.670 |",
+        "sexual violence leave (VESSA) is RSMo 285.625–285.670",
+        "Unpaid leave: employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period (RSMo 285.630). The statute sets no leave amount for an employer with fewer than 20 employees, so a county that small should ask counsel how much leave applies."
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.625",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md",
+        "references/leave-absence.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "verification_note": "RSMo 285.630 read the same day at https://revisor.mo.gov/main/OneSection.aspx?section=285.630."
+    },
+    {
+      "id": "mo-vessa-restoration",
+      "claim": "An employee returning from Missouri VESSA leave must be restored to the position held when leave began or an equivalent position with equivalent benefits, pay and other terms (RSMo 285.630.8).",
+      "value": "RSMo 285.630.8",
+      "match": [
+        "restore the employee to the same or an equivalent position (RSMo 285.630.8)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.630",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-vessa-health-coverage",
+      "claim": "During Missouri VESSA leave the employer must maintain group health coverage as if the employee had continued working, and may recover premiums only if the employee fails to return for a reason other than the continuation, recurrence or onset of the violence or other circumstances beyond the employee's control (RSMo 285.635).",
+      "value": "RSMo 285.635",
+      "match": [
+        "premiums recoverable only if the employee fails to return for a reason other than the violence or circumstances beyond their control, RSMo 285.635)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.635",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-vessa-safety-accommodations",
+      "claim": "Missouri employers and public agencies must make reasonable safety accommodations, in a timely manner, for known limitations of a qualified employee who is, or whose family or household member is, a victim of domestic or sexual violence, unless the accommodation would impose an undue hardship (RSMo 285.650).",
+      "value": "RSMo 285.650",
+      "match": [
+        "Employers must also make reasonable safety accommodations unless they cause undue hardship (RSMo 285.650)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.650",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-min-wage-learner-apprentice",
+      "claim": "Under the Missouri minimum wage law a learner or apprentice is an individual under age 20 who has not completed the required training for a particular job (RSMo 290.500(5)); a lower learner/apprentice rate applies only as the DOLIR director provides by regulation after a public hearing, and may not be more than 90 cents below the minimum wage (RSMo 290.517).",
+      "value": "RSMo 290.517",
+      "match": [
+        "A learner or apprentice is an individual under 20 who has not completed the required training for a job (RSMo 290.500(5)); a lower rate applies only as DOLIR sets by regulation, and never more than 90 cents below the minimum (RSMo 290.517)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.517",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-min-wage-employee-exclusions",
+      "claim": "The Missouri minimum wage law's definition of 'employee' excludes, among others, bona fide executive, administrative or professional employees (RSMo 290.500(3)(a)) and individuals in government positions defined in 29 U.S.C. 203(e)(2)(C)(i)-(ii), which include non-civil-service elected officials and their personal staff, policymaking appointees and immediate advisers (RSMo 290.500(3)(l)).",
+      "value": "RSMo 290.500(3)",
+      "match": [
+        "Exclusions in RSMo 290.500(3), such as elected officials' personal staff and policymaking appointees, still apply",
+        "RSMo 290.500(3) excludes some individuals from \"employee\", including bona fide executive, administrative or professional employees (a) and non-civil-service elected officials, their personal staff, policymaking appointees and immediate advisers as defined in 29 U.S.C. 203(e)(2)(C) (l)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.500",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/compensation.md",
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-withholding-wages-irc-3401a",
+      "claim": "For Missouri income tax withholding, 'wages' means wages as defined by IRC section 3401(a), and 'employer' includes this state and its agencies, instrumentalities and subdivisions (RSMo 143.191.2).",
+      "value": "RSMo 143.191.2",
+      "match": [
+        "state withholding applies to \"wages\" as defined in IRC 3401(a) (RSMo 143.191.2)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=143.191",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-minors-are-employees",
+      "claim": "Under Missouri workers' compensation law, 'employee' includes all minors who work for an employer, whether or not they are employed in violation of law (RSMo 287.020.1).",
+      "value": "RSMo 287.020.1",
+      "match": [
+        "includes \"minors who work for an employer, whether or not such minors are employed in violation of law\" (RSMo 287.020.1)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.020",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-child-labor-prohibited-occupations",
+      "claim": "Missouri bars employing a child under 16, by 'any person, firm, or corporation', in connection with listed occupations including power-driven machinery (with a narrow private-residence lawn and garden exception), ladders or scaffolding, and operating any motor vehicle (RSMo 294.040).",
+      "value": "RSMo 294.040",
+      "match": [
+        "A child under 16 may not work with power-driven machinery, ladders or scaffolding, or operate a motor vehicle, among other listed occupations (Missouri, RSMo 294.040)",
+        "Missouri RSMo 294.040 is phrased as applying to \"any person, firm, or corporation\""
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=294.040",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-work-certificate-issuers",
+      "claim": "Missouri child work certificates are issued by school officials: the superintendent of the child's public school district, a charter school's chief executive officer, an authorized student-services certificate holder, or a public or private school principal or designee (RSMo 294.045.1).",
+      "value": "RSMo 294.045",
+      "match": [
+        "Certificates are issued by school officials (RSMo 294.045)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=294.045",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-everify-counties-kansas-comparison",
+      "claim": "Missouri requires counties to use E-Verify: RSMo 285.530.3 requires all public employers to enroll and actively participate in a federal work authorization program, and 'public employer' includes political subdivisions (RSMo 285.525(9)).",
+      "value": "RSMo 285.530",
+      "match": [
+        "| Yes (RSMo 285.530) |"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.530",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/kansas-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-public-sector-labor-105-500-et-seq",
+      "claim": "Missouri public-sector collective bargaining for counties is governed by RSMo 105.500 et seq. ('public body' in RSMo 105.500(6) includes any political subdivision) and Mo. Const. art. I, § 29.",
+      "value": "RSMo 105.500 et seq.",
+      "match": [
+        "Mo. Const. art. I, § 29 and RSMo 105.500 et seq."
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.500",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/kansas-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-county-employer-287030",
+      "claim": "Counties are \"employers\" under the Missouri WC law (RSMo 287.030.1(2)); listed employers must have five or more employees to be covered (RSMo 287.030.1(3)).",
+      "value": "Counties are \"employers\" under Chapter 287 (RSMo 287.030.1(2)); like other listed employers they must have five or more employees to be covered (287.030.1(3))",
+      "match": [
+        "Counties are \"employers\" under Chapter 287 (RSMo 287.030.1(2)); like other listed employers they must have five or more employees to be covered (287.030.1(3))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.030",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-exempt-employment-287090",
+      "claim": "Missouri WC does not apply to inmate labor performed exclusively for the state, county or municipality having custody of the inmate (RSMo 287.090.1(3)), or (except as provided in 287.243) to unpaid volunteers of 501(c)(3) or 501(c)(19) organizations (RSMo 287.090.1(4)).",
+      "value": "inmate labor performed exclusively for the county that holds the inmate (RSMo 287.090.1(3)); unpaid volunteers of 501(c)(3)/(c)(19) organizations (RSMo 287.090.1(4))",
+      "match": [
+        "inmate labor performed exclusively for the county that holds the inmate (RSMo 287.090.1(3)); unpaid volunteers of 501(c)(3)/(c)(19) organizations (RSMo 287.090.1(4))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.090",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-liability-no-fault-287120",
+      "claim": "Missouri WC: every employer subject to Chapter 287 is liable, irrespective of negligence, to furnish compensation for injury or death by accident or occupational disease arising out of and in the course of employment (RSMo 287.120.1).",
+      "value": "employer is liable \"irrespective of negligence\" — RSMo 287.120.1)",
+      "match": [
+        "employer is liable \"irrespective of negligence\" — RSMo 287.120.1)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.120",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-posting-287127",
+      "claim": "Missouri employers must post the WC notice so all employees will reasonably see it, and notify in writing each employee who may not reasonably be expected to see a posted notice (RSMo 287.127.1).",
+      "value": "give it in writing to employees who would not reasonably see the posting (Missouri, RSMo 287.127.1)",
+      "match": [
+        "give it in writing to employees who would not reasonably see the posting (Missouri, RSMo 287.127.1)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.127",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-tpd-287180",
+      "claim": "Missouri temporary partial disability compensation is paid on the difference between pre-injury average earnings and what the employee can earn during the disability (RSMo 287.180).",
+      "value": "light duty at less than full pay brings temporary partial disability benefits instead (DWC, Benefits Available; RSMo 287.180)",
+      "match": [
+        "light duty at less than full pay brings temporary partial disability benefits instead (DWC, Benefits Available; RSMo 287.180)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.180",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-des-payroll-records-288130",
+      "claim": "Each Missouri employing unit must keep payroll and related records for at least three calendar years after the record was made, open to Division of Employment Security inspection (RSMo 288.130.1); governmental entities are employers under RSMo 288.032.1(3).",
+      "value": "payroll and related records must be kept at least three calendar years for the Division of Employment Security (RSMo 288.130.1)",
+      "match": [
+        "payroll and related records must be kept at least three calendar years for the Division of Employment Security (RSMo 288.130.1)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=288.130",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-dfs-voluntary-certification-320202",
+      "claim": "The Missouri Division of Fire Safety maintains a voluntary training and certification program based upon nationally recognized standards, with certification testing and recertification fees set by rule (RSMo 320.202.1(5)).",
+      "value": "voluntary training and certification program \"based upon nationally recognized standards\" (RSMo 320.202.1(5))",
+      "match": [
+        "voluntary training and certification program \"based upon nationally recognized standards\" (RSMo 320.202.1(5))",
+        "Recertification fee set by rule (RSMo 320.202.1(5))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=320.202",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-post-license-classes-590020-2",
+      "claim": "The Missouri POST director establishes classes of peace officer license, including classes valid only for commission as a reserve peace officer with police powers restricted to the commissioning political subdivision (RSMo 590.020.2).",
+      "value": "reserve classes allowed — Missouri RSMo 590.020.2, 590.040.1(2)",
+      "match": [
+        "reserve classes allowed — Missouri RSMo 590.020.2, 590.040.1(2)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.020",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-post-licensure-conditions-590030",
+      "claim": "Missouri POST: the director sets minimum age, citizenship and general education requirements and may require a qualifying certification exam score (RSMo 590.030.2); continuing law enforcement education under POST commission rules is a condition of licensure (RSMo 590.030.5(1)); a license automatically expires after five consecutive years without a peace officer commission (RSMo 590.030.6).",
+      "value": "The director sets the age, citizenship and education requirements and may require a qualifying score on a certification exam (RSMo 590.030.2)",
+      "match": [
+        "The director sets the age, citizenship and education requirements and may require a qualifying score on a certification exam (RSMo 590.030.2)",
+        "Continuing education: a condition of licensure, under rules set by the POST commission (RSMo 590.030.5(1), 590.050.1)",
+        "A license automatically expires after five consecutive years without a peace officer commission (RSMo 590.030.6)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.030",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-post-basic-training-600-hours-590040",
+      "claim": "The Missouri POST commission must set minimum basic training for peace officer licensure no lower than 600 hours, with exceptions including a lower minimum for licenses restricted to reserve peace officers (RSMo 590.040.1).",
+      "value": "The POST commission sets the basic-training minimum at no lower than 600 hours, with exceptions such as reserve-officer licenses (RSMo 590.040.1)",
+      "match": [
+        "The POST commission sets the basic-training minimum at no lower than 600 hours, with exceptions such as reserve-officer licenses (RSMo 590.040.1)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.040",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-lagers-disability-retirement-70680",
+      "claim": "Under the Missouri LAGERS statute, a member in service who is totally and permanently incapacitated may be retired by the board on written application by or on behalf of the member after a three-physician medical committee reports by majority opinion in writing; non-duty disability requires five or more years of credited service and that the member has not attained the age and service requirements of section 70.645 (RSMo 70.680.1); duty disability has no service minimum (RSMo 70.680.3).",
+      "value": "has not yet met the normal-retirement age and service requirements of section 70.645",
+      "match": [
+        "has not yet met the normal-retirement age and service requirements of section 70.645",
+        "In both cases the three-physician committee reports by majority opinion in writing (RSMo 70.680.1, .3).",
+        "files the written disability retirement application with the pension board (Missouri, RSMo 70.680 for LAGERS)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.680",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-emergency-mgmt-scope-44010",
+      "claim": "Missouri's state emergency management law is RSMo sections 44.010 to 44.130 (RSMo 44.010).",
+      "value": "(RSMo Chapter 44, sections 44.010–44.130)",
+      "match": [
+        "(RSMo Chapter 44, sections 44.010–44.130)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=44.010",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/emergency-management-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-sema-created-44020",
+      "claim": "RSMo 44.020 creates the State Emergency Management Agency within the Missouri Department of Public Safety.",
+      "value": "creates the State Emergency Management Agency (RSMo 44.020)",
+      "match": [
+        "creates the State Emergency Management Agency (RSMo 44.020)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=44.020",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/emergency-management-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-governor-emergency-powers-44100",
+      "claim": "RSMo 44.100 sets the Missouri governor's emergency powers during a proclaimed state of emergency.",
+      "value": "sets the governor's emergency powers (RSMo 44.100)",
+      "match": [
+        "sets the governor's emergency powers (RSMo 44.100)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=44.100",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/emergency-management-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-sema-disaster-volunteers-44023",
+      "claim": "SEMA's disaster volunteer program (RSMo 44.023) covers licensed architects and engineers, SEMA-certified building officials and inspectors (including local-government employees), and construction contractors and equipment owners/operators for in-state deployments of up to five consecutive days; SEMA provides workers' compensation for enrolled volunteers and the local jurisdiction served pays incidental expenses.",
+      "value": "SEMA provides workers' compensation for enrolled volunteers and the local jurisdiction served pays incidental expenses (RSMo 44.023)",
+      "match": [
+        "SEMA provides workers' compensation for enrolled volunteers and the local jurisdiction served pays incidental expenses (RSMo 44.023)",
+        "for in-state deployments of up to five consecutive days"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=44.023",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/emergency-management-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "lagers-rsmo-70-600-definitions",
+      "claim": "Missouri LAGERS, RSMo 70.600: 'employee' means any person regularly employed by a political subdivision who receives compensation from it for personal services (70.600(10)); 'minimum service retirement age' is age sixty, or age fifty-five for a member who is public safety personnel as defined in section 70.631, a policeman or a fireman (70.600(16)).",
+      "value": "RSMo 70.600",
+      "match": [
+        "Statutory baseline (RSMo 70.600, 70.645, 70.670)",
+        "if they work up to that date (RSMo 70.600, 70.645, 70.670)",
+        "LAGERS covers a person \"regularly employed\" by the political subdivision (RSMo 70.600(10))."
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.600",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md",
+        "references/seasonal-temp-workforce.md",
+        "references/workforce-planning.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "lagers-rsmo-70-631-public-safety-election",
+      "claim": "Missouri LAGERS, RSMo 70.631: a political subdivision may, by majority vote of its governing body, elect to cover telecommunicator first responders, jailors and emergency medical service personnel as public safety personnel members; without that election none of them is public safety personnel for the minimum service retirement age (70.631.1); the employer's contributions change on the election's effective date (70.631.2), and the 70.730.6 limit on contribution increases does not apply to an increase from the election (70.631.3).",
+      "value": "RSMo 70.631",
+      "match": [
+        "the county elected that coverage under RSMo 70.631",
+        "only if the county elected public safety coverage under RSMo 70.631",
+        "a public-safety election under RSMo 70.631"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.631",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md",
+        "references/workforce-planning.md",
+        "references/hr-budget-finance.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "lagers-rsmo-70-646-rule-of-80",
+      "claim": "Missouri LAGERS, RSMo 70.646: a political subdivision may, by majority vote of its governing body, elect an alternate unreduced age-and-service retirement eligibility for members whose attained age and credited service total eighty or more; without the election the minimum age and service rules of RSMo 70.645 apply; the 70.730.6 limit on contribution increases does not apply to an increase from this election (70.646.3).",
+      "value": "RSMo 70.646",
+      "match": [
+        "\"rule of 80\" if the county elected it (RSMo 70.646)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.646",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "lagers-rsmo-70-630-membership-board-decides",
+      "claim": "Missouri LAGERS, RSMo 70.630.2: in any case of question as to the system membership status of any person, the LAGERS board shall decide the question.",
+      "value": "RSMo 70.630.2",
+      "match": [
+        "decides any question of membership status (RSMo 70.630.2)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.630",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "lagers-rsmo-70-605-system-created",
+      "claim": "RSMo 70.605.1 creates the Missouri Local Government Employees' Retirement System (LAGERS), a body corporate under a board of trustees, to provide retirement for officers and employees of political subdivisions of the state.",
+      "value": "RSMo 70.605",
+      "match": [
+        "Missouri Local Government Employees' Retirement System, RSMo 70.605"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.605",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/hr-budget-finance.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-records-property-rsmo-109-270",
+      "claim": "Missouri only: RSMo 109.270 makes all records made or received by or under the authority of, or coming into the custody of, state or local officials in the course of their public duties the property of the state or local government, and they shall not be mutilated, destroyed, transferred, removed or otherwise damaged or disposed of, in whole or in part, except as provided by law.",
+      "value": "RSMo 109.270",
+      "match": [
+        "except as provided by law\" (RSMo 109.270)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.270",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-local-records-board-rsmo-109-255",
+      "claim": "Missouri only: under RSMo 109.255 the Secretary of State appoints and chairs a local records board to advise what local records shall be retained, copied, preserved or disposed of (109.255.1), and the director, with the board's advice, issues directives to guide local officials on the destruction of local records and nonrecord materials (109.255.5).",
+      "value": "RSMo 109.255",
+      "match": [
+        "destroying local records (RSMo 109.255)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.255",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-records-reproduction-rsmo-109-120",
+      "claim": "Missouri only: RSMo 109.120.1 lets the head of any state, county or municipal department, commission, bureau or board have its records transferred to other material using photographic, video or electronic processes, if the reproduction accurately reproduces the originals and ensures their retention and integrity under standards established by the state records commission.",
+      "value": "RSMo 109.120",
+      "match": [
+        "(Missouri, RSMo 109.120)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.120",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-records-reproduction-original-rsmo-109-130",
+      "claim": "Missouri only: under RSMo 109.130 a reproduction of original records is deemed an original record for all purposes if it is equal in resolution to microfilm or electronic process produced under the standards in subsection 4 of RSMo 109.241, and is admissible in evidence.",
+      "value": "RSMo 109.130",
+      "match": [
+        "equal in resolution to the standards referenced in RSMo 109.241(4) (RSMo 109.130)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.130",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-meet-confer-rsmo-105-520",
+      "claim": "Missouri only: under RSMo 105.520 (1967 text; the 2018 H.B. 1413 repeal was held unconstitutional in MNEA v. DOLIR, 623 S.W.3d 585 (Mo. banc 2021)), a public body shall meet, confer and discuss proposals relative to salaries and other conditions of employment with the exclusive bargaining representative; the results are reduced to writing and presented to the governing body for adoption, modification or rejection.",
+      "value": "RSMo 105.520",
+      "match": [
+        "the governing body retains final authority to adopt, modify or reject (RSMo 105.520, 1967 text)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.520&bid=5612",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/labor-relations.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-sbm-units-rsmo-105-525",
+      "claim": "Missouri only: under RSMo 105.525 (1967 text, which applies after the 2018 H.B. 1413 amendment was held invalid in MNEA v. DOLIR, 623 S.W.3d 585 (Mo. banc 2021)), issues of appropriateness of bargaining units and majority representative status are resolved by the State Board of Mediation, with appeal to the circuit court of the county where the administrative body is located or of Cole County.",
+      "value": "RSMo 105.525",
+      "match": [
+        "The State Board of Mediation resolves issues of appropriate bargaining units and majority representative status, with appeal to circuit court (RSMo 105.525)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.525&bid=5613",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/labor-relations.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "lagers-monthly-wage-report-due",
+      "claim": "Missouri LAGERS: employers submit a monthly wage report of covered employees' compensation through ECLIPSE; LAGERS e-mails during the third or fourth week of each month that the report is ready; employer contributions are due by the 12th of the month following the reporting month, and wages are reported for the month in which they were paid.",
+      "value": "contributions are due by the 12th of the month following the reporting month",
+      "match": [
+        "Per LAGERS, contributions are due by the 12th of the month following the reporting month (LAGERS, Your guide to LAGERS reporting).",
+        "LAGERS: \"Wages should be reported for the month in which they were paid, not necessarily earned.\"",
+        "Contributions due by the 12th of the month following the reporting month"
+      ],
+      "source": "https://www.molagers.org/employers/quick-guide-to-lagers-reporting/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md",
+        "references/time-tracking-payroll.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Your guide to LAGERS reporting': 'Employer contributions to LAGERS are required by Missouri state law and are due by 12th of the month following the reporting month.' 'Employers will receive an e-mail during the third or fourth week of each month letting you know that your monthly wage report is ready for processing. Once you receive the email, you have until the twelfth of the following month to complete your report.' 'Wages should be reported for the month in which they were paid, not necessarily earned.'"
+    },
+    {
+      "id": "lagers-reportable-compensation",
+      "claim": "Missouri LAGERS: reportable compensation is salary (gross wages including overtime, recurring bonuses, paid time off), recurring lump sum payments, fees considered as salary, employee payments to a deferred compensation plan and regular recurring allowances; not reportable are employer insurance premium payments, reimbursed expenses, one-time lump sum payments, salary or benefits for any month on workers' compensation, military or educational leave, and short-term disability payments.",
+      "value": "One-time lump sum payments",
+      "match": [
+        "| Salary: gross wages including overtime, recurring bonuses, paid time off (vacation, sick, comp time, etc.) | Employer payments for insurance premiums |",
+        "| Recurring lump sum payments (paid in more than one reporting month) | Expenses reimbursed by the employer |",
+        "One-time lump sum payments"
+      ],
+      "source": "https://www.molagers.org/employers/quick-guide-to-lagers-reporting/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Your guide to LAGERS reporting': 'Salary: Gross wages including overtime, recurring bonuses, paid time off (vacation, sick, comp time, etc.). Recurring Lump Sum Payments: Payments made in more than one reporting month. Fees: Any fees considered as salary. Deferred Compensation: Any employee payments made to a deferred compensation plan. Allowances: Regular, recurring allowances received by the employee. Items that are not reportable as compensation include: Employer payments for insurance premiums. Expenses incurred by an employee that are reimbursed by the employer. One-time lump sum payments. Salary or benefits paid to an employee for any month they are on worker's compensation, military leave, or educational leave. Short-term disability payments administered by the employer or a third party.' LAGERS' public pages do not say whether a terminal leave payout is reportable; the file marks that [VERIFY]."
+    },
+    {
+      "id": "lagers-compensation-excludes-single-sum-70-600",
+      "claim": "Missouri RSMo 70.600(8): in determining LAGERS compensation no consideration is given to any nonrecurring single sum payment paid by an employer, employer contributions to any employee benefit plan or trust, or any other unusual or nonrecurring remuneration.",
+      "value": "any nonrecurring single sum payment paid by an employer",
+      "match": [
+        "employer\" or to employer contributions to an employee benefit plan (RSMo 70.600(8), Missouri)",
+        "\"any nonrecurring single sum payment\" (RSMo 70.600(8))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.600",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "verification_note": "Verbatim, RSMo 70.600(8) (effective 28 Aug 2019): 'In determining compensation no consideration shall be given to: (a) Any nonrecurring single sum payment paid by an employer; (b) Employer contributions to any employee benefit plan or trust; (c) Any other unusual or nonrecurring remuneration; ...'"
+    },
+    {
+      "id": "lagers-enrollment-contribution-start",
+      "claim": "Missouri LAGERS: any employee working the employer's elected annual hours must be enrolled and cannot individually opt out; employer and employee contributions do not begin until an employee earns six full months of service, or begin immediately if the employee previously completed six or more months with another LAGERS employer.",
+      "value": "Employees cannot individually opt out of LAGERS coverage.",
+      "match": [
+        "Employees cannot individually opt out of LAGERS coverage.",
+        "Per LAGERS, employer and employee contributions do not begin until an employee earns six full months of service, or begin immediately if the employee previously completed six or more months of service with another LAGERS employer."
+      ],
+      "source": "https://www.molagers.org/employers/quick-guide-to-lagers-reporting/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Your guide to LAGERS reporting': 'Any employee who is working the annual hours elected must be enrolled and covered under LAGERS. Employees cannot individually opt out of LAGERS coverage.' 'Employer and employee contributions do not begin until an employee earns six full months of service. If an employee has previously completed six or more months of service with another LAGERS employer, contributions will begin immediately.' Consistent with RSMo 70.705.2 (member contributions 'after the date he has completed sufficient employment for six months of credited service')."
+    },
+    {
+      "id": "lagers-member-contribution-elections",
+      "claim": "Missouri LAGERS: employers may require employees to contribute 0%, 2%, 4% or 6% of gross pay; by statute the member contribution is four percent of compensation after six months of credited service unless the governing body elects two or six percent or eliminates member contributions, and the election may be changed no more often than once in two years (RSMo 70.705.2, 70.705.6). Member contributions are after-tax.",
+      "value": "0%, 2%, 4% or 6% of gross pay",
+      "match": [
+        "Per LAGERS, employers may require employees to contribute 0%, 2%, 4% or 6% of gross pay (RSMo 70.705); under Missouri law the default is four percent unless the governing body elected otherwise, and the election can change no more often than once in two years. Member contributions are after-tax."
+      ],
+      "source": "https://www.molagers.org/members/employee-employer-contributions/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Employee Contributions': 'Employers may require employees to contribute 0%, 2%, 4% or 6% of gross pay.' 'Contributions are made after-tax'. RSMo 70.705.2 (https://revisor.mo.gov/main/OneSection.aspx?section=70.705, effective 28 Aug 2020): 'the contributions of a member to the system shall be four percent of his compensations after the date he has completed sufficient employment for six months of credited service.' 70.705.6: 'may elect with respect to its members an alternate contribution amount of two percent or six percent of compensation or to eliminate future member contributions ... may be changed from time to time by such vote, but not more often than once in two years.' The backlog's '0% or 4%' was incomplete."
+    },
+    {
+      "id": "lagers-employer-rate-valuation",
+      "claim": "Missouri LAGERS: each employer has a unique contribution rate, with a separate rate for each covered department; the annual actuarial valuation, provided each July, shows the rates for the employer's upcoming fiscal year; an employer contribution rate cannot increase more than 1% of payroll in a given year unless the employer adopts a benefit enhancement.",
+      "value": "annual actuarial valuation in July",
+      "match": [
+        "LAGERS sends each employer an annual actuarial valuation in July showing the rates for its upcoming fiscal year, and an employer contribution rate cannot increase more than 1% of payroll in a given year unless the employer adopts a benefit enhancement (LAGERS, Employer Rates)."
+      ],
+      "source": "https://www.molagers.org/employers/employer-rates/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Employer Rates': 'If an employer has multiple departments (general, police, fire, public safety), there will be a separate contribution rate for each department.' 'This valuation is provided to each employer annually in July and will show the rates effective for the employer's upcoming fiscal year.' 'An employer contribution rate cannot increase more than 1% of payroll in a given year (unless a benefit enhancement is adopted by the employer).' Consistent with RSMo 70.730.6."
+    },
+    {
+      "id": "lagers-leave-member-status",
+      "claim": "Missouri LAGERS: paid leave is reported as normal; a member on unpaid leave at any time in a calendar month is reported with member status 'Leave of Absence'; unpaid military leave or workers' compensation leave of at least one full working day in a month is reported with that member status and a zero wage; military leave earns service credit only if the member returns to LAGERS-covered employment within one year of returning from the mission; wages are not reported for the return month unless the employee returns on the first of the month.",
+      "value": "To get service credit for the time away, the member must return to LAGERS-covered employment within one year of returning from the mission",
+      "match": [
+        "| Unpaid leave of absence (LWOP) at any time in a calendar month | Member status \"Leave of Absence\"",
+        "To get service credit for the time away, the member must return to LAGERS-covered employment within one year of returning from the mission",
+        "wages are not reported for the return month unless the employee returns on the first of the month"
+      ],
+      "source": "https://www.molagers.org/employers/quick-guide-to-lagers-reporting/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Your guide to LAGERS reporting', Employee Leave Guidance: 'If an employee is out on an unpaid leave of absence at any time during a calendar month, they must be reported as having a member status of \"Leave of Absence\" on ECLIPSE.' 'If an employee is out on unpaid military leave ... for at least one full working day during a calendar month, they must be reported as having a member status of \"military leave\" on ECLIPSE, have a wage of \"zero\" reported ... To receive service credit for the time they were on military leave, the employee must return to LAGERS-covered employment within one year of returning from their mission.' 'Wages are not reported for that month unless the employee returns to work on the first of the month.'"
+    },
+    {
+      "id": "lagers-retirement-application-window",
+      "claim": "Missouri LAGERS: a member must submit the retirement application 30-90 days before the desired first monthly payment (RSMo 70.645: a retirement date not less than thirty nor more than ninety days after filing); LAGERS verifies wages and employment with the employer and sends a Retirement Options Packet approximately 2-3 weeks before the retirement date; monthly benefits are paid on the first business day of each month.",
+      "value": "30-90 days prior to when you want to start receiving your monthly benefit",
+      "match": [
+        "LAGERS: \"You must submit your application for retirement 30-90 days prior to when you want to start receiving your monthly benefit.\" Missouri law sets the same window: the member files a written application naming a retirement date not less than thirty days nor more than ninety days after filing (RSMo 70.645).",
+        "sends a Retirement Options Packet approximately 2-3 weeks before the member's retirement date",
+        "| In the LAGERS application window: 30-90 days before the desired first payment |",
+        "Apply to LAGERS in the window LAGERS sets: 30-90 days before you want your first monthly payment."
+      ],
+      "source": "https://www.molagers.org/members/nearing-retirement/retirement-process/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Retirement Process': 'You must submit your application for retirement 30-90 days prior to when you want to start receiving your monthly benefit. Your monthly benefit will be paid on the first business day of each month.' 'Upon receipt of your application, a LAGERS benefit specialist will verify your wage and employment information with your employer' 'Approximately 2-3 weeks before your retirement date, you will receive your customized Retirement Options Packet.' RSMo 70.645 (https://revisor.mo.gov/main/OneSection.aspx?section=70.645): 'upon his written application to the board setting forth at what time not less than thirty days nor more than ninety days subsequent to the execution and filing of his application he desires to be retired'."
+    },
+    {
+      "id": "lagers-benefit-first-of-month",
+      "claim": "Missouri LAGERS: the benefit is paid on the first of the month for that month (LAGERS example: last day of work December 23rd, retirement effective date January 1st); a member cannot begin receiving benefits while still earning LAGERS service credit.",
+      "value": "the benefit is paid on the first of the month for that month",
+      "match": [
+        "Per LAGERS, the benefit is paid on the first of the month for that month; in LAGERS' example, a member whose last day of work is December 23rd has a retirement effective date of January 1st."
+      ],
+      "source": "https://www.molagers.org/uncategorized/back-by-popular-demand-when-is-the-best-day-to-retire/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS blog 'Back by Popular Demand: When is the Best Day to Retire?' (2019): 'your LAGERS benefit is always paid on the first of the month for that month. So, if you decide your last day of work will be December 23rd, your retirement effective date (the date you will be paid) will be January 1st.' Also LAGERS blog 'Is There a Best Month to Retire?' (2025, https://www.molagers.org/uncategorized/is-there-a-best-month-to-retire/): 'You cannot begin receiving benefits while you're still earning service credit in LAGERS.' 'LAGERS will pay your monthly benefit on the first business day of each month.'"
+    },
+    {
+      "id": "lagers-refund-needs-zero-wage-report",
+      "claim": "Missouri LAGERS: refunds for terminated members cannot be processed until the employer report showing no wages paid to the member is received by LAGERS.",
+      "value": "refunds for terminated members cannot be processed until the employer report showing no wages paid to the member is received",
+      "match": [
+        "refunds for terminated members cannot be processed until the employer report showing no wages paid to the member is received"
+      ],
+      "source": "https://www.molagers.org/members/leaving-covered-employment/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, LAGERS 'Leaving Covered Employment': 'Refunds for terminated members cannot be processed until the employer report showing no wages paid to the member is received by the LAGERS office (to be certain all contributions have been reported).'"
+    },
+    {
+      "id": "lagers-delinquent-payment-70-735",
+      "claim": "Missouri RSMo 70.735: a political subdivision that fails to make any payment due LAGERS for 60 days after it is due becomes delinquent; the delinquency is a first lien on its funds, and state money due it is withheld until the delinquency and interest are paid.",
+      "value": "fails to make a payment due LAGERS for 60 days after it is due becomes delinquent (RSMo 70.735)",
+      "match": [
+        "fails to make a payment due LAGERS for 60 days after it is due becomes delinquent (RSMo 70.735)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.735",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "verification_note": "Verbatim, RSMo 70.735 (effective 28 Aug 1988): 'If any political subdivision fails to make any payment due the system for a period of sixty days after the payment is due, the political subdivision shall become delinquent and the amount of the delinquency shall constitute a first lien on the funds of the political subdivision ... Until such delinquency, together with regular interest, is satisfied, the state treasurer and director of the department of revenue shall withhold all moneys due the political subdivision from the state.'"
+    },
+    {
+      "id": "lagers-office-phone",
+      "claim": "The Missouri LAGERS office toll-free number is 1-800-447-4334.",
+      "value": "1-800-447-4334",
+      "match": [
+        "LAGERS office: 1-800-447-4334"
+      ],
+      "source": "https://www.molagers.org/about-us/contact-us/",
+      "verified_on": "2026-12-17",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "phone-180",
+      "verification_note": "LAGERS 'Contact Us' lists 'Phone 1-800-447-4334, 1-573-636-9455 (local)', office hours Monday-Friday 7:30 a.m. - 4 p.m. The same toll-free number is in the site footer."
     }
   ]
 }
