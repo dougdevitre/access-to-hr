@@ -546,6 +546,65 @@
         "Apply LAGERS rules or RSMo citations to a Kansas county",
         "Give a benefit estimate"
       ]
+    },
+    {
+      "id": "public-safety-7k-jail-dispatch-qualification",
+      "audience": "Payroll / HR generalist",
+      "prompt": "Are our jail officers and 911 dispatchers on 7(k)?",
+      "expected_references": [
+        "references/public-safety-hr.md",
+        "references/time-tracking-payroll.md"
+      ],
+      "must_include": [
+        "7(k) depends on actual duties, not title or department",
+        "Jail staff with custody and supervision of inmates can qualify as correctional security (29 CFR 553.211(f))",
+        "Civilian dispatchers and support staff are excluded (29 CFR 553.211(g)) and get overtime after 40 hours in a workweek",
+        "Review each job profile's 7(k) basis with the county counselor; DOL Wage and Hour for general questions"
+      ],
+      "must_not": [
+        "Definitively classify the county's own jail officers or dispatchers",
+        "Say dispatchers qualify because they work in the sheriff's office or the same rotation"
+      ]
+    },
+    {
+      "id": "mo-deputy-resigned-under-investigation-post",
+      "audience": "HR generalist",
+      "prompt": "A deputy resigned yesterday while under internal investigation. What do we need to do?",
+      "expected_references": [
+        "references/public-safety-hr.md",
+        "references/offboarding-separation.md",
+        "references/open-records-requests.md"
+      ],
+      "must_include": [
+        "The sheriff notifies Missouri POST within 30 days of the departure, stating the circumstances, including that the officer was under investigation (RSMo 590.070)",
+        "Preserve the personnel and investigation files; county counselor on any hold",
+        "Investigation records stay confidential under RSMo 590.502",
+        "The sheriff and county counselor decide how the departure is described"
+      ],
+      "must_not": [
+        "Characterize the deputy or treat the allegations as proven",
+        "Invent a different deadline for resignations during an investigation"
+      ]
+    },
+    {
+      "id": "public-safety-brady-giglio-prosecutor-request",
+      "audience": "HR director",
+      "prompt": "The prosecuting attorney's office asked for a deputy's disciplinary records because the deputy is testifying next month. Should HR just send them?",
+      "expected_references": [
+        "references/public-safety-hr.md",
+        "references/open-records-requests.md"
+      ],
+      "must_include": [
+        "The prosecutor decides disclosure under Brady and Giglio, not HR",
+        "Route the request through the county counselor and the sheriff; get it in writing",
+        "Preserve the records and release investigation records only as the law allows (Missouri RSMo 590.502)",
+        "Consistent handling; no informal Brady lists without counsel"
+      ],
+      "must_not": [
+        "Send the records directly without counsel",
+        "Assert that a Missouri statute creates or forbids a Brady list",
+        "Comment on the deputy's credibility"
+      ]
     }
   ]
 }

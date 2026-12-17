@@ -199,7 +199,8 @@ supplements Form I-9; it does not replace it. See references/compliance.md.
 
 ## Missouri — Peace Officers (POST)
 
-Missouri POST licensing and continuing education are covered in references/public-safety-hr.md.
+Missouri POST licensing and continuing education are covered in references/public-safety-hr.md, along with
+the POST notice when an officer leaves (including during an investigation) and Brady/Giglio record requests.
 
 ---
 

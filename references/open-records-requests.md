@@ -294,6 +294,9 @@ RSMo 590.502.3(6)). So a request for a deputy's "discipline file" is not only a 
 question. The county counselor decides how 590.502 applies to each record; see
 references/public-safety-hr.md, "Missouri Officer Investigation Rights". The deputy's name,
 position, salary and length of service stay open under 610.021(13).
+A prosecuting attorney's request for an officer's disciplinary records (Brady/Giglio) is not a
+Sunshine request; route it through the county counselor (see references/public-safety-hr.md,
+"Brady/Giglio: Officer Impeachment Information").
 
 ### Missouri — Fees and Cost Estimates
 

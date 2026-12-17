@@ -19,6 +19,65 @@ Public safety employers may use a **work period** (7–28 days) instead of a sta
 workweek for overtime calculation (29 U.S.C. 207(k)); the period must be 7 to 28 consecutive days (29 CFR 553.224(a)). This is one of the most consequential Workday configurations
 for law enforcement and fire.
 
+### Who Qualifies for 7(k)
+
+7(k) is a partial overtime exemption for employees "in fire protection activities" or "in law
+enforcement activities" (29 U.S.C. 207(k)). It turns on each employee's actual duties and
+authority, not the department, the job title or the pay group. These are federal tests and apply
+in every state. Everyone who does not meet them is on the standard 40-hour workweek.
+
+| Group | The test, in the regulation's words or close to them | Source |
+|---|---|---|
+| Fire protection | "an employee, including a firefighter, paramedic, emergency medical technician, rescue worker, ambulance personnel, or hazardous materials worker", who is trained in fire suppression, has the legal authority and responsibility to engage in fire suppression, and is employed by a fire department of a municipality, county, fire district, or State; and is engaged in the prevention, control, and extinguishment of fires or response to emergency situations where life, property, or the environment is at risk | 29 U.S.C. 203(y); 29 CFR 553.210(a) |
+| Law enforcement | All three tests: a uniformed or plainclothed member of a body of officers empowered by State statute or local ordinance to enforce laws, prevent and detect crimes, and protect life and property; has the power to arrest; and has undergone, is undergoing or will undergo law enforcement training. Sheriffs, under sheriffs and deputy sheriffs "who are regularly employed and paid as such" are typical examples. Rank and trainee or probationary status do not matter | 29 CFR 553.211(a)–(c) |
+| Correctional security | "security personnel in correctional institutions", including county jails: employees "who have responsibility for controlling and maintaining custody of inmates and of safeguarding them from other inmates or for supervising such functions", regardless of rank or status. They count as law enforcement for 7(k) | 29 CFR 553.211(f) |
+| Rescue and ambulance staff of a law enforcement agency | Included only "if such personnel form an integral part of the public agency's law enforcement activities" | 29 CFR 553.211(b) |
+
+**Nonexempt-work limit (law enforcement only).** A law enforcement employee may do some nonexempt
+work that is not incidental to law enforcement, but if it exceeds 20 percent of total hours
+worked in the workweek or work period, the employee is not engaged in law enforcement activities
+for that period (29 CFR 553.212(a)). Fire protection has no such limit: "There is no limit on the
+amount of nonexempt work that an employee employed in fire protection activities may perform" (DOL
+Fact Sheet #8), so long as the employee meets the 203(y) definition. 553.212 was amended in 2011
+and now applies the 20 percent limit only to law enforcement.
+
+**Who does not qualify:**
+- Civilian support staff of law enforcement agencies and correctional institutions, "such as
+  those performed by dispatcher, radio operators, apparatus and equipment maintenance and repair
+  workers, janitors, clerks and stenographers" (29 CFR 553.211(g))
+- In jails and other correctional institutions: employees in building repair and maintenance,
+  culinary services, teaching, or psychological, medical and paramedical services, "even though
+  such employees may, when assigned to correctional institutions, come into regular contact with
+  the inmates" (29 CFR 553.211(g))
+- Civilian fire department staff "such as those performed by dispatchers, alarm operators,
+  apparatus and equipment repair and maintenance workers, camp cooks, clerks, stenographers"
+  (29 CFR 553.210(b))
+- Employees who normally would not meet the law enforcement tests, such as building inspectors,
+  health inspectors, animal control personnel, civilian parking checkers and building guards whose
+  primary duty is protecting a building (29 CFR 553.211(e))
+- EMS staff outside a fire department: the 203(y) definition requires fire-suppression training
+  and authority and employment by a fire department, so paramedics and EMTs of a separate county
+  ambulance service do not meet it as written. Have counsel review before putting them on 7(k)
+
+> ⚠️ **The dispatcher trap.** Civilian dispatchers and 911 telecommunicators are named as excluded
+  support staff in both 553.210(b) and 553.211(g), even when they work in the sheriff's office or
+  the fire department, work the same rotation as deputies or firefighters, or sit in the same pay
+  group. Put on a 7(k) work period, they are paid overtime too late: they are owed overtime after
+  40 hours in each workweek. A sworn deputy who meets all three law enforcement tests stays in law
+  enforcement activities when assigned to support work such as dispatch, for training or because
+  of illness or injury (29 CFR 553.211(b)); a civilian in the same seat does not.
+
+Elected officials: some sheriffs are not covered by the FLSA at all if they are elected and not
+subject to civil service laws (29 CFR 553.211(d)). Ask counsel before treating any position as
+outside the FLSA.
+
+**In Workday:** record the 7(k) basis (fire protection, law enforcement, correctional security, or
+none) on each job profile, assign the 7(k) time calculation rules only to job profiles with a
+basis, and review the basis whenever duties change. Classifying a county's positions is a legal
+judgment: review each 7(k) job profile with the county counselor, and the U.S. Department of
+Labor Wage and Hour Division can answer general questions. See references/time-tracking-payroll.md
+for the 13(b)(20) small-agency exemption.
+
 ### Overtime Thresholds by Work Period
 
 Overtime is owed for hours worked **over** these maximums (29 CFR 553.230(c), which lists every length from 7 to 28 days):
@@ -75,7 +134,54 @@ peace officer license" (RSMo 590.020.1). Other states use certification systems.
 - Reporting: the agency's chief executive officer (e.g., sheriff), typically with HR support, must notify
   Missouri POST within 30 days of any commissioning and any separation (stating circumstances), and must
   report suspected 590.080 misconduct (RSMo 590.070). The misconduct report is due whenever the chief has
-  reasonable grounds to believe a commissioned officer is subject to discipline (RSMo 590.070.3); HR supports the chief with records
+  reasonable grounds to believe a commissioned officer is subject to discipline (RSMo 590.070.3); HR supports the chief with records. For a departure during an investigation, see "Missouri: POST Notice When an Officer Leaves" below
+
+### Missouri: POST Notice When an Officer Leaves, Including During an Investigation
+
+Missouri only. Every departure of a licensed peace officer is reported to the Missouri POST
+director, whether it is a resignation, retirement, termination or any other loss of commission.
+A resignation does not end the duty, and an open internal investigation is part of what the
+notice reports.
+
+- **Who files:** the chief executive officer of the law enforcement agency (for a sheriff's office,
+  the sheriff). HR supplies dates and records; HR does not decide what the notice says.
+- **When:** "within thirty days after any licensed peace officer departs from employment or
+  otherwise ceases to be commissioned", on the director's form (Missouri, RSMo 590.070.2). The
+  statute sets no separate or shorter deadline for a departure during an investigation; count the
+  30 days from the departure.
+- **What it says:** the notice "shall state the circumstances surrounding the departure from
+  employment or loss of commission" and specify any that apply: the officer failed to meet the
+  minimum qualifications for commission; violated municipal, state or federal law; violated the
+  agency's regulations; or "was under investigation for violating municipal, state or federal law,
+  or for gross violations of the law enforcement agency regulations" (RSMo 590.070.2(1)–(4))
+- **Misconduct report:** separately, whenever the chief executive officer has reasonable grounds
+  to believe a commissioned officer is subject to discipline under RSMo 590.080, the chief
+  executive officer "shall report such knowledge to the director" (RSMo 590.070.3). The statute
+  gives this report no day count; do not invent one
+- **Immunity:** the chief executive officer "has absolute immunity from suit for compliance with
+  this section, unless the chief executive officer presented false information to the director
+  with the intention of causing reputational harm to the peace officer" (RSMo 590.070.4). A
+  person who submits information to the director in good faith and without negligence is immune
+  from criminal and civil liability for it (RSMo 590.180.4)
+- **Confidentiality:** records compiled in a RSMo 590.502 administrative investigation are
+  confidential and closed under chapter 610, except by lawful subpoena or court order, by release
+  the officer approves, "or as provided in section 590.070" (RSMo 590.502.2(14)), so the notice to
+  POST is a permitted use. At POST, an officer's name, licensure status and agency are open; the
+  director's other records on the officer are confidential, with listed exceptions (RSMo 590.180.2).
+  See references/open-records-requests.md for Missouri Sunshine Law requests
+
+HR's part, with the sheriff and the county counselor:
+1. Calendar the 30-day POST deadline from the last day of employment or loss of commission
+2. Preserve the personnel file, the investigation file and related emails and Workday records;
+   ask the county counselor whether a litigation hold applies. Do not purge or "clean up" the file
+   because the officer left
+3. Process the separation in Workday with a neutral reason code; keep the POST notice and the
+   investigation file in a restricted document category, not the general personnel file
+4. Whether to finish the investigation after a resignation, and how the notice describes the
+   circumstances, are decisions for the sheriff with the county counselor. If possible criminal
+   conduct is involved, the prosecuting attorney decides any criminal matter
+5. Describe the departure only in the words the sheriff and counsel approve, in the notice and in
+   any reference or records response. Do not characterize the officer or the allegations
 
 ### Tracking in Workday
 
@@ -130,8 +236,8 @@ Many fire departments require annual physicals per NFPA medical standards [VERIF
 |---|---|---|
 | Sworn Officer (full-time) | Budgeted, classified position | Full position in position management |
 | Reserve / Part-Time Officer | Variable hours; may hold a POST license (reserve classes allowed — Missouri RSMo 590.020.2, 590.040.1(2)) | Part-time position; track certification separately |
-| Detention Officer | Often non-sworn but specialized | Separate job profile; check if POST required |
-| Civilian Support | Dispatch, records, evidence | Standard HCM position |
+| Detention Officer | Often non-sworn but specialized | Separate job profile; check if POST required. For 7(k), custody of inmates can qualify as correctional security (29 CFR 553.211(f)); see Who Qualifies for 7(k) |
+| Civilian Support | Dispatch, records, evidence | Standard HCM position; not 7(k), 40-hour workweek (29 CFR 553.211(g)) |
 | School Resource Officer (SRO) | Full-time assignment to school district | Track interagency agreement; may be funded by school |
 
 ### Patrol Schedule Configurations
@@ -192,6 +298,52 @@ County HR is not the primary owner of use-of-force reports, but HR must:
 ### Missouri Officer Investigation Rights (RSMo 590.502)
 
 RSMo 590.502 sets conditions for administrative investigations or questioning that a "law enforcement officer" reasonably believes could lead to discipline, demotion, dismissal, transfer or a status causing economic loss. The term covers commissioned peace officers with arrest power employed by any county (but not the agency's highest-ranking officer). Among the conditions: written notice of the alleged violation and a copy of the complaint at least 24 hours before an interview; complaints supported by a written statement that identifies the complainant; questioning by up to two investigators, generally on duty; a Garrity advisement before the interview; and the right to an attorney or representative, with questioning suspended up to 24 hours if the officer asks for one (RSMo 590.502.1–.2). The agency has 90 days from receipt of a citizen complaint to finish the investigation and decide on discipline, with extensions only from the administering authority (590.502.2(11)). The officer must get written findings within 5 days of the conclusion (590.502.2(12)). Investigation records are confidential and not open under chapter 610 (590.502.2(14)). A court must void action taken in violation of the section (590.502.10). Read the full section with county counsel before an investigation starts; it continues with due-process hearing, personnel-file response, indemnification and remedy provisions.
+
+---
+
+## Brady/Giglio: Officer Impeachment Information
+
+This section is educational. It is not legal advice, and it does not describe any particular
+officer or case.
+
+Officers testify as witnesses, so records about them can matter in criminal cases. In *Brady v.
+Maryland*, 373 U.S. 83 (1963), the Supreme Court held "that the suppression by the prosecution of
+evidence favorable to an accused upon request violates due process where the evidence is material
+either to guilt or to punishment, irrespective of the good faith or bad faith of the prosecution"
+(373 U.S. at 87). *Giglio v. United States*, 405 U.S. 150 (1972), applied that rule to evidence
+affecting a witness's credibility: when the "reliability of a given witness may well be
+determinative of guilt or innocence," nondisclosure of evidence affecting credibility falls within
+it (405 U.S. at 154). Information that may bear on an officer's credibility is often called
+potential impeachment information.
+
+**The prosecutor decides, not HR.** Whether something must be disclosed in a case, and how, is
+the prosecuting attorney's decision (in federal cases, the U.S. Attorney's). HR and the sheriff's
+office do not decide what is or is not Brady or Giglio material, and HR does not decide whether an
+officer can testify.
+
+HR's role:
+- **Preserve records** under the county's retention schedule and any litigation hold. Do not
+  destroy, alter or "clean up" disciplinary or investigation records because a prosecutor asked
+  about them or an officer left
+- **Route requests through counsel.** Send a prosecutor's request for an officer's personnel or
+  disciplinary records to the county counselor and the sheriff (or department head) before anything
+  is released, and get the request in writing. Release investigation records only as the law
+  allows; in Missouri, RSMo 590.502 investigation records open only by lawful subpoena or court
+  order, by release the officer approves, or as provided in RSMo 590.070 (RSMo 590.502.2(14))
+- **Protect confidentiality.** Personnel records stay confidential outside that process (in
+  Missouri, the Sunshine Law lets the county close personnel records, RSMo 610.021(13); see
+  references/open-records-requests.md)
+- **Handle every request the same way**, through one documented process, whoever the officer is
+- **No informal lists.** Do not keep spreadsheets, notes or Workday tags about officers'
+  credibility or "Brady status" unless the county counselor sets up the process. Record facts
+  (discipline imposed, findings made) in the normal places, not opinions
+- **Tell the officer** about a request or a release only as the county counselor advises
+
+Missouri: whether Missouri law or the local prosecuting attorney sets a procedure for a
+potential impeachment list (sometimes called a Brady or Giglio list), and what the agency must
+send, is a question for the prosecuting attorney and the county counselor; this skill does not
+state one. Other states: the same Supreme Court cases apply; state disclosure rules and any state
+list procedures vary.
 
 ---
 
@@ -295,6 +447,11 @@ Checked 2026-12-17.
 - Missouri POST, Licensing Information (eligibility for licensing), read 2026-12-17: https://dps.mo.gov/dir/programs/post/licensing.php
 - Missouri Division of Fire Safety, Training and Certification, read 2026-12-17: https://dfs.dps.mo.gov/programs/training/
 - 29 U.S.C. 207 (FLSA overtime, including 7(k)), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/207?link-type=html
+- 29 U.S.C. 203 (FLSA definitions, including 3(y) employee in fire protection activities), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/203?link-type=html
+- 29 CFR 553.210 (fire protection activities), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=210&year=mostrecent
+- 29 CFR 553.211 (law enforcement activities, including correctional security and excluded civilian support), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=211&year=mostrecent
+- 29 CFR 553.212 (twenty percent limitation on nonexempt work, law enforcement), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=212&year=mostrecent
+- U.S. Department of Labor, Fact Sheet #8: Law Enforcement and Fire Protection Employees Under the FLSA, read 2026-12-17: https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters
 - 29 CFR 553.224 (work period defined), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=224&year=mostrecent
 - 29 CFR 553.230 (7(k) maximum hours standards), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=230&year=mostrecent
 - 29 CFR 553.51 (7(k) recordkeeping), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=51&year=mostrecent
@@ -307,6 +464,7 @@ Checked 2026-12-17.
 - Missouri RSMo 590.100 (denial of license application), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.100
 - Missouri RSMo 590.192 (Critical Incident Stress Management Program; mental health check-in), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.192
 - Missouri RSMo chapter 590 (all sections linked from the chapter index, searched for psychological-evaluation requirements), read 2026-12-17: https://revisor.mo.gov/main/OneChapter.aspx?chapter=590
+- Missouri RSMo 590.180 (POST records: open and confidential; good-faith immunity), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.180
 - Missouri RSMo 590.502 (administrative investigation of law enforcement officers), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.502
 - Missouri RSMo 320.202 (Division of Fire Safety; voluntary certification), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=320.202
 - Missouri RSMo 190.142 (EMT licensure, five-year license), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=190.142
@@ -316,3 +474,5 @@ Checked 2026-12-17.
 - 49 CFR 382.103 (DOT drug and alcohol testing applicability), annual edition 2025-10-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/49/382?sectionnum=103&year=mostrecent
 - 29 CFR 825.207 (FMLA and workers' compensation), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=207&year=mostrecent
 - 42 U.S.C. 300bb-1 (continuation coverage, state and local plans), read 2026-12-17: https://www.govinfo.gov/link/uscode/42/300bb-1?link-type=html
+- Brady v. Maryland, 373 U.S. 83 (1963), U.S. Reports volume 373, read 2026-12-17: https://www.govinfo.gov/content/pkg/USREPORTS-373/pdf/USREPORTS-373-83.pdf
+- Giglio v. United States, 405 U.S. 150 (1972), U.S. Reports volume 405, read 2026-12-17: https://www.govinfo.gov/content/pkg/USREPORTS-405/pdf/USREPORTS-405-150.pdf
