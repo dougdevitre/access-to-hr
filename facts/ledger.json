@@ -74,7 +74,7 @@
     },
     {
       "id": "mo-min-wage-15-2026",
-      "claim": "Missouri minimum wage is $15.00 per hour effective January 1, 2026 (as announced by MO DOLIR).",
+      "claim": "Missouri minimum wage is $15.00 per hour effective January 1, 2026 (as announced by MO DOLIR; RSMo 290.502.3). RSMo 290.502 schedules no increase after 2026 (its annual cost-of-living adjustment ended December 31, 2024), and the MO DOLIR minimum wage page lists 2027 as $15.00.",
       "value": "$15.00 per hour, effective January 1, 2026",
       "match": [
         "$15.00 per hour, effective January 1, 2026",
@@ -95,7 +95,8 @@
         "references/time-tracking-payroll.md"
       ],
       "recheck_on": "2027-10-15",
-      "cycle": "mo-wage-annual"
+      "cycle": "mo-wage-annual",
+      "verification_note": "MO DOLIR minimum wage history (2026 $15.00, 2027 $15.00) read 2026-12-17 at https://labor.mo.gov/DLS/MinimumWage."
     },
     {
       "id": "mo-min-wage-cpi-repealed",
@@ -3867,12 +3868,12 @@
     },
     {
       "id": "lagers-contribution-rates",
-      "claim": "The LAGERS board annually certifies each employer's contribution, payable in the employer's next fiscal year beginning six months or more after certification; rates vary by employer and its benefit elections (RSMo 70.730). Under RSMo 70.730.6 an employer's total contribution, as a percent of active member compensations, may not exceed the preceding fiscal year's by more than one percent, beginning with its second fiscal year as an employer; increases resulting from a benefit program election (70.655.6), a final average salary election (70.656.3), a rule-of-80 election (70.646.3) or a public-safety election (70.631.3) are excepted.",
+      "claim": "The LAGERS board annually certifies each employer's contribution, payable in the employer's next fiscal year beginning six months or more after certification; rates vary by employer and its benefit elections (RSMo 70.730). Under RSMo 70.730.6 an employer's total contribution, as a percent of active member compensations, may not exceed the preceding fiscal year's by more than one percent, beginning with its second fiscal year as an employer; increases resulting from certain elections are excepted, including a benefit program election (70.655.6), a final average salary election (70.656.3), a rule-of-80 election (70.646.3), a public-safety election (70.631.3), and an election to eliminate member contributions (70.705.6) or to refund them (70.707.2).",
       "value": "certifies each employer's contribution",
       "match": [
         "the LAGERS board certifies each employer's contribution rate every year",
         "its board certifies each employer's contribution annually, payable in the employer's next fiscal year that begins six months or more after certification",
-        "the year-over-year increase is capped at one percentage point of covered payroll, except increases from certain benefit elections, such as a public-safety election under RSMo 70.631 (RSMo 70.730.6, 70.631.3, 70.646.3, 70.655.6, 70.656.3)",
+        "the year-over-year increase is capped at one percentage point of covered payroll, except increases from certain elections, such as a public-safety election under RSMo 70.631 or an election to eliminate or refund member contributions (RSMo 70.730.6, 70.631.3, 70.646.3, 70.655.6, 70.656.3, 70.705.6, 70.707.2)",
         "it depends on the county's own benefit elections (RSMo 70.730)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.730",
@@ -3882,7 +3883,8 @@
         "references/hr-budget-finance.md"
       ],
       "recheck_on": "2027-10-01",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "RSMo 70.705 (subsection 6) and 70.707 (subsection 2) read 2026-12-17 at https://revisor.mo.gov/main/OneSection.aspx?section=70.705 and https://revisor.mo.gov/main/OneSection.aspx?section=70.707; each says the 70.730.6 limitation does not apply to the contribution increase from that election."
     },
     {
       "id": "lagers-retirement-eligibility",
@@ -4848,7 +4850,7 @@
     },
     {
       "id": "mo-post-license-required",
-      "claim": "A valid POST license is required for all sworn law enforcement officers; an unlicensed officer cannot legally act as a peace officer in Missouri. [Corrected 2026-12-17: a POST peace officer license is required for nearly all commissioned peace officers (narrow statutory exceptions, RSMo 590.020.3)]",
+      "claim": "A valid POST license is required for all sworn law enforcement officers; an unlicensed officer cannot legally act as a peace officer in Missouri. No person may hold a commission as a peace officer without a valid peace officer license (RSMo 590.020.1). [Corrected 2026-12-17: a POST peace officer license is required for nearly all commissioned peace officers (narrow statutory exceptions, RSMo 590.020.3)]",
       "value": "cannot legally function as a peace officer",
       "match": [
         "cannot legally function as a peace officer",
@@ -5712,7 +5714,7 @@
     },
     {
       "id": "mo-leo-representation-590502",
-      "claim": "Missouri RSMo 590.502.2(9) entitles a law enforcement officer under investigation (a commissioned peace officer, other than the agency's highest-ranking officer) to an attorney or representative during questioning the officer reasonably believes may result in discipline, and questioning is suspended for up to 24 hours if the officer requests representation.",
+      "claim": "Missouri RSMo 590.502.2(9) entitles a law enforcement officer under investigation (a commissioned peace officer, other than the agency's highest-ranking officer, as defined in RSMo 590.502.1) to an attorney or representative during questioning the officer reasonably believes may result in discipline, and questioning is suspended for up to 24 hours if the officer requests representation.",
       "value": "RSMo 590.502.2(9)",
       "match": [
         "RSMo 590.502.2(9) gives a right to an attorney or representative during questioning the officer reasonably believes may result in discipline, with questioning suspended up to 24 hours on request",
@@ -5904,7 +5906,7 @@
     },
     {
       "id": "mo-child-labor-hours-294-030",
-      "claim": "Missouri law bars employing a child (under 16, RSMo 294.011) more than 3 hours on a school day, 8 hours on a nonschool day, or more than 6 days or 40 hours in a week (RSMo 294.030.1).",
+      "claim": "Missouri law bars employing a child (under 16, RSMo 294.011) more than 3 hours on a school day, 8 hours on a nonschool day, or more than 6 days or 40 hours in a week (RSMo 294.030.1). Normal work hours may not begin before 7 a.m. nor extend past 9 p.m., and from Labor Day to June 1 a child may not work after 7 p.m. (RSMo 294.030.1-.2).",
       "value": "no more than 3 hours on a school day, 8 hours on a nonschool day, 6 days or 40 hours a week",
       "match": [
         "no more than 3 hours on a school day, 8 hours on a nonschool day, 6 days or 40 hours a week",
@@ -6181,12 +6183,13 @@
     },
     {
       "id": "mo-vessa-covers-political-subdivisions",
-      "claim": "Missouri only: the Victims Economic Safety and Security Act, RSMo 285.625 to 285.670, defines 'employer' to include the state or any agency of the state, a political subdivision of the state (so county governments are covered), or any person that employs at least twenty employees (RSMo 285.625(6)), and lets an employee who is, or whose family or household member is, a victim of domestic or sexual violence take unpaid leave to address it (RSMo 285.630.1).",
+      "claim": "Missouri only: the Victims Economic Safety and Security Act, RSMo 285.625 to 285.670, defines 'employer' to include the state or any agency of the state, a political subdivision of the state (so county governments are covered), or any person that employs at least twenty employees (RSMo 285.625(6)), and lets an employee who is, or whose family or household member is, a victim of domestic or sexual violence take unpaid leave to address it (RSMo 285.630.1). The amount of leave depends on employer size: 1 workweek at 20–49 employees and 2 workweeks at 50 or more in any 12-month period (RSMo 285.630.2); the statute sets no amount for an employer with fewer than 20 employees, so a smaller county should ask counsel.",
       "value": "RSMo 285.625",
       "match": [
         "Domestic and sexual violence leave (VESSA) | Covers the state and political subdivisions.",
         "| RSMo 285.625–285.670 |",
-        "sexual violence leave (VESSA) is RSMo 285.625–285.670"
+        "sexual violence leave (VESSA) is RSMo 285.625–285.670",
+        "Unpaid leave: employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period (RSMo 285.630). The statute sets no leave amount for an employer with fewer than 20 employees, so a county that small should ask counsel how much leave applies."
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.625",
       "verified_on": "2026-12-17",
