@@ -202,6 +202,12 @@ Missouri POST licensing and continuing education are covered in references/publi
 
 ---
 
+## Missouri — Mandated Reporters
+
+Which county roles must report child abuse or neglect (RSMo 210.115.1) and abuse or neglect of eligible adults and facility residents (RSMo 192.2405.1, 198.070.1), and how to flag them for training in Workday, is covered in references/mandated-reporters.md.
+
+---
+
 ## Quick Reference — Missouri vs. Federal
 
 | Topic | Federal | Missouri |

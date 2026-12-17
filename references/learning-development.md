@@ -27,6 +27,7 @@ Build one list of every required training, with its authority and frequency.
 | Commercial driver's license (CDL) and drug/alcohol program | Supervisors of CDL drivers; CDL drivers | Supervisors of CDL drivers: at least 60 minutes of training on alcohol misuse plus at least 60 minutes on controlled substances use, covering the signs supervisors use to decide on reasonable-suspicion testing; once, recurrent training not required (49 CFR 382.603). The drivers themselves must receive the employer's educational materials and policy before testing starts or when hired or transferred into a CDL position (49 CFR 382.601); confirm the program details with the county's designated employer representative (DER) |
 | Information security awareness | All system users | County IT policy; CJIS for criminal justice access |
 | Missouri Sunshine Law / records | Records custodians, supervisors | County policy |
+| Mandated reporter training (Missouri) | Roles flagged Yes or Review on the job profile | RSMo 210.115.1 and 192.2405.1(2); role map and Workday flag in references/mandated-reporters.md |
 | Grant-specific training | Grant-funded positions | Grant agreement |
 
 ---
