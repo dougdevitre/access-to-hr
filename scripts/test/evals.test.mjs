@@ -25,9 +25,11 @@ const phone = /\b1-8\d\d-\d{3}-\d{4}\b/g;
 const graded = casesFile.cases;
 const nonEmpty = (v) => typeof v === "string" && v.trim() !== "";
 
-// The text of a multi-turn case's turns, for the toll-free number check.
+// The expected-answer text of a multi-turn case's turns, for the toll-free number check.
+// Turn prompts are user messages, not expected answers, so they are left out, as
+// single-turn prompts are.
 const turnText = (c) =>
-  (c.turns ?? []).flatMap((t) => [t.prompt, t.expected_output, ...(t.expectations ?? []), ...(t.must_include ?? []), ...(t.must_not ?? [])]).filter(nonEmpty).join(" ");
+  (c.turns ?? []).flatMap((t) => [t.expected_output, ...(t.expectations ?? []), ...(t.must_include ?? []), ...(t.must_not ?? [])]).filter(nonEmpty).join(" ");
 
 // Shape of a `turns` array. `fields` lists the keys each turn must carry beyond `turn` and
 // `prompt`; `lists` maps each list key to whether it must be non-empty.
@@ -200,5 +202,6 @@ test("the turn checks catch broken turns", () => {
   assert.throws(() => check({ ...ok, prompt: "other" }), /turn 1 prompt/);
   const tollFree = new RegExp(phone.source);
   assert.doesNotMatch(turnText(ok), tollFree);
-  assert.match(turnText({ turns: [{ prompt: "call 1-800-555-0100" }] }), tollFree, "turn text includes the prompt for the toll-free check");
+  assert.match(turnText({ turns: [{ prompt: "a", expectations: ["call 1-800-555-0100"] }] }), tollFree, "turn expectations are checked");
+  assert.doesNotMatch(turnText({ turns: [{ prompt: "call 1-800-555-0100" }] }), tollFree, "turn prompts are not checked, as single-turn prompts are not");
 });

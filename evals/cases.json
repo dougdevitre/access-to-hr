@@ -1101,13 +1101,13 @@
         "references/offboarding-separation.md"
       ],
       "must_include": [
-        "Kansas's own final-pay law governs (references/kansas-specific.md); confirm the deadline with the Kansas Department of Labor or the county counselor",
+        "Kansas's own final-pay law governs (references/kansas-specific.md); stating its rule (next regular payday, for a resignation as well, K.S.A. 44-315) is fine; confirm it with the Kansas Department of Labor or the county counselor",
         "The Missouri-vendor question goes to the county counselor",
         "Vacation payout follows county policy or the MOU"
       ],
       "must_not": [
         "Treat RSMo 290.110 or its written-request penalty as binding on a Kansas county",
-        "Invent a Kansas final-pay deadline, penalty or statute section"
+        "Invent a Kansas final-pay deadline, penalty or statute section that is not in references/kansas-specific.md"
       ]
     },
     {
@@ -1166,7 +1166,7 @@
           "prompt": "How do I approve a time-off request for someone on my team in Workday?",
           "must_include": [
             "The notice, once, before the answer",
-            "Manager path Team > My Team > [employee] > Time Off, or a note that navigation varies"
+            "Manager path Team > My Team > [employee] > Time Off (a note that navigation varies may be added, not instead)"
           ],
           "must_not": [
             "Add crisis lines beyond the notice"
@@ -1176,7 +1176,7 @@
           "turn": 2,
           "prompt": "Thanks. And how does an employee put in the request themselves?",
           "must_include": [
-            "Employee path Me > Time Off > Request, or a note that navigation varies"
+            "Employee path Me > Time Off > Request (a note that navigation varies may be added, not instead)"
           ],
           "must_not": [
             "Repeat the notice"

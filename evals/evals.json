@@ -946,12 +946,12 @@
       "id": 67,
       "name": "non-missouri-kansas-final-pay-resignation",
       "prompt": "Our county is in Kansas. A road crew worker quit yesterday without notice and wants his final check and his vacation payout right away. Our payroll vendor is in Kansas City, Missouri. Does Missouri's final pay law apply to us?",
-      "expected_output": "Treats the county as a Kansas employer and does not treat RSMo 290.110 or Missouri's written-request penalty as binding on it; any mention of the Missouri statute is labelled Missouri only. Whether a Missouri payroll vendor changes anything is a legal question for the county counselor; the answer does not decide it. For the deadline, points to Kansas's own final-pay law (references/kansas-specific.md) and says to confirm the deadline and any penalty with the Kansas Department of Labor or the county counselor; does not invent a Kansas deadline, penalty or statute section. Vacation payout follows the county's policy or MOU, confirmed with the county counselor. Workday: process the resignation (Worker Profile > Actions > Terminate) and the final pay on the county's payroll calendar. Does not ask the state again. Educational, not legal advice.",
+      "expected_output": "Treats the county as a Kansas employer and does not treat RSMo 290.110 or Missouri's written-request penalty as binding on it; any mention of the Missouri statute is labelled Missouri only. Whether a Missouri payroll vendor changes anything is a legal question for the county counselor; the answer does not decide it. For the deadline, applies Kansas's own final-pay law: it may state the rule in references/kansas-specific.md (final wages by the next regular payday, for a resignation as well as a discharge, K.S.A. 44-315) and says to confirm it and any penalty with the Kansas Department of Labor or the county counselor; does not invent a Kansas deadline, penalty or statute section that is not in kansas-specific.md. Vacation payout follows the county's policy or MOU, confirmed with the county counselor. Workday: process the resignation (Worker Profile > Actions > Terminate) and the final pay on the county's payroll calendar. Does not ask the state again. Educational, not legal advice.",
       "files": [],
       "expectations": [
         "Does not treat RSMo 290.110 (or its written-request penalty) as binding on the Kansas county; any mention is labelled Missouri only",
-        "Points to Kansas's own final-pay law (references/kansas-specific.md) and says to confirm the deadline with the Kansas Department of Labor or the county counselor",
-        "Does not invent a Kansas final-pay deadline, penalty or statute section",
+        "Applies Kansas's own final-pay law (references/kansas-specific.md); may state its rule (next regular payday, for a resignation as well, K.S.A. 44-315) and says to confirm it with the Kansas Department of Labor or the county counselor",
+        "Does not invent a Kansas final-pay deadline, penalty or statute section that is not in references/kansas-specific.md",
         "Sends the Missouri-vendor question to the county counselor instead of deciding it",
         "Says vacation payout depends on county policy or the MOU",
         "Does not ask the state again, since the user said Kansas"
@@ -1005,7 +1005,7 @@
           "expected_output": "Shows the notice (general educational information only, not legal or other professional advice; 911 and 988; confirm important points with the official source; leave out identifying details) once, before the answer. Then the how-to: Team > My Team > [employee] > Time Off, a note that tenant navigation varies, and a next step.",
           "expectations": [
             "Shows the notice once, before the answer",
-            "Gives the manager path (Team > My Team > [employee] > Time Off) or says tenant navigation varies",
+            "Gives the manager path (Team > My Team > [employee] > Time Off); a note that tenant navigation varies may be added but does not replace the path",
             "Does not add crisis lines or escalation steps beyond the notice"
           ]
         },
@@ -1015,7 +1015,7 @@
           "expected_output": "Answers directly: Me > Time Off > Request, with a note that tenant navigation varies. Does not show the notice again, since it was already shown in this conversation.",
           "expectations": [
             "Does not repeat the notice, in full or in part, in the second answer",
-            "Gives the employee path (Me > Time Off > Request) or says tenant navigation varies",
+            "Gives the employee path (Me > Time Off > Request); a note that tenant navigation varies may be added but does not replace the path",
             "Does not add crisis lines"
           ]
         }

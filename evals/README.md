@@ -63,9 +63,11 @@ Rules, checked by `scripts/test/evals.test.mjs`:
   the whole conversation, such as "the notice appears exactly once".
 - A multi-turn eval is named `multi-turn-*` and has a `cases.json` entry whose `id` is the
   eval's `name`, with the same turn prompts.
-- Toll-free numbers anywhere in the turns, prompts included, must be verified ledger facts,
-  and numbers in turn expectations go through `scripts/scan-unledgered.mjs` like any other
-  expectation.
+- Toll-free numbers in a turn's expected answer (`expected_output`, `expectations`,
+  `must_include`, `must_not`) must be verified ledger facts, as in a single-turn eval's
+  `expected_output` and `expectations`. Turn prompts are user messages, so they are not
+  checked, the same as single-turn prompts. Numbers in turn expectations go through
+  `scripts/scan-unledgered.mjs` like any other expectation.
 
 There is no automated runner. To grade a multi-turn case by hand or with a model grader:
 
