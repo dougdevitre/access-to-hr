@@ -8,7 +8,7 @@ see when a rule or figure changed. Dates are when the change was made in this re
 ### Counsel briefing
 - **`counsel-review/BRIEFING.md`:** a short cover note (about two printed pages) for the county counselor. It covers:
   - what has and has not been verified;
-  - the 45 Missouri open questions, grouped into the decisions behind them: whether the
+  - the Missouri open questions (47 at this writing), grouped into the decisions behind them: whether the
     Missouri wage statutes reach a county, Sunshine Law closure, deputy and officer
     discipline, and the leave statutes that bar only termination, which the pilot needs
     first;

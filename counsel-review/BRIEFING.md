@@ -13,13 +13,13 @@ says so and tells HR to ask you. This packet collects every one of those places 
 answer each one once, ahead of time.
 
 **Before the pilot starts, the decisions that matter most are the first four groups below.
-Together they cover most of the 45 Missouri open questions.** The other items can wait, or
+Together they cover most of the 47 Missouri open questions.** The other items can wait, or
 county HR can close them without you.
 
 ## What has already been checked
 
 - Legal numbers, deadlines, citations and phone numbers in the skill are recorded in
-  `facts/ledger.json` (658 facts). Each fact has its primary source, the date it was read and
+  `facts/ledger.json` (661 facts). Each fact has its primary source, the date it was read and
   a recheck date. A small number of figures are not in the ledger: some are marked
   unconfirmed in the text, and some are on a fixed list that can only shrink. CI fails any
   change that adds a new figure without a ledger fact.
@@ -61,8 +61,9 @@ and `type` = OPEN QUESTION.
      for officer investigations. It always leaves the decision on each record to you.
    - **Useful from you:** who decides closure day to day, and any standing county practice for
      personnel, investigation and grievance files.
-   - *Where:* SKILL.md, open-records-requests, employee-relations, report-catalog, and the
-     records-request, investigation and board-memo templates.
+   - *Where:* SKILL.md, open-records-requests, employee-relations (including the
+     accommodation tracker), report-catalog, and the records-request, complaint-intake,
+     investigation and board-memo templates.
 3. **Deputy and officer discipline.**
    - The questions:
      - whether *Loudermill* pre-termination steps apply alongside the RSMo 57.275 hearing
@@ -90,7 +91,7 @@ and `type` = OPEN QUESTION.
 
 ## Not for you
 
-- **CHECK LOCALLY (109 items).** These depend on the county's own policy, MOU, plan document
+- **CHECK LOCALLY (111 items).** These depend on the county's own policy, MOU, plan document
   or Workday setup. County HR closes them.
 - **Missouri sources that need a person with a browser.** The Secretary of State's rules and
   records schedules (11 CSR 75, 8 CSR 10-3.070, county retention schedules), the DSS
