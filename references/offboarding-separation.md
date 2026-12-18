@@ -120,6 +120,7 @@ ordinance and each MOU. Check:
 
 - Separated employees may apply for unemployment. A protest of a claim must be filed within 10 calendar days after the Missouri Division of Employment Security mails the claim notice, and an appeal of a determination within 30 calendar days after the determination is delivered or mailed (MO DOLIR); always check the date on the notice.
 - The termination reason code and supporting documents are the record the county will rely on.
+- No-call/no-show and unemployment (Missouri): for unemployment purposes, "misconduct" includes "A violation of an employer's no-call, no-show policy; chronic absenteeism or tardiness in violation of a known policy of the employer; or two or more unapproved absences following a written reprimand or warning relating to an unapproved absence unless such absences are protected by law" (RSMo 288.030.1(23)(c)). A claimant a deputy finds was discharged for misconduct connected with work is disqualified until the claimant has earned wages as RSMo 288.050.2 prescribes. The Missouri Division of Employment Security decides, not the county: keep the written policy, proof the employee knew it, the absence record and the contact attempts with the separation file, and don't tell the employee whether they will qualify.
 - Unemployment notice (Missouri): employers must post statements about unemployment benefit
   rights where workers can readily see them (RSMo 288.130.3). MO DOLIR lists the required poster
   as "Notice to Workers Concerning Unemployment Benefits" (MODES-B-2), in English and Spanish,
@@ -207,6 +208,8 @@ Checked 2026-10-23.
 - 29 CFR 553.27 (comp time payout), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=27&year=mostrecent
 - 29 U.S.C. 626(f) (OWBPA waivers), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/626
 - Missouri RSMo 288.130 (employer posting of unemployment benefit statements), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=288.130
+- Missouri RSMo 288.030 (Definitions; misconduct), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=288.030
+- Missouri RSMo 288.050 (Benefits denied unemployed workers, when; misconduct), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=288.050
 - MO DOLIR, Required Posters (MODES-B-2), read 2026-12-17: https://labor.mo.gov/posters
 - Missouri RSMo 454.505 (Garnishment of wages, when, procedure, limitations), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=454.505
 - MO DOLIR, Missouri DES employer guide (MODES-B-2 poster duty; MODES-INF-170-11 pamphlet), read 2026-12-17: https://labor.mo.gov/media/21246/download

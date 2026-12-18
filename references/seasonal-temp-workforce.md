@@ -140,6 +140,8 @@ For summer youth programs and parks/rec:
 | 16–17 | No hour restrictions under federal law (the 570.35 limits apply to ages 14–15) | No hazardous occupations (FLSA Hazardous Occupation Orders, 29 CFR 570 subpart E) — 18 is the minimum age for those (29 CFR 570.2(a)(1)(ii)) |
 | Under 14 | Very limited; effectively not employed in most county roles (16 is the general FLSA minimum, with 14–15 allowed under subpart C; 29 CFR 570.2) | Generally prohibited (limited agricultural and statutory exemptions such as newspaper delivery, performing, and parental employment; Missouri, RSMo 294.021) |
 
+**Lifeguards (federal):** 15-year-olds (but not 14-year-olds) may perform permitted lifeguard duties at traditional swimming pools and water amusement parks when they have been trained and certified by the American Red Cross, or a similar certifying organization, in aquatics and water safety (29 CFR 570.34(l)(1)). Fifteen-year-old lifeguards may not enter or work in any mechanical room or chemical storage area, and may not operate or tend power-driven equipment (29 CFR 570.34(l)(2)). Check certification and age before scheduling a lifeguard under 16.
+
 **Missouri (RSMo Chapter 294)** adds its own rules for a "child" (under 16, RSMo 294.011):
 - No child under 14 may be employed except as the chapter provides (Missouri, RSMo 294.021)
 - Hours: no more than 3 hours on a school day, 8 hours on a nonschool day, 6 days or 40 hours a
@@ -360,6 +362,7 @@ Checked 2026-12-17.
 - 29 CFR 553.101 (volunteer defined, public agencies), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=101&year=mostrecent
 - 29 CFR 570.2 (child labor minimum ages), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/570?sectionnum=2&year=mostrecent
 - 29 CFR 570.35 (hours for minors 14 and 15), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/570?sectionnum=35&year=mostrecent
+- 29 CFR 570.34 (occupations permitted for minors 14 and 15; lifeguards, paragraph (l)), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/570?sectionnum=34&year=mostrecent
 - 29 CFR 795.105 and 795.110 (employee or independent contractor), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/795?sectionnum=110&year=mostrecent
 - DOL WHD, Misclassification of Employees as Independent Contractors (final rule published 2026-11-23, effective 2027-01-22), read 2026-12-17: https://www.dol.gov/agencies/whd/flsa/misclassification
 - DOL WHD, Fact Sheet #71: Internship Programs Under the FLSA, read 2026-12-17: https://www.dol.gov/agencies/whd/fact-sheets/71-flsa-internships

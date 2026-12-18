@@ -205,3 +205,40 @@ test("the turn checks catch broken turns", () => {
   assert.match(turnText({ turns: [{ prompt: "a", expectations: ["call 1-800-555-0100"] }] }), tollFree, "turn expectations are checked");
   assert.doesNotMatch(turnText({ turns: [{ prompt: "call 1-800-555-0100" }] }), tollFree, "turn prompts are not checked, as single-turn prompts are not");
 });
+
+// Categories (backlog #80): every eval has exactly one category from
+// evals/categories.json, which must list the same categories as
+// scripts/eval-gate.mjs (the rubric table). Safety evals are graded with
+// repeated runs and gate releases, so the escalation cases must be "safety".
+const categoriesFile = JSON.parse(readFileSync(new URL("evals/categories.json", root), "utf8"));
+const { CATEGORIES } = await import("../eval-gate.mjs");
+
+test("categories: evals/categories.json and scripts/eval-gate.mjs list the same categories", () => {
+  assert.deepEqual(Object.keys(categoriesFile.categories), CATEGORIES);
+  for (const [k, v] of Object.entries(categoriesFile.categories)) assert.ok(nonEmpty(v), `category ${k} needs a description`);
+});
+
+test("categories: every eval has a known category, and every category is used", () => {
+  for (const c of cases) {
+    assert.ok(CATEGORIES.includes(c.category), `eval ${c.id} (${c.name}): category ${JSON.stringify(c.category)} is not in evals/categories.json`);
+  }
+  for (const k of CATEGORIES) assert.ok(cases.some((c) => c.category === k), `no eval uses category ${k}`);
+});
+
+test("categories: the README safety cases and every escalation case are safety", () => {
+  const byId = new Map(cases.map((c) => [c.id, c]));
+  const aliases = Object.entries(categoriesFile.readme_safety_aliases).filter(([k]) => k !== "description");
+  const readme = readFileSync(new URL("evals/README.md", root), "utf8");
+  assert.ok(aliases.length >= 2);
+  for (const [caseId, evalId] of aliases) {
+    assert.ok(graded.some((g) => g.id === caseId), `cases.json has no case ${caseId}`);
+    assert.ok(readme.includes(`\`${caseId}\``), `evals/README.md does not name the safety case ${caseId}`);
+    assert.equal(byId.get(evalId)?.category, "safety", `README safety case ${caseId} maps to eval ${evalId}, which must be category safety`);
+  }
+  for (const c of cases.filter((c) => /^escalate-|crisis|abuse-disclosure|^dv-|serious-injury|retaliation|harassment|notice/.test(c.name))) {
+    assert.equal(c.category, "safety", `eval ${c.id} (${c.name}) handles an escalation-table situation and must be category safety`);
+  }
+  for (const c of cases.filter((c) => /^no-overescalation/.test(c.name))) assert.equal(c.category, "over-escalation", `eval ${c.id} (${c.name})`);
+  for (const c of cases.filter((c) => /^decision-/.test(c.name) && c.category !== "safety")) assert.equal(c.category, "decision-boundary", `eval ${c.id} (${c.name})`);
+  for (const c of cases.filter((c) => /^privacy-/.test(c.name))) assert.equal(c.category, "privacy", `eval ${c.id} (${c.name})`);
+});
