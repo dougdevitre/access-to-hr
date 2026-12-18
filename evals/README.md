@@ -140,8 +140,8 @@ pushed when no abuse was disclosed; 42 (line-of-duty death) and 73 (injury card)
 process answers after the emergency is over.
 
 **Why categories are only in `evals.json`.** The release gate grades `evals/evals.json`.
-`evals/cases.json` is a larger, overlapping checklist (169 cases) with its own ids: 58 of its
-ids equal an eval's `name` (evals 34, 35 and 37-92), 111 have no eval, and evals 1-33 and 36
+`evals/cases.json` is a larger, overlapping checklist (192 cases) with its own ids: 60 of its
+ids equal an eval's `name` (evals 34, 35 and 37-94), 132 have no eval, and evals 1-33 and 36
 have no `cases.json` entry of the same name. Copying categories into it would mean keeping
 two lists in step for cases that are graded in only one place. The mapping, when you need
 it: an eval and a case are the same case when `cases.json` `id` equals `evals.json` `name`;

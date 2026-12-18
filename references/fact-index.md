@@ -11,7 +11,7 @@
 
 Load this file only when the user asks for the source, citation or as-of date of a figure. Find the fact by its value or topic and give its source URL and verified date. The reference and state files give the rule in context.
 
-634 facts: 349 Missouri (MO), 271 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
+648 facts: 356 Missouri (MO), 278 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
 
 ## Missouri (MO) facts
 
@@ -201,6 +201,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-ui-poster-modes-b-2 | (Form MODES-B-2) | https://labor.mo.gov/media/21246/download | 2026-12-17 |
 | mo-ui-posting-288-130 | RSMo 288.130.3 | https://revisor.mo.gov/main/OneSection.aspx?section=288.130 | 2026-12-17 |
 | mo-ui-protest-appeal-deadlines | A protest of a claim must be filed within 10 calendar days | https://revisor.mo.gov/main/OneSection.aspx?section=288.070 | 2026-12-17 |
+| mo-ui-reimbursing-employer-billing-288-090 | payment is due within 30 days after the bill is mailed or delivered | https://revisor.mo.gov/main/OneSection.aspx?section=288.090 | 2026-12-18 |
 | mo-withholding-order-no-discharge-30-day-presumption | (RSMo 454.505.10) | https://revisor.mo.gov/main/OneSection.aspx?section=454.505 | 2026-12-18 |
 | sunshine-separation-agreements | Agreements may be public records under the Missouri Sunshine Law. | https://revisor.mo.gov/main/OneSection.aspx?section=610.021 | 2026-12-17 |
 
@@ -218,6 +219,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | Missouri (MO) fact | Value | Source | Verified |
 |---|---|---|---|
 | mo-leo-investigation-records-confidential-590502 | RSMo 590.502.2(14) | https://revisor.mo.gov/main/OneSection.aspx?section=590.502 | 2026-12-17 |
+| mo-sunshine-arrest-incident-reports-open | All incident reports and arrest reports shall be open records. | https://revisor.mo.gov/main/OneSection.aspx?section=610.100 | 2026-12-18 |
 | sunshine-610-011-open-policy | the Sunshine Law's exceptions are strictly construed (RSMo 610.011) | https://revisor.mo.gov/main/OneSection.aspx?section=610.011 | 2026-12-18 |
 | sunshine-610-021-closure-grounds | is authorized to close | https://revisor.mo.gov/main/OneSection.aspx?section=610.021 | 2026-12-17 |
 | sunshine-610-024-separate-exempt | (RSMo 610.024) | https://revisor.mo.gov/main/OneSection.aspx?section=610.024 | 2026-12-17 |
@@ -239,7 +241,9 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-deputy-at-will-57-275-2 | says nothing in chapter 57 gives deputies an employment status other than at-will (RSMo 57.275.2) | https://revisor.mo.gov/main/OneSection.aspx?section=57.275 | 2026-12-18 |
 | mo-deputy-definition-57-015 | under sheriffs and command staff (RSMo 57.015(1)) | https://revisor.mo.gov/main/OneSection.aspx?section=57.015 | 2026-12-18 |
 | mo-deputy-dismissal-hearing-57-275 | may then request a hearing in writing to the sheriff within three working days of receipt of the grounds (RSMo 57.275.1) | https://revisor.mo.gov/main/OneSection.aspx?section=57.275 | 2026-12-18 |
+| mo-deputy-sheriff-salary-supplementation-fund | The money in the fund shall be used solely to supplement the salaries, and employee benefits resulting from such salary increases, of county deputy sheriffs | https://revisor.mo.gov/main/OneSection.aspx?section=57.278 | 2026-12-18 |
 | mo-dfs-voluntary-certification-320202 | voluntary training and certification program "based upon nationally recognized standards" (RSMo 320.202.1(5)) | https://revisor.mo.gov/main/OneSection.aspx?section=320.202 | 2026-12-17 |
+| mo-dsssf-sfy2027-nofo-eligibility | The county deputy sheriffs must be full-time, licensed peace officers commissioned by the employing law enforcement agency, or be full-time deputies appointed pursuant to the authority set forth in Section 57.530 RSMo. ... Supplanting is not allowable. | https://dps.mo.gov/dir/programs/dpsgrants/documents/2027-dsssf-nofo.pdf | 2026-12-18 |
 | mo-lagers-disability-retirement-70680 | has not yet met the normal-retirement age and service requirements of section 70.645 | https://revisor.mo.gov/main/OneSection.aspx?section=70.680 | 2026-12-17 |
 | mo-leo-adverse-material-response-590502-5 | written response permanently attached | https://revisor.mo.gov/main/OneSection.aspx?section=590.502 | 2026-12-18 |
 | mo-leo-investigation-90-days-590502 | The agency has 90 days from receipt of a citizen complaint to finish the investigation and decide on discipline | https://revisor.mo.gov/main/OneSection.aspx?section=590.502 | 2026-12-17 |
@@ -293,9 +297,11 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-36-030-1-merit-positions | Employees in eleemosynary or penal institutions shall be selected on the basis of merit | https://revisor.mo.gov/main/OneSection.aspx?section=36.030 | 2026-12-18 |
 | mo-36-220-appointment-36-030-1 | "a position subject to this chapter pursuant to subsection 1 of section 36.030" | https://revisor.mo.gov/main/OneSection.aspx?section=36.220 | 2026-12-18 |
 | mo-chapter36-agency-definition | defines an agency as a department, board, commission or office of the state (RSMo 36.020) | https://revisor.mo.gov/main/OneSection.aspx?section=36.020 | 2026-12-17 |
+| mo-closed-expunged-records-employment-610 | a person granted an expungement shall disclose any expunged crime when the disclosure of such information is necessary to complete any application for ... any emergency services provider, including any law enforcement agency | https://revisor.mo.gov/main/OneSection.aspx?section=610.140 | 2026-12-18 |
 | mo-fcsr-elder-care-worker-definition | or a person paid with state or federal funds for elder-care services (Missouri, RSMo 210.900) | https://revisor.mo.gov/main/OneSection.aspx?section=210.900 | 2026-12-18 |
 | mo-fcsr-registration-15-days | Each elder-care worker must complete the Family Care Safety Registry registration form within 15 days of starting work (Missouri, RSMo 210.906) | https://revisor.mo.gov/main/OneSection.aspx?section=210.906 | 2026-12-18 |
 | mo-fcsr-voluntary-registration-210906-5 | Any person not required to register ... may also be included in the registry if such person voluntarily applies to the department for registration | https://revisor.mo.gov/main/OneSection.aspx?section=210.906 | 2026-12-18 |
+| mo-msph-qualified-entity-fingerprint-43-540 | including closed record information under section 610.120 | https://revisor.mo.gov/main/OneSection.aspx?section=43.540 | 2026-12-18 |
 | mo-provider-dmh-funded-192-2495-1-5 | Is a public or private facility, day program, residential facility or specialized service operated, funded or licensed by the department of mental health | https://revisor.mo.gov/main/OneSection.aspx?section=192.2495 | 2026-12-18 |
 | mo-veterans-preference | RSMo 36.220 | https://revisor.mo.gov/main/OneSection.aspx?section=36.220 | 2026-12-17 |
 
@@ -491,6 +497,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-wc-ptd-life | Weekly benefits from MMI for the employee's lifetime | https://revisor.mo.gov/main/OneSection.aspx?section=287.200 | 2026-12-17 |
 | mo-wc-ptsd-first-responder-287-067-9 | RSMo 287.067.9(1)(a) | https://revisor.mo.gov/main/OneSection.aspx?section=287.067 | 2026-12-18 |
 | mo-wc-ptsd-notice-287-067-9-2 | RSMo 287.067.9(2) | https://revisor.mo.gov/main/OneSection.aspx?section=287.067 | 2026-12-18 |
+| mo-wc-recreational-activity-forfeiture-287-120-7 | RSMo 287.120.7(1)-(3): "Where the employee's participation in a recreational activity or program is the prevailing cause of the injury, benefits or compensation otherwise payable under this chapter for death or disability shall be forfeited" | https://revisor.mo.gov/main/OneSection.aspx?section=287.120 | 2026-12-18 |
 | mo-wc-retro-14-days | if disability exceeds 14 days | https://revisor.mo.gov/main/OneSection.aspx?section=287.160 | 2026-12-17 |
 | mo-wc-second-injury-fund | Second Injury Fund may pay part of PTD | https://revisor.mo.gov/main/OneSection.aspx?section=287.220 | 2026-12-17 |
 | mo-wc-self-insurance-approval | requires Division approval (RSMo 287.280.1) | https://revisor.mo.gov/main/OneSection.aspx?section=287.280 | 2026-12-17 |
@@ -688,6 +695,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | Federal (US) fact | Value | Source | Verified |
 |---|---|---|---|
 | eeo4-records-15-employees-1602-30 | every political jurisdiction with 15 or more employees must keep the records needed for the EEO-4 report (29 CFR 1602.30) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1602-30.xml | 2026-12-18 |
+| irs-gift-cards-never-de-minimis | never excludable as a de minimis benefit | https://www.irs.gov/publications/p15b | 2026-12-18 |
 | osha-300a-posting | Feb 1 – Apr 30 | https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.32 | 2026-12-17 |
 
 ### Federal (US): Job classification and reclassification (references/job-classification.md)
@@ -794,6 +802,8 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | cobra-disability-retirement-qe | Coordinate COBRA notification | https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm | 2026-12-17 |
 | cobra-phsa-state-local-300bb-1 | the Public Health Service Act version of COBRA — 42 U.S.C. 300bb-1) | https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX-sec300bb-1.htm | 2026-12-18 |
 | dot-clearinghouse-reporting-382-705 | reports a verified positive drug test to the FMCSA Drug and Alcohol Clearinghouse within 2 business days (49 CFR 382.705(a)(1)) | https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/xml/CFR-2025-title49-vol5-sec382-705.xml | 2026-12-18 |
+| dot-driver-record-copies-382-405b | A driver is entitled, upon written request, to obtain copies of any records pertaining to the driver's use of alcohol or controlled substances, including any records pertaining to his or her alcohol or controlled substances tests. | https://www.govinfo.gov/link/cfr/49/382?sectionnum=405&year=mostrecent | 2026-12-18 |
+| dot-record-retention-382-401 | Five years ... Two years ... One year (minimum retention periods by record type, 49 CFR 382.401(b)) | https://www.govinfo.gov/link/cfr/49/382?sectionnum=401&year=mostrecent | 2026-12-18 |
 | dot-removal-382-501 | once the employer has determined the driver violated the rule (49 CFR 382.501(b)) | https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/xml/CFR-2025-title49-vol5-sec382-501.xml | 2026-12-18 |
 | dot-return-to-duty-382-503-40-289 | the return-to-duty requirements of 49 CFR Part 40, subpart O are met (49 CFR 382.503(a)) | https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/xml/CFR-2025-title49-vol5-sec382-503.xml | 2026-12-18 |
 | dot-sap-list-40-287 | and charge no fee for it (49 CFR 40.287) | https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol1/xml/CFR-2025-title49-vol1-sec40-287.xml | 2026-12-18 |
@@ -844,6 +854,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | eeoc-ugesp-rescission-30-days | effective 30 days after Federal Register publication; it kept the recordkeeping provisions | https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures | 2026-12-17 |
 | fcra-disclosure-authorization | Give a stand-alone written FCRA disclosure and get the applicant's signed authorization before ordering the check | https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm | 2026-12-17 |
 | four-fifths-rule | four-fifths rule | https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol4/xml/CFR-2024-title29-vol4-sec1607-4.xml | 2026-12-17 |
+| prea-adult-jail-hiring-checks-115-17 | makes its best efforts to contact all prior institutional employers | https://www.govinfo.gov/link/cfr/28/115?sectionnum=17&year=mostrecent | 2026-12-18 |
 | prea-juvenile-hiring-checks-115-317 | and it rechecks current employees at least every 5 years or has another system for capturing that information (28 CFR 115.317(e)) | https://www.govinfo.gov/link/cfr/28/115?sectionnum=317&year=mostrecent | 2026-12-18 |
 
 ### Federal (US): Seasonal, temporary and contract workforce (references/seasonal-temp-workforce.md)
@@ -867,6 +878,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | fica-youth | FICA applies (unless a specific exception applies | https://www.irs.gov/pub/irs-pdf/p963.pdf | 2026-12-17 |
 | flsa-14c | FLSA § 14(c) | https://www.dol.gov/agencies/whd/workers-with-disabilities | 2026-12-17 |
 | flsa-covers-seasonal | Seasonal, temp, and intermittent workers are generally covered by FLSA | https://www.govinfo.gov/link/uscode/29/213?link-type=html | 2026-12-17 |
+| flsa-ho2-17-year-old-driving-570-52 | driving within a 30-mile radius of the place of employment | https://www.govinfo.gov/link/cfr/29/570?sectionnum=52&year=mostrecent | 2026-12-18 |
 | flsa-lifeguard-15-year-olds-570-34-l | **Lifeguards (federal):** 15-year-olds (but not 14-year-olds) may perform permitted lifeguard duties at traditional swimming pools and water amusement parks when they have been trained and certified by the American Red Cross, or a similar certifying organization, in aquatics and water safety (29 CFR 570.34(l)(1)) | https://www.govinfo.gov/link/cfr/29/570?sectionnum=34&year=mostrecent | 2026-12-18 |
 | flsa-overtime-1-5x-over-40 | Overtime for non-exempt workers: 1.5× regular rate for hours over 40 in a workweek (cash, or comp time at 1.5 hours per overtime hour under FLSA 7(o) for public employers; caps of 240 hours, or 480 for public safety, emergency response and seasonal employees), unless a 7(k) (fire/law enforcement) or 7(j) (hospital/residential care 8-and-80) work period applies | https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government | 2026-12-17 |
 | irs-20-factor-test | ### IRS Common-Law Test (Key Factors) | https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee | 2026-12-17 |
@@ -897,12 +909,14 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | comp-time-allowed-public | public agencies may give comp time instead of cash overtime | https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec207.htm | 2026-12-18 |
 | comp-time-caps-240-480 | Up to 240 hours | https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap8-sec207.htm | 2026-12-17 |
 | comp-time-use-request | Use \| Employees must be allowed to use comp time within a reasonable period after requesting it (DOL Fact Sheet #8: on the date requested) unless doing so would unduly disrupt agency operations; mere inconvenience is not enough to deny | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf | 2026-12-17 |
+| flsa-comp-time-transfer-carry-over-553-24b | may carry over to the new position any accrued compensatory time | https://www.govinfo.gov/link/cfr/29/553?sectionnum=24&year=mostrecent | 2026-12-18 |
 | flsa-covers-public-employees | FLSA covers state and local government employees | https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government | 2026-12-17 |
 | flsa-hce-threshold | $107,432 per year, including at least $684 per week | https://www.dol.gov/agencies/whd/overtime/salary-levels | 2026-12-17 |
 | flsa-higher-state-min-wage | Applies with the higher state rate | https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap8-sec218.htm | 2026-12-17 |
 | flsa-rest-meal-785-18-19 | 29 CFR 785.19(a) | https://www.govinfo.gov/link/cfr/29/785?sectionnum=19&year=mostrecent | 2026-12-18 |
 | flsa-salary-level-684 | 2. Confirm each salary is at or above $684/week | https://www.dol.gov/agencies/whd/overtime/salary-levels | 2026-12-17 |
 | flsa-timecards-2-years | \| Time cards and wage-rate tables retention \| 2 years \| DOL Fact Sheet #21 \| | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec516-6.xml | 2026-12-17 |
+| flsa-volunteer-expenses-nominal-fee-553-106 | A nominal fee is not a substitute for compensation and must not be tied to productivity | https://www.govinfo.gov/link/cfr/29/553?sectionnum=106&year=mostrecent | 2026-12-18 |
 | garnishment-no-discharge-one-debt | No employer may discharge an employee because earnings were garnished for any one indebtedness (15 U.S.C. 1674(a); Missouri RSMo 525.030.5) | https://www.govinfo.gov/link/uscode/15/1674?link-type=html | 2026-12-18 |
 | public-employee-volunteer-rule | 29 CFR 553.102 | https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec553-102.xml | 2026-12-17 |
 | reg-e-compulsory-use-payroll | 12 CFR 1005.10(e)(2) | https://www.govinfo.gov/link/cfr/12/1005?sectionnum=10&year=mostrecent | 2026-12-18 |

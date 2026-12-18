@@ -5,6 +5,23 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Missouri answer audit, round 5
+- 21 more realistic Missouri county HR questions were answered from the skill alone, graded
+  against primary sources and re-checked by a second reviewer. No answer stated wrong law. One
+  answer missed something critical and ten had smaller gaps; all are now filled.
+- **Missing critical, now covered:** the Missouri Deputy Sheriff Salary Supplementation Fund
+  (RSMo 57.278), with the SFY 2027 DPS eligibility notice (references/public-safety-hr.md).
+- **Gaps filled:** comp time carried over when a public safety employee moves to a 240-hour job
+  (29 CFR 553.24(b)); Missouri Sunshine Law rules for arrest and incident reports (RSMo
+  610.100); gift cards are never a tax-free de minimis fringe benefit (IRS); when a 17-year-old
+  may drive on public roads (29 CFR 570.52); Missouri reimbursing-employer unemployment billing
+  (RSMo 288.090); the Missouri Highway Patrol qualified-entity fingerprint channel and what
+  closed or expunged records an employer sees (RSMo 43.540, 610); the PREA hiring standard for
+  adult jails (28 CFR 115.17); volunteer expense reimbursement and nominal fees (29 CFR
+  553.106); the Missouri workers' compensation recreational-activity rule (RSMo 287.120.7); a
+  DOT driver's right to copies of testing records and their retention (49 CFR 382.405, 382.401).
+- 14 new ledger facts (648 in all) and 21 new `evals/cases.json` cases (192 in all).
+
 ### Missouri counsel-packet items checked against primary sources
 - 26 Missouri items in the counsel review packet were checked against the Revisor of Statutes,
   the Missouri Constitution, Missouri POST and LAGERS, and each finding was re-checked by a

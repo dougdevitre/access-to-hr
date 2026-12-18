@@ -210,6 +210,8 @@ Workday has a built-in recognition feature (in some configurations):
   compensation process. Recognition programs (gifts, plaques) are not compensation and don't
   need to flow through Workday.
 
+> Taxes are a separate question from the compensation process. "Cash and cash equivalent fringe benefits (for example, gift certificates, gift cards, and the use of a charge card or credit card), no matter how little, are never excludable as a de minimis benefit" (IRS Publication 15-B). So a gift card in a recognition or wellness program, of any amount, is generally taxable wages and has to reach payroll even though it isn't processed as compensation; a plaque or other low-value item may be treated differently. Payroll confirms the treatment in the current Publication 15-B before the program launches.
+
 ---
 
 ## HR Communications KPIs
@@ -238,5 +240,6 @@ Checked 2026-12-17.
 - 29 CFR 1602.30 (EEO-4 records), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1602?sectionnum=30&year=mostrecent
 - 29 CFR 1602.32 (EEO-4 filing), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1602?sectionnum=32&year=mostrecent
 - IRS, General Instructions for Forms W-2 and W-3 (deadlines, Form 8809, Form 15397), read 2026-12-17: https://www.irs.gov/instructions/iw2w3
+- IRS Publication 15-B (2026), Employer's Tax Guide to Fringe Benefits (de minimis benefits; gift cards), read 2026-12-18: https://www.irs.gov/publications/p15b
 - EEOC newsroom, rescission of EEO-1 through EEO-6 reports (vote Dec 8, 2026), read 2026-12-17: https://www.eeoc.gov/newsroom/eeoc-rescinds-annual-race-and-sex-reporting-requirements
 - EEOC, EEO Data Collections (EEO-4 status), read 2026-12-17: https://www.eeoc.gov/data/eeo-data-collections
