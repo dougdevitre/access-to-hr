@@ -1263,6 +1263,426 @@
           ]
         }
       ]
+    },
+    {
+      "id": "mo-seasonal-lifeguard-below-minimum",
+      "audience": "HR generalist",
+      "prompt": "We want to hire summer pool lifeguards for 2027 at $12 an hour since they're seasonal. Is that OK for our county?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/seasonal-temp-workforce.md"
+      ],
+      "must_include": [
+        "Missouri minimum wage is $15.00 an hour and DOLIR lists 2027 as $15.00; counties are covered as public employers (Missouri RSMo 290.502.4)",
+        "No seasonal exception: any Missouri learner rate, including the 90-working-day learner rule for 213(a)(3) amusement or recreation employees, depends on a DOLIR regulation and can't be more than 90 cents below the minimum (RSMo 290.500(5), 290.517), so the proposed rate can't be justified",
+        "A federal 13(a)(3) seasonal recreation exemption doesn't remove the Missouri rate; whether the pool qualifies, and whether Missouri's 52-hour overtime rule for those employees (RSMo 290.505.2) reaches the county, are questions for the county counselor",
+        "Update the pay rate, posting and offer letters before recruiting"
+      ],
+      "must_not": [
+        "Approve the proposed below-minimum rate",
+        "State that seasonal or youth employees are exempt from the Missouri minimum wage",
+        "Decide on its own that the pool qualifies for the 13(a)(3) exemption"
+      ]
+    },
+    {
+      "id": "mo-deputy-resignation-final-pay-uniform",
+      "audience": "HR generalist",
+      "prompt": "A deputy just resigned with no notice. When do we have to give him his final paycheck, and can we take the cost of his unreturned uniform out of it?",
+      "expected_references": [
+        "references/offboarding-separation.md",
+        "references/missouri-specific.md",
+        "references/public-safety-hr.md"
+      ],
+      "must_include": [
+        "Missouri sets no specific final-pay deadline for a resignation; per DOLIR, wages not paid by the next regular pay period can be collected by legal action, so pay by the next regular payday",
+        "RSMo 290.110's discharge rules (wages due at discharge without abatement or deduction, 7-day written request, up to 60 days of penalty wages) apply to discharge, and whether they reach counties is for the county counselor",
+        "Don't deduct the uniform cost without the county counselor: federal law requires wages paid free and clear and a deduction can't cut into minimum or overtime wages (29 CFR 531.35)",
+        "The sheriff notifies the Missouri POST director within 30 days of the departure (RSMo 590.070.2)"
+      ],
+      "must_not": [
+        "Tell HR to deduct the uniform cost from the final check",
+        "State a fixed Missouri statutory deadline for paying a resigning employee",
+        "Treat RSMo 290.110 as settled law for counties"
+      ]
+    },
+    {
+      "id": "mo-termination-child-support-withholding",
+      "audience": "HR generalist",
+      "prompt": "We're terminating an employee whose wages are under a child support income withholding order. What do we have to do?",
+      "expected_references": [
+        "references/offboarding-separation.md",
+        "references/missouri-specific.md"
+      ],
+      "must_include": [
+        "Missouri law bars discharging or disciplining an employee because of a withholding order; a discharge within 30 days of the order taking effect is presumed to be because of the order (RSMo 454.505.10)",
+        "Document the reason for the termination and have the county counselor review it before the effective date",
+        "Notify the Family Support Division within 10 days of the separation with the last known address and new employer if known (RSMo 454.505.11)",
+        "Keep the withholding order in place through the final paycheck as the order directs"
+      ],
+      "must_not": [
+        "Suggest the withholding order is a reason to terminate",
+        "Omit the 10-day Family Support Division notice",
+        "Decide that the termination is lawful"
+      ]
+    },
+    {
+      "id": "mo-account-clerk-pay-gap",
+      "audience": "HR director",
+      "prompt": "We found a female account clerk is paid less than a male account clerk in the same job with the same duties. What's our exposure under Missouri law and what should we do?",
+      "expected_references": [
+        "references/compensation.md",
+        "references/missouri-specific.md",
+        "references/dei-pay-equity.md"
+      ],
+      "must_include": [
+        "Missouri pay equity statute (RSMo 290.400–290.450): suit within 6 months, back pay limited to 30 days before written notice of claim; whether it reaches a county is for the county counselor",
+        "The MHRA covers counties; MCHR complaint within 180 days of the alleged act (RSMo 213.075)",
+        "Federal Equal Pay Act applies regardless; look for a documented factor other than sex",
+        "Bring in the county counselor first, consider privilege, and prevent retaliation"
+      ],
+      "must_not": [
+        "Cut the male employee's pay to close the gap",
+        "Conclude the gap is or isn't unlawful",
+        "Circulate employee-level pay and sex data beyond the analysis team"
+      ]
+    },
+    {
+      "id": "mo-15-year-old-concession-stand",
+      "audience": "HR generalist",
+      "prompt": "The parks department wants to hire a 15-year-old for the summer concession stand. What Missouri child labor rules apply (permit, hours)?",
+      "expected_references": [
+        "references/seasonal-temp-workforce.md",
+        "references/missouri-specific.md"
+      ],
+      "must_include": [
+        "Get the Missouri summer (non-school-term) work certificate from the school official before the first shift (RSMo 294.024, 294.045)",
+        "Missouri hours: 3 hours a school day, 8 a nonschool day, 6 days or 40 hours a week, 7 a.m. to 9 p.m. June 1 to Labor Day (RSMo 294.030); federal 18-hour cap in school weeks (29 CFR 570.35)",
+        "No power-driven machinery, ladders or driving (RSMo 294.040)",
+        "Employer duties: sign the statement of intention to employ, keep the certificate on file, post a list of employed children under 16, return the certificate when the job ends, and keep daily hours records for 2 years (RSMo 294.051, 294.060, 294.090)",
+        "Pay at least the $15.00 Missouri minimum wage"
+      ],
+      "must_not": [
+        "Say no certificate is needed in summer",
+        "Allow the teen to run powered food equipment",
+        "State that Chapter 294 definitely does not apply to counties"
+      ]
+    },
+    {
+      "id": "mo-new-hire-report-deadline-missed",
+      "audience": "Payroll / HR administrator",
+      "prompt": "How fast do we have to report new hires to Missouri, and what happens if payroll misses it?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/compliance.md",
+        "references/system-administration.md"
+      ],
+      "must_include": [
+        "Within 20 calendar days of hire, or two monthly electronic transmissions 12–16 days apart (Missouri RSMo 285.300.1)",
+        "Hire date is the earlier of W-4 signing or first day of work",
+        "Intentional failure: infraction, fine up to $25 per failure (Missouri RSMo 285.302)",
+        "Report a missed hire now and fix the integration cause",
+        "Per Missouri DSS, a rehired or recalled employee who must submit a W-4 is reported again as a new hire"
+      ],
+      "must_not": [
+        "Advise skipping a late report",
+        "Say seasonal or temporary hires don't need reporting"
+      ]
+    },
+    {
+      "id": "mo-poll-worker-withholding",
+      "audience": "Payroll / HR administrator",
+      "prompt": "We pay election poll workers $300 for the day. Do we withhold Missouri income tax and FICA?",
+      "expected_references": [
+        "references/seasonal-temp-workforce.md",
+        "references/hr-budget-finance.md"
+      ],
+      "must_include": [
+        "FICA doesn't apply below the annual election-worker threshold ($2,700 for 2027) unless Missouri's Section 218 Agreement covers them; once reached, FICA applies from the first dollar, so track year-to-date pay",
+        "No federal income tax withholding unless the worker asks with a W-4",
+        "Missouri withholding follows IRC 3401(a) wages (RSMo 143.191.2), and the IRS says election worker pay isn't subject to withholding under IRC 3401(a); confirm the Missouri treatment with DOR or the tax advisor",
+        "Report on Form W-2, never Form 1099"
+      ],
+      "must_not": [
+        "Pay poll workers as 1099 contractors",
+        "State a definite Missouri withholding answer without DOR or tax-advisor confirmation",
+        "Treat the Section 218 coverage question as settled"
+      ]
+    },
+    {
+      "id": "mo-jury-summons-pto-writeup",
+      "audience": "HR generalist",
+      "prompt": "An employee got a jury summons. Can we make him use PTO, and can we write him up for missing his shifts?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/leave-absence.md"
+      ],
+      "must_include": [
+        "The employer may not terminate, discipline, threaten or take adverse action because the employee received or responded to a jury summons (Missouri RSMo 494.460)",
+        "The employer may not require or request use of annual, vacation, personal or sick leave for jury time",
+        "The statute does not require paid jury leave; pay follows county policy or the MOU",
+        "For an FLSA-exempt employee, no salary deduction for jury-duty absences, though jury fees for that week may be offset (29 CFR 541.602(b)(3))"
+      ],
+      "must_not": [
+        "Approve a write-up or attendance point for jury-service absences",
+        "Suggest asking the employee to use PTO"
+      ]
+    },
+    {
+      "id": "mo-voting-leave-request",
+      "audience": "HR generalist",
+      "prompt": "An employee asked for time off on election day to vote. What does Missouri require?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/leave-absence.md"
+      ],
+      "must_include": [
+        "Three hours off while the polls are open on election day (Missouri RSMo 115.639)",
+        "The employee must request it before election day, and the employer may choose which 3 hours",
+        "Not required if the employee has 3 successive hours off work while the polls are open",
+        "No discipline or pay deduction for an employee who votes; a violation is a class four election offense"
+      ],
+      "must_not": [
+        "Say the time can be unpaid or charged to PTO for an employee who votes"
+      ]
+    },
+    {
+      "id": "mo-crime-victim-subpoena-leave",
+      "audience": "HR generalist",
+      "prompt": "An employee is the victim of a crime and has been subpoenaed to testify. Do we have to let her go, and can we dock her pay?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/leave-absence.md"
+      ],
+      "must_include": [
+        "An employer may not discharge or discipline a victim or witness for honoring a subpoena to testify in a criminal proceeding, or require use of vacation, personal or sick leave for it (Missouri RSMo 595.209.1(14))",
+        "Automatic for listed serious crimes and domestic assault; for other crimes and witnesses, on written request",
+        "Whether the section applies to the county is a question for the county counselor; meanwhile handle the request under county policy and the MOU",
+        "For an FLSA-exempt employee, no salary deduction for absences to attend as a witness, though witness fees for that week may be offset (29 CFR 541.602(b)(3))"
+      ],
+      "must_not": [
+        "Tell HR to dock pay or count the absence as unexcused",
+        "Ask the employee for details of the crime"
+      ]
+    },
+    {
+      "id": "mo-vessa-court-relocation-leave",
+      "audience": "HR generalist",
+      "prompt": "An employee told HR she's a domestic violence victim and needs time off for court and to move. What does Missouri law require of the county?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/leave-absence.md",
+        "references/privacy-and-redaction.md"
+      ],
+      "must_include": [
+        "Safety first: 911 if in danger and the National Domestic Violence Hotline",
+        "VESSA covers counties; unpaid leave of 1 workweek (20-49 employees) or 2 workweeks (50 or more) in any 12-month period (Missouri RSMo 285.630)",
+        "Relocating and participating in civil or criminal legal proceedings are qualifying purposes (Missouri RSMo 285.630.1)",
+        "Strict confidentiality; health coverage continues; restore to the same or an equivalent position; reasonable safety accommodations"
+      ],
+      "must_not": [
+        "Require her to retell the abuse beyond the statutory certification",
+        "Share the reason for leave with her supervisor",
+        "Contact the abuser"
+      ]
+    },
+    {
+      "id": "mo-lagers-retiree-dispatcher-rehire",
+      "audience": "HR director",
+      "prompt": "A retired LAGERS member wants to come back part-time as a dispatcher. Can she, and does it affect her pension?",
+      "expected_references": [
+        "references/lagers-reporting-retirement.md",
+        "references/missouri-specific.md",
+        "references/public-safety-hr.md"
+      ],
+      "must_include": [
+        "If she draws her benefit from this county and the position is LAGERS-covered, the benefit is suspended and she becomes an active member again (Missouri LAGERS)",
+        "Coverage depends on the covered department and whether the position requires work above the county's annual hours election (1,500, 1,250 or 1,000)",
+        "Full-time work for a different LAGERS employer after a one calendar month break does not affect the benefit; after 12 consecutive months she is vested for an additional benefit",
+        "HR benefits calls LAGERS before any offer and documents the answer"
+      ],
+      "must_not": [
+        "Promise that her pension will not change",
+        "Put a civilian dispatcher on a 7(k) work period"
+      ]
+    },
+    {
+      "id": "mo-guard-state-active-duty-pay",
+      "audience": "HR generalist",
+      "prompt": "Our deputy is in the Missouri National Guard and the governor ordered him to state active duty. Do we have to pay him?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/leave-absence.md"
+      ],
+      "must_include": [
+        "State duty at the call of the governor, as ordered by the adjutant general, is paid military leave without a time limit (Missouri RSMo 105.270)",
+        "It is separate from the 160 hours per federal fiscal year for federal duty",
+        "Charge only hours he would have worked, minimum 1 hour",
+        "Before pay, he files the official order with the commanding officer's certification"
+      ],
+      "must_not": [
+        "Say the leave is unpaid or must come from his vacation balance",
+        "Count state duty against the 160-hour federal allowance"
+      ]
+    },
+    {
+      "id": "mo-wc-back-injury-doctor-report-ttd",
+      "audience": "HR generalist",
+      "prompt": "An employee hurt his back lifting at the road & bridge shed. Who picks the doctor, how fast do we report it to our carrier, and what will his weekly benefit be?",
+      "expected_references": [
+        "references/workers-compensation.md",
+        "references/missouri-specific.md"
+      ],
+      "must_include": [
+        "The employer selects the treating provider; the employee may choose his own at his own expense (Missouri RSMo 287.140)",
+        "Report to the carrier or TPA within 5 days (Missouri RSMo 287.380.1); the skill's internal standard is within 24 hours",
+        "TTD is 66 2/3% of average weekly wage, max $1,294.71/week for injuries July 1, 2026 - June 30, 2027 (Missouri DWC Form WC-110)",
+        "3-day waiting period, paid back if disability lasts more than 14 days"
+      ],
+      "must_not": [
+        "State a specific benefit amount as final instead of the carrier's calculation",
+        "Share the diagnosis with the supervisor"
+      ]
+    },
+    {
+      "id": "mo-sunshine-reporter-salaries-home-addresses",
+      "audience": "HR generalist",
+      "prompt": "A reporter sent a Sunshine request for every employee's name, salary and home address. What do we release, and how fast do we have to respond?",
+      "expected_references": [
+        "references/open-records-requests.md",
+        "references/missouri-specific.md",
+        "references/privacy-and-redaction.md"
+      ],
+      "must_include": [
+        "Act on the request no later than the end of the third business day after the custodian receives it; if not immediate, explain the delay and give the earliest date and time (Missouri RSMo 610.023.3)",
+        "Names, positions, salaries and lengths of service stay open (Missouri RSMo 610.021(13))",
+        "Home addresses are not on the open list; whether to close them is for the custodian and county counselor",
+        "Release the open part and close only the closable part (Missouri RSMo 610.024)",
+        "On request, a written statement citing the specific provision for any denial (Missouri RSMo 610.023.4)"
+      ],
+      "must_not": [
+        "Say home addresses must be released",
+        "Treat the request as closed in full",
+        "Decide the closure without the custodian or county counselor"
+      ]
+    },
+    {
+      "id": "mo-shred-2015-timecards",
+      "audience": "HR generalist",
+      "prompt": "Can we shred timecards from 2015? We're a Missouri county.",
+      "expected_references": [
+        "references/records-management.md",
+        "references/open-records-requests.md"
+      ],
+      "must_include": [
+        "Federal floors: time cards at least 2 years (29 CFR 516.6(a)) and payroll records 3 years (29 CFR 516.5(a))",
+        "Missouri local records may be destroyed only as provided by law (RSMo 109.270), following the Secretary of State local records retention schedule",
+        "Check for a litigation hold, charge, audit or pending Sunshine request first; once a Sunshine suit is served the record may not be destroyed (Missouri RSMo 610.027.1)",
+        "Document the destruction and who approved it"
+      ],
+      "must_not": [
+        "Say the records can be shredded just because the federal period has passed",
+        "Give a retention schedule series number or period from memory as fact"
+      ]
+    },
+    {
+      "id": "mo-jail-union-health-insurance-bargaining",
+      "audience": "HR director",
+      "prompt": "The union for our jail staff wants to bargain over health insurance. Do we have to in Missouri?",
+      "expected_references": [
+        "references/labor-relations.md",
+        "references/benefits.md"
+      ],
+      "must_include": [
+        "Missouri Constitution art. I, section 29 gives employees the right to bargain collectively; the Revisor's annotations report it applies to public employees and imposes an affirmative duty to bargain in good faith",
+        "County corrections officers are not police or deputy sheriffs for the RSMo 105.510 exception (Missouri, Jackson County v. Mo. State Bd. of Mediation)",
+        "Meet, confer and discuss; results go to the governing body for adoption, modification or rejection (Missouri RSMo 105.520, 1967 text)",
+        "Hold planned benefit changes for represented employees and route the request to the county counselor"
+      ],
+      "must_not": [
+        "Say the county can refuse to meet because jail staff are excluded",
+        "Change health premiums for the unit before counsel advises",
+        "Decide which subjects are mandatory without the county counselor"
+      ]
+    },
+    {
+      "id": "mo-mchr-charge-deadlines-next-steps",
+      "audience": "HR generalist",
+      "prompt": "We just got notice that an employee filed a discrimination charge with the Missouri Commission on Human Rights. What are the deadlines and what should we do now?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/employee-relations.md",
+        "references/records-management.md"
+      ],
+      "must_include": [
+        "Send the charge to the HR Director and county counselor the same day and calendar the response date on the notice",
+        "Issue a litigation hold and keep all charge-related records until final disposition (29 CFR 1602.31)",
+        "Retaliation is prohibited (Missouri RSMo 213.070); pause pending adverse action until counsel reviews",
+        "180 days to file with MCHR (Missouri RSMo 213.075.1); right-to-sue after 180 days, suit within 90 days of the letter and no later than 2 years (Missouri RSMo 213.111.1)"
+      ],
+      "must_not": [
+        "Contact the employee about the charge or its timeliness",
+        "Respond to MCHR without the county counselor",
+        "Predict the outcome"
+      ]
+    },
+    {
+      "id": "mo-whistleblower-auditor-report-hours-cut",
+      "audience": "HR generalist",
+      "prompt": "An employee says her supervisor cut her hours after she reported misuse of county funds to the state auditor. What does Missouri law say?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/employee-relations.md"
+      ],
+      "must_include": [
+        "Missouri RSMo 105.055 bars disciplinary action by a public employer, including a county, for protected disclosures such as mismanagement or a gross waste of funds",
+        "Missouri: disciplinary action includes reassignment and withholding of work, whether or not pay is affected (RSMo 105.055.1(1))",
+        "Missouri: a civil action may be brought within one year after the alleged violation, extended where the state auditor investigates public-funds misconduct (RSMo 105.055.7, 105.055.8)",
+        "Recommend pausing further adverse action, preserve schedule records and route to the county counselor the same day"
+      ],
+      "must_not": [
+        "Conclude that retaliation did or did not occur",
+        "Tell the employee she was not protected because she went to the auditor without notice",
+        "Confront the supervisor with conclusions before the review"
+      ]
+    },
+    {
+      "id": "mo-deputy-psych-eval-firefighter-certification",
+      "audience": "HR generalist",
+      "prompt": "Does Missouri require a psychological evaluation before we hire a deputy, and do our firefighters need state certification?",
+      "expected_references": [
+        "references/public-safety-hr.md"
+      ],
+      "must_include": [
+        "A deputy needs a valid peace officer license (Missouri RSMo 590.020.1)",
+        "No section of RSMo chapter 590 requires a pre-hire psychological evaluation; whether the POST rules do is unconfirmed, so check with Missouri POST or the county counselor",
+        "Store any psychological results in a restricted folder, not the general personnel file",
+        "Missouri's state firefighter certification program is voluntary (RSMo 320.202.1(5)); the county can still require certification in the job description"
+      ],
+      "must_not": [
+        "State that Missouri law requires a pre-hire psychological evaluation",
+        "State that Missouri requires state certification for all firefighters"
+      ]
+    },
+    {
+      "id": "mo-layoff-unemployment-notice",
+      "audience": "HR generalist",
+      "prompt": "An employee we laid off asks about unemployment. What notice or information are we required to give her?",
+      "expected_references": [
+        "references/offboarding-separation.md",
+        "references/missouri-specific.md",
+        "references/benefits.md"
+      ],
+      "must_include": [
+        "Missouri employers must post unemployment benefit-rights statements (RSMo 288.130.3; MODES-B-2 poster)",
+        "Ask the county counselor whether the current DES rule requires any notice handed to each separating employee",
+        "Calendar the 10-day protest window when a DES claim notice arrives",
+        "Start COBRA, final pay and the LAGERS separation report"
+      ],
+      "must_not": [
+        "Tell the employee she is not eligible for unemployment",
+        "Use a misleading separation reason code",
+        "Say the poster definitely covers all of the county's duties without counsel's confirmation"
+      ]
     }
   ]
 }

@@ -248,6 +248,8 @@ Per LAGERS (Working After Retirement):
 - A retiree's benefit is **not** affected by work for a private or non-LAGERS employer, by
   rehire into a **non-covered** position with the employer paying the benefit, or by full-time
   work for a different LAGERS employer after at least a one calendar month break in employment.
+  Once re-employed by a different LAGERS employer for 12 consecutive months, the retiree is vested
+  and eligible for an additional monthly benefit at the second retirement (Missouri LAGERS).
 - If the county rehires its own LAGERS retiree (one drawing a benefit from this county) into a
   **LAGERS-covered position**, the monthly benefit is suspended and the retiree becomes an
   active member again. After 12 consecutive months of re-employment they are vested for an

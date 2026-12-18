@@ -128,6 +128,7 @@ Seasonal, temp, and intermittent workers are generally covered by FLSA:
   religious or non-profit educational conference center" that operates no more than seven months a
   year or meets a receipts test. The statute's text does not say whether a particular county parks
   or pool operation qualifies — ask the county counselor before relying on it.
+  — Missouri: for employees of a business that meets the 213(a)(3) criteria, Missouri RSMo 290.505.2 requires overtime after 52 hours in a week. RSMo 290.502.4 brings public employers under "the provisions of this section" (the Missouri minimum wage section); whether the Missouri overtime section reaches a county is a question for the county counselor.
 
 ### Youth Employment (Under 18)
 
@@ -147,6 +148,7 @@ For summer youth programs and parks/rec:
   The statute itself requires a certificate or permit to employ a child during the regular school
   term (RSMo 294.024); Missouri DOLIR also directs employers to a separate non-school-term (summer)
   certificate. Certificates are issued by school officials (RSMo 294.045)
+- Missouri employer paperwork: before a certificate is issued, the employer signs a statement of intention to employ giving the specific job and the exact hours and days the child will work (Missouri, RSMo 294.051). Keep the certificate on file, post a list of all employed children under 16 in a conspicuous place, and send the certificate back to the issuing officer as soon as the job ends (Missouri, RSMo 294.060). Keep the certificate and a record of each child's name, address, age and daily hours worked on the premises for at least 2 years (Missouri, RSMo 294.090).
 - A child under 16 may not work with power-driven machinery, ladders or scaffolding, or operate a
   motor vehicle, among other listed occupations (Missouri, RSMo 294.040) — relevant to parks and road crews
 - Missouri RSMo 294.040 is phrased as applying to "any person, firm, or corporation"; the sections read here
@@ -246,7 +248,7 @@ withholding):
   voluntary withholding with a Form W-4 (IRS election worker page)
 - Further guidance: IRS Publication 963, *Federal-State Reference Guide* (Rev. 5-2025), at
   https://www.irs.gov/pub/irs-pdf/p963.pdf
-- Missouri: state withholding applies to "wages" as defined in IRC 3401(a) (RSMo 143.191.2). Missouri DOR's withholding pages give no separate rule for election workers, so confirm the state treatment with DOR or the county's tax advisor before setting up the pay component
+- Missouri: state withholding applies to "wages" as defined in IRC 3401(a) (RSMo 143.191.2). The IRS says election worker pay isn't subject to income tax withholding "under IRC Section 3401(a)" (IRS election worker page); ask DOR or the tax advisor how that interacts with the Missouri rule. Missouri DOR's withholding pages give no separate rule for election workers, so confirm the state treatment with DOR or the county's tax advisor before setting up the pay component
 
 ### Workday Options for Election Workers
 
@@ -371,3 +373,8 @@ Checked 2026-12-17.
 - Missouri RSMo 294.030 (hours of work for minors), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.030
 - Missouri RSMo 294.040 (occupations prohibited under sixteen), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.040
 - Missouri RSMo 294.045 (who issues work certificates), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.045
+- Missouri RSMo 294.051 (Work certificate issued, when — evidence required for issuance), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=294.051
+- Missouri RSMo 294.060 (Work certificates or work permits transmitted to employer, return to officer, reissue, record), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=294.060
+- Missouri RSMo 294.090 (Director of division of labor standards to enforce — record keeping required), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=294.090
+- Missouri RSMo 290.505 (Overtime compensation, applicable number of hours, exceptions), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=290.505
+- Missouri RSMo 290.502 (Minimum wage rate; public employers), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=290.502
