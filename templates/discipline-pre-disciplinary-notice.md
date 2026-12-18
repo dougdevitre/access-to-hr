@@ -128,7 +128,8 @@ Received by: [EMPLOYEE SIGNATURE] Date: [DATE]
   rules (references/performance.md, "Progressive Discipline"). The county counselor decides
   which steps apply. Skipping steps is a common reason a county loses a termination appeal.
 - **Response date and time.** The skill gives no response window. Set it from civil service
-  rules, the merit system and the MOU: [CHECK LOCALLY] with the county counselor. Leave the
+  rules, the merit system and the MOU [CHECK LOCALLY: the response date and time under civil
+  service rules, the merit system and the MOU], with the county counselor. Leave the
   employee a real chance to prepare and to arrange a representative.
 - **Who decides.** The appointing authority, with HR leadership and the county counselor,
   decides whether the charges are supported, how the response is weighed and what action, if

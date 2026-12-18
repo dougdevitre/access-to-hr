@@ -31,7 +31,7 @@ word. If any answer is "no" or "not sure," stop: the letter is not issued.
 | 6. Has the rule been applied consistently to others? | [ANSWER] | [CASE IDS COMPARED IN THE RESTRICTED DISCIPLINE LOG, NO NAMES] | [ROLE] |
 | 7. Is the penalty proportionate, considering the employee's record? | [ANSWER] | [EVIDENCE REFERENCE] | [ROLE] |
 
-Sign-off before issue (both required):
+Sign-off before issue (all required):
 
 - [ ] HR leadership: [HR LEADERSHIP ROLE], [DATE]
 - [ ] County counselor: [COUNTY COUNSELOR OR DESIGNEE ROLE], [DATE]
@@ -67,7 +67,7 @@ Earlier related steps: [EARLIER COACHING OR DISCIPLINE, WITH DATES, ONLY IF THE 
 COUNTY POLICY ALLOW IT TO BE CITED; OR "None"]
 
 Your response: [SUMMARY OF ANY RESPONSE THE EMPLOYEE GAVE, OR "You were given an opportunity
-to respond on [DATE]."]
+to respond on [DATE]."; OR "Not applicable"]
 
 Expectation going forward: [THE SPECIFIC STANDARD THE EMPLOYEE IS EXPECTED TO MEET, AND ANY
 SUPPORT OR TRAINING OFFERED]

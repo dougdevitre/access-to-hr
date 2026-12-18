@@ -16,20 +16,20 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-225 items.
+226 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
 | OPEN QUESTION | 71 | County counselor |
 | VERIFY | 36 | Counsel or HR (source check) |
-| CHECK LOCALLY | 118 | County HR / policy owner |
+| CHECK LOCALLY | 119 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | Missouri (MO) | 48 | 11 | 0 | 59 |
 | Federal (US) | 5 | 9 | 0 | 14 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 118 | 118 |
+| County policy | 0 | 0 | 119 | 119 |
 | Jurisdiction unclear | 17 | 5 | 0 | 22 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
@@ -73,7 +73,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [templates/board-memo-pay-plan-amendment.md](../templates/board-memo-pay-plan-amendment.md) | 0 | 0 | 1 | 1 |
 | [templates/board-memo-reclassification.md](../templates/board-memo-reclassification.md) | 1 | 0 | 1 | 2 |
 | [templates/complaint-intake-form.md](../templates/complaint-intake-form.md) | 1 | 0 | 2 | 3 |
-| [templates/discipline-pre-disciplinary-notice.md](../templates/discipline-pre-disciplinary-notice.md) | 2 | 0 | 0 | 2 |
+| [templates/discipline-pre-disciplinary-notice.md](../templates/discipline-pre-disciplinary-notice.md) | 2 | 0 | 1 | 3 |
 | [templates/discipline-suspension-notice.md](../templates/discipline-suspension-notice.md) | 1 | 0 | 0 | 1 |
 | [templates/discipline-written-reprimand.md](../templates/discipline-written-reprimand.md) | 1 | 0 | 0 | 1 |
 | [templates/investigation-interview-outlines.md](../templates/investigation-interview-outlines.md) | 1 | 0 | 0 | 1 |
@@ -329,11 +329,11 @@ items.csv is sorted in this order.
 **Discipline pre disciplinary notice — Notes for HR**
 
 - `Q-57a2aa22dd` [templates/discipline-pre-disciplinary-notice.md:128](../templates/discipline-pre-disciplinary-notice.md#L128) — The county counselor decides which steps apply.
-- `Q-59cdfc8b63` [templates/discipline-pre-disciplinary-notice.md:159](../templates/discipline-pre-disciplinary-notice.md#L159) — Whether a discipline record is open or closed under public records law is the custodian's and the county counselor's call (references/open-records-requests.md).
+- `Q-59cdfc8b63` [templates/discipline-pre-disciplinary-notice.md:160](../templates/discipline-pre-disciplinary-notice.md#L160) — Whether a discipline record is open or closed under public records law is the custodian's and the county counselor's call (references/open-records-requests.md).
 
 **Discipline suspension notice — Notes for HR**
 
-- `Q-dfd6023940` [templates/discipline-suspension-notice.md:155](../templates/discipline-suspension-notice.md#L155) — Whether a discipline record is open or closed under public records law is the custodian's and the county counselor's call (references/open-records-requests.md).
+- `Q-dfd6023940` [templates/discipline-suspension-notice.md:156](../templates/discipline-suspension-notice.md#L156) — Whether a discipline record is open or closed under public records law is the custodian's and the county counselor's call (references/open-records-requests.md).
 
 **Discipline written reprimand — Notes for HR**
 
@@ -518,9 +518,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (118)
+### CHECK LOCALLY (119)
 
-#### CHECK LOCALLY — County policy (118)
+#### CHECK LOCALLY — County policy (119)
 
 **Benefits — Benefits Data Privacy**
 
@@ -587,6 +587,10 @@ items.csv is sorted in this order.
 
 - `L-32a301f0cc` [references/death-in-service.md:109](../references/death-in-service.md#L109) — plan document
 - `L-dea3505cc1` [references/death-in-service.md:110](../references/death-in-service.md#L110) — cafeteria plan document
+
+**Discipline pre disciplinary notice — Notes for HR**
+
+- `L-ee3b2a6286` [templates/discipline-pre-disciplinary-notice.md:131](../templates/discipline-pre-disciplinary-notice.md#L131) — the response date and time under civil service rules, the merit system and the MOU
 
 **HR budget and finance — Missouri — County Budget Law and Open Meetings for Board Memos**
 

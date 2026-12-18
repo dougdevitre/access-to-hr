@@ -225,7 +225,8 @@ charges are proven or the outcome of the pre-disciplinary meeting: the step, pen
 suspension, response date and appeal fields are [PLACEHOLDERS] filled in by the appointing
 authority or from civil service rules, the merit system and the MOU. The suspension notice
 repeats the ledgered FLSA rule for unpaid suspensions of exempt employees and sends the pay
-check to payroll and the county counselor; the other two state no legal figure or citation.
+check to payroll and the county counselor; the other two state no legal figure or citation
+number; they name *Loudermill* and *Garrity* only by pointing to the reference files.
 All three are filed in the Disciplinary category.
 
 ## KPI dictionary (data template)
@@ -316,7 +317,6 @@ Merit worksheet steps, how to read a pay slip, and Spanish versions of the emplo
 not in the set yet: the skill does not document those Workday paths, and translations need a
 fluent review first. To ask the skill for a new aid, use the Job Aid shape in
 references/response-templates.md; it follows the same rules.
-
 
 ## Checks
 
