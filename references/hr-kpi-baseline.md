@@ -10,7 +10,7 @@ how to calculate each one from Workday, and how to set a baseline before setting
 canonical home for the ids, names and formulas; dashboards, board packets and change requests
 cite the id. The report that supplies each KPI's numbers (business object, fields, prompts,
 schedule, audience, PII flag and small-cell rule) is specified in references/report-catalog.md
-("KPI Source Specs"), with the action reports `RPT-01` to `RPT-12`. Ids are never reused or
+("KPI Source Specs"), with the action reports `RPT-01` to `RPT-13`. Ids are never reused or
 renumbered; a new metric takes the next unused id.
 
 **Benchmarks:** this file does not publish industry benchmark numbers. Public-sector

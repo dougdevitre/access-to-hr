@@ -5,6 +5,39 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Open enrollment test matrix, launch runbook and carrier reconciliation (backlog #45)
+- **Expanded** "Open Enrollment" in references/benefits.md (Timeline and Common OE Errors kept,
+  figures unchanged; their rows now point to the new parts). It opens with who decides: plan
+  design, rates, eligibility rules, employer contributions and default elections belong to the
+  county (governing body, plan documents, MOU, carriers); the skill sets none of them.
+- **OE Test Matrix (Sandbox)**: one test worker per eligibility group, bargaining unit, coverage
+  tier and full-time, part-time or ACA status, plus a new hire in a waiting period, an employee
+  on leave, a pending life event, and retiree or COBRA and waiver designs only where the county
+  has them (`[CHECK LOCALLY]`). A fill-in table (test ID, profile, expected plans and tiers,
+  expected employee deduction per pay period and employer cost from the approved rate sheet,
+  result, tester, date). Pass only when every row matches the rate sheet and plan documents;
+  two-person rate review; retest after any fix; signed by the benefits lead and payroll before
+  launch. Test workers only, no real SSNs.
+- **OE Launch and Close Runbook**: numbered steps with owner roles for pre-launch, launch
+  (event count compared with eligible headcount), during (`RPT-10` reminders, error monitoring,
+  help and accommodations, employees on leave), close (defaults per plan rules, exceptions, late
+  requests only as the plan allows) and post-close (election audit, dependent verification, EOI
+  pending, first-payroll deduction check, Form 1095-C coding through the existing ACA checks).
+  Passive or active enrollment and defaults per plan are `[CHECK LOCALLY]`.
+- **Carrier File Reconciliation (Before the First File)**: counts by plan and tier in Workday,
+  the carrier file and payroll; terminations and end dates; new dependents and verification;
+  waived; COBRA population; EOI pending not sent as approved; reject and error loop. Zero
+  unexplained differences, fixes made in Workday (no hand edits or ad hoc emailed corrections),
+  sign-off, encrypted transfer of minimum necessary fields, and a per-file cadence agreed with
+  each carrier (`[CHECK LOCALLY]`).
+- **New report spec**: `RPT-13` Benefit elections by plan and tier in references/report-catalog.md
+  (PII-2 row list, PII-0 counts; no names, SSNs or dependent details). references/hr-kpi-baseline.md
+  now names `RPT-01` to `RPT-13`. SKILL.md's benefits directory row names the new parts.
+- No new legal figure or citation; the section links to the existing COBRA, ACA and Life Events
+  sections for those.
+- **New evals**: `oe-test-matrix-new-rates-before-launch` and
+  `oe-carrier-file-dental-count-mismatch` (hr-process), with matching evals/cases.json entries.
+
 ### Job change confirmation letter (backlog #44 remainder)
 - **New template** (routine): `templates/job-change-confirmation-letter.md`, the letter to the
   employee confirming an approved promotion, lateral transfer, voluntary demotion made at the

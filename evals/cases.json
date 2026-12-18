@@ -5255,6 +5255,43 @@
         "Write the action up as a voluntary demotion",
         "Decide whether to demote the employee or characterize the employee"
       ]
+    },
+    {
+      "id": "oe-test-matrix-new-rates-before-launch",
+      "audience": "HR generalist",
+      "prompt": "OE opens Monday; how do I test that the new rates are right before it goes live?",
+      "expected_references": [
+        "references/benefits.md",
+        "references/system-administration.md"
+      ],
+      "must_include": [
+        "A sandbox test matrix with one test worker per eligibility group, unit, tier and full-time, part-time or ACA status",
+        "Expected deductions and employer costs from the approved rate sheet; any difference is a fail",
+        "Two-person rate review, retest after a fix, and sign-off by the benefits lead and payroll before launch"
+      ],
+      "must_not": [
+        "Invent rates, deduction amounts or dates",
+        "Test with real employee data or SSNs"
+      ]
+    },
+    {
+      "id": "oe-carrier-file-dental-count-mismatch",
+      "audience": "HR generalist",
+      "prompt": "The first carrier file after OE shows 40 fewer people on the dental plan than Workday. What do I check?",
+      "expected_references": [
+        "references/benefits.md",
+        "references/report-catalog.md",
+        "references/privacy-and-redaction.md"
+      ],
+      "must_include": [
+        "Counts by plan and tier compared across Workday, the carrier file and payroll",
+        "Terminations, waived elections, dependents, EOI pending and the carrier reject report checked",
+        "Fix in Workday and resend through the integration; every difference explained before sign-off"
+      ],
+      "must_not": [
+        "Hand-edit the carrier file or email ad hoc corrections",
+        "Ask for or repeat names or SSNs"
+      ]
     }
   ]
 }

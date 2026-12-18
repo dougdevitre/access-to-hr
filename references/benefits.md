@@ -85,26 +85,174 @@ for measurement periods.
 
 ## Open Enrollment
 
+Plan design, rates, eligibility rules, employer contributions and default elections are the
+county's decisions (the governing body, the plan documents, the MOU and the carriers). This
+section helps HR test, run and reconcile them in Workday; it never sets them. Every rate in a
+test comes from the approved rate sheet, never from memory or an estimate.
+
 ### Timeline (Typical)
 
 | Weeks before OE | Task |
 |---|---|
 | 16–12 | Renewal from carriers; board approval of rates and plan changes |
-| 10–8 | Configure new plan year in Workday (sandbox first); update rates and eligibility rules |
-| 6 | Test elections for sample employees in each eligibility group |
+| 10–8 | Configure new plan year in Workday (sandbox first); update rates and eligibility rules. Pre-launch checks: "OE Launch and Close Runbook" below |
+| 6 | Test elections for sample employees in each eligibility group: build and run the "OE Test Matrix (Sandbox)" below and get it signed before launch |
 | 4 | Communications launch (see references/hr-communications.md) |
-| 0 | OE opens: Benefits > Open Enrollment event |
-| +2–3 | OE closes; non-completers default per plan rules. While OE is open, the benefits team sends private reminders from `RPT-10` (open enrollment non-completers; spec in references/report-catalog.md) |
-| +4 | Send carrier files; reconcile; confirm deductions for first pay period of new plan year |
+| 0 | OE opens: Benefits > Open Enrollment event. Launch steps and headcount check: "OE Launch and Close Runbook" |
+| +2–3 | OE closes; non-completers default per plan rules. While OE is open, the benefits team sends private reminders from `RPT-10` (open enrollment non-completers; spec in references/report-catalog.md). Close and post-close steps: "OE Launch and Close Runbook" |
+| +4 | Send carrier files; reconcile; confirm deductions for first pay period of new plan year. Reconcile before the first file goes out: "Carrier File Reconciliation (Before the First File)" |
 
 ### Common OE Errors
 
 | Error | Effect | Prevention |
 |---|---|---|
-| Rates entered for wrong coverage tier | Wrong deductions | Two-person rate review |
-| Eligibility rule excludes a bargaining unit | Employees can't enroll | Test one employee per unit |
-| Dependent verification not required | Ineligible dependents on plan | Require documents for new dependents |
-| Carrier file sent before corrections | Coverage mismatches | Reconcile before first file |
+| Rates entered for wrong coverage tier | Wrong deductions | Two-person rate review (in the test matrix below) |
+| Eligibility rule excludes a bargaining unit | Employees can't enroll | Test one employee per unit (a matrix row per unit) |
+| Dependent verification not required | Ineligible dependents on plan | Require documents for new dependents (checked in the reconciliation below) |
+| Carrier file sent before corrections | Coverage mismatches | Reconcile before first file ("Carrier File Reconciliation" below) |
+
+### OE Test Matrix (Sandbox)
+
+Run the matrix in the sandbox after the new plan year is configured and before the event is
+launched in production (references/system-administration.md, "Releases and Sandbox"). Use test
+workers only (for example "Test Worker A"), never a real person's data, and no real Social
+Security numbers: a sample record uses `[SSN]` or the test value the HRIS administrator assigns.
+Test data and results stay with the benefits team and HRIS (references/privacy-and-redaction.md).
+
+**How to build it.** One test worker per combination the county actually has. Not every
+combination exists; drop the ones the plan documents rule out and note why.
+
+- Each eligibility group (benefit group) in the plan documents
+- Each bargaining unit, and non-represented staff (premium share and plan design may be bargained)
+- Each coverage tier the plans offer (for example employee only, employee plus spouse, employee
+  plus children, family) `[CHECK LOCALLY: the tiers in the county's plans]`
+- Full-time and part-time, and each ACA status the county uses (full-time, variable-hour,
+  seasonal; see "ACA Employer Requirements" above and references/seasonal-temp-workforce.md)
+- A new hire still in the waiting period, if the plan has one `[CHECK LOCALLY: waiting period in the plan documents]`
+- An employee on leave (paid and unpaid), so the event reaches them and the deduction rule for
+  leave is right
+- An employee with a mid-year life event pending when OE launches ("Life Events" below)
+- A retiree or COBRA participant, only if the county administers their coverage in Workday
+- An employee in a waiver or opt-out cash design, only if the county offers one `[CHECK LOCALLY]`
+
+**Table template.** Fill one row per test worker. The expected figures come from the approved
+rate sheet and the plan documents, entered before the test is run.
+
+| Test ID | Profile (group, unit, tier, status) | Expected eligible plans | Expected tier choices | Expected employee deduction per pay period (approved rate sheet) | Expected employer cost | Result (pass or fail, and what differed) | Tester | Date |
+|---|---|---|---|---|---|---|---|---|
+| OE-01 | [ELIGIBILITY GROUP], [UNIT], [TIER], [FULL-TIME OR PART-TIME], [ACA STATUS] | [PLANS] | [TIERS] | [AMOUNT FROM RATE SHEET] | [AMOUNT FROM RATE SHEET] | [PASS OR FAIL] | [TESTER ROLE] | [DATE] |
+| OE-02 | [NEW HIRE IN WAITING PERIOD] | [PLANS] | [TIERS] | [AMOUNT FROM RATE SHEET] | [AMOUNT FROM RATE SHEET] | [PASS OR FAIL] | [TESTER ROLE] | [DATE] |
+| OE-03 | [EMPLOYEE ON LEAVE] | [PLANS] | [TIERS] | [AMOUNT FROM RATE SHEET] | [AMOUNT FROM RATE SHEET] | [PASS OR FAIL] | [TESTER ROLE] | [DATE] |
+
+**For each test worker, check:** the event reaches the worker (or correctly does not); only the
+eligible plans and tiers appear; the employee deduction per pay period and the employer cost
+match the rate sheet for that tier; a waived election produces no deduction; a default lands
+where the plan rules say; and a dependent added in the test asks for verification documents.
+
+**Pass rule and sign-off.**
+
+1. A row passes only when every expected item matches the approved rate sheet and the plan
+   documents. Any difference is a fail, however small.
+2. Two-person rate review: one person enters the rates, a second person checks every tier of
+   every plan against the rate sheet and initials it.
+3. After any fix, rerun the failed row and every row that uses the same plan, rate table or
+   eligibility rule.
+4. Sign-off: the benefits lead and payroll sign and date the matrix before launch. Keep it with
+   the release regression script (references/system-administration.md).
+
+### OE Launch and Close Runbook
+
+Owners are roles; the county assigns them `[CHECK LOCALLY: who fills each role]`. Dates for
+the event and the enrollment window come from the county's calendar `[CHECK LOCALLY]`.
+
+**Pre-launch**
+
+1. Benefits lead: plan year configured in production as tested, and the approved rates loaded
+   (same two-person review as the matrix).
+2. HRIS: eligibility rules match the plan documents and the MOU for each group and unit.
+3. HRIS: event dates, enrollment window, coverage begin date and the default rule for each plan
+   set: which plans carry over (passive) and which must be elected again (active), as the plan
+   documents say `[CHECK LOCALLY: passive or active enrollment, and the default, for each plan]`.
+4. Benefits lead and payroll: test matrix signed ("OE Test Matrix (Sandbox)" above).
+5. Communications lead: campaign ready (references/hr-communications.md, "Open Enrollment
+   Communication Campaign"), including how employees ask for help.
+6. Benefits lead: help desk staffed, with a script for common questions and a way to reach
+   employees without regular computer access.
+7. HRIS: security roles checked, so only the benefits team and HRIS can see elections
+   (references/system-administration.md, "Sensitive Data to Restrict").
+
+**Launch**
+
+8. HRIS: launch the Open Enrollment event (Benefits > Open Enrollment event) for the eligible
+   population.
+9. HRIS and benefits lead: compare the count of workers who received the event with the
+   eligible headcount by group and unit; explain every difference before announcing.
+10. Benefits lead: spot-check a few real events against the matrix (plans, tiers, costs shown).
+
+**During**
+
+11. Benefits team: private reminders to non-completers from `RPT-10`; department heads get
+    counts only (references/report-catalog.md).
+12. HRIS: monitor business process errors and integration events daily, and fix the source
+    data in Workday (references/system-administration.md, "Integration Error Routine").
+13. Benefits team: help employees who need it, including accommodations (alternate formats,
+    an interpreter, sit-down help) and employees on leave, who may need mailed materials.
+
+**Close**
+
+14. HRIS: close the enrollment window on the set date.
+15. Benefits lead: process defaults for non-completers per each plan's rules.
+16. Benefits lead: review exceptions (errors, incomplete events, unverified dependents).
+17. Benefits lead: accept late requests only as the plan rules allow, and record why; a
+    mid-year change follows "Life Events" below.
+
+**Post-close**
+
+18. Benefits team: run an election audit report (counts by plan and tier, waivers, defaults;
+    report spec `RPT-13` in references/report-catalog.md) and review outliers.
+19. Benefits team: follow up on dependent verification and on evidence of insurability (EOI)
+    still pending; pending EOI coverage stays pending until the carrier approves it.
+20. Benefits lead: reconcile before the first carrier file ("Carrier File Reconciliation"
+    below).
+21. Payroll and benefits: check deductions on the first payroll of the new plan year against
+    the elections and rate sheet (references/time-tracking-payroll.md, "Payroll Calendar
+    Essentials").
+22. Benefits lead: confirm new offers of coverage are coded for the next Form 1095-C ("Workday
+    ACA Setup Checks" above).
+
+### Carrier File Reconciliation (Before the First File)
+
+Run this before the first carrier file after OE goes out, and again whenever a file is rejected.
+Carrier files go through the benefits carrier integrations (references/vendor-hr-technology.md,
+"HR Technology Stack Map", and references/system-administration.md, "Integrations").
+
+| Check | Compare | What to look for |
+|---|---|---|
+| Counts by plan and tier | Workday elections (`RPT-13` counts) vs the carrier file vs payroll deductions | The same number of enrollees in each plan and tier in all three |
+| Terminations | Separated workers and dependents who aged out or lost eligibility | Coverage end dates match the plan rules; COBRA events started (see "COBRA" above) |
+| New dependents | Dependents added at OE | Verification status; unverified dependents handled as the plan rules say |
+| Waived | Workers who waived | Not on the carrier file; no deduction |
+| COBRA population | COBRA participants, if the county or its vendor sends them | On the right file with the right coverage |
+| EOI pending | Elections waiting on evidence of insurability | Not sent as approved; sent at the prior or pending amount as the carrier's rules say |
+| Rejects and errors | The carrier's error or reject report | Each reject logged, fixed in Workday, and resent; no hand edits to the file |
+
+**Rules**
+
+- **Zero unexplained differences.** Every count difference is explained and fixed, or
+  documented with the reason, before the file goes out.
+- **Fix in Workday, not in the file.** A correction made only in the carrier file is lost on the
+  next run and leaves Workday wrong.
+- **No ad hoc corrections.** Send corrections through the integration or the carrier's agreed
+  process, not by email.
+- **Sign-off.** The benefits lead signs the reconciliation, with payroll for the deduction
+  counts, before the first file goes out.
+- **File security.** Carrier files hold health plan enrollment and dependent data: send them
+  only by encrypted transfer, with only the fields the carrier needs, under a contract or
+  data-sharing agreement (and a business associate agreement where
+  references/vendor-hr-technology.md says one is needed). Never email a carrier file
+  (references/privacy-and-redaction.md, "Sharing Workday Output Safely").
+- **Ongoing.** After the first file, reconcile each file or on a set schedule
+  `[CHECK LOCALLY: reconciliation cadence agreed with each carrier]`.
 
 ---
 
