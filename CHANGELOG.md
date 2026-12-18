@@ -23,7 +23,12 @@ see when a rule or figure changed. Dates are when the change was made in this re
   own verified date). New tests: scripts/test/fact-index.test.mjs.
 - **New eval:** 82 (`fact-index-source-and-as-of-date-missouri-min-wage`) asks for the source
   and as-of date of the 2026 Missouri minimum wage; the answer cites the index's source URL and
-  verified date, labelled Missouri.
+  verified date, labelled Missouri. A test in fact-index.test.mjs fails when the eval's quoted
+  source or verified date no longer matches the ledger fact `mo-min-wage-15-2026`, so a
+  re-verification cannot leave the eval rewarding a stale as-of date.
+- **Docs:** the weekly fact-freshness issue now says to regenerate the index after updating
+  `verified_on`; CONTRIBUTING.md notes the link-check effect of index rows; the generator's
+  header records the size trade-off (no `claim` column, load only for source questions).
 - **Cleanup:** removed the one-time `"moved"` map (`states/kansas.md` <- `references/kansas-specific.md`)
   from facts/unledgered-baseline.json; main already has the moved entries, so the pair was
   stale. The generic move support in scan-unledgered.mjs stays. No baseline entry changed.

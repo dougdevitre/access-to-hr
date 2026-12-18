@@ -129,7 +129,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-county-budget-transfer-50-630 | RSMo 50.630 | https://revisor.mo.gov/main/OneSection.aspx?section=50.630 | 2026-12-18 |
 | sunshine-610-020-meeting-notice-24-hours | RSMo 610.020 | https://revisor.mo.gov/main/OneSection.aspx?section=610.020 | 2026-12-18 |
 
-### Missouri (MO): Kansas state law file (states/kansas.md)
+### Missouri (MO): Kansas state file (comparisons) (states/kansas.md)
 
 | Missouri (MO) fact | Value | Source | Verified |
 |---|---|---|---|
@@ -176,77 +176,6 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-eligible-adult-reporters-192-2405 | RSMo 192.2405.1 | https://revisor.mo.gov/main/OneSection.aspx?section=192.2405 | 2026-12-17 |
 | mo-facility-resident-reporters-198070 | RSMo 198.070.1 | https://revisor.mo.gov/main/OneSection.aspx?section=198.070 | 2026-12-17 |
 | mo-failure-report-elder-565188 | RSMo 565.188 | https://revisor.mo.gov/main/OneSection.aspx?section=565.188 | 2026-12-17 |
-
-### Missouri (MO): Missouri state law file (states/missouri.md)
-
-| Missouri (MO) fact | Value | Source | Verified |
-|---|---|---|---|
-| flsa-public-agency-volunteer-203e4 | 29 U.S.C. 203(e)(4) | https://www.govinfo.gov/link/uscode/29/203?link-type=html | 2026-12-17 |
-| lagers-early-retirement-statutory | within 5 years of that age, reduced by 0.5% per month early | https://revisor.mo.gov/main/OneSection.aspx?section=70.670 | 2026-12-17 |
-| lagers-rsmo-70-600-definitions | RSMo 70.600 | https://revisor.mo.gov/main/OneSection.aspx?section=70.600 | 2026-12-17 |
-| lagers-rsmo-70-631-public-safety-election | RSMo 70.631 | https://revisor.mo.gov/main/OneSection.aspx?section=70.631 | 2026-12-17 |
-| lagers-rsmo-70-646-rule-of-80 | RSMo 70.646 | https://revisor.mo.gov/main/OneSection.aspx?section=70.646 | 2026-12-17 |
-| mhra-right-to-sue-timing | Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery) | https://revisor.mo.gov/main/OneSection.aspx?section=213.111 | 2026-12-17 |
-| mhra-rsmo-213 | Human Rights Act (MHRA, RSMo Chapter 213) | https://revisor.mo.gov/main/OneChapter.aspx?chapter=213 | 2026-12-17 |
-| mo-const-medical-marijuana-employment-xiv | art. XIV, §1.7(15) | https://revisor.mo.gov/main/OneSection.aspx?section=XIV%20%20%20%201&constit=y | 2026-12-18 |
-| mo-const-nepotism-vii-6 | art. VII, §6 | https://revisor.mo.gov/main/OneSection.aspx?section=VII%20%20%20%206&constit=y | 2026-12-18 |
-| mo-const-officer-pay-vii-13 | art. VII, §13 | https://revisor.mo.gov/main/OneSection.aspx?section=VII%20%20%20%2013&constit=y | 2026-12-18 |
-| mo-county-temp-pay-min-wage | must meet $15.00 per hour | https://revisor.mo.gov/main/OneSection.aspx?section=290.517 | 2026-12-17 |
-| mo-crime-victim-leave | RSMo 595.209.1(14) | https://revisor.mo.gov/main/OneSection.aspx?section=595.209 | 2026-12-18 |
-| mo-dolir-agency | Missouri Department of Labor and Industrial Relations | https://labor.mo.gov/faq/topic/minimum-wage | 2026-12-17 |
-| mo-everify-contractor-affidavit | on county contracts or grants over $5,000 | https://revisor.mo.gov/main/OneSection.aspx?section=285.530 | 2026-12-17 |
-| mo-everify-retain-verification-report | RSMo 285.530.4 | https://revisor.mo.gov/main/OneSection.aspx?section=285.530 | 2026-12-17 |
-| mo-final-pay-60-day-penalty | for up to **60 days** | https://revisor.mo.gov/main/OneSection.aspx?section=290.110 | 2026-12-17 |
-| mo-final-pay-discharge-due | Wages are due at the time of termination. | https://revisor.mo.gov/main/OneSection.aspx?section=290.110 | 2026-12-17 |
-| mo-final-pay-resignation-no-deadline | Missouri law has no specific deadline | https://revisor.mo.gov/main/OneSection.aspx?section=290.110 | 2026-12-17 |
-| mo-final-pay-seven-day-response | within **seven days** of the request | https://revisor.mo.gov/main/OneSection.aspx?section=290.110 | 2026-12-17 |
-| mo-firearms-county-buildings-571107 | RSMo 571.107.1 | https://revisor.mo.gov/main/OneSection.aspx?section=571.107 | 2026-12-18 |
-| mo-firearms-preemption-21750 | RSMo 21.750 | https://revisor.mo.gov/main/OneSection.aspx?section=21.750 | 2026-12-18 |
-| mo-jury-service | RSMo 494.460 | https://revisor.mo.gov/main/OneSection.aspx?section=494.460 | 2026-12-18 |
-| mo-laws-effective-aug-28 | new laws usually take effect August 28 | https://revisor.mo.gov/main/OneSection.aspx?section=III%20%20%2029&constit=y | 2026-12-17 |
-| mo-learner-amusement-recreation-90-working-days | ninety working days (RSMo 290.500(5)) | https://revisor.mo.gov/main/OneSection.aspx?section=290.500 | 2026-12-18 |
-| mo-military-leave | 160 hours per federal fiscal year | https://revisor.mo.gov/main/OneSection.aspx?section=105.270 | 2026-12-18 |
-| mo-min-wage-cpi-repealed | HB 567 (2025) removed the annual Consumer Price Index adjustment | https://labor.mo.gov/news/press-releases/minimum-wage-increases-1500-hour-2026 | 2026-12-17 |
-| mo-min-wage-learner-apprentice | RSMo 290.517 | https://revisor.mo.gov/main/OneSection.aspx?section=290.517 | 2026-12-17 |
-| mo-min-wage-small-retail-exemption | annual gross sales or business done under $500,000 | https://revisor.mo.gov/main/OneSection.aspx?section=290.500 | 2026-12-17 |
-| mo-new-hire-penalty | fine up to $25 for each failure to report (RSMo 285.302) | https://revisor.mo.gov/main/OneSection.aspx?section=285.302 | 2026-12-17 |
-| mo-new-hire-rehire-w4 | Missouri DSS new hire FAQ | https://missouriemployer.dss.mo.gov/Help/FAQs.htm | 2026-12-18 |
-| mo-new-hire-statutes | RSMo 285.300–285.308 and 42 U.S.C. 653a | https://revisor.mo.gov/main/OneSection.aspx?section=285.300 | 2026-12-17 |
-| mo-new-hire-w4-reportable | Every newly hired employee (each must complete a W-4 or equivalent form) must be reported. | https://revisor.mo.gov/main/OneSection.aspx?section=285.300 | 2026-12-17 |
-| mo-no-state-break-law | There are no state laws regarding breaks or lunch periods. | https://labor.mo.gov/faq/topic/wages-hours-dismissal-rights | 2026-12-18 |
-| mo-no-state-wage-collection | The state does not collect wages for individuals | https://labor.mo.gov/dls/general | 2026-12-17 |
-| mo-off-duty-tobacco-290-145 | RSMo 290.145 | https://revisor.mo.gov/main/OneSection.aspx?section=290.145 | 2026-12-18 |
-| mo-pay-frequency-290-080 | RSMo 290.080 | https://revisor.mo.gov/main/OneSection.aspx?section=290.080 | 2026-12-18 |
-| mo-prop-a-paid-sick-created | Proposition A (2024) created a state earned paid sick time requirement. | https://revisor.mo.gov/main/PageSelect.aspx?section=290.600&bid=54968 | 2026-12-17 |
-| mo-public-holidays-9-010 | RSMo 9.010 | https://revisor.mo.gov/main/OneSection.aspx?section=9.010 | 2026-12-18 |
-| mo-public-place-smoking-191-767 | RSMo 191.767.1 | https://revisor.mo.gov/main/OneSection.aspx?section=191.767 | 2026-12-18 |
-| mo-reference-requests-290152 | RSMo 290.152 | https://revisor.mo.gov/main/OneSection.aspx?section=290.152 | 2026-12-18 |
-| mo-salary-commission-50333 | RSMo 50.333 | https://revisor.mo.gov/main/OneSection.aspx?section=50.333 | 2026-12-18 |
-| mo-service-letter-90-days | **at least 90 days** | https://revisor.mo.gov/main/OneSection.aspx?section=290.140 | 2026-12-17 |
-| mo-service-letter-certified-mail-contents | or more employees** may request, by certified mail | https://revisor.mo.gov/main/OneSection.aspx?section=290.140 | 2026-12-17 |
-| mo-service-letter-corporation-7 | for a **corporation** with **seven | https://revisor.mo.gov/main/OneSection.aspx?section=290.140 | 2026-12-17 |
-| mo-service-letter-response-deadline | the employer **45 days** after receipt to respond | https://revisor.mo.gov/main/OneSection.aspx?section=290.140 | 2026-12-17 |
-| mo-service-letter-statute | Service Letter (RSMo 290.140) | https://revisor.mo.gov/main/OneSection.aspx?section=290.140 | 2026-12-17 |
-| mo-small-claims-limit | (small claims up to $5,000, exclusive of interest and costs) | https://revisor.mo.gov/main/OneSection.aspx?section=482.305 | 2026-12-17 |
-| mo-tipped-wage | At least half the minimum wage ($7.50/hour) plus tips | https://labor.mo.gov/faq/topic/minimum-wage | 2026-12-17 |
-| mo-vessa | employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period | https://revisor.mo.gov/main/OneSection.aspx?section=285.630 | 2026-12-17 |
-| mo-vessa-covers-political-subdivisions | RSMo 285.625 | https://revisor.mo.gov/main/OneSection.aspx?section=285.625 | 2026-12-18 |
-| mo-vessa-health-coverage | RSMo 285.635 | https://revisor.mo.gov/main/OneSection.aspx?section=285.635 | 2026-12-17 |
-| mo-vessa-qualifying-purposes | RSMo 285.630.1 | https://revisor.mo.gov/main/OneSection.aspx?section=285.630 | 2026-12-18 |
-| mo-vessa-restoration | RSMo 285.630.8 | https://revisor.mo.gov/main/OneSection.aspx?section=285.630 | 2026-12-17 |
-| mo-vessa-safety-accommodations | RSMo 285.650 | https://revisor.mo.gov/main/OneSection.aspx?section=285.650 | 2026-12-17 |
-| mo-voting-leave | RSMo 115.639: three hours off while the polls are open | https://revisor.mo.gov/main/OneSection.aspx?section=115.639 | 2026-12-18 |
-| mo-whistleblower-ahc-appeal-state-employees | RSMo 105.055.5 | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
-| mo-whistleblower-auditor-90-days | RSMo 105.055.8 | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
-| mo-whistleblower-civil-action-one-year | RSMo 105.055.7 | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
-| mo-whistleblower-disciplinary-action-definition | RSMo 105.055.1(1) | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
-| mo-whistleblower-limits-105-055-4 | RSMo 105.055.4(4) | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
-| mo-whistleblower-no-notice-discuss-auditor | RSMo 105.055.2, 105.055.3 | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
-| mo-whistleblower-posting | RSMo 105.055.6 | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
-| sunshine-610-021-3-closed-meetings | § 610.021(3) | https://revisor.mo.gov/main/OneSection.aspx?section=610.021 | 2026-12-18 |
-| sunshine-610-026-copy-fees | ten cents per page | https://revisor.mo.gov/main/OneSection.aspx?section=610.026 | 2026-12-17 |
-| sunshine-closed-vote-72-hours | within **72 hours of the close of the meeting** | https://revisor.mo.gov/main/OneSection.aspx?section=610.021 | 2026-12-17 |
-| sunshine-denial-statement-610-023-4 | no later than the end of the third business day after that request is received | https://revisor.mo.gov/main/OneSection.aspx?section=610.023 | 2026-12-17 |
 
 ### Missouri (MO): Offboarding, separation, final pay (references/offboarding-separation.md)
 
@@ -383,6 +312,77 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-work-certificate-issuers | RSMo 294.045 | https://revisor.mo.gov/main/OneSection.aspx?section=294.045 | 2026-12-17 |
 | mo-work-certificate-statement-of-intent | statement of intention to employ | https://revisor.mo.gov/main/OneSection.aspx?section=294.051 | 2026-12-18 |
 | mo-work-permit | Work certificates are required for 14–15 year olds (RSMo 294.024; separate school-term and summer certificates). | https://labor.mo.gov/youth-employment | 2026-12-17 |
+
+### Missouri (MO): State law file (states/missouri.md)
+
+| Missouri (MO) fact | Value | Source | Verified |
+|---|---|---|---|
+| flsa-public-agency-volunteer-203e4 | 29 U.S.C. 203(e)(4) | https://www.govinfo.gov/link/uscode/29/203?link-type=html | 2026-12-17 |
+| lagers-early-retirement-statutory | within 5 years of that age, reduced by 0.5% per month early | https://revisor.mo.gov/main/OneSection.aspx?section=70.670 | 2026-12-17 |
+| lagers-rsmo-70-600-definitions | RSMo 70.600 | https://revisor.mo.gov/main/OneSection.aspx?section=70.600 | 2026-12-17 |
+| lagers-rsmo-70-631-public-safety-election | RSMo 70.631 | https://revisor.mo.gov/main/OneSection.aspx?section=70.631 | 2026-12-17 |
+| lagers-rsmo-70-646-rule-of-80 | RSMo 70.646 | https://revisor.mo.gov/main/OneSection.aspx?section=70.646 | 2026-12-17 |
+| mhra-right-to-sue-timing | Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery) | https://revisor.mo.gov/main/OneSection.aspx?section=213.111 | 2026-12-17 |
+| mhra-rsmo-213 | Human Rights Act (MHRA, RSMo Chapter 213) | https://revisor.mo.gov/main/OneChapter.aspx?chapter=213 | 2026-12-17 |
+| mo-const-medical-marijuana-employment-xiv | art. XIV, §1.7(15) | https://revisor.mo.gov/main/OneSection.aspx?section=XIV%20%20%20%201&constit=y | 2026-12-18 |
+| mo-const-nepotism-vii-6 | art. VII, §6 | https://revisor.mo.gov/main/OneSection.aspx?section=VII%20%20%20%206&constit=y | 2026-12-18 |
+| mo-const-officer-pay-vii-13 | art. VII, §13 | https://revisor.mo.gov/main/OneSection.aspx?section=VII%20%20%20%2013&constit=y | 2026-12-18 |
+| mo-county-temp-pay-min-wage | must meet $15.00 per hour | https://revisor.mo.gov/main/OneSection.aspx?section=290.517 | 2026-12-17 |
+| mo-crime-victim-leave | RSMo 595.209.1(14) | https://revisor.mo.gov/main/OneSection.aspx?section=595.209 | 2026-12-18 |
+| mo-dolir-agency | Missouri Department of Labor and Industrial Relations | https://labor.mo.gov/faq/topic/minimum-wage | 2026-12-17 |
+| mo-everify-contractor-affidavit | on county contracts or grants over $5,000 | https://revisor.mo.gov/main/OneSection.aspx?section=285.530 | 2026-12-17 |
+| mo-everify-retain-verification-report | RSMo 285.530.4 | https://revisor.mo.gov/main/OneSection.aspx?section=285.530 | 2026-12-17 |
+| mo-final-pay-60-day-penalty | for up to **60 days** | https://revisor.mo.gov/main/OneSection.aspx?section=290.110 | 2026-12-17 |
+| mo-final-pay-discharge-due | Wages are due at the time of termination. | https://revisor.mo.gov/main/OneSection.aspx?section=290.110 | 2026-12-17 |
+| mo-final-pay-resignation-no-deadline | Missouri law has no specific deadline | https://revisor.mo.gov/main/OneSection.aspx?section=290.110 | 2026-12-17 |
+| mo-final-pay-seven-day-response | within **seven days** of the request | https://revisor.mo.gov/main/OneSection.aspx?section=290.110 | 2026-12-17 |
+| mo-firearms-county-buildings-571107 | RSMo 571.107.1 | https://revisor.mo.gov/main/OneSection.aspx?section=571.107 | 2026-12-18 |
+| mo-firearms-preemption-21750 | RSMo 21.750 | https://revisor.mo.gov/main/OneSection.aspx?section=21.750 | 2026-12-18 |
+| mo-jury-service | RSMo 494.460 | https://revisor.mo.gov/main/OneSection.aspx?section=494.460 | 2026-12-18 |
+| mo-laws-effective-aug-28 | new laws usually take effect August 28 | https://revisor.mo.gov/main/OneSection.aspx?section=III%20%20%2029&constit=y | 2026-12-17 |
+| mo-learner-amusement-recreation-90-working-days | ninety working days (RSMo 290.500(5)) | https://revisor.mo.gov/main/OneSection.aspx?section=290.500 | 2026-12-18 |
+| mo-military-leave | 160 hours per federal fiscal year | https://revisor.mo.gov/main/OneSection.aspx?section=105.270 | 2026-12-18 |
+| mo-min-wage-cpi-repealed | HB 567 (2025) removed the annual Consumer Price Index adjustment | https://labor.mo.gov/news/press-releases/minimum-wage-increases-1500-hour-2026 | 2026-12-17 |
+| mo-min-wage-learner-apprentice | RSMo 290.517 | https://revisor.mo.gov/main/OneSection.aspx?section=290.517 | 2026-12-17 |
+| mo-min-wage-small-retail-exemption | annual gross sales or business done under $500,000 | https://revisor.mo.gov/main/OneSection.aspx?section=290.500 | 2026-12-17 |
+| mo-new-hire-penalty | fine up to $25 for each failure to report (RSMo 285.302) | https://revisor.mo.gov/main/OneSection.aspx?section=285.302 | 2026-12-17 |
+| mo-new-hire-rehire-w4 | Missouri DSS new hire FAQ | https://missouriemployer.dss.mo.gov/Help/FAQs.htm | 2026-12-18 |
+| mo-new-hire-statutes | RSMo 285.300–285.308 and 42 U.S.C. 653a | https://revisor.mo.gov/main/OneSection.aspx?section=285.300 | 2026-12-17 |
+| mo-new-hire-w4-reportable | Every newly hired employee (each must complete a W-4 or equivalent form) must be reported. | https://revisor.mo.gov/main/OneSection.aspx?section=285.300 | 2026-12-17 |
+| mo-no-state-break-law | There are no state laws regarding breaks or lunch periods. | https://labor.mo.gov/faq/topic/wages-hours-dismissal-rights | 2026-12-18 |
+| mo-no-state-wage-collection | The state does not collect wages for individuals | https://labor.mo.gov/dls/general | 2026-12-17 |
+| mo-off-duty-tobacco-290-145 | RSMo 290.145 | https://revisor.mo.gov/main/OneSection.aspx?section=290.145 | 2026-12-18 |
+| mo-pay-frequency-290-080 | RSMo 290.080 | https://revisor.mo.gov/main/OneSection.aspx?section=290.080 | 2026-12-18 |
+| mo-prop-a-paid-sick-created | Proposition A (2024) created a state earned paid sick time requirement. | https://revisor.mo.gov/main/PageSelect.aspx?section=290.600&bid=54968 | 2026-12-17 |
+| mo-public-holidays-9-010 | RSMo 9.010 | https://revisor.mo.gov/main/OneSection.aspx?section=9.010 | 2026-12-18 |
+| mo-public-place-smoking-191-767 | RSMo 191.767.1 | https://revisor.mo.gov/main/OneSection.aspx?section=191.767 | 2026-12-18 |
+| mo-reference-requests-290152 | RSMo 290.152 | https://revisor.mo.gov/main/OneSection.aspx?section=290.152 | 2026-12-18 |
+| mo-salary-commission-50333 | RSMo 50.333 | https://revisor.mo.gov/main/OneSection.aspx?section=50.333 | 2026-12-18 |
+| mo-service-letter-90-days | **at least 90 days** | https://revisor.mo.gov/main/OneSection.aspx?section=290.140 | 2026-12-17 |
+| mo-service-letter-certified-mail-contents | or more employees** may request, by certified mail | https://revisor.mo.gov/main/OneSection.aspx?section=290.140 | 2026-12-17 |
+| mo-service-letter-corporation-7 | for a **corporation** with **seven | https://revisor.mo.gov/main/OneSection.aspx?section=290.140 | 2026-12-17 |
+| mo-service-letter-response-deadline | the employer **45 days** after receipt to respond | https://revisor.mo.gov/main/OneSection.aspx?section=290.140 | 2026-12-17 |
+| mo-service-letter-statute | Service Letter (RSMo 290.140) | https://revisor.mo.gov/main/OneSection.aspx?section=290.140 | 2026-12-17 |
+| mo-small-claims-limit | (small claims up to $5,000, exclusive of interest and costs) | https://revisor.mo.gov/main/OneSection.aspx?section=482.305 | 2026-12-17 |
+| mo-tipped-wage | At least half the minimum wage ($7.50/hour) plus tips | https://labor.mo.gov/faq/topic/minimum-wage | 2026-12-17 |
+| mo-vessa | employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period | https://revisor.mo.gov/main/OneSection.aspx?section=285.630 | 2026-12-17 |
+| mo-vessa-covers-political-subdivisions | RSMo 285.625 | https://revisor.mo.gov/main/OneSection.aspx?section=285.625 | 2026-12-18 |
+| mo-vessa-health-coverage | RSMo 285.635 | https://revisor.mo.gov/main/OneSection.aspx?section=285.635 | 2026-12-17 |
+| mo-vessa-qualifying-purposes | RSMo 285.630.1 | https://revisor.mo.gov/main/OneSection.aspx?section=285.630 | 2026-12-18 |
+| mo-vessa-restoration | RSMo 285.630.8 | https://revisor.mo.gov/main/OneSection.aspx?section=285.630 | 2026-12-17 |
+| mo-vessa-safety-accommodations | RSMo 285.650 | https://revisor.mo.gov/main/OneSection.aspx?section=285.650 | 2026-12-17 |
+| mo-voting-leave | RSMo 115.639: three hours off while the polls are open | https://revisor.mo.gov/main/OneSection.aspx?section=115.639 | 2026-12-18 |
+| mo-whistleblower-ahc-appeal-state-employees | RSMo 105.055.5 | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
+| mo-whistleblower-auditor-90-days | RSMo 105.055.8 | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
+| mo-whistleblower-civil-action-one-year | RSMo 105.055.7 | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
+| mo-whistleblower-disciplinary-action-definition | RSMo 105.055.1(1) | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
+| mo-whistleblower-limits-105-055-4 | RSMo 105.055.4(4) | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
+| mo-whistleblower-no-notice-discuss-auditor | RSMo 105.055.2, 105.055.3 | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
+| mo-whistleblower-posting | RSMo 105.055.6 | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
+| sunshine-610-021-3-closed-meetings | § 610.021(3) | https://revisor.mo.gov/main/OneSection.aspx?section=610.021 | 2026-12-18 |
+| sunshine-610-026-copy-fees | ten cents per page | https://revisor.mo.gov/main/OneSection.aspx?section=610.026 | 2026-12-17 |
+| sunshine-closed-vote-72-hours | within **72 hours of the close of the meeting** | https://revisor.mo.gov/main/OneSection.aspx?section=610.021 | 2026-12-17 |
+| sunshine-denial-statement-610-023-4 | no later than the end of the third business day after that request is received | https://revisor.mo.gov/main/OneSection.aspx?section=610.023 | 2026-12-17 |
 
 ### Missouri (MO): Vendor management and HR technology (references/vendor-hr-technology.md)
 
@@ -662,16 +662,6 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | pwfa-effective-date | effective June 27, 2023 | https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act | 2026-12-17 |
 | userra | Reemployment rights | https://www.dol.gov/agencies/vets/programs/userra/aboutuserra | 2026-12-18 |
 
-### Federal (US): Missouri state law file (states/missouri.md)
-
-| Federal (US) fact | Value | Source | Verified |
-|---|---|---|---|
-| dot-mro-no-medical-marijuana-negative-40151e | 49 CFR 40.151(e) | https://www.govinfo.gov/link/cfr/49/40?sectionnum=151&year=mostrecent | 2026-12-18 |
-| everify-supplements-i9 | ## Missouri — E-Verify for Public Employers | https://www.e-verify.gov/faq/does-e-verify-replace-form-i-9-employment-eligibility-verification | 2026-12-17 |
-| fed-new-hire-20-day-floor | 20 days (federal maximum; 42 U.S.C. 653a(b)(2)(A)) | https://www.govinfo.gov/content/pkg/USCODE-2023-title42/html/USCODE-2023-title42-chap7-subchapIV-partD-sec653a.htm | 2026-12-17 |
-| fed-no-paid-sick-required | None required | https://www.dol.gov/general/topic/workhours/sickleave | 2026-12-17 |
-| flsa-exempt-jury-witness-deduction | 29 CFR 541.602(b)(3) | https://www.govinfo.gov/link/cfr/29/541?sectionnum=602&year=mostrecent | 2026-12-18 |
-
 ### Federal (US): Offboarding, separation, final pay (references/offboarding-separation.md)
 
 | Federal (US) fact | Value | Source | Verified |
@@ -803,6 +793,16 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | summer-youth-ages | youth (typically ages 14–24 if WIOA-funded: in-school 14–21, out-of-school 16–24), often | https://www.govinfo.gov/content/pkg/CFR-2025-title20-vol4/pdf/CFR-2025-title20-vol4-sec681-210.pdf | 2026-12-17 |
 | unpaid-internships | Public agency internships can generally be unpaid if the intern volunteers without expectation of compensation and is not already employed by the agency to do the same type of work (FLSA public-agency volunteer rule, 29 U.S.C. 203(e)(4); DOL Fact Sheet #71, fn. 1). Academic credit helps but is not required. | https://www.dol.gov/agencies/whd/fact-sheets/71-flsa-internships | 2026-12-17 |
 | wioa-youth-funds | WIOA Youth Formula funds | https://www.govinfo.gov/content/pkg/CFR-2025-title20-vol4/pdf/CFR-2025-title20-vol4-sec681-460.pdf | 2026-12-17 |
+
+### Federal (US): State law file (states/missouri.md)
+
+| Federal (US) fact | Value | Source | Verified |
+|---|---|---|---|
+| dot-mro-no-medical-marijuana-negative-40151e | 49 CFR 40.151(e) | https://www.govinfo.gov/link/cfr/49/40?sectionnum=151&year=mostrecent | 2026-12-18 |
+| everify-supplements-i9 | ## Missouri — E-Verify for Public Employers | https://www.e-verify.gov/faq/does-e-verify-replace-form-i-9-employment-eligibility-verification | 2026-12-17 |
+| fed-new-hire-20-day-floor | 20 days (federal maximum; 42 U.S.C. 653a(b)(2)(A)) | https://www.govinfo.gov/content/pkg/USCODE-2023-title42/html/USCODE-2023-title42-chap7-subchapIV-partD-sec653a.htm | 2026-12-17 |
+| fed-no-paid-sick-required | None required | https://www.dol.gov/general/topic/workhours/sickleave | 2026-12-17 |
+| flsa-exempt-jury-witness-deduction | 29 CFR 541.602(b)(3) | https://www.govinfo.gov/link/cfr/29/541?sectionnum=602&year=mostrecent | 2026-12-18 |
 
 ### Federal (US): Time tracking, FLSA, payroll (references/time-tracking-payroll.md)
 

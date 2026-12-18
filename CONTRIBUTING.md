@@ -57,7 +57,11 @@ corrections to facts are the most valuable contribution.
     `references/fact-index.md` (the packaged index of each fact's value, source and verified
     date). Never edit it by hand: CI runs `--check` and fails when it differs from the ledger.
     The index is skipped by `scan-unledgered.mjs` (it is the ledger itself, so every number in
-    it is ledgered by construction); don't add it to any fact's `files`.
+    it is ledgered by construction); don't add it to any fact's `files`. Because every
+    ledger edit changes index rows, the pull-request link check re-checks the source URL of
+    each fact you touch (a bulk re-verification re-checks many URLs; that check is not
+    required, so slow hosts only add noise). In return, the monthly link check covers
+    sources that appear only in the ledger.
 12. **No new unledgered numbers.** `scripts/scan-unledgered.mjs` reads every dollar amount,
     deadline ("15 calendar days", "within 24 hours", "at least 3 years", "thirty (30) days"),
     RSMo / CFR / U.S.C. citation and phone number in SKILL.md, `references/`, `states/`, `templates/` and

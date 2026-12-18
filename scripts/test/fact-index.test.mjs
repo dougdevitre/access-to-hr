@@ -177,3 +177,31 @@ test("--check passes on a fresh build and fails on drift, a hand edit or a missi
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+// Eval 82 (and its case in evals/cases.json) quotes the source and verified
+// date of one ledger fact. Dates are not scanned by scan-unledgered.mjs, so
+// without this test a re-verification would regenerate the index, keep CI
+// green, and leave the eval rewarding a stale as-of date. When this fails,
+// update the eval text to the fact's current source and verified_on.
+test("eval 82 quotes the current source and verified date of its ledger fact", () => {
+  const FACT_ID = "mo-min-wage-15-2026";
+  const f = ledger.facts.find((x) => x.id === FACT_ID);
+  assert.ok(f, `${FACT_ID} is in the ledger`);
+  const evals = JSON.parse(readFileSync(new URL("evals/evals.json", root), "utf8"));
+  const cases = JSON.parse(readFileSync(new URL("evals/cases.json", root), "utf8"));
+  const ev = evals.evals.find((e) => e.id === 82);
+  assert.ok(ev, "eval 82 exists");
+  const c = cases.cases.find((x) => x.id === ev.name);
+  assert.ok(c, `case ${ev.name} exists`);
+  const evalText = [ev.expected_output, ...ev.expectations].join("\n");
+  const caseText = c.must_include.join("\n");
+  for (const [what, value] of [["verified_on", f.verified_on], ["source", f.source]]) {
+    assert.ok(ev.expected_output.includes(value), `eval 82 expected_output has the ledger ${what} ${value}`);
+    assert.ok(caseText.includes(value), `case ${ev.name} must_include has the ledger ${what} ${value}`);
+  }
+  assert.ok(ev.expectations.some((x) => x.includes(f.verified_on)), "an eval 82 expectation has the ledger verified_on");
+  // No other date in the eval text that could be a stale as-of date.
+  for (const d of (ev.expected_output + "\n" + evalText + "\n" + caseText).match(/\d{4}-\d{2}-\d{2}/g) ?? []) {
+    assert.equal(d, f.verified_on, `eval 82 / its case quote no date other than the ledger's verified_on (found ${d})`);
+  }
+});

@@ -26,6 +26,15 @@
 // Table cells collapse whitespace and escape "|" as "\|", so a value that
 // quotes a table row cannot break the index table.
 //
+// Size trade-off: the index is the largest reference file (about 110 KB, most
+// of it source URLs), so SKILL.md loads it only for a source, citation or
+// as-of question; ordinary answers never pay for it. The ledger's `claim`
+// column is left out on purpose: the claims would more than double the file.
+// The value column is the ledger's `match` text, which can be a fragment
+// (e.g. "(RSMo Chapter 287)"); read it together with the fact id. If the size
+// becomes a problem, split the index by jurisdiction (one file per section)
+// and have SKILL.md load only the relevant one.
+//
 // The index repeats every ledger value on purpose. It is derived from the
 // ledger, so every number in it is ledgered by construction, and
 // scripts/scan-unledgered.mjs skips it (INDEX_PATH) rather than listing it in
@@ -116,8 +125,8 @@ export const TOPIC_NAMES = {
   "references/vendor-hr-technology.md": "Vendor management and HR technology",
   "references/workers-compensation.md": "Workers' compensation and OSHA",
   "references/workforce-planning.md": "Workforce planning and succession",
-  "states/missouri.md": "Missouri state law file",
-  "states/kansas.md": "Kansas state law file",
+  "states/missouri.md": "State law file",
+  "states/kansas.md": "Kansas state file (comparisons)",
 };
 
 // "templates/board-memo-new-position.md" -> "Board memo new position".
