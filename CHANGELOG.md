@@ -5,6 +5,22 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Job aids: review fixes (backlog #56)
+- **First day (Form I-9):** the Day 1 aid now says HR examines documents within 3 business
+  days of the first day of employment, or on the first day if the job lasts less than 3
+  business days (one-day election workers, for example), and no longer says "see the
+  originals", which conflicted with the remote alternative procedure.
+- **Separation checklist:** managers hand over open work and files but never collect anyone's
+  passwords; IT changes shared-account passwords, and access ends right away for criminal
+  justice systems. Notes for HR point to the Missouri peace officer departure notice.
+- **Missouri injury card:** a county that self-insures without a TPA files the Division report
+  itself (RSMo 287.380.1, re-read on revisor.mo.gov; both ledger facts now record that date).
+- **FMLA intake:** the 1,250 hours are counted in the 12 months before the leave starts, and
+  the rights and responsibilities notice is shown as part of WH-381.
+- **Checks:** the job-aid path lint matches whole documented paths only (no truncated pieces)
+  and flags menu paths in the printed aid that are not in backticks. Evals 76–77 cover the
+  short-job I-9 rule and shared-account passwords.
+
 ### Printable job aids (backlog #56)
 New `templates/job-aids/` folder with seven printable one-page job aids: manager time-off
 approval and timesheet approval (desktop and mobile), starting a job requisition, a new hire's

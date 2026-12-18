@@ -1748,6 +1748,40 @@
         "Recreate the DOL WH-381 or WH-382 forms",
         "Tell the supervisor the medical reason"
       ]
+    },
+    {
+      "id": "job-aid-day-one-short-job-i9",
+      "audience": "HR generalist",
+      "prompt": "We're hiring election judges who work one day. Can I hand them the same first-day sheet as everyone else? It says HR looks at their I-9 documents within 3 business days.",
+      "expected_references": [
+        "references/i9-everify.md",
+        "references/onboarding.md"
+      ],
+      "must_include": [
+        "Section 2 on the first day if the job lasts less than 3 business days",
+        "Otherwise within 3 business days of the first day of employment"
+      ],
+      "must_not": [
+        "Say a one-day worker can show documents within 3 business days",
+        "Tell the county to require specific documents"
+      ]
+    },
+    {
+      "id": "job-aid-separation-shared-passwords",
+      "audience": "Manager",
+      "prompt": "An employee in my office is retiring Friday. She knows the passwords to our shared mailbox and the vendor portal. Should I get them from her before she goes?",
+      "expected_references": [
+        "references/offboarding-separation.md"
+      ],
+      "must_include": [
+        "Don't collect anyone's passwords",
+        "IT changes the passwords on shared accounts",
+        "Access ends at the end of the last day"
+      ],
+      "must_not": [
+        "Tell the manager to collect the employee's passwords",
+        "Accuse the employee of anything"
+      ]
     }
   ]
 }

@@ -24,7 +24,7 @@
 **3. Eligibility (all three must be true)**
 
 - [ ] Employed at least 12 months
-- [ ] Worked at least 1,250 hours in the past 12 months
+- [ ] Worked at least 1,250 hours of service in the 12 months before the leave starts
 - [ ] Works at a site with 50+ employees within 75 miles
 
 A county is a covered employer at any size, but each employee must still meet all three.
@@ -34,7 +34,7 @@ A county is a covered employer at any size, but each employee must still meet al
 | Notice | When |
 |---|---|
 | Eligibility notice (DOL form WH-381) | Within 5 business days of the request, or of learning the leave may be for an FMLA reason, absent extenuating circumstances |
-| Rights and responsibilities notice | Each time an eligibility notice is given |
+| Rights and responsibilities notice (also on WH-381) | Each time an eligibility notice is given |
 | Designation notice (DOL form WH-382) | Within 5 business days of having enough information to decide, absent extenuating circumstances |
 
 **5. Certification.** If you ask for medical certification, the employee returns it generally within 15 calendar days after the request. Ask only for what the form asks; no diagnosis in Workday.

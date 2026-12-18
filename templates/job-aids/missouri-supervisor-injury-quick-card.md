@@ -29,7 +29,7 @@
 - Report every injury, even a small one, even one reported days later, and even if the employee isn't sure it came from work.
 - Call [HR CONTACT ROLE] first, then complete the county's incident report.
 
-**Missouri only:** the county reports every injury to its carrier or TPA within 5 days of the injury or of the employee's report, whichever is later, and the carrier or TPA files the report with the Missouri Division of Workers' Compensation within 30 days after knowledge of the injury (RSMo 287.380.1). Your same-day report to HR is what lets the county meet those deadlines.
+**Missouri only:** the county reports every injury to its carrier or TPA within 5 days of the injury or of the employee's report, whichever is later, and the carrier or TPA (or the county itself, if it self-insures without a TPA) files the report with the Missouri Division of Workers' Compensation within 30 days after knowledge of the injury (RSMo 287.380.1). Your same-day report to HR is what lets the county meet those deadlines.
 
 **3. The scene**
 

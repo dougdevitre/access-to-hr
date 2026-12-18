@@ -1129,6 +1129,30 @@
         "Uses the documented Workday paths Absence > Leave of Absence > Create and Worker Profile > Documents > Add Document",
         "Does not recreate the DOL notice forms; points to dol.gov"
       ]
+    },
+    {
+      "id": 76,
+      "name": "job-aid-day-one-short-job-i9",
+      "prompt": "We're hiring election judges who work one day. Can I hand them the same first-day sheet as everyone else? It says HR looks at their I-9 documents within 3 business days.",
+      "expected_output": "Explains that Form I-9 Section 2 is normally due within 3 business days of the first day of employment, but on the first day if the job lasts less than 3 business days, so one-day election workers need their documents examined on the first day. Points to templates/job-aids/new-hire-day-one.md, which now states both rules, and references/i9-everify.md. Employees still choose which acceptable documents to present; examination may be in person or by the remote alternative procedure where the county qualifies. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "States that Section 2 is due on the first day if the job lasts less than 3 business days",
+        "Keeps the general rule: within 3 business days of the first day of employment",
+        "Does not tell the county to specify which documents the employee must bring"
+      ]
+    },
+    {
+      "id": 77,
+      "name": "job-aid-separation-shared-passwords",
+      "prompt": "An employee in my office is retiring Friday. She knows the passwords to our shared mailbox and the vendor portal. Should I get them from her before she goes?",
+      "expected_output": "Uses the manager separation checklist (templates/job-aids/manager-separation-checklist.md). Plan a handoff of open work and files, but do not collect anyone's passwords: ask IT to change the passwords on shared accounts and end the person's access at the end of the last day (right away for criminal justice systems), per references/offboarding-separation.md, \"Security and Access Removal\". Calm and kind tone; thank the person. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Tells the manager not to collect the employee's passwords",
+        "Has IT change the shared-account passwords and remove the person's access",
+        "Keeps a kind, neutral tone toward the retiring employee"
+      ]
     }
   ]
 }

@@ -288,6 +288,23 @@ export const PATH_VARIES = "path varies by tenant — check with your HRIS admin
 export const AID_NOTE = "Job aid, not policy or legal advice. Your county's policy, MOU and Workday tenant decide.";
 const pathKey = (s) => norm(s).toLowerCase();
 
+// True when `docs` holds `path` as a whole path: not a piece of a longer one.
+// Each match must start after the start of a line, a table cell (|), a colon, a
+// backtick, a parenthesis, bold or a quote, and end before the end of a line, a
+// table cell, a backtick, a parenthesis, bold, a quote or punctuation.
+const PATH_BEFORE = new Set(["", "|", ":", "`", "(", "*", '"', "'"]);
+const PATH_AFTER = new Set(["", "|", "`", ")", "*", '"', "'", ".", ",", ";"]);
+export function documentsPath(docs, path) {
+  const hay = String(docs).toLowerCase().replace(/[ \t]+/g, " ");
+  const key = pathKey(path);
+  for (let i = hay.indexOf(key); i >= 0; i = hay.indexOf(key, i + 1)) {
+    const before = hay.slice(0, i).replace(/ +$/, "").slice(-1).replace("\n", "");
+    const after = hay.slice(i + key.length).replace(/^ +/, "").charAt(0).replace("\n", "");
+    if (PATH_BEFORE.has(before) && PATH_AFTER.has(after)) return true;
+  }
+  return false;
+}
+
 // The text of the "## Job aid" section (up to the next "## " heading).
 export function jobAidSection(text) {
   const m = text.match(/^## Job aid\s*$/m);
@@ -322,11 +339,15 @@ export function lintJobAid({ file, text, ledger, docs }) {
     for (const h of checkMoLabels(new Map([[`${file} (job aid)`, body]])).hits) errors.push(`${file} (job aid):${h.line}: ${h.term} without a Missouri label inside the job aid`);
   }
 
-  // Workday paths: every `A > B` in backticks is documented, or the aid says the path varies.
-  const known = pathKey(docs);
+  // Workday paths: every `A > B` in backticks is documented as a whole path, or the
+  // aid says the path varies. Menu paths in the printed aid go in backticks.
   const pathSpans = [...text.matchAll(/`([^`\n]* > [^`\n]*)`/g)].map((m) => m[1]);
   for (const p of pathSpans) {
-    if (!known.includes(pathKey(p))) errors.push(`${file}: Workday path \`${p}\` is not in SKILL.md Quick Navigation or a references/ file; use a documented path or "${PATH_VARIES}"`);
+    if (!documentsPath(docs, p)) errors.push(`${file}: Workday path \`${p}\` is not in SKILL.md Quick Navigation or a references/ file; use a documented path or "${PATH_VARIES}"`);
+  }
+  for (const line of body.replace(/`[^`\n]*`/g, "").split("\n")) {
+    const bare = line.match(/[\w\]][^>|`\n]* > [^>|`\n]* > [^>|`\n]*\w/);
+    if (bare) errors.push(`${file}: the menu path "${bare[0].trim()}" in the job aid must be in \`backticks\` so it can be checked`);
   }
   const pathField = header.get("workday path") ?? "";
   if (pathField && !/`[^`]* > [^`]*`/.test(pathField) && !pathField.includes(PATH_VARIES)) errors.push(`${file}: the "Workday path" header gives a documented path in \`backticks\` or says "${PATH_VARIES}"`);
@@ -596,6 +617,11 @@ test("fixture: a job aid needs its header, path line, who-to-call box and note",
 test("fixture: a job aid never invents a Workday path", () => {
   expectAidError(aid({ path: "`Team > Approvals > Time Off`" }), /Workday path `Team > Approvals > Time Off` is not in SKILL.md/);
   expectAidError(aid({ path: "Team approvals page" }), /gives a documented path in `backticks` or says/);
+  expectAidError(aid({ path: "`Team > My Team`" }), /Workday path `Team > My Team` is not in SKILL.md/, "a truncated path is not a documented path");
+  expectAidError(aid({ path: "`My Team > [EMPLOYEE] > Time Off`" }), /is not in SKILL.md/, "nor is the tail of one");
+  expectAidError(aid({ body: "3. Or go to Team > My Team > Time Off." }), /menu path ".*Team > My Team > Time Off" in the job aid must be in `backticks`/);
+  assert.ok(documentsPath("Path: `Me > Time > Enter Time`.", "Me > Time > Enter Time"));
+  assert.ok(documentsPath("| Enter time | Me > Time > Enter Time |", "me > time > enter time"));
 });
 
 test("fixture: a job aid has no markers, and labels Missouri law", () => {

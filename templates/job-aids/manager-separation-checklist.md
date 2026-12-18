@@ -27,13 +27,13 @@
 
 - [ ] Confirm the last day worked with HR.
 - [ ] Make sure all time is entered and approved, including the last pay period.
-- [ ] Plan a handoff of open work, files and passwords to shared accounts.
+- [ ] Plan a handoff of open work and files. Ask IT to change the passwords on any shared accounts; don't collect anyone's passwords.
 - [ ] List county property to collect: keys, badge, phone, laptop, uniforms, vehicle, cards.
 
 **On the last day**
 
 - [ ] Collect county property, and tell HR what was returned and what wasn't.
-- [ ] Ask IT to end system access at the end of the day: [IT CONTACT ROLE].
+- [ ] Ask IT to end system access at the end of the day (right away for criminal justice systems): [IT CONTACT ROLE].
 - [ ] Thank the person. Keep it kind and neutral, whatever the reason they're leaving.
 
 **Afterward**
@@ -58,6 +58,9 @@ Job aid, not policy or legal advice. Your county's policy, MOU and Workday tenan
   Terminate Employee", "Final Pay" and "Security and Access Removal"). The manager's request
   path is not documented in the skill; confirm it in your tenant and replace the line before
   printing.
+- Missouri only: if the person leaving is a licensed peace officer, the sheriff or agency head
+  sends the state licensing notice for every departure; see references/offboarding-separation.md,
+  "Separation Checklist" step 7, and references/public-safety-hr.md.
 - Decisions to dismiss, lay off or end probation belong to HR leadership and the county
   counselor (the Decision belongs to leadership shape in references/response-templates.md).
   Separation letters follow templates/separation-benefits-information-letter.md, which carries

@@ -9,7 +9,7 @@
 | Who uses it | New employees, and their managers |
 | Workday path | Onboarding tasks: path varies by tenant — check with your HRIS admin; time entry: `Me > Time > Enter Time` |
 | Missouri only | No |
-| Ledger facts | `i9-section1-first-day`, `i9-section2-3-days` |
+| Ledger facts | `i9-section1-first-day`, `i9-section2-3-days`, `i9-short-job-first-day` |
 
 ## Job aid
 
@@ -22,7 +22,7 @@
 
 **Bring with you**
 
-- [ ] Your documents for Form I-9 (employment eligibility). You choose which acceptable documents to bring, from the lists on the form. HR must see the originals within 3 business days of the first day of employment.
+- [ ] Your documents for Form I-9 (employment eligibility). You choose which acceptable documents to bring, from the lists on the form. HR must examine your documents within 3 business days of the first day of employment, or on the first day if the job lasts less than 3 business days.
 - [ ] Your bank details, if you want direct deposit.
 - [ ] Emergency contact names and phone numbers.
 - [ ] Anything your offer letter asked for: [OTHER ITEMS FROM THE OFFER LETTER].
