@@ -32,7 +32,15 @@ see when a rule or figure changed. Dates are when the change was made in this re
 - **Cleanup:** removed the one-time `"moved"` map (`states/kansas.md` <- `references/kansas-specific.md`)
   from facts/unledgered-baseline.json; main already has the moved entries, so the pair was
   stale. The generic move support in scan-unledgered.mjs stays. No baseline entry changed.
-
+- **Broken source links found by the index's link check (fixed):** four 7(k) facts
+  (`flsa-7k-law-enforcement-tests-553-211`, `flsa-7k-correctional-security-553-211f`,
+  `flsa-7k-civilian-support-excluded-553-211g`, `flsa-7k-law-enforcement-20-percent-553-212`)
+  used a govinfo CFR link with `&link-type=html`, which govinfo rejects; the plain link resolves
+  to the 2025 edition. `aca-temps-seasonal-covered` now cites the IRS ESRP Q&A at its new
+  `/employers/` address, re-read 2026-12-18. `eeoc-ai-guidance` pointed to the EEOC AI page that
+  was removed in January 2025 (it now returns 404); its source is now Title VII's disparate
+  impact rule (42 U.S.C. 2000e-2(k)), re-read on govinfo 2026-12-18, with a note recording the
+  removal. No claims or values changed.
 ### Missouri answer audit, round 3
 22 more Missouri county HR questions (Q45–Q66), run the same way: answered from the skill alone,
 checked against primary sources (revisor.mo.gov including the Missouri Constitution, govinfo),

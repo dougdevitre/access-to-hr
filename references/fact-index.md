@@ -751,13 +751,13 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | dot-sap-list-40-287 | and charge no fee for it (49 CFR 40.287) | https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol1/xml/CFR-2025-title49-vol1-sec40-287.xml | 2026-12-18 |
 | dot-testing-applicability-382-103 | Federal DOT testing (49 CFR Part 382) applies to drivers required to hold a CDL, not to drivers a State waives or exempts from CDL rules, such as certain firefighters and emergency-vehicle operators (49 CFR 382.103) | https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/xml/CFR-2025-title49-vol5-sec382-103.xml | 2026-12-18 |
 | fcra-applies-background-checks | FCRA compliance required | https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm | 2026-12-17 |
-| flsa-7k-civilian-support-excluded-553-211g | (29 CFR 553.211(g)) | https://www.govinfo.gov/link/cfr/29/553?sectionnum=211&year=mostrecent&link-type=html | 2026-12-17 |
-| flsa-7k-correctional-security-553-211f | 29 CFR 553.211(f) | https://www.govinfo.gov/link/cfr/29/553?sectionnum=211&year=mostrecent&link-type=html | 2026-12-17 |
+| flsa-7k-civilian-support-excluded-553-211g | (29 CFR 553.211(g)) | https://www.govinfo.gov/link/cfr/29/553?sectionnum=211&year=mostrecent | 2026-12-17 |
+| flsa-7k-correctional-security-553-211f | 29 CFR 553.211(f) | https://www.govinfo.gov/link/cfr/29/553?sectionnum=211&year=mostrecent | 2026-12-17 |
 | flsa-7k-fire-no-nonexempt-limit-fs8 | amount of nonexempt work that an employee employed in fire protection activities may perform | https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters | 2026-12-17 |
 | flsa-7k-fire-protection-definition-203y | 29 U.S.C. 203(y); 29 CFR 553.210(a) | https://www.govinfo.gov/link/uscode/29/203?link-type=html | 2026-12-17 |
-| flsa-7k-law-enforcement-20-percent-553-212 | exceeds 20 percent of total hours | https://www.govinfo.gov/link/cfr/29/553?sectionnum=212&year=mostrecent&link-type=html | 2026-12-17 |
+| flsa-7k-law-enforcement-20-percent-553-212 | exceeds 20 percent of total hours | https://www.govinfo.gov/link/cfr/29/553?sectionnum=212&year=mostrecent | 2026-12-17 |
 | flsa-7k-law-enforcement-includes-correctional-553-230b | security personnel in correctional institutions (29 CFR 553.230(b)) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec553-230.xml | 2026-12-18 |
-| flsa-7k-law-enforcement-tests-553-211 | 29 CFR 553.211(a)–(c) | https://www.govinfo.gov/link/cfr/29/553?sectionnum=211&year=mostrecent&link-type=html | 2026-12-17 |
+| flsa-7k-law-enforcement-tests-553-211 | 29 CFR 553.211(a)–(c) | https://www.govinfo.gov/link/cfr/29/553?sectionnum=211&year=mostrecent | 2026-12-17 |
 | flsa-7k-records-work-period-553-51 | payroll records must note each employee's work period, its length, and its starting time (29 CFR 553.51) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec553-51.xml | 2026-12-18 |
 | flsa-7k-statute-207k-scope | enforcement activities" (29 U.S.C. 207(k)) | https://www.govinfo.gov/link/uscode/29/207?link-type=html | 2026-12-17 |
 | flsa-7k-work-period-defined-553-224 | the period must be 7 to 28 consecutive days (29 CFR 553.224(a)) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec553-224.xml | 2026-12-18 |
@@ -808,7 +808,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | aca-seasonal-employee-definition | employment is six months or less" (26 CFR 54.4980H-1(a)(38)) | https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol19/xml/CFR-2025-title26-vol19-sec54-4980H-1.xml | 2026-12-18 |
 | aca-seasonal-worker-exception | 120 days or less | https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-2&year=mostrecent | 2026-12-17 |
 | aca-stability-period | must be at least 6 consecutive calendar months and no shorter than the standard measurement period | https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-3&year=mostrecent | 2026-12-17 |
-| aca-temps-seasonal-covered | averaged ≥30 hours/week | https://www.irs.gov/affordable-care-act/questions-and-answers-on-employer-shared-responsibility-provisions-under-the-affordable-care-act | 2026-12-17 |
+| aca-temps-seasonal-covered | averaged ≥30 hours/week | https://www.irs.gov/affordable-care-act/employers/questions-and-answers-on-employer-shared-responsibility-provisions-under-the-affordable-care-act | 2026-12-18 |
 | child-labor-14-15-hours | Max 8 hrs/day; 40 hrs/week when school not in session | https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture | 2026-12-17 |
 | child-labor-16-17-hazardous | No hazardous occupations (FLSA Hazardous Occupation Orders, 29 CFR 570 subpart E) | https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture | 2026-12-17 |
 | dol-economic-reality-test | "economic reality" test | https://www.govinfo.gov/link/cfr/29/795?sectionnum=105&year=mostrecent | 2026-12-17 |
@@ -860,7 +860,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 
 | Federal (US) fact | Value | Source | Verified |
 |---|---|---|---|
-| eeoc-ai-guidance | Resume screening \| Workday AI, HireVue, Eightfold \| Bias risk; Title VII/ADA still apply to AI screening (EEOC withdrew its AI guidance in Jan 2025); require human review | https://www.eeoc.gov/laws/guidance/select-issues-assessing-adverse-impact-software-algorithms-and-artificial-intelligence-used | 2026-12-17 |
+| eeoc-ai-guidance | Resume screening \| Workday AI, HireVue, Eightfold \| Bias risk; Title VII/ADA still apply to AI screening (EEOC withdrew its AI guidance in Jan 2025); require human review | https://www.govinfo.gov/link/uscode/42/2000e-2?link-type=html | 2026-12-18 |
 | fcra-adverse-action-notice | Provide pre-adverse action notice if planning to deny based on results (with copy of report + Summary of Rights) | https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm | 2026-12-17 |
 | hipaa-834 | 834 file to carriers | https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-162/subpart-O/section-162.1502 | 2026-12-17 |
 | hipaa-baa | Business Associate Agreement | https://www.govinfo.gov/link/cfr/45/164?sectionnum=502&year=mostrecent | 2026-12-17 |
