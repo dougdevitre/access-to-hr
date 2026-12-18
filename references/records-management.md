@@ -181,6 +181,8 @@ I-9 forms must be:
 | Workday I-9 module (if configured) | Integrated; available in some Workday configurations |
 | E-Verify (supplements but doesn't replace I-9) | Missouri: "All public employers shall enroll and actively participate in a federal work authorization program" (RSMo 285.530.3); "public employer" includes political subdivisions (RSMo 285.525(9)). Verify every employee hired after enrollment and "retain a copy of the dated verification report" (RSMo 285.530.4, as amended eff. Aug. 28, 2026). Federal contracts: the FAR E-Verify clause (48 CFR 52.222-54) goes in federal contracts over $150,000, with exceptions such as work only outside the U.S., performance under 120 days, or only commercially available off-the-shelf items (48 CFR 22.1803). A state or local government contractor may choose to verify only employees assigned to the contract (48 CFR 52.222-54). |
 
+Reverification rules and a Workday expiration tickler: references/i9-everify.md.
+
 ### I-9 Self-Audit
 
 Conduct annually or before any anticipated inspection:

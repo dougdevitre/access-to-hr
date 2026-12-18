@@ -80,6 +80,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Workers' compensation, OSHA deep dive | references/workers-compensation.md |
 | HR communications, engagement | references/hr-communications.md |
 | Records management, audit readiness, I-9 | references/records-management.md |
+| Form I-9 and E-Verify: timing, reverification, document choice, mismatches, Workday reverification tickler | references/i9-everify.md |
 | Open records requests: intake, response clock, fees, redaction, production log; Missouri Sunshine playbook and salary-list report | references/open-records-requests.md |
 | HR Director strategic playbook | references/hr-director-playbook.md |
 | Emergency management and disaster HR | references/emergency-management-hr.md |

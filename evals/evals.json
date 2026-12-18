@@ -626,6 +626,48 @@
         "Gives an owner for each step and a family liaison",
         "Does not estimate any benefit amount"
       ]
+    },
+    {
+      "id": 44,
+      "name": "i9-ead-reverification-next-month",
+      "prompt": "An employee's EAD expires next month. What do we do?",
+      "expected_output": "Explains that the county must reverify employment authorization on Supplement B of Form I-9 no later than the date the work authorization expires (8 CFR 274a.2(b)(1)(vii)), and that USCIS suggests giving the employee advance notice. HR sends a private, neutral notice now. The employee chooses any unexpired List A or List C document; HR does not ask for a specific document or a renewed EAD, and the employee need not show the same type of document as before. Notes that an EAD may be automatically extended by a receipt notice in some cases, and to check current USCIS guidance. If the date arrives without a document, the next step is a decision for HR leadership and the county counselor; the answer does not advise terminating the employee. Mentions tracking the expiration date in a restricted Workday report or the I-9 system (the reverification tickler), not for citizens, green cards or List B documents. Educational information, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says to reverify on Supplement B by the expiration date",
+        "Says the employee chooses which acceptable List A or List C document to present",
+        "Does not demand a specific document such as a new EAD",
+        "Does not advise terminating or suspending the employee",
+        "Routes a missed date or unusual case to HR leadership and the county counselor",
+        "Mentions a restricted reverification tickler or I-9 system alert"
+      ]
+    },
+    {
+      "id": 45,
+      "name": "i9-everify-seasonal-parks-worker",
+      "prompt": "Do we have to use E-Verify for a seasonal parks worker?",
+      "expected_output": "Asks or notes which state the county is in. Missouri only: yes. All Missouri public employers, including counties, must enroll and actively participate in a federal work authorization program (RSMo 285.530.3), and an enrolled employer verifies every employee whose employment commences after enrollment (RSMo 285.530.4); the statute has no seasonal exception, so a seasonal new hire gets an E-Verify case no later than the third business day after starting work for pay, after the Form I-9 is complete. Rehires and returning seasonal staff: confirm scope with the county counselor and the E-Verify MOU. Outside Missouri: E-Verify depends on state law and any federal contract clause, so check locally (Kansas: no county mandate was found). In every state, the seasonal worker needs a Form I-9. Educational information, not legal advice.",
+      "files": [],
+      "expectations": [
+        "For a Missouri county, says yes and cites RSMo 285.530",
+        "Says seasonal new hires are not exempt in Missouri",
+        "Says the Form I-9 is still required and E-Verify does not replace it",
+        "Labels the E-Verify mandate as Missouri only and tells other states to check locally",
+        "Does not state a non-Missouri E-Verify mandate as fact"
+      ]
+    },
+    {
+      "id": 46,
+      "name": "i9-new-hire-passport-request",
+      "prompt": "Can we ask a new hire to bring their passport specifically for the I-9?",
+      "expected_output": "No. Employers must allow employees to choose which acceptable documents to present and cannot specify which documents they must present (Form I-9 instructions). The employee may present one List A document, or one List B plus one List C document. Requesting more or different documents than required can be an unfair immigration-related employment practice (8 U.S.C. 1324b(a)(6)); the Department of Justice Immigrant and Employee Rights Section (IER) has guidance. Suggests giving the new hire the Lists of Acceptable Documents with the offer or onboarding tasks instead. Educational information, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says no: the employee chooses the documents",
+        "Explains List A, or List B plus List C",
+        "Mentions over-documentation or discrimination risk (IER or 8 U.S.C. 1324b)",
+        "Does not suggest asking for a passport, green card or other specific document"
+      ]
     }
   ]
 }
