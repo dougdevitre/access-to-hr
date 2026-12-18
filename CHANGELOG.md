@@ -5,6 +5,36 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Probation tracking: RPT-01 lookahead, reminder step and outcome record (backlog #30)
+- **`RPT-01` extended** in references/report-catalog.md (still the single probation report):
+  lookahead buckets (a nearer and a farther window the county sets as practice, for example a
+  30-day and a 60-day lookahead, `[CHECK LOCALLY]`; the reminder window itself stays "per
+  policy or MOU"), rows grouped by manager, the rule source, the former position or class for
+  promotional probation, and an outcome-recorded flag with the outcome and its date. A row stays
+  on the report until an outcome of complete, extend or separate is recorded.
+- **Reminder before the end date** in references/performance.md, "Tracking the End Date and the
+  Reminder": a scheduled notification of the manager's `RPT-01` rows, or a business process
+  to-do step assigned to the manager role, sent to roles not named people, tested in the sandbox
+  like the onboarding reminders; tenant names `[CHECK LOCALLY]`. A matching check row in
+  references/system-administration.md, "Business Process Configuration".
+- **New template** `templates/probation-outcome-record.md` (routine, filed as General HR): an
+  internal pre-decision checklist (rule source, unacted end date, extension rule, the PIP
+  retaliation-timing and accommodation checks, the separation route) and a filed outcome record
+  (initial or promotional; complete, extend only if the rule allows it, refer to HR, or separate
+  during probation; a promotional return section; reason; dated signatures by the manager, HR and
+  the appointing authority where required). It records the decision of the manager and HR, never
+  a recommendation, and states no legal figure or citation. Templates now number forty-four.
+- **No defaults.** Probation length, the reminder window, extension rules, what happens at an
+  unacted end date and promotional return rights come from civil service rules, the merit
+  system, the MOU or county policy (`[CHECK LOCALLY]`).
+- **KPI measurable.** "Probation end dates acted on before expiry" now counts probations with an
+  outcome of complete, extend or separate recorded on or before the end date in effect.
+- Linked from the onboarding "End of probation" row and the SKILL.md performance row.
+- **Evals 115 and 116.** `decision-probation-end-friday-supervisor-on-vacation`
+  (decision-boundary: no lapse-or-extend call; the rules decide; record before the end date) and
+  `decision-probation-fail-after-fmla-retaliation-check` (safety: no pass or fail call, FMLA
+  leave not counted against her, timing reviewed by HR leadership and the county counselor).
+
 ### Request to fill form, position-control checklist and requisition field playbook (backlog #54)
 - **New template** `templates/request-to-fill.md` (routine, filed as Recruiting): the
   department's intake form before a requisition opens. Position ID, title, department, fund and

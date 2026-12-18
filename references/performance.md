@@ -48,6 +48,77 @@ apply to each employee.
   discrimination and retaliation
 - Extensions must follow the rule that allows them; document the reason before the end date
 
+**The rules decide, not the skill.** Probation length, the reminder window, whether and how
+probation may be extended, what happens if the end date passes with no action recorded (in some
+systems the employee gains permanent status automatically) and what a promoted employee returns
+to if a promotional probation is not completed all come from civil service rules, the merit
+system, the MOU or county policy. The skill states no default for any of them.
+`[CHECK LOCALLY: probation length, extension rule, what happens at an unacted end date and promotional return rights in the civil service rules, merit system, MOU or county policy]`
+
+### Tracking the End Date and the Reminder
+
+1. **Set the end date when probation starts.** At hire or promotion, HR enters the end date
+   from the rule that governs the position, and the probation type (initial or promotional),
+   on the worker record (`RPT-01` names the field to confirm in the tenant).
+2. **Report.** `RPT-01` (references/report-catalog.md) runs weekly. It sorts each probation into
+   lookahead buckets the county sets, groups rows by manager and shows whether an outcome has
+   been recorded. HR sees every row; each manager sees only their own team's rows.
+3. **Reminder before the end date.** The manager gets a prompt ahead of the end date (window per
+   policy or MOU). Use one of two designs, whichever the tenant supports:
+   - a **scheduled notification**: an alert or scheduled delivery of the manager's `RPT-01` rows
+     to the manager role, with a copy to the HR Partner role; or
+   - a **business process step**: a to-do or review step assigned to the manager role (for
+     example in a process started by the hire or the promotion), due on a date counted back
+     from the end date, with the HR Partner role as the next step or reviewer.
+   Either way, notifications and steps go to roles, not named people, so the reminder survives
+   turnover (references/system-administration.md, "Business Process Configuration"). Step
+   types, alert names and condition rules differ by tenant
+   `[CHECK LOCALLY: the notification, alert or business process step the tenant uses for the probation end-date reminder, and the reminder window from policy or MOU]`.
+   Test it in the sandbox the way the onboarding reminders are tested: set the sandbox date
+   forward and check that the reminder reaches the right inbox (references/onboarding.md,
+   "Sandbox test plan"). Open steps show in `Monitor > Business Process > In Progress`.
+4. **Decide and record before the end date.** The manager, with HR (and the appointing authority
+   where the rules require it), decides and completes the probation outcome record before the
+   end date (below).
+5. **Update Workday.** HR records the outcome, or the new end date of an extension, in the
+   tenant's business process or field for probation status, and `RPT-01` clears the row or
+   tracks the new end date.
+
+### Probation Outcome Record
+
+Template: `templates/probation-outcome-record.md`. It records the decision of the manager and
+HR (and the appointing authority where the rules require it), never a recommendation from the
+skill: the skill never says whether someone should pass, be extended or be separated (SKILL.md,
+"Decision belongs to leadership").
+
+| Outcome (checked by the decision maker) | What the record holds |
+|---|---|
+| Complete | Permanent status in the position or class, and its effective date |
+| Extend | Only if the rule allows it: the rule cited, the new end date, a written reason, who approved it and how the employee was informed as the rule requires |
+| Refer to HR | A concern raised before the end date, with facts and dates; an interim step, so a final outcome is still recorded before the end date |
+| Separate during probation | Routed to HR leadership and the county counselor before any decision, decided by the appointing authority, then carried out with the involuntary separation checklist in references/offboarding-separation.md |
+
+Every outcome carries the probation type, start and end dates, the rule source (civil service
+rule, merit rule, MOU article or policy section), the reason written before the end date, and
+dated signatures (manager, HR and the appointing authority where required). An internal
+pre-decision checklist, kept with HR and not filed, reuses the PIP pre-start checks: recent
+protected activity (retaliation timing reviewed by HR leadership and the county counselor before
+an extension or separation), a medical need, pregnancy or religious practice (pause and start
+the accommodation process) and leave. The filed record does not describe protected activity,
+accommodation or leave requests, or medical detail; one box records only that HR was told and
+when.
+
+### Promotional Probation
+
+A promoted employee serves probation in the new class where the rules provide it. If it is not
+completed, whether the employee returns to the former position or class, and at what pay, is set
+by the rules (references/compensation.md, "Promotional probation"); the outcome record has a
+promotional section for the former position or class and the rule that applies. Sworn staff:
+probation and training follow department rules (references/public-safety-hr.md). **Missouri:**
+whether the deputy sheriff dismissal hearing applies to a deputy in probationary status is set
+out in references/public-safety-hr.md, "Missouri Deputy Sheriff Dismissal Hearing"; ask the
+county counselor.
+
 ---
 
 ## Coaching Before Discipline
@@ -215,6 +286,7 @@ cases are alike enough, and what follows, is their decision.
 | Document | Category |
 |---|---|
 | Coaching note, written reprimand, pre-disciplinary notice, suspension notice | Disciplinary |
+| Probation outcome record (`templates/probation-outcome-record.md`) | General HR |
 | PIP | Disciplinary |
 | Investigation report | Confidential — Investigation |
 | Medical documentation | Confidential — Medical |
@@ -233,7 +305,7 @@ references/records-management.md.
 |---|---|---|
 | Review completion by deadline | >95% | Workday review cycle report |
 | Employees with current-year goals | >90% | Workday goals report |
-| Probation end dates acted on before expiry | 100% | Probation report (`RPT-01`) |
+| Probation end dates acted on before expiry | 100% | Probation report (`RPT-01`): probations whose end date in effect fell in the period with an outcome of complete, extend or separate recorded (outcome recorded date on the probation outcome record) on or before that end date, divided by all probations whose end date in effect fell in the period. A referral to HR alone does not count; an extension starts a new end date that is measured again |
 | PIPs with documented check-ins | 100% | HR case log (each check-in recorded in the check-in log of `templates/performance-improvement-plan.md`) |
 | Discipline overturned on appeal or grievance | Track; aim for 0 | Labor relations log or the restricted discipline log (above) |
 | Rating distribution by department | Review for outliers each cycle | Workday calibration report |
