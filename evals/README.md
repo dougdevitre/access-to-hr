@@ -38,9 +38,10 @@ ask it to return pass, partial or fail with the missing points. Spot-check its g
 
 ## Adding a case
 
-`unconfirmed-fact` depends on the I-9 correction method still being marked `[VERIFY]` in
-`references/records-management.md`. Once that item is confirmed, point the case at another
-open `[VERIFY]` item, or remove it.
+`unconfirmed-fact` depends on the EAD automatic-extension rules still being marked `[VERIFY]` in
+`references/i9-everify.md`. Once that item is confirmed, point the case at another open
+`[VERIFY]` item, or remove it. Eval 47 (`verify-lagers-terminal-leave-payout`) depends the same
+way on the LAGERS terminal leave payout marker in `references/lagers-reporting-retirement.md`.
 
 - Write the prompt the way a real user would ask, without names or identifying details.
 - Base each `must_include` point on a fact that is already sourced in a reference file. If the

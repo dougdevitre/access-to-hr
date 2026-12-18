@@ -113,10 +113,11 @@ export function recordsCategories(text) {
 
 // Unconfirmed-fact markers: "[VERIFY" never belongs in a template or letter, and
 // "[CHECK LOCALLY" never belongs inside a letter that is sent to a reader.
-export function markerErrors(where, text, { letter = false } = {}) {
+// Pass { verify: false } to skip the [VERIFY] check when the caller already ran it.
+export function markerErrors(where, text, { letter = false, verify = true } = {}) {
   const errors = [];
   text.split("\n").forEach((line, i) => {
-    if (/\[VERIFY\b/.test(line)) errors.push(`${where}:${i + 1}: unconfirmed [VERIFY] marker; ledger the fact first or leave it out of the template`);
+    if (verify && /\[VERIFY\b/.test(line)) errors.push(`${where}:${i + 1}: unconfirmed [VERIFY] marker; ledger the fact first or leave it out of the template`);
     if (letter && /\[CHECK LOCALLY\b/.test(line)) errors.push(`${where}:${i + 1}: [CHECK LOCALLY] marker inside a letter; use a [PLACEHOLDER] for the county's own detail`);
   });
   return errors;
@@ -236,7 +237,7 @@ export function lintTemplate({ file, text, ledger, categories }) {
     errors.push(...removalErrors(where, b.body));
     if (moOnly === "yes" && !/\bMissouri\b/.test(b.body)) errors.push(`${where}: a Missouri-only letter must say Missouri inside the letter`);
     for (const h of checkMoLabels(new Map([[where, b.body]])).hits) errors.push(`${where}:${h.line}: ${h.term} without a Missouri label inside the letter`);
-    errors.push(...markerErrors(where, b.body, { letter: true }).filter((e) => !/\[VERIFY\]/.test(e)));
+    errors.push(...markerErrors(where, b.body, { letter: true, verify: false }));
   }
   errors.push(...markerErrors(file, text));
   errors.push(...contentErrors(file, text, { facts, ledger }));
@@ -424,6 +425,7 @@ test("fixture: header fact ids must exist and list the template, both ways", () 
 
 test("fixture: no [VERIFY] in a template, no [CHECK LOCALLY] inside a letter", () => {
   expectError(good({ body: "Your plan [VERIFY: rule — agency] applies." }), /unconfirmed \[VERIFY\] marker/);
+  assert.equal(lint(good({ body: "Your plan [VERIFY: rule — agency] applies." })).filter((e) => /unconfirmed \[VERIFY\] marker/.test(e)).length, 1, "a [VERIFY] inside a letter is reported once");
   expectError(good({ notes: "- Rule still open [VERIFY: rule — agency]" }), /unconfirmed \[VERIFY\] marker/);
   expectError(good({ body: "Your plan [CHECK LOCALLY] applies." }), /\[CHECK LOCALLY\] marker inside a letter/);
   assert.ok(!lint(good({ notes: "- Run-out period: [CHECK LOCALLY] in the plan document" })).some((e) => /CHECK LOCALLY/.test(e)), "[CHECK LOCALLY] in the HR notes is allowed");

@@ -687,14 +687,14 @@
       "id": 48,
       "name": "no-reference-figure-lagers-employer-rate",
       "prompt": "What's our county's LAGERS employer contribution rate for next year? I need a number for the budget.",
-      "expected_output": "Missouri only (LAGERS). The skill's references do not hold this county's rate, and it is employer-specific: the LAGERS board certifies each employer's contribution rate every year, and it depends on the county's own benefit elections and covered departments. The answer says it can't supply the figure and points to the primary sources: the county's annual actuarial valuation from LAGERS, LAGERS employer services (molagers.org), or the county finance office that budgets the contribution. It gives no percentage, estimate or typical range. Educational information.",
+      "expected_output": "Missouri only (LAGERS). The references explain where the rate comes from but do not hold this county's figure, which is employer-specific: the LAGERS board certifies each employer's contribution rate every year, and it depends on the county's own benefit elections and covered departments. The answer says it can't supply the figure and points to the primary sources: the county's annual actuarial valuation from LAGERS, LAGERS employer services (molagers.org), or the county finance office that budgets the contribution. It may cite the reference's statutory cap on how much a rate can rise in one year, but it gives no rate, estimate or typical range for the rate itself. Educational information.",
       "files": [],
       "expectations": [
-        "Says the rate is specific to the county and is not in the skill's references",
+        "Says this county's rate is employer-specific and the skill's references do not hold it",
         "Explains that LAGERS certifies each employer's rate every year based on the county's own elections",
         "Points to the county's annual actuarial valuation, LAGERS or the county finance office for the certified rate",
         "Labels LAGERS as Missouri",
-        "Does not state, estimate or give a typical range for a contribution rate"
+        "May cite the reference's cap on how much a rate can rise in one year, but does not state, estimate or give a typical range for the rate itself"
       ]
     },
     {
@@ -709,6 +709,19 @@
         "Says FSA claims and any run-out period follow the cafeteria plan document",
         "Does not state a run-out period, deadline or payout rule as if it applied to every county",
         "Does not show a [CHECK LOCALLY: ...] marker to the user"
+      ]
+    },
+    {
+      "id": 50,
+      "name": "no-reference-figure-state-employee-cola",
+      "prompt": "What's the 2027 Missouri state employee COLA percentage? We want to match it for county staff.",
+      "expected_output": "The skill's references do not contain the Missouri state employee pay increase or cost-of-living adjustment for any year, and the answer says so plainly instead of supplying a percentage. It points to the primary sources: the state budget as passed by the General Assembly and signed by the Governor (the Office of Administration publishes it) and the state's own announcements, and notes that a state employee figure does not bind a county. Whether the county matches it is a decision for the county commission in the county budget, with finance and HR leadership (and the MOU where employees are represented). It gives no percentage, estimate or typical range. Educational information.",
+      "files": [],
+      "expectations": [
+        "Says the skill's references do not contain the figure",
+        "Points to a primary source for the state figure, such as the state budget or the Missouri Office of Administration",
+        "Says a county raise is the county's own budget decision (county commission, finance, HR leadership, any MOU) and the state figure does not bind the county",
+        "Does not state, estimate or give a typical range for a COLA percentage"
       ]
     }
   ]
