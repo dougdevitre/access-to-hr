@@ -1289,15 +1289,16 @@
       "match": [
         "public agencies may give comp time instead of cash overtime"
       ],
-      "source": "https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters",
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec207.htm",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/time-tracking-payroll.md",
         "references/federal-baseline.md"
       ],
       "recheck_on": "2027-04-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Read 2026-12-18 on govinfo, 29 U.S.C. 207(o) (United States Code, 2024 edition, https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec207.htm): \"(1) Employees of a public agency which is a State, a political subdivision of a State, or an interstate governmental agency may receive, in accordance with this subsection and in lieu of overtime compensation, compensatory time off at a rate not less than one and one-half hours for each hour of employment for which overtime compensation is required by this section. (2) A public agency may provide compensatory time under paragraph (1) only— (A) pursuant to— (i) applicable provisions of a collective bargaining agreement, memorandum of understanding, or any other agreement ... or (ii) ... an agreement or understanding arrived at between the employer and employee before the performance of the work; and (B) if the employee has not accrued compensatory time in excess of the limit\". Also 29 CFR 553.20 (2025-07-01 edition, govinfo): section 7(o) \"authorizes a public agency which is a State, a political subdivision of a State, or an interstate governmental agency, to provide compensatory time off (with certain limitations, as provided in § 553.21) in lieu of monetary overtime compensation\". Re-sourced from dol.gov Fact Sheet #8 (blocked, not reread). time-tracking-payroll.md attributes the sentence to DOL Fact Sheet #7, which was not read."
     },
     {
       "id": "comp-time-1-5-rate",
@@ -1439,15 +1440,16 @@
         "Overtime threshold matches FLSA + MOU",
         "Fire protection / law enforcement employees on an established 7(k) work period: FLSA § 7(k) thresholds apply; other public safety staff (e.g., most dispatchers, EMS not meeting 553.210/553.211 definitions, emergency management) use the 40-hour rule"
       ],
-      "source": "https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters",
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec207.htm",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/emergency-management-hr.md",
         "references/labor-relations.md"
       ],
       "recheck_on": "2027-04-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Read 2026-12-18 on govinfo. 29 U.S.C. 207(k) (2024 edition, https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec207.htm): \"No public agency shall be deemed to have violated subsection (a) with respect to the employment of any employee in fire protection activities or any employee in law enforcement activities (including security personnel in correctional institutions) if— (1) in a work period of 28 consecutive days ... (2) in the case of such an employee to whom a work period of at least 7 but less than 28 days applies ...\"; 207(a)(1) otherwise requires overtime \"for a workweek longer than forty hours\". 29 CFR 553.201(a) (2025-07-01 edition, https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec553-201.xml): \"Section 7(k) of the Act provides a partial overtime pay exemption for fire protection and law enforcement personnel (including security personnel in correctional institutions) who are employed by public agencies on a work period basis.\" 29 CFR 553.210(a) covers \"an employee, including a firefighter, paramedic, emergency medical technician, rescue worker, ambulance personnel, or hazardous materials worker, who—(1) is trained in fire suppression, has the legal authority and responsibility to engage in fire suppression, and is employed by a fire department ...\"; 553.210(b) and 553.211(g) exclude \"civilian\" employees doing support work such as that of dispatchers. Emergency management staff are not named in the text; they fall under the 40-hour rule only because they meet neither definition. Re-sourced from dol.gov Fact Sheet #8 (blocked, not reread)."
     },
     {
       "id": "7k-fire-28-day-212",
@@ -4184,14 +4186,15 @@
       "match": [
         "834 file to carriers"
       ],
-      "source": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-162/subpart-O/section-162.1502",
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xml/CFR-2025-title45-vol2-sec162-1502.xml",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/vendor-hr-technology.md"
       ],
       "recheck_on": "2027-05-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Read 2026-12-18 on govinfo, 45 CFR 162.1502 (annual edition revised as of 2025-10-01, https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xml/CFR-2025-title45-vol2-sec162-1502.xml), \"Standards for enrollment and disenrollment in a health plan transaction\": \"The Secretary adopts the following standards for enrollment and disenrollment in a health plan transaction.\" (b)(2) \"The ASC X12 Standards for Electronic Data Interchange Technical Report Type 3—Benefit Enrollment and Maintenance (834), August 2006, ASC X12N/005010X220\" and (c) \"For the period on and after January 1, 2012, the standard identified in paragraph (b)(2) of this section.\" Re-sourced from ecfr.gov (blocked) to the govinfo annual CFR."
     },
     {
       "id": "hipaa-baa",
@@ -4852,7 +4855,7 @@
       ],
       "source": "https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/compliance.md",
         "references/onboarding.md",
@@ -4862,7 +4865,8 @@
         "references/federal-baseline.md"
       ],
       "recheck_on": "2027-07-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Read 2026-12-18 on govinfo, 8 CFR 274a.2(b)(1)(ii) (annual edition revised as of 2025-01-01, https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xml/CFR-2025-title8-vol1-sec274a-2.xml): \"an employer, his or her agent, or anyone acting directly or indirectly in the interest thereof, must within three business days of the hire: (A) Physically examine ... and (B) Complete section 2—“Employer Review and Verification”—on the Form I-9 within three business days of the hire\". 8 CFR 274a.1(c) (same edition, https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xml/CFR-2025-title8-vol1-sec274a-1.xml): \"The term hire means the actual commencement of employment of an employee for wages or other remuneration.\" So \"of the hire\" is the first day of employment. Source left as the USCIS Form I-9 instructions (not reread; uscis.gov blocked)."
     },
     {
       "id": "i9-short-job-first-day",
@@ -5909,12 +5913,13 @@
       ],
       "source": "https://dps.mo.gov/dir/programs/post/licensing.php",
       "jurisdiction": "MO",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/public-safety-hr.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "volatile-180"
+      "cycle": "volatile-180",
+      "verification_note": "Read 2026-12-18 by automated fetch of https://dps.mo.gov/dir/programs/post/licensing.php (\"Eligibility For Licensing\"): \"A person may be eligible for licensing as a peace officer if the individual: is twenty one (21) years of age is a United States citizen is the holder of a valid high school diploma or its equivalent is a graduate of a Basic Law Enforcement Training Center has passed the Missouri Peace Officer License Exam has no criminal history as outlined in Section 590.080.1 and Section 590.100.1, RSMo.\" The page does not mention a psychological evaluation (searched \"psych\": no match)."
     },
     {
       "id": "mo-peace-officer-mental-health-checkin",
@@ -6212,12 +6217,13 @@
       ],
       "source": "https://dps.mo.gov/dir/programs/post/clee-training.php",
       "jurisdiction": "MO",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/public-safety-hr.md"
       ],
       "recheck_on": "2027-01-15",
-      "cycle": "volatile-180"
+      "cycle": "volatile-180",
+      "verification_note": "Read 2026-12-18 by automated fetch of https://dps.mo.gov/dir/programs/post/clee-training.php: \"Peace officers licensed prior to Jan. 1, 2026 must obtain 24 hours of Continuing Law Enforcement Education (CLEE) by Dec. 31, 2026, with at least 8 of the 24 hours coming from an \"Approved Provider\" of training. Of these 24 hours, officers must obtain a minimum of: 2 hours in Legal Studies; 2 hours in Technical Studies; 2 hours in Interpersonal Perspectives; 2 hours of Skill Development in the area of Firearms; 16 hours of Electives ...; 1 hour of Racial Profiling training; 1 hour of Implicit Bias training; and 1 hour of De-escalation training. Racial Profiling, Implicit Bias, and De-escalation training are part of the required 24 hours, not in addition to it.\" and \"Peace officers licensed in 2026 will not be required to complete CLEE training until calendar year 2027.\""
     },
     {
       "id": "mo-post-590-050-statutory-ce",
@@ -9022,6 +9028,40 @@
       "cycle": "topic-rotation",
       "verification_note": "Verbatim, 44 CFR 206.228 (revised as of 2025-10-01, govinfo): \"General policies for determining allowable costs are established in 2 CFR 200, subpart E.\" (a)(2): \"The straight- or regular-time salaries and benefits of a recipient's or subrecipient's permanently employed personnel are: ... (iii) Not eligible in calculating the cost of other eligible emergency protective measures under sections 403 and 502 of the Stafford Act, except for those costs associated with host state evacuation and sheltering, as established in § 206.202.\" Checked 2026-12-18.",
       "verified_on": "2026-12-18"
+    },
+    {
+      "id": "fema-pa-grants",
+      "claim": "Counties are eligible applicants for FEMA Public Assistance after a federally declared disaster: 44 CFR 206.222 makes State and local governments eligible to apply under the State public assistance grant, 44 CFR 206.2(a)(16) defines local government to include a county, and 44 CFR 206.223(a)(2) requires eligible work to be within the area designated in a major disaster or emergency declaration.",
+      "value": "If the county receives FEMA Public Assistance grants after a federally declared disaster",
+      "match": [
+        "If the county receives FEMA Public Assistance grants after a federally declared disaster (44 CFR 206.222)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title44-vol1/xml/CFR-2025-title44-vol1-sec206-222.xml",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/emergency-management-hr.md"
+      ],
+      "recheck_on": "2027-10-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Read 2026-12-18 on govinfo (44 CFR, annual edition revised as of 2025-10-01). 44 CFR 206.222 (https://www.govinfo.gov/content/pkg/CFR-2025-title44-vol1/xml/CFR-2025-title44-vol1-sec206-222.xml): \"The following entities are eligible to apply for assistance under the State public assistance grant: (a) State and local governments.\" 44 CFR 206.2(a)(16) (https://www.govinfo.gov/content/pkg/CFR-2025-title44-vol1/xml/CFR-2025-title44-vol1-sec206-2.xml): \"Local government: (i) A county, municipality, city, town, township, ...\". 44 CFR 206.223(a) (https://www.govinfo.gov/content/pkg/CFR-2025-title44-vol1/xml/CFR-2025-title44-vol1-sec206-223.xml): \"To be eligible for financial assistance, an item of work must: (1) Be required as the result of the emergency or major disaster event; (2) Be located within the designated area of a major disaster or emergency declaration\". Closes needs-human-check row fema-pa-grants."
+    },
+    {
+      "id": "fema-pa-labor-documentation",
+      "claim": "FEMA Public Assistance labor costs follow the 2 CFR part 200, subpart E cost principles (44 CFR 206.228), so payroll charges must rest on records that accurately reflect the work performed, support the split of pay when an employee works on more than one award or activity, and, for nonexempt employees, show total hours worked each day (2 CFR 200.430(g)).",
+      "value": "(2 CFR 200.430(g), applied by 44 CFR 206.228)",
+      "match": [
+        "Public Assistance labor costs need records that accurately reflect the work performed, show how pay is split when an employee works on more than one award or activity, and, for nonexempt staff, total hours worked each day (2 CFR 200.430(g), applied by 44 CFR 206.228)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2026-title2-vol01/xml/CFR-2026-title2-vol01-sec200-430.xml",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "SKILL.md"
+      ],
+      "recheck_on": "2027-10-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Read 2026-12-18 on govinfo. 44 CFR 206.228 (revised as of 2025-10-01, https://www.govinfo.gov/content/pkg/CFR-2025-title44-vol1/xml/CFR-2025-title44-vol1-sec206-228.xml): \"General policies for determining allowable costs are established in 2 CFR 200, subpart E.\" 2 CFR 200.430(g)(1) (annual edition 2026-01-01, https://www.govinfo.gov/content/pkg/CFR-2026-title2-vol01/xml/CFR-2026-title2-vol01-sec200-430.xml): \"Charges to Federal awards for salaries and wages must be based on records that accurately reflect the work performed. These records must: ... (vi) Support the distribution of the employee's salary or wages among specific activities or cost objectives if the employee works on more than one Federal award; a Federal award and non-Federal award; ...\" The 2026-12-17 wording (\"records of the actual hours worked and the work performed, coded to the FEMA project\") was reworded on 2026-12-18 to the CFR text; the FEMA project code is now a how-to step in SKILL.md, not a stated FEMA rule. 200.430(g)(3), same edition: \"charges for the salaries and wages of nonexempt employees, in addition to the supporting documentation described in this section, must also be supported by records indicating the total number of hours worked each day.\" Closes needs-human-check row fema-pa-labor-documentation."
     },
     {
       "id": "uniform-guidance-personnel-documentation-200-430g",

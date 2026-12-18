@@ -232,8 +232,11 @@ requires (K.S.A. 75-5743(a))
 
 ## Kansas — OSHA State Plan Status
 
-This file does not say whether Kansas has an OSHA-approved State Plan that covers county
-employees. `[VERIFY: Kansas OSHA State Plan status for state and local government employees — osha.gov/stateplans]`
+Kansas has no OSHA-approved State Plan for county employees: Kansas is not listed in 29 CFR
+Part 1952 (2025-07-01 edition, read on govinfo 2026-12-18), either among the plans for
+private-sector and state and local government employees (Subpart A) or among the plans for
+state and local government employees only (Subpart B). Check osha.gov/stateplans for any later
+approval.
 The federal baseline and what it means for a county are in SKILL.md ("Serious workplace injury
 or fatality") and references/workers-compensation.md; the Missouri answer there is Missouri only.
 

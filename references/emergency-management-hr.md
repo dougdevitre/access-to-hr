@@ -137,7 +137,7 @@ During an emergency, normal time-entry workflows may be disrupted. Options:
 
 ## FEMA Public Assistance — HR Documentation Requirements
 
-If the county receives FEMA Public Assistance grants after a federally declared disaster,
+If the county receives FEMA Public Assistance grants after a federally declared disaster (44 CFR 206.222),
 labor costs must be documented in detail. FEMA's allowable-cost rule points to the federal cost
 principles in 2 CFR part 200, subpart E (44 CFR 206.228). Those principles require payroll
 charges to rest on records that accurately reflect the work performed, show how pay is split

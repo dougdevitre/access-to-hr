@@ -187,7 +187,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 - **LAGERS (Missouri)** — the LAGERS board certifies each employer's contribution rate every year, and it depends on the county's own benefit elections (RSMo 70.730); report covered wages each period and coordinate with LAGERS (monthly reconciliation and retirement timeline: references/lagers-reporting-retirement.md)
 - **MHRA** — Missouri Human Rights Act; covers counties and other political subdivisions, and other employers at 6+ employees; compensatory and punitive damages are capped by employer size (2017 amendments); 180-day charge deadline
 - **Kansas counties** — KAAD covers counties (6-month KHRC deadline); KORA keeps names, positions, salaries and lengths of service open; final pay by the next regular payday (K.S.A. 44-315); load states/kansas.md (state rule above)
-- **FEMA documentation** — during disasters, Public Assistance labor costs need records of the actual hours worked and the work performed, coded to the FEMA project
+- **FEMA documentation** — during disasters, Public Assistance labor costs need records that accurately reflect the work performed, show how pay is split when an employee works on more than one award or activity, and, for nonexempt staff, total hours worked each day (2 CFR 200.430(g), applied by 44 CFR 206.228); code disaster hours to the FEMA project
 
 > ⚠️ LEGAL NOTE: Educational and operational guidance only. Not legal advice.
   Refer legal questions to county counselor or outside employment counsel.
