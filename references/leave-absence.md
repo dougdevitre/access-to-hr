@@ -44,7 +44,7 @@ state leaves), then come back here for the FMLA detail.
 | Medical certification | Employee returns it generally within **15 calendar days** after the employer's request | 29 CFR 825.305(b); later only if not practicable despite the employee's diligent, good-faith efforts, or if the employer allows more time |
 | Certification request | In most cases, ask for it when the employee gives notice of the need for leave or within 5 business days after (unforeseen leave: within 5 business days after the leave starts), and say at the same time what happens if it is not provided | 29 CFR 825.305(b), (d) |
 | Incomplete or insufficient certification | Say in writing what additional information is needed, and allow 7 calendar days to cure it (longer if that is not practicable despite the employee's diligent, good-faith efforts). If it is still not cured, the leave may be denied as FMLA leave | 29 CFR 825.305(c) |
-| Contacting the health care provider | Only to clarify or authenticate the certification, after the employee has had the chance to cure it, through a health care provider, an HR professional, a leave administrator or a management official; never the employee's direct supervisor (29 CFR 825.307(a)) | 29 CFR 825.307(a) |
+| Contacting the health care provider | Only to clarify or authenticate the certification, after the employee has had the chance to cure it, with the employee's authorization (HIPAA), through a health care provider, an HR professional, a leave administrator or a management official; never the employee's direct supervisor | 29 CFR 825.307(a) |
 
 **Most common county failure:** leave is approved by a supervisor, nobody sends the
 designation notice, and the time is never counted as FMLA. Make the Workday leave request
@@ -80,16 +80,17 @@ saved copy can go out of date. Record the version sent in the notice log (`RPT-0
 
 | Form | What it is | Regulation | OMB expiration date |
 |---|---|---|---|
-| WH-380-E | DOL optional medical certification for leave due to the employee's own serious health condition | 29 CFR 825.306(b) | [VERIFY: current OMB expiration date at dol.gov/agencies/whd/forms] |
-| WH-380-F | DOL optional medical certification for leave to care for a family member with a serious health condition | 29 CFR 825.306(b) | [VERIFY: current OMB expiration date at dol.gov/agencies/whd/forms] |
-| WH-381 | DOL optional Notice of Eligibility and Rights and Responsibility (the eligibility notice and the rights and responsibilities notice) | 29 CFR 825.300(b)(2), (c) | [VERIFY: current OMB expiration date at dol.gov/agencies/whd/forms] |
-| WH-382 | Designation notice. 29 CFR 825.300(d)(4) says it must be in writing and points to a DOL prototype designation notice, but does not give a form number | 29 CFR 825.300(d)(4) | [VERIFY: form number WH-382 and its current OMB expiration date at dol.gov/agencies/whd/forms] |
-| WH-384 | DOL optional certification for leave because of a qualifying exigency | 29 CFR 825.309(c) | [VERIFY: current OMB expiration date at dol.gov/agencies/whd/forms] |
-| WH-385 | DOL optional certification for military caregiver leave (to care for a covered servicemember with a serious injury or illness) | 29 CFR 825.310(d) | [VERIFY: current OMB expiration date at dol.gov/agencies/whd/forms] |
-| WH-385-V | DOL optional certification for military caregiver leave; 29 CFR 825.310(d) names it with WH-385 | 29 CFR 825.310(d) | [VERIFY: which servicemember case WH-385-V covers, and its current OMB expiration date at dol.gov/agencies/whd/forms] |
+| WH-380-E | DOL optional medical certification for leave due to the employee's own serious health condition | 29 CFR 825.306(b) | 8/31/2029 (OMB 1235-0003; revised June 2020), read 2026-12-18 |
+| WH-380-F | DOL optional medical certification for leave to care for a family member with a serious health condition | 29 CFR 825.306(b) | 8/31/2029 (OMB 1235-0003; revised June 2020), read 2026-12-18 |
+| WH-381 | DOL optional Notice of Eligibility & Rights and Responsibilities (the eligibility notice and the rights and responsibilities notice) | 29 CFR 825.300(b)(2), (c) | 8/31/2029 (OMB 1235-0003; revised June 2020), read 2026-12-18 |
+| WH-382 | DOL optional Designation Notice (29 CFR 825.300(d)(4) requires a written notice and points to the DOL prototype) | 29 CFR 825.300(d)(4) | 8/31/2029 (OMB 1235-0003; revised June 2020), read 2026-12-18 |
+| WH-384 | DOL optional certification for leave because of a qualifying exigency | 29 CFR 825.309(c) | 8/31/2029 (OMB 1235-0003; revised June 2020), read 2026-12-18 |
+| WH-385 | DOL optional certification for military caregiver leave to care for a current servicemember with a serious injury or illness | 29 CFR 825.310(d) | 8/31/2029 (OMB 1235-0003; revised June 2020), read 2026-12-18 |
+| WH-385-V | DOL optional certification for military caregiver leave for a veteran (DOL title: Certification for Serious Injury or Illness of a Veteran for Military Caregiver Leave); 29 CFR 825.310(d) names it with WH-385 | 29 CFR 825.310(d) | 8/31/2029 (OMB 1235-0003; revised June 2020), read 2026-12-18 |
 
 Form numbers and purposes come from the regulation text (29 CFR 825.300, 825.306, 825.309
-and 825.310). The OMB expiration dates are not confirmed here: check them on the DOL forms page.
+and 825.310) and the DOL forms page. The expiration dates are the ones printed on each DOL
+PDF as read on 2026-12-18; DOL can reissue a form, so still check the date on the copy you send.
 
 ---
 
@@ -223,6 +224,7 @@ Checked 2026-10-23; entries dated 2026-12-17 or 2026-12-18 were read on that dat
 - DOL, Family and Medical Leave (FMLA): https://www.dol.gov/general/topic/benefits-leave/fmla
 - DOL, Fact Sheet #28 (FMLA): https://www.dol.gov/agencies/whd/fact-sheets/28-fmla
 - DOL, Fact Sheet #28D, Employer Notification Requirements: https://www.dol.gov/agencies/whd/fact-sheets/28d-fmla-employer%20notification
+- DOL WHD forms page (FMLA forms WH-380-E, WH-380-F, WH-381, WH-382, WH-384, WH-385, WH-385-V), read 2026-12-18: https://www.dol.gov/agencies/whd/forms
 - DOL, Military Family Leave under the FMLA: https://www.dol.gov/sites/dolgov/files/WHD/flsa/FMLA-Military-092225-public.pdf
 - EEOC, What You Should Know About the Pregnant Workers Fairness Act: https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act
 - DOL, Fact Sheet #73, FLSA Protections to Pump at Work: https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers
@@ -233,11 +235,11 @@ Checked 2026-10-23; entries dated 2026-12-17 or 2026-12-18 were read on that dat
 - 29 CFR 825.200 (FMLA leave year), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=200&year=mostrecent
 - 29 CFR 825.207 (substitution of paid leave), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=207&year=mostrecent
 - 29 CFR 825.300 (employer notice requirements, including designation), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=300&year=mostrecent
+- 29 CFR 825.305 (certification request timing, cure period, consequences), re-read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=305&year=mostrecent
 - 29 CFR 825.306 (content of medical certification; Forms WH-380-E and WH-380-F), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=306&year=mostrecent
 - 29 CFR 825.307 (authentication and clarification of certification), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=307&year=mostrecent
 - 29 CFR 825.309 (qualifying exigency certification; Form WH-384), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=309&year=mostrecent
 - 29 CFR 825.310 (military caregiver certification; Forms WH-385 and WH-385-V), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=310&year=mostrecent
 - 29 CFR 825.313 (failure to provide certification), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=313&year=mostrecent
-- 29 CFR 825.305 (certification request timing, cure period, consequences), re-read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=305&year=mostrecent
 - Missouri RSMo 285.625 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.625
 - Missouri RSMo 285.670 (Federal, state, or local law, effect on), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.670

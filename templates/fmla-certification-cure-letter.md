@@ -42,11 +42,11 @@ good-faith efforts, please contact us before that date.
 Please send it to [HR LEAVE CONTACT ROLE] at [SECURE RETURN METHOD], not to your supervisor,
 and send only the form.
 
-If what is missing is not provided, the county may deny FMLA leave for this request. If the
-form is complete but something on it is unclear, [HR LEAVE CONTACT ROLE] may contact the
-health care provider only to understand or confirm what the form says, and only with the
-information the form already asks for. Your supervisor will not contact your health care
-provider.
+If what is missing is not provided, the county may deny FMLA leave for this request. After
+the 7 days, if something on the returned form is still unclear, and with your written
+authorization, [HR LEAVE CONTACT ROLE] may contact your health care provider only to
+understand or confirm what the form says, and only with the information the form already
+asks for. Your supervisor will not contact your health care provider.
 
 If you have questions, please contact [HR LEAVE CONTACT ROLE] at [EMAIL] or [PHONE].
 
@@ -67,6 +67,9 @@ Sincerely,
 - Contacting the health care provider comes only after this cure period, only to clarify or
   authenticate, and only through HR, a leave administrator, a health care provider or a
   management official, never the employee's direct supervisor (29 CFR 825.307(a)).
+- HIPAA authorization from the employee is needed before the provider will clarify; if the
+  employee does not authorize and does not clarify, an unclear certification may be denied
+  (29 CFR 825.307(a)), so route that to the HR leave lead and the county counselor.
 - Log the date sent and [CURE DUE DATE] for `RPT-04` (references/report-catalog.md).
 - Denying FMLA leave after an uncured certification is a decision for the HR leave lead with
   the county counselor; this letter does not make it.

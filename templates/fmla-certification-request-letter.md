@@ -12,7 +12,7 @@
 | Category | routine |
 | Missouri only | No |
 | Records category | Confidential — Medical |
-| Ledger facts | `fmla-cert-15-days`, `fmla-cert-request-timing-5-days` |
+| Ledger facts | `fmla-cert-15-days`, `fmla-cert-request-timing-5-days`, `fmla-forms-wh-380-e-f` |
 
 ## Letter
 
@@ -66,8 +66,8 @@ Enclosure: [CERTIFICATION FORM NAME AND NUMBER]
 - Pick the form that fits the reason and check the expiration date printed on it: see "DOL
   FMLA Forms" in references/leave-absence.md (own serious health condition, a family member's
   serious health condition, a qualifying exigency, or military caregiver leave). Name it in
-  [CERTIFICATION FORM NAME AND NUMBER]. The county may use its own form instead only if it
-  asks for no more than the DOL form does.
+  [CERTIFICATION FORM NAME AND NUMBER]. The county may use its own form instead, with
+  the same basic information, asking for nothing beyond 29 CFR 825.306-825.308.
 - The letter must say what happens if the certification is not provided; keep that paragraph.
 - Keep the letter free of medical detail: it names the form, not the condition or whose
   condition it is beyond what the form title shows.

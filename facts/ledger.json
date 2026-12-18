@@ -10977,10 +10977,10 @@
     {
       "id": "fmla-form-wh-381",
       "claim": "Under 29 CFR 825.300(b)(2), an employer may use DOL's optional Form WH-381 (Notice of Eligibility and Rights and Responsibility) to give the eligibility notice; under 29 CFR 825.300(c) the written rights and responsibilities notice is given each time the eligibility notice is given and may be accompanied by any required certification form; if leave has already begun, the notice should be mailed to the employee's address of record.",
-      "value": "the Department of Labor's Notice of Eligibility and Rights and Responsibility (Form WH-381)",
+      "value": "the Department of Labor's Notice of Eligibility & Rights and Responsibilities (Form WH-381)",
       "match": [
-        "WH-381 | DOL optional Notice of Eligibility and Rights and Responsibility (the eligibility notice and the rights and responsibilities notice) | 29 CFR 825.300(b)(2), (c)",
-        "the Department of Labor's Notice of Eligibility and Rights and Responsibility (Form WH-381)"
+        "WH-381 | DOL optional Notice of Eligibility & Rights and Responsibilities (the eligibility notice and the rights and responsibilities notice) | 29 CFR 825.300(b)(2), (c)",
+        "the Department of Labor's Notice of Eligibility & Rights and Responsibilities (Form WH-381)"
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?sectionnum=300&year=mostrecent",
       "jurisdiction": "US",
@@ -10991,14 +10991,14 @@
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
-      "verification_note": "29 CFR 825.300, annual edition 2025-07-01, read on govinfo 2026-12-18: (b)(2) \"Notification of eligibility may be oral or in writing; employers may use optional Form WH-381 (Notice of Eligibility and Rights and Responsibility) to provide such notification to employees.\" (c)(1) \"This notice shall be provided to the employee each time the eligibility notice is provided pursuant to paragraph (b) of this section.\" (c)(1) also: \"If leave has already begun, the notice should be mailed to the employee's address of record.\" (c)(3) \"The notice of rights and responsibilities may be accompanied by any required certification form.\" The OMB expiration date printed on the form was not read (dol.gov and reginfo.gov blocked); see the [VERIFY] markers in references/leave-absence.md."
+      "verification_note": "29 CFR 825.300, annual edition 2025-07-01, read on govinfo 2026-12-18: (b)(2) \"Notification of eligibility may be oral or in writing; employers may use optional Form WH-381 (Notice of Eligibility and Rights and Responsibility) to provide such notification to employees.\" (c)(1) \"This notice shall be provided to the employee each time the eligibility notice is provided pursuant to paragraph (b) of this section.\" (c)(1) also: \"If leave has already begun, the notice should be mailed to the employee's address of record.\" (c)(3) \"The notice of rights and responsibilities may be accompanied by any required certification form.\" The regulation calls the form \"Notice of Eligibility and Rights and Responsibility\"; the DOL PDF (https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/WH-381.pdf, read 2026-12-18) is titled \"Notice of Eligibility & Rights and Responsibilities under the Family and Medical Leave Act\", and the templates use the printed title. Its OMB expiration date is ledgered in fmla-forms-omb-expiration."
     },
     {
       "id": "fmla-designation-notice-written",
       "claim": "Under 29 CFR 825.300(d)(4), the FMLA designation notice must be in writing and a prototype designation notice is available from the Wage and Hour Division; under 29 CFR 825.300(d)(1) the employer must also give notice when leave will not be designated as FMLA leave; under 29 CFR 825.300(d)(3) a fitness-for-duty certification requirement is given with the designation notice; and under 29 CFR 825.300(d)(6) the notice states the amount of leave counted against the FMLA entitlement when that amount is known.",
-      "value": "The enclosed Designation Notice tells you whether your leave is designated as FMLA leave",
+      "value": "The designation notice must be in writing (29 CFR 825.300(d)(4))",
       "match": [
-        "WH-382 | Designation notice. 29 CFR 825.300(d)(4) says it must be in writing and points to a DOL prototype designation notice, but does not give a form number",
+        "WH-382 | DOL optional Designation Notice (29 CFR 825.300(d)(4) requires a written notice and points to the DOL prototype)",
         "The enclosed Designation Notice tells you whether your leave is designated as FMLA leave"
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?sectionnum=300&year=mostrecent",
@@ -11010,7 +11010,7 @@
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
-      "verification_note": "29 CFR 825.300(d), annual edition 2025-07-01, read on govinfo 2026-12-18: (d)(4) \"The designation notice must be in writing. A prototype designation notice may be obtained from local offices of the Wage and Hour Division or from the Internet at www.dol.gov/whd.\" (d)(1) \"If the employer determines that the leave will not be designated as FMLA-qualifying ... the employer must notify the employee of that determination.\" (d)(3) \"If the employer will require the employee to present a fitness-for-duty certification to be restored to employment, the employer must provide notice of such requirement with the designation notice.\" (d)(6) \"If the amount of leave needed is known at the time the employer designates the leave as FMLA-qualifying, the employer must notify the employee of the number of hours, days, or weeks that will be counted against the employee's FMLA leave entitlement in the designation notice.\" The regulation does not name the form number WH-382; that number is not verified here."
+      "verification_note": "29 CFR 825.300(d), annual edition 2025-07-01, read on govinfo 2026-12-18: (d)(4) \"The designation notice must be in writing. A prototype designation notice may be obtained from local offices of the Wage and Hour Division or from the Internet at www.dol.gov/whd.\" (d)(1) \"If the employer determines that the leave will not be designated as FMLA-qualifying ... the employer must notify the employee of that determination.\" (d)(3) \"If the employer will require the employee to present a fitness-for-duty certification to be restored to employment, the employer must provide notice of such requirement with the designation notice.\" (d)(6) \"If the amount of leave needed is known at the time the employer designates the leave as FMLA-qualifying, the employer must notify the employee of the number of hours, days, or weeks that will be counted against the employee's FMLA leave entitlement in the designation notice.\" The regulation does not name a form number; the DOL WHD forms page (https://www.dol.gov/agencies/whd/forms, read 2026-12-18) lists \"WH-382 : FMLA Designation Notice\", and the PDF (https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/WH-382.pdf) is titled \"Designation Notice under the Family and Medical Leave Act\" with footer \"Form WH-382, Revised June 2020\"."
     },
     {
       "id": "fmla-forms-wh-380-e-f",
@@ -11018,17 +11018,19 @@
       "value": "WH-380-E | DOL optional medical certification for leave due to the employee's own serious health condition | 29 CFR 825.306(b)",
       "match": [
         "WH-380-E | DOL optional medical certification for leave due to the employee's own serious health condition | 29 CFR 825.306(b)",
-        "WH-380-F | DOL optional medical certification for leave to care for a family member with a serious health condition | 29 CFR 825.306(b)"
+        "WH-380-F | DOL optional medical certification for leave to care for a family member with a serious health condition | 29 CFR 825.306(b)",
+        "the same basic information, asking for nothing beyond 29 CFR 825.306-825.308"
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?sectionnum=306&year=mostrecent",
       "jurisdiction": "US",
       "verified_on": "2026-12-18",
       "files": [
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "templates/fmla-certification-request-letter.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
-      "verification_note": "29 CFR 825.306(b), annual edition 2025-07-01, read on govinfo 2026-12-18: \"DOL has developed two optional forms (Form WH-380E and Form WH-380F, as revised) for use in obtaining medical certification ... Optional form WH-380E is for use when the employee's need for leave is due to the employee's own serious health condition. Optional form WH-380F is for use when the employee needs leave to care for a family member with a serious health condition. ... Form WH-380-E and WH-380-F, as revised, or another form containing the same basic information, may be used by the employer; however, no information may be required beyond that specified in §§ 825.306, 825.307, and 825.308.\" OMB expiration dates not read (dol.gov and reginfo.gov blocked)."
+      "verification_note": "29 CFR 825.306(b), annual edition 2025-07-01, read on govinfo 2026-12-18: \"DOL has developed two optional forms (Form WH-380E and Form WH-380F, as revised) for use in obtaining medical certification ... Optional form WH-380E is for use when the employee's need for leave is due to the employee's own serious health condition. Optional form WH-380F is for use when the employee needs leave to care for a family member with a serious health condition. ... Form WH-380-E and WH-380-F, as revised, or another form containing the same basic information, may be used by the employer; however, no information may be required beyond that specified in §§ 825.306, 825.307, and 825.308.\""
     },
     {
       "id": "fmla-form-wh-384",
@@ -11045,15 +11047,15 @@
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
-      "verification_note": "29 CFR 825.309(c), annual edition 2025-07-01, read on govinfo 2026-12-18: \"DOL has developed an optional form (Form WH-384) for employees' use in obtaining a certification that meets FMLA's certification requirements. ... This optional form reflects certification requirements so as to permit the employee to furnish appropriate information to support his or her request for leave because of a qualifying exigency. Form WH-384, or another form containing the same basic information, may be used by the employer; however, no information may be required beyond that specified in this section.\" OMB expiration date not read (dol.gov and reginfo.gov blocked)."
+      "verification_note": "29 CFR 825.309(c), annual edition 2025-07-01, read on govinfo 2026-12-18: \"DOL has developed an optional form (Form WH-384) for employees' use in obtaining a certification that meets FMLA's certification requirements. ... This optional form reflects certification requirements so as to permit the employee to furnish appropriate information to support his or her request for leave because of a qualifying exigency. Form WH-384, or another form containing the same basic information, may be used by the employer; however, no information may be required beyond that specified in this section.\""
     },
     {
       "id": "fmla-forms-wh-385",
-      "claim": "Under 29 CFR 825.310(d), DOL's optional Forms WH-385 and WH-385-V are for certification of leave to care for a covered servicemember with a serious injury or illness (military caregiver leave); an employer may use them or another form containing the same basic information, but may not require information beyond that specified in 29 CFR 825.310.",
-      "value": "WH-385 | DOL optional certification for military caregiver leave (to care for a covered servicemember with a serious injury or illness) | 29 CFR 825.310(d)",
+      "claim": "Under 29 CFR 825.310(d), DOL's optional Forms WH-385 and WH-385-V are for certification of leave to care for a covered servicemember with a serious injury or illness (military caregiver leave), WH-385 for a current servicemember and WH-385-V for a veteran per the DOL form titles; an employer may use them or another form containing the same basic information, but may not require information beyond that specified in 29 CFR 825.310.",
+      "value": "WH-385 | DOL optional certification for military caregiver leave to care for a current servicemember with a serious injury or illness | 29 CFR 825.310(d)",
       "match": [
-        "WH-385 | DOL optional certification for military caregiver leave (to care for a covered servicemember with a serious injury or illness) | 29 CFR 825.310(d)",
-        "WH-385-V | DOL optional certification for military caregiver leave; 29 CFR 825.310(d) names it with WH-385"
+        "WH-385 | DOL optional certification for military caregiver leave to care for a current servicemember with a serious injury or illness | 29 CFR 825.310(d)",
+        "WH-385-V | DOL optional certification for military caregiver leave for a veteran (DOL title: Certification for Serious Injury or Illness of a Veteran for Military Caregiver Leave); 29 CFR 825.310(d) names it with WH-385"
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?sectionnum=310&year=mostrecent",
       "jurisdiction": "US",
@@ -11063,7 +11065,24 @@
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
-      "verification_note": "29 CFR 825.310(d), annual edition 2025-07-01, read on govinfo 2026-12-18: \"DOL has developed optional forms (WH-385, WH-385-V) for employees' use in obtaining certification that meets FMLA's certification requirements ... These optional forms reflect certification requirements so as to permit the employee to furnish appropriate information to support his or her request for leave to care for a covered servicemember with a serious injury or illness. WH-385, WH-385-V, or another form containing the same basic information, may be used by the employer; however, no information may be required beyond that specified in this section.\" The regulation does not say which case each of the two forms covers; OMB expiration dates not read (dol.gov and reginfo.gov blocked)."
+      "verification_note": "29 CFR 825.310(d), annual edition 2025-07-01, read on govinfo 2026-12-18: \"DOL has developed optional forms (WH-385, WH-385-V) for employees' use in obtaining certification that meets FMLA's certification requirements ... These optional forms reflect certification requirements so as to permit the employee to furnish appropriate information to support his or her request for leave to care for a covered servicemember with a serious injury or illness. WH-385, WH-385-V, or another form containing the same basic information, may be used by the employer; however, no information may be required beyond that specified in this section.\" The regulation does not say which case each of the two forms covers; the DOL PDFs (read 2026-12-18) settle it: https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/WH-385.pdf is titled \"Certification for Serious Injury or Illness of a Current Servicemember for Military Caregiver Leave under the Family and Medical Leave Act\" and https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/wh-385-V.pdf is titled \"Certification for Serious Injury or Illness of a Veteran for Military Caregiver Leave under the Family and Medical Leave Act\" (footer \"Form WH-385-V, Revised June 2020\")."
+    },
+    {
+      "id": "fmla-forms-omb-expiration",
+      "claim": "Each DOL FMLA form PDF on the WHD forms page (WH-380-E, WH-380-F, WH-381, WH-382, WH-384, WH-385, WH-385-V), as read on 2026-12-18, prints OMB Control Number 1235-0003, an expiration date of 8/31/2029 and a revision date of June 2020.",
+      "value": "8/31/2029 (OMB 1235-0003; revised June 2020), read 2026-12-18",
+      "match": [
+        "8/31/2029 (OMB 1235-0003; revised June 2020), read 2026-12-18"
+      ],
+      "source": "https://www.dol.gov/agencies/whd/forms",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/leave-absence.md"
+      ],
+      "recheck_on": "2027-06-16",
+      "cycle": "volatile-180",
+      "verification_note": "DOL WHD forms page https://www.dol.gov/agencies/whd/forms read 2026-12-18 (HTTP 200); it lists \"WH-382 : FMLA Designation Notice\". Each PDF downloaded the same day from https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/{WH-380-E,WH-380-F,WH-381,WH-382,WH-384,WH-385}.pdf and .../wh-385-V.pdf and read with pdftotext prints \"OMB Control Number: 1235-0003 Expires: 8/31/2029\" and a footer \"Form WH-xxx, Revised June 2020\" (e.g. \"Form WH-380-E, Revised June 2020\", \"Form WH-385-V, Revised June 2020\"). reginfo.gov was not reachable to cross-check the OMB record; the printed date is what a county sees on the copy it sends."
     },
     {
       "id": "fmla-cert-request-timing-5-days",
@@ -11091,7 +11110,8 @@
       "match": [
         "Say in writing what additional information is needed, and allow 7 calendar days to cure it (longer if that is not practicable despite the employee's diligent, good-faith efforts). If it is still not cured, the leave may be denied as FMLA leave | 29 CFR 825.305(c)",
         "You have 7 calendar days to provide what is missing",
-        "say in writing what additional information is needed and give 7 calendar days to cure it"
+        "say in writing what additional information is needed and give 7 calendar days to cure it",
+        "After the 7 days, if something on the returned form is still unclear"
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?sectionnum=305&year=mostrecent",
       "jurisdiction": "US",
@@ -11106,11 +11126,14 @@
     },
     {
       "id": "fmla-cert-clarification-no-supervisor",
-      "claim": "Under 29 CFR 825.307(a), after the employee has had the opportunity to cure deficiencies, the employer may contact the health care provider only to clarify or authenticate the certification, using a health care provider, a human resources professional, a leave administrator or a management official, never the employee's direct supervisor, and may not ask for additional information beyond that required by the certification form.",
+      "claim": "Under 29 CFR 825.307(a), after the employee has had the opportunity to cure deficiencies, the employer may contact the health care provider only to clarify or authenticate the certification, using a health care provider, a human resources professional, a leave administrator or a management official, never the employee's direct supervisor, and may not ask for additional information beyond that required by the certification form; HIPAA Privacy Rule requirements must be satisfied when the provider shares the employee's health information, and if the employee does not authorize the clarification and does not otherwise clarify, the employer may deny FMLA leave if the certification is unclear.",
       "value": "never the employee's direct supervisor (29 CFR 825.307(a))",
       "match": [
-        "never the employee's direct supervisor (29 CFR 825.307(a))",
-        "Your supervisor will not contact your health care provider"
+        "never the employee's direct supervisor | 29 CFR 825.307(a)",
+        "with the employee's authorization (HIPAA)",
+        "Your supervisor will not contact your health care provider",
+        "and with your written authorization, [HR LEAVE CONTACT ROLE] may contact your health care provider",
+        "if the employee does not authorize and does not clarify, an unclear certification may be denied (29 CFR 825.307(a))"
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?sectionnum=307&year=mostrecent",
       "jurisdiction": "US",
@@ -11121,7 +11144,7 @@
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
-      "verification_note": "29 CFR 825.307(a), annual edition 2025-07-01, read on govinfo 2026-12-18: \"the employer may contact the health care provider for purposes of clarification and authentication of the medical certification ... after the employer has given the employee an opportunity to cure any deficiencies as set forth in § 825.305(c). To make such contact, the employer must use a health care provider, a human resources professional, a leave administrator, or a management official. Under no circumstances, however, may the employee's direct supervisor contact the employee's health care provider. ... Employers may not ask health care providers for additional information beyond that required by the certification form.\""
+      "verification_note": "29 CFR 825.307(a), annual edition 2025-07-01, read on govinfo 2026-12-18: \"the employer may contact the health care provider for purposes of clarification and authentication of the medical certification ... after the employer has given the employee an opportunity to cure any deficiencies as set forth in § 825.305(c). To make such contact, the employer must use a health care provider, a human resources professional, a leave administrator, or a management official. Under no circumstances, however, may the employee's direct supervisor contact the employee's health care provider. ... Employers may not ask health care providers for additional information beyond that required by the certification form.\" Same section: \"The requirements of the Health Insurance Portability and Accountability Act (HIPAA) Privacy Rule ... must be satisfied when individually-identifiable health information of an employee is shared with an employer by a HIPAA-covered health care provider. If an employee chooses not to provide the employer with authorization allowing the employer to clarify the certification with the health care provider, and does not otherwise clarify the certification, the employer may deny the taking of FMLA leave if the certification is unclear.\""
     }
   ]
 }

@@ -16,18 +16,18 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-206 items.
+199 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
 | OPEN QUESTION | 50 | County counselor |
-| VERIFY | 47 | Counsel or HR (source check) |
+| VERIFY | 40 | Counsel or HR (source check) |
 | CHECK LOCALLY | 109 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | Missouri (MO) | 43 | 15 | 0 | 58 |
-| Federal (US) | 3 | 16 | 0 | 19 |
+| Federal (US) | 3 | 9 | 0 | 12 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
 | County policy | 0 | 0 | 109 | 109 |
 | Jurisdiction unclear | 3 | 5 | 0 | 8 |
@@ -48,7 +48,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/job-classification.md](../references/job-classification.md) | 0 | 1 | 1 | 2 |
 | [references/labor-relations.md](../references/labor-relations.md) | 3 | 0 | 0 | 3 |
 | [references/lagers-reporting-retirement.md](../references/lagers-reporting-retirement.md) | 0 | 2 | 15 | 17 |
-| [references/leave-absence.md](../references/leave-absence.md) | 0 | 7 | 2 | 9 |
+| [references/leave-absence.md](../references/leave-absence.md) | 0 | 0 | 2 | 2 |
 | [references/leave-triage.md](../references/leave-triage.md) | 2 | 0 | 8 | 10 |
 | [references/mandated-reporters.md](../references/mandated-reporters.md) | 2 | 1 | 6 | 9 |
 | [references/offboarding-separation.md](../references/offboarding-separation.md) | 2 | 1 | 0 | 3 |
@@ -306,7 +306,7 @@ items.csv is sorted in this order.
 
 - `Q-16ca222a1e` [templates/reclassification-analysis-memo.md:149](../templates/reclassification-analysis-memo.md#L149) — It may be a public record once it supports a board action; ask the county counselor whether it is open or closed under your state's records law.
 
-### VERIFY (47)
+### VERIFY (40)
 
 #### VERIFY — Missouri (MO) (15)
 
@@ -361,7 +361,7 @@ items.csv is sorted in this order.
 
 - `V-c02a5370a3` [references/workers-compensation.md:94](../references/workers-compensation.md#L94) — whether a Missouri employer that fails or refuses to provide care after notice must pay for care the employee arranges; neither the statute text nor the Revisor's case note says so — ask the county counselor / carrier
 
-#### VERIFY — Federal (US) (16)
+#### VERIFY — Federal (US) (9)
 
 **Death in service — Missouri Only: Line of Duty Compensation (Public Safety Officers)**
 
@@ -394,16 +394,6 @@ items.csv is sorted in this order.
 **Job classification — Common FLSA Misclassification in County Government**
 
 - `V-e9b9fad574` [references/job-classification.md:328](../references/job-classification.md#L328) — any later appeal, rulemaking or CFR correction, and the salary level DOL currently enforces — dol.gov/agencies/whd/overtime
-
-**Leave — DOL FMLA Forms**
-
-- `V-b5198ba6c4` [references/leave-absence.md:83](../references/leave-absence.md#L83) — current OMB expiration date at dol.gov/agencies/whd/forms
-- `V-b5198ba6c4-2` [references/leave-absence.md:84](../references/leave-absence.md#L84) — current OMB expiration date at dol.gov/agencies/whd/forms
-- `V-b5198ba6c4-3` [references/leave-absence.md:85](../references/leave-absence.md#L85) — current OMB expiration date at dol.gov/agencies/whd/forms
-- `V-7397e4d41e` [references/leave-absence.md:86](../references/leave-absence.md#L86) — form number WH-382 and its current OMB expiration date at dol.gov/agencies/whd/forms
-- `V-b5198ba6c4-4` [references/leave-absence.md:87](../references/leave-absence.md#L87) — current OMB expiration date at dol.gov/agencies/whd/forms
-- `V-b5198ba6c4-5` [references/leave-absence.md:88](../references/leave-absence.md#L88) — current OMB expiration date at dol.gov/agencies/whd/forms
-- `V-1230d6f14f` [references/leave-absence.md:89](../references/leave-absence.md#L89) — which servicemember case WH-385-V covers, and its current OMB expiration date at dol.gov/agencies/whd/forms
 
 **Public safety HR — National/State Certifications**
 
@@ -644,8 +634,8 @@ items.csv is sorted in this order.
 
 **Leave — Workday: the Notice Tickler**
 
-- `L-b2bf7cb732` [references/leave-absence.md:115](../references/leave-absence.md#L115) — the leave of absence business process name, the step type that creates an HR to-do, and the HR leave security group
-- `L-5f164f2ec2` [references/leave-absence.md:125](../references/leave-absence.md#L125) — whether the to-do's due date can count business days on the county's holiday calendar, or needs a calculated field
+- `L-b2bf7cb732` [references/leave-absence.md:116](../references/leave-absence.md#L116) — the leave of absence business process name, the step type that creates an HR to-do, and the HR leave security group
+- `L-5f164f2ec2` [references/leave-absence.md:126](../references/leave-absence.md#L126) — whether the to-do's due date can count business days on the county's holiday calendar, or needs a calculated field
 
 **Mandated reporters — Counties Outside Missouri**
 

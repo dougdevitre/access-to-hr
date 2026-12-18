@@ -28,8 +28,8 @@ Re: Your request for leave — Family and Medical Leave Act (FMLA) notice
 Dear [EMPLOYEE NAME]:
 
 On [DATE OF REQUEST OR DATE HR LEARNED OF THE NEED FOR LEAVE], we learned that you may need
-time away from work. Enclosed is the Department of Labor's Notice of Eligibility and Rights
-and Responsibility (Form WH-381), filled in by our office.
+time away from work. Enclosed is the Department of Labor's Notice of Eligibility & Rights
+and Responsibilities (Form WH-381), filled in by our office.
 
 Please read the enclosed notice. It tells you:
   - whether you are eligible for FMLA leave and, if you are not, why;
@@ -50,8 +50,8 @@ Sincerely,
 [SIGNER ROLE]
 [DEPARTMENT]
 
-Enclosure: Notice of Eligibility and Rights and Responsibility (Form WH-381)
-[ENCLOSURE: CERTIFICATION FORM AND REQUEST LETTER, IF CERTIFICATION IS REQUIRED]
+Enclosure: Notice of Eligibility & Rights and Responsibilities (Form WH-381)
+[ADDITIONAL ENCLOSURES]
 ```
 
 ## Notes for HR
@@ -65,7 +65,8 @@ Enclosure: Notice of Eligibility and Rights and Responsibility (Form WH-381)
   it; see "DOL FMLA Forms" in references/leave-absence.md. Do not retype or recreate the
   form in this letter.
 - If certification is required, enclose the certification form with this notice (the
-  regulation allows it) and add templates/fmla-certification-request-letter.md.
+  regulation allows it) and add templates/fmla-certification-request-letter.md; list both in
+  [ADDITIONAL ENCLOSURES]. If not, delete that line.
 - If leave has already begun, mail the packet to the employee's address of record.
 - Keep the letter free of medical detail: no diagnosis, condition, symptoms or treatment, and
   no family member's health information. The supervisor gets dates and work restrictions
