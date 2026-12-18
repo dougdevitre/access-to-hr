@@ -99,6 +99,8 @@ Codes to look at closely:
   them as reportable), so build the LAGERS wage base from gross pay, not taxable wages.
 - **Allowances** (uniform, vehicle, phone): regular and recurring, or a reimbursement?
   `[CHECK LOCALLY: each allowance code, confirmed with LAGERS]`
+- **Paid military leave (Missouri statutory military leave; see states/missouri.md).** LAGERS lists salary or benefits paid for any month the employee is on military leave as not reportable (table above), and its military-leave member status steps describe unpaid leave. Don't assume paid military leave is reported as normal.
+  `[CHECK LOCALLY: how to report paid military leave pay, and the rest of that month's wages, confirmed with LAGERS employer services]`
 
 ### Leave and member status (Missouri)
 
@@ -280,6 +282,29 @@ Give this to the employee with the notice acknowledgment. It is information, not
 
 ---
 
+## Other Missouri County Retirement Systems (CERF and Prosecuting Attorneys)
+
+Missouri only. Read on revisor.mo.gov on 2026-12-18. Educational information, not legal
+advice: each system decides membership, creditable service and benefits. HR passes its answers
+along and does not decide them; send questions about how a rule applies to the system or the
+county counselor.
+
+### County Employees' Retirement Fund (CERF, Missouri)
+
+- Who is covered (Missouri): CERF covers every county except counties of the first classification with a charter form of government and any city not within a county (RSMo 50.1000(5)). An "employee" is a county elective or appointive officer or employee hired and fired by the county (or, in some first class noncharter counties, by the circuit court), paid directly from county funds, whose position requires at least 1,000 hours of duties per year; county prosecuting attorneys covered by the prosecuting attorneys' system, circuit clerks and deputy circuit clerks in the state retirement system, and sheriffs covered by the sheriffs' system are excluded (RSMo 50.1000(8)). LAGERS members can also be CERF members, with a different contribution and benefit (RSMo 50.1040.2, 50.1060.2), so CERF is not only for non-LAGERS employees.
+- Contributions (Missouri): a member who is not a LAGERS member has a payroll deduction of 2% of compensation (RSMo 50.1040.2). For employees hired or rehired on or after February 25, 2002, the county deposits 4% of compensation each payroll period, from county funds or, at the county's election, through an additional payroll deduction of up to 4% (RSMo 50.1020.6, 50.1040.2). The county clerk makes the deductions and the county treasurer sends them to CERF monthly (RSMo 50.1020.5).
+- Vesting (Missouri): a member who leaves with less than 8 years of creditable service forfeits all rights in the fund, including accrued creditable service, but may receive a refund of contributions (RSMo 50.1140.1). On written application to the board, a member who leaves before vesting is paid the accumulated contributions in the members' deposit fund (RSMo 50.1140.3). A member who leaves with at least 8 years of creditable service is entitled to an annuity (RSMo 50.1140.2). The LAGERS vesting rule does not apply to CERF.
+- For HR (Missouri CERF): ask CERF to confirm the member's creditable service and vested status in writing (Workday hire dates are not creditable service), ask what CERF needs from the county at separation, and point the employee to CERF for the refund application. HR does not advise on taking a refund.
+
+### Prosecuting Attorneys and Circuit Attorneys' Retirement System (Missouri)
+
+- Who is a member (Missouri): "Employee" means "an elected or appointed prosecuting attorney or circuit attorney who is employed by a county or a city not within a county" (RSMo 56.805(8)). The definition does not name assistant prosecuting attorneys. Ask the system, CERF and (if the county is a LAGERS employer) LAGERS which system covers an assistant prosecutor's position, and check what payroll withholds today.
+- County payments (Missouri): each county treasurer pays the system a monthly amount from county general revenue, set by county class and adjusted by the system's funding ratio (RSMo 56.807.5). Ask the system for the county's current amount.
+- Member contribution (Missouri): members who, on vesting and retiring, are eligible for a normal annuity equal to 50% of final average compensation contribute 4% of gross salary from January 1, 2020; the county treasurer deducts it from the prosecuting attorney's or circuit attorney's gross salary and sends it to the system at least monthly (RSMo 56.807.10). Ask the system whether the county's prosecuting attorney is such a member.
+- Vesting (Missouri): employees with at least 12 years of creditable service have vested rights (RSMo 56.840.1). A nonvested member who leaves receives a lump sum equal to the member's total contributions, without interest (RSMo 56.807.11).
+
+---
+
 ## Counties Outside Missouri
 
 LAGERS rules, ECLIPSE, the RSMo citations and the LAGERS phone number above do not apply.
@@ -310,3 +335,11 @@ Checked 2026-12-17.
 - Missouri RSMo 70.705 (member contributions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.705
 - Missouri RSMo 70.730 (employer contributions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.730
 - Missouri RSMo 70.735 (delinquent payments), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.735
+- Missouri RSMo 50.1000 (CERF definitions: county, employee), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=50.1000
+- Missouri RSMo 50.1020 (CERF funding, county deposit, payroll deductions), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=50.1020
+- Missouri RSMo 50.1040 (CERF membership, payroll deduction; the version effective 11 Jul 2002), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=50.1040
+- Missouri RSMo 50.1060 (CERF normal annuity), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=50.1060
+- Missouri RSMo 50.1140 (CERF termination of employment, forfeiture, refund, deferred annuity), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=50.1140
+- Missouri RSMo 56.805 (Prosecuting attorneys' retirement system definitions), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=56.805
+- Missouri RSMo 56.807 (Prosecuting attorneys' retirement system county payments, member contribution), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=56.807
+- Missouri RSMo 56.840 (Prosecuting attorneys' retirement system vesting, creditable service), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=56.840

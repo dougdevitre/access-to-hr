@@ -5,6 +5,33 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Missouri answer audit, round 3
+22 more Missouri county HR questions (Q45–Q66), run the same way: answered from the skill alone,
+checked against primary sources (revisor.mo.gov including the Missouri Constitution, govinfo),
+then re-checked independently. No answer stated wrong law, but three missed a rule the user
+asked for directly, and these are now covered:
+- **CERF and prosecutors' retirement**: new section in lagers-reporting-retirement.md. CERF
+  coverage (RSMo 50.1000), contributions (50.1040), and forfeiture with less than 8 years of
+  creditable service (50.1140); the prosecuting attorneys' system's membership (56.805), county
+  payment (56.807) and 12-year vesting (56.840).
+- **First-responder PTSD**: PTSD diagnosed in a first responder, which by RSMo 67.145 includes
+  telecommunicator first responders, is a compensable occupational disease (287.067.9), with
+  its own notice timing; mental-injury standard (287.120.8). Corrected public-safety-hr.md,
+  which implied RSMo 590.192 reaches only peace officers (it also covers first responders as
+  defined in 190.1010).
+- **Wage garnishment**: federal CCPA caps (15 U.S.C. 1673), Missouri's stricter cap including
+  10% for a Missouri head of family (RSMo 525.030), counties' duties as garnishees (525.310),
+  support-order priority (454.505.7) and the one-debt discharge bar.
+
+Also added: who appoints and pays deputy assessors and recorders (RSMo 137.715, 59.257 and
+related sections); unemployment coverage of government service (288.034) for poll workers;
+the Sunshine Law closed-meeting vote procedure (610.022); officers' personnel-file response
+rights (590.502); the constitutional bar on extra compensation after service (art. III §39,
+art. VI §25); the MHRA's 40-to-70 age definition and the ADEA's lack of an upper limit and its
+narrow exceptions (29 U.S.C. 631, 623(j)); Missouri group continuation (RSMo 376.428) not
+reaching self-insured county plans; LAGERS treatment of military-leave pay; and the exact
+RSMo 105.270.1 wording. 29 new ledger facts (584 total) and 19 new eval cases.
+
 ### States module (backlog #74)
 - **State files moved:** Missouri law moved from references/missouri-specific.md to
   states/missouri.md, and Kansas law from references/kansas-specific.md to states/kansas.md.

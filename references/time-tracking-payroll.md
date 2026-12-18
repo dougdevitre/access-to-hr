@@ -142,6 +142,23 @@ references/public-safety-hr.md, "Who Qualifies for 7(k)". Full configuration gui
 
 ---
 
+## Wage Garnishments and Support Withholding
+
+Payroll applies these limits; the county counselor answers questions about the order of the writs. Federal limits apply everywhere; rows marked Missouri are Missouri law.
+
+| Item | Rule | Source |
+|---|---|---|
+| Creditor garnishment cap (federal) | The lesser of 25% of weekly disposable earnings or the amount by which weekly disposable earnings exceed 30 times the federal minimum hourly wage (15 U.S.C. 1673(a)) | 15 U.S.C. 1673 |
+| Support order cap (federal) | 50% of weekly disposable earnings if the employee is supporting another spouse or dependent child, 60% if not; 55% and 65% to the extent the order enforces support for a period more than 12 weeks back (15 U.S.C. 1673(b)(2)) | 15 U.S.C. 1673 |
+| Creditor garnishment cap (Missouri) | The least of 25% of the week's earnings after legally required withholding, the amount over 30 times the federal minimum hourly wage, or 10% if the employee is the head of a family and a Missouri resident (RSMo 525.030.2(1)). These limits don't apply to support orders, chapter XIII bankruptcy orders or state or federal tax debts (RSMo 525.030.2(2)), and they apply to wages of political subdivision employees (RSMo 525.030.2(4)). Federal law leaves stricter state limits in place (15 U.S.C. 1677) | RSMo 525.030 |
+| County as garnishee (Missouri) | A political subdivision served with a garnishment has the same duties as a private employer, and its employees' pay is subject to garnishment to the same extent (RSMo 525.310) | RSMo 525.310 |
+| Support order priority (Missouri) | An income withholding order for support issued under Missouri RSMo 454.505.1 "shall have priority over any other legal process pursuant to state law against the same wages"; where the other process is another support withholding order under 454.505 or 452.350, they run concurrently, up to the withholding limits (RSMo 454.505.7). Have the county counselor confirm how this applies to the orders actually served | RSMo 454.505 |
+| No discharge for one debt (federal and Missouri) | No employer may discharge an employee because earnings were garnished for any one indebtedness (15 U.S.C. 1674(a); Missouri RSMo 525.030.5). A willful violation is a federal offense (15 U.S.C. 1674(b)) and a Missouri misdemeanor (RSMo 525.030.6). For support withholding orders, see the Missouri discharge rule in references/offboarding-separation.md | 15 U.S.C. 1674; RSMo 525.030 |
+
+Whether the employee is the head of a family, the order in which two creditor garnishments are paid, and the amount to withhold each pay period are for payroll and the county counselor, using each writ's instructions. This skill doesn't calculate withholding.
+
+---
+
 ## Sources
 
 Checked 2026-10-23.
@@ -164,3 +181,9 @@ Checked 2026-10-23.
 - 29 CFR 785.18 (rest periods), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/785?sectionnum=18&year=mostrecent
 - 29 CFR 785.19 (meal periods), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/785?sectionnum=19&year=mostrecent
 - Missouri RSMo 290.080 (Employees paid semimonthly), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=290.080
+- 15 U.S.C. 1673 (Restriction on garnishment), read 2026-12-18: https://www.govinfo.gov/link/uscode/15/1673?link-type=html
+- 15 U.S.C. 1674 (Restriction on discharge from employment by reason of garnishment), read 2026-12-18: https://www.govinfo.gov/link/uscode/15/1674?link-type=html
+- 15 U.S.C. 1677 (Effect on State laws), read 2026-12-18: https://www.govinfo.gov/link/uscode/15/1677?link-type=html
+- Missouri RSMo 525.030 (Persons exempted from summons as garnishee; amount to be withheld from wages), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=525.030
+- Missouri RSMo 525.310 (Compensation of state and municipal employees subject to garnishment), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=525.310
+- Missouri RSMo 454.505 (Garnishment of wages, when, procedure, limitations), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=454.505

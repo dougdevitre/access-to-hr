@@ -40,6 +40,14 @@ Every employer subject to Chapter 287 must insure its entire WC liability — th
 - Employee must give the employer written notice of the time, place and nature of the injury and the injured person's name and address no later than **30 days** after the accident (for occupational disease or repetitive trauma, 30 days after diagnosis), unless the employer was not prejudiced; for occupational disease/repetitive trauma the employee must prove lack of prejudice (RSMo 287.420)
 - Employee must file a claim with the Division within **2 years** after the injury, death, or last payment of compensation; **3 years** if the employer did not file the report required by 287.380 (RSMo 287.430). Second Injury Fund claims have their own deadline (same section)
 
+### Mental Injury and PTSD (Missouri)
+
+- Work-related stress (Missouri): "Mental injury resulting from work-related stress does not arise out of and in the course of the employment, unless it is demonstrated that the stress is work related and was extraordinary and unusual", and work stress is measured "by objective standards and actual events" (RSMo 287.120.8). A mental injury resulting from a disciplinary action, work evaluation, job transfer, layoff, demotion, termination or similar action taken in good faith by the employer does not qualify (RSMo 287.120.9)
+- PTSD in first responders (Missouri): PTSD, as described in the DSM-5, is a compensable occupational disease when diagnosed in a "first responder" as defined in RSMo 67.145 (RSMo 287.067.9(1)(a)). That definition names "telecommunicator first responders", police officers, sheriffs, deputy sheriffs, firefighters, emergency medical technicians, registered nurses and physicians, among others (RSMo 67.145.2). Benefits don't require a physical injury, but the PTSD must be shown by clear and convincing evidence to result from the course and scope of employment, and diagnosed by an authorized treating physician, due to one of the qualifying events the statute lists, such as "Seeing for oneself a deceased minor" or "Witnessing directly the death of a minor" (RSMo 287.067.9(1)(b)-(c))
+- PTSD notice (Missouri): notice time runs from exposure to a qualifying stressor or the diagnosis, whichever is later, and a claim must be "properly noticed within fifty-two weeks after the qualifying exposure, or the diagnosis of the disorder, whichever is later" (RSMo 287.067.9(2))
+- For HR: report a mental-injury or PTSD claim to the carrier, pool or TPA like any other injury, and let the carrier decide compensability. Whether a particular exposure (for example, a dispatcher hearing a call rather than seeing the scene) is a qualifying event is for the carrier and the county counselor, not HR
+- Separate from WC (Missouri): the Critical Incident Stress Management mental health check-in in RSMo 590.192 covers peace officers and first responders, and for that section "first responder" has the RSMo 190.1010 meaning, which names a 911 dispatcher (RSMo 590.192.1). See references/public-safety-hr.md
+
 ---
 
 ## Injury Response Protocol
@@ -297,6 +305,10 @@ Checked 2026-12-17.
 - Missouri RSMo 287.030 (employer defined; counties), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.030
 - Missouri RSMo 287.090 (exempt employment), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.090
 - Missouri RSMo 287.120 (employer liability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.120
+- Missouri RSMo 287.067 (occupational disease; PTSD in first responders), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=287.067
+- Missouri RSMo 67.145 (first responder defined), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=67.145
+- Missouri RSMo 590.192 (Critical Incident Stress Management Program; first responder per 190.1010), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=590.192
+- Missouri RSMo 190.1010 (first responder defined for peer support; includes a 911 dispatcher), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=190.1010
 - Missouri RSMo 287.127 (required employer notice), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.127
 - Missouri RSMo 287.140 (medical treatment, employer selects provider; Revisor's case note on Sheehan v. Springfield Seed and Floral), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.140
 - Missouri RSMo 287.160 (waiting period), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.160

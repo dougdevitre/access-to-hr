@@ -63,7 +63,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Performance management, PIPs, discipline | references/performance.md |
 | Compensation, merit, pay equity; pay placement for promotions, transfers, demotions and acting pay (placement worksheet) | references/compensation.md |
 | Benefits, COBRA, ACA, open enrollment | references/benefits.md |
-| LAGERS monthly reporting reconciliation and retirement timeline (Missouri only) | references/lagers-reporting-retirement.md |
+| LAGERS monthly reporting reconciliation and retirement timeline; CERF and prosecuting attorneys' retirement basics (Missouri only) | references/lagers-reporting-retirement.md |
 | Time tracking, FLSA, comp time, payroll | references/time-tracking-payroll.md |
 | Compliance calendar, EEO, I-9, OSHA | references/compliance.md |
 | Learning, development, certifications | references/learning-development.md |
