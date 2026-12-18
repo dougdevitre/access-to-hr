@@ -5,6 +5,37 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### States module (backlog #74)
+- **State files moved:** Missouri law moved from references/missouri-specific.md to
+  states/missouri.md, and Kansas law from references/kansas-specific.md to states/kansas.md.
+  Every link in SKILL.md, the reference files, templates, evals, the fact ledger and the
+  maintenance docs now points to the new paths. The old paths are gone.
+- **State rule (SKILL.md):** ask once which state the county is in; if states/<state>.md
+  exists, load it and label that state's rules (Missouri detail labelled Missouri, as before;
+  for a Kansas county, Missouri rules labelled "Missouri only"); otherwise give the federal rule
+  and say to check your state's equivalent.
+- **Required headings:** every state file now has minimum wage, final pay, public records
+  clock, retention source, civil-rights agency and deadline, OSHA State Plan status, bargaining
+  law, POST agency and hotlines. In states/missouri.md, four short **Missouri** sections were
+  added that restate only ledgered facts and point to the detailed file: retention source
+  (State and Local Records Law and Secretary of State schedules; records-management.md), OSHA
+  State Plan status (no State Plan), bargaining law (Mo. Const. art. I, § 29 and RSMo 105.500
+  et seq.; labor-relations.md) and hotlines (the Missouri child and adult abuse lines;
+  mandated-reporters.md). The MHRA, Sunshine Law and POST headings were renamed to the
+  required names; their content is unchanged. states/kansas.md got no new Kansas law: existing
+  headings were renamed, and the OSHA State Plan and hotline sections say the file does not
+  state them yet and mark them `[VERIFY]`.
+- **New files:** states/_template.md (the skeleton for a new state) and states/README.md (how
+  the module works and how to add a state).
+- **Checks:** the zip build packages states/; the Missouri-label lint, the unledgered-number
+  scan and the reference check read states/*.md; scripts/test/states.test.mjs checks the
+  required headings, the SKILL.md state rule and the packaging. The Kansas entries in the
+  unledgered-number baseline moved with the file (same 28 entries); the baseline's new
+  "moved" map lets the pull-request ratchet compare them with the old path without letting
+  the baseline grow. The release and artifact workflows now copy states/ too.
+- **Evals:** two new cases: a Missouri question answered from states/missouri.md, and a
+  Kansas county that loads states/kansas.md and labels Missouri rules Missouri only.
+
 ### Onboarding business process spec: review fixes (backlog #51)
 - **Rehired retiree check (row 18):** now due before the rehire offer, matching
   references/lagers-reporting-retirement.md, with a reminder before Day 0 if not recorded.

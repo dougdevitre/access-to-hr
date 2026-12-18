@@ -2,8 +2,8 @@
 
 ## Overview
 
-This file collects the Missouri rules that most often change the answer for a Missouri
-county. Federal law sets the floor; Missouri law, county ordinance, civil service rules and
+This is the Missouri file of the states module (states/README.md). It collects the Missouri
+rules that most often change the answer for a Missouri county. Federal law sets the floor; Missouri law, county ordinance, civil service rules and
 MOUs/CBAs can add to it. When two rules apply, follow the one that gives the employee more.
 
 Everything in this file is labeled **Missouri**. Figures marked `[VERIFY: ...]` could not be
@@ -107,7 +107,7 @@ These come from the Missouri Constitution and Missouri statutes. They are starti
 
 ---
 
-## Missouri — Human Rights Act (MHRA, RSMo Chapter 213)
+## Missouri — Civil-Rights Agency and Deadline: Human Rights Act (MHRA, RSMo Chapter 213)
 
 | Item | Rule | Status |
 |---|---|---|
@@ -145,7 +145,7 @@ The administrative appeal to the Administrative Hearing Commission in RSMo 105.0
 
 ---
 
-## Missouri — Sunshine Law (RSMo Chapter 610)
+## Missouri — Public Records Clock: Sunshine Law (RSMo Chapter 610)
 
 From the current text of RSMo Chapter 610 (revisor.mo.gov; 610.021 as effective 8/28/2025):
 
@@ -169,6 +169,17 @@ salary list" report that contains only the open fields, so staff never export ex
 accident. The full Missouri request playbook (fees under RSMo 610.026, separating open from
 closed material, the field spec for that report, and the letter drafts) is in
 references/open-records-requests.md, "Missouri — Sunshine Law Request Playbook".
+
+---
+
+## Missouri — Retention Source
+
+Missouri: county records are kept and destroyed under the State and Local Records Law
+(retention and disposal, RSMo 109.200 to 109.310) and the Secretary of State's local records
+retention schedules for local governments, including counties. Look up the HR and personnel
+series in the current county or general local-records schedule at sos.mo.gov. Do not rely on a
+series prefix without checking it. The retention table, the legal basis for each period and the
+destruction steps are in references/records-management.md.
 
 ---
 
@@ -210,6 +221,15 @@ OSHA-approved State Plan, and the OSH Act's definition of "employer" excludes "a
 
 ---
 
+## Missouri — OSHA State Plan Status
+
+Missouri has no OSHA-approved State Plan; what that means for county employees is under
+"Missouri — Workers' Compensation" above. Injury recordkeeping and reporting as a voluntary
+model, and the federal baseline, are in references/workers-compensation.md and
+references/compliance.md.
+
+---
+
 ## Missouri — Retirement (LAGERS)
 
 Many Missouri counties participate in the Missouri Local Government Employees Retirement
@@ -243,7 +263,15 @@ Missouri E-Verify in practice (new-employee scope, mismatches, enforcement) and 
 
 ---
 
-## Missouri — Peace Officers (POST)
+## Missouri — Bargaining Law
+
+Missouri: county public-sector bargaining rests on Mo. Const. art. I, § 29 and RSMo 105.500 et seq.
+Bargaining units, meet and confer, impasse, MOUs and grievances are covered in
+references/labor-relations.md.
+
+---
+
+## Missouri — POST Agency: Peace Officers (POST)
 
 Missouri POST licensing and continuing education are covered in references/public-safety-hr.md, along with
 the POST notice when an officer leaves (including during an investigation) and Brady/Giglio record requests.
@@ -253,6 +281,18 @@ the POST notice when an officer leaves (including during an investigation) and B
 ## Missouri — Mandated Reporters
 
 Which county roles must report child abuse or neglect (RSMo 210.115.1) and abuse or neglect of eligible adults and facility residents (RSMo 192.2405.1, 198.070.1), and how to flag them for training in Workday, is covered in references/mandated-reporters.md.
+
+---
+
+## Missouri — Hotlines
+
+Missouri only:
+
+- Child Abuse & Neglect Hotline 1-800-392-3738 (24/7).
+- Adult Abuse & Neglect Hotline 1-800-392-0210 (DHSS, 7 a.m.–8 p.m., 7 days; not for emergencies).
+
+Who must report, and how to flag mandated reporters in Workday: references/mandated-reporters.md.
+When to give these lines, and the national lines (911, 988 and others): SKILL.md, "Escalate first".
 
 ---
 

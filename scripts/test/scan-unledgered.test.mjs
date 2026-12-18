@@ -197,6 +197,24 @@ test("ratchet: new, more, stale, lower, equal", () => {
   assert.deepEqual(formatted.entries, ok, "the one-entry-per-line format is valid JSON");
 });
 
+test("ratchet: a moved file keeps its baseline entries, and a move cannot grow the baseline", () => {
+  const base = [
+    { file: "references/old.md", token: "30 days", count: 2 },
+    { file: "references/other.md", token: "$500", count: 1 },
+  ];
+  const moved = { "states/new.md": "references/old.md" };
+  const rekeyed = [{ file: "states/new.md", token: "30 days", count: 2 }, { file: "references/other.md", token: "$500", count: 1 }];
+  assert.match(baselineGrowth(rekeyed, base).join(), /GROWN states\/new\.md: 30 days/, "without the mapping a re-keyed entry reads as new");
+  assert.deepEqual(baselineGrowth(rekeyed, base, moved), []);
+  const more = baselineGrowth([{ file: "states/new.md", token: "30 days", count: 3 }], base, moved);
+  assert.match(more.join(), /GROWN states\/new\.md: 30 days: baseline count 3, base branch had 2/);
+  const both = baselineGrowth([...rekeyed, { file: "references/old.md", token: "30 days", count: 2 }], base, moved);
+  assert.match(both.join(), /GROWN references\/old\.md: 30 days/, "the old path's entries move; they are not counted twice");
+  assert.match(baselineGrowth(rekeyed, base, { "a.md": "references/old.md", "b.md": "references/old.md" }).join(), /one new path only/);
+  const formatted = JSON.parse(formatBaseline({ $comment: "c", moved, entries: rekeyed }));
+  assert.deepEqual(formatted.moved, moved, "--write-baseline keeps the mapping");
+});
+
 test("ratchet: the baseline may not grow against the base branch's baseline", () => {
   const base = [
     { file: "a.md", token: "30 days", count: 2 },

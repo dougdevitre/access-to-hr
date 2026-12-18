@@ -5,7 +5,7 @@
 // finds the legal-looking numbers the skill states and the ledger does not
 // know about, so a new deadline, dollar figure, citation or phone number
 // cannot slip in unverified. It extracts these tokens from SKILL.md,
-// references/*.md, templates/*.md and templates/job-aids/*.md:
+// references/*.md, states/*.md, templates/*.md and templates/job-aids/*.md:
 //   - dollar amounts: $1,234  $24,500  $7.25  $1.2 million
 //   - deadlines: "N calendar days", "N business days", "N working days",
 //     "N days", and "N hours|weeks|months|years" after "within", "at least",
@@ -68,7 +68,10 @@
 //     only shrinks;
 //   - on a pull request, a baseline entry that is not in the target branch's
 //     baseline or has a higher count there (`--base-baseline <file>`), so a
-//     hand edit cannot grow it either.
+//     hand edit cannot grow it either. A file moved with git mv keeps its
+//     entries: the baseline's optional "moved" object ({ "new/path.md":
+//     "old/path.md" }) compares the target branch's old-path entries with the
+//     new path (see baselineGrowth).
 // `--write-baseline` rewrites the baseline from the current tree. Use it only
 // to SHRINK the baseline after ledgering numbers: it refuses to write a
 // baseline that grows. `--allow-growth` overrides that for a change to the
@@ -430,9 +433,31 @@ export function compareBaseline(uncovered, baseline) {
 
 // The baseline may only shrink: every entry of `current` must be in `base`
 // (the target branch's baseline) with a count no higher. Returns error strings.
-export function baselineGrowth(current, base) {
+//
+// `moved` ({ newPath: oldPath }, the baseline's optional "moved" object) lets a
+// pull request that moves a file (git mv) carry its entries to the new path:
+// the base branch's entries for oldPath are compared as if they were filed
+// under newPath. It cannot grow the baseline: each old path is read once, only
+// when the base has no entries of its own under the new path, and the old
+// path's base entries no longer count for the old path. Once the move is on the
+// target branch the mapping matches nothing and can be deleted.
+export function baselineGrowth(current, base, moved = {}) {
   const errors = [];
   if (!Array.isArray(current) || !Array.isArray(base)) return ["baseline: entries must be an array"];
+  if (moved === null || typeof moved !== "object" || Array.isArray(moved)) return ['baseline: "moved" must be an object of { "new/path.md": "old/path.md" }'];
+  const pairs = Object.entries(moved);
+  const olds = pairs.map(([, o]) => o);
+  pairs.forEach(([n, o]) => {
+    if (typeof o !== "string" || !o || o === n) errors.push(`baseline "moved": ${n} needs a different old path`);
+  });
+  if (new Set(olds).size !== olds.length) errors.push('baseline "moved": an old path may be claimed by one new path only');
+  if (errors.length) return errors;
+  const newOf = new Map(pairs.map(([n, o]) => [o, n]));
+  const baseHas = new Set(base.map((b) => b && b.file));
+  base = base.map((b) => {
+    const n = b && newOf.get(b.file);
+    return n && !baseHas.has(n) ? { ...b, file: n } : b;
+  });
   const was = parseBaseline(base, errors, "base-branch baseline");
   const now = parseBaseline(current, errors);
   for (const [key, count] of now) {
@@ -446,7 +471,8 @@ export function baselineGrowth(current, base) {
 // One entry per line, so a diff of the baseline shows exactly which tokens left it.
 export function formatBaseline(doc) {
   const rows = doc.entries.map((e) => "    " + JSON.stringify({ file: e.file, token: e.token, count: e.count }));
-  return `{\n  "$comment": ${JSON.stringify(doc.$comment)},\n  "entries": [\n${rows.join(",\n")}\n  ]\n}\n`;
+  const moved = doc.moved && Object.keys(doc.moved).length ? `  "moved": ${JSON.stringify(doc.moved)},\n` : "";
+  return `{\n  "$comment": ${JSON.stringify(doc.$comment)},\n${moved}  "entries": [\n${rows.join(",\n")}\n  ]\n}\n`;
 }
 
 export function baselineFrom(uncovered) {
@@ -551,7 +577,7 @@ export async function main(argv = process.argv.slice(2)) {
 
   if (opts.write) {
     if (evalErrors.length || allowErrors.length) {
-      console.error("Not writing the baseline: fix these first (the baseline covers SKILL.md, references and templates only):\n" + [...evalErrors, ...allowErrors].map((e) => `  ✗  ${e}`).join("\n"));
+      console.error("Not writing the baseline: fix these first (the baseline covers SKILL.md, references, states and templates only):\n" + [...evalErrors, ...allowErrors].map((e) => `  ✗  ${e}`).join("\n"));
       return 1;
     }
     const next = baselineFrom(uncovered);
@@ -566,7 +592,7 @@ export async function main(argv = process.argv.slice(2)) {
       return 1;
     }
     if (grow.length) console.warn(`WARNING: --allow-growth: the baseline GROWS (${grow.length} entr${grow.length === 1 ? "y" : "ies"}). Reviewers should check each one:\n` + grow.map((e) => `  !  ${e}`).join("\n"));
-    const doc = { $comment: baselineDoc.$comment ?? BASELINE_COMMENT, entries: next };
+    const doc = { $comment: baselineDoc.$comment ?? BASELINE_COMMENT, moved: baselineDoc.moved, entries: next };
     await writeFile(baselinePath, formatBaseline(doc));
     console.log(`Wrote ${next.length} baseline entr${next.length === 1 ? "y" : "ies"} (${[...uncovered.values()].reduce((a, b) => a + b, 0)} uncovered occurrence(s)) to ${baselinePath}.`);
     return 0;
@@ -577,7 +603,7 @@ export async function main(argv = process.argv.slice(2)) {
   if (opts.baseBaseline) {
     const base = await readJson(resolve(opts.baseBaseline), null);
     if (!base) throw new Error(`--base-baseline: cannot read ${opts.baseBaseline}`);
-    growErrors.push(...baselineGrowth(baselineDoc.entries ?? [], base.entries ?? []));
+    growErrors.push(...baselineGrowth(baselineDoc.entries ?? [], base.entries ?? [], baselineDoc.moved ?? {}));
   }
   const errors = [...baseErrors, ...growErrors, ...evalErrors, ...allowErrors];
   if (errors.length) {

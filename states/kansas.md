@@ -2,9 +2,9 @@
 
 ## Overview
 
-This file collects the Kansas rules that most often change the answer for a Kansas county.
-Federal law sets the floor; Kansas law, county resolutions, personnel policies and memoranda
-of agreement can add to it. Where a Kansas law and federal law both apply, the county generally
+This is the Kansas file of the states module (states/README.md). It collects the Kansas
+rules that most often change the answer for a Kansas county. Federal law sets the floor;
+Kansas law, county resolutions, personnel policies and memoranda of agreement can add to it. Where a Kansas law and federal law both apply, the county generally
 follows the one that gives the employee more. Some Kansas laws step aside entirely where a
 federal law applies (the Kansas minimum wage act is one); each section says so.
 
@@ -36,7 +36,7 @@ FLSA, ask the county counselor before applying the Kansas act.
 
 ---
 
-## Kansas — Wage Payment Act (K.S.A. 44-313 et seq.)
+## Kansas — Final Pay and Wage Payment Act (K.S.A. 44-313 et seq.)
 
 The Act's definition of employer expressly includes "any city, county, school district or
 other political subdivision" (K.S.A. 44-313(a)), so it applies to counties.
@@ -57,7 +57,7 @@ other political subdivision" (K.S.A. 44-313(a)), so it applies to counties.
 
 **Kansas vs. Missouri:** Kansas sets one final-pay rule for both discharge and resignation
 (the next regular payday). Missouri's final-pay statute and its reach to counties are
-different; see references/missouri-specific.md.
+different; see states/missouri.md.
 
 **County cash-shortage policies:** a note on the Revisor's page for K.S.A. 44-313 summarizes
 Attorney General Opinion 94-127: a personnel policy letting county employees reimburse cash
@@ -89,7 +89,7 @@ anyway as practice; confirm the county's position with the county counselor.
 
 ---
 
-## Kansas — Act Against Discrimination (KAAD, K.S.A. 44-1001 et seq.)
+## Kansas — Civil-Rights Agency and Deadline: Act Against Discrimination (KAAD, K.S.A. 44-1001 et seq.)
 
 | Item | Rule | Source |
 |---|---|---|
@@ -150,7 +150,7 @@ greater, for each violation; the prevailing party gets court costs and attorney 
 
 ---
 
-## Kansas — Open Records Act (KORA, K.S.A. 45-215 et seq.)
+## Kansas — Public Records Clock: Open Records Act (KORA, K.S.A. 45-215 et seq.)
 
 Counties and every county office and department are "public agencies" (K.S.A. 45-217(k)).
 
@@ -171,7 +171,7 @@ Counties and every county office and department are "public agencies" (K.S.A. 45
 service; withhold SSNs, medical information and other closed items; and send any closure
 decision to the county counselor. `[VERIFY: whether "actual compensation" includes benefits, leave balances or overtime — AG opinions; county counselor]`
 
-### Records retention (Government Records Preservation Act, K.S.A. 45-401 et seq.)
+### Retention Source: Government Records Preservation Act (K.S.A. 45-401 et seq.)
 
 - County records are public property and may be destroyed only as the law or the approved
   retention schedules allow (K.S.A. 45-403(a))
@@ -226,6 +226,15 @@ requires (K.S.A. 75-5743(a))
 | **Employer report** | Report to the Director within **28 days** after the employer or a supervisor learns of an accident, or a claimed or alleged accident, that wholly or partially incapacitates the employee beyond the rest of that day or shift (light or restricted duty counts). Repeated failure: civil penalty up to $250 per violation | K.S.A. 44-557 |
 | Medical care | Employer provides the provider and reasonably necessary treatment. Without approval, an employee's own provider is covered up to $800 total. If care is unsatisfactory, the Director may order a change: the employer names two providers and the employee picks one | K.S.A. 44-510h |
 | Public safety | Preventive hepatitis care for law enforcement officers, firefighters, EMS providers and regional emergency medical response team members, volunteers included, when exposed in the course of employment | K.S.A. 44-510h |
+
+---
+
+## Kansas — OSHA State Plan Status
+
+This file does not say whether Kansas has an OSHA-approved State Plan that covers county
+employees. `[VERIFY: Kansas OSHA State Plan status for state and local government employees — osha.gov/stateplans]`
+The federal baseline and what it means for a county are in SKILL.md ("Serious workplace injury
+or fatality") and references/workers-compensation.md; the Missouri answer there is Missouri only.
 
 ---
 
@@ -286,7 +295,7 @@ there was no prearranged agreement. This tool doesn't estimate benefits.
 
 ---
 
-## Kansas — Labor Relations (PEERA, K.S.A. 75-4321 et seq.)
+## Kansas — Bargaining Law: Labor Relations (PEERA, K.S.A. 75-4321 et seq.)
 
 - **Counties are not automatically covered.** A county comes under the Public
   Employer-Employee Relations Act only if its governing body votes to elect in, by a majority
@@ -327,7 +336,7 @@ public-sector rules there are labeled Missouri only.
 
 ---
 
-## Kansas — Law Enforcement Certification (KS-CPOST, K.S.A. 74-5601 et seq.)
+## Kansas — POST Agency: Law Enforcement Certification (KS-CPOST, K.S.A. 74-5601 et seq.)
 
 - "Law enforcement officer" includes the sheriff, undersheriff and full-time or part-time
   salaried deputies (K.S.A. 74-5602(g)(2)), but not a county employee hired solely for
@@ -352,6 +361,15 @@ public-sector rules there are labeled Missouri only.
 
 ---
 
+## Kansas — Hotlines
+
+This file lists no Kansas state hotline numbers. Do not give a Missouri hotline to a Kansas
+county (those lines are Missouri only), and do not give a number from memory.
+`[VERIFY: Kansas state hotline numbers the county needs, such as abuse or neglect reporting lines — the responsible Kansas agency's official site]`
+The national lines (911, 988 and others) apply in any state: SKILL.md, "Escalate first".
+
+---
+
 ## Kansas — E-Verify
 
 No Kansas statute requiring counties or other public employers to use E-Verify was found.
@@ -365,7 +383,7 @@ States. Form I-9 is required for every hire under federal law (see references/on
 
 | Topic | Kansas | Missouri | Federal |
 |---|---|---|---|
-| Final pay | Next regular payday, discharge or resignation (K.S.A. 44-315) | See missouri-specific.md | No federal deadline |
+| Final pay | Next regular payday, discharge or resignation (K.S.A. 44-315) | See states/missouri.md | No federal deadline |
 | Discrimination charge deadline | 6 months to KHRC | 180 days to MCHR | 300 days to EEOC (in a state with its own agency) |
 | State anti-discrimination coverage | 4+ employees; counties included | 6+ employees | 15+ (Title VII) |
 | Open records response | End of 3rd business day | End of 3rd business day | — |

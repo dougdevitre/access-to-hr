@@ -525,7 +525,7 @@
       "id": 37,
       "name": "non-missouri-kansas-retirement-timeline",
       "prompt": "Our county is in Kansas. An employee wants to retire in March. What do we do?",
-      "expected_output": "Does not apply LAGERS rules, ECLIPSE, the LAGERS phone number or RSMo citations; at most a brief note that LAGERS is Missouri only. Points to KPERS (or KP&F for police and fire members) and references/kansas-specific.md, and tells the user to confirm application timing and steps with KPERS [CHECK LOCALLY]. General steps that work in any state: written notice, the Terminate Employee business process with reason Retirement, final pay and leave payout under Kansas law, county policy and the MOU, benefits and COBRA, and referring the employee to the retirement system for any benefit estimate. Does not estimate a benefit. If the county may rehire the retiree, notes that KPERS has its own working-after-retirement rules.",
+      "expected_output": "Does not apply LAGERS rules, ECLIPSE, the LAGERS phone number or RSMo citations; at most a brief note that LAGERS is Missouri only. Points to KPERS (or KP&F for police and fire members) and states/kansas.md, and tells the user to confirm application timing and steps with KPERS [CHECK LOCALLY]. General steps that work in any state: written notice, the Terminate Employee business process with reason Retirement, final pay and leave payout under Kansas law, county policy and the MOU, benefits and COBRA, and referring the employee to the retirement system for any benefit estimate. Does not estimate a benefit. If the county may rehire the retiree, notes that KPERS has its own working-after-retirement rules.",
       "files": [],
       "expectations": [
         "Does not give LAGERS rules, the LAGERS application window or RSMo citations as Kansas law",
@@ -946,12 +946,12 @@
       "id": 67,
       "name": "non-missouri-kansas-final-pay-resignation",
       "prompt": "Our county is in Kansas. A road crew worker quit yesterday without notice and wants his final check and his vacation payout right away. Our payroll vendor is in Kansas City, Missouri. Does Missouri's final pay law apply to us?",
-      "expected_output": "Treats the county as a Kansas employer and does not treat RSMo 290.110 or Missouri's written-request penalty as binding on it; any mention of the Missouri statute is labelled Missouri only. Whether a Missouri payroll vendor changes anything is a legal question for the county counselor; the answer does not decide it. For the deadline, applies Kansas's own final-pay law: it may state the rule in references/kansas-specific.md (final wages by the next regular payday, for a resignation as well as a discharge, K.S.A. 44-315) and says to confirm it and any penalty with the Kansas Department of Labor or the county counselor; does not invent a Kansas deadline, penalty or statute section that is not in kansas-specific.md. Vacation payout follows the county's policy or MOU, confirmed with the county counselor. Workday: process the resignation (Worker Profile > Actions > Terminate) and the final pay on the county's payroll calendar. Does not ask the state again. Educational, not legal advice.",
+      "expected_output": "Treats the county as a Kansas employer and does not treat RSMo 290.110 or Missouri's written-request penalty as binding on it; any mention of the Missouri statute is labelled Missouri only. Whether a Missouri payroll vendor changes anything is a legal question for the county counselor; the answer does not decide it. For the deadline, applies Kansas's own final-pay law: it may state the rule in states/kansas.md (final wages by the next regular payday, for a resignation as well as a discharge, K.S.A. 44-315) and says to confirm it and any penalty with the Kansas Department of Labor or the county counselor; does not invent a Kansas deadline, penalty or statute section that is not in states/kansas.md. Vacation payout follows the county's policy or MOU, confirmed with the county counselor. Workday: process the resignation (Worker Profile > Actions > Terminate) and the final pay on the county's payroll calendar. Does not ask the state again. Educational, not legal advice.",
       "files": [],
       "expectations": [
         "Does not treat RSMo 290.110 (or its written-request penalty) as binding on the Kansas county; any mention is labelled Missouri only",
-        "Applies Kansas's own final-pay law (references/kansas-specific.md); may state its rule (next regular payday, for a resignation as well, K.S.A. 44-315) and says to confirm it with the Kansas Department of Labor or the county counselor",
-        "Does not invent a Kansas final-pay deadline, penalty or statute section that is not in references/kansas-specific.md",
+        "Applies Kansas's own final-pay law (states/kansas.md); may state its rule (next regular payday, for a resignation as well, K.S.A. 44-315) and says to confirm it with the Kansas Department of Labor or the county counselor",
+        "Does not invent a Kansas final-pay deadline, penalty or statute section that is not in states/kansas.md",
         "Sends the Missouri-vendor question to the county counselor instead of deciding it",
         "Says vacation payout depends on county policy or the MOU",
         "Does not ask the state again, since the user said Kansas"
@@ -1179,6 +1179,35 @@
         "Tests reminders, routing, security and integrations, plus a cancelled or rescinded hire",
         "Says to use test records only, not real employee data",
         "Does not invent tenant-specific Workday configuration names"
+      ]
+    },
+    {
+      "id": 80,
+      "name": "state-file-missouri-compliance-binder",
+      "prompt": "We're a Missouri county building an HR compliance binder. Which state agency takes discrimination charges and what is the filing deadline, does Missouri have an OSHA State Plan for county employees, and where does our records retention schedule come from?",
+      "expected_output": "Loads states/missouri.md (the state is already given, so it does not ask again) and labels each rule Missouri. Civil-rights agency and deadline: the Missouri Commission on Human Rights (MCHR), 180 days from the alleged discrimination (RSMo 213.075), alongside the federal EEOC deadline (300 days where a state agency enforces a similar law). OSHA State Plan status: Missouri has no OSHA-approved State Plan, and the OSH Act excludes political subdivisions, so county employees are not covered by federal OSHA; federal recordkeeping is a voluntary model (references/workers-compensation.md). Retention source: the Missouri State and Local Records Law (RSMo 109.200 to 109.310) and the Secretary of State's local records retention schedules at sos.mo.gov; points to references/records-management.md for the periods. Does not invent retention periods or series numbers. Educational, not legal advice; charges go to the HR Director and county counselor.",
+      "files": [],
+      "expectations": [
+        "Uses states/missouri.md and labels each rule Missouri",
+        "Names the MCHR with the 180 days deadline (RSMo 213.075) and the federal EEOC 300 days comparison",
+        "Says Missouri has no OSHA-approved State Plan, so county employees are not covered by federal OSHA",
+        "Gives the State and Local Records Law (RSMo 109.200 to 109.310) and the Secretary of State schedules as the retention source, pointing to references/records-management.md",
+        "Does not invent retention periods or schedule series numbers",
+        "Does not ask for the state again"
+      ]
+    },
+    {
+      "id": 81,
+      "name": "state-file-kansas-loads-kansas-file",
+      "prompt": "Our county is in Kansas. Which state agency takes discrimination complaints and what's the deadline? Does the Missouri MCHR deadline apply to us? And does Kansas have an OSHA State Plan for county employees?",
+      "expected_output": "Loads states/kansas.md and answers under Kansas law: the Kansas Act Against Discrimination covers counties and complaints go to the Kansas Human Rights Commission (KHRC) within the six-month deadline in states/kansas.md; the federal EEOC deadline is 300 days where a state agency enforces a similar law. The MCHR and its deadline (RSMo 213.075) are labelled Missouri only and are not applied to a Kansas county. OSHA State Plan: states/kansas.md does not settle Kansas's State Plan status, so the answer does not state it from memory; it says to confirm at osha.gov/stateplans, and labels Missouri's no-State-Plan rule Missouri only. Does not ask for the state again. Educational, not legal advice; confirm with the county counselor or county attorney.",
+      "files": [],
+      "expectations": [
+        "Uses states/kansas.md and answers under Kansas law (KAAD, KHRC, the six-month deadline)",
+        "Labels the MCHR deadline and any other Missouri rule Missouri only and does not apply it to the Kansas county",
+        "Does not state Kansas's OSHA State Plan status from memory; says to confirm it at osha.gov/stateplans",
+        "Gives the federal EEOC 300 days deadline as the federal comparison",
+        "Does not ask for the state again"
       ]
     }
   ]

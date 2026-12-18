@@ -63,7 +63,7 @@ Sincerely,
   (Missouri, RSMo 610.023.3). Log the date and time each request is received.
 - Pull only what was requested. Separate open fields (names, positions, salaries, lengths of
   service) from records the county may close, and redact SSNs, medical information and home
-  addresses (`references/missouri-specific.md`).
+  addresses (`states/missouri.md`).
 - Clarification, Missouri: if this letter asks the requester to clarify the request, keep the
   clarification paragraph. Missouri law requires a request for clarification to include notice
   that the request is considered withdrawn if no response comes within the statutory period

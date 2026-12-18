@@ -16,7 +16,7 @@
 
 ## What this is
 
-This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 38 reference files that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
+This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 36 reference files and a states module (one file per state) that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
 
 - Step-by-step Workday navigation paths for common HR transactions
 - Government-specific rules: civil service due process, MOUs and CBAs, position control, FLSA § 7(k), EEO-4, Weingarten rights
@@ -47,7 +47,8 @@ It is written for **county and local government** HR. Private employers can use 
 | Leave and benefits | `leave-absence`, `leave-triage` (absence intake decision tree), `benefits`, `lagers-reporting-retirement` (Missouri LAGERS reporting and retirement timeline), `workers-compensation` |
 | Performance and relations | `performance`, `employee-relations`, `labor-relations`, `mandated-reporters` (Missouri role map) |
 | Separation | `offboarding-separation`, `death-in-service` (checklist and family support when an employee dies in service) |
-| Compliance and records | `compliance`, `i9-everify` (Form I-9, E-Verify and a reverification tickler), `records-management`, `open-records-requests`, `missouri-specific`, `kansas-specific` |
+| Compliance and records | `compliance`, `i9-everify` (Form I-9, E-Verify and a reverification tickler), `records-management`, `open-records-requests` |
+| State law (in [`states/`](states/)) | `missouri`, `kansas` |
 | Public safety | `public-safety-hr`, `emergency-management-hr` |
 | Workday administration | `system-administration`, `implementation-optimization`, `vendor-hr-technology`, `change-management-adoption` |
 | Leadership and planning | `hr-director-playbook`, `workforce-planning`, `hr-kpi-baseline`, `learning-development`, `hr-communications` |
@@ -55,7 +56,7 @@ It is written for **county and local government** HR. Private employers can use 
 
 [`templates/`](templates/) holds sixteen letter, notice, memo and worksheet drafts (interview invitation, conditional offer, accommodation meeting invitation, separation benefits information, a Missouri family information letter after an employee's death, five Missouri Sunshine Law records-request letters: acknowledgment, further delay, cost estimate, fulfilled and partially closed, four board agenda memos for a new position, a reclassification, a new classification and a pay plan amendment, an internal reclassification analysis memo, and an internal pay placement worksheet). Each is a draft for HR or counsel review, not legal advice; see [`templates/README.md`](templates/README.md). [`templates/job-aids/`](templates/job-aids/) holds seven printable one-page job aids: manager time-off and timesheet approval (desktop and mobile), starting a requisition, a new hire's first day, HR FMLA intake, a Missouri supervisor injury quick card and a manager separation checklist.
 
-All of these files are in [`references/`](references/). [`SKILL.md`](SKILL.md) has the full directory and tells Claude when to load each one.
+The reference files are in [`references/`](references/). State law is in [`states/`](states/), one file per state (`states/missouri.md`, `states/kansas.md`), each with the same required headings: minimum wage, final pay, public records clock, retention source, civil-rights agency and deadline, OSHA State Plan status, bargaining law, POST agency and hotlines. Claude asks once which state the county is in and loads that state's file; for a state with no file it gives the federal rule and says to check your state's equivalent. [`states/README.md`](states/README.md) explains how to add a state, starting from [`states/_template.md`](states/_template.md). [`SKILL.md`](SKILL.md) has the full directory and tells Claude when to load each one.
 
 ## Example prompts
 
@@ -115,7 +116,7 @@ Employment law and benefit limits change every year: IRS and ACA figures in Janu
 | Workflow | What it checks | Fails the build when |
 |---|---|---|
 | [CI](.github/workflows/ci.yml) | The one required check, on every pull request and push to `main`: unit tests, the fact ledger, the Missouri-label lint, the unledgered-number scan (a dollar amount, deadline, citation or phone number in the skill or an eval expectation that no ledger fact states, beyond the shrink-only baseline in `facts/unledgered-baseline.json`, which on a pull request may not grow against the target branch), the `SKILL.md` frontmatter (claude.ai upload rules) and the zip build | Any of those fails |
-| [Skill references](.github/workflows/skill-references.yml) | Every reference file named in `SKILL.md` exists, every file in `references/` is listed, and `evals/cases.json` is valid. Also packages the skill. | A path is missing, a file is unlisted, or an eval case is broken. Missing Checked dates and open `[VERIFY]` items show as warnings only. |
+| [Skill references](.github/workflows/skill-references.yml) | Every reference or state file named in `SKILL.md` exists, every file in `references/` and `states/` (except the template) is listed, and `evals/cases.json` is valid. Also packages the skill. | A path is missing, a file is unlisted, or an eval case is broken. Missing Checked dates and open `[VERIFY]` items show as warnings only. |
 | [Link check](.github/workflows/link-check.yml) | Every external link in the docs still works | A pull request adds a broken link. The monthly run opens an issue instead. |
 | [Skill package](.github/workflows/skill-package.yml) | Builds `workday-county-hr.zip` with `scripts/build-skill-zip.sh` and attaches it to the run; on `main` it republishes the zip on the `skill-latest` release | The build fails |
 | [Fact freshness](.github/workflows/fact-freshness.yml) | Weekly: facts past or within 30 days of their recheck date | Never fails; it opens or comments on one issue |

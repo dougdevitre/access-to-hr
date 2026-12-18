@@ -10,7 +10,7 @@ employment go to HR leadership and the county counselor.
 
 Related files: onboarding deadlines (references/onboarding.md), compliance calendar
 (references/compliance.md), retention and I-9 self-audit (references/records-management.md),
-Missouri E-Verify detail (references/missouri-specific.md), Kansas (references/kansas-specific.md),
+Missouri E-Verify detail (states/missouri.md), Kansas (states/kansas.md),
 seasonal hiring (references/seasonal-temp-workforce.md), safe sharing of Workday data
 (references/privacy-and-redaction.md).
 
@@ -164,7 +164,7 @@ case.
 
 ## Missouri — E-Verify for public employers
 
-Missouri only. Full statute detail: references/missouri-specific.md.
+Missouri only. Full statute detail: states/missouri.md.
 
 - **Enrollment is required.** "All public employers shall enroll and actively participate in a federal work authorization program" (RSMo 285.530.3), and "public employer" includes political subdivisions (RSMo 285.525(9)). Counties are covered.
 - **Every new employee.** An enrolled Missouri employer "shall verify the employment eligibility
@@ -178,7 +178,7 @@ Missouri only. Full statute detail: references/missouri-specific.md.
 
 ## Other states
 
-Kansas counties: no Kansas E-Verify statute for counties was found (references/kansas-specific.md).
+Kansas counties: no Kansas E-Verify statute for counties was found (states/kansas.md).
 Other states: check your state's law and any federal contract clause. `[CHECK LOCALLY: state E-Verify mandate and federal contract E-Verify clauses]`
 
 ---
