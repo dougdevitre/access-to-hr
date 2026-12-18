@@ -5,6 +5,25 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Start here by role and a Payroll audience (backlog #57)
+- **New file:** references/start-here-by-role.md, an orientation map with one section each for
+  Employee, Manager, HR Generalist, Payroll, HRIS Admin and HR Director: the ten tasks each role
+  asks about most, the reference files that cover each task, the usual answer shape (a template
+  from references/response-templates.md) and three example questions. It adds no rule, figure
+  or deadline of its own; every task points to the file that covers it, and Missouri content is
+  labelled Missouri with state law left in states/missouri.md.
+- **Payroll audience:** new Payroll row in the SKILL.md and README audience tables (time-to-pay,
+  retro pay, comp time, Missouri LAGERS covered wages, year-end handoffs, final pay), restating
+  that payroll tax calculations and actual payroll processing are out of scope. The Payroll
+  section keeps the existing Missouri final pay hedge (whether the final-pay statute reaches
+  counties is unsettled; get the county counselor's position) and points to the existing comp
+  time rules rather than restating them.
+- **SKILL.md:** one Reference File Directory row: load the new file only for broad role
+  questions ("I'm new to payroll, what should I know?"), not for specific questions.
+- **README:** reference file count 38; the new file is listed under "What it covers".
+- **New evals:** 83 (`start-here-payroll-new-to-payroll-missouri`) and 84
+  (`start-here-new-supervisor-orientation`).
+
 ### Generated fact index (backlog #78)
 - **New file:** references/fact-index.md, generated from facts/ledger.json by the new
   scripts/build-fact-index.mjs, ships inside the skill. It lists every ledger fact (id, value,
