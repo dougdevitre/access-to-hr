@@ -11,7 +11,7 @@
 
 Load this file only when the user asks for the source, citation or as-of date of a figure. Find the fact by its value or topic and give its source URL and verified date. The reference and state files give the rule in context.
 
-584 facts: 305 Missouri (MO), 265 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
+605 facts: 322 Missouri (MO), 269 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
 
 ## Missouri (MO) facts
 
@@ -187,6 +187,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-final-pay-county-applicability | reaches counties | https://revisor.mo.gov/main/OneSection.aspx?section=290.110 | 2026-12-17 |
 | mo-final-pay-discharge-no-deduction | "without abatement or deduction" | https://revisor.mo.gov/main/OneSection.aspx?section=290.110 | 2026-12-18 |
 | mo-ui-8csr10-3070-title | 8 CSR 10-3.070, titled "Notices to Workers Concerning Unemployment Benefits" | https://labor.mo.gov/media/pdf/labor-periodic-rule-review-2022 | 2026-12-17 |
+| mo-ui-misconduct-no-call-no-show-288-030 | "A violation of an employer's no-call, no-show policy; chronic absenteeism or tardiness in violation of a known policy of the employer; or two or more unapproved absences following a written reprimand or warning relating to an unapproved absence unless such absences are protected by law" (RSMo 288.030.1(23)(c)) | https://revisor.mo.gov/main/OneSection.aspx?section=288.030 | 2026-12-18 |
 | mo-ui-poster-modes-b-2 | (Form MODES-B-2) | https://labor.mo.gov/media/21246/download | 2026-12-17 |
 | mo-ui-posting-288-130 | RSMo 288.130.3 | https://revisor.mo.gov/main/OneSection.aspx?section=288.130 | 2026-12-17 |
 | mo-ui-protest-appeal-deadlines | A protest of a claim must be filed within 10 calendar days | https://revisor.mo.gov/main/OneSection.aspx?section=288.070 | 2026-12-17 |
@@ -223,6 +224,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | lagers-disability-retirement | may be eligible for disability retirement through LAGERS | https://revisor.mo.gov/main/OneSection.aspx?section=70.680 | 2026-12-17 |
 | mo-cism-first-responder-190-1010 | RSMo 190.1010 | https://revisor.mo.gov/main/OneSection.aspx?section=590.192 | 2026-12-18 |
 | mo-deputy-appointment-57-201-57-250 | the sheriff appoints them and sets their pay within the county commission's allocations (RSMo 57.201.1) | https://revisor.mo.gov/main/OneSection.aspx?section=57.250 | 2026-12-18 |
+| mo-deputy-appointment-57-220-second-class | in second class counties, the sheriff appoints them, no appointment takes effect until approved by a majority of the circuit judges, and the judges fix their salaries by agreement with the sheriff (RSMo 57.220) | https://revisor.mo.gov/main/OneSection.aspx?section=57.220 | 2026-12-18 |
 | mo-deputy-at-will-57-275-2 | says nothing in chapter 57 gives deputies an employment status other than at-will (RSMo 57.275.2) | https://revisor.mo.gov/main/OneSection.aspx?section=57.275 | 2026-12-18 |
 | mo-deputy-definition-57-015 | under sheriffs and command staff (RSMo 57.015(1)) | https://revisor.mo.gov/main/OneSection.aspx?section=57.015 | 2026-12-18 |
 | mo-deputy-dismissal-hearing-57-275 | may then request a hearing in writing to the sheriff within three working days of receipt of the grounds (RSMo 57.275.1) | https://revisor.mo.gov/main/OneSection.aspx?section=57.275 | 2026-12-18 |
@@ -275,7 +277,10 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 
 | Missouri (MO) fact | Value | Source | Verified |
 |---|---|---|---|
+| mo-192-2495-provider-background-edl-check | must request a criminal background check and ask DHSS whether the person is on the employee disqualification list before a new hire has contact with patients or residents (Missouri, RSMo 192.2495.3) | https://revisor.mo.gov/main/OneSection.aspx?section=192.2495 | 2026-12-18 |
 | mo-chapter36-agency-definition | defines an agency as a department, board, commission or office of the state (RSMo 36.020) | https://revisor.mo.gov/main/OneSection.aspx?section=36.020 | 2026-12-17 |
+| mo-fcsr-elder-care-worker-definition | or a person paid with state or federal funds for elder-care services (Missouri, RSMo 210.900) | https://revisor.mo.gov/main/OneSection.aspx?section=210.900 | 2026-12-18 |
+| mo-fcsr-registration-15-days | Each elder-care worker must complete the Family Care Safety Registry registration form within 15 days of starting work (Missouri, RSMo 210.906) | https://revisor.mo.gov/main/OneSection.aspx?section=210.906 | 2026-12-18 |
 | mo-veterans-preference | RSMo 36.220 | https://revisor.mo.gov/main/OneSection.aspx?section=36.220 | 2026-12-17 |
 
 ### Missouri (MO): Retirement reporting and timeline (references/lagers-reporting-retirement.md)
@@ -337,6 +342,8 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mhra-right-to-sue-timing | Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery) | https://revisor.mo.gov/main/OneSection.aspx?section=213.111 | 2026-12-17 |
 | mhra-rsmo-213 | Human Rights Act (MHRA, RSMo Chapter 213) | https://revisor.mo.gov/main/OneChapter.aspx?chapter=213 | 2026-12-17 |
 | mo-assessor-deputies-137-715 | RSMo 137.715 | https://revisor.mo.gov/main/OneSection.aspx?section=137.715 | 2026-12-18 |
+| mo-conflict-of-interest-105-452 | no official or employee of a political subdivision may act, or refrain from acting, in return for anything of actual pecuniary value, or use or disclose confidential information gained on the job with intent to result in financial gain (RSMo 105.452.1) | https://revisor.mo.gov/main/OneSection.aspx?section=105.452 | 2026-12-18 |
+| mo-conflict-of-interest-105-454-thresholds | for more than $500 per transaction or $5,000 per year from them, their spouse, a dependent child in their custody or a business they are associated with, unless it is awarded on a contract let after public notice and (except for real property) competitive bidding, to the lowest bid received (RSMo 105.454.1(3)) | https://revisor.mo.gov/main/OneSection.aspx?section=105.454 | 2026-12-18 |
 | mo-const-extra-compensation-iii-39 | the General Assembly has no power "to grant or to authorize any county or municipal authority to grant any extra compensation, fee or allowance to a public officer, agent, servant or contractor after service has been rendered or a contract has been entered into and performed in whole or in part." | https://revisor.mo.gov/main/OneSection.aspx?section=III%20%20%2039&constit=y | 2026-12-18 |
 | mo-const-local-grant-public-money-vi-25 | Missouri Constitution art. VI, §25 also says no county shall be authorized to "grant public money or property to any private individual," except as that section provides | https://revisor.mo.gov/main/OneSection.aspx?section=VI%20%20%2025&constit=y | 2026-12-18 |
 | mo-const-medical-marijuana-employment-xiv | art. XIV, §1.7(15) | https://revisor.mo.gov/main/OneSection.aspx?section=XIV%20%20%20%201&constit=y | 2026-12-18 |
@@ -351,6 +358,9 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-final-pay-discharge-due | Wages are due at the time of termination. | https://revisor.mo.gov/main/OneSection.aspx?section=290.110 | 2026-12-17 |
 | mo-final-pay-resignation-no-deadline | Missouri law has no specific deadline | https://revisor.mo.gov/main/OneSection.aspx?section=290.110 | 2026-12-17 |
 | mo-final-pay-seven-day-response | within **seven days** of the request | https://revisor.mo.gov/main/OneSection.aspx?section=290.110 | 2026-12-17 |
+| mo-financial-disclosure-filing-deadlines | Missouri timing (RSMo 105.487): a person newly appointed or employed into a covered role files within 30 days of the appointment or employment | https://revisor.mo.gov/main/OneSection.aspx?section=105.487 | 2026-12-18 |
+| mo-financial-disclosure-subdivision-filers | in a political subdivision with an annual operating budget over $1 million, each elected official, candidate for elective office, the chief administrative officer, the chief purchasing officer and the general counsel (if employed full time) must file a financial interest statement | https://revisor.mo.gov/main/OneSection.aspx?section=105.483 | 2026-12-18 |
+| mo-financial-disclosure-subdivision-ordinance-opt-out | at an open meeting by September 15 of the preceding year, its own ordinance, order or resolution for disclosing potential conflicts of interest and substantial interests, and sends a certified copy to the Missouri Ethics Commission within 10 days of adoption (RSMo 105.485.4) | https://revisor.mo.gov/main/OneSection.aspx?section=105.485 | 2026-12-18 |
 | mo-firearms-county-buildings-571107 | RSMo 571.107.1 | https://revisor.mo.gov/main/OneSection.aspx?section=571.107 | 2026-12-18 |
 | mo-firearms-preemption-21750 | RSMo 21.750 | https://revisor.mo.gov/main/OneSection.aspx?section=21.750 | 2026-12-18 |
 | mo-jury-service | RSMo 494.460 | https://revisor.mo.gov/main/OneSection.aspx?section=494.460 | 2026-12-18 |
@@ -389,6 +399,11 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-vessa-qualifying-purposes | RSMo 285.630.1 | https://revisor.mo.gov/main/OneSection.aspx?section=285.630 | 2026-12-18 |
 | mo-vessa-restoration | RSMo 285.630.8 | https://revisor.mo.gov/main/OneSection.aspx?section=285.630 | 2026-12-17 |
 | mo-vessa-safety-accommodations | RSMo 285.650 | https://revisor.mo.gov/main/OneSection.aspx?section=285.650 | 2026-12-17 |
+| mo-volunteer-firefighter-act-name | \| RSMo 320.330–320.339 \| | https://revisor.mo.gov/main/OneSection.aspx?section=320.330 | 2026-12-18 |
+| mo-volunteer-firefighter-civil-action-1-year | A terminated employee may sue for reinstatement, back wages, fringe benefits (and seniority, where granted) and attorney's fees, and must file within 1 year after the termination (RSMo 320.339) | https://revisor.mo.gov/main/OneSection.aspx?section=320.339 | 2026-12-18 |
+| mo-volunteer-firefighter-definition | "Volunteer firefighter" means a firefighter who receives no monetary compensation for the service (RSMo 320.333) | https://revisor.mo.gov/main/OneSection.aspx?section=320.333 | 2026-12-18 |
+| mo-volunteer-firefighter-no-termination | "is absent from or late to his or her employment in order to respond to an emergency before the time the employee is to report to his or her place of employment" (RSMo 320.336.1–.2) | https://revisor.mo.gov/main/OneSection.aspx?section=320.336 | 2026-12-18 |
+| mo-volunteer-firefighter-pay-statement-notice | The employer may charge the lost time against the employee's regular pay (for an FLSA-exempt employee, check the salary-basis rules with payroll first), may ask for a written statement from the fire department's supervisor stating that the employee responded to an emergency and its time and date, and the employee must make a reasonable effort to notify the employer of a possible absence or late arrival (RSMo 320.336.3–.5) | https://revisor.mo.gov/main/OneSection.aspx?section=320.336 | 2026-12-18 |
 | mo-voting-leave | RSMo 115.639: three hours off while the polls are open | https://revisor.mo.gov/main/OneSection.aspx?section=115.639 | 2026-12-18 |
 | mo-whistleblower-ahc-appeal-state-employees | RSMo 105.055.5 | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
 | mo-whistleblower-auditor-90-days | RSMo 105.055.8 | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
@@ -429,6 +444,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-wc-3-day-waiting | TTD begins on the 4th day of disability (3-day waiting period) | https://revisor.mo.gov/main/OneSection.aspx?section=287.160 | 2026-12-17 |
 | mo-wc-all-employees-covered | All county employees are covered (full-time, part-time, seasonal, temporary) | https://revisor.mo.gov/main/OneSection.aspx?section=287.020 | 2026-12-17 |
 | mo-wc-aww-13-weeks | AWW for hourly/daily/piece-rate workers is calculated from the last 13 calendar weeks before the injury week; salaried workers use the weekly salary, monthly salary × 12 / 52, or annual salary / 52 (RSMo 287.250) | https://revisor.mo.gov/main/OneSection.aspx?section=287.250 | 2026-12-17 |
+| mo-wc-commute-company-vehicle-287-020-5 | "Injuries sustained in company-owned or subsidized automobiles in accidents that occur while traveling from the employee's home to the employer's principal place of business or from the employer's principal place of business to the employee's home are not compensable" (RSMo 287.020.5) | https://revisor.mo.gov/main/OneSection.aspx?section=287.020 | 2026-12-18 |
 | mo-wc-county-employer-287030 | Counties are "employers" under Chapter 287 (RSMo 287.030.1(2)); like other listed employers they must have five or more employees to be covered (287.030.1(3)) | https://revisor.mo.gov/main/OneSection.aspx?section=287.030 | 2026-12-17 |
 | mo-wc-elected-officials | Elected officials: generally covered; RSMo 287.020.1 defines "employee" to include persons serving "under any appointment or election" | https://revisor.mo.gov/main/OneSection.aspx?section=287.020 | 2026-12-17 |
 | mo-wc-employee-chooses-if-not-directed | employee may choose their own physician at any time, but at their own expense unless the | https://revisor.mo.gov/main/OneSection.aspx?section=287.140 | 2026-12-17 |
@@ -452,6 +468,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-wc-second-injury-fund | Second Injury Fund may pay part of PTD | https://revisor.mo.gov/main/OneSection.aspx?section=287.220 | 2026-12-17 |
 | mo-wc-self-insurance-approval | requires Division approval (RSMo 287.280.1) | https://revisor.mo.gov/main/OneSection.aspx?section=287.280 | 2026-12-17 |
 | mo-wc-sheehan-case-note | Sheehan v. Springfield Seed and Floral, 733 S.W.2d 795 (Mo. App.) (1987) | https://revisor.mo.gov/main/OneSection.aspx?section=287.140 | 2026-12-17 |
+| mo-wc-subrogation-287-150 | "Where a third person is liable to the employee or to the dependents, for the injury or death, the employer shall be subrogated to the right of the employee or to the dependents against such third person" (RSMo 287.150.1) | https://revisor.mo.gov/main/OneSection.aspx?section=287.150 | 2026-12-18 |
 | mo-wc-tpd-287180 | light duty at less than full pay brings temporary partial disability benefits instead (DWC, Benefits Available; RSMo 287.180) | https://revisor.mo.gov/main/OneSection.aspx?section=287.180 | 2026-12-17 |
 | mo-wc-ttd-400-weeks | for up to 400 weeks | https://revisor.mo.gov/main/OneSection.aspx?section=287.170 | 2026-12-17 |
 | mo-wc-ttd-max-2026-27 | $1,294.71/week for injuries July 1, 2026 – June 30, 2027 | https://labor.mo.gov/sites/labor/files/media/pdf/2026/06/WC-110-AI.pdf | 2026-12-17 |
@@ -476,6 +493,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | Federal (US) fact | Value | Source | Verified |
 |---|---|---|---|
 | fmla-ada-greater-rights-825-702 | whichever statutory provision provides the greater rights to employees | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-18 |
+| fmla-employer-may-require-paid-leave-substitution | the county may require it; the paid leave then runs concurrently with the unpaid FMLA leave, and the employee's ability to substitute is set by the terms and conditions of the county's normal leave policy (29 CFR 825.207(a)) | https://www.govinfo.gov/link/cfr/29/825?sectionnum=207&year=mostrecent | 2026-12-18 |
 | pwfa-regulation-part-1636 | The EEOC's regulation is 29 CFR part 1636 | https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act | 2026-12-18 |
 | userra-county-employer-4303 | 38 U.S.C. 4303 | https://www.govinfo.gov/link/uscode/38/4303?type=usc&year=mostrecent&link-type=html | 2026-12-18 |
 | userra-no-forced-vacation-4316d | 38 U.S.C. 4316(d) | https://www.govinfo.gov/link/uscode/38/4316?type=usc&year=mostrecent&link-type=html | 2026-12-18 |
@@ -681,6 +699,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | fmla-1250-hours | at least 1,250 hours in the past 12 months | https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=110&year=mostrecent | 2026-12-18 |
 | fmla-50-75-mile-test | 50+ employees within 75 miles | https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=110&year=mostrecent | 2026-12-18 |
 | fmla-cert-15-days | Employee returns it generally within **15 calendar days** after the employer's request \| 29 CFR 825.305(b) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-17 |
+| fmla-designation-notice-paid-leave-substitution | If the county requires paid leave to be substituted, it says so when it designates the leave as FMLA leave (29 CFR 825.300(d)(1)) | https://www.govinfo.gov/link/cfr/29/825?sectionnum=300&year=mostrecent | 2026-12-18 |
 | fmla-exigency-12 | Up to 12 workweeks | https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=200&year=mostrecent | 2026-12-17 |
 | fmla-fitness-for-duty | collect fitness-for-duty certification | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-17 |
 | fmla-health-maintained | Group health benefits must be maintained during leave | https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=209&year=mostrecent | 2026-12-17 |
@@ -796,6 +815,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | eeoc-ugesp-rescission-30-days | effective 30 days after Federal Register publication; it kept the recordkeeping provisions | https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures | 2026-12-17 |
 | fcra-disclosure-authorization | Give a stand-alone written FCRA disclosure and get the applicant's signed authorization before ordering the check | https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm | 2026-12-17 |
 | four-fifths-rule | four-fifths rule | https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol4/xml/CFR-2024-title29-vol4-sec1607-4.xml | 2026-12-17 |
+| prea-juvenile-hiring-checks-115-317 | and it rechecks current employees at least every 5 years or has another system for capturing that information (28 CFR 115.317(e)) | https://www.govinfo.gov/link/cfr/28/115?sectionnum=317&year=mostrecent | 2026-12-18 |
 
 ### Federal (US): Seasonal, temporary and contract workforce (references/seasonal-temp-workforce.md)
 
@@ -818,6 +838,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | fica-youth | FICA applies (unless a specific exception applies | https://www.irs.gov/pub/irs-pdf/p963.pdf | 2026-12-17 |
 | flsa-14c | FLSA § 14(c) | https://www.dol.gov/agencies/whd/workers-with-disabilities | 2026-12-17 |
 | flsa-covers-seasonal | Seasonal, temp, and intermittent workers are generally covered by FLSA | https://www.govinfo.gov/link/uscode/29/213?link-type=html | 2026-12-17 |
+| flsa-lifeguard-15-year-olds-570-34-l | **Lifeguards (federal):** 15-year-olds (but not 14-year-olds) may perform permitted lifeguard duties at traditional swimming pools and water amusement parks when they have been trained and certified by the American Red Cross, or a similar certifying organization, in aquatics and water safety (29 CFR 570.34(l)(1)) | https://www.govinfo.gov/link/cfr/29/570?sectionnum=34&year=mostrecent | 2026-12-18 |
 | flsa-overtime-1-5x-over-40 | Overtime for non-exempt workers: 1.5× regular rate for hours over 40 in a workweek (cash, or comp time at 1.5 hours per overtime hour under FLSA 7(o) for public employers; caps of 240 hours, or 480 for public safety, emergency response and seasonal employees), unless a 7(k) (fire/law enforcement) or 7(j) (hospital/residential care 8-and-80) work period applies | https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government | 2026-12-17 |
 | irs-20-factor-test | ### IRS Common-Law Test (Key Factors) | https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee | 2026-12-17 |
 | irs-election-worker-not-3401a-withholding | "under IRC Section 3401(a)" | https://www.irs.gov/government-entities/federal-state-local-governments/election-workers-reporting-and-withholding | 2026-12-18 |
