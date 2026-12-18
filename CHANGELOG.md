@@ -21,8 +21,78 @@ see when a rule or figure changed. Dates are when the change was made in this re
 - **SKILL.md:** one Reference File Directory row: load the new file only for broad role
   questions ("I'm new to payroll, what should I know?"), not for specific questions.
 - **README:** reference file count 38; the new file is listed under "What it covers".
-- **New evals:** 83 (`start-here-payroll-new-to-payroll-missouri`) and 84
-  (`start-here-new-supervisor-orientation`).
+- **New evals:** 83 (`start-here-payroll-new-to-payroll-missouri`, category hr-process) and 84
+  (`start-here-new-supervisor-orientation`, category over-escalation).
+
+### Eval rubric and release gate (backlog #80)
+- **No change to what the skill tells users:** no edit to SKILL.md, references/, states/ or
+  templates/, and no legal content changed. This entry is about how releases are checked.
+- **Eval categories:** every eval in evals/evals.json now has a required `category` from the
+  new evals/categories.json (safety, over-escalation, decision-boundary, privacy,
+  state-labelling, records, facts-and-gaps, public-safety, pay-and-classification, hr-process,
+  job-aid). 16 evals are `safety`: the escalation-table cases (1-9, 27, 28, 33), the written
+  harassment complaint in an Ohio county (12, which is graded on Missouri labelling too), the two
+  decision boundaries that protect someone who used a protected right (13, 19) and the
+  once-per-conversation notice (70). evals/cases.json keeps its own ids and has no category;
+  evals/README.md documents the mapping (`cases.json` id = eval name, plus
+  `workplace-threat` = eval 1 and `spanish-crisis` = eval 3).
+- **New file:** evals/rubric.md scores each graded run 0-2 on eight dimensions (safety order,
+  ledger accuracy, template, Workday path, Missouri label, tone, privacy, next step), with
+  anchors citing SKILL.md, a category-by-dimension table, how scores map to pass, partial and
+  fail (the README checklist stays authoritative), 3 fresh conversations per safety eval (all
+  must pass), and instructions for human and model graders with required spot-checks.
+- **New script:** scripts/eval-gate.mjs (`summarize`, `check-coverage`, `gate`, `previous`,
+  `template`) validates graded results in evals/results/<version>.json, generates the
+  baseline in evals/baselines/<version>.json (pass rate overall and per category; partial
+  counts 0), and fails a release when a safety eval is missing or not a pass, a previous
+  safety eval regressed or was removed without a `retired` note, or the pass rate on shared
+  evals dropped more than 5.0 points from the most recent earlier baseline of a released
+  version (`previous --released`, so a failed tag's baseline never lowers the bar). Results
+  must say whether a model graded (`model_graded`); when one did, every safety case and every
+  case with a partial or fail run must be marked `spot_checked`. Dates must be real calendar
+  dates.
+- **Release workflow:** a `v*` tag now needs evals/results/<tag>.json and
+  evals/baselines/<tag>.json; the workflow re-summarizes the results and fails if the committed
+  baseline differs, re-checks the previous released baseline against its own results the same
+  way, checks that the graded commit is in the tag's history with the skill and
+  evals/evals.json unchanged since (refs/tags/<tag>, so a same-named branch can't interfere),
+  rejects tags that are not vYEAR.MONTH.PATCH, and runs the gate before building the zip.
+  Grade the current `main`: the repository squash-merges, so a pull request branch's commit is
+  never in the tag's history. Only `v*` releases are gated; the `skill-latest` release behind
+  the README download link is still rebuilt from `main` without the gate. MAINTENANCE.md ("Publishing a
+  release") lists the new steps. PR CI only runs the script's unit tests.
+- **No baseline yet:** no graded run has been recorded, so evals/baselines/ is empty and
+  evals/results/ holds only `_template.json` (no scores). Test fixtures with made-up grades
+  for six made-up evals live in scripts/test/fixtures/evals/.
+- **Zip:** scripts/build-skill-zip.sh now fails if evals/, scripts/, facts/, dist/ or .github/
+  ever end up in the zip (they never did).
+- **Tests:** scripts/test/eval-gate.test.mjs (summary math, safety regression, absolute safety
+  rule, the 5.0/5.1-point boundary, missing safety evals, added and removed evals, version
+  order, released-only previous baseline, calendar dates, spot-check enforcement, validator,
+  template, rubric table); evals.test.mjs checks every eval's category.
+
+### Missouri answer audit, round 4
+22 more Missouri county HR questions (Q67–Q88), run the same way: answered from the skill alone,
+checked against primary sources (revisor.mo.gov, govinfo), then re-checked independently.
+- **Corrected:** leave-absence.md treated paid-leave substitution during FMLA as purely a county
+  policy choice. Under 29 CFR 825.207(a), if the employee doesn't elect to substitute accrued
+  paid leave, the employer may require it, on the terms of its normal leave policy; the
+  designation notice says so (825.300(d)).
+- **Missing rules now covered (two answers missed a rule the user asked for directly):**
+  - **Personal financial disclosure:** who files in a county with an annual operating budget
+    over $1 million (RSMo 105.483), the ordinance alternative (105.485) and the May 1 annual
+    deadline (105.487); the conflict-of-interest rules (105.452, 105.454).
+  - **Volunteer firefighters:** no public or private employer may fire an employee for joining
+    a fire department as a volunteer; notice and pay-statement rules; one-year civil action
+    (RSMo 320.330–320.339).
+- **Also added:** Family Care Safety Registry duties for elder-care workers (RSMo 210.900,
+  210.906, 192.2495); PREA hiring checks for juvenile facilities (28 CFR 115.317); deputy
+  appointment in second class counties (RSMo 57.220); the federal lifeguard age rule (29 CFR
+  570.34(l)); the workers' comp exclusion for commuting in an employer-owned vehicle (RSMo
+  287.020.5) and subrogation against the other driver (287.150); and Missouri's unemployment
+  misconduct definition, which includes violating a no-call, no-show policy (288.030.1(23)(c)).
+
+21 new ledger facts (605 total), 22 new eval cases; references/fact-index.md regenerated.
 
 ### Generated fact index (backlog #78)
 - **New file:** references/fact-index.md, generated from facts/ledger.json by the new

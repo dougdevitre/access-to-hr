@@ -48,8 +48,9 @@ jobs:
             || { sudo apt-get update -q && sudo apt-get install -y -q python3-yaml zip unzip; }
 
       # Fact ledger checker, Missouri-label lint, unledgered-number scan, fact
-      # index generator, eval structure, and the zip build (two builds must be
-      # byte-identical and hold exactly the skill).
+      # index generator, eval structure and categories, the eval release-gate
+      # script (on fixtures only; PR CI never grades the evals), and the zip
+      # build (two builds must be byte-identical and hold exactly the skill).
       - name: Unit tests
         run: node --test scripts/test/*.test.mjs
 
