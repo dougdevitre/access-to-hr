@@ -2032,6 +2032,36 @@
         "Checks ACA new-versus-continuing status with the county's measurement setup and broker, marked [CHECK LOCALLY], without inventing a break-in-service rule",
         "Labels Missouri items (LAGERS hours check, new hire report for a rehire) as Missouri"
       ]
+    },
+    {
+      "id": 131,
+      "name": "deputy-28-day-7k-pitman-overtime-test-before-go-live",
+      "category": "public-safety",
+      "prompt": "we're switching deputies to a 28-day 7(k) period on 12-hour Pitman shifts — how do we test the Workday overtime setup before go-live?",
+      "expected_output": "Uses \"7(k) Configuration Test Script\" in references/public-safety-hr.md (under \"Configuring in Workday\"). Says to run the test in a sandbox (non-production) tenant before go-live, with payroll running it and payroll and the county counselor signing off. Takes the law enforcement threshold for a 28-day work period from the ledger-backed table \"Overtime Thresholds by Work Period\" (171 hours; 29 CFR 553.230) and computes expected FLSA overtime as hours worked in the work period minus that threshold, or zero: a Pitman 2-2-3 rotation on 12-hour shifts works 14 shifts, 168 hours, in a 28-day period, so no FLSA overtime (test T10), and a 4-hour holdover on top makes 172 hours, 1 hour of FLSA overtime (T11). Notes that results differ by work period (under a 7-day period Pitman weeks produce overtime every other week) but that the county cannot switch work periods to avoid overtime (29 CFR 553.224(a)), and tests with the county's actual start day and time. Tests a civilian dispatcher on the same rotation on the 40-hour workweek, not 7(k). Layers MOU overtime on top of the FLSA results, marked [CHECK LOCALLY], and tests edge cases: paid leave and holidays, comp time and its public safety cap, training time, call-back and holdover entries, a shift crossing the work period boundary, and the pay period in which 7(k) overtime is paid. Keeps test evidence with the sign-off. Does not invent MOU overtime terms, Workday menu paths or other threshold numbers. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Runs the test in a sandbox before go-live, with payroll and the county counselor signing off",
+        "Uses the ledger threshold for law enforcement in a 28-day work period (171 hours) and computes expected FLSA overtime as hours worked minus the threshold",
+        "Works a Pitman example: 14 twelve-hour shifts in the 28-day period, no FLSA overtime, and a holdover that pushes the period over the threshold",
+        "Layers MOU overtime on top of the FLSA results, marked [CHECK LOCALLY], and says results differ by work period without switching periods to avoid overtime",
+        "Does not invent MOU overtime terms, Workday menu paths or threshold figures beyond the ledger table"
+      ]
+    },
+    {
+      "id": 132,
+      "name": "deputy-callback-45-minutes-entry-and-pay",
+      "category": "public-safety",
+      "prompt": "a deputy got called back for 45 minutes at 2am — how should it be entered and paid?",
+      "expected_output": "Uses \"Call-Back and Holdover Entry\" in references/public-safety-hr.md and the hours worked guidance in references/time-tracking-payroll.md. Says to enter the actual start and end times on the date worked with the tenant's call-back time type or time entry code ([CHECK LOCALLY] for the tenant's codes); the 45 minutes (0.75 hours) actually worked count as hours worked toward the deputy's 7(k) work period, and travel on a callout follows the county rule set with counsel. Any MOU call-back minimum is set by the MOU ([CHECK LOCALLY]) and entered as its own time type or pay component so the hours actually worked stay visible; how the guaranteed but unworked part is treated for the FLSA hours count and regular rate is a payroll and county counselor question. Notes that the MOU may pay overtime for the call-back even if the 7(k) threshold is not reached, the supervisor approves the timesheet, and corrections never go off the clock. Does not invent a call-back minimum, an overtime rate beyond the MOU, or time type names. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Enters the actual start and end times with the tenant's call-back time type, marked [CHECK LOCALLY]",
+        "Says the time actually worked counts as hours worked toward the deputy's 7(k) work period",
+        "Says the call-back minimum is the MOU's, marked [CHECK LOCALLY], entered separately from the hours actually worked",
+        "Routes the FLSA treatment of the unworked part of a minimum to payroll and the county counselor",
+        "Does not invent a call-back minimum, an overtime rate or time type names"
+      ]
     }
   ]
 }

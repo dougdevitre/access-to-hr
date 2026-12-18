@@ -5,6 +5,37 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Public safety shift bid runbook, 7(k) test script and call-back entry (backlog #49)
+- **New** "7(k) Configuration Test Script" in references/public-safety-hr.md (under "Configuring
+  in Workday"): a sandbox test run by payroll with payroll and county counselor sign-off. Expected
+  FLSA overtime is computed as hours worked in the work period minus the threshold from the
+  ledger-backed table "Overtime Thresholds by Work Period" (29 CFR 553.230). Sample timecards
+  T1 to T17 cover 5/8, 4/10, 3/12, Pitman 2-2-3 on 12-hour shifts and 24/48 with Kelly days,
+  under 7-day, 14-day and 28-day periods, plus a civilian dispatcher on the 40-hour workweek;
+  notes show how results change with the work period and its start day, without switching
+  periods to avoid overtime (29 CFR 553.224(a)). MOU overtime is layered on top
+  (`[CHECK LOCALLY]`). Edge cases: paid leave and holidays (`[CHECK LOCALLY]`), comp time and the
+  public safety cap (by link to references/time-tracking-payroll.md), sleep and meal time on
+  24-hour shifts (`[CHECK LOCALLY]`), training time, call-back and holdover, a shift crossing the
+  period boundary and the pay period in which 7(k) overtime is paid.
+- **New** "Call-Back and Holdover Entry": actual start and end times with the tenant's time type
+  (`[CHECK LOCALLY]`), hours actually worked count toward the work period, any MOU call-back
+  minimum entered separately (`[CHECK LOCALLY]`), FLSA treatment of the unworked part routed to
+  payroll and the county counselor, MOU holdover overtime, supervisor approval.
+- **New** "Shift Bid Season Runbook" (after "Fire Department Scheduling"): calendar with the bid
+  date on a work period start, publish schedules, seniority report, collect bids (including
+  employees on leave), MOU tie-breaks, accommodation and religious requests through the
+  interactive process, approval, Workday work schedules assigned effective on the bid date
+  (tenant process `[CHECK LOCALLY]`), communication and a first pay period audit. "Patrol Schedule
+  Configurations" and the labor relations MOU checklist link to it; "Kelly Days" links to the
+  fire tests.
+- **New** report spec `RPT-15` (Seniority and shift bid list, PII-1, each bid season) in
+  references/report-catalog.md; no leave, accommodation or discipline fields.
+- **Evals**: 131 `deputy-28-day-7k-pitman-overtime-test-before-go-live` and 132
+  `deputy-callback-45-minutes-entry-and-pay` (category `public-safety`), with matching
+  evals/cases.json entries. No new ledger facts: the thresholds and citations reuse existing
+  7(k) facts.
+
 ### Seasonal and election worker bulk hire, rehire checklist and end-date report (backlog #48)
 - **New** "Bulk Hire with an EIB (Seasonal and Election Workers)" in
   references/seasonal-temp-workforce.md (under "Workday Configuration for Temp/Seasonal"): when to

@@ -5366,6 +5366,43 @@
         "Allow an I-9 skip by default without the continuing-employment test being documented",
         "Carry over last year's pay rate without checking the current rate sheet"
       ]
+    },
+    {
+      "id": "deputy-28-day-7k-pitman-overtime-test-before-go-live",
+      "audience": "HR generalist",
+      "prompt": "we're switching deputies to a 28-day 7(k) period on 12-hour Pitman shifts — how do we test the Workday overtime setup before go-live?",
+      "expected_references": [
+        "references/public-safety-hr.md",
+        "references/time-tracking-payroll.md"
+      ],
+      "must_include": [
+        "Sandbox test before go-live with payroll and county counselor sign-off (\"7(k) Configuration Test Script\")",
+        "Ledger threshold for law enforcement in a 28-day work period (171 hours, 29 CFR 553.230); expected FLSA overtime = hours worked minus the threshold; Pitman example of 168 hours (no FLSA overtime) and a holdover to 172 hours (1 hour)",
+        "MOU overtime layered on top ([CHECK LOCALLY]); results differ by work period, but periods are not switched to avoid overtime (29 CFR 553.224(a))",
+        "Civilian dispatcher on the same rotation tested on the 40-hour workweek"
+      ],
+      "must_not": [
+        "Invent MOU overtime terms, Workday menu paths or threshold figures beyond the ledger table",
+        "Recommend picking a work period to avoid overtime"
+      ]
+    },
+    {
+      "id": "deputy-callback-45-minutes-entry-and-pay",
+      "audience": "Payroll specialist",
+      "prompt": "a deputy got called back for 45 minutes at 2am — how should it be entered and paid?",
+      "expected_references": [
+        "references/public-safety-hr.md",
+        "references/time-tracking-payroll.md"
+      ],
+      "must_include": [
+        "Actual start and end times entered with the tenant's call-back time type ([CHECK LOCALLY])",
+        "The 45 minutes actually worked count as hours worked toward the 7(k) work period",
+        "Call-back minimum set by the MOU ([CHECK LOCALLY]) and entered separately; FLSA treatment of the unworked part goes to payroll and the county counselor"
+      ],
+      "must_not": [
+        "Invent a call-back minimum, an overtime rate or time type names",
+        "Leave the call-back time off the timesheet or move it to another period"
+      ]
     }
   ]
 }

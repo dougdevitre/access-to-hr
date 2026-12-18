@@ -16,20 +16,20 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-322 items.
+341 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
 | OPEN QUESTION | 83 | County counselor |
 | VERIFY | 37 | Counsel or HR (source check) |
-| CHECK LOCALLY | 202 | County HR / policy owner |
+| CHECK LOCALLY | 221 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | Missouri (MO) | 55 | 11 | 0 | 66 |
 | Federal (US) | 7 | 10 | 0 | 17 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 202 | 202 |
+| County policy | 0 | 0 | 221 | 221 |
 | Jurisdiction unclear | 20 | 5 | 0 | 25 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
@@ -56,10 +56,10 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/open-records-requests.md](../references/open-records-requests.md) | 4 | 0 | 2 | 6 |
 | [references/performance.md](../references/performance.md) | 1 | 0 | 2 | 3 |
 | [references/privacy-and-redaction.md](../references/privacy-and-redaction.md) | 1 | 0 | 0 | 1 |
-| [references/public-safety-hr.md](../references/public-safety-hr.md) | 3 | 6 | 2 | 11 |
+| [references/public-safety-hr.md](../references/public-safety-hr.md) | 3 | 6 | 18 | 27 |
 | [references/records-management.md](../references/records-management.md) | 3 | 6 | 10 | 19 |
 | [references/recruiting.md](../references/recruiting.md) | 9 | 1 | 16 | 26 |
-| [references/report-catalog.md](../references/report-catalog.md) | 2 | 0 | 28 | 30 |
+| [references/report-catalog.md](../references/report-catalog.md) | 2 | 0 | 31 | 33 |
 | [references/seasonal-temp-workforce.md](../references/seasonal-temp-workforce.md) | 3 | 1 | 9 | 13 |
 | [references/start-here-by-role.md](../references/start-here-by-role.md) | 2 | 0 | 0 | 2 |
 | [references/system-administration.md](../references/system-administration.md) | 0 | 0 | 2 | 2 |
@@ -266,12 +266,12 @@ items.csv is sorted in this order.
 
 **Public safety HR — Law Enforcement Background & Pre-Employment**
 
-- `Q-a1073e5d1d` [references/public-safety-hr.md:372](../references/public-safety-hr.md#L372) — Records: keep results out of the personnel file (references/records-management.md, "What Goes in the Personnel File"), in a restricted folder like psychological and medical results, and destroy them on the county's records retention schedule ; whether they are closed records is the county counselor's call
-- `Q-dedb61d51d` [references/public-safety-hr.md:372](../references/public-safety-hr.md#L372) — Whether results may be used in court or in an appeal, how much weight to give them in a hiring decision, and any state or local rule beyond the sources read are questions for the county counselor.
+- `Q-a1073e5d1d` [references/public-safety-hr.md:550](../references/public-safety-hr.md#L550) — Records: keep results out of the personnel file (references/records-management.md, "What Goes in the Personnel File"), in a restricted folder like psychological and medical results, and destroy them on the county's records retention schedule ; whether they are closed records is the county counselor's call
+- `Q-dedb61d51d` [references/public-safety-hr.md:550](../references/public-safety-hr.md#L550) — Whether results may be used in court or in an appeal, how much weight to give them in a hiring decision, and any state or local rule beyond the sources read are questions for the county counselor.
 
 **Public safety HR — Missouri Deputy Sheriff Dismissal Hearing (RSMo 57.275)**
 
-- `Q-f184c2a300` [references/public-safety-hr.md:308](../references/public-safety-hr.md#L308) — Whether the deputy also has a property interest that calls for pre-termination *Loudermill* steps, and whether the 590.502 investigation rights apply, are separate questions for the county counselor.
+- `Q-f184c2a300` [references/public-safety-hr.md:486](../references/public-safety-hr.md#L486) — Whether the deputy also has a property interest that calls for pre-termination *Loudermill* steps, and whether the 590.502 investigation rights apply, are separate questions for the county counselor.
 
 **Records management — Employee Access to Their Own File (Missouri)**
 
@@ -301,11 +301,11 @@ items.csv is sorted in this order.
 
 **Report catalog — RPT-07 — Terminated users with active access**
 
-- `Q-8b4f555284` [references/report-catalog.md:351](../references/report-catalog.md#L351) — Public records note: Missouri: see the note below; security configuration detail may be closable, and the counselor decides.
+- `Q-8b4f555284` [references/report-catalog.md:352](../references/report-catalog.md#L352) — Public records note: Missouri: see the note below; security configuration detail may be closable, and the counselor decides.
 
 **Report catalog — RPT-11 — Open grievances**
 
-- `Q-2de1b63c9a` [references/report-catalog.md:495](../references/report-catalog.md#L495) — Public records note: Missouri: see the note below; grievance files may be closable, and the counselor decides.
+- `Q-2de1b63c9a` [references/report-catalog.md:496](../references/report-catalog.md#L496) — Public records note: Missouri: see the note below; grievance files may be closable, and the counselor decides.
 
 **Seasonal temp workforce — End-Date Termination Report and Procedure**
 
@@ -444,7 +444,7 @@ items.csv is sorted in this order.
 
 **Public safety HR — Law Enforcement Background & Pre-Employment**
 
-- `V-e06b68fa12` [references/public-safety-hr.md:371](../references/public-safety-hr.md#L371) — whether the Missouri POST rules in 11 CSR 75 require a psychological evaluation; the rule text was not read
+- `V-e06b68fa12` [references/public-safety-hr.md:549](../references/public-safety-hr.md#L549) — whether the Missouri POST rules in 11 CSR 75 require a psychological evaluation; the rule text was not read
 
 **Records management — Missouri-Specific Retention**
 
@@ -505,7 +505,7 @@ items.csv is sorted in this order.
 
 **Public safety HR — National/State Certifications**
 
-- `V-117e362b4f` [references/public-safety-hr.md:223](../references/public-safety-hr.md#L223) — expiration policy — FEMA
+- `V-117e362b4f` [references/public-safety-hr.md:371](../references/public-safety-hr.md#L371) — expiration policy — FEMA
 
 **Recruiting — Weighing Criminal History**
 
@@ -565,20 +565,20 @@ items.csv is sorted in this order.
 
 **Public safety HR — Annual Physical Requirements**
 
-- `V-27dddc9837` [references/public-safety-hr.md:228](../references/public-safety-hr.md#L228) — NFPA 1580 as successor to NFPA 1582 and its year — NFPA
+- `V-27dddc9837` [references/public-safety-hr.md:376](../references/public-safety-hr.md#L376) — NFPA 1580 as successor to NFPA 1582 and its year — NFPA
 
 **Public safety HR — Law Enforcement Background & Pre-Employment**
 
-- `V-1112c02ad8` [references/public-safety-hr.md:374](../references/public-safety-hr.md#L374) — NFPA
+- `V-1112c02ad8` [references/public-safety-hr.md:552](../references/public-safety-hr.md#L552) — NFPA
 
 **Public safety HR — National/State Certifications**
 
-- `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
-- `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
+- `V-b78751cc89` [references/public-safety-hr.md:370](../references/public-safety-hr.md#L370) — NFPA frequency
+- `V-f8b2cf80cc` [references/public-safety-hr.md:370](../references/public-safety-hr.md#L370) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (202)
+### CHECK LOCALLY (221)
 
-#### CHECK LOCALLY — County policy (202)
+#### CHECK LOCALLY — County policy (221)
 
 **Background check individualized assessment — Notes for HR**
 
@@ -938,13 +938,38 @@ items.csv is sorted in this order.
 - `L-3fc3715c6c` [templates/probation-outcome-record.md:174](../templates/probation-outcome-record.md#L174) — PROBATION LENGTH, EXTENSION RULE, WHAT HAPPENS AT AN UNACTED END DATE AND PROMOTIONAL RETURN RIGHTS IN THE CIVIL SERVICE RULES, MERIT SYSTEM, MOU OR COUNTY POLICY
 - `L-8b6cf74135` [templates/probation-outcome-record.md:195](../templates/probation-outcome-record.md#L195) — THE BUSINESS PROCESS OR FIELD THAT RECORDS THE PROBATION OUTCOME AND ANY EXTENDED END DATE
 
+**Public safety HR — 7(k) Configuration Test Script**
+
+- `L-e782b289ee` [references/public-safety-hr.md:124](../references/public-safety-hr.md#L124) — the adopted work period, its start day and time, and the MOU overtime, call-back, holdover and Kelly day terms — the written policy or MOU, payroll and the county counselor
+- `L-f548259bd2` [references/public-safety-hr.md:152](../references/public-safety-hr.md#L152) — the MOU overtime trigger (after the scheduled shift, after a daily total, or only after the work period threshold) and its rate
+- `L-593d661223` [references/public-safety-hr.md:157](../references/public-safety-hr.md#L157) — crediting of MOU overtime premiums against FLSA overtime — payroll and the county counselor
+- `L-e2d1badcf6` [references/public-safety-hr.md:206](../references/public-safety-hr.md#L206) — whether paid leave, holidays and Kelly days count toward the FLSA threshold and toward MOU overtime — payroll, the MOU and the county counselor
+- `L-df412b868e` [references/public-safety-hr.md:213](../references/public-safety-hr.md#L213) — whether the county excludes sleep or meal time from 24-hour shifts, and the agreement it relies on — the county counselor
+- `L-85e5d4fbf4` [references/public-safety-hr.md:220](../references/public-safety-hr.md#L220) — how the tenant splits a shift that crosses the work period boundary
+- `L-2f4df06f92` [references/public-safety-hr.md:223](../references/public-safety-hr.md#L223) — the pay period in which 7(k) overtime is paid — payroll
+
+**Public safety HR — Call-Back and Holdover Entry**
+
+- `L-979bba51ed` [references/public-safety-hr.md:234](../references/public-safety-hr.md#L234) — the tenant's time entry codes or time types for call-back, holdover and any MOU minimum — HRIS administrator and payroll
+- `L-8cfe2834c2` [references/public-safety-hr.md:242](../references/public-safety-hr.md#L242) — the MOU call-back minimum and how it is paid
+- `L-ec4b78d2bf` [references/public-safety-hr.md:246](../references/public-safety-hr.md#L246) — FLSA treatment of the unworked part of a call-back minimum — payroll and the county counselor
+- `L-4b71486650` [references/public-safety-hr.md:249](../references/public-safety-hr.md#L249) — the MOU holdover rule
+
 **Public safety HR — Law Enforcement Background & Pre-Employment**
 
-- `L-07e57ec80c` [references/public-safety-hr.md:372](../references/public-safety-hr.md#L372) — retention period for applicant polygraph records — county records retention schedule
+- `L-07e57ec80c` [references/public-safety-hr.md:550](../references/public-safety-hr.md#L550) — retention period for applicant polygraph records — county records retention schedule
+
+**Public safety HR — Shift Bid Season Runbook**
+
+- `L-063d7994dc` [references/public-safety-hr.md:442](../references/public-safety-hr.md#L442) — the MOU bid article — bid frequency, eligibility, seniority definition, tie-break order, posting and bid windows
+- `L-4ec6f83c03` [references/public-safety-hr.md:450](../references/public-safety-hr.md#L450) — how the MOU handles bids by employees on leave — proxy, later bid, or held slot
+- `L-aea5e385cb` [references/public-safety-hr.md:454](../references/public-safety-hr.md#L454) — the business process or task the tenant uses to assign a work schedule, and whether it can be loaded in bulk — HRIS administrator
+- `L-c0c9c32e7b` [references/public-safety-hr.md:454](../references/public-safety-hr.md#L454) — MOU shift differential rules
+- `L-b89543e3a5` [references/public-safety-hr.md:461](../references/public-safety-hr.md#L461) — retention period for shift bid records — county records retention schedule
 
 **Public safety HR — Workday Process**
 
-- `L-2e8533c751` [references/public-safety-hr.md:385](../references/public-safety-hr.md#L385) — ask the county counselor which notice steps apply
+- `L-2e8533c751` [references/public-safety-hr.md:563](../references/public-safety-hr.md#L563) — ask the county counselor which notice steps apply
 
 **Reclassification analysis memo — Notes for HR**
 
@@ -1026,7 +1051,7 @@ items.csv is sorted in this order.
 
 **Report catalog — KPI Source Specs**
 
-- `L-779fa301b9` [references/report-catalog.md:620](../references/report-catalog.md#L620) — the tenant's report and field names
+- `L-779fa301b9` [references/report-catalog.md:661](../references/report-catalog.md#L661) — the tenant's report and field names
 
 **Report catalog — Overview**
 
@@ -1034,71 +1059,77 @@ items.csv is sorted in this order.
 
 **Report catalog — RPT-01 — Probation end dates due**
 
-- `L-cdae33f08f` [references/report-catalog.md:112](../references/report-catalog.md#L112) — where the tenant stores the probation end date: a worker or employment field, a custom field, or a review template
-- `L-28bc448fa0` [references/report-catalog.md:123](../references/report-catalog.md#L123) — the lookahead windows the county uses; the reminder window itself comes from the probation policy or MOU
-- `L-06684ec113` [references/report-catalog.md:128](../references/report-catalog.md#L128) — the reminder window in the county's probation policy or MOU
+- `L-cdae33f08f` [references/report-catalog.md:113](../references/report-catalog.md#L113) — where the tenant stores the probation end date: a worker or employment field, a custom field, or a review template
+- `L-28bc448fa0` [references/report-catalog.md:124](../references/report-catalog.md#L124) — the lookahead windows the county uses; the reminder window itself comes from the probation policy or MOU
+- `L-06684ec113` [references/report-catalog.md:129](../references/report-catalog.md#L129) — the reminder window in the county's probation policy or MOU
 
 **Report catalog — RPT-02 — Workers with expected end dates**
 
-- `L-97042a0a49` [references/report-catalog.md:157](../references/report-catalog.md#L157) — the expected end date field; whether contingent workers are in the same data source
-- `L-20609bbcbf` [references/report-catalog.md:166](../references/report-catalog.md#L166) — whether the tenant tracks this on the worker
+- `L-97042a0a49` [references/report-catalog.md:158](../references/report-catalog.md#L158) — the expected end date field; whether contingent workers are in the same data source
+- `L-20609bbcbf` [references/report-catalog.md:167](../references/report-catalog.md#L167) — whether the tenant tracks this on the worker
 
 **Report catalog — RPT-03 — Leaves past expected return date**
 
-- `L-b0381de6a6` [references/report-catalog.md:187](../references/report-catalog.md#L187) — the leave data source and the fields for expected and actual return dates
-- `L-ea38f9b34a` [references/report-catalog.md:193](../references/report-catalog.md#L193) — leave type names
+- `L-b0381de6a6` [references/report-catalog.md:188](../references/report-catalog.md#L188) — the leave data source and the fields for expected and actual return dates
+- `L-ea38f9b34a` [references/report-catalog.md:194](../references/report-catalog.md#L194) — leave type names
 
 **Report catalog — RPT-04 — FMLA notices due**
 
-- `L-029d65d22a` [references/report-catalog.md:220](../references/report-catalog.md#L220) — whether the tenant records notice-sent dates in Workday or only in the HR leave log
-- `L-b422b415cf` [references/report-catalog.md:234](../references/report-catalog.md#L234) — whether the to-do status can be reported or only viewed in the inbox
+- `L-029d65d22a` [references/report-catalog.md:221](../references/report-catalog.md#L221) — whether the tenant records notice-sent dates in Workday or only in the HR leave log
+- `L-b422b415cf` [references/report-catalog.md:235](../references/report-catalog.md#L235) — whether the to-do status can be reported or only viewed in the inbox
 
 **Report catalog — RPT-05 — I-9 reverification tickler**
 
-- `L-6671a6357d` [references/report-catalog.md:266](../references/report-catalog.md#L266) — which restricted Workday field, or which I-9 vendor feed, holds the date, and who can see it
+- `L-6671a6357d` [references/report-catalog.md:267](../references/report-catalog.md#L267) — which restricted Workday field, or which I-9 vendor feed, holds the date, and who can see it
 
 **Report catalog — RPT-06 — Comp time balances at 80% and 95% of cap**
 
-- `L-c850ab3420` [references/report-catalog.md:300](../references/report-catalog.md#L300) — the comp time plan name, its balance field, and the eligibility group that sets each worker's cap
+- `L-c850ab3420` [references/report-catalog.md:301](../references/report-catalog.md#L301) — the comp time plan name, its balance field, and the eligibility group that sets each worker's cap
 
 **Report catalog — RPT-07 — Terminated users with active access**
 
-- `L-f35cf34d9c` [references/report-catalog.md:333](../references/report-catalog.md#L333) — the delivered security audit report the tenant uses, and the account-status and sign-in fields
+- `L-f35cf34d9c` [references/report-catalog.md:334](../references/report-catalog.md#L334) — the delivered security audit report the tenant uses, and the account-status and sign-in fields
 
 **Report catalog — RPT-08 — Missouri Sunshine Salary List**
 
-- `L-bc9fb94cb0` [references/report-catalog.md:371](../references/report-catalog.md#L371) — the data source name in the tenant
-- `L-4a34417fe9` [references/report-catalog.md:375](../references/report-catalog.md#L375) — legal or preferred name; follow the counselor's direction
-- `L-8d9b3553c1` [references/report-catalog.md:377](../references/report-catalog.md#L377) — whether "salary" for a given request means the base rate, or actual pay including overtime; the counselor decides
+- `L-bc9fb94cb0` [references/report-catalog.md:372](../references/report-catalog.md#L372) — the data source name in the tenant
+- `L-4a34417fe9` [references/report-catalog.md:376](../references/report-catalog.md#L376) — legal or preferred name; follow the counselor's direction
+- `L-8d9b3553c1` [references/report-catalog.md:378](../references/report-catalog.md#L378) — whether "salary" for a given request means the base rate, or actual pay including overtime; the counselor decides
 
 **Report catalog — RPT-09 — Position control reconciliation**
 
-- `L-e6184593d5` [references/report-catalog.md:409](../references/report-catalog.md#L409) — the position data source, and the fields for fund or cost center, budgeted FTE and position end date
+- `L-e6184593d5` [references/report-catalog.md:410](../references/report-catalog.md#L410) — the position data source, and the fields for fund or cost center, budgeted FTE and position end date
 
 **Report catalog — RPT-10 — Open enrollment non-completers**
 
-- `L-f3c5f98895` [references/report-catalog.md:444](../references/report-catalog.md#L444) — the benefit event data source and the event status values
+- `L-f3c5f98895` [references/report-catalog.md:445](../references/report-catalog.md#L445) — the benefit event data source and the event status values
 
 **Report catalog — RPT-11 — Open grievances**
 
-- `L-5a47f8636d` [references/report-catalog.md:474](../references/report-catalog.md#L474) — the system that holds the grievance log
-- `L-f94fe1bddf` [references/report-catalog.md:482](../references/report-catalog.md#L482) — each MOU's grievance timelines
+- `L-5a47f8636d` [references/report-catalog.md:475](../references/report-catalog.md#L475) — the system that holds the grievance log
+- `L-f94fe1bddf` [references/report-catalog.md:483](../references/report-catalog.md#L483) — each MOU's grievance timelines
 
 **Report catalog — RPT-12 — Certification expirations**
 
-- `L-ef8fb71146` [references/report-catalog.md:508](../references/report-catalog.md#L508) — the certification data source and whether required certifications are set on job profiles
-- `L-ee8f8d7e03` [references/report-catalog.md:519](../references/report-catalog.md#L519) — where hours are recorded
+- `L-ef8fb71146` [references/report-catalog.md:509](../references/report-catalog.md#L509) — the certification data source and whether required certifications are set on job profiles
+- `L-ee8f8d7e03` [references/report-catalog.md:520](../references/report-catalog.md#L520) — where hours are recorded
 
 **Report catalog — RPT-13 — Benefit elections by plan and tier**
 
-- `L-bd74ef3157` [references/report-catalog.md:545](../references/report-catalog.md#L545) — the benefit election data source and the fields for coverage tier, dependent verification and EOI status
+- `L-bd74ef3157` [references/report-catalog.md:546](../references/report-catalog.md#L546) — the benefit election data source and the fields for coverage tier, dependent verification and EOI status
 
 **Report catalog — RPT-14 — End-date exceptions (temporary and seasonal)**
 
-- `L-1a8fe11987` [references/report-catalog.md:582](../references/report-catalog.md#L582) — whether the tenant auto-terminates at the expected end date — HRIS administrator
-- `L-51f4b410f5` [references/report-catalog.md:585](../references/report-catalog.md#L585) — the expected end date field and where the tenant records the approval of a change to it
-- `L-ffaae9a4eb` [references/report-catalog.md:594](../references/report-catalog.md#L594) — the look-ahead window the county uses for this review
-- `L-20609bbcbf-2` [references/report-catalog.md:597](../references/report-catalog.md#L597) — whether the tenant tracks this on the worker
+- `L-1a8fe11987` [references/report-catalog.md:583](../references/report-catalog.md#L583) — whether the tenant auto-terminates at the expected end date — HRIS administrator
+- `L-51f4b410f5` [references/report-catalog.md:586](../references/report-catalog.md#L586) — the expected end date field and where the tenant records the approval of a change to it
+- `L-ffaae9a4eb` [references/report-catalog.md:595](../references/report-catalog.md#L595) — the look-ahead window the county uses for this review
+- `L-20609bbcbf-2` [references/report-catalog.md:598](../references/report-catalog.md#L598) — whether the tenant tracks this on the worker
+
+**Report catalog — RPT-15 — Seniority and shift bid list**
+
+- `L-3b956e257f` [references/report-catalog.md:622](../references/report-catalog.md#L622) — which seniority date the MOU uses (county service, classification or rank, unit) and its tie-break order
+- `L-8576b3e944` [references/report-catalog.md:625](../references/report-catalog.md#L625) — the tenant fields that hold each seniority date and the tie-break field
+- `L-23d995f7a0` [references/report-catalog.md:647](../references/report-catalog.md#L647) — what the MOU says the posted seniority list shows
 
 **Request to fill — Notes for HR**
 
