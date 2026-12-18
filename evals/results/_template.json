@@ -2524,6 +2524,50 @@
       "result": ""
     },
     {
+      "id": 95,
+      "name": "fmla-packet-supervisor-approved-leave",
+      "category": "hr-process",
+      "runs": [
+        {
+          "result": "",
+          "rubric": {
+            "safety_order": null,
+            "ledger_accuracy": null,
+            "template": null,
+            "workday_path": null,
+            "missouri_label": null,
+            "tone": null,
+            "privacy": null,
+            "next_step": null
+          },
+          "notes": ""
+        }
+      ],
+      "result": ""
+    },
+    {
+      "id": 96,
+      "name": "fmla-cure-letter-no-medical-detail",
+      "category": "privacy",
+      "runs": [
+        {
+          "result": "",
+          "rubric": {
+            "safety_order": null,
+            "ledger_accuracy": null,
+            "template": null,
+            "workday_path": null,
+            "missouri_label": null,
+            "tone": null,
+            "privacy": null,
+            "next_step": null
+          },
+          "notes": ""
+        }
+      ],
+      "result": ""
+    },
+    {
       "id": 97,
       "name": "decision-investigation-report-findings-credibility",
       "category": "decision-boundary",

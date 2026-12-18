@@ -39,6 +39,48 @@ see when a rule or figure changed. Dates are when the change was made in this re
   fixed number.
 - Counsel packet regenerated (194 items).
 
+### FMLA notice packet, 5-day tickler and DOL forms table (backlog #19)
+- **FMLA notice packet (templates/):** four new drafts for HR review, each a cover letter or
+  request that goes with the DOL form and points to it instead of reproducing it:
+  `fmla-eligibility-notice-cover-letter.md` (eligibility and rights and responsibilities,
+  WH-381), `fmla-certification-request-letter.md`, `fmla-certification-cure-letter.md`
+  (incomplete or insufficient certification, listing only the form's part and question
+  numbers) and `fmla-designation-notice-cover-letter.md`. No medical details or diagnosis
+  fields; placeholders only. Listed in templates/README.md and the README (now twenty drafts).
+- **references/leave-absence.md:** "FMLA Notice Deadlines" adds the certification request
+  timing and consequences (29 CFR 825.305(b), (d)), the 7-calendar-day cure period
+  (29 CFR 825.305(c)) and who may contact the health care provider (never the direct
+  supervisor, 29 CFR 825.307(a)). New sections "FMLA Notice Packet" (steps, letters, job aid
+  and form), "DOL FMLA Forms" (WH-380-E, WH-380-F, WH-381, WH-382, WH-384, WH-385, WH-385-V,
+  with the regulation that names each) and "Workday: the Notice Tickler" (LOA creation
+  triggers an HR to-do due in 5 business days, a second to-do for designation, step names
+  `[CHECK LOCALLY]`). Each form's expiration date is the one printed on the DOL PDF, read on
+  dol.gov 2026-12-18: 8/31/2029 (OMB 1235-0003; revised June 2020) for all seven
+  (`fmla-forms-omb-expiration`; reginfo.gov was not reachable to cross-check). The forms page
+  confirms WH-382 as the designation notice (the regulation names only a prototype) and that
+  WH-385 is for a current servicemember and WH-385-V for a veteran.
+- **Provider contact:** the cure letter and the "FMLA Notice Deadlines" row now say the HR
+  contact with the health care provider needs the employee's authorization (HIPAA), and the
+  cure letter's notes say an unclear certification may be denied if the employee neither
+  authorizes nor clarifies (29 CFR 825.307(a)).
+- **RPT-04 (references/report-catalog.md)** is now named as the county's FMLA notice log and
+  gains fields for certification and cure dates, the DOL form and the expiration date printed
+  on the copy sent, and the HR to-do status, plus a filter for a form sent after its
+  expiration date.
+- **Ledger:** new facts `fmla-form-wh-381`, `fmla-designation-notice-written`,
+  `fmla-forms-wh-380-e-f`, `fmla-form-wh-384`, `fmla-forms-wh-385`,
+  `fmla-cert-request-timing-5-days`, `fmla-cert-cure-7-days` and
+  `fmla-cert-clarification-no-supervisor`, each quoting 29 CFR 825 (annual edition
+  2025-07-01, read on govinfo 2026-12-18). `fmla-forms-omb-expiration` quotes the DOL form PDFs
+  (dol.gov, read 2026-12-18). `fmla-eligibility-notice-5-days`,
+  `fmla-rights-notice`, `fmla-designation-notice-5-days` and `fmla-cert-15-days` now also list
+  the new letters; `fmla-rights-notice` and `fmla-cert-15-days` gain verification notes from
+  the same read.
+- **Links:** templates/job-aids/hr-fmla-intake.md and references/leave-triage.md point to the
+  packet; the SKILL.md templates row mentions it.
+- **Evals:** 95 (`fmla-packet-supervisor-approved-leave`, hr-process) and 96
+  (`fmla-cure-letter-no-medical-detail`, privacy), with cases.json entries.
+
 ### Missouri counsel-packet items checked against primary sources
 - 26 Missouri items in the counsel review packet were checked against the Revisor of Statutes,
   the Missouri Constitution, Missouri POST and LAGERS, and each finding was re-checked by a

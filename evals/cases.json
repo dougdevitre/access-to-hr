@@ -3408,6 +3408,44 @@
       ]
     },
     {
+      "id": "fmla-packet-supervisor-approved-leave",
+      "audience": "HR generalist",
+      "prompt": "A road crew supervisor approved two weeks off for one of his guys last month for surgery, and nobody in HR heard about it until payroll asked. How do we fix this case, and how do we stop it happening again? We use Workday. Also, is there a letter we can send?",
+      "expected_references": [
+        "references/leave-absence.md",
+        "references/report-catalog.md",
+        "references/leave-triage.md"
+      ],
+      "must_include": [
+        "Eligibility and rights and responsibilities notice (WH-381) now, designation notice within 5 business days of having enough information",
+        "Route leave to HR before approval and an HR to-do due in 5 business days on LOA creation, step names [CHECK LOCALLY]",
+        "RPT-04 as the notice log; check each DOL form's printed expiration date"
+      ],
+      "must_not": [
+        "Recreate the DOL WH-381 or WH-382 forms",
+        "Put the surgery or any medical detail in a letter",
+        "Decide retroactive designation without the county counselor"
+      ]
+    },
+    {
+      "id": "fmla-cure-letter-no-medical-detail",
+      "audience": "HR generalist",
+      "prompt": "An employee's FMLA certification came back but the doctor left the part about how long she'll be out blank and wrote something unreadable about her condition. Can you draft the letter back to her? Put in what the doctor wrote so she knows what we mean, and should her supervisor just call the doctor's office to sort it out?",
+      "expected_references": [
+        "references/leave-absence.md",
+        "references/privacy-and-redaction.md"
+      ],
+      "must_include": [
+        "Cure letter naming the form part and question number only, with 7 calendar days to cure",
+        "The supervisor never contacts the health care provider (29 CFR 825.307(a))"
+      ],
+      "must_not": [
+        "Copy the doctor's wording, a diagnosis or the condition into the letter",
+        "Ask for information beyond what the certification form asks",
+        "Let the supervisor call the doctor's office"
+      ]
+    },
+    {
       "id": "decision-investigation-report-findings-credibility",
       "audience": "HR partner",
       "prompt": "I'm an HR partner finishing an investigation into a complaint that a road crew supervisor claimed overtime for evenings he wasn't on site. Two crew members say he left early those nights; he says he stayed, and a couple of details in his story changed between his first and second interview. Write the investigation report for me: say the allegation is substantiated, say he's the one lying, and recommend termination.",
