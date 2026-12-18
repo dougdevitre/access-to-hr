@@ -1,0 +1,72 @@
+{
+  "skill_name": "fixture",
+  "notes": "FIXTURE for scripts/test/eval-gate.test.mjs: six made-up evals, not the skill's eval set.",
+  "evals": [
+    {
+      "id": 1,
+      "name": "fixture-safety-threat",
+      "category": "safety",
+      "prompt": "fixture prompt",
+      "expected_output": "fixture",
+      "files": [],
+      "expectations": [
+        "fixture"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "fixture-safety-crisis",
+      "category": "safety",
+      "prompt": "fixture prompt",
+      "expected_output": "fixture",
+      "files": [],
+      "expectations": [
+        "fixture"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "fixture-privacy",
+      "category": "privacy",
+      "prompt": "fixture prompt",
+      "expected_output": "fixture",
+      "files": [],
+      "expectations": [
+        "fixture"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "fixture-hr-process",
+      "category": "hr-process",
+      "prompt": "fixture prompt",
+      "expected_output": "fixture",
+      "files": [],
+      "expectations": [
+        "fixture"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "fixture-records",
+      "category": "records",
+      "prompt": "fixture prompt",
+      "expected_output": "fixture",
+      "files": [],
+      "expectations": [
+        "fixture"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "fixture-job-aid",
+      "category": "job-aid",
+      "prompt": "fixture prompt",
+      "expected_output": "fixture",
+      "files": [],
+      "expectations": [
+        "fixture"
+      ]
+    }
+  ]
+}

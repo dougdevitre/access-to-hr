@@ -58,7 +58,8 @@ route to HR before approval.
 3. **Track intermittent time:** employees record FMLA time against the FMLA time-off type so
    the 12-week balance draws down accurately
 4. **Run concurrently** with paid leave, WC or disability where policy and the MOU allow;
-   create both records so balances are right
+   create both records so balances are right. If the employee does not choose to substitute accrued paid leave, the employer may require it (29 CFR 825.207(a)), on the terms of the county's normal leave policy and any MOU.
+   If the county requires paid leave to be substituted, it says so when it designates the leave as FMLA leave (29 CFR 825.300(d)(1)).
 5. **Return:** Absence > Leave of Absence > Return Worker; collect fitness-for-duty
    certification if policy requires it and the employee was notified in advance
 
@@ -157,5 +158,7 @@ Checked 2026-10-23; entries dated 2026-12-17 were read on that date.
 - Missouri RSMo 285.630 (VESSA leave), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.630
 - 29 CFR 825.305 (FMLA certification), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=305&year=mostrecent
 - 29 CFR 825.200 (FMLA leave year), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=200&year=mostrecent
+- 29 CFR 825.207 (substitution of paid leave), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=207&year=mostrecent
+- 29 CFR 825.300 (employer notice requirements, including designation), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=300&year=mostrecent
 - Missouri RSMo 285.625 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.625
 - Missouri RSMo 285.670 (Federal, state, or local law, effect on), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.670

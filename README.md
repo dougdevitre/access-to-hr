@@ -16,7 +16,7 @@
 
 ## What this is
 
-This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 38 reference files and a states module (one file per state) that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
+This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 39 reference files and a states module (one file per state) that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
 
 - Step-by-step Workday navigation paths for common HR transactions
 - Government-specific rules: civil service due process, MOUs and CBAs, position control, FLSA § 7(k), EEO-4, Weingarten rights
@@ -33,6 +33,7 @@ This repository is a **[Claude skill](https://support.claude.com/en/articles/125
 | Employees | Time off, pay stubs, benefits, self-service |
 | Managers | Approvals, performance reviews, recruiting, org changes |
 | HR generalists and partners | Process workflows, compliance, employee relations |
+| Payroll | Time-to-pay, retro pay, comp time, Missouri LAGERS covered wages, year-end handoffs, final pay. Payroll tax calculations and actual payroll processing are out of scope |
 | HR administrators | Workday configuration, security, reports, integrations |
 | HR directors | Strategy, board reporting, labor relations, workforce planning |
 
@@ -52,6 +53,7 @@ It is written for **county and local government** HR. Private employers can use 
 | Public safety | `public-safety-hr`, `emergency-management-hr` |
 | Workday administration | `system-administration`, `implementation-optimization`, `vendor-hr-technology`, `change-management-adoption` |
 | Leadership and planning | `hr-director-playbook`, `workforce-planning`, `hr-kpi-baseline`, `report-catalog` (field specs, PII flags and small-cell rules for every standing report and KPI source), `learning-development`, `hr-communications` |
+| Getting started | `start-here-by-role` (top tasks, files to load and answer shape for each role; for broad "I'm new to this role" questions) |
 | Answer format | `response-templates` |
 
 [`templates/`](templates/) holds sixteen letter, notice, memo and worksheet drafts (interview invitation, conditional offer, accommodation meeting invitation, separation benefits information, a Missouri family information letter after an employee's death, five Missouri Sunshine Law records-request letters: acknowledgment, further delay, cost estimate, fulfilled and partially closed, four board agenda memos for a new position, a reclassification, a new classification and a pay plan amendment, an internal reclassification analysis memo, and an internal pay placement worksheet). Each is a draft for HR or counsel review, not legal advice; see [`templates/README.md`](templates/README.md). [`templates/job-aids/`](templates/job-aids/) holds seven printable one-page job aids: manager time-off and timesheet approval (desktop and mobile), starting a requisition, a new hire's first day, HR FMLA intake, a Missouri supervisor injury quick card and a manager separation checklist.
@@ -122,14 +124,14 @@ Employment law and benefit limits change every year: IRS and ACA figures in Janu
 | [Skill package](.github/workflows/skill-package.yml) | Builds `workday-county-hr.zip` with `scripts/build-skill-zip.sh` and attaches it to the run; on `main` it republishes the zip on the `skill-latest` release | The build fails |
 | [Fact freshness](.github/workflows/fact-freshness.yml) | Weekly: facts past or within 30 days of their recheck date | Never fails; it opens or comments on one issue |
 | [Annual refresh reminder](.github/workflows/annual-refresh.yml) | Opens a checklist issue each January for the yearly figures | Never fails; it only opens an issue |
-| [Release](.github/workflows/release.yml) | On a `v*` tag, reruns the reference check, builds `workday-county-hr.zip` and publishes a GitHub Release with it attached | The reference check fails, so nothing is published |
+| [Release](.github/workflows/release.yml) | On a `v*` tag, reruns the reference check, runs the eval gate (`scripts/eval-gate.mjs`: a graded run for the tag must be committed in `evals/results/`, its baseline in `evals/baselines/` must match it, every safety eval must pass and the pass rate may not drop more than 5 points; see [evals/README.md](evals/README.md), "Release gate"), then builds `workday-county-hr.zip` and publishes a GitHub Release with it attached. The `skill-latest` release that the install link uses is rebuilt from `main` by Skill package and is not eval-gated | The reference check or the eval gate fails, so nothing is published |
 
 Run the same checks locally:
 
 ```bash
 python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr   # needs: pip install pyyaml
 python3 .github/scripts/check-skill-references.py .
-node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, fact-index, eval and zip-build tests
+node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, fact-index, eval, eval-gate and zip-build tests
 node scripts/check-facts.mjs                  # fact ledger: in date, values present
 node scripts/check-mo-labels.mjs              # Missouri-only law is labelled Missouri
 node scripts/scan-unledgered.mjs              # no legal number outside the ledger

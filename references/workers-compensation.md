@@ -28,6 +28,11 @@ and leave side; WC is managed externally.
 - Line-of-duty deaths: the Line of Duty Compensation Act (RSMo 287.243, as amended 2025) pays survivors $100,000, subject to appropriation, when a "public safety officer" is killed in the line of duty. This includes county law enforcement officers, firefighters ("including a volunteer firefighter") and EMTs. Survivors must file with the Division within 2 years of the death (287.243.3). The payment is in addition to other death benefits (287.243.6), and the program sunsets December 31, 2031 unless reauthorized (287.243.9)
 - Elected officials: generally covered; RSMo 287.020.1 defines "employee" to include persons serving "under any appointment or election". Confirm how this applies to a specific officeholder with the county counselor
 
+### Vehicle Crashes and Other Drivers (Missouri)
+
+- Commute in a county vehicle (Missouri): "Injuries sustained in company-owned or subsidized automobiles in accidents that occur while traveling from the employee's home to the employer's principal place of business or from the employer's principal place of business to the employee's home are not compensable" (RSMo 287.020.5). Whether another trip, such as driving to a training or between work sites, is in the course of employment is for the carrier, pool or TPA (and the Division if disputed). Report every vehicle injury; don't screen it out
+- Another driver at fault (Missouri): "Where a third person is liable to the employee or to the dependents, for the injury or death, the employer shall be subrogated to the right of the employee or to the dependents against such third person" (RSMo 287.150.1). When the employee recovers from the third person, the employer pays, from its share of the recovery, a proportionate share of the expenses of the recovery, including a reasonable attorney fee, and the balance is apportioned between employer and employee (RSMo 287.150.3). HR doesn't advise the employee about suing or settling: send the third-party question to the carrier, pool or TPA and the county counselor, and preserve the crash report, photos and witness names
+
 ### Employer Options
 
 Every employer subject to Chapter 287 must insure its entire WC liability — through an authorized carrier, by self-insuring after satisfying the Division of its ability to do so, or as part of a group of employers that pool their liabilities (RSMo 287.280.1). Three or more political subdivisions may also form a joint entity to provide insurance (RSMo 537.620). County governments typically use one of:
@@ -305,6 +310,7 @@ Checked 2026-12-17.
 - Missouri RSMo 287.030 (employer defined; counties), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.030
 - Missouri RSMo 287.090 (exempt employment), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.090
 - Missouri RSMo 287.120 (employer liability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.120
+- Missouri RSMo 287.150 (Subrogation to rights of employee or dependents against third person), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=287.150
 - Missouri RSMo 287.067 (occupational disease; PTSD in first responders), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=287.067
 - Missouri RSMo 67.145 (first responder defined), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=67.145
 - Missouri RSMo 590.192 (Critical Incident Stress Management Program; first responder per 190.1010), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=590.192

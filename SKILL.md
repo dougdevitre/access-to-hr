@@ -41,6 +41,7 @@ included.
 | **Employees** | Time off, pay stubs, benefits, personal data, self-service |
 | **Managers** | Approvals, performance reviews, recruiting, org changes |
 | **HR Generalists / Partners** | Process workflows, compliance, employee relations |
+| **Payroll** | Time-to-pay, retro pay, comp time, **Missouri** LAGERS covered wages, year-end handoffs, final pay (payroll tax calculations and actual payroll processing are out of scope) |
 | **HR Administrators** | Workday configuration, reporting, system health |
 | **HR Directors** | Strategy, board reporting, labor relations, workforce planning |
 
@@ -52,6 +53,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 
 | Topic | Reference File |
 |---|---|
+| Start here by role: top tasks, files and answer shape per audience. Only for broad role questions ("I'm new to payroll, what should I know?"), not specific ones | references/start-here-by-role.md |
 | HR KPIs, metrics, and dashboards | references/hr-kpi-baseline.md |
 | Report catalog: field specs, prompts, schedule, audience, PII flag and small-cell rule for every standing report (`RPT-xx`) and KPI source (`KPI-xx`) | references/report-catalog.md |
 | Onboarding | references/onboarding.md |

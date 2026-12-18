@@ -10510,6 +10510,375 @@
       "recheck_on": "2027-09-15",
       "cycle": "mo-session",
       "jurisdiction": "MO"
+    },
+    {
+      "id": "fmla-employer-may-require-paid-leave-substitution",
+      "claim": "Under 29 CFR 825.207(a), if an employee does not choose to substitute accrued paid leave for unpaid FMLA leave, the employer may require the substitution; the paid leave runs concurrently with the unpaid FMLA leave, and the employee's ability to substitute is determined by the terms and conditions of the employer's normal leave policy.",
+      "value": "the county may require it; the paid leave then runs concurrently with the unpaid FMLA leave, and the employee's ability to substitute is set by the terms and conditions of the county's normal leave policy (29 CFR 825.207(a))",
+      "match": [
+        "the county may require it; the paid leave then runs concurrently with the unpaid FMLA leave, and the employee's ability to substitute is set by the terms and conditions of the county's normal leave policy (29 CFR 825.207(a))",
+        "If the employee does not choose to substitute accrued paid leave, the employer may require it (29 CFR 825.207(a))"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/29/825?sectionnum=207&year=mostrecent",
+      "verification_note": "29 CFR 825.207(a), annual edition 2025-07-01, read 2026-12-18: \"If an employee does not choose to substitute accrued paid leave, the employer may require the employee to substitute accrued paid leave for unpaid FMLA leave. The term substitute means that the paid leave provided by the employer, and accrued pursuant to established policies of the employer, will run concurrently with the unpaid FMLA leave. ... An employee's ability to substitute accrued paid leave is determined by the terms and conditions of the employer's normal leave policy.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/leave-triage.md",
+        "references/leave-absence.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation",
+      "jurisdiction": "US"
+    },
+    {
+      "id": "fmla-designation-notice-paid-leave-substitution",
+      "claim": "Under 29 CFR 825.300(d)(1), if the employer requires paid leave to be substituted for unpaid FMLA leave, it must inform the employee of this designation at the time of designating the FMLA leave.",
+      "value": "If the county requires paid leave to be substituted, it says so when it designates the leave as FMLA leave (29 CFR 825.300(d)(1))",
+      "match": [
+        "If the county requires paid leave to be substituted, it says so when it designates the leave as FMLA leave (29 CFR 825.300(d)(1))"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/29/825?sectionnum=300&year=mostrecent",
+      "verification_note": "29 CFR 825.300(d)(1), annual edition 2025-07-01, read 2026-12-18: \"If the employer requires paid leave to be substituted for unpaid FMLA leave, or that paid leave taken under an existing leave plan be counted as FMLA leave, the employer must inform the employee of this designation at the time of designating the FMLA leave.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/leave-absence.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation",
+      "jurisdiction": "US"
+    },
+    {
+      "id": "mo-fcsr-elder-care-worker-definition",
+      "claim": "Missouri RSMo 210.900.2(4)-(5): an elder-care worker is any person employed by an elder-care provider (an operator licensed under chapter 198, a person who provides in-home services under contract with the Department of Social Services, an employer of nurses or nursing assistants of licensed home health agencies, nursing assistants employed by a hospice, or the part of a hospital under 198.012), or who receives state or federal funds as remuneration for elder-care services.",
+      "value": "or a person paid with state or federal funds for elder-care services (Missouri, RSMo 210.900)",
+      "match": [
+        "or a person paid with state or federal funds for elder-care services (Missouri, RSMo 210.900)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=210.900",
+      "verification_note": "Verbatim, RSMo 210.900.2: \"(4) 'Elder-care provider', any operator licensed pursuant to chapter 198 or any person, corporation, or association who provides in-home services under contract with the department of social services or its divisions, or any employer of nurses or nursing assistants of home health agencies licensed pursuant to sections 197.400 to 197.477, or any nursing assistants employed by a hospice pursuant to sections 197.250 to 197.280, or that portion of a hospital for which subdivision (3) of subsection 1 of section 198.012 applies; (5) 'Elder-care worker', any person who is employed by an elder-care provider, or who receives state or federal funds, either by direct payment, reimbursement or voucher payment, as remuneration for elder-care services\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/recruiting.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "jurisdiction": "MO"
+    },
+    {
+      "id": "mo-fcsr-registration-15-days",
+      "claim": "Missouri RSMo 210.906.2: every elder-care worker hired on or after January 1, 2001 must complete a Family Care Safety Registry registration form within 15 days of the beginning of employment; failure without good cause is a class B misdemeanor.",
+      "value": "Each elder-care worker must complete the Family Care Safety Registry registration form within 15 days of starting work (Missouri, RSMo 210.906)",
+      "match": [
+        "Each elder-care worker must complete the Family Care Safety Registry registration form within 15 days of starting work (Missouri, RSMo 210.906)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=210.906",
+      "verification_note": "Verbatim, RSMo 210.906.2: \"Every child-care worker or elder-care worker hired on or after January 1, 2001, and every personal-care worker hired on or after January 1, 2002, and every mental health worker hired on or after January 1, 2009, shall complete a registration form within fifteen days of the beginning of such person's employment. Any person employed as a child-care, elder-care, mental health, or personal-care worker who fails to submit a completed registration form to the department of health and senior services as required by sections 210.900 to 210.936 without good cause, as determined by the department, is guilty of a class B misdemeanor.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/recruiting.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "jurisdiction": "MO"
+    },
+    {
+      "id": "mo-192-2495-provider-background-edl-check",
+      "claim": "Missouri RSMo 192.2495.3: before allowing a new hire to have contact with any patient or resident, a provider (including a chapter 198 licensed operator, an in-home services provider under contract with DSS, or a licensed adult day care provider, 192.2495.1) must request a criminal background check under 43.540 and inquire of DHSS whether the person is on the employee disqualification list.",
+      "value": "must request a criminal background check and ask DHSS whether the person is on the employee disqualification list before a new hire has contact with patients or residents (Missouri, RSMo 192.2495.3)",
+      "match": [
+        "must request a criminal background check and ask DHSS whether the person is on the employee disqualification list before a new hire has contact with patients or residents (Missouri, RSMo 192.2495.3)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=192.2495",
+      "verification_note": "Verbatim, RSMo 192.2495.1: \"'provider' means any person, corporation or association who: (1) Is licensed as an operator pursuant to chapter 198; (2) Provides in-home services under contract with the department of social services or its divisions; ... (6) Is a licensed adult day care provider.\" 192.2495.3: \"Prior to allowing any person who has been hired as a full-time, part-time or temporary position to have contact with any patient or resident the provider shall ... (1) Request a criminal background check as provided in section 43.540 ... and (2) Make an inquiry to the department of health and senior services whether the person is listed on the employee disqualification list as provided in section 192.2490.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/recruiting.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "jurisdiction": "MO"
+    },
+    {
+      "id": "prea-juvenile-hiring-checks-115-317",
+      "claim": "28 CFR 115.317 (PREA, juvenile facilities): before hiring new employees who may have contact with residents, the agency performs a criminal background records check, consults any state or local child abuse registry, and makes its best efforts to contact all prior institutional employers about substantiated allegations of sexual abuse or any resignation during a pending investigation (c); it may not hire anyone who has engaged in sexual abuse in a prison, jail, juvenile facility or other institution (a); and it conducts criminal background checks of current employees at least every 5 years or has another system for capturing that information (e).",
+      "value": "and it rechecks current employees at least every 5 years or has another system for capturing that information (28 CFR 115.317(e))",
+      "match": [
+        "and it rechecks current employees at least every 5 years or has another system for capturing that information (28 CFR 115.317(e))",
+        "makes its best efforts to contact all prior institutional employers about substantiated allegations of sexual abuse or any resignation during a pending investigation of one (28 CFR 115.317(c))",
+        "It may not hire anyone who has engaged in sexual abuse in a prison, jail, juvenile facility or other institution (28 CFR 115.317(a))"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/28/115?sectionnum=317&year=mostrecent",
+      "verification_note": "28 CFR 115.317, annual edition 2025-07-01 (7-1-25 Edition), read 2026-12-18: \"(a) The agency shall not hire or promote anyone who may have contact with residents ... who— (1) Has engaged in sexual abuse in a prison, jail, lockup, community confinement facility, juvenile facility, or other institution\"; \"(c) Before hiring new employees who may have contact with residents, the agency shall: (1) Perform a criminal background records check; (2) Consult any child abuse registry maintained by the State or locality in which the employee would work; and (3) Consistent with Federal, State, and local law, make its best efforts to contact all prior institutional employers for information on substantiated allegations of sexual abuse or any resignation during a pending investigation of an allegation of sexual abuse\"; \"(e) The agency shall either conduct criminal background records checks at least every five years of current employees and contractors who may have contact with residents or have in place a system for otherwise capturing such information for current employees.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/recruiting.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation",
+      "jurisdiction": "US"
+    },
+    {
+      "id": "mo-financial-disclosure-subdivision-filers",
+      "claim": "Missouri RSMo 105.483(11): in a political subdivision with an annual operating budget over $1 million, each elected official, candidate for elective office, the chief administrative officer, the chief purchasing officer and the general counsel (if employed full time), and any official or employee authorized to promulgate or vote on rules with the force of law, must file a financial interest statement, unless the subdivision adopts an ordinance under RSMo 105.485.4.",
+      "value": "in a political subdivision with an annual operating budget over $1 million, each elected official, candidate for elective office, the chief administrative officer, the chief purchasing officer and the general counsel (if employed full time) must file a financial interest statement",
+      "match": [
+        "in a political subdivision with an annual operating budget over $1 million, each elected official, candidate for elective office, the chief administrative officer, the chief purchasing officer and the general counsel (if employed full time) must file a financial interest statement",
+        "promulgate, or vote on the adoption of, rules and regulations with the force of law (RSMo 105.483(11))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.483",
+      "verification_note": "Verbatim, RSMo 105.483(11): \"Each elected official, candidate for elective office, the chief administrative officer, the chief purchasing officer and the general counsel, if employed full time, of each political subdivision with an annual operating budget in excess of one million dollars, and each official or employee of a political subdivision who is authorized by the governing body of the political subdivision to promulgate rules and regulations with the force of law or to vote on the adoption of rules and regulations with the force of law; unless the political subdivision adopts an ordinance, order or resolution pursuant to subsection 4 of section 105.485\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "states/missouri.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "jurisdiction": "MO"
+    },
+    {
+      "id": "mo-financial-disclosure-subdivision-ordinance-opt-out",
+      "claim": "Missouri RSMo 105.485.4: a political subdivision is excluded from the state financial interest statement requirement if it biennially adopts, at an open meeting by September 15 of the preceding year, its own ordinance, order or resolution for disclosing conflicts and substantial interests, and sends a certified copy to the Missouri Ethics Commission within 10 days of adoption.",
+      "value": "at an open meeting by September 15 of the preceding year, its own ordinance, order or resolution for disclosing potential conflicts of interest and substantial interests, and sends a certified copy to the Missouri Ethics Commission within 10 days of adoption (RSMo 105.485.4)",
+      "match": [
+        "at an open meeting by September 15 of the preceding year, its own ordinance, order or resolution for disclosing potential conflicts of interest and substantial interests, and sends a certified copy to the Missouri Ethics Commission within 10 days of adoption (RSMo 105.485.4)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.485",
+      "verification_note": "Verbatim, RSMo 105.485.4: \"unless the political subdivision biennially adopts an ordinance, order or resolution at an open meeting by September fifteenth of the preceding year, which establishes and makes public its own method of disclosing potential conflicts of interest and substantial interests and therefore excludes the political subdivision or district and its officers and employees from the requirements of subsection 2 of this section. A certified copy of the ordinance, order or resolution shall be sent to the commission within ten days of its adoption.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "states/missouri.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "jurisdiction": "MO"
+    },
+    {
+      "id": "mo-financial-disclosure-filing-deadlines",
+      "claim": "Missouri RSMo 105.487: a person appointed or employed into a covered role files the financial interest statement within 30 days of the appointment or employment; other filers file annually not later than May 1 for the preceding calendar year; no one files more than one statement in a calendar year; the deadline is 5:00 p.m., extended to the next day that is not a weekend or state holiday.",
+      "value": "Missouri timing (RSMo 105.487): a person newly appointed or employed into a covered role files within 30 days of the appointment or employment",
+      "match": [
+        "Missouri timing (RSMo 105.487): a person newly appointed or employed into a covered role files within 30 days of the appointment or employment",
+        "the annual statement is due not later than May 1 and covers the calendar year just ended"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.487",
+      "verification_note": "Verbatim, RSMo 105.487 intro: \"no person is required to file more than one financial interest statement in any calendar year\"; (2): \"each official or employee described in section 105.483 who is not otherwise covered in this subsection shall file the statement within thirty days of such appointment or employment\"; (3): \"shall file the statement annually not later than the first day of May and the statement shall cover the calendar year ending the immediately preceding December thirty-first\"; (4): \"The deadline for filing any statement ... shall be 5:00 p.m. of the last day designated for filing\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "states/missouri.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "jurisdiction": "MO"
+    },
+    {
+      "id": "mo-conflict-of-interest-105-454-thresholds",
+      "claim": "Missouri RSMo 105.454.1(3): an official or employee of a political subdivision serving in an executive or administrative capacity may not participate in or try to influence a decision they know may result in the subdivision accepting a service or buying, renting or leasing property for more than $500 per transaction or $5,000 per year from them, their spouse, a dependent child in their custody or an associated business, unless awarded after public notice and (except for real property) competitive bidding to the lowest bid.",
+      "value": "for more than $500 per transaction or $5,000 per year from them, their spouse, a dependent child in their custody or a business they are associated with, unless it is awarded on a contract let after public notice and (except for real property) competitive bidding, to the lowest bid received (RSMo 105.454.1(3))",
+      "match": [
+        "for more than $500 per transaction or $5,000 per year from them, their spouse, a dependent child in their custody or a business they are associated with, unless it is awarded on a contract let after public notice and (except for real property) competitive bidding, to the lowest bid received (RSMo 105.454.1(3))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.454",
+      "verification_note": "Verbatim, RSMo 105.454.1(3): \"Participate in any matter, directly or indirectly, in which he or she attempts to influence any decision of any agency of the state, or political subdivision thereof ... when he or she knows the result of such decision may be the acceptance of the performance of a service or the sale, rental, or lease of any property to that agency for consideration in excess of five hundred dollars' value per transaction or five thousand dollars' value per annum to him or her, to his or her spouse, to a dependent child in his or her custody or to any business with which he or she is associated unless the transaction is made pursuant to an award on a contract let or sale made after public notice and in the case of property other than real property, competitive bidding, provided that the bid or offer accepted is the lowest received\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "states/missouri.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "jurisdiction": "MO"
+    },
+    {
+      "id": "mo-conflict-of-interest-105-452",
+      "claim": "Missouri RSMo 105.452.1: no official or employee of a political subdivision may act or refrain from acting in return for anything of actual pecuniary value, or use or disclose confidential information obtained on the job with intent to result in financial gain.",
+      "value": "no official or employee of a political subdivision may act, or refrain from acting, in return for anything of actual pecuniary value, or use or disclose confidential information gained on the job with intent to result in financial gain (RSMo 105.452.1)",
+      "match": [
+        "no official or employee of a political subdivision may act, or refrain from acting, in return for anything of actual pecuniary value, or use or disclose confidential information gained on the job with intent to result in financial gain (RSMo 105.452.1)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.452",
+      "verification_note": "RSMo 105.452.1(1)-(3): no elected or appointed official or employee of the state or any political subdivision shall \"Act or refrain from acting ... by reason of any payment, offer to pay, promise to pay, or receipt of anything of actual pecuniary value\", \"Use confidential information obtained in the course of or by reason of his employment or official capacity in any manner with intent to result in financial gain\", or \"Disclose confidential information ... with intent to result in financial gain for himself or any other person\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "states/missouri.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "jurisdiction": "MO"
+    },
+    {
+      "id": "mo-volunteer-firefighter-no-termination",
+      "claim": "Missouri RSMo 320.336.1-.2: no public or private employer may terminate an employee for joining a fire department as a volunteer firefighter, or because the employee is absent from or late to work in order to respond to an emergency before the time the employee is to report.",
+      "value": "\"is absent from or late to his or her employment in order to respond to an emergency before the time the employee is to report to his or her place of employment\" (RSMo 320.336.1–.2)",
+      "match": [
+        "\"is absent from or late to his or her employment in order to respond to an emergency before the time the employee is to report to his or her place of employment\" (RSMo 320.336.1–.2)",
+        "absent from or late to work to respond to an emergency before the time the employee is to report to work"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=320.336",
+      "verification_note": "Verbatim, RSMo 320.336.2: \"No public or private employer shall terminate an employee who is a volunteer firefighter ... because the employee, when acting as a volunteer firefighter ... is absent from or late to his or her employment in order to respond to an emergency before the time the employee is to report to his or her place of employment.\" 320.336.1 bars termination \"for joining any fire department or fire protection district ... as a volunteer firefighter\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "states/missouri.md",
+        "references/leave-triage.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "jurisdiction": "MO"
+    },
+    {
+      "id": "mo-volunteer-firefighter-pay-statement-notice",
+      "claim": "Missouri RSMo 320.336.3-.5: the employer may charge time lost responding to an emergency against the volunteer firefighter's regular pay, may request a written statement from the fire department supervisor giving the time and date of the emergency, and the employee must make a reasonable effort to notify the employer.",
+      "value": "The employer may charge the lost time against the employee's regular pay (for an FLSA-exempt employee, check the salary-basis rules with payroll first), may ask for a written statement from the fire department's supervisor stating that the employee responded to an emergency and its time and date, and the employee must make a reasonable effort to notify the employer of a possible absence or late arrival (RSMo 320.336.3–.5)",
+      "match": [
+        "The employer may charge the lost time against the employee's regular pay (for an FLSA-exempt employee, check the salary-basis rules with payroll first), may ask for a written statement from the fire department's supervisor stating that the employee responded to an emergency and its time and date, and the employee must make a reasonable effort to notify the employer of a possible absence or late arrival (RSMo 320.336.3–.5)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=320.336",
+      "verification_note": "RSMo 320.336.3: \"An employer may charge against the employee's regular pay any employment time lost\"; .4: employer may request \"a written statement from the supervisor or acting supervisor of the volunteer fire department ... stating that the employee responded to an emergency and stating the time and date of the emergency\"; .5: the employee \"shall make a reasonable effort to notify his or her employer that he or she may be absent or late\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "states/missouri.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "jurisdiction": "MO"
+    },
+    {
+      "id": "mo-volunteer-firefighter-civil-action-1-year",
+      "claim": "Missouri RSMo 320.339: an employee terminated in violation of the Volunteer Firefighter Job Protection Act may sue for reinstatement, back wages, fringe benefits, seniority where granted, and attorney's fees, and must file within 1 year after the termination.",
+      "value": "A terminated employee may sue for reinstatement, back wages, fringe benefits (and seniority, where granted) and attorney's fees, and must file within 1 year after the termination (RSMo 320.339)",
+      "match": [
+        "A terminated employee may sue for reinstatement, back wages, fringe benefits (and seniority, where granted) and attorney's fees, and must file within 1 year after the termination (RSMo 320.339)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=320.339",
+      "verification_note": "Verbatim, RSMo 320.339: \"The employee may seek reinstatement to his or her former position, payment of back wages, reinstatement of fringe benefits, and, where seniority rights are granted, reinstatement of seniority rights. If the employee prevails in such an action, the employee shall be entitled to an award of reasonable attorney's fees and the costs of the action. The employee shall commence such an action within one year after the date of the employee's termination.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "states/missouri.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "jurisdiction": "MO"
+    },
+    {
+      "id": "mo-volunteer-firefighter-definition",
+      "claim": "Missouri RSMo 320.333: a \"volunteer firefighter\" under the Volunteer Firefighter Job Protection Act is a firefighter in the service of a fire department or fire protection district who receives no monetary compensation for the service.",
+      "value": "\"Volunteer firefighter\" means a firefighter who receives no monetary compensation for the service (RSMo 320.333)",
+      "match": [
+        "\"Volunteer firefighter\" means a firefighter who receives no monetary compensation for the service (RSMo 320.333)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=320.333",
+      "verification_note": "Verbatim, RSMo 320.333.1: \"'volunteer firefighter' means any firefighter in the service of any fire department or fire protection district ... who receives no monetary compensation for his or her services.\" 320.333.2 excludes fringe benefits and de minimis fuel, transportation and minor operating costs from \"monetary compensation\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "states/missouri.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "jurisdiction": "MO"
+    },
+    {
+      "id": "mo-volunteer-firefighter-act-name",
+      "claim": "Missouri RSMo 320.330: sections 320.330 to 320.339 may be cited as the Volunteer Firefighter Job Protection Act.",
+      "value": "| RSMo 320.330–320.339 |",
+      "match": [
+        "| RSMo 320.330–320.339 |"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=320.330",
+      "verification_note": "Verbatim, RSMo 320.330: \"Sections 320.330 to 320.339 shall be known and may be cited as the 'Volunteer Firefighter Job Protection Act'.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "states/missouri.md",
+        "references/leave-triage.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "jurisdiction": "MO"
+    },
+    {
+      "id": "mo-deputy-appointment-57-220-second-class",
+      "claim": "Missouri RSMo 57.220: in second class counties, deputies are appointed by the sheriff, no appointment becomes effective until approved by a majority of the circuit judges, and a majority of the circuit judges, by agreement with the sheriff, fix the deputies' salaries.",
+      "value": "in second class counties, the sheriff appoints them, no appointment takes effect until approved by a majority of the circuit judges, and the judges fix their salaries by agreement with the sheriff (RSMo 57.220)",
+      "match": [
+        "in second class counties, the sheriff appoints them, no appointment takes effect until approved by a majority of the circuit judges, and the judges fix their salaries by agreement with the sheriff (RSMo 57.220)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=57.220",
+      "verification_note": "Verbatim, RSMo 57.220: \"Such deputies shall be appointed by the sheriff, but no appointment shall become effective until approved by a majority of the circuit judges of the circuit court of the county. A majority of the circuit judges of the circuit court, by agreement with the sheriff, shall fix the salaries of such deputies.\" Section title: \"Appointment of deputies, provisions of law to apply (second class counties).\"",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "jurisdiction": "MO",
+      "verified_on": "2026-12-18"
+    },
+    {
+      "id": "flsa-lifeguard-15-year-olds-570-34-l",
+      "claim": "29 CFR 570.34(l): 15-year-olds (but not 14-year-olds) may perform permitted lifeguard duties at traditional swimming pools and water amusement parks when trained and certified by the American Red Cross or a similar certifying organization in aquatics and water safety; 15-year-old lifeguards may not enter or work in mechanical rooms or chemical storage areas, and permitted duties exclude operating or tending power-driven equipment.",
+      "value": "**Lifeguards (federal):** 15-year-olds (but not 14-year-olds) may perform permitted lifeguard duties at traditional swimming pools and water amusement parks when they have been trained and certified by the American Red Cross, or a similar certifying organization, in aquatics and water safety (29 CFR 570.34(l)(1))",
+      "match": [
+        "**Lifeguards (federal):** 15-year-olds (but not 14-year-olds) may perform permitted lifeguard duties at traditional swimming pools and water amusement parks when they have been trained and certified by the American Red Cross, or a similar certifying organization, in aquatics and water safety (29 CFR 570.34(l)(1))",
+        "Fifteen-year-old lifeguards may not enter or work in any mechanical room or chemical storage area, and may not operate or tend power-driven equipment (29 CFR 570.34(l)(2))"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/29/570?sectionnum=34&year=mostrecent",
+      "verification_note": "29 CFR 570.34(l)(1) (7-1-25 edition, govinfo): \"Lifeguard. The employment of 15-year-olds (but not 14-year-olds) to perform permitted lifeguard duties at traditional swimming pools and water amusement parks ... when such youth have been trained and certified by the American Red Cross, or a similar certifying organization, in aquatics and water safety.\" (l)(2): \"Fifteen-year-olds employed as lifeguards are, however, prohibited from entering or working in any mechanical room or chemical storage areas\" and \"The term permitted lifeguard duties does not include the operation or tending of power-driven equipment\".",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18"
+    },
+    {
+      "id": "mo-wc-commute-company-vehicle-287-020-5",
+      "claim": "Missouri RSMo 287.020.5: injuries sustained in company-owned or subsidized automobiles in accidents while traveling between the employee's home and the employer's principal place of business are not compensable.",
+      "value": "\"Injuries sustained in company-owned or subsidized automobiles in accidents that occur while traveling from the employee's home to the employer's principal place of business or from the employer's principal place of business to the employee's home are not compensable\" (RSMo 287.020.5)",
+      "match": [
+        "\"Injuries sustained in company-owned or subsidized automobiles in accidents that occur while traveling from the employee's home to the employer's principal place of business or from the employer's principal place of business to the employee's home are not compensable\" (RSMo 287.020.5)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.020",
+      "verification_note": "Verbatim, RSMo 287.020.5: \"Injuries sustained in company-owned or subsidized automobiles in accidents that occur while traveling from the employee's home to the employer's principal place of business or from the employer's principal place of business to the employee's home are not compensable.\"",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "jurisdiction": "MO",
+      "verified_on": "2026-12-18"
+    },
+    {
+      "id": "mo-wc-subrogation-287-150",
+      "claim": "Missouri RSMo 287.150.1: where a third person is liable to the employee for the injury, the employer is subrogated to the employee's rights against that third person; 287.150.3: when the employee recovers from the third person, the employer pays from its share a proportionate share of the expenses of recovery including a reasonable attorney fee, and the balance is apportioned between employer and employee.",
+      "value": "\"Where a third person is liable to the employee or to the dependents, for the injury or death, the employer shall be subrogated to the right of the employee or to the dependents against such third person\" (RSMo 287.150.1)",
+      "match": [
+        "\"Where a third person is liable to the employee or to the dependents, for the injury or death, the employer shall be subrogated to the right of the employee or to the dependents against such third person\" (RSMo 287.150.1)",
+        "the employer pays, from its share of the recovery, a proportionate share of the expenses of the recovery, including a reasonable attorney fee, and the balance is apportioned between employer and employee (RSMo 287.150.3)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.150",
+      "verification_note": "Verbatim, RSMo 287.150.1: \"Where a third person is liable to the employee or to the dependents, for the injury or death, the employer shall be subrogated to the right of the employee or to the dependents against such third person\". 287.150.3: \"Whenever recovery against the third person is effected by the employee or his dependents, the employer shall pay from his share of the recovery a proportionate share of the expenses of the recovery, including a reasonable attorney fee. After the expenses and attorney fee have been paid, the balance of the recovery shall be apportioned between the employer and the employee or his dependents\".",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "jurisdiction": "MO",
+      "verified_on": "2026-12-18"
+    },
+    {
+      "id": "mo-ui-misconduct-no-call-no-show-288-030",
+      "claim": "Missouri RSMo 288.030.1(23)(c): for unemployment purposes, misconduct includes a violation of an employer's no-call, no-show policy; chronic absenteeism or tardiness in violation of a known policy; or two or more unapproved absences following a written reprimand or warning unless protected by law. RSMo 288.050.2: a claimant a deputy finds was discharged for misconduct connected with work is disqualified until the claimant has earned wages as that section prescribes.",
+      "value": "\"A violation of an employer's no-call, no-show policy; chronic absenteeism or tardiness in violation of a known policy of the employer; or two or more unapproved absences following a written reprimand or warning relating to an unapproved absence unless such absences are protected by law\" (RSMo 288.030.1(23)(c))",
+      "match": [
+        "\"A violation of an employer's no-call, no-show policy; chronic absenteeism or tardiness in violation of a known policy of the employer; or two or more unapproved absences following a written reprimand or warning relating to an unapproved absence unless such absences are protected by law\" (RSMo 288.030.1(23)(c))",
+        "A claimant a deputy finds was discharged for misconduct connected with work is disqualified until the claimant has earned wages as RSMo 288.050.2 prescribes"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=288.030",
+      "verification_note": "Verbatim, RSMo 288.030.1(23) \"Misconduct\" ... \"(c) A violation of an employer's no-call, no-show policy; chronic absenteeism or tardiness in violation of a known policy of the employer; or two or more unapproved absences following a written reprimand or warning relating to an unapproved absence unless such absences are protected by law;\". RSMo 288.050.2 (https://revisor.mo.gov/main/OneSection.aspx?section=288.050): \"If a deputy finds that a claimant has been discharged for misconduct connected with the claimant's work, such claimant shall be disqualified for waiting week credit and benefits ... until the claimant has earned wages for work insured under the unemployment laws of this state or any other state as prescribed in this section.\"",
+      "files": [
+        "references/offboarding-separation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "jurisdiction": "MO",
+      "verified_on": "2026-12-18"
     }
   ]
 }
