@@ -1,9 +1,9 @@
-# Federal Baseline for Counties Outside Missouri — Workday County HR Reference
+# Federal Baseline (Any State) — Workday County HR Reference
 
 ## When to load this file
 
-- The county is in a state that has no file in states/ (today only states/missouri.md and
-  states/kansas.md exist; see states/README.md). Load this file, give the federal rule and
+- The county is in a state that has no file in states/ (see states/README.md for the states
+  that have a file). Load this file, give the federal rule and
   say "check your state's equivalent".
 - Someone asks what federal law alone requires of a county, in any state.
 - For a Missouri or Kansas county, load states/<state>.md as well; that file holds the state
@@ -34,25 +34,27 @@ the fact ledger and is listed in references/fact-index.md with its source and ve
 | ACA | Applicable large employer status and full-time employees | references/benefits.md, references/seasonal-temp-workforce.md | Check your state's equivalent: any state health coverage or reporting mandate that applies to public employers |
 | Form I-9 and E-Verify | Employment eligibility verification and retention | references/i9-everify.md, references/onboarding.md, references/records-management.md | Check your state's equivalent: whether the state requires E-Verify for public employers, and any state new-hire or verification rule |
 | USERRA | Reemployment after military service | references/leave-triage.md, references/leave-absence.md | Check your state's equivalent: state military leave law, including paid leave for guard and reserve members who are public employees |
-| EEOC charge timing | When an employee can file a federal charge | references/compliance.md | Check your state's equivalent: the state civil-rights agency and its filing deadline, which also decides whether the longer EEOC window applies |
+| EEOC charge timing | When an employee can file a federal charge | references/compliance.md | Check your state's equivalent: the state civil-rights agency and its filing deadline, which also decides whether the longer EEOC window applies and, for age charges, whether a state law covers age |
 
 ---
 
 ## FLSA — Minimum Wage, Overtime and Comp Time
 
 - **Coverage:** FLSA covers state and local government employees, county employees included.
-- **Minimum wage:** Applies with the higher state rate. Where the state sets a higher minimum
-  wage, that rate governs.
+- **Minimum wage:** Applies with the higher state rate. Where the state (or a city or county
+  ordinance) sets a higher minimum wage, that rate governs.
 - **Overtime:** Overtime for non-exempt workers: 1.5× regular rate for hours over 40 in a workweek (cash, or comp time at 1.5 hours per overtime hour under FLSA 7(o) for public employers; caps of 240 hours, or 480 for public safety, emergency response and seasonal employees), unless a 7(k) (fire/law enforcement) or 7(j) (hospital/residential care 8-and-80) work period applies (29 U.S.C. 207(a)(1), (j), (k), (o)).
 - **Comp time is for public agencies:** public agencies may give comp time instead of cash
   overtime (FLSA 7(o) gives this option to public agencies only). Comp time must be agreed to in advance, through a
   collective bargaining agreement, MOU or an agreement with the employee (29 CFR 553.23).
 - **Comp time rate:** At least 1.5 hours of comp time per overtime hour worked.
-- **Comp time caps:** Up to 240 hours for most employees; Up to 480 hours for public safety,
+- **Comp time caps:** Up to 240 hours for most employees. Up to 480 hours for public safety,
   emergency response and seasonal employees.
 - **7(k):** 7(k) is a partial overtime exemption for employees "in fire protection activities" or "in law enforcement activities" (29 U.S.C. 207(k)).
   The work period is set by the county: the period must be 7 to 28 consecutive days (29 CFR 553.224(a)).
   Overtime thresholds scale with the period, for example, 212 hours for fire and 171 hours for law enforcement in a 28-day period, 29 CFR 553.230.
+- **Small agencies:** agencies with fewer than 5 employees in law enforcement, or fewer than 5 in fire protection (each activity counted separately, workweek by workweek, counting part-time staff and staff on leave but not volunteers or elected officials), are exempt from overtime for those employees (Section 13(b)(20)).
+  For a small county, check this before applying 7(k) or comp time to deputies.
 - Check your state's equivalent: state minimum wage and overtime law, whether it reaches
   counties, and any state rule on public-employee comp time.
 
@@ -103,7 +105,8 @@ decisions).
 - **Source of the rule:** a county plan is a governmental plan, so its continuation coverage
   comes from the Public Health Service Act, not ERISA (state and local government plans use the Public Health Service Act version of COBRA — 42 U.S.C. 300bb-1).
   COBRA for state and local government plans is administered by CMS, not DOL.
-- **Size test:** employers with 20 or more employees in the prior year.
+- **Size test:** employers with 20 or more employees in the prior year (for a pooled plan, counted
+  across all employers in the plan).
 - **Election period:** At least 60 days, ending no earlier than 60 days after the later of loss of coverage or the date of the election notice (42 U.S.C. 300bb-5(a)(1)).
 - Check your state's equivalent: state continuation coverage ("mini-COBRA") and any state rule
   for public-employee plans.
@@ -124,7 +127,7 @@ Detail: references/benefits.md (offers, reporting), references/seasonal-temp-wor
 ## Form I-9 and E-Verify
 
 - **Section 1:** Employee completes and signs Section 1 no later than the first day of employment ("at the time of hire," 8 CFR 274a.2(b)(1)(i)(A)).
-- **Section 2:** the county completes it Within 3 business days of the first day of employment.
+- **Section 2:** the county completes it within 3 business days of the first day of employment.
 - **Retention:** 3 years from hire date OR 1 year after separation (whichever is later) (8 CFR 274a.2(b)(2)(i)(A)).
 - **E-Verify,** where the county uses it, supplements Form I-9: a case is created no later than the third business day after the employee starts work.
 - Check your state's equivalent: whether the state requires E-Verify for public employers, and
@@ -150,6 +153,8 @@ Detail: references/leave-triage.md (military leave intake), references/leave-abs
 - **EEOC 180 calendar days, extended to 300 where a state or local agency enforces a similar law**
 - Whether the longer window applies depends on the state: it applies where a state or local
   agency enforces a law like the federal one.
+- For an age (ADEA) charge, only a state law enforced by a state agency extends the window; a
+  local law alone does not (EEOC, Time Limits for Filing a Charge).
 - Check your state's equivalent: the state civil-rights agency and its filing deadline, which
   also decides whether the longer EEOC window applies.
 

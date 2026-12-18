@@ -1609,7 +1609,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/time-tracking-payroll.md"
+        "references/time-tracking-payroll.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-04-15",
       "cycle": "topic-rotation"
