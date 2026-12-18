@@ -43,10 +43,11 @@ corrections to facts are the most valuable contribution.
     911/988 and agency-run lines such as the Eldercare Locator), `MO` (Missouri law or a
     Missouri body: RSMo, MO DOLIR, MO DSS, DHSS, POST, the Attorney General, LAGERS, the
     Missouri Association of Counties) or `practice` (not a rule of any government: common
-    plan design, statistics conventions, vendor facts, hotlines run by nonprofits such as
-    Childhelp, the National Domestic Violence Hotline, RAINN and the National Human
-    Trafficking Hotline). Start from the source host (mo.gov hosts and molagers.org: `MO`;
-    other .gov: `US`; anything else: `practice`), then read the claim: a claim that states a
+    plan design, a policy or best practice the skill recommends, statistics conventions,
+    vendor facts, hotlines run by nonprofits such as Childhelp, the National Domestic
+    Violence Hotline, RAINN and the National Human Trafficking Hotline). Start from the
+    source host (mo.gov hosts and molagers.org: `MO`; other .gov: `US`; anything else:
+    `practice`), then read the claim: a claim that states a
     Missouri rule, even next to a federal one or as "Missouri has no such rule", is `MO`; a
     federal rule that only names Missouri as an example stays `US`. `check-facts.mjs` fails
     on a missing or unknown value, and `scripts/test/mo-fact-labels.test.mjs` fails when a

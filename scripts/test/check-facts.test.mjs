@@ -9,7 +9,7 @@ import { mkdtemp, mkdir, writeFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
-import { evaluateLedger, validateFact, dueDate, normalise, claimFigures, figuresIn, jurisdictionsOf } from "../check-facts.mjs";
+import { evaluateLedger, validateFact, dueDate, normalise, claimFigures, figuresIn, jurisdictionsOf, jurisdictionsErrors } from "../check-facts.mjs";
 
 const utc = (s) => new Date(`${s}T00:00:00Z`);
 const SCRIPT = new URL("../check-facts.mjs", import.meta.url).pathname;
@@ -216,11 +216,26 @@ test("jurisdiction: required, and must be one of the ledger's jurisdictions", ()
   assert.match(run(ledger([fact({ jurisdiction: undefined })]), "2026-11-01", f).errors.join(), /missing "jurisdiction"/);
 });
 
-test("jurisdiction: a ledger without a jurisdictions object fails, and every fact's value is then unknown", () => {
+test("jurisdiction: a malformed jurisdictions object fails, and every fact's value is then unknown", () => {
   const f = { "references/aging-services.md": "1-800-677-1116" };
-  for (const bad of [undefined, {}, ["US"], "US"]) {
+  for (const bad of [null, {}, ["US"], "US"]) {
     const res = run(ledger([fact()], { jurisdictions: bad }), "2026-11-01", f);
-    assert.match(res.errors[0], /ledger: "jurisdictions" must be an object/);
+    assert.match(res.errors[0], /ledger: "jurisdictions" must be a non-empty object/);
     assert.match(res.errors.join(), /unknown jurisdiction "US" \(one of: none defined/);
   }
+  assert.deepEqual(jurisdictionsErrors(ledger([])), []);
+  assert.match(jurisdictionsErrors(ledger([], { jurisdictions: { US: { about: "federal" }, "": { about: "x" } } })).join(), /empty key/);
+  assert.match(jurisdictionsErrors(ledger([], { jurisdictions: { US: {} } })).join(), /jurisdictions\."US" needs a non-empty "about"/);
+  assert.match(jurisdictionsErrors(ledger([], { jurisdictions: { US: { about: " " } } })).join(), /needs a non-empty "about"/);
+  assert.match(run(ledger([fact()], { jurisdictions: { US: { about: 7 } } }), "2026-11-01", f).errors.join(), /needs a non-empty "about"/);
+});
+
+test("jurisdiction: off for a ledger that defines no jurisdictions (opt-in, like cycles)", () => {
+  const f = { "references/aging-services.md": "1-800-677-1116" };
+  const noJ = { recheck_days_default: 90, facts: [fact({ jurisdiction: undefined })] };
+  assert.equal(jurisdictionsOf(noJ), undefined);
+  assert.deepEqual(run(noJ, "2026-11-01", f).errors, []);
+  assert.deepEqual(validateFact(fact({ jurisdiction: undefined }), 90), [], "no list: field not checked");
+  assert.deepEqual(validateFact(fact({ jurisdiction: "KS" }), 90), [], "no list: field not checked");
+  assert.deepEqual(validateFact(fact({ jurisdiction: "US" }), 90, []), ['eldercare-locator-phone: unknown jurisdiction "US" (one of: none defined in the ledger\'s jurisdictions)'], "an empty list allows nothing");
 });

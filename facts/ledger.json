@@ -49,7 +49,7 @@
       "about": "Missouri law or a Missouri body: RSMo, Missouri regulations and courts, MO DOLIR (DES, DWC, State Board of Mediation), MO DSS, DHSS, POST, the Attorney General, the Secretary of State, LAGERS and the Missouri Association of Counties, including a statement that Missouri has no such rule. A fact that states a Missouri rule alongside a federal one is MO. Every match string of an MO fact must sit on a Missouri-labelled line (scripts/test/mo-fact-labels.test.mjs, which lists the known exceptions)."
     },
     "practice": {
-      "about": "Not a rule of any government: industry practice and common plan design, statistical conventions (even from BLS), vendor facts (Workday) and general statements true under any state's law or any plan, and hotlines run by nonprofits (Childhelp, the National Domestic Violence Hotline, RAINN, the National Human Trafficking Hotline) even when federally funded."
+      "about": "Not a rule of any government: industry practice and common plan design, a policy or best practice the skill recommends (even one that mirrors or cites a federal rule that does not bind a county), statistical conventions (even from BLS), vendor facts (Workday) and general statements true under any state's law or any plan, and hotlines run by nonprofits (Childhelp, the National Domestic Violence Hotline, RAINN, the National Human Trafficking Hotline) even when federally funded."
     }
   },
   "facts": [
@@ -2023,7 +2023,7 @@
         "the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report and its recordkeeping requirements, effective 60 days after Federal Register publication"
       ],
       "source": "https://www.eeoc.gov/newsroom/eeoc-rescinds-annual-race-and-sex-reporting-requirements",
-      "jurisdiction": "US",
+      "jurisdiction": "practice",
       "verified_on": "2026-12-17",
       "files": [
         "references/dei-pay-equity.md"
@@ -3808,7 +3808,7 @@
         "COBRA notices | 6 years (recommended) | Best practice (mirrors ERISA 29 U.S.C. 1027; county plans exempt from ERISA; PHSA COBRA sets no retention period)"
       ],
       "source": "https://www.govinfo.gov/link/uscode/29/1027",
-      "jurisdiction": "US",
+      "jurisdiction": "practice",
       "verified_on": "2026-12-17",
       "files": [
         "references/records-management.md"
@@ -3970,7 +3970,7 @@
         "12-month standard measurement period with 90-day administrative period"
       ],
       "source": "https://www.irs.gov/irb/2014-09_IRB",
-      "jurisdiction": "US",
+      "jurisdiction": "practice",
       "verified_on": "2026-12-17",
       "files": [
         "references/seasonal-temp-workforce.md"
