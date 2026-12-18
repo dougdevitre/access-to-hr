@@ -6,7 +6,7 @@
 | Field | Value |
 |---|---|
 | Purpose | Acknowledge an employee's request for a workplace change and invite them to a meeting to talk through options. |
-| When to use | After an employee (or someone on their behalf) asks for a change at work for a medical reason, in any words. Not for deciding the request; the meeting is where options are explored. |
+| When to use | After an employee (or someone on their behalf) asks for a change at work, in any words: for a disability or other medical reason, a pregnancy-related limitation, or a religious belief or practice (for a religious request, use the bracketed paragraph and leave out the medical one). Not for deciding the request; the meeting is where options are explored. |
 | Who signs | HR Partner or ADA Coordinator |
 | Category | routine |
 | Missouri only | No |
@@ -37,13 +37,15 @@ it together.
   With:      [HR PARTNER OR ADA COORDINATOR ROLE]
 
 At the meeting we would like to talk about:
-  - the parts of your job that are hard right now,
+  - the parts of your job or schedule that are hard right now,
   - any ideas you have for changes that might help, and
   - how long you expect to need a change, if you know.
 
 You do not need to share a diagnosis or bring medical records to this meeting. If we need
 information from a health care provider later, we will tell you exactly what is needed and
 why, and it will be kept confidential and separate from your personnel file.
+
+[FOR A RELIGIOUS REQUEST, USE THIS PARAGRAPH INSTEAD OF THE ONE ABOVE: "We will not ask for medical information. What you share is kept confidential."]
 
 If this time does not work, or if you need an accommodation for the meeting itself, please
 contact [CONTACT ROLE] at [EMAIL] or [PHONE].
@@ -58,6 +60,10 @@ Sincerely,
 
 - EEOC guidance describes a request as "the first step in an informal, interactive process between the individual and the employer".
   Meet promptly and keep notes of options discussed and why each was or wasn't workable.
+- Religious request: use the bracketed paragraph in place of the medical one, and at the meeting
+  talk about the practice and the change needed in the employee's words. Never ask
+  for medical information or a provider's note (`templates/accommodation-medical-inquiry.md`
+  is never sent for a religious request).
 - Keep medical information in the Confidential — Medical category, separate from the personnel file.
   The supervisor gets only the functional restrictions and the accommodation, never the
   diagnosis. Keep it out of Workday comments.

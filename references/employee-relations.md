@@ -149,6 +149,10 @@ Per EEOC enforcement guidance:
 6. Decide and document: option chosen, alternatives considered, reasons
 7. Follow up after 30–60 days to confirm it works
 
+The acknowledgment and decision targets in "Employee Relations KPIs" below, and the follow-up
+window in step 7, are county practice targets, not legal deadlines. Track them in the
+restricted tracker below.
+
 **Watch out:**
 - Supervisors often receive the request first. Train them to forward it to HR the same day.
 - Keep medical information in the Confidential — Medical category, separate from the personnel file.
@@ -163,6 +167,77 @@ Per EEOC enforcement guidance:
   under Title VII, *Groff v. DeJoy* (No. 22-174, decided June 29, 2023) held that an employer
   must show the burden would result in "substantial increased costs in relation to the conduct
   of its particular business"; "more than a de minimis cost" is not enough (reported at 600 U.S. 447).
+- **PWFA documentation:** many pregnancy-related requests need no paperwork. Under the EEOC's
+  rule, the county may seek supporting documentation only when it is reasonable under the circumstances (29 CFR 1636.3(l)),
+  for example not when the limitation and the change needed are obvious and the employee
+  confirms them. It is also not reasonable when a pregnant employee asks for water, extra restroom breaks, sitting or standing, or breaks to eat and drink and confirms the need; when HR already has enough information; for pumping or nursing changes the employee confirms; or when the change is available to other employees without paperwork (29 CFR 1636.3(l)(1)(ii)-(v)).
+  Check the EEOC's PWFA pages for court orders affecting parts of the rule.
+- **Religious requests are not medical.** Don't send a medical inquiry or ask for a provider's
+  note. Take the practice and the change needed in the employee's words; any question about
+  the belief itself goes to the county counselor before it is asked.
+- **Missouri only:** Missouri counties also follow the Missouri Human Rights Act (MHRA, RSMo Chapter 213);
+  see states/missouri.md for how it covers counties and the MCHR filing deadline.
+
+### Accommodation Templates
+
+Drafts for HR or counsel review, in `templates/` (rules in templates/README.md). Each has
+variants or sections for a disability (ADA), pregnancy-related (PWFA) and religious request.
+None has a diagnosis field. HR leadership, with the county counselor, decides whether an
+option is reasonable or an undue hardship.
+
+| Step | Template | What it holds |
+|---|---|---|
+| 1. Acknowledge | `templates/accommodation-request-acknowledgment.md` | Receipt letter in three variants (ADA, PWFA, religious): who is handling it, what happens next, nothing needed yet. When a meeting can be set right away, `templates/accommodation-meeting-invitation.md` acknowledges and invites in one letter |
+| 2. Meet | `templates/accommodation-meeting-invitation.md`, `templates/accommodation-interactive-meeting-notes.md` | Invitation; meeting notes: the request and limitation in functional terms, essential functions, options with the reason each was or wasn't workable, PWFA and religious sections, next steps |
+| 3. Documentation, only if needed | `templates/accommodation-medical-inquiry.md` | Cover letters (ADA, PWFA) and a provider questionnaire limited to the functional limitation, its expected length, the job functions affected and the changes that would help; the GINA notice; no diagnosis or records. Never for a religious request |
+| 6. Decide and document | `templates/accommodation-decision-record.md` | Options considered and reasons, the undue-hardship standard for each request type, the decision, what the supervisor is told; a decision letter with the counsel-review line |
+| 7. Follow up | `templates/accommodation-follow-up.md` | Check-in letter (is it working, has anything changed) and the follow-up record |
+
+### Accommodation Tracker (Restricted)
+
+Where Workday has no accommodation case object configured (see "Workday Touchpoints"), HR
+keeps a restricted tracker: a log of where each request stands. It holds dates, status and a
+link to the confidential file location, never the medical content. Even so, each row shows
+that an employee asked, on what basis and for what kind of change, so treat the tracker
+itself as confidential: store and protect it like the Confidential — Medical category,
+separate from personnel files.
+
+| Field | Notes |
+|---|---|
+| Tracker number | The tracker's own number |
+| Employee name and employee ID | Needed to act on the request; the tracker is PII-2 |
+| Department and position title | |
+| Request basis | Disability or other medical reason (ADA); pregnancy-related (PWFA); religious practice; other. A category, not a condition |
+| Accommodation type | Non-medical category: equipment or technology; schedule or breaks; telework; change in how or where a task is done; marginal function traded or removed; temporary change to an essential function; reassignment to a vacant position; leave; dress or grooming; other |
+| Date request received | The date anyone first heard it, in any words, including a supervisor |
+| Received by (role) | |
+| Date acknowledged | |
+| Acknowledgment clock (calculated) | Business days from received to acknowledged, against the acknowledgment KPI target below |
+| Meeting dates | |
+| Documentation requested / received | Dates only, or "not requested". Never what it says |
+| Interim accommodation in place | Yes or no, and start date |
+| Status | Received; acknowledged; meeting scheduled; documentation requested; options under review; decided; in place; follow-up done; closed; withdrawn |
+| Owner (HR role) | The HR Partner or ADA Coordinator handling it |
+| Decision clock (calculated) | Days from received to decision, against the decision KPI target below. The county decides whether time waiting for the employee's documentation counts; record the choice |
+| Decision | Granted as requested; granted with an alternative; interim; not granted (after county counselor review); withdrawn |
+| Decision date | |
+| Follow-up date and result | From the decision record; working, adjusted or reopened |
+| Confidential file location | A link to the Confidential — Medical file location (or, for a religious request, the same restricted location) that holds the notes, documentation and decision record. A link only, never the content |
+
+**Not in the tracker:** no diagnosis, condition, symptoms, medication, treatment, provider
+name, test results, family medical history or genetic information, and no free-text medical
+notes. A short process note ("waiting on equipment quote") is fine.
+
+**Access:** a named, role-based HR security group only (for example the ADA Coordinator and
+the HR Director; the county counselor on request), never managers, the general HR share,
+email distribution lists or vendors (references/privacy-and-redaction.md, "Where Sensitive
+Files Belong"). Follow the report conventions in references/report-catalog.md: PII flag
+PII-2, small cells SC-2 for the row list, and SC-1 for any count or KPI shared beyond the
+group (never request basis or accommodation type by a small department).
+
+**Public records note:** Missouri: tracker rows are individually identifiable personnel and
+medical-adjacent records; the county counselor decides any request (states/missouri.md,
+references/open-records-requests.md). Other states: check your state's public records law.
 
 ---
 
@@ -171,7 +246,7 @@ Per EEOC enforcement guidance:
 | Need | Where |
 |---|---|
 | Restricted case documents | Worker Profile > Documents > Add Document (Confidential category) |
-| Accommodation tracking | Custom object or case management, if configured; otherwise restricted tracker |
+| Accommodation tracking | Custom object or case management, if configured; otherwise restricted tracker (fields in "Accommodation Tracker (Restricted)" above) |
 | Interim schedule change | Change Job or schedule change business process, reason "Interim measure" |
 | Administrative leave | Absence > Leave of Absence > Create (Administrative Leave type) |
 
@@ -185,10 +260,12 @@ Per EEOC enforcement guidance:
 |---|---|---|
 | Complaint acknowledged within 1 business day | 100% | ER case log |
 | Investigations closed within 30 days (routine) | >80% | ER case log |
-| Accommodation requests acknowledged within 3 business days | 100% | Accommodation log |
-| Accommodation decisions within 30 days | >90% | Accommodation log |
+| Accommodation requests acknowledged within 3 business days | 100% | Restricted accommodation tracker |
+| Accommodation decisions within 30 days | >90% | Restricted accommodation tracker |
 | Retaliation complaints following an ER case | Track; aim for 0 substantiated | ER case log |
 | Repeat complaints, same department | Track trend | ER case log |
+
+These targets are county practice, not legal deadlines.
 
 ---
 
@@ -200,6 +277,8 @@ Checked 2026-10-23.
 - EEOC, Enforcement Guidance on Reasonable Accommodation and Undue Hardship under the ADA: https://www.eeoc.gov/laws/guidance/enforcement-guidance-reasonable-accommodation-and-undue-hardship-under-ada
 - EEOC, Harassment (employer resources): https://www.eeoc.gov/employers/harassment
 - EEOC, What You Should Know About the PWFA: https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act
+- 29 CFR 1636.3 (PWFA definitions, including (l) limits on supporting documentation), 2025 edition, read 2026-12-18: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1636-3.xml
+- 29 CFR 1635.8 (GINA, acquisition of genetic information), 2025 edition, read 2026-12-18: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1635-8.xml
 - Missouri Attorney General, Missouri Sunshine Law booklet (April 2026 edition): https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf
 - *Garrity v. New Jersey*, 385 U.S. 493 (1967): https://www.govinfo.gov/content/pkg/USREPORTS-385/pdf/USREPORTS-385-493.pdf
 - *Groff v. DeJoy*, No. 22-174 (2023): https://www.law.cornell.edu/supremecourt/text/22-174

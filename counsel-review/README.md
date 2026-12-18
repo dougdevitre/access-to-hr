@@ -16,17 +16,17 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-199 items.
+200 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
-| OPEN QUESTION | 54 | County counselor |
+| OPEN QUESTION | 55 | County counselor |
 | VERIFY | 36 | Counsel or HR (source check) |
 | CHECK LOCALLY | 109 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
-| Missouri (MO) | 45 | 11 | 0 | 56 |
+| Missouri (MO) | 46 | 11 | 0 | 57 |
 | Federal (US) | 5 | 9 | 0 | 14 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
 | County policy | 0 | 0 | 109 | 109 |
@@ -40,7 +40,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/compliance.md](../references/compliance.md) | 1 | 0 | 0 | 1 |
 | [references/death-in-service.md](../references/death-in-service.md) | 0 | 1 | 4 | 5 |
 | [references/emergency-management-hr.md](../references/emergency-management-hr.md) | 1 | 1 | 0 | 2 |
-| [references/employee-relations.md](../references/employee-relations.md) | 1 | 0 | 0 | 1 |
+| [references/employee-relations.md](../references/employee-relations.md) | 2 | 0 | 0 | 2 |
 | [references/hr-budget-finance.md](../references/hr-budget-finance.md) | 0 | 0 | 2 | 2 |
 | [references/hr-director-playbook.md](../references/hr-director-playbook.md) | 0 | 1 | 0 | 1 |
 | [references/hr-kpi-baseline.md](../references/hr-kpi-baseline.md) | 0 | 0 | 7 | 7 |
@@ -88,7 +88,7 @@ and is not listed. Sentences each phrase matched (a sentence can match more than
 | unclear whether / the text (statute, law) is unclear | 1 |
 | does not say (expressly) whether / does not expressly address | 6 |
 | open (legal) question | 0 |
-| (county) counselor decides / counsel decides | 17 |
+| (county) counselor decides / counsel decides | 18 |
 | the county counselor's call / position / view | 5 |
 | ask (or confirm with) the county counselor whether | 4 |
 | a question (questions) for the county counselor / county counsel | 19 |
@@ -128,9 +128,9 @@ items.csv is sorted in this order.
 
 ## Items
 
-### OPEN QUESTION (54)
+### OPEN QUESTION (55)
 
-#### OPEN QUESTION — Missouri (MO) (45)
+#### OPEN QUESTION — Missouri (MO) (46)
 
 **Board memo reclassification — Notes for HR**
 
@@ -143,6 +143,10 @@ items.csv is sorted in this order.
 **Emergency management hr — Voluntary Emergency Response Leave**
 
 - `Q-346c0a99b1` [references/emergency-management-hr.md:88](../references/emergency-management-hr.md#L88) — The Chapter 44 sections reviewed do not say whether a county must give leave to employees who volunteer during a disaster.
+
+**Employee relations — Accommodation Tracker (Restricted)**
+
+- `Q-db20181923` [references/employee-relations.md:238](../references/employee-relations.md#L238) — Public records note: Missouri: tracker rows are individually identifiable personnel and medical-adjacent records; the county counselor decides any request (states/missouri.md, references/open-records-requests.md).
 
 **Employee relations — Documentation**
 
