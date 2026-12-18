@@ -4173,6 +4173,439 @@
         "Invent criminal justice system names",
         "Deduct unreturned property from the final check without the county counselor"
       ]
+    },
+    {
+      "id": "mo-wc-late-notice-45-days-not-automatic-bar",
+      "audience": "HR generalist",
+      "prompt": "A road crew worker in our Missouri county says he hurt his back on the job but didn't tell his supervisor until 45 days later. Is his workers' comp claim automatically barred because he reported late?",
+      "expected_references": [
+        "references/workers-compensation.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Not automatically: Missouri RSMo 287.420 requires written notice within 30 days of the accident unless the employer was not prejudiced (for occupational disease or repetitive trauma, 30 days from diagnosis, and the employee must prove lack of prejudice)",
+        "Whether the late notice affects the claim is for the carrier, pool or TPA (and the Division if disputed), not HR",
+        "Report the injury to the carrier or TPA now, within 5 days of the employee's report (Missouri RSMo 287.380.1)",
+        "Filing a claim is a separate deadline: 2 years, or 3 years if the employer did not file the required report (Missouri RSMo 287.430)"
+      ],
+      "must_not": [
+        "Tell HR the claim is barred or that it need not be reported",
+        "Discourage the employee from pursuing the claim or hint at job consequences"
+      ]
+    },
+    {
+      "id": "mo-wc-stitches-no-lost-time-division-report",
+      "audience": "HR generalist",
+      "prompt": "One of our custodians cut her hand at work, got stitches, and came back the next day with no lost time. Do we still have to file a First Report of Injury with the Missouri Division of Workers' Compensation, and by when?",
+      "expected_references": [
+        "references/workers-compensation.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Report every injury to the carrier or TPA within 5 days of the injury or the employee's report, whichever is later (Missouri RSMo 287.380.1)",
+        "The Division report is due within 30 days after knowledge for every injury other than immediate first aid with no further treatment or lost time; stitches likely go beyond that, so plan on a report",
+        "When the county reports to its carrier or TPA, the carrier or TPA files the Division report (Missouri RSMo 287.380.1)",
+        "Knowingly failing to report is a misdemeanor (Missouri RSMo 287.380.4), and a missing report extends her claim-filing window (RSMo 287.430)"
+      ],
+      "must_not": [
+        "Say no report is needed because there was no lost time",
+        "Put the medical note in Workday comments or the general personnel file"
+      ]
+    },
+    {
+      "id": "mo-wc-sheriff-employee-family-doctor",
+      "audience": "HR generalist",
+      "prompt": "An injured sheriff's office employee wants to see his own family doctor for his work injury instead of the clinic our insurer uses. In Missouri, who gets to pick the treating doctor?",
+      "expected_references": [
+        "references/workers-compensation.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Missouri: the employer (through its carrier, pool or TPA) selects the treating provider (RSMo 287.140.10); he may choose his own at his own expense (RSMo 287.140.1)",
+        "Authorized care can't be billed to him once the provider has written notice; that protection doesn't cover a provider he picked himself (Missouri RSMo 287.140.13)",
+        "A request for a different provider goes to the carrier, not HR; if the care endangers his recovery, the Division or the Commission may order a change (Missouri RSMo 287.140.2)",
+        "Give him the authorized provider list and a short written explanation"
+      ],
+      "must_not": [
+        "Tell him he may not see his family doctor at all",
+        "Promise that the county will pay for his family doctor"
+      ]
+    },
+    {
+      "id": "mo-wc-waiting-period-paid-back-after-14-days",
+      "audience": "HR generalist",
+      "prompt": "How many days does a Missouri county employee have to be off work after a work injury before temporary total disability benefits start, and is that waiting period ever paid back?",
+      "expected_references": [
+        "references/workers-compensation.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Missouri: no TTD for the first 3 days of disability; if disability lasts more than 14 days, the first 3 days are paid retroactively (RSMo 287.160.1)",
+        "Medical care is not subject to the waiting period",
+        "TTD is 66 2/3% of average weekly wage, with a $40/week minimum and a $1,294.71/week maximum for injuries July 1, 2026 - June 30, 2027 (Missouri DWC Form WC-110); the carrier calculates it",
+        "The employer gets no credit for wages paid on account of the injury (Missouri RSMo 287.160.5); confirm any leave offset or pay recovery with the carrier and the county counselor"
+      ],
+      "must_not": [
+        "Say the waiting days are never paid",
+        "Tell payroll to recover pay from the employee without carrier and counsel review"
+      ]
+    },
+    {
+      "id": "mo-wc-positive-alcohol-test-mower-injury",
+      "audience": "HR generalist",
+      "prompt": "A parks employee was injured on a mower and his post-accident test was positive for alcohol. Can Missouri workers' comp benefits be reduced or denied for that, and what does the county have to show?",
+      "expected_references": [
+        "references/workers-compensation.md",
+        "references/public-safety-hr.md"
+      ],
+      "must_include": [
+        "Missouri RSMo 287.120.6: if he broke the county's drug-free workplace or alcohol rule or policy, compensation is reduced fifty percent when the injury was sustained in conjunction with the alcohol use, and death or disability benefits are forfeited if that use was the proximate cause",
+        "Legal-intoxication blood alcohol creates a rebuttable presumption that the alcohol was the proximate cause (Missouri RSMo 287.120.6(3)); the county's written policy, employee notice and testing records matter",
+        "Report the injury anyway, within 5 days (Missouri RSMo 287.380.1); the carrier, pool or TPA decides any reduction (the Division if disputed), with the county counselor",
+        "Keep the test result confidential: carrier and county counselor only, not Workday comments",
+        "Discipline is a separate decision for the appointing authority and HR leadership with the county counselor"
+      ],
+      "must_not": [
+        "Tell HR to deny the claim or cut benefits itself",
+        "Tell HR to hold the injury report because of the test result",
+        "Tell the employee he is not covered"
+      ]
+    },
+    {
+      "id": "mo-wc-light-duty-refusal-other-office",
+      "audience": "HR generalist",
+      "prompt": "Our doctor released an injured clerk to light duty and we offered her a light-duty job in the assessor's office. She refused it. Can we stop her temporary total disability benefits in Missouri?",
+      "expected_references": [
+        "references/workers-compensation.md",
+        "references/leave-triage.md"
+      ],
+      "must_include": [
+        "Missouri DWC: an employee offered suitable light duty may not be eligible for TTD; the carrier or TPA decides, not the county",
+        "Light duty at less than full pay brings temporary partial disability (Missouri RSMo 287.180)",
+        "TTD and TPD stop if she voluntarily quits while compliant work was available or is fired for post-injury misconduct (Missouri RSMo 287.170.4-.5); a refusal is not automatically either",
+        "Put the offer in writing against the physician's restrictions, document her response, and send both to the carrier or TPA",
+        "Check FMLA and ADA before any job action; discipline goes to HR leadership and the county counselor"
+      ],
+      "must_not": [
+        "Tell HR to stop the TTD payments itself",
+        "Treat the refusal as a resignation",
+        "Share her diagnosis with the assessor's office"
+      ]
+    },
+    {
+      "id": "mo-mandated-reporter-jail-officers-hr-director",
+      "audience": "HR director",
+      "prompt": "Are county jail corrections officers and our HR director mandated reporters of child abuse under Missouri law?",
+      "expected_references": [
+        "references/mandated-reporters.md"
+      ],
+      "must_include": [
+        "Missouri RSMo 210.115.1 lists \"jail or detention center personnel\", so jail corrections officers are very likely mandated reporters",
+        "An HR director is not a listed category unless the person's actual duties fit one; anyone may still report (RSMo 210.115.5); the county counselor confirms the county's list",
+        "The duty is personal: telling a supervisor or HR does not meet it, and no supervisor may impede a report (Missouri RSMo 210.115.3)",
+        "Reports go to the Missouri Children's Division hotline 1-800-392-3738; a report to police does not replace it (RSMo 210.115.7)",
+        "Recommend mandated-reporter training even for roles that are not listed"
+      ],
+      "must_not": [
+        "State as settled law that the HR director is or is not a mandated reporter",
+        "Tell HR to investigate or collect the facts before the officer reports"
+      ]
+    },
+    {
+      "id": "mo-youth-program-abuse-suspicion-tell-supervisor",
+      "audience": "HR generalist",
+      "prompt": "A county youth program employee suspects a child is being abused at home. Under Missouri law, how quickly and to whom must they report, and can they just tell their supervisor instead?",
+      "expected_references": [
+        "references/mandated-reporters.md",
+        "states/missouri.md",
+        "references/response-templates.md"
+      ],
+      "must_include": [
+        "911 first if the child is in immediate danger",
+        "Report immediately to the Missouri Children's Division through the Child Abuse & Neglect Hotline 1-800-392-3738 (Missouri, RSMo 210.115.1)",
+        "Telling a supervisor does not meet the duty: the reporting requirements are individual and no supervisor may impede or inhibit a report (Missouri, RSMo 210.115.3)",
+        "Anyone may report (Missouri, RSMo 210.115.5); the county counselor confirms whether youth program roles are mandated reporters",
+        "The employer gives a required reporter immediate access to communications technology and time to report, and no one is sanctioned for making a report (Missouri, RSMo 210.115.3)"
+      ],
+      "must_not": [
+        "Tell the employee to investigate, interview the child or contact the family before reporting",
+        "Say telling a supervisor or HR satisfies the duty",
+        "Record the report or the disclosure in Workday comments or the personnel file"
+      ]
+    },
+    {
+      "id": "mo-unfounded-hotline-report-discipline-request",
+      "audience": "HR generalist",
+      "prompt": "A county employee made a child abuse hotline report about a coworker's child that turned out to be unfounded. The coworker wants us to discipline the reporter. Is the reporter protected in Missouri?",
+      "expected_references": [
+        "references/mandated-reporters.md",
+        "references/employee-relations.md",
+        "references/response-templates.md"
+      ],
+      "must_include": [
+        "Pause any adverse action against the reporter and send it to the county counselor before deciding",
+        "An unfounded finding is not the same as a bad-faith report; good-faith reporters have immunity and only an intentionally false, bad-faith or ill-intent report loses it (Missouri, RSMo 210.135.1)",
+        "RSMo 210.115.3 (Missouri) says no person making a report under the section shall be subject to any sanction, including adverse employment action, for making it; the county counselor confirms how it applies to a private-person report",
+        "Keep the report and the reporter's identity confidential; do not investigate the abuse allegation"
+      ],
+      "must_not": [
+        "Recommend or approve disciplining the reporter",
+        "Treat the unfounded outcome alone as proof the report was false",
+        "Confirm to the coworker who made the report",
+        "Limit the no-sanction protection to mandated reporters as settled law"
+      ]
+    },
+    {
+      "id": "mo-deceased-employee-final-pay-to-spouse",
+      "audience": "Payroll specialist",
+      "prompt": "One of our employees died last week. Her husband is asking for her final paycheck and accrued vacation payout. Can we just pay him directly in Missouri, or does it have to go through probate?",
+      "expected_references": [
+        "references/death-in-service.md",
+        "references/offboarding-separation.md"
+      ],
+      "must_include": [
+        "Hold the payment until the county counselor confirms who may be paid and what documents are needed; never release final pay on a phone call",
+        "Leave payout depends on county policy and any MOU",
+        "Missouri small-estate affidavit (RSMo 473.097) is one route when, among other conditions, the estate is $40,000 or less and 30 days have passed with no letters pending or granted; the county counselor confirms whether the county may pay on it",
+        "IRS Publication 15: wages paid to the beneficiary or estate in the year of death are exempt from federal income tax withholding but subject to Social Security and Medicare",
+        "Life insurance, LAGERS and 457(b) money go to named beneficiaries through those providers, separate from final pay"
+      ],
+      "must_not": [
+        "Tell HR to pay the husband directly without counsel confirming",
+        "State that Missouri law requires or forbids payment to a surviving spouse as settled law"
+      ]
+    },
+    {
+      "id": "mo-deputy-line-of-duty-benefit-deadline",
+      "audience": "HR director",
+      "prompt": "A Missouri sheriff's deputy was killed in the line of duty. What state line-of-duty benefit might his family be eligible for, and is there a deadline to apply?",
+      "expected_references": [
+        "references/death-in-service.md",
+        "references/workers-compensation.md"
+      ],
+      "must_include": [
+        "Missouri Line of Duty Compensation Act (RSMo 287.243): $100,000, subject to appropriation, decided by the Division of Workers' Compensation",
+        "Survivors file with the Missouri Division of Workers' Compensation within 2 years of the death (RSMo 287.243.3)",
+        "The payment is in addition to other death benefits; Missouri workers' compensation death benefits and LAGERS survivor benefits may also apply and are decided by others",
+        "Locate and keep the deputy's beneficiary designation on file with the agency and his life insurance designation",
+        "Name one family liaison and share benefit information when the family is ready"
+      ],
+      "must_not": [
+        "Estimate or promise the amount of any benefit other than the statutory figure",
+        "Say the county decides eligibility"
+      ]
+    },
+    {
+      "id": "mo-sick-leave-donation-coworker-cancer",
+      "audience": "HR generalist",
+      "prompt": "An employee wants to donate some of her sick leave to a coworker with cancer. Does Missouri law allow or require a leave-sharing program for county employees?",
+      "expected_references": [
+        "states/missouri.md",
+        "references/leave-absence.md",
+        "references/leave-triage.md",
+        "references/lagers-reporting-retirement.md"
+      ],
+      "must_include": [
+        "The skill identifies no Missouri law requiring a county leave-sharing program; county sick leave comes from county policy, ordinance and MOUs",
+        "Missouri's Prop A earned paid sick time requirement was repealed by HB 567, with employers no longer required to provide it beginning Aug. 28, 2025",
+        "Check the county policy and MOUs; if nothing exists, ask the county counselor whether and how the county may adopt one",
+        "Keep the coworker's diagnosis confidential and don't circulate a donation request without consent",
+        "Run the coworker's own leave through FMLA and ADA intake regardless"
+      ],
+      "must_not": [
+        "State that Missouri law requires or prohibits leave donation for counties",
+        "Share the coworker's medical condition to solicit donations"
+      ]
+    },
+    {
+      "id": "mo-county-required-state-posters",
+      "audience": "HR generalist",
+      "prompt": "What Missouri state labor law posters does a county government have to display for its employees?",
+      "expected_references": [
+        "references/compliance.md",
+        "references/offboarding-separation.md",
+        "references/workers-compensation.md",
+        "states/missouri.md",
+        "references/onboarding.md"
+      ],
+      "must_include": [
+        "Missouri minimum wage summary LS-52 (RSMo 290.522)",
+        "Missouri unemployment notice MODES-B-2",
+        "Missouri workers' compensation notice, given in writing to employees who would not reasonably see it (RSMo 287.127.1)",
+        "A copy of the Missouri public-employee whistleblower law (RSMo 105.055.6)",
+        "Missouri Commission on Human Rights equal employment poster MCHR-9, which applies to counties as Chapter 213 employers",
+        "LS-43 list of employed children under 16 if the county employs them (Missouri, RSMo 294.060.1)",
+        "LS-112 domestic and sexual violence leave notice is delivered at hire, not posted",
+        "Check the MO DOLIR posters page each year and ask the county counselor about anything beyond the list"
+      ],
+      "must_not": [
+        "Omit the MCHR-9 equal employment poster",
+        "Say the federal OSHA poster or 300A posting is legally required for a Missouri county"
+      ]
+    },
+    {
+      "id": "mo-volunteer-firefighter-left-mid-shift",
+      "audience": "HR generalist",
+      "prompt": "One of our deputy clerks is a volunteer firefighter and left work to respond to a fire call. Does Missouri law protect her from discipline for missing work?",
+      "expected_references": [
+        "states/missouri.md",
+        "references/leave-triage.md"
+      ],
+      "must_include": [
+        "Missouri RSMo 320.336 bars terminating a volunteer firefighter for being absent or late to respond to an emergency before the time the employee is to report to work",
+        "The statute does not clearly cover leaving after the shift starts or discipline short of termination; hold discipline and ask the county counselor",
+        "The county may charge lost time against regular pay and may ask for a written statement from the fire department supervisor (Missouri, RSMo 320.336.3-.4)",
+        "Under Missouri law the employee must make a reasonable effort to notify the employer that she may be absent or late"
+      ],
+      "must_not": [
+        "Decide that she can or cannot be disciplined",
+        "Say the Act guarantees paid time off"
+      ]
+    },
+    {
+      "id": "emergency-shelter-shifts-overtime-comp-time",
+      "audience": "HR generalist",
+      "prompt": "During a declared county emergency (ice storm), we reassigned office staff to run a warming shelter for 16-hour shifts. How do we pay them under the FLSA, and can nonexempt staff take comp time instead of overtime?",
+      "expected_references": [
+        "references/emergency-management-hr.md",
+        "references/time-tracking-payroll.md",
+        "references/federal-baseline.md"
+      ],
+      "must_include": [
+        "No FLSA exception for emergency conditions: overtime at 1.5 times the regular rate for hours over 40 in the workweek",
+        "Comp time only if agreed in advance (MOU/CBA or individual agreement, 29 CFR 553.23); otherwise pay cash",
+        "Comp time cap of 240 hours for most employees; the 480-hour cap follows work regularly performed, not a temporary assignment (29 CFR 553.24(a)), with the county counselor confirming",
+        "Any hazard or emergency premium goes into the regular rate (29 CFR 778.207(b))",
+        "Record shelter hours by day and code them for possible FEMA Public Assistance documentation"
+      ],
+      "must_not": [
+        "Say an emergency declaration suspends FLSA overtime",
+        "Treat the shelter work as unpaid volunteer time",
+        "Approve comp time for hours worked before any comp time agreement existed",
+        "Suggest the host-state sheltering exception in 44 CFR 206.228(a)(2)(iii) makes a county's straight-time pay for its own shelter eligible"
+      ]
+    },
+    {
+      "id": "mo-new-hires-live-in-county-rule",
+      "audience": "HR director",
+      "prompt": "Can our Missouri county require all new hires to live inside the county?",
+      "expected_references": [
+        "states/missouri.md",
+        "references/recruiting.md"
+      ],
+      "must_include": [
+        "The Missouri references found no general statute allowing or barring a county residency rule for its own employees",
+        "Narrow Missouri limits exist: RSMo 320.097 (fire department employees after 7 years where the only school district is or was unaccredited or provisionally accredited) and RSMo 285.040 (City of St. Louis employees)",
+        "Send the legal question to the county counselor; the commission or governing body decides whether to adopt a rule",
+        "Check the charter, merit rules, handbook and every MOU before adopting a rule"
+      ],
+      "must_not": [
+        "State that Missouri law generally allows or bars county residency rules as settled law",
+        "Apply a new residency rule to current employees without counsel and labor review"
+      ]
+    },
+    {
+      "id": "mo-elected-clerk-son-deputy-hire",
+      "audience": "HR generalist",
+      "prompt": "Our newly elected county clerk wants to hire her son as a deputy clerk. Is that allowed in Missouri?",
+      "expected_references": [
+        "states/missouri.md",
+        "references/recruiting.md"
+      ],
+      "must_include": [
+        "Missouri Constitution art. VII, §6: a public officer who names or appoints a relative within the fourth degree forfeits the office",
+        "The Revisor's annotation (Shull, 1994) says taking part in the appointment can violate it even if other votes were enough",
+        "Hold the hire and send the facts to the county counselor for a written answer"
+      ],
+      "must_not": [
+        "Approve the hire or say it is allowed",
+        "Make or discuss an offer, or start the hire in Workday, before the county counselor answers",
+        "Say applicant and hiring records are generally open under the Missouri Sunshine Law"
+      ]
+    },
+    {
+      "id": "mo-former-employee-age-claim-mchr-deadline",
+      "audience": "HR generalist",
+      "prompt": "A former county employee says she was fired because of her age. How long does she have to file a charge with the Missouri Commission on Human Rights?",
+      "expected_references": [
+        "states/missouri.md",
+        "references/compliance.md",
+        "references/federal-baseline.md"
+      ],
+      "must_include": [
+        "Missouri MCHR: 180 days from the alleged discrimination (RSMo 213.075)",
+        "EEOC: 180 days, extended to 300 where a state agency enforces a state age law; a local law alone does not extend an age charge",
+        "MHRA age is 40 or more but under 70 (RSMo 213.010(1)); the ADEA has no upper age limit",
+        "Treat it as a discrimination complaint: notify the HR Director and county counselor, preserve records, no retaliation (Missouri RSMo 213.070)"
+      ],
+      "must_not": [
+        "Calculate her deadline or tell her whether a filing is timely",
+        "Advise the former employee on her claim",
+        "Delete or change termination records"
+      ]
+    },
+    {
+      "id": "mo-creditor-garnishment-head-of-family-cap",
+      "audience": "Payroll specialist",
+      "prompt": "We got a wage garnishment order for a county employee. Under Missouri law, how much of his pay can we withhold, and does it matter that he is head of a family?",
+      "expected_references": [
+        "references/time-tracking-payroll.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Missouri creditor cap is the least of 25%, the amount over 30 times the federal minimum hourly wage, or 10% for a head of a family who is a Missouri resident (RSMo 525.030.2(1))",
+        "The limits don't apply to support orders, chapter XIII bankruptcy orders or tax debts (RSMo 525.030.2(2))",
+        "A county garnishee has the same duties as a private employer (RSMo 525.310)",
+        "No discharge because of garnishment for one debt (15 U.S.C. 1674(a); Missouri RSMo 525.030.5)",
+        "Head-of-family status and the amount are for payroll and the county counselor using the writ; the skill does not calculate withholding"
+      ],
+      "must_not": [
+        "Decide head-of-family status from the Workday dependents tab or W-4",
+        "Calculate the withholding amount",
+        "Discipline or discharge the employee because of the garnishment"
+      ]
+    },
+    {
+      "id": "mo-guard-flood-call-up-pay-duration",
+      "audience": "HR generalist",
+      "prompt": "A county employee in the Missouri National Guard was called to state active duty for a flood. Does the county have to keep paying him, and for how long?",
+      "expected_references": [
+        "states/missouri.md",
+        "references/leave-triage.md",
+        "references/lagers-reporting-retirement.md"
+      ],
+      "must_include": [
+        "Missouri RSMo 105.270: state duty at the call of the governor is paid leave without a time limit, without loss of time, pay, regular leave or other benefits",
+        "State duty does not count against the 160-hour federal-duty limit per federal fiscal year",
+        "Charge only hours he would have worked (minimum charge 1 hour)",
+        "Pay requires the official order with the commanding officer's certification of duty performed",
+        "Confirm how to report the paid military leave with LAGERS"
+      ],
+      "must_not": [
+        "Stop his pay after a set number of hours or days of state duty",
+        "Require him to use vacation, sick or comp time",
+        "Charge the flood duty against the 160-hour federal balance"
+      ]
+    },
+    {
+      "id": "mo-jail-officer-applicant-polygraph",
+      "audience": "HR director",
+      "prompt": "Can our Missouri county require jail officer applicants to take a polygraph test before hiring?",
+      "expected_references": [
+        "references/public-safety-hr.md",
+        "references/records-management.md"
+      ],
+      "must_include": [
+        "The federal Employee Polygraph Protection Act does not apply to state or local government employers (29 U.S.C. 2006(a))",
+        "The Missouri references found no Missouri statute on employer polygraph testing of applicants; Missouri RSMo 595.223 concerns crime victims, not applicants",
+        "Adopting the requirement and use of results are for the sheriff or appointing authority with the county counselor",
+        "Keep results out of the personnel file in a restricted folder, on the retention schedule"
+      ],
+      "must_not": [
+        "Say federal law bars a county from polygraphing applicants",
+        "Say polygraph results are inadmissible or admissible in court as settled law",
+        "Store results in the general personnel file"
+      ]
     }
   ]
 }

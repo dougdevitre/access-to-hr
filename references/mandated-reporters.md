@@ -52,8 +52,11 @@ The duty basics, Missouri only:
   required to report pursuant to subsection 1 of this section has immediate and unrestricted
   access to communications technology necessary to make an immediate report and is temporarily
   relieved of other work duties for such time as is required to make any report required under
-  subsection 1 of this section." The same subsection bars "any sanction, including any adverse
-  employment action, for making such report." (RSMo 210.115.3)
+  subsection 1 of this section." The same subsection says: "No person making a report under
+  this section shall be subject to any sanction, including any adverse employment action, for
+  making such report." (RSMo 210.115.3, Missouri). The words reach any "person making a report
+  under this section", not only required reporters; ask the county counselor how they apply
+  to an employee who reported as a private person under RSMo 210.115.5.
 - **Anyone may report.** Under RSMo 210.115.5, "any other person may report" when they have
   reasonable cause to suspect abuse or neglect.
 - **Good-faith immunity:** a person "complying with the provisions of sections 210.110 to

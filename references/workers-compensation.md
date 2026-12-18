@@ -39,6 +39,14 @@ and leave side; WC is managed externally.
 - Exceptions (Missouri): the forfeiture does not apply when the employee was directly ordered by the employer to participate, was paid wages or travel expenses while participating, or was hurt on the employer's premises due to an unsafe condition, where the employer knew of the unsafe condition and of the employee's participation and failed to curtail the activity or cure the condition (RSMo 287.120.7(1)-(3))
 - For HR (Missouri): report an injury at a county picnic, softball game or other employee event to the carrier, pool or TPA like any other injury, with neutral facts: who sponsored it, whether a supervisor ordered attendance, whether the employee was on paid time or had travel paid, and where it happened. Whether the forfeiture applies is for the carrier, pool or TPA (and the Division if disputed), with the county counselor; don't tell the employee it is or isn't covered
 
+### Safety Rules, Alcohol and Drugs (Missouri)
+
+- Safety rules (Missouri): where the injury is caused by the employee's failure to use safety devices the employer provided, or to obey a reasonable safety rule the employer adopted, compensation is "reduced at least twenty-five but not more than fifty percent", but only if the employee had actual knowledge of the rule and the employer had, before the injury, made a reasonable effort to get employees to use the devices and follow the rule (RSMo 287.120.5)
+- Alcohol or drugs (Missouri): where the employee fails to obey an employer rule or policy on a drug-free workplace or on alcohol or nonprescribed controlled drugs in the workplace, compensation is "reduced fifty percent if the injury was sustained in conjunction with the use of alcohol or nonprescribed controlled drugs"; if that use in violation of the rule or policy "is the proximate cause of the injury", benefits for death or disability are forfeited (RSMo 287.120.6(1)-(2))
+- Alcohol tests and refusals (Missouri): a blood alcohol level that is legal intoxication under Missouri law creates a rebuttable presumption that the alcohol was the proximate cause of the injury, which can be rebutted by a preponderance of the evidence. Refusing an alcohol or drug test at the employer's request forfeits benefits if the employer had sufficient cause to suspect use or its policy clearly authorizes post-injury testing (RSMo 287.120.6(3))
+- Drug tests (Missouri): a positive test for a nonprescribed controlled drug creates a rebuttable presumption that the drug was in the employee's system at the time and that the injury was sustained in conjunction with its use only if the initial test was given within 24 hours of the accident or injury, the employee got notice of the results within 14 calendar days of the insurer or group self-insurer receiving actual notice of the confirmatory test results, the employee had a chance at a second test on the original sample, and the result was confirmed by mass spectrometry (RSMo 287.120.6(4))
+- For HR (Missouri): these reductions turn on the county's written policy, what employees were told, and how the test was done. Report the injury on time anyway (RSMo 287.380.1), give the policy, the employee's acknowledgment and the testing records to the carrier, pool or TPA and the county counselor only, and keep test results out of Workday comments and the general personnel file. Whether a reduction or forfeiture applies is for the carrier, pool or TPA (and the Division if disputed), with the county counselor; don't tell the employee benefits are cut. Any discipline is a separate decision for the appointing authority and HR leadership with the county counselor
+
 ### Employer Options
 
 Every employer subject to Chapter 287 must insure its entire WC liability — through an authorized carrier, by self-insuring after satisfying the Division of its ability to do so, or as part of a group of employers that pool their liabilities (RSMo 287.280.1). Three or more political subdivisions may also form a joint entity to provide insurance (RSMo 537.620). County governments typically use one of:
@@ -88,6 +96,13 @@ provider" (RSMo 287.140.10), and an employee who wants a different provider may 
 his own expense" (RSMo 287.140.1). The same subsection says the employer "shall provide" the
 treatment "as may reasonably be required after the injury or disability, to cure and relieve
 from the effects of the injury" (RSMo 287.140.1).
+
+If the care is being furnished so that there is "reasonable ground for believing that the life,
+health, or recovery of the employee is endangered thereby", the Division or the Labor and
+Industrial Relations Commission "may order a change in the physician, surgeon, hospital or other
+requirement" (Missouri, RSMo 287.140.2). In practice, an employee who wants a different authorized
+provider asks the carrier, pool or TPA first; if his concern is that the care is endangering his
+recovery, the Division or the Commission decides whether to order a change. HR doesn't decide it.
 
 The Missouri Revisor of Statutes' case note to RSMo 287.140 reports one case where the employer
 was held liable for providers the employee chose: "Employer is liable for medical expenses
@@ -168,6 +183,7 @@ Workday does not manage WC claims, but HR uses Workday to track the absence.
 - Rate: **66.67% of employee's average weekly wage (AWW)** — by statute, 66 2/3% of average weekly earnings as of the date of injury (RSMo 287.170.1(4)), for up to 400 weeks
 - AWW for hourly/daily/piece-rate workers is calculated from the last 13 calendar weeks before the injury week; salaried workers use the weekly salary, monthly salary × 12 / 52, or annual salary / 52 (RSMo 287.250). An hourly employee who worked fewer than 13 weeks is averaged over the weeks actually employed (287.250.1). For part-time employees, PPD, PTD and death benefits are based on a comparable full-time employee's wage, never less than 30 hours/week (RSMo 287.250.3)
 - TTD begins on the 4th day of disability (3-day waiting period): no compensation for the first three days or less of disability (days the employer is open for business); if disability exceeds 14 days, the first 3 days are also paid retroactively (RSMo 287.160.1)
+- No credit for wages (Missouri): "The employer shall not be entitled to credit for wages or such pay benefits paid to the employee or his dependents on account of the injury or death except as provided in section 287.270" (RSMo 287.160.5). Before payroll offsets salary or leave against TTD, or tries to recover pay paid during a WC absence, confirm the plan with the carrier and the county counselor
 - TTD maximum is 105% of the state average weekly wage (RSMo 287.170), with a $40/week minimum; DWC publishes the resulting dollar maximum annually, and the rate in effect on the date of injury applies: **$1,294.71/week for injuries July 1, 2026 – June 30, 2027** (DWC Form WC-110)
 
 ### Permanent Partial Disability (PPD)
@@ -324,6 +340,7 @@ Checked 2026-12-17.
 - Missouri RSMo 287.127 (required employer notice), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.127
 - Missouri RSMo 287.140 (medical treatment, employer selects provider; Revisor's case note on Sheehan v. Springfield Seed and Floral), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.140
 - Missouri RSMo 287.160 (waiting period), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.160
+- Missouri RSMo 287.270 (benefits from other sources no bar to compensation), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=287.270
 - Missouri RSMo 287.170 (temporary total disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.170
 - Missouri RSMo 287.180 (temporary partial disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.180
 - Missouri RSMo 287.190 (permanent partial disability), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.190

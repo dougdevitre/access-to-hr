@@ -5,6 +5,37 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Missouri answer audit, round 6
+- 21 more realistic Missouri county HR questions (workers' compensation, mandated reporters,
+  death in service, posters, residency, nepotism, garnishment, National Guard, polygraphs and
+  others) were answered from the skill alone. Each answer was graded against primary sources and
+  re-checked by a second reviewer. No answer stated wrong law. Twelve were correct, two missed
+  something critical and seven had smaller gaps; all are now filled.
+- **Missing critical, now covered:**
+  - Missouri workers' compensation safety-rule and alcohol/drug reductions:
+    - the 25 to 50 percent reduction for violating a safety rule (RSMo 287.120.5);
+    - the 50 percent reduction or forfeiture under a drug-free workplace policy (287.120.6(1)-(2));
+    - the alcohol presumption and test refusal (287.120.6(3));
+    - the four conditions for the drug-test presumption (287.120.6(4)).
+    These are in references/workers-compensation.md.
+  - The Missouri equal employment poster "Discrimination in Employment (MCHR-9)", and the LS-43
+    youth employment list where a county employs children under 16 (RSMo 294.060.1). These are in
+    references/compliance.md.
+- **Gaps filled:**
+  - The Division or Commission may order a change of provider when care endangers recovery
+    (RSMo 287.140.2).
+  - The employer gets no credit for wages paid on account of an injury (RSMo 287.160.5).
+  - The RSMo 210.115.3 bar on sanctions reaches "any person making a report", not only required
+    reporters.
+  - The Missouri small-estate affidavit for a deceased employee's final pay (RSMo 473.097.1).
+  - The FEMA host-state sheltering exception does not cover a county sheltering its own
+    residents (44 CFR 206.202(f)(1)).
+  - Missouri residency rules: no general statute was found, and the narrow limits that do exist
+    are listed (RSMo 320.097.2 for fire departments, 285.040.2 for the City of St. Louis).
+- **New facts (13)** and **21 eval cases** (evals/cases.json now holds 229 after merging main).
+- **Counsel briefing:** counts updated (50 Missouri open questions, 674 facts, 129 CHECK
+  LOCALLY items, 18 `unclear` open questions). County residency rules were added to group 5,
+  and the discipline templates' open-or-closed record questions point to group 2.
 ### Offboarding checklists by separation type, separation confirmation and resignation acknowledgment (backlog #31)
 - **Checklists by separation type.** references/offboarding-separation.md replaces its single
   Before/On/After checklist with "Separation Checklists by Type": a core checklist for every
