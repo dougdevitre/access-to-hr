@@ -1,0 +1,11 @@
+{
+  "name": "workday-county-hr-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "eval": "node scripts/run-evals.mjs"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^1.22.0"
+  }
+}

@@ -132,7 +132,7 @@ Run the same checks locally:
 ```bash
 python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr   # needs: pip install pyyaml
 python3 .github/scripts/check-skill-references.py .
-node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, fact-index, eval, eval-gate and zip-build tests
+node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, fact-index, eval, eval-gate, eval-runner, counsel-packet and zip-build tests
 node scripts/check-facts.mjs                  # fact ledger: in date, values present
 node scripts/check-mo-labels.mjs              # Missouri-only law is labelled Missouri
 node scripts/scan-unledgered.mjs              # no legal number outside the ledger

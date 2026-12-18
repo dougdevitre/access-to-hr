@@ -1,0 +1,114 @@
+name: Eval run
+
+# Runs the automated eval runner (scripts/run-evals.mjs, see evals/runner.md)
+# on demand. It answers every selected eval with the skill loaded and grades
+# each run with a model, then uploads the results and transcripts as an
+# artifact. It never commits or pushes: a person downloads the results,
+# spot-checks the grades (evals/rubric.md, "Spot-checks"), and commits
+# evals/results/<version>.json in a pull request.
+#
+# Every run spends money on the Claude API. Run the runner with --dry-run on
+# your own machine first to see the number of calls and a rough cost.
+#
+# Needs the ANTHROPIC_API_KEY repository secret (Settings > Secrets and
+# variables > Actions). The key is passed to the runner through the
+# environment only and is never printed.
+on:
+  workflow_dispatch:
+    inputs:
+      set:
+        description: "What to run: evals (the release-gate set) or cases (evals/cases.json)"
+        type: choice
+        options: [evals, cases]
+        default: evals
+      version:
+        description: "Release version for a full evals run, e.g. v2027.1.0 (required for a full evals run)"
+        type: string
+        required: false
+      ids:
+        description: "Optional: only these ids or names, comma-separated (a partial run; never written to evals/results/)"
+        type: string
+        required: false
+      model:
+        description: "Optional: model ID for answers and grades (default: the runner's default)"
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eval-run-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    name: Run and grade the evals
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "22"
+
+      - name: Install the Claude API SDK
+        run: npm ci
+
+      - name: Check the API key secret is set
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::error::The ANTHROPIC_API_KEY repository secret is empty or missing. Add it under Settings > Secrets and variables > Actions, then run this workflow again."
+            exit 1
+          fi
+
+      # Inputs reach the script through environment variables, never pasted
+      # into the shell command, and are checked before use.
+      - name: Run the evals
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SET: ${{ inputs.set }}
+          VERSION: ${{ inputs.version }}
+          IDS: ${{ inputs.ids }}
+          MODEL: ${{ inputs.model }}
+        run: |
+          set -o pipefail
+          args=(--set "$SET")
+          if [ -n "$VERSION" ]; then
+            if ! [[ "$VERSION" =~ ^v[0-9]{4}\.[0-9]{1,2}\.[0-9]+$ ]]; then
+              echo "::error::version must look like v2027.1.0"
+              exit 1
+            fi
+            args+=(--version "$VERSION")
+          fi
+          if [ -n "$IDS" ]; then
+            if ! [[ "$IDS" =~ ^[A-Za-z0-9,._\ -]+$ ]]; then
+              echo "::error::ids may hold only letters, digits, commas, dots, dashes and underscores"
+              exit 1
+            fi
+            args+=(--ids "$IDS")
+          fi
+          if [ -n "$MODEL" ]; then
+            if ! [[ "$MODEL" =~ ^[A-Za-z0-9._:-]+$ ]]; then
+              echo "::error::model must be a model ID"
+              exit 1
+            fi
+            args+=(--model "$MODEL")
+          fi
+          node scripts/run-evals.mjs "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload results and transcripts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: eval-run-${{ github.run_id }}
+          path: |
+            evals/results/${{ inputs.version }}.json
+            evals/runs/
+          if-no-files-found: warn
+          retention-days: 30

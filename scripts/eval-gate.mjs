@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // eval-gate.mjs — eval score baseline, rubric checks and release gate (backlog #80).
 //
-// There is no automated eval runner: a maintainer (by hand, or with a model
-// grader and human spot-checks) grades every eval in evals/evals.json and
+// A maintainer grades every eval in evals/evals.json (by hand, or with
+// scripts/run-evals.mjs and human spot-checks; see evals/runner.md) and
 // records the result in evals/results/<version>.json. This script turns that
 // record into a baseline and decides whether a release may ship.
 //
