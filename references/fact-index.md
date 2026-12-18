@@ -607,9 +607,9 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | adea-age-limits-631-623j | There is no upper age limit: the ADEA protects individuals who are at least 40 years of age (29 U.S.C. 631(a)) | https://www.govinfo.gov/link/uscode/29/631?link-type=html | 2026-12-18 |
 | adea-applies-regardless-size | the 20-employee threshold does not apply | https://www.eeoc.gov/coverage-state-and-local-governments | 2026-12-17 |
 | eeo4-100-employees | 100+ employees | https://www.eeoc.gov/data/eeo-data-collections | 2026-12-17 |
-| eeo4-biennial | collection. Confirm status at eeoc.gov before running any self-identification campaign | https://www.eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements | 2026-12-17 |
-| eeo4-instruction-booklet | EEO-4 instruction booklet and snapshot date: the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report (29 CFR 1602.32), effective 60 days after Federal Register publication. The EEOC had not opened a 2025 EEO-4 collection, and no new booklet or snapshot date is expected. Keep prior EEO-4 data and check any state, local or grant demographic reporting duties | https://www.eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements | 2026-12-17 |
-| eeo4-rescission-keeps-records | the final rule does not authorize or require the destruction of any record | https://www.eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements | 2026-12-17 |
+| eeo4-biennial | collection. Confirm status at eeoc.gov before running any self-identification campaign | https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25183.htm | 2026-12-18 |
+| eeo4-instruction-booklet | EEO-4 instruction booklet and snapshot date: the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report (29 CFR 1602.32), effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958). The EEOC had not opened a 2025 EEO-4 collection, and no new booklet or snapshot date is expected. Keep prior EEO-4 data and check any state, local or grant demographic reporting duties | https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25183.htm | 2026-12-18 |
+| eeo4-rescission-keeps-records | the final rule does not authorize or require the destruction of any record | https://www.eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements | 2026-12-18 |
 | fmla-designation-notice-5-days | Within 5 business days of having enough information | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-18 |
 | fmla-eligibility-notice-5-days | Within 5 business days | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-18 |
 | fmla-general-notice | FMLA general notice must be posted and given to new hires if there is no handbook | https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=300&year=mostrecent | 2026-12-17 |
@@ -874,7 +874,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | Federal (US) fact | Value | Source | Verified |
 |---|---|---|---|
 | ada-pre-offer-limits | only after a conditional offer (29 CFR 1630.13–1630.14) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/pdf/CFR-2025-title29-vol4-sec1630-14.pdf | 2026-12-17 |
-| eeoc-ugesp-rescission-30-days | effective 30 days after Federal Register publication; it kept the recordkeeping provisions | https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures | 2026-12-17 |
+| eeoc-ugesp-rescission-30-days | effective 30 days after Federal Register publication; it kept the recordkeeping provisions | https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures | 2026-12-18 |
 | fcra-disclosure-authorization | Give a stand-alone written FCRA disclosure and get the applicant's signed authorization before ordering the check | https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm | 2026-12-17 |
 | four-fifths-rule | four-fifths rule | https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol4/xml/CFR-2024-title29-vol4-sec1607-4.xml | 2026-12-17 |
 | prea-adult-jail-hiring-checks-115-17 | makes its best efforts to contact all prior institutional employers | https://www.govinfo.gov/link/cfr/28/115?sectionnum=17&year=mostrecent | 2026-12-18 |
@@ -987,7 +987,7 @@ Industry practice, plan design, vendor facts and nonprofit hotlines.
 
 | Practice fact | Value | Source | Verified |
 |---|---|---|---|
-| eeo4-no-observation | Do not assign race or ethnicity based on observation in Workday | https://www.eeoc.gov/newsroom/eeoc-rescinds-annual-race-and-sex-reporting-requirements | 2026-12-17 |
+| eeo4-no-observation | Do not assign race or ethnicity based on observation in Workday | https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25183.htm | 2026-12-18 |
 
 ### Practice: HR KPIs and metrics (references/hr-kpi-baseline.md)
 

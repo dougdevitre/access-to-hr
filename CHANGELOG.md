@@ -5,6 +5,11 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Event-driven fact checks (EEO-4 date, POST CLEE rollover, UGESP status)
+- **EEO-4 rescission now has a date.** The EEOC's final rule removing the EEO-1 to EEO-6 reports was published Dec. 11, 2026 (91 FR 81958, FR Doc. 2026-25183) and states "This final rule is effective February 9, 2027." Every place that said "effective 60 days after Federal Register publication" now gives that date: SKILL.md, compliance, dei-pay-equity, hr-communications, hr-director-playbook and recruiting. Seven EEO-4 facts were re-read against the Federal Register text on govinfo.gov, and their recheck date moved to 2027-02-10. That is when the "until the rule takes effect" wording and the 29 CFR 1602.30 / 1602.32 statements need revising.
+- **Missouri POST continuing education (CLEE).** POST had not posted 2027 requirements as of 2026-12-18. public-safety-hr now labels the 24-hour figures as the most recent period POST has published (2026). It notes that RSMo 590.050.1 does not itself set the annual hour total. It adds POST's March 15, 2027 deadline to show 2026 compliance, after which a license may be made inactive at the Director's discretion. It keeps the statutory trafficking hours that begin in 2027. The rule text (11 CSR 75-15) was not read because its host is blocked. Recheck 2027-02-15.
+- **UGESP rescission:** no Federal Register publication was found in the issues from Dec. 8 to 17, 2026, so the "30 days after publication" wording stays. The fact's match strings were split so each one sits on a single line.
+
 ### Counsel briefing
 - **`counsel-review/BRIEFING.md`:** a short cover note (about two printed pages) for the county counselor. It covers:
   - what has and has not been verified;
