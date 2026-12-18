@@ -36,34 +36,159 @@ the reason documented accurately.
 
 ---
 
-## Separation Checklist
+## Separation Checklists by Type
 
-### Before the Last Day
+Run the core checklist for every separation, then add the steps for its type. Each step names
+one owner; HR keeps the completed checklist with the separation documents. The
+"Done (date, initials)" column is the completion record the Offboarding KPIs below are
+measured from.
 
-1. Confirm separation type, last day worked and effective termination date
-2. Involuntary: confirm counsel review and that every civil service/MOU step is documented
-3. Notify payroll of the date and any leave payout
-4. Notify benefits administration (COBRA, retirement, life insurance)
-5. Schedule return of county property (keys, badge, laptop, phone, vehicle, uniforms, weapons)
-6. Schedule access removal with IT for the end of the last shift
+> **Decision belongs to leadership.** These checklists carry out a separation that has
+  already been decided. Whether to terminate, who is selected in a reduction in force, whether
+  an absence is job abandonment, and whether to accept a resignation early or let an employee
+  withdraw one are decided by the appointing authority with HR leadership and the county
+  counselor, under civil service rules, county policy and the MOU. The skill explains the
+  process; it does not make those decisions.
 
-### On the Last Day
+**Owners:**
 
-1. Collect property; document what was returned
-2. IT disables network, email, building and Workday access
-3. Deliver final pay or the date it will be paid
-4. Provide benefits continuation information
-5. Exit interview (voluntary separations) — see "Exit Interviews" below
+| Owner | Covers |
+|---|---|
+| HR | HR Partner or HR Director; HRIS for Workday steps and the Workday account |
+| Payroll | Final time, final pay, leave payout, deductions, retirement wage reporting |
+| Benefits | Benefits end dates, COBRA event, life insurance, retirement and deferred compensation notices |
+| IT | Email, network and county systems |
+| Facilities | Building badges, keys, county property collection with the department |
+| Finance | Purchasing cards, fuel cards, county accounts, unemployment billing |
+| Agency terminal coordinator | Criminal justice systems access (law enforcement agencies only) |
 
-### After the Last Day
+### Core Checklist (Every Separation)
 
-1. Process termination in Workday (below)
-2. Confirm final paycheck and leave payout were correct
-3. Confirm COBRA notice was issued on time (see references/benefits.md)
-4. Report the separation to LAGERS (Missouri) or other retirement plan as required (Missouri: final wages for the month paid, member status change; see references/lagers-reporting-retirement.md)
-5. File separation documents in the personnel file
-6. Remove from security groups (see references/system-administration.md)
-7. Missouri peace officers (deputies and other licensed officers): the sheriff or agency head notifies Missouri POST of every departure, including a resignation during an investigation; see references/public-safety-hr.md, "Missouri: POST Notice When an Officer Leaves"
+| # | Step | Owner | Done (date, initials) |
+|---|---|---|---|
+| **Before the last day** | | | |
+| C1 | Confirm the separation type, last day worked and effective termination date, in writing | HR | |
+| C2 | Start the Terminate Employee business process with an accurate reason code ("Workday — Terminate Employee" below); future-dated is fine | HR | |
+| C3 | Final time entered and approved; final pay date and any leave payout confirmed against "Final Pay" and "Leave Payout" below, county policy and the MOU | Payroll | |
+| C4 | Benefits end dates confirmed; COBRA qualifying event reported to the plan administrator; life insurance, retirement plan and deferred compensation notified as each plan requires | Benefits | |
+| C5 | County property listed (keys, badge, laptop, phone, vehicle, uniforms, weapons) and return arranged with the department | Facilities | |
+| C6 | Access removal scheduled for the end of the last shift: network, email and county systems (the Workday account ends with the Terminate Employee business process, C2 and C10b) | IT | |
+| C7 | Purchasing and fuel cards scheduled for cancellation on the last day | Finance | |
+| C8 | Law enforcement only: criminal justice systems access scheduled for removal immediately at separation | Agency terminal coordinator | |
+| **On the last day** | | | |
+| C9 | Property collected; what was returned and what was not is documented | Facilities | |
+| C10a | Network, email and county systems access disabled | IT | |
+| C10b | Workday account inactive at the termination effective date | HR | |
+| C10c | Building badges and keys deactivated or collected | Facilities | |
+| C10d | Law enforcement only: criminal justice systems access removed | Agency terminal coordinator | |
+| C11a | Final pay delivered, or the date it will be paid given to HR in writing for the separation letter | Payroll | |
+| C11b | Separation letter given (see "Letters" below) | HR | |
+| C12 | Exit interview offered (voluntary separations; see "Exit Interviews" below) | HR | |
+| **After the last day** | | | |
+| C13 | Confirm the Workday subprocesses completed: open the Terminate Employee business process and check that every subprocess and to-do it started is complete, including the benefits end dates and COBRA event the termination often triggers automatically, and that the pay through date matches what payroll confirmed. Subprocess and to-do names vary by tenant `[CHECK LOCALLY: the subprocesses and to-dos in your tenant's Terminate Employee business process]` | HR | |
+| C14 | Confirm no active access: the worker does not appear on the terminated-users-with-active-access report (`RPT-07`, references/report-catalog.md); security groups removed (references/system-administration.md) | IT | |
+| C15 | Confirm the final paycheck and any leave payout were correct; record any correction in the payroll correction log | Payroll | |
+| C16 | Confirm the COBRA notice was issued on time (references/benefits.md) | Benefits | |
+| C17 | Report the separation to the retirement plan as required (Missouri: LAGERS final wages for the month paid, member status change; see references/lagers-reporting-retirement.md) | Payroll | |
+| C18 | If the employee had a child-support withholding order, notify the agency as "Final Pay" below says | Payroll | |
+| C19 | Missouri peace officers (deputies and other licensed officers): the sheriff or agency head notifies Missouri POST of every departure, including a resignation during an investigation; HR supplies dates and records. See references/public-safety-hr.md, "Missouri: POST Notice When an Officer Leaves" | HR | |
+| C20 | Separation documents filed in the personnel file; the completed checklist kept with them | HR | |
+
+### Resignation
+
+| # | Step | Owner | Done (date, initials) |
+|---|---|---|---|
+| R1 | Written resignation received and attached in Workday; receipt and last day acknowledged in writing (templates/resignation-acknowledgment.md). A resignation tied to an investigation, discipline or a complaint goes to HR leadership and the county counselor first; see R6 | HR | |
+| R2 | If the employee asks to leave earlier than the notice date, or to withdraw the resignation, route it to the appointing authority and HR leadership; the decision follows county policy and the MOU `[CHECK LOCALLY: resignation acceptance and rescission rules in county policy and each MOU]` | HR | |
+| R3 | Rehire eligibility set per policy, with the reason documented when "No" | HR | |
+| R4 | Final pay timing for a resignation checked ("Final Pay" below; Missouri: no specific Missouri deadline for a resignation; whether the final-pay statute reaches counties is the county counselor's position) | Payroll | |
+| R5 | Separation benefits information letter or separation confirmation letter sent (see "Letters" below) | HR | |
+| R6 | Law enforcement: a resignation does not end the Missouri POST notice duty or decide whether an open investigation continues; the sheriff decides with the county counselor (references/public-safety-hr.md) | HR | |
+
+### Retirement
+
+| # | Step | Owner | Done (date, initials) |
+|---|---|---|---|
+| T1 | Written notice received; last day and intended retirement start confirmed in writing | HR | |
+| T2 | Retirement plan contact given; HR never estimates a benefit. Missouri: follow the LAGERS retirement timeline, owners and employee checklist in references/lagers-reporting-retirement.md | Benefits | |
+| T3 | Wage and employment verification requests from the retirement plan answered promptly | Benefits | |
+| T4 | Leave payout calculated under county policy and the MOU; Missouri: whether the payout is reportable to LAGERS confirmed with LAGERS (references/lagers-reporting-retirement.md) | Payroll | |
+| T5 | Retiree health or other post-retirement benefits explained, if the county offers any `[CHECK LOCALLY: county retiree health policy, ordinance or MOU]` | Benefits | |
+| T6 | Termination reason set to the tenant's retirement reason code | HR | |
+
+### Involuntary Separation (Performance or Conduct)
+
+| # | Step | Owner | Done (date, initials) |
+|---|---|---|---|
+| I1 | Decision record on file: the appointing authority decided with HR leadership and the county counselor, and every civil service and MOU step is documented | HR | |
+| I2 | Pre-termination notice and opportunity to respond given where required (see "Government note" above; templates/discipline-pre-disciplinary-notice.md) | HR | |
+| I3 | County counselor reviewed the separation before the effective date, including any withholding order ("Final Pay" below) and any separation agreement ("Separation and Release Agreements" below) | HR | |
+| I4a | Network, email and county systems access removal timed to the moment the employee is told, not the end of the shift | IT | |
+| I4b | Workday account removal timed the same way | HR | |
+| I4c | Building badges and keys deactivated at the same moment | Facilities | |
+| I4d | Law enforcement only: criminal justice systems access removed at the same moment | Agency terminal coordinator | |
+| I5 | Final pay timing for a discharge checked ("Final Pay" below); no deduction for unreturned property without the county counselor | Payroll | |
+| I6 | Appeal or grievance rights stated as civil service rules and the MOU provide `[CHECK LOCALLY: appeal and grievance steps in civil service rules and each MOU]` | HR | |
+| I7 | Reason code accurate and defensible; documents kept for a possible unemployment claim ("Unemployment" below) | HR | |
+
+### Layoff / Reduction in Force
+
+| # | Step | Owner | Done (date, initials) |
+|---|---|---|---|
+| L1 | Board action or other authorization on file; the selection was made by the appointing authority and the board, with HR leadership and the county counselor, under civil service rules and the MOU (seniority, bumping) | HR | |
+| L2 | Recall list rights and any notice the MOU or civil service rules require documented `[CHECK LOCALLY: layoff notice, bumping and recall rules in civil service rules and each MOU]`; ask the county counselor whether any other advance-notice law applies | HR | |
+| L3 | Any separation agreement or group exit program drafted with the county counselor, including the group disclosures ("Separation and Release Agreements" below) | HR | |
+| L4 | Position closed only if the board eliminated it ("Close position" in "Workday — Terminate Employee") | HR | |
+| L5 | Unemployment costs estimated and budgeted, especially for a reimbursing county ("Unemployment" below) | Finance | |
+| L6 | Final pay timing checked ("Final Pay" below; Missouri: the final-pay statute also covers a refusal to further employ, such as a layoff; see states/missouri.md) | Payroll | |
+
+### End of Temporary or Seasonal Appointment
+
+| # | Step | Owner | Done (date, initials) |
+|---|---|---|---|
+| E1 | End date in Workday matches the appointment (references/seasonal-temp-workforce.md, "Setting End Dates"; `RPT-02`) | HR | |
+| E2 | ACA measurement and stability period effects checked (references/seasonal-temp-workforce.md) | Benefits | |
+| E3 | Rehire eligibility for the next season set per policy | HR | |
+| E4 | Separation benefits information letter sent if the worker had benefits (templates/separation-benefits-information-letter.md) | HR | |
+
+### Death of an Employee
+
+Do not run the core checklist as written. Follow references/death-in-service.md, which has its
+own owner-per-step checklist, the family liaison role and the family letter
+(templates/missouri-death-in-service-family-letter.md for Missouri counties). Never send the
+separation confirmation letter or any other standard separation letter to the family.
+
+For the Offboarding KPIs, record C9, C14 and C15 from the matching death-in-service.md steps
+(county property; Remove system access; final pay), and mark the other core steps n/a with the
+reason "death; see death-in-service.md".
+
+| # | Step | Owner | Done (date, initials) |
+|---|---|---|---|
+| D1 | Family liaison named; the family is contacted only by the liaison, in person or by phone, never by email, letter or a Workday notification | HR | |
+| D2 | Workday termination with the death reason; check the subprocesses so no automated notice reaches the family before the liaison has spoken with them (references/death-in-service.md, "Step 2 — Workday and Payroll") | HR | |
+| D3 | Final pay recipient confirmed with the county counselor before release | Payroll | |
+| D4 | County property asked for gently, later, and never made a condition of anything | HR (family liaison, with the department) | |
+
+### Job Abandonment
+
+| # | Step | Owner | Done (date, initials) |
+|---|---|---|---|
+| J1 | Welfare check first: try to reach the employee and their emergency contact to make sure they are safe. If there is any sign of danger or a crisis, follow the "Escalate first" table in SKILL.md before anything else | HR | |
+| J2 | Check whether the absence may have a protected reason (a medical emergency, a leave-protected reason, military service, a safety reason): run references/leave-triage.md before any separation step | HR | |
+| J3 | Contact attempts documented with dates, method and wording; messages are neutral and ask the employee to contact the county, with no accusation | HR | |
+| J4 | Whether the absence meets the county's policy definition, and any notice before separation, is decided by the appointing authority with HR leadership and the county counselor under policy and the MOU `[CHECK LOCALLY: job abandonment definition and required notice in county policy and each MOU]` | HR | |
+| J5 | Written policy, proof the employee knew it, absence record and contact attempts kept with the separation file ("Unemployment" below) | HR | |
+| J6 | Property recovery arranged without conditions on final pay; no deduction without the county counselor | Facilities | |
+
+### Letters
+
+| Letter | Use it for |
+|---|---|
+| templates/resignation-acknowledgment.md | Acknowledging receipt of a resignation and the last day; makes no acceptance or rescission decision |
+| templates/separation-confirmation-letter.md | Confirming the last day, final pay timing, benefits end, the COBRA notice to follow and property return, for any separation except a death; for an involuntary separation, a reduction in force or job abandonment, only after the decision has been made and communicated |
+| templates/separation-benefits-information-letter.md | Fuller benefits information with an HR checklist for a resignation, retirement or end of a temporary appointment |
+| templates/missouri-death-in-service-family-letter.md | Missouri counties: information for the family after a death, sent after the family liaison's first conversation |
+| templates/job-aids/manager-separation-checklist.md | The manager's one-page steps for any separation |
 
 ---
 
@@ -189,11 +314,14 @@ See references/system-administration.md for the terminated-user security audit.
 | KPI | Target | Source |
 |---|---|---|
 | Workday termination processed within 1 business day of last day | >95% | Workday BP report |
-| Terminated users with active system access | 0 | Security audit report (`RPT-07`; `KPI-21`) |
-| Final pay errors | 0 | Payroll correction log |
+| Terminated users with active system access | 0 | Security audit report (`RPT-07`; `KPI-21`); core checklist step C14 done for every separation |
+| Final pay errors | 0 | Payroll correction log; core checklist step C15 done for every separation |
 | COBRA notices issued on time | 100% | Benefits vendor report |
 | Exit survey response rate (voluntary) | >50% | Survey tool |
-| County property recovered | 100% | Offboarding checklist |
+| County property recovered | 100% | Offboarding checklist (core step C9) |
+
+Count a separation as checklist-complete when every core and type step has a date and
+initials, or "n/a" with a reason. A blank C14 or C15 is an open item, not a zero.
 
 ---
 
