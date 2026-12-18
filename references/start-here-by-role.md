@@ -53,7 +53,7 @@ start, get hurt, raise a concern, retire or leave.
 | 4 | Change benefits after a life event, or choose plans at open enrollment | references/benefits.md (Life Events; Open Enrollment) | How-to |
 | 5 | Ask for leave for their own or a family member's health condition | references/leave-triage.md; references/leave-absence.md | Compliance |
 | 6 | Ask for an accommodation for a disability, pregnancy or religious practice | references/employee-relations.md (ADA Reasonable Accommodation; Pregnancy and Religion); references/leave-triage.md (Step 3) | Compliance |
-| 7 | Report a work injury | references/workers-compensation.md | Safety first if anyone is hurt now; otherwise How-to |
+| 7 | Report a work injury | references/workers-compensation.md | Safety first if someone is seriously hurt or in danger now; otherwise How-to |
 | 8 | Raise a harassment, discrimination or retaliation concern | references/employee-relations.md | Safety first |
 | 9 | Plan for retirement (Missouri: the LAGERS employee checklist; Kansas: states/kansas.md) | references/lagers-reporting-retirement.md (Missouri, Employee checklist); references/benefits.md (Retirement Plans) | How-to |
 | 10 | Resign or retire: last paycheck, leave payout, health coverage after leaving | references/offboarding-separation.md (Final Pay; Leave Payout); references/benefits.md (COBRA) | Compliance |
@@ -80,7 +80,7 @@ Managers approve, hire, review, document and spot the issues that HR has to hand
 | 6 | Run performance reviews and probationary periods | references/performance.md | How-to |
 | 7 | Coach, document, PIP and discipline; union representation in interviews | references/performance.md; references/labor-relations.md (Weingarten Rights card) | Decision belongs to leadership for the outcome; How-to for documentation |
 | 8 | An employee mentions a health condition, pregnancy or military orders | references/leave-triage.md | Compliance |
-| 9 | An employee is hurt at work, or brings a complaint | references/workers-compensation.md; templates/job-aids/missouri-supervisor-injury-quick-card.md (Missouri); references/employee-relations.md | Safety first |
+| 9 | An employee is hurt at work, or brings a complaint | references/workers-compensation.md; templates/job-aids/missouri-supervisor-injury-quick-card.md (Missouri); references/employee-relations.md | Safety first if someone is in danger or seriously hurt, or the complaint is harassment, discrimination or retaliation; otherwise How-to |
 | 10 | An employee resigns or is separated | references/offboarding-separation.md; templates/job-aids/manager-separation-checklist.md | How-to |
 
 **Example questions**
@@ -100,7 +100,7 @@ separations, records and letters.
 |---|---|---|---|
 | 1 | Absence intake and FMLA administration | references/leave-triage.md; references/leave-absence.md; templates/job-aids/hr-fmla-intake.md | Compliance |
 | 2 | Accommodation requests and the interactive process | references/employee-relations.md (ADA Reasonable Accommodation); references/leave-triage.md | Compliance |
-| 3 | Complaint intake and workplace investigations | references/employee-relations.md | Safety first |
+| 3 | Complaint intake and workplace investigations | references/employee-relations.md | Safety first for a harassment, discrimination or retaliation complaint; Decision belongs to leadership for credibility findings and outcomes; otherwise Compliance |
 | 4 | Discipline support: just cause, union-represented employees | references/performance.md (Progressive Discipline); references/labor-relations.md | Decision belongs to leadership |
 | 5 | Onboarding, Form I-9 and E-Verify | references/onboarding.md; references/i9-everify.md | How-to |
 | 6 | Recruiting process: veterans' preference, background checks, records | references/recruiting.md | How-to |
@@ -135,7 +135,7 @@ Finance.
 | 7 | Year-end handoffs: Form W-2 timing, ACA Forms 1094-C and 1095-C, leave liability and accrued payroll to Finance | references/time-tracking-payroll.md (Payroll Calendar Essentials); references/benefits.md (ACA Employer Requirements); references/hr-budget-finance.md (Finance Partnership Rhythm) | Compliance |
 | 8 | Garnishments and support withholding orders | references/time-tracking-payroll.md (Wage Garnishments and Support Withholding) | Compliance |
 | 9 | New-hire payroll setup and state new hire reporting | references/onboarding.md (Before Day 1); references/time-tracking-payroll.md (Payroll Calendar Essentials); states/missouri.md (Missouri — New Hire Reporting) | How-to |
-| 10 | Payroll records retention and requests for pay data | references/time-tracking-payroll.md (Payroll Calendar Essentials); references/records-management.md; references/open-records-requests.md | Records request |
+| 10 | Payroll records retention and requests for pay data | references/time-tracking-payroll.md (Payroll Calendar Essentials); references/records-management.md; references/open-records-requests.md | Compliance for retention; Records request for a request for pay data |
 
 Payroll notes:
 
