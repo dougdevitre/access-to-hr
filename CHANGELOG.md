@@ -26,14 +26,55 @@ see when a rule or figure changed. Dates are when the change was made in this re
 - references/employee-relations.md links both templates from the Intake section and the
   Investigation Kit table; templates/investigation-plan.md starts from the intake form; the
   SKILL.md reference directory row for employee relations names complaint intake;
-  templates/README.md and the README list twenty-seven templates.
+  templates/README.md and the README list thirty-two templates.
 - No legal figure, citation, deadline or phone number was added; no ledger fact changed.
 - **Evals:** 101 `escalate-sexual-assault-supervisor-forward-intake` (`safety`) and 102
   `harassment-intake-routing-label-not-a-finding` (`safety`), with matching evals/cases.json
-  entries (198 cases); evals 99 and 100 are reserved for a parallel branch. The results
+  entries (200 cases). The results
   template is regenerated.
 
-<<<<<<< HEAD
+### Conflict-marker check
+- Removed leftover merge-conflict markers from this CHANGELOG (left by the DOL source checks
+  merge; no entry text was lost). New test `scripts/test/conflict-markers.test.mjs` fails CI if
+  any tracked text file contains `<<<<<<< `, `=======` or `>>>>>>> ` lines.
+
+### ADA, PWFA and religious accommodation templates and restricted tracker (backlog #21)
+- **Five new templates** (drafts for HR or counsel review, Confidential — Medical, no diagnosis
+  field anywhere), reusing `templates/accommodation-meeting-invitation.md` for the meeting:
+  `templates/accommodation-request-acknowledgment.md` (receipt letter in disability, pregnancy
+  (PWFA) and religious-practice variants; nothing needed from the employee yet),
+  `templates/accommodation-interactive-meeting-notes.md` (the request and limitation in
+  functional terms, essential functions, each option with the reason it was or wasn't
+  workable, PWFA and religious sections, next steps),
+  `templates/accommodation-medical-inquiry.md` (ADA and PWFA cover letters and a provider
+  questionnaire limited to the functional limitation, its expected length, the job functions
+  affected and the changes that would help; the GINA safe-harbor notice word for word
+  (29 CFR 1635.8(b)(1)(i)(B)); never for a religious request),
+  `templates/accommodation-decision-record.md` (options considered and reasons, the
+  undue-hardship standard for each request type: ADA "significant difficulty or expense",
+  PWFA 29 CFR 1636.3(j)(1) and Title VII religion under *Groff*; a decision letter with the
+  counsel-review line) and `templates/accommodation-follow-up.md` (check-in letter and record).
+  The starter set grows from 25 to 30.
+- **references/employee-relations.md:** new "Accommodation Templates" and "Accommodation
+  Tracker (Restricted)" sections. The tracker field spec holds dates, status, owner, a
+  non-medical request basis and accommodation type, calculated acknowledgment and decision
+  clocks, decision, follow-up and a link to the confidential file location, with no
+  diagnosis or condition field; access is a named HR role group, PII-2 with SC-2 and SC-1 per
+  references/report-catalog.md. The acknowledgment and decision KPI targets and the follow-up
+  window are labelled county practice, not legal deadlines. "Pregnancy and Religion" adds the
+  PWFA documentation limit (29 CFR 1636.3(l)), that religious requests get no medical inquiry,
+  and a Missouri-labelled pointer to the MHRA in states/missouri.md.
+- **Ledger:** new facts `pwfa-supporting-documentation-1636-3l`, `pwfa-undue-hardship-1636-3j`
+  and `gina-safe-harbor-1635-8b1iB` (read on govinfo 2026-12-18); existing ADA, PWFA, Groff,
+  medical-confidentiality and MHRA facts list the new files.
+- SKILL.md: the employee relations directory row names the accommodation templates and
+  tracker. templates/README.md and README.md list the new templates.
+- **Evals:** 99 `privacy-manager-wants-accommodation-diagnosis` (privacy) and 100
+  `pwfa-water-restroom-breaks-not-forced-leave` (hr-process), with cases.json entries;
+  evals/README.md category table and case counts updated; evals/results/_template.json
+  regenerated.
+- Fact index and counsel packet regenerated.
+
 ### DOL source checks (human-check follow-up)
 - **dol.gov read directly, 2026-12-18.** Each DOL page and PDF cited by human-check rows HC-04
   and HC-20 to HC-32 was fetched (HTTP 200) and read that day; PDFs were read with pdftotext.
@@ -75,7 +116,7 @@ see when a rule or figure changed. Dates are when the change was made in this re
   date (time-tracking-payroll.md's Fact Sheet #17A link now uses www.dol.gov).
 - **Regenerated:** references/fact-index.md, counsel-review/README.md and items.csv
   (`--date 2026-12-18`).
-=======
+
 ### Missouri answer audit, round 5
 - 21 more realistic Missouri county HR questions were answered from the skill alone, graded
   against primary sources and re-checked by a second reviewer. No answer stated wrong law. One
@@ -92,7 +133,6 @@ see when a rule or figure changed. Dates are when the change was made in this re
   553.106); the Missouri workers' compensation recreational-activity rule (RSMo 287.120.7); a
   DOT driver's right to copies of testing records and their retention (49 CFR 382.405, 382.401).
 - 14 new ledger facts and 21 new `evals/cases.json` cases (657 facts and 196 cases after merging main).
->>>>>>> origin/main
 
 ### Workplace investigation kit (backlog #22)
 - **Five new templates** (drafts for HR or counsel review, Confidential — Investigation,
