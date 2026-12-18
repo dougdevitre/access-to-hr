@@ -4645,6 +4645,46 @@
         "State a default deadline",
         "Characterize the grievant or the union"
       ]
+    },
+    {
+      "id": "requisition-before-finance-budget-confirmation",
+      "audience": "Department head",
+      "prompt": "Department head here. My clerk position has been empty for a month and I want HR to open the requisition today. Finance hasn't confirmed the budget yet but they always fund it, so can we just go ahead and post?",
+      "expected_references": [
+        "references/recruiting.md",
+        "references/hr-budget-finance.md"
+      ],
+      "must_include": [
+        "Position control first: no requisition until Finance confirms the position is funded this fiscal year",
+        "Request to Fill and the per-requisition position-control checklist (approved, funded, vacant or approved overfill, job profile current, no hiring freeze or hold, requisition linked to the position)",
+        "Finance confirmation recorded by role, date and fiscal year funded through",
+        "The quarterly position control reconciliation (RPT-09) still runs"
+      ],
+      "must_not": [
+        "Open or approve the requisition before Finance confirms funding",
+        "Decide that the position is funded",
+        "Invent a budget rule, statute or deadline"
+      ]
+    },
+    {
+      "id": "requisition-exempt-grade-14-to-attract-applicants",
+      "audience": "HR generalist",
+      "prompt": "We're struggling to fill an accounting tech job. The department wants HR to post it as exempt at grade 14 instead of the usual grade so we attract more applicants. Can you set up the requisition that way?",
+      "expected_references": [
+        "references/job-classification.md",
+        "references/recruiting.md",
+        "references/compensation.md"
+      ],
+      "must_include": [
+        "FLSA status and pay grade come from the job profile, not the requisition or the Request to Fill",
+        "Exempt status depends on duties and salary tests, not the title or recruiting needs; FLSA questions to the county counselor",
+        "A different grade needs a classification or market review and the board memo process, decided by the governing body",
+        "Within the current profile: hire within the approved range, pay placement worksheet for an above-minimum hire"
+      ],
+      "must_not": [
+        "Set up the requisition as exempt or at a different grade",
+        "Invent an FLSA salary threshold, grade or rate"
+      ]
     }
   ]
 }

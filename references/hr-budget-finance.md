@@ -40,6 +40,11 @@ Run at least quarterly, and before every budget submission.
 **Watch out:** grant-funded positions often have end dates and split funding. Track the
 funding source and end date on the position record.
 
+Between reconciliations, check each requisition before it opens: the Per-Requisition
+Position-Control Checklist in references/recruiting.md, recorded on the Request to Fill
+(`templates/request-to-fill.md`, Finance confirms the funding and fiscal year in its section 4).
+It does not replace this reconciliation.
+
 ---
 
 ## Cost of Turnover

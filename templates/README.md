@@ -110,6 +110,7 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/discipline-written-reprimand.md` | discipline | No |
 | `templates/discipline-suspension-notice.md` | discipline | No |
 | `templates/grievance-step-response.md` | routine | No |
+| `templates/request-to-fill.md` | routine | No |
 
 The two separation letters added with the checklists by separation type in
 references/offboarding-separation.md ("Separation Checklists by Type") carry out a separation
@@ -287,6 +288,22 @@ a placeholder for wording the county counselor approves. It states no day count:
 and response period comes from the MOU. It carries the counsel-review line even though it is
 routine and is filed as Confidential — Investigation, the closest restricted category, in the
 grievance file kept apart from the personnel file.
+
+`templates/request-to-fill.md` is the department's internal intake form for filling a position,
+behind "Request to Fill (Intake)" and the "Per-Requisition Position-Control Checklist" in
+references/recruiting.md. It records the position ID, title, department, fund and cost center,
+FTE, vacancy reason, the incumbent's last day (no other incumbent details), the governing body's
+approval reference, Finance's budget confirmation (role, date, fiscal year funded through and any
+hiring freeze or vacancy-savings hold), the job profile with its pay grade and FLSA status copied
+from the job profile, the posting type HR selects under the civil service or merit rules, the
+hiring range (an above-minimum hire goes to the pay placement worksheet), the requested start
+date, a position-control check HR completes before the requisition is opened, and dated
+approvals by the department head, Finance, HR and the appointing authority. **The form decides
+nothing:** funding, approval, reclassification, whether to fill and the posting type are
+decided by those roles and the governing body under the civil service or merit rules, the MOU
+and county policy. It holds no candidate names, states no legal figure or citation, and is
+filed as Recruiting with the requisition. The hiring manager's view is
+`templates/job-aids/manager-start-requisition.md`.
 
 ## KPI dictionary (data template)
 

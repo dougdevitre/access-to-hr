@@ -16,20 +16,20 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-243 items.
+246 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
 | OPEN QUESTION | 76 | County counselor |
 | VERIFY | 36 | Counsel or HR (source check) |
-| CHECK LOCALLY | 131 | County HR / policy owner |
+| CHECK LOCALLY | 134 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | Missouri (MO) | 51 | 11 | 0 | 62 |
 | Federal (US) | 5 | 9 | 0 | 14 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 131 | 131 |
+| County policy | 0 | 0 | 134 | 134 |
 | Jurisdiction unclear | 19 | 5 | 0 | 24 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
@@ -58,7 +58,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/privacy-and-redaction.md](../references/privacy-and-redaction.md) | 1 | 0 | 0 | 1 |
 | [references/public-safety-hr.md](../references/public-safety-hr.md) | 3 | 6 | 1 | 10 |
 | [references/records-management.md](../references/records-management.md) | 3 | 6 | 10 | 19 |
-| [references/recruiting.md](../references/recruiting.md) | 5 | 0 | 2 | 7 |
+| [references/recruiting.md](../references/recruiting.md) | 5 | 0 | 4 | 9 |
 | [references/report-catalog.md](../references/report-catalog.md) | 2 | 0 | 22 | 24 |
 | [references/seasonal-temp-workforce.md](../references/seasonal-temp-workforce.md) | 2 | 1 | 0 | 3 |
 | [references/start-here-by-role.md](../references/start-here-by-role.md) | 2 | 0 | 0 | 2 |
@@ -86,6 +86,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [templates/performance-improvement-plan.md](../templates/performance-improvement-plan.md) | 0 | 0 | 1 | 1 |
 | [templates/reclassification-analysis-memo.md](../templates/reclassification-analysis-memo.md) | 1 | 0 | 1 | 2 |
 | [templates/records-request-partially-closed.md](../templates/records-request-partially-closed.md) | 2 | 0 | 0 | 2 |
+| [templates/request-to-fill.md](../templates/request-to-fill.md) | 0 | 0 | 1 | 1 |
 | [templates/resignation-acknowledgment.md](../templates/resignation-acknowledgment.md) | 0 | 0 | 1 | 1 |
 | [templates/separation-confirmation-letter.md](../templates/separation-confirmation-letter.md) | 0 | 0 | 1 | 1 |
 | [templates/sunshine-request-acknowledgment.md](../templates/sunshine-request-acknowledgment.md) | 1 | 0 | 0 | 1 |
@@ -276,12 +277,12 @@ items.csv is sorted in this order.
 
 **Recruiting — Background Checks**
 
-- `Q-b505fcc4af` [references/recruiting.md:103](../references/recruiting.md#L103) — Whether a county senior center or program is covered is a question for the county counselor.
-- `Q-84f9ea2540` [references/recruiting.md:108](../references/recruiting.md#L108) — Whether a jail position is law enforcement agency or criminal justice employment under these sections, and which check the county runs, is a question for the county counselor and the Highway Patrol
+- `Q-b505fcc4af` [references/recruiting.md:173](../references/recruiting.md#L173) — Whether a county senior center or program is covered is a question for the county counselor.
+- `Q-84f9ea2540` [references/recruiting.md:178](../references/recruiting.md#L178) — Whether a jail position is law enforcement agency or criminal justice employment under these sections, and which check the county runs, is a question for the county counselor and the Highway Patrol
 
 **Recruiting — Veterans' Preference**
 
-- `Q-1f654b8c14` [references/recruiting.md:88](../references/recruiting.md#L88) — Whether any county position falls under it, and whether any other Missouri statute, the county's charter, merit or personnel ordinances, or grant-funded program rules require a preference in your situation, are questions for the county counselor.
+- `Q-1f654b8c14` [references/recruiting.md:158](../references/recruiting.md#L158) — Whether any county position falls under it, and whether any other Missouri statute, the county's charter, merit or personnel ordinances, or grant-funded program rules require a preference in your situation, are questions for the county counselor.
 
 **Report catalog — RPT-07 — Terminated users with active access**
 
@@ -329,8 +330,8 @@ items.csv is sorted in this order.
 
 **Recruiting — Background Checks**
 
-- `Q-41e9b3fe2b` [references/recruiting.md:105](../references/recruiting.md#L105) — Whether and how these standards bind a county or court juvenile facility is a question for the county counselor
-- `Q-0d4aabd4e7` [references/recruiting.md:106](../references/recruiting.md#L106) — Whether and how these standards bind a county jail is a question for the county counselor
+- `Q-41e9b3fe2b` [references/recruiting.md:175](../references/recruiting.md#L175) — Whether and how these standards bind a county or court juvenile facility is a question for the county counselor
+- `Q-0d4aabd4e7` [references/recruiting.md:176](../references/recruiting.md#L176) — Whether and how these standards bind a county jail is a question for the county counselor
 
 #### OPEN QUESTION — Kansas (KS) (1)
 
@@ -386,8 +387,8 @@ items.csv is sorted in this order.
 
 **README — The starter set**
 
-- `Q-9d85f2b844` [templates/README.md:213](../templates/README.md#L213) — HR prepares them; the county counselor decides whether a hold is needed, issues it and is the only one who lifts it. Neither template, and nothing the skill says, decides whether a hold is required or when it ends.
-- `Q-e3bf86e757` [templates/README.md:221](../templates/README.md#L221) — It asks recipients to keep messages on personal devices; it never tells HR to take or search a personal device, because collection is the county counselor's call.
+- `Q-9d85f2b844` [templates/README.md:214](../templates/README.md#L214) — HR prepares them; the county counselor decides whether a hold is needed, issues it and is the only one who lifts it. Neither template, and nothing the skill says, decides whether a hold is required or when it ends.
+- `Q-e3bf86e757` [templates/README.md:222](../templates/README.md#L222) — It asks recipients to keep messages on personal devices; it never tells HR to take or search a personal device, because collection is the county counselor's call.
 
 **Reclassification analysis memo — Notes for HR**
 
@@ -540,9 +541,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (131)
+### CHECK LOCALLY (134)
 
-#### CHECK LOCALLY — County policy (131)
+#### CHECK LOCALLY — County policy (134)
 
 **Benefits — Benefits Data Privacy**
 
@@ -620,7 +621,7 @@ items.csv is sorted in this order.
 
 **HR budget and finance — Missouri — County Budget Law and Open Meetings for Board Memos**
 
-- `L-502d00bfcc` [references/hr-budget-finance.md:116](../references/hr-budget-finance.md#L116) — county class or charter, and the local agenda deadline — county clerk and county counselor
+- `L-502d00bfcc` [references/hr-budget-finance.md:121](../references/hr-budget-finance.md#L121) — county class or charter, and the local agenda deadline — county clerk and county counselor
 
 **HR budget and finance — The Personnel Budget Build**
 
@@ -858,8 +859,16 @@ items.csv is sorted in this order.
 
 **Recruiting — Background Checks**
 
-- `L-f2b053d297` [references/recruiting.md:103](../references/recruiting.md#L103) — whether the program is an elder-care provider or 192.2495 provider, and any funding or contract screening terms
-- `L-2751debcf0` [references/recruiting.md:110](../references/recruiting.md#L110) — applicable local ordinances for your county and its cities
+- `L-f2b053d297` [references/recruiting.md:173](../references/recruiting.md#L173) — whether the program is an elder-care provider or 192.2495 provider, and any funding or contract screening terms
+- `L-2751debcf0` [references/recruiting.md:180](../references/recruiting.md#L180) — applicable local ordinances for your county and its cities
+
+**Recruiting — Create Job Requisition Playbook**
+
+- `L-6823da2bf5` [references/recruiting.md:92](../references/recruiting.md#L92) — civil service or merit rules
+
+**Recruiting — Per-Requisition Position-Control Checklist**
+
+- `L-979b217619` [references/recruiting.md:62](../references/recruiting.md#L62) — whether the county uses a hiring freeze or vacancy-savings hold, and who may release it
 
 **Report catalog — KPI Source Specs**
 
@@ -924,6 +933,10 @@ items.csv is sorted in this order.
 
 - `L-ef8fb71146` [references/report-catalog.md:491](../references/report-catalog.md#L491) — the certification data source and whether required certifications are set on job profiles
 - `L-ee8f8d7e03` [references/report-catalog.md:502](../references/report-catalog.md#L502) — where hours are recorded
+
+**Request to fill — Notes for HR**
+
+- `L-483ecb6e56` [templates/request-to-fill.md:168](../templates/request-to-fill.md#L168) — civil service or merit rules, MOU, the budget officer's hold and release process, and the Workday requisition fields in your tenant
 
 **Resignation acknowledgment — Notes for HR**
 

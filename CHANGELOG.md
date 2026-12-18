@@ -5,6 +5,40 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Request to fill form, position-control checklist and requisition field playbook (backlog #54)
+- **New template** `templates/request-to-fill.md` (routine, filed as Recruiting): the
+  department's intake form before a requisition opens. Position ID, title, department, fund and
+  cost center, FTE, vacancy reason (resignation, retirement, new position, reclassification,
+  temporary or seasonal, other), the incumbent's last day and no other incumbent details, the
+  board or commission approval reference and any overfill approval, Finance's budget
+  confirmation (budget officer role, date, fiscal year funded through, any hiring freeze or
+  vacancy-savings hold and its release), the job profile with its pay grade and FLSA status as
+  the job profile has them (not chosen on the form), the posting type HR selects under the civil
+  service or merit rules, the hiring range with above-minimum hires sent to the pay placement
+  worksheet, requested dates, an equal opportunity line, a position-control check and dated
+  approvals by the department head, Finance, HR and the appointing authority. It decides
+  nothing and states no legal figure or citation. Templates now number forty-three.
+- **Per-Requisition Position-Control Checklist** in references/recruiting.md: position exists
+  and is approved, funded this fiscal year per Finance, vacant or approved to overfill, job
+  profile current, no hiring freeze or vacancy-savings hold (`[CHECK LOCALLY]`), requisition
+  linked to the position. A failed check means the requisition is not opened. Linked both ways
+  with "Position Control Reconciliation" in references/hr-budget-finance.md, which still runs
+  quarterly (`RPT-09`).
+- **Create Job Requisition Playbook** in references/recruiting.md: each requisition field and
+  whether it comes from the position, the job profile or the recruiter (from the Request to
+  Fill), with generic field names to verify in the tenant.
+- **KPI measurable at intake.** "Requisitions linked to funded positions" now has an intake
+  definition: requisitions whose Request to Fill has every position-control box checked, a
+  Finance confirmation dated on or before the requisition, and the requisition ID recorded
+  against the position.
+- The manager job aid `templates/job-aids/manager-start-requisition.md` now points to the form
+  and the checklist; SKILL.md's recruiting row names them.
+- **Evals 113 and 114.** `requisition-before-finance-budget-confirmation` (hr-process: no
+  requisition before Finance confirms funding; the form and checklist) and
+  `requisition-exempt-grade-14-to-attract-applicants` (pay-and-classification: FLSA status and
+  grade come from the job profile; a different grade is a classification review and a board
+  decision), with matching evals/cases.json entries.
+
 ### Grievance deadline worksheet, Step Due Date rule and step response template (backlog #47)
 - **Grievance Deadline Worksheet (one per MOU).** references/labor-relations.md adds a worksheet
   filled in from each MOU's grievance article: filing window and what starts it, calendar,
