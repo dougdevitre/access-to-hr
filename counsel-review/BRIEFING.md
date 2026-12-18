@@ -13,7 +13,7 @@ says so and tells HR to ask you. This packet collects every one of those places 
 answer each one once, ahead of time.
 
 **Before the pilot starts, the decisions that matter most are the first four groups below.
-Together they cover most of the 49 Missouri open questions.** The other items can wait, or
+Together they cover most of the 50 Missouri open questions.** The other items can wait, or
 county HR can close them without you.
 
 ## What has already been checked
@@ -93,14 +93,14 @@ and `type` = OPEN QUESTION.
 
 ## Not for you
 
-- **CHECK LOCALLY (121 items).** These depend on the county's own policy, MOU, plan document
+- **CHECK LOCALLY (129 items).** These depend on the county's own policy, MOU, plan document
   or Workday setup. County HR closes them.
 - **Missouri sources that need a person with a browser.** The Secretary of State's rules and
   records schedules (11 CSR 75, 8 CSR 10-3.070, county retention schedules), the DSS
   mandated-reporter course page, and the Ethics Commission site. They are listed with steps in
   [facts/needs-human-check.md](../facts/needs-human-check.md).
 - **Kansas items (12).** Only relevant if the county is in Kansas.
-- **Open questions marked `unclear` (17 items).** Most are in the litigation-hold templates
+- **Open questions marked `unclear` (18 items).** Most are in the litigation-hold templates
   and records-management. They say the county counselor decides whether a hold is needed,
   who receives it and when it is lifted. They describe your role when a case comes up, so no
   position is needed before the pilot. Three in the discipline templates ask whether a

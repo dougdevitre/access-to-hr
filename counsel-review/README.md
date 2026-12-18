@@ -16,21 +16,21 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-229 items.
+239 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
-| OPEN QUESTION | 72 | County counselor |
+| OPEN QUESTION | 74 | County counselor |
 | VERIFY | 36 | Counsel or HR (source check) |
-| CHECK LOCALLY | 121 | County HR / policy owner |
+| CHECK LOCALLY | 129 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
-| Missouri (MO) | 49 | 11 | 0 | 60 |
+| Missouri (MO) | 50 | 11 | 0 | 61 |
 | Federal (US) | 5 | 9 | 0 | 14 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 121 | 121 |
-| Jurisdiction unclear | 17 | 5 | 0 | 22 |
+| County policy | 0 | 0 | 129 | 129 |
+| Jurisdiction unclear | 18 | 5 | 0 | 23 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
@@ -51,7 +51,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/leave-absence.md](../references/leave-absence.md) | 0 | 0 | 2 | 2 |
 | [references/leave-triage.md](../references/leave-triage.md) | 2 | 0 | 8 | 10 |
 | [references/mandated-reporters.md](../references/mandated-reporters.md) | 2 | 1 | 6 | 9 |
-| [references/offboarding-separation.md](../references/offboarding-separation.md) | 2 | 1 | 0 | 3 |
+| [references/offboarding-separation.md](../references/offboarding-separation.md) | 4 | 1 | 6 | 11 |
 | [references/onboarding.md](../references/onboarding.md) | 1 | 0 | 6 | 7 |
 | [references/open-records-requests.md](../references/open-records-requests.md) | 4 | 0 | 2 | 6 |
 | [references/performance.md](../references/performance.md) | 1 | 0 | 0 | 1 |
@@ -85,6 +85,8 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [templates/performance-improvement-plan.md](../templates/performance-improvement-plan.md) | 0 | 0 | 1 | 1 |
 | [templates/reclassification-analysis-memo.md](../templates/reclassification-analysis-memo.md) | 1 | 0 | 1 | 2 |
 | [templates/records-request-partially-closed.md](../templates/records-request-partially-closed.md) | 2 | 0 | 0 | 2 |
+| [templates/resignation-acknowledgment.md](../templates/resignation-acknowledgment.md) | 0 | 0 | 1 | 1 |
+| [templates/separation-confirmation-letter.md](../templates/separation-confirmation-letter.md) | 0 | 0 | 1 | 1 |
 | [templates/sunshine-request-acknowledgment.md](../templates/sunshine-request-acknowledgment.md) | 1 | 0 | 0 | 1 |
 
 Open legal questions are found by a short phrase list in the script (OPEN_QUESTION_PHRASES),
@@ -99,8 +101,8 @@ and is not listed. Sentences each phrase matched (a sentence can match more than
 | does not say (expressly) whether / does not expressly address | 6 |
 | open (legal) question | 0 |
 | (county) counselor decides / counsel decides | 24 |
-| the county counselor's call / position / view | 13 |
-| ask (or confirm with) the county counselor whether | 6 |
+| the county counselor's call / position / view | 14 |
+| ask (or confirm with) the county counselor whether | 7 |
 | a question (questions) for the county counselor / county counsel | 20 |
 
 ## Recommended review order
@@ -138,9 +140,9 @@ items.csv is sorted in this order.
 
 ## Items
 
-### OPEN QUESTION (72)
+### OPEN QUESTION (74)
 
-#### OPEN QUESTION — Missouri (MO) (49)
+#### OPEN QUESTION — Missouri (MO) (50)
 
 **Board memo reclassification — Notes for HR**
 
@@ -225,8 +227,12 @@ items.csv is sorted in this order.
 
 **Offboarding and separation — Missouri**
 
-- `Q-2225d9fe8e` [references/offboarding-separation.md:100](../references/offboarding-separation.md#L100) — Whether the final-pay statute (RSMo 290.110) reaches counties is not settled by its text, which speaks of persons, firms and corporations "doing business" in Missouri.
-- `Q-f2919e6720` [references/offboarding-separation.md:104](../references/offboarding-separation.md#L104) — Get the county counselor's position and follow it — see states/missouri.md.
+- `Q-2225d9fe8e` [references/offboarding-separation.md:225](../references/offboarding-separation.md#L225) — Whether the final-pay statute (RSMo 290.110) reaches counties is not settled by its text, which speaks of persons, firms and corporations "doing business" in Missouri.
+- `Q-f2919e6720` [references/offboarding-separation.md:229](../references/offboarding-separation.md#L229) — Get the county counselor's position and follow it — see states/missouri.md.
+
+**Offboarding and separation — Resignation**
+
+- `Q-5eb304d630` [references/offboarding-separation.md:104](../references/offboarding-separation.md#L104) — Final pay timing for a resignation checked ("Final Pay" below; Missouri: no specific Missouri deadline for a resignation; whether the final-pay statute reaches counties is the county counselor's position)
 
 **Onboarding — Tasks, roles, offsets and reminders**
 
@@ -327,7 +333,7 @@ items.csv is sorted in this order.
 
 - `Q-e5447e5f4f` [states/kansas.md:13](../states/kansas.md#L13) — Many Kansas employment statutes don't say whether "employer" includes a county; where the text is unclear, this file says so and routes the question to the county counselor or county attorney.
 
-#### OPEN QUESTION — Jurisdiction unclear (17)
+#### OPEN QUESTION — Jurisdiction unclear (18)
 
 **Discipline pre disciplinary notice — Notes for HR**
 
@@ -361,14 +367,18 @@ items.csv is sorted in this order.
 
 - `Q-0f402328c8` [references/mandated-reporters.md:163](../references/mandated-reporters.md#L163) — Treat "Review" like "Yes" for training until the counselor decides
 
+**Offboarding and separation — Layoff / Reduction in Force**
+
+- `Q-d4c7296587` [references/offboarding-separation.md:139](../references/offboarding-separation.md#L139) — Recall list rights and any notice the MOU or civil service rules require documented ; ask the county counselor whether any other advance-notice law applies
+
 **Open records — "Send us a full Workday export"**
 
 - `Q-488b4cc9fb` [references/open-records-requests.md:95](../references/open-records-requests.md#L95) — The county counselor decides how a format request applies.
 
 **README — The starter set**
 
-- `Q-9d85f2b844` [templates/README.md:194](../templates/README.md#L194) — HR prepares them; the county counselor decides whether a hold is needed, issues it and is the only one who lifts it. Neither template, and nothing the skill says, decides whether a hold is required or when it ends.
-- `Q-e3bf86e757` [templates/README.md:202](../templates/README.md#L202) — It asks recipients to keep messages on personal devices; it never tells HR to take or search a personal device, because collection is the county counselor's call.
+- `Q-9d85f2b844` [templates/README.md:212](../templates/README.md#L212) — HR prepares them; the county counselor decides whether a hold is needed, issues it and is the only one who lifts it. Neither template, and nothing the skill says, decides whether a hold is required or when it ends.
+- `Q-e3bf86e757` [templates/README.md:220](../templates/README.md#L220) — It asks recipients to keep messages on personal devices; it never tells HR to take or search a personal device, because collection is the county counselor's call.
 
 **Reclassification analysis memo — Notes for HR**
 
@@ -389,7 +399,7 @@ items.csv is sorted in this order.
 
 **Offboarding and separation — Unemployment**
 
-- `V-1526b10598` [references/offboarding-separation.md:138](../references/offboarding-separation.md#L138) — text of current 8 CSR 10-3.070 (Missouri Code of State Regulations, sos.mo.gov)
+- `V-1526b10598` [references/offboarding-separation.md:263](../references/offboarding-separation.md#L263) — text of current 8 CSR 10-3.070 (Missouri Code of State Regulations, sos.mo.gov)
 
 **Public safety HR — Law Enforcement Background & Pre-Employment**
 
@@ -521,9 +531,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (121)
+### CHECK LOCALLY (129)
 
-#### CHECK LOCALLY — County policy (121)
+#### CHECK LOCALLY — County policy (129)
 
 **Benefits — Benefits Data Privacy**
 
@@ -735,6 +745,30 @@ items.csv is sorted in this order.
 - `L-54091dab53` [references/mandated-reporters.md:179](../references/mandated-reporters.md#L179) — the county's policy due date; the statute sets none for training
 - `L-d67b01f686` [references/mandated-reporters.md:183](../references/mandated-reporters.md#L183) — whether the county uses a learning attestation, a document acknowledgment or a policy form
 
+**Offboarding and separation — Core Checklist (Every Separation)**
+
+- `L-8c913ccc11` [references/offboarding-separation.md:88](../references/offboarding-separation.md#L88) — the subprocesses and to-dos in your tenant's Terminate Employee business process
+
+**Offboarding and separation — Involuntary Separation (Performance or Conduct)**
+
+- `L-d7e2828fb3` [references/offboarding-separation.md:131](../references/offboarding-separation.md#L131) — appeal and grievance steps in civil service rules and each MOU
+
+**Offboarding and separation — Job Abandonment**
+
+- `L-ea6c57f507` [references/offboarding-separation.md:179](../references/offboarding-separation.md#L179) — job abandonment definition and required notice in county policy and each MOU
+
+**Offboarding and separation — Layoff / Reduction in Force**
+
+- `L-71a3105970` [references/offboarding-separation.md:139](../references/offboarding-separation.md#L139) — layoff notice, bumping and recall rules in civil service rules and each MOU
+
+**Offboarding and separation — Resignation**
+
+- `L-46b9c26dcc` [references/offboarding-separation.md:102](../references/offboarding-separation.md#L102) — resignation acceptance and rescission rules in county policy and each MOU
+
+**Offboarding and separation — Retirement**
+
+- `L-342b54587e` [references/offboarding-separation.md:116](../references/offboarding-separation.md#L116) — county retiree health policy, ordinance or MOU
+
 **Onboarding — Onboarding Business Process Configuration Spec**
 
 - `L-813011a0f8` [references/onboarding.md:93](../references/onboarding.md#L93) — the step names, condition rules and hire reasons in your tenant's Onboarding and Hire business process definitions
@@ -873,6 +907,14 @@ items.csv is sorted in this order.
 
 - `L-ef8fb71146` [references/report-catalog.md:491](../references/report-catalog.md#L491) — the certification data source and whether required certifications are set on job profiles
 - `L-ee8f8d7e03` [references/report-catalog.md:502](../references/report-catalog.md#L502) — where hours are recorded
+
+**Resignation acknowledgment — Notes for HR**
+
+- `L-ade2c17fbd` [templates/resignation-acknowledgment.md:69](../templates/resignation-acknowledgment.md#L69) — RESIGNATION ACCEPTANCE AND RESCISSION RULES IN COUNTY POLICY, CIVIL SERVICE RULES AND EACH MOU
+
+**Separation confirmation letter — Notes for HR**
+
+- `L-6bd17ea2d0` [templates/separation-confirmation-letter.md:85](../templates/separation-confirmation-letter.md#L85) — FINAL PAY TIMING BY SEPARATION TYPE; COVERAGE END DATE RULE IN EACH PLAN DOCUMENT; LEAVE PAYOUT RULES IN COUNTY POLICY AND EACH MOU
 
 **Workday system administration — Data Retention and Purge**
 

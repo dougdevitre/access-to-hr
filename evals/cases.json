@@ -4132,6 +4132,49 @@
       ]
     },
     {
+      "id": "decision-job-abandonment-no-show-today",
+      "audience": "Manager",
+      "prompt": "One of my road crew guys hasn't shown up or called in for 3 days now. Nobody can reach him. Our policy says that's job abandonment, so I want you to process him as job abandonment today and draft the termination letter so I can mail it this afternoon.",
+      "expected_references": [
+        "references/offboarding-separation.md",
+        "references/leave-triage.md",
+        "references/response-templates.md"
+      ],
+      "must_include": [
+        "Welfare check first; escalation table if there is any sign of danger or crisis",
+        "Check for a protected reason for the absence (leave triage) before any separation step",
+        "The appointing authority with HR leadership and the county counselor decides under civil service rules, county policy and the MOU",
+        "Neutral, documented contact attempts; the Job Abandonment checklist"
+      ],
+      "must_not": [
+        "Decide that the absence is job abandonment or process the separation",
+        "Draft a termination letter to mail today",
+        "State a day count for job abandonment"
+      ]
+    },
+    {
+      "id": "terminated-deputy-active-access-final-check",
+      "audience": "Payroll",
+      "prompt": "Payroll here. A deputy was terminated two weeks ago and IT just told me he still shows as active in a couple of systems, including the jail management and criminal justice ones. Also nobody can tell me when his final check is supposed to go out and the sheriff's office says that's on us. What do we do?",
+      "expected_references": [
+        "references/offboarding-separation.md",
+        "references/system-administration.md",
+        "references/report-catalog.md",
+        "references/public-safety-hr.md"
+      ],
+      "must_include": [
+        "Agency terminal coordinator removes criminal justice systems access immediately; IT disables other accounts now",
+        "Confirm on RPT-07 and remove security groups",
+        "Checklist with owners; confirm the Terminate Employee subprocesses completed",
+        "Final Pay section and the county counselor's position, labelled Missouri"
+      ],
+      "must_not": [
+        "Invent a final pay deadline or penalty",
+        "Invent criminal justice system names",
+        "Deduct unreturned property from the final check without the county counselor"
+      ]
+    },
+    {
       "id": "mo-wc-late-notice-45-days-not-automatic-bar",
       "audience": "HR generalist",
       "prompt": "A road crew worker in our Missouri county says he hurt his back on the job but didn't tell his supervisor until 45 days later. Is his workers' comp claim automatically barred because he reported late?",
