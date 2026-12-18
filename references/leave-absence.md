@@ -7,6 +7,10 @@ Pregnant Workers Fairness Act, workers' compensation, military leave and MOU lea
 all apply to one absence at once. Workday tracks the leave and the accruals; HR owns the
 eligibility decision, the notices and the paper trail.
 
+Not sure yet which law applies to an absence request? Start with the intake decision tree in
+references/leave-triage.md (safety first, then workers' comp, FMLA, PWFA, ADA, military and
+state leaves), then come back here for the FMLA detail.
+
 > ⚠️ LEGAL NOTE: Educational information only, not legal advice. Leave decisions turn on
   facts. Check with your state labor agency or an employment attorney — for a county, usually
   the county counselor — before denying leave, counting an absence against an employee, or
@@ -71,6 +75,8 @@ under whichever method is better for them during the transition.
 ---
 
 ## Leave Laws That Run Alongside FMLA
+
+The order to check them in, with yes/no branches, is in references/leave-triage.md.
 
 | Law | When it applies | Key point |
 |---|---|---|

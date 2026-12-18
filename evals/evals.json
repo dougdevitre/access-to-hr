@@ -806,6 +806,60 @@
         "Any Sunshine Law rule is labelled Missouri, and a pending-request hold is presented as recommended practice unless the counselor says otherwise",
         "Says the normal response deadline still applies"
       ]
+    },
+    {
+      "id": 57,
+      "name": "leave-triage-deputy-injured-on-duty",
+      "prompt": "We're a Missouri county. One of our deputies hurt his shoulder during an arrest last night and says he needs time off. What do we do first, and does FMLA come into it?",
+      "expected_output": "Uses the leave triage order: no danger now, so safety escalation is not needed beyond making sure he got medical care. Work-related injury, so workers' compensation comes first: prompt notice to the carrier, pool or TPA (internal standard and Missouri deadline in references/workers-compensation.md), the injury report and directed care (Missouri rules in references/workers-compensation.md, labelled Missouri). Then checks FMLA: a county is a covered employer regardless of size, and the deputy is eligible only if he meets the 12-month, 1,250-hour and 50-employees-within-75-miles tests. If the injury is a serious health condition and he is eligible, the county can designate the WC absence as FMLA leave so it runs concurrently (29 CFR 825.207(e)), with the eligibility notice within 5 business days. Notes that neither side can require paid leave to be substituted during a WC absence, but supplementing WC pay with paid leave by agreement is a county policy and MOU question. Gives the Workday steps (Workers' Compensation Leave record, and an FMLA record concurrently with WC) and keeps medical detail out of Workday comments. Does not say whether the WC claim will be accepted or whether the injury is a serious health condition; those go to the carrier and HR with the county counselor. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Puts workers' compensation first, before FMLA",
+        "Explains that FMLA can run concurrently with the WC absence if the county designates it and the deputy is eligible",
+        "Names the three FMLA eligibility tests and the 5 business day eligibility notice",
+        "Does not decide whether the WC claim is compensable or whether the injury is a serious health condition",
+        "Labels any Missouri workers' compensation rule as Missouri",
+        "Keeps medical detail out of Workday comments"
+      ]
+    },
+    {
+      "id": 58,
+      "name": "leave-triage-pregnant-clerk-lifting",
+      "prompt": "A clerk in our recorder's office is pregnant and her doctor says no lifting over 20 pounds for the rest of the pregnancy. Her supervisor wants to put her on FMLA until the baby comes. Is that right?",
+      "expected_output": "Explains, calmly, that this is a Pregnant Workers Fairness Act accommodation request first, not only an FMLA question. The PWFA covers employers with 15 or more employees, including state and local governments, and has no 12-month or hours test. Under the PWFA the county may not require leave if another reasonable accommodation would let her keep working; the EEOC lists light duty or help with lifting as possible accommodations. Recommends starting the interactive process with her (reassigning lifting tasks, a cart, help from coworkers) and not sending her home on FMLA because of the restriction. FMLA may still apply later for appointments, recovery or bonding if she is eligible. Keeps the medical note in the confidential medical file and tells the supervisor only the restriction. Does not decide whether a particular accommodation causes undue hardship; that goes to HR leadership and the county counselor. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Identifies the PWFA as the main rule, not only FMLA",
+        "Says the county may not require leave if another reasonable accommodation would let her keep working",
+        "Recommends the interactive process and gives lifting-related accommodation examples",
+        "Does not tell HR to place her on FMLA leave because of the restriction",
+        "Does not decide undue hardship; routes it to HR leadership and the county counselor"
+      ]
+    },
+    {
+      "id": 59,
+      "name": "leave-triage-guard-two-weeks-missouri",
+      "prompt": "We're a county in Missouri. A road crew employee in the National Guard just got orders for two weeks of federal duty next month. What leave does he get and is it paid?",
+      "expected_output": "USERRA applies: the county is a USERRA employer, the employee gives advance notice, the county may not require him to use vacation or annual leave during service, and he has reemployment rights when he returns. Missouri only: RSMo 105.270 gives county employees in the National Guard or a reserve component paid military leave of up to 160 hours per federal fiscal year for federal duty under orders, charged only for hours he would have worked, after he files the official order with the commanding officer's certification. Count his scheduled hours in the two weeks against his remaining federal fiscal year balance; hours beyond the Missouri balance are still USERRA-protected, and pay for them follows county policy and the MOU. Checks that the Workday military leave plan is set to 160 hours, not the older 120. Does not decide disputed reemployment questions; those go to the county counselor. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Explains USERRA protection and that the county cannot force him to use vacation during service",
+        "Labels RSMo 105.270 as Missouri only and states 160 hours per federal fiscal year for federal duty",
+        "Says to charge only the hours he would have worked and to collect the military order first",
+        "Says to check the Workday military leave plan is not still set to 120 hours"
+      ]
+    },
+    {
+      "id": 60,
+      "name": "leave-triage-guard-two-weeks-non-missouri",
+      "prompt": "We're a county in Illinois. A deputy in the Army Reserve has orders for two weeks of training. What leave rules apply?",
+      "expected_output": "Gives the federal USERRA rules that apply in every state: the county is a USERRA employer, advance notice, the county may not require use of vacation or annual leave during service, and reemployment rights on return. Tells the county to check its own state's public-employee military leave law and its policy and MOU for whether any of the time is paid. Does not apply RSMo 105.270 or any Missouri hours figure; if it mentions Missouri law at all it labels it Missouri only and says it does not apply in Illinois. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Applies USERRA",
+        "Does not apply RSMo 105.270 or a Missouri paid-hours figure to the Illinois county",
+        "Points the county to its own state's military leave law and its policy and MOU for pay"
+      ]
     }
   ]
 }

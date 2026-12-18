@@ -1961,15 +1961,17 @@
         "15+ employees, including state and local governments"
       ],
       "source": "https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/compliance.md",
         "references/dei-pay-equity.md",
         "references/employee-relations.md",
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "references/leave-triage.md"
       ],
       "recheck_on": "2027-10-01",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "EEOC, What You Should Know About the PWFA, read 2026-12-18: \"The PWFA applies to private employers and public sector employers (state and local governments) that have 15 or more employees.\" 29 CFR 1636.2(b)(1) (annual edition 2025-07-01) defines a covered employer as one \"who has 15 or more employees\" and 1636.2(b)(3) includes \"An entity employing a State employee (or the employee of a political subdivision of a State)\"."
     },
     {
       "id": "pwfa-effective-date",
@@ -2007,16 +2009,19 @@
       "value": "may not require leave if another accommodation works (EEOC)",
       "match": [
         "may not require leave if another accommodation works (EEOC)",
-        "Employer may not require leave if another reasonable accommodation would let the employee keep working"
+        "Employer may not require leave if another reasonable accommodation would let the employee keep working",
+        "\"to take leave, whether paid or unpaid, if another reasonable accommodation can be provided\" (42 U.S.C. 2000gg-1)"
       ],
       "source": "https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/employee-relations.md",
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "references/leave-triage.md"
       ],
       "recheck_on": "2027-10-01",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "42 U.S.C. 2000gg-1 (2024 edition, govinfo.gov/link/uscode/42/2000gg-1), read 2026-12-18: \"It shall be an unlawful employment practice for a covered entity to— ... (4) require a qualified employee to take leave, whether paid or unpaid, if another reasonable accommodation can be provided to the known limitations related to the pregnancy, childbirth, or related medical conditions of the qualified employee\"."
     },
     {
       "id": "ada-plain-language-request",
@@ -2109,7 +2114,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/employee-relations.md",
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "references/leave-triage.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation"
@@ -2234,15 +2240,18 @@
       "claim": "FMLA covers all public agencies, including every county regardless of size.",
       "value": "\"FMLA applies to all public agencies\" — every county, regardless of size",
       "match": [
-        "\"FMLA applies to all public agencies\" — every county, regardless of size"
+        "\"FMLA applies to all public agencies\" — every county, regardless of size",
+        "Public agencies are covered employers without regard to the number of employees employed (29 CFR 825.104(a))"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=108&year=mostrecent",
-      "verified_on": "2026-12-17",
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
+      "verified_on": "2026-12-18",
       "files": [
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "references/leave-triage.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 825.104(a), annual edition 2025-07-01, read 2026-12-18: \"Employers covered by FMLA also include ... any public agency. Public agencies are covered employers without regard to the number of employees employed.\""
     },
     {
       "id": "fmla-12-months",
@@ -2252,27 +2261,32 @@
         "at least 12 months"
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=110&year=mostrecent",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "references/leave-triage.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 825.110(a), annual edition 2025-07-01, read 2026-12-18: \"An eligible employee is an employee of a covered employer who: (1) Has been employed by the employer for at least 12 months, and (2) Has been employed for at least 1,250 hours of service during the 12-month period immediately preceding the commencement of the leave ... and (3) Is employed at a worksite where 50 or more employees are employed by the employer within 75 miles of that worksite.\""
     },
     {
       "id": "fmla-1250-hours",
       "claim": "FMLA eligibility requires at least 1,250 hours worked in the 12 months before leave.",
       "value": "at least 1,250 hours in the past 12 months",
       "match": [
-        "at least 1,250 hours in the past 12 months"
+        "at least 1,250 hours in the past 12 months",
+        "at least 1,250 hours of service in the 12 months before the leave starts"
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=110&year=mostrecent",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "references/leave-triage.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 825.110(a), annual edition 2025-07-01, read 2026-12-18: \"An eligible employee is an employee of a covered employer who: (1) Has been employed by the employer for at least 12 months, and (2) Has been employed for at least 1,250 hours of service during the 12-month period immediately preceding the commencement of the leave ... and (3) Is employed at a worksite where 50 or more employees are employed by the employer within 75 miles of that worksite.\""
     },
     {
       "id": "fmla-50-75-mile-test",
@@ -2280,15 +2294,19 @@
       "value": "50+ employees within 75 miles",
       "match": [
         "50+ employees within 75 miles",
-        "50-employees-within-75-miles test"
+        "50-employees-within-75-miles test",
+        "50 or more employees within 75 miles of that worksite",
+        "All three must be true (29 CFR 825.110(a))"
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=110&year=mostrecent",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "references/leave-triage.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 825.110(a), annual edition 2025-07-01, read 2026-12-18: \"An eligible employee is an employee of a covered employer who: (1) Has been employed by the employer for at least 12 months, and (2) Has been employed for at least 1,250 hours of service during the 12-month period immediately preceding the commencement of the leave ... and (3) Is employed at a worksite where 50 or more employees are employed by the employer within 75 miles of that worksite.\""
     },
     {
       "id": "fmla-12-weeks",
@@ -2392,17 +2410,20 @@
         "Within 5 business days",
         "Eligibility notice sent within 5 business days",
         "Notices within 5 business days",
-        "Within **5 business days** of the initial request for leave"
+        "Within **5 business days** of the initial request for leave",
+        "Eligibility notice within 5 business days of the request, or of learning the leave may be for an FMLA reason, absent extenuating circumstances (29 CFR 825.300(b))"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/compliance.md",
         "references/hr-kpi-baseline.md",
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "references/leave-triage.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 825.300(b)(1), annual edition 2025-07-01, read 2026-12-18: \"When an employee requests FMLA leave, or when the employer acquires knowledge that an employee's leave may be for an FMLA-qualifying reason, the employer must notify the employee of the employee's eligibility to take FMLA leave within five business days, absent extenuating circumstances.\""
     },
     {
       "id": "fmla-rights-notice",
@@ -2426,16 +2447,19 @@
       "match": [
         "Within 5 business days of having enough information",
         "Designation notice sent within 5 business days of sufficient information",
-        "Within **5 business days** of having enough information to decide, absent extenuating circumstances"
+        "Within **5 business days** of having enough information to decide, absent extenuating circumstances",
+        "Designation notice within 5 business days of having enough information to decide (29 CFR 825.300(d))"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/compliance.md",
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "references/leave-triage.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 825.300(d)(1), annual edition 2025-07-01, read 2026-12-18: \"When the employer has enough information to determine whether the leave is being taken for a FMLA-qualifying reason (e.g., after receiving a certification), the employer must notify the employee whether the leave will be designated and will be counted as FMLA leave within five business days absent extenuating circumstances.\""
     },
     {
       "id": "fmla-cert-15-days",
@@ -2521,20 +2545,23 @@
     },
     {
       "id": "fmla-concurrent-wc",
-      "claim": "FMLA leave may run concurrently with workers' compensation absence when the injury is a serious health condition.",
+      "claim": "FMLA leave may run concurrently with workers' compensation absence when the injury is a serious health condition; if the employer designates it as FMLA leave it counts against the FMLA entitlement, and because the WC absence is not unpaid neither side may require substitution of paid leave, though they may agree, where state law permits, to supplement WC benefits with paid leave (29 CFR 825.207(e)).",
       "value": "Determine whether FMLA runs concurrently",
       "match": [
         "Determine whether FMLA runs concurrently",
-        "HR initiates FMLA concurrently if injury qualifies"
+        "HR initiates FMLA concurrently if injury qualifies",
+        "Designated as FMLA leave, the WC absence counts against the employee's FMLA entitlement (29 CFR 825.207(e))"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/public-safety-hr.md",
-        "references/workers-compensation.md"
+        "references/workers-compensation.md",
+        "references/leave-triage.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 825.207(e), annual edition 2025-07-01, read 2026-12-18: \"The Act provides that a serious health condition may result from injury to the employee on or off the job. If the employer designates the leave as FMLA leave in accordance with § 825.300(d), the leave counts against the employee's FMLA leave entitlement. Because the workers' compensation absence is not unpaid, the provision for substitution of the employee's accrued paid leave is not applicable, and neither the employee nor the employer may require the substitution of paid leave. However, employers and employees may agree, where state law permits, to have paid leave supplement workers' compensation benefits, such as in the case where workers' compensation only provides replacement income for two-thirds of an employee's salary.\""
     },
     {
       "id": "dol-military-fmla-guide",
@@ -2575,12 +2602,14 @@
         "Reemployment rights"
       ],
       "source": "https://www.dol.gov/agencies/vets/programs/userra/aboutuserra",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "references/leave-triage.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "DOL VETS USERRA page, read 2026-12-18: \"Individuals who believe their employment or reemployment rights under USERRA have been violated may file a complaint with VETS\". 38 U.S.C. 4312(a) (govinfo, read 2026-12-18): \"any person whose absence from a position of employment is necessitated by reason of service in the uniformed services shall be entitled to the reemployment rights and benefits and other employment benefits of this chapter if— ...\""
     },
     {
       "id": "mo-military-leave",
@@ -2590,16 +2619,19 @@
         "160 hours per federal fiscal year paid for federal military duty (as amended by 2026 H.B. 2593, effective Aug. 28, 2026; previously 120)",
         "Workday leave plan still set at 120 hours",
         "RSMo 105.270: 160 hours per federal fiscal year paid for federal military duty",
-        "leave for public employees is RSMo 105.270"
+        "leave for public employees is RSMo 105.270",
+        "and 160 hours per federal fiscal year for federal duty under orders"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.270",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/missouri-specific.md",
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "references/leave-triage.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "RSMo 105.270.1 (effective 28 Aug 2026, A.L. 2026 H.B. 2593), read 2026-12-18 at revisor.mo.gov (one read of the plain OneSection URL briefly showed another section that day; transient: the plain URL and the bid=56968 version link both showed the 105.270 text below on re-check): \"All officers and employees of this state, or of any department or agency thereof, or of any county, municipality, school district, or other political subdivision, and all other public employees of this state who are or may become members of the National Guard or of any reserve component of the Armed Forces of the United States, shall be entitled to leave of absence from their respective duties, without loss of time, pay, regular leave, impairment of efficiency rating, or of any other rights or benefits ... for all periods of military services during which they are engaged in the performance of duty or training in the service of this state at the call of the governor and as ordered by the adjutant general without regard to length of time, and for all periods of military services during which they are engaged in the performance of duty in the service of the United States under competent orders for a period not to exceed a total of one hundred sixty hours in any federal fiscal year.\" 105.270.4: \"The minimum charge for military leave shall be one hour\"."
     },
     {
       "id": "mo-jury-service",
@@ -2608,16 +2640,19 @@
       "match": [
         "An employer may not terminate, discipline, threaten or take adverse action against an employee because the employee received or responded to a jury summons",
         "A discharged employee may sue within 90 days of discharge for lost wages, other damages and reinstatement, with a reasonable attorney's fee if the employee prevails",
-        "jury-service protection is RSMo 494.460"
+        "jury-service protection is RSMo 494.460",
+        "may not require or request use of annual, vacation, personal or sick leave for jury time"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=494.460",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/missouri-specific.md",
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "references/leave-triage.md"
       ],
       "recheck_on": "2027-09-15",
-      "cycle": "mo-session"
+      "cycle": "mo-session",
+      "verification_note": "RSMo 494.460, read 2026-12-18: \"1. An employer shall not terminate, discipline, threaten or take adverse actions against an employee on account of that employee's receipt of or response to a jury summons.\" \"3. An employee may not be required or requested to use annual, vacation, personal, or sick leave for time spent responding to a summons for jury duty, time spent participating in the jury selection process, or time spent actually serving on a jury.\""
     },
     {
       "id": "mo-voting-leave",
@@ -2626,16 +2661,20 @@
       "match": [
         "RSMo 115.639: three hours off while the polls are open on election day. The employee must request the leave before election day",
         "the employer may choose which 3 hours",
+        "No discharge, penalty or pay deduction for an employee who votes",
+        "already has three successive hours off work while the polls are open",
         "to vote is RSMo 115.639"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=115.639",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/missouri-specific.md",
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "references/leave-triage.md"
       ],
       "recheck_on": "2027-09-15",
-      "cycle": "mo-session"
+      "cycle": "mo-session",
+      "verification_note": "RSMo 115.639.1, read 2026-12-18: \"... for a period of three hours between the time of opening and the time of closing the polls for the purpose of voting ... provided, however, that request shall be made for such leave of absence prior to the day of election, and provided further, that this section shall not apply to a voter on the day of election if there are three successive hours while the polls are open in which he is not in the service of his employer. The employer may specify any three hours between the time of opening and the time of closing the polls during which such employee may absent himself.\" Also 115.639.1: \"such employee, if he votes, shall not, because of so absenting himself, be liable to any penalty or discipline, nor shall any deduction be made on account of such absence from his usual salary or wages\"."
     },
     {
       "id": "mo-crime-victim-leave",
@@ -2644,16 +2683,19 @@
       "match": [
         "An employer may not discharge or discipline a witness, victim or victim's immediate family member",
         "for victims of other crimes and for witnesses, it applies upon written request",
-        "crime victim and witness protections are RSMo 595.209"
+        "crime victim and witness protections are RSMo 595.209",
+        "an employer may not discharge or discipline a witness, victim or victim's immediate family member"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=595.209",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/missouri-specific.md",
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "references/leave-triage.md"
       ],
       "recheck_on": "2027-09-15",
-      "cycle": "mo-session"
+      "cycle": "mo-session",
+      "verification_note": "RSMo 595.209.1, read 2026-12-18: \"The following rights shall automatically be afforded to victims of dangerous felonies ... and victims of domestic assault ...; and, upon written request, the following rights shall be afforded to victims of all other crimes and witnesses of crimes\". 595.209.1(14): \"An employer may not discharge or discipline any witness, victim or member of a victim's immediate family for honoring a subpoena to testify in a criminal proceeding, attending a criminal proceeding, or for participating in the preparation of a criminal proceeding, or require any witness, victim, or member of a victim's immediate family to use vacation time, personal time, or sick leave for honoring a subpoena to testify in a criminal proceeding, attending a criminal proceeding, or participating in the preparation of a criminal proceeding.\""
     },
     {
       "id": "mo-vessa",
@@ -6409,14 +6451,15 @@
         "Unpaid leave: employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period (RSMo 285.630). The statute sets no leave amount for an employer with fewer than 20 employees, so a county that small should ask counsel how much leave applies."
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.625",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/missouri-specific.md",
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "references/leave-triage.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session",
-      "verification_note": "RSMo 285.630 read the same day at https://revisor.mo.gov/main/OneSection.aspx?section=285.630."
+      "verification_note": "RSMo 285.630 read the same day at https://revisor.mo.gov/main/OneSection.aspx?section=285.630. Re-read 2026-12-18: RSMo 285.625(6): \"\\\"Employer\\\" , the state or any agency of the state, political subdivision of the state, or any person that employs at least twenty employees\"; RSMo 285.630.2: \"an employee working for an employer that employs at least fifty employees shall be entitled to a total of two workweeks of leave ... An employee working for an employer that employs at least twenty but not more than forty-nine employees shall be entitled to a total of one workweek of leave ... during any twelve-month period.\""
     },
     {
       "id": "mo-vessa-restoration",
@@ -7986,6 +8029,107 @@
       "files": [
         "references/records-management.md"
       ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/leave-triage.md"
+      ],
+      "id": "fmla-ada-greater-rights-825-702",
+      "claim": "Under 29 CFR 825.702(a), FMLA leave provisions are distinct from ADA reasonable accommodation obligations, and an employer must provide leave under whichever statutory provision provides the greater rights to employees.",
+      "value": "whichever statutory provision provides the greater rights to employees",
+      "match": [
+        "an employer must provide leave under whichever statutory provision provides the greater rights to employees (29 CFR 825.702(a))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
+      "verification_note": "29 CFR 825.702(a), annual edition 2025-07-01, read 2026-12-18: \"Thus, the leave provisions of the [FMLA] are wholly distinct from the reasonable accommodation obligations of employers covered under the [ADA] ... An employer must therefore provide leave under whichever statutory provision provides the greater rights to employees.\" 825.702(b): \"ADA's \\\"disability\\\" and FMLA's \\\"serious health condition\\\" are different concepts, and must be analyzed separately.\"",
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/leave-triage.md"
+      ],
+      "id": "pwfa-regulation-part-1636",
+      "claim": "The EEOC's PWFA regulation is 29 CFR part 1636; EEOC examples of possible PWFA accommodations include light duty or help with lifting; pregnancy itself is not a disability under the ADA; and the EEOC's summary of the rule lists court orders that limit how parts of it are enforced for some employers.",
+      "value": "The EEOC's regulation is 29 CFR part 1636",
+      "match": [
+        "The EEOC's regulation is 29 CFR part 1636",
+        "\"Light duty or help with lifting or other manual labor\"",
+        "Pregnancy itself is not a disability under the ADA",
+        "lists court orders that limit how parts of the rule are enforced for some employers"
+      ],
+      "source": "https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act",
+      "verification_note": "Read 2026-12-18. EEOC WYSK: \"On April 15, 2024, the EEOC issued its final regulation to carry out the law. The regulation went into effect on June 18, 2024.\" Examples of possible reasonable accommodations include \"Light duty or help with lifting or other manual labor\". \"Some pregnancy-related conditions may be disabilities under the law, but pregnancy itself is not a disability under the ADA.\" 29 CFR 1636.1(a) (govinfo, CFR-2025-title29-vol4-part1636.xml, annual edition 2025-07-01): \"The purpose of this part is to implement the Pregnant Workers Fairness Act, 42 U.S.C. 2000gg et seq. (PWFA).\" EEOC Summary of Key Provisions of the final rule (eeoc.gov/summary-key-provisions-eeocs-final-rule-implement-pregnant-workers-fairness-act-pwfa): \"On February 27, 2024, a federal district court in Texas issued a permanent injunction prohibiting the EEOC from accepting PWFA charges against agencies or divisions of the State of Texas. On June 17, 2024, a federal district court in Louisiana issued a preliminary injunction prohibiting the EEOC from initiating any investigation or issuing notices of right to sue for PWFA charges involving accommodations for abortions ...\" The EEOC PWFA summary, WYSK and /pregnant-workers-fairness-act landing pages, read 2026-12-18, show no 2025-2026 amendment notice; the EEOC newsroom listing was scanned, but its keyword filter did not work, so this is not a filtered newsroom search.",
+      "recheck_on": "2027-04-15",
+      "cycle": "federal-register"
+    },
+    {
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/leave-triage.md"
+      ],
+      "id": "userra-county-employer-4303",
+      "claim": "USERRA's definition of employer includes a State, and 'State' includes the agencies and political subdivisions thereof, so counties are USERRA employers (38 U.S.C. 4303(4)(A)(iii), 4303(14)).",
+      "value": "38 U.S.C. 4303",
+      "match": [
+        "\"State\" includes its agencies and political subdivisions, so a county is covered (38 U.S.C. 4303)"
+      ],
+      "source": "https://www.govinfo.gov/link/uscode/38/4303?type=usc&year=mostrecent&link-type=html",
+      "verification_note": "38 U.S.C. 4303 (2024 edition), read 2026-12-18: \"(4)(A) Except as provided in subparagraphs (B) and (C), the term \\\"employer\\\" means any person, institution, organization, or other entity that pays salary or wages for work performed or that has control over employment opportunities, including— ... (iii) a State\" and \"(14) The term \\\"State\\\" means each of the several States of the United States ... (including the agencies and political subdivisions thereof).\"",
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/leave-triage.md"
+      ],
+      "id": "userra-notice-and-return-4312",
+      "claim": "Under 38 U.S.C. 4312, the employee (or an appropriate officer of the service) gives the employer advance written or verbal notice of service unless precluded by military necessity or otherwise impossible or unreasonable; after service of less than 31 days the employee reports back by the beginning of the first full regularly scheduled work period on the first full calendar day after service ends and the expiration of eight hours after safe travel home.",
+      "value": "38 U.S.C. 4312",
+      "match": [
+        "gives advance written or verbal notice unless military",
+        "For service of less than 31 days, the employee reports back at the start of the first full regularly scheduled work period",
+        "eight hours has passed (38 U.S.C. 4312(e))"
+      ],
+      "source": "https://www.govinfo.gov/link/uscode/38/4312?type=usc&year=mostrecent&link-type=html",
+      "verification_note": "38 U.S.C. 4312 (2024 edition), read 2026-12-18: \"(a)(1) the person (or an appropriate officer of the uniformed service in which such service is performed) has given advance written or verbal notice of such service to such person's employer\" ... \"(b)(1) No notice is required under subsection (a)(1) if the giving of such notice is precluded by military necessity or, under all of the relevant circumstances, the giving of such notice is otherwise impossible or unreasonable.\" \"(e)(1)(A) In the case of a person whose period of service in the uniformed services was less than 31 days, by reporting to the employer— (i) not later than the beginning of the first full regularly scheduled work period on the first full calendar day following the completion of the period of service and the expiration of eight hours after a period allowing for the safe transportation of the person from the place of that service to the person's residence\".",
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/leave-triage.md"
+      ],
+      "id": "userra-no-forced-vacation-4316d",
+      "claim": "Under 38 U.S.C. 4316(d), an employee may choose to use accrued vacation or annual leave during military service, but no employer may require it.",
+      "value": "38 U.S.C. 4316(d)",
+      "match": [
+        "The county may not require the employee to use vacation or annual leave during service; the employee may choose to (38 U.S.C. 4316(d))"
+      ],
+      "source": "https://www.govinfo.gov/link/uscode/38/4316?type=usc&year=mostrecent&link-type=html",
+      "verification_note": "38 U.S.C. 4316(d) (2024 edition), read 2026-12-18: \"Any person whose employment with an employer is interrupted by a period of service in the uniformed services shall be permitted, upon request of that person, to use during such period of service any vacation, annual, or similar leave with pay accrued by the person before the commencement of such service. No employer may require any such person to use vacation, annual, or similar leave during such period of service.\"",
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/leave-triage.md"
+      ],
+      "id": "mo-donor-leave-state-employees-105266",
+      "claim": "Missouri only: RSMo 105.266 grants paid bone marrow donor leave (five workdays) and organ donor leave (thirty workdays) to employees of the state of Missouri, its departments or agencies; it does not name counties or other political subdivisions.",
+      "value": "RSMo 105.266",
+      "match": [
+        "The Missouri statute grants donor leave to employees of the state of Missouri, its departments or agencies; it does not name counties or other political subdivisions"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.266",
+      "verification_note": "RSMo 105.266 (effective 28 Aug 2001), read 2026-12-18: \"1. Any employee of the state of Missouri, its departments or agencies shall be granted a leave of absence for the time specified for the following purposes: (1) Five workdays to serve as a bone marrow donor if the employee provides his or her employer with written verification that he or she is to serve as a bone marrow donor; (2) Thirty workdays to serve as a human organ donor ... 2. An employee who is granted a leave of absence pursuant to this section shall receive his or her base state pay without interruption during the leave of absence.\"",
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
     }
