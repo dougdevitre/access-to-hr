@@ -72,7 +72,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Learning, development, certifications | references/learning-development.md |
 | Mandated reporters (Missouri role map, Workday training flag) | references/mandated-reporters.md |
 | Workforce planning and succession | references/workforce-planning.md |
-| Employee relations, investigations (plan, interview outlines, report and close-out letter templates; trauma-informed interviewing), ADA | references/employee-relations.md |
+| Employee relations, complaint intake (intake form and a supervisor's same-day forward), investigations (plan, interview outlines, report and close-out letter templates; trauma-informed interviewing), ADA | references/employee-relations.md |
 | DEI, pay equity analysis, EEO-4 | references/dei-pay-equity.md |
 | Change management and Workday adoption | references/change-management-adoption.md |
 | HR budget, turnover cost, Finance, board memo costing | references/hr-budget-finance.md |
