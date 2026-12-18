@@ -23,13 +23,20 @@ see when a rule or figure changed. Dates are when the change was made in this re
   or Missouri law without overstating it; civil service or merit rules), the plan the employee
   receives (expectations tied to the job description, dated examples, measurable goals,
   training and other support, plan dates, a neutral consequence statement, signatures
-  acknowledging receipt, not agreement), a dated check-in log with the same pause prompts at
-  every check-in, and the end-of-plan record. No medical detail is recorded anywhere in it.
+  acknowledging receipt, not agreement), a dated check-in log (the pause prompts sit above it
+  for the supervisor; the log itself has one box recording only that HR was told, when, and
+  whether the plan was paused), and the end of plan: an internal pre-decision checklist that
+  stays with HR, like the pre-start checklist, and the filed outcome record ("paused for HR
+  review", with no reason named). The filed parts never describe protected activity,
+  accommodation or leave requests, and no medical detail is recorded anywhere in it. The
+  employee's copy says no decision about further action is made by the plan itself, without
+  promising when one is made.
   Plan length and cadence point to references/performance.md and are labelled county practice.
 - **New template `templates/coaching-note.md`**: the note to file after the five-step coaching
   conversation in references/performance.md, step for step (expectation, gap with dated
   examples, the employee's view, what changes and by when, and the note: date, topic,
-  agreement), with a follow-up date and boxes for anything that goes to HR the same day.
+  agreement), with a follow-up date and one box recording only that something HR must handle
+  went to HR the same day (the triggers are in its Notes for HR, not on the note).
 - **The "PIPs with documented check-ins" KPI is now measurable** from the PIP's check-in log;
   its source in references/performance.md names the log. references/performance.md links both
   templates from "Coaching Before Discipline" and "PIP Contents"; the SKILL.md reference

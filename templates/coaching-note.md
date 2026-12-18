@@ -45,11 +45,8 @@ Topic: [TOPIC, FOR EXAMPLE TIMELINESS OF REPORTS]
 Agreement in one line: [AGREEMENT]
 Follow-up date: [DATE]
 
-Anything to send to HR the same day (check if it came up; write no details here):
-  - [ ] The employee mentioned a medical need, pregnancy or a religious practice
-        (accommodation process)
-  - [ ] The employee made a complaint or raised a concern about how they are treated
-  - [ ] The employee asked for or mentioned leave
+Same-day referral to HR (see Notes for HR for what counts):
+  - [ ] Something came up that HR must handle; told HR on [DATE] (no details here)
 
 Supervisor: [SIGNATURE]   Date: [DATE]
 ```
@@ -63,11 +60,15 @@ Supervisor: [SIGNATURE]   Date: [DATE]
   Workday"), using the naming convention in references/records-management.md. A coaching
   note is not discipline: it records a conversation.
 - [CHECK LOCALLY: WHETHER COUNTY POLICY OR THE MOU SAYS A COACHING NOTE IS SHARED WITH THE EMPLOYEE, HOW LONG IT MAY BE RELIED ON, AND WHETHER IT IS KEPT IN THE PERSONNEL FILE OR A SUPERVISOR'S FILE]
-- If a box at the end is checked, the supervisor tells HR the same day. A medical need,
-  pregnancy-related limitation or religious practice starts the accommodation process
-  (references/employee-relations.md, "ADA Reasonable Accommodation" and "Accommodation
-  Templates"); a complaint goes to the Intake section of the same file. Medical
-  detail never goes in this note.
+- **What HR must handle (the supervisor's prompt; not written on the note).** If, during the
+  conversation, the employee mentions a medical need, a pregnancy-related limitation or a
+  religious practice, makes a complaint or raises a concern about how they are treated, or
+  asks for or mentions leave, the supervisor tells HR the same day and checks the one box at
+  the end, without describing it. A medical need, pregnancy-related limitation or religious
+  practice starts the accommodation process (references/employee-relations.md, "ADA
+  Reasonable Accommodation" and "Accommodation Templates"); a complaint goes to HR's intake
+  steps in the same file, recorded on templates/complaint-intake-form.md. Because the note is filed as Disciplinary, protected
+  activity, accommodation or leave requests and medical detail never go in it.
 - If coaching has not worked and the issue is performance, the next tool may be a plan:
   templates/performance-improvement-plan.md. The decision to start one is not made in this
   note.

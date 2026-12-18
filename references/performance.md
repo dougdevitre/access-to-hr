@@ -63,9 +63,10 @@ is serious (violence, theft, harassment, safety).
 5. Write a short note to file (date, topic, agreement)
 
 Template: `templates/coaching-note.md` records these five steps in order as the note to file
-(date, topic, agreement and a follow-up date), with boxes for anything the supervisor must send
-to HR the same day (a medical need, pregnancy or religious practice, a complaint, leave). It
-is filed as Disciplinary (see "Documentation in Workday" below) and is not itself discipline.
+(date, topic, agreement and a follow-up date), with one box showing that something HR must
+handle (a medical need, pregnancy or religious practice, a complaint, leave) went to HR the
+same day, without describing it. It is filed as Disciplinary (see "Documentation in Workday"
+below) and is not itself discipline, so protected activity and medical detail stay out of it.
 
 ---
 
@@ -89,7 +90,9 @@ Template: `templates/performance-improvement-plan.md` puts these sections into a
 plan, with a pre-start checklist for the supervisor and HR (a retaliation-timing checkbox for
 recent protected activity, "Employee raised a medical need: pause and start the ADA process"
 with the pregnancy and religious routes, leave, representation under the MOU, and civil service
-rules), a dated check-in log and an end-of-plan record. The template gives structure only:
+rules), a dated check-in log and an end-of-plan record. The pre-start and pre-decision
+checklists stay with HR; the filed parts (plan, log, outcome record) do not describe protected
+activity, accommodation or leave requests, or medical detail. The template gives structure only:
 whether to start, extend, close or end a plan, and any action afterwards, is decided by the
 supervisor or appointing authority with HR leadership and the county counselor, and the
 end-of-plan record is completed by them, not by the skill.

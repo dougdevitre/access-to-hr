@@ -211,7 +211,8 @@ The two performance templates follow references/performance.md. `templates/coach
 is the supervisor's note to file after a coaching conversation, in the order of the five steps
 of "Coaching Before Discipline" (the expectation, the gap with dated examples, the employee's
 view, what changes and by when, and the note: date, topic, agreement), with a follow-up date
-and boxes for anything that goes to HR the same day.
+and one box showing that something HR must handle went to HR the same day, without describing
+it.
 `templates/performance-improvement-plan.md` turns "PIP Contents" into a fillable plan in four
 parts: an internal pre-start checklist (a retaliation-timing checkbox for recent protected
 activity, the prompt "Employee raised a medical need: pause and start the ADA process" with the
@@ -219,7 +220,10 @@ pregnancy (PWFA) and religious routes to the accommodation templates, FMLA and o
 representation under the MOU and civil service or merit rules), the plan the employee receives
 (expectations tied to the job description, dated examples, measurable goals, support, plan
 dates, a neutral consequence statement and signatures acknowledging receipt, not agreement), a
-dated check-in log, and an end-of-plan record. **They give structure only:** whether to start,
+dated check-in log, and the end of plan: an internal pre-decision checklist and the filed
+outcome record. The pre-start and pre-decision checklists stay with HR in a restricted case
+file; the filed parts (plan, log, outcome record and the coaching note) never describe protected
+activity, accommodation or leave requests (one box records only that HR was told and when). **They give structure only:** whether to start,
 extend, close or end a plan, and any discipline, is decided by the supervisor or appointing
 authority with HR leadership and the county counselor under civil service rules and the MOU,
 and only those decision makers complete the end-of-plan record. Plan length and check-in
@@ -319,8 +323,8 @@ fluent review first. To ask the skill for a new aid, use the Job Aid shape in
 references/response-templates.md; it follows the same rules.
 
 Discipline templates (warnings, suspensions, pre-disciplinary notices) are not in the starter
-set (the coaching note and the PIP are performance tools, not discipline). They depend heavily on civil service rules and MOUs and need counsel review before they
-are added.
+set (the coaching note and the PIP are performance tools, not discipline). They depend heavily
+on civil service rules and MOUs and need counsel review before they are added.
 
 ## Checks
 

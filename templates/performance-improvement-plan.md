@@ -16,9 +16,12 @@
 
 ## Letter
 
-Four parts. Part 1 is internal (supervisor and HR) and is not given to the employee. Part 2 is
-the plan the employee receives. Part 3 is the check-in log, filled in at every check-in. Part 4
-is completed only by the decision makers when the plan ends.
+Four parts. Part 1 is internal (supervisor and HR), is not given to the employee and is not
+filed in the personnel file. Part 2 is the plan the employee receives. Part 3 is the check-in
+log, filled in at every check-in. Part 4 is completed only by the decision makers when the plan
+ends: 4A is an internal pre-decision checklist that stays with HR, like Part 1, and 4B is the
+outcome record that is filed. Protected activity, accommodation requests and leave requests are
+handled through HR and are never described on Part 2, Part 3 or Part 4B.
 
 ### Part 1 — Before you start (internal checklist; not given to the employee)
 
@@ -45,7 +48,9 @@ Date reviewed with HR: [DATE]
   - [ ] Asked for or took FMLA or other protected leave
   - [ ] Asked for an accommodation (disability, pregnancy-related or religious)
   - [ ] Filed or reported a workers' compensation claim or injury
-  - [ ] Made a whistleblower report (a report of a violation of law, waste or abuse)
+  - [ ] Made a whistleblower report (a report of a suspected violation of law, rule or
+        policy, mismanagement, waste, abuse of authority, or a danger to public health or
+        safety)
   - [ ] Took part in union activity
   If any box is checked: pause. HR leadership and the county counselor review the timing
   before the plan starts, and again before it ends. Do not start the plan until they have.
@@ -138,8 +143,9 @@ This plan runs from [START DATE] to [END DATE].
 6. If the goals are not met
 If the goals are not met by the end date, the county may take further action consistent
 with [POLICY NAME], civil service rules and the MOU, which may include
-[CONSEQUENCE AS STATED IN COUNTY POLICY OR THE MOU]. No decision is made by this plan. Any
-decision is made after the plan ends, by [DECISION MAKER ROLE] with HR.
+[CONSEQUENCE AS STATED IN COUNTY POLICY OR THE MOU]. No decision about further action is
+made by this plan itself. Any such decision is made by [DECISION MAKER ROLE] with HR, under
+[POLICY NAME], civil service rules and the MOU.
 
 7. Your comments
 You may give written comments on this plan. They will be attached to it.
@@ -152,6 +158,22 @@ HR Partner: [SIGNATURE]   Date: [DATE]
 ```
 
 ### Part 3 — Check-in log
+
+**Supervisor prompts (not written on the log).** Before and during each check-in, watch for
+anything HR must handle, and tell [HR PARTNER ROLE] the same day without describing it on the
+log:
+
+- Employee raised a medical need: pause and start the ADA process (the accommodation
+  templates, starting with templates/accommodation-request-acknowledgment.md; variant B for
+  pregnancy, childbirth or a related condition, variant C for a religious belief or practice).
+- The employee asked for or started FMLA or other leave.
+- The employee made a complaint, filed a grievance or charge, served as a witness, asked for an
+  accommodation, reported an injury or a workers' compensation claim, made a whistleblower
+  report or took part in union activity. HR leadership and the county counselor review the
+  timing before the plan goes on.
+- The employee asked for a representative: pause and ask HR.
+
+The log records only that something came up, when HR was told and whether the plan was paused.
 
 ```letter
 Draft for HR or counsel review — not legal advice. Remove this line before sending.
@@ -173,30 +195,26 @@ Support given or adjusted: [SUPPORT]
 Employee's comments: [IN THE EMPLOYEE'S OWN WORDS]
 Next check-in date: [DATE]
 Since the last check-in:
-  - [ ] Employee raised a medical need: pause and start the ADA process.
-        Tell HR the same day. Write no medical detail here.
-  - [ ] Employee asked for or started leave: tell HR before the next check-in.
-  - [ ] Employee made a complaint, filed a grievance or charge, asked for an accommodation,
-        reported an injury or a concern, or took part in union activity: tell HR. HR
-        leadership and the county counselor review the timing before the plan goes on.
-  - [ ] Employee asked for a representative: pause and ask HR.
+  - [ ] Something came up that HR must handle (do not describe it here). Told
+        [HR PARTNER ROLE] on [DATE]; plan paused: [YES OR NO].
   - [ ] A check-in was missed or moved: new date [DATE], reason [REASON].
 Supervisor initials: [INITIALS]   Employee initials: [INITIALS]
 ```
 
-### Part 4 — End-of-plan record (completed by the decision makers only)
+### Part 4 — End of plan (completed by the decision makers only)
+
+Part 4 is completed by the decision maker with HR leadership. It is never completed by a
+template or an AI tool, and the supervisor does not complete it alone.
+
+#### Part 4A — Pre-decision checklist (internal; stays with HR, not filed)
 
 ```letter
 Draft for HR or counsel review — not legal advice. Remove this line before sending.
 
-PIP END-OF-PLAN RECORD — INTERNAL
-
-This part is completed by the decision maker with HR leadership. It is never completed by a
-template or an AI tool, and the supervisor does not complete it alone.
+PIP PRE-DECISION CHECKLIST — INTERNAL
 
 Employee: [EMPLOYEE NAME OR EMPLOYEE ID]
 Plan dates: [START DATE] to [END DATE]
-Check-ins held: [COUNT] of [COUNT SCHEDULED] (the check-in log is attached)
 
 Before deciding:
   - [ ] The retaliation timing check in Part 1 was done again with HR leadership and the
@@ -204,10 +222,24 @@ Before deciding:
   - [ ] Any accommodation request or leave during the plan was handled first
   - [ ] Civil service or merit rules and the MOU were checked for the next step
 
+Checked by: [HR LEADERSHIP ROLE]   Date: [DATE]
+```
+
+#### Part 4B — End-of-plan record (filed)
+
+```letter
+Draft for HR or counsel review — not legal advice. Remove this line before sending.
+
+PIP END-OF-PLAN RECORD
+
+Employee: [EMPLOYEE NAME OR EMPLOYEE ID]
+Plan dates: [START DATE] to [END DATE]
+Check-ins held: [COUNT] of [COUNT SCHEDULED] (the check-in log is attached)
+
 Outcome recorded by the decision maker:
   - [ ] Goals met; plan closed
   - [ ] Plan extended to [NEW END DATE]; reason: [REASON]
-  - [ ] Plan paused for [ACCOMMODATION PROCESS, LEAVE OR HR REVIEW]
+  - [ ] Plan paused for HR review; new dates [DATES]
   - [ ] Goals not met; next steps under county policy, civil service rules and the MOU, as
         decided by [DECISION MAKER ROLE]
 
@@ -221,7 +253,7 @@ Date: [DATE]
 - **Structure only.** Whether to start, extend, close or end a plan, and any discipline, is
   decided by the supervisor or appointing authority with HR leadership and the county
   counselor, under civil service rules and the MOU (SKILL.md, "Decision belongs to
-  leadership"). Part 4 is recorded by those decision makers; the skill never fills it in.
+  leadership"). Part 4 (4A and 4B) is recorded by those decision makers; the skill never fills it in.
 - **Plan length and check-ins.** Set the dates from the length guidance in
   references/performance.md, "PIP Contents" (long enough to show change), and the cadence
   from "Running the PIP" (weekly or biweekly, documented). These are county practice, not
@@ -236,9 +268,13 @@ Date: [DATE]
   whistleblower section.
 - **Check-in log.** The log is the evidence for the "PIPs with documented check-ins" KPI in
   references/performance.md (source: HR case log). Record each check-in date in the case log.
-- **Filing.** File the signed plan, the check-in log, the employee's comments and the
-  end-of-plan record in the Disciplinary category (references/performance.md, "Documentation
-  in Workday"), using the naming convention in references/records-management.md. Part 1 stays
-  with HR.
+- **Filing.** File the signed plan (Part 2), the check-in log (Part 3), the employee's
+  comments and the end-of-plan record (Part 4B) in the Disciplinary category
+  (references/performance.md, "Documentation in Workday"), using the naming convention in
+  references/records-management.md. Part 1 and Part 4A stay with HR in a restricted HR case
+  file, not the personnel file. Protected activity, accommodation or leave requests and medical
+  information are never described in the filed parts: they are handled through HR, and
+  accommodation documentation goes in Confidential — Medical
+  (references/privacy-and-redaction.md, "Where Sensitive Files Belong").
 - **Language.** Use neutral, specific, behavior-and-results wording. Describe the work, not
   the person; no labels, guesses about motives or comparisons with coworkers by name.

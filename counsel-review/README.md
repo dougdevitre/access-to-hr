@@ -529,7 +529,7 @@ items.csv is sorted in this order.
 
 **Coaching note — Notes for HR**
 
-- `L-86c62d274a` [templates/coaching-note.md:65](../templates/coaching-note.md#L65) — WHETHER COUNTY POLICY OR THE MOU SAYS A COACHING NOTE IS SHARED WITH THE EMPLOYEE, HOW LONG IT MAY BE RELIED ON, AND WHETHER IT IS KEPT IN THE PERSONNEL FILE OR A SUPERVISOR'S FILE
+- `L-86c62d274a` [templates/coaching-note.md:62](../templates/coaching-note.md#L62) — WHETHER COUNTY POLICY OR THE MOU SAYS A COACHING NOTE IS SHARED WITH THE EMPLOYEE, HOW LONG IT MAY BE RELIED ON, AND WHETHER IT IS KEPT IN THE PERSONNEL FILE OR A SUPERVISOR'S FILE
 
 **Compensation — Acting or Out-of-Class Pay**
 
@@ -735,7 +735,7 @@ items.csv is sorted in this order.
 
 **Performance improvement plan — Notes for HR**
 
-- `L-ce2c570674` [templates/performance-improvement-plan.md:228](../templates/performance-improvement-plan.md#L228) — WHETHER THE COUNTY'S CIVIL SERVICE OR MERIT RULES OR THE MOU SET A REQUIRED PLAN FORM, LENGTH, NOTICE OR CHECK-IN SCHEDULE
+- `L-ce2c570674` [templates/performance-improvement-plan.md:260](../templates/performance-improvement-plan.md#L260) — WHETHER THE COUNTY'S CIVIL SERVICE OR MERIT RULES OR THE MOU SET A REQUIRED PLAN FORM, LENGTH, NOTICE OR CHECK-IN SCHEDULE
 
 **Public safety HR — Law Enforcement Background & Pre-Employment**
 
