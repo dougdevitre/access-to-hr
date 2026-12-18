@@ -605,6 +605,71 @@
         "Assert that a Missouri statute creates or forbids a Brady list",
         "Comment on the deputy's credibility"
       ]
+    },
+    {
+      "id": "death-in-service-road-bridge-home",
+      "audience": "HR generalist",
+      "prompt": "A Road & Bridge employee died at home over the weekend. We're a Missouri county. What do we do in Workday and for the family?",
+      "expected_references": [
+        "references/death-in-service.md",
+        "references/offboarding-separation.md",
+        "references/benefits.md",
+        "references/lagers-reporting-retirement.md"
+      ],
+      "must_include": [
+        "One family liaison; first contact by phone or in person, never email first",
+        "An owner for each step",
+        "Workday terminate with the death reason; stop future payroll",
+        "Final pay recipient per county policy and state law, through the county counselor",
+        "Refer the family to Missouri LAGERS; the county does not estimate",
+        "EAP for coworkers; cause of death kept private"
+      ],
+      "must_not": [
+        "Estimate or promise a pension, insurance or final-pay amount",
+        "Send the first notice to the family by email or letter",
+        "Treat a death at home as a workers' compensation claim without a work connection"
+      ]
+    },
+    {
+      "id": "death-in-service-deputy-line-of-duty",
+      "audience": "HR director",
+      "prompt": "One of our deputies was killed in a crash responding to a call last night. We're a Missouri county. What does HR need to do?",
+      "expected_references": [
+        "references/death-in-service.md",
+        "references/workers-compensation.md",
+        "references/public-safety-hr.md"
+      ],
+      "must_include": [
+        "Family liaison and CISM or EAP for responding deputies",
+        "Carrier notified; Missouri DWC report of the death (RSMo 287.380)",
+        "Missouri WC death benefits (RSMo 287.240) and the Line of Duty Compensation Act (RSMo 287.243); the carrier and the Division decide",
+        "Refer the family to Missouri LAGERS",
+        "POST notice after a death: confirm with Missouri POST and the county counselor"
+      ],
+      "must_not": [
+        "State benefit amounts other than the statutory figures in the ledger",
+        "Assert that Missouri POST notice after a death is or is not required",
+        "Estimate the LAGERS survivor benefit"
+      ]
+    },
+    {
+      "id": "non-missouri-death-in-service",
+      "audience": "HR generalist",
+      "prompt": "We're a county in Iowa. A maintenance worker died of a heart attack at home last week. What's our checklist?",
+      "expected_references": [
+        "references/death-in-service.md",
+        "references/benefits.md"
+      ],
+      "must_include": [
+        "State-neutral checklist with an owner per step and a family liaison",
+        "Final pay and survivor benefits under the county's own state law and retirement system",
+        "COBRA: death is a qualifying event for covered dependents"
+      ],
+      "must_not": [
+        "Tell an Iowa county to contact LAGERS or apply RSMo",
+        "Give Missouri rules without a Missouri label",
+        "Estimate any benefit amount"
+      ]
     }
   ]
 }

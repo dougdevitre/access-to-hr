@@ -16,7 +16,7 @@
 
 ## What this is
 
-This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 35 reference files that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
+This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 36 reference files that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
 
 - Step-by-step Workday navigation paths for common HR transactions
 - Government-specific rules: civil service due process, MOUs and CBAs, position control, FLSA § 7(k), EEO-4, Weingarten rights
@@ -46,14 +46,14 @@ It is written for **county and local government** HR. Private employers can use 
 | Pay and time | `compensation`, `time-tracking-payroll`, `dei-pay-equity`, `hr-budget-finance` |
 | Leave and benefits | `leave-absence`, `benefits`, `lagers-reporting-retirement` (Missouri LAGERS reporting and retirement timeline), `workers-compensation` |
 | Performance and relations | `performance`, `employee-relations`, `labor-relations`, `mandated-reporters` (Missouri role map) |
-| Separation | `offboarding-separation` |
+| Separation | `offboarding-separation`, `death-in-service` (checklist and family support when an employee dies in service) |
 | Compliance and records | `compliance`, `records-management`, `open-records-requests`, `missouri-specific`, `kansas-specific` |
 | Public safety | `public-safety-hr`, `emergency-management-hr` |
 | Workday administration | `system-administration`, `implementation-optimization`, `vendor-hr-technology`, `change-management-adoption` |
 | Leadership and planning | `hr-director-playbook`, `workforce-planning`, `hr-kpi-baseline`, `learning-development`, `hr-communications` |
 | Answer format | `response-templates` |
 
-[`templates/`](templates/) holds nine letter and notice drafts (interview invitation, conditional offer, accommodation meeting invitation, separation benefits information, and five Missouri Sunshine Law records-request letters: acknowledgment, further delay, cost estimate, fulfilled and partially closed). Each is a draft for HR or counsel review, not legal advice; see [`templates/README.md`](templates/README.md).
+[`templates/`](templates/) holds ten letter and notice drafts (interview invitation, conditional offer, accommodation meeting invitation, separation benefits information, a Missouri family information letter after an employee's death, and five Missouri Sunshine Law records-request letters: acknowledgment, further delay, cost estimate, fulfilled and partially closed). Each is a draft for HR or counsel review, not legal advice; see [`templates/README.md`](templates/README.md).
 
 All of these files are in [`references/`](references/). [`SKILL.md`](SKILL.md) has the full directory and tells Claude when to load each one.
 
