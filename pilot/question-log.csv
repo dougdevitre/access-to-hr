@@ -1,0 +1,4 @@
+date,reviewer_initials,topic,category,state,skill_version,answer_used_as_is,issue_type,severity,source_checked,correction_summary,repo_issue_or_pr,fixed_on
+2027-01-11,XX,EXAMPLE ONLY - entering intermittent FMLA leave in Workday,hr-process,MO,skill-latest 2027-01-04,yes,none,none,dol.gov FMLA guidance and our tenant (example),EXAMPLE ONLY - no correction needed,none,
+2027-01-14,YY,EXAMPLE ONLY - response clock for a Sunshine Law request,records,MO,skill-latest 2027-01-04,partly,unclear,low,RSMo 610.023.3 (example),EXAMPLE ONLY - answer did not say who in the county acts as custodian; reviewer added that step,EXAMPLE-issue-link,2027-01-21
+2027-01-19,ZZ,EXAMPLE ONLY - Workday path for an acting pay assignment,pay-and-classification,MO,skill-latest 2027-01-04,partly,workday_path,low,checked with our HRIS admin (example),county-specific - EXAMPLE ONLY - path label differs in our tenant only; added to our job aid,none,

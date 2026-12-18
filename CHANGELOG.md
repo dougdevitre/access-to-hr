@@ -5,6 +5,19 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Pilot kit
+- **`pilot/`:** what a county needs to run a limited 60 to 90 day pilot with a person reviewing
+  every answer: a plan with prerequisites, roles, timeline, go/no-go criteria and stop rules
+  (README), a one-page usage policy to fill in and sign, a question log (CSV plus column guide
+  and weekly review), a 10-question smoke test taken word for word from `evals/evals.json`
+  (both required safety cases first), a data-handling checklist for IT, the records custodian
+  and counsel (vendor settings written as questions to confirm, not as facts), and a 60 to 90
+  minute training outline. Not part of the skill zip.
+- **`scripts/test/pilot-kit.test.mjs`:** keeps the smoke test and training demos in step with
+  `evals/evals.json`, checks the log's columns and allowed values, the 911/988-first order,
+  the issue-form names, that no phone number outside the ledger appears, and that `pilot/` is
+  not in the zip.
+
 ### Federal baseline for counties outside Missouri (backlog #75)
 - **New file:** references/federal-baseline.md collects the federal-only rules for a county in
   a state with no states/ file, or a federal-only question: FLSA (overtime, comp time for public
