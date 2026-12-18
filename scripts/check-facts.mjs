@@ -24,7 +24,12 @@
 //   6. a recheck date is not after verified_on, is more than the ledger's
 //      optional `max_recheck_days` after it, or (when the ledger defines
 //      `cycles`) a fact's `cycle` is unknown, missing for a recheck_on, or
-//      longer than that cycle's `max_days`.
+//      longer than that cycle's `max_days`;
+//   7. a fact has no `jurisdiction`, or one that is not a key of the ledger's
+//      top-level `jurisdictions` object (whose law or body the fact states,
+//      e.g. "US", "MO" or "practice"; the ledger defines the set and what each
+//      value means, so each repo can name its own states). A ledger without a
+//      non-empty `jurisdictions` object fails too.
 // Every failure is printed, not just the first. A fact due within 14 days is a
 // warning. Facts verified against an annual cycle set `recheck_on` to the next
 // cycle's date instead of a day count.
@@ -45,7 +50,7 @@ import { pathToFileURL } from "node:url";
 
 export const DAY = 86400000;
 export const WARN_WINDOW_DAYS = 14;
-const REQUIRED = ["id", "claim", "value", "source", "verified_on", "files"];
+const REQUIRED = ["id", "claim", "value", "source", "jurisdiction", "verified_on", "files"];
 
 export const isISODate = (s) => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s));
 const utc = (s) => new Date(`${s}T00:00:00Z`);
@@ -94,8 +99,15 @@ export function dueDate(fact, defaultDays) {
   return new Date(utc(fact.verified_on).getTime() + days * DAY);
 }
 
-// Validate one fact's shape. Returns an array of error strings (empty === ok).
-export function validateFact(fact, defaultDays) {
+// The allowed `jurisdiction` values: the keys of the ledger's top-level
+// `jurisdictions` object (rule 7). Empty when the ledger defines none.
+export const jurisdictionsOf = (ledger) =>
+  ledger && ledger.jurisdictions && typeof ledger.jurisdictions === "object" && !Array.isArray(ledger.jurisdictions) ? Object.keys(ledger.jurisdictions) : [];
+
+// Validate one fact's shape. `jurisdictions` is the list of allowed
+// `jurisdiction` values (see jurisdictionsOf); when given, any other value is
+// an error. Returns an array of error strings (empty === ok).
+export function validateFact(fact, defaultDays, jurisdictions) {
   const errors = [];
   const tag = fact && typeof fact.id === "string" ? fact.id : "<no id>";
   if (!fact || typeof fact !== "object") return [`${tag}: fact is not an object`];
@@ -105,6 +117,7 @@ export function validateFact(fact, defaultDays) {
   if (fact.recheck_on !== undefined && !isISODate(fact.recheck_on)) errors.push(`${tag}: recheck_on "${fact.recheck_on}" is not a YYYY-MM-DD date`);
   if (fact.recheck_days === undefined && fact.recheck_on === undefined && (!Number.isInteger(defaultDays) || defaultDays <= 0)) errors.push(`${tag}: no recheck_days, no recheck_on and no usable recheck_days_default`);
   if (fact.source !== undefined && !/^https:\/\/\S+$/.test(String(fact.source))) errors.push(`${tag}: source must be an https URL`);
+  if (fact.jurisdiction !== undefined && fact.jurisdiction !== null && fact.jurisdiction !== "" && Array.isArray(jurisdictions) && !(typeof fact.jurisdiction === "string" && jurisdictions.includes(fact.jurisdiction))) errors.push(`${tag}: unknown jurisdiction ${JSON.stringify(fact.jurisdiction)} (one of: ${jurisdictions.join(", ") || "none defined in the ledger's jurisdictions"})`);
   if (fact.files !== undefined && (!Array.isArray(fact.files) || fact.files.length === 0 || !fact.files.every((f) => typeof f === "string" && f))) errors.push(`${tag}: files must be a non-empty array of paths`);
   if (fact.match !== undefined && (!Array.isArray(fact.match) || fact.match.length === 0 || !fact.match.every((m) => typeof m === "string" && m.trim()))) errors.push(`${tag}: match must be a non-empty array of strings`);
   if (fact.anchor_exempt !== undefined && !(typeof fact.anchor_exempt === "string" && fact.anchor_exempt.trim())) errors.push(`${tag}: anchor_exempt must be a non-empty reason`);
@@ -121,10 +134,12 @@ export function evaluateLedger({ ledger, today, files }) {
   const defaultDays = ledger.recheck_days_default;
   if (defaultDays !== undefined && (!Number.isInteger(defaultDays) || defaultDays <= 0)) errors.push("ledger: recheck_days_default must be a positive integer");
   if (!ledger.facts.length) errors.push("ledger: facts is empty");
+  const jurisdictions = jurisdictionsOf(ledger);
+  if (!jurisdictions.length) errors.push('ledger: "jurisdictions" must be an object naming the allowed values of each fact\'s "jurisdiction"');
 
   const seen = new Set();
   for (const fact of ledger.facts) {
-    const shape = validateFact(fact, defaultDays);
+    const shape = validateFact(fact, defaultDays, jurisdictions);
     if (shape.length) {
       errors.push(...shape);
       continue;

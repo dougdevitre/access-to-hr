@@ -133,6 +133,15 @@ export function contexts(text) {
   return { lines, out };
 }
 
+// For each line of a file, whether it counts as labelled Missouri under rules
+// 1-3 above (its block, its table row or header, or its heading says Missouri
+// or MO). checkMoLabels uses it, and scripts/test/mo-fact-labels.test.mjs uses
+// it to check that ledger facts with jurisdiction "MO" sit on labelled lines.
+export function labelledLines(text) {
+  const { out } = contexts(text);
+  return out.map((c) => LABEL.test(c.block) || LABEL.test(c.table) || LABEL.test(c.heading));
+}
+
 // files: Map<relativePath, text>; allowlist: [{ file, match, reason }]
 // Returns { hits: [{file, line, term, text}], errors: [string] }.
 export function checkMoLabels(files, allowlist = []) {
@@ -148,12 +157,12 @@ export function checkMoLabels(files, allowlist = []) {
   });
 
   for (const [file, text] of files) {
-    const { lines, out } = contexts(text);
+    const lines = text.split(/\r?\n/);
+    const labelled = labelledLines(text);
     lines.forEach((l, i) => {
       const terms = TERMS.filter((t) => t.re.test(l)).map((t) => t.name);
       if (!terms.length) return;
-      const c = out[i];
-      if (LABEL.test(c.block) || LABEL.test(c.table) || LABEL.test(c.heading)) return;
+      if (labelled[i]) return;
       const allowed = allowlist.findIndex((a) => a && a.file === file && typeof a.match === "string" && a.match && l.includes(a.match));
       if (allowed >= 0) {
         used.add(allowed);

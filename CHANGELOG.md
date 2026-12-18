@@ -5,6 +5,27 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Jurisdiction on every fact (backlog #76)
+- Every fact in `facts/ledger.json` now has a `jurisdiction`, right after `source`: `US`, `MO`
+  or `practice`. The allowed values, and the rule for choosing each, are in the ledger's new
+  top-level `jurisdictions` object, next to `cycles`. Backfilled from the source host, then
+  checked claim by claim: 262 `MO`, 254 `US`, 11 `practice`. 15 facts differ from their host's
+  default (for example `mo-no-osha-state-plan` is sourced on osha.gov but states a Missouri
+  fact, and the 988 Lifeline facts are `US` because federal law sets the number).
+- `scripts/check-facts.mjs` fails on a fact with no `jurisdiction` or one the ledger does not
+  define, and on a ledger with no `jurisdictions` object; unit tests cover missing, unknown
+  and valid values.
+- New `scripts/test/mo-fact-labels.test.mjs`: every match string of an `MO` fact must sit on a
+  line that `check-mo-labels.mjs` counts as labelled Missouri (same line or paragraph, table
+  row or header, or a heading above). It reuses the lint's logic through the new
+  `labelledLines` export. Three ledger match strings of `MO` facts also hit federal text
+  (the EEOC charge row in compliance.md, and "within 3 business days" on Form I-9 lines in
+  compliance.md and records-management.md); they are listed as known exceptions in the test
+  until the ledger anchors them on Missouri wording.
+- Two lines now say Missouri: the Sunshine KPI row in compliance.md and the Form I-9 note
+  under Missouri electronic records in records-management.md.
+- CONTRIBUTING.md rule 11 documents the field and the rule for choosing a value.
+
 ### Missouri answer audit
 22 realistic Missouri county HR questions were answered from the skill's own files, then each
 answer was checked against primary sources (revisor.mo.gov, labor.mo.gov, Missouri DSS, govinfo,

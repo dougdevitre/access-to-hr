@@ -9,7 +9,7 @@ import { mkdtemp, mkdir, writeFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
-import { evaluateLedger, validateFact, dueDate, normalise, claimFigures, figuresIn } from "../check-facts.mjs";
+import { evaluateLedger, validateFact, dueDate, normalise, claimFigures, figuresIn, jurisdictionsOf } from "../check-facts.mjs";
 
 const utc = (s) => new Date(`${s}T00:00:00Z`);
 const SCRIPT = new URL("../check-facts.mjs", import.meta.url).pathname;
@@ -19,12 +19,14 @@ const fact = (over = {}) => ({
   claim: "Eldercare Locator phone number",
   value: "1-800-677-1116",
   source: "https://eldercare.acl.gov/Public/About/Contact_Info/Index.aspx",
+  jurisdiction: "US",
   verified_on: "2026-10-23",
   recheck_days: 180,
   files: ["references/aging-services.md"],
   ...over,
 });
-const ledger = (facts, extra = {}) => ({ recheck_days_default: 90, facts, ...extra });
+const JURISDICTIONS = { US: { about: "federal" }, MO: { about: "Missouri" }, practice: { about: "not law" } };
+const ledger = (facts, extra = {}) => ({ recheck_days_default: 90, jurisdictions: JURISDICTIONS, facts, ...extra });
 const files = (obj) => new Map(Object.entries(obj));
 const run = (l, today, f) => evaluateLedger({ ledger: l, today: utc(today), files: files(f) });
 
@@ -199,4 +201,26 @@ test("recheck dates: after verified_on, within max_recheck_days, and cycles are 
   assert.match(errs({ ...base, recheck_on: "2026-12-17" }).join(), /not after verified_on/);
   assert.match(errs({ ...base, cycle: "made-up" }).join(), /unknown cycle/);
   assert.match(errs({ ...base, cycle: undefined }).join(), /needs a cycle/);
+});
+
+test("jurisdiction: required, and must be one of the ledger's jurisdictions", () => {
+  const allowed = jurisdictionsOf(ledger([]));
+  assert.deepEqual(allowed, ["US", "MO", "practice"]);
+  for (const j of allowed) assert.deepEqual(validateFact(fact({ jurisdiction: j }), 90, allowed), [], `${j} is valid`);
+  for (const missing of [undefined, null, ""]) assert.deepEqual(validateFact(fact({ jurisdiction: missing }), 90, allowed), ['eldercare-locator-phone: missing "jurisdiction"']);
+  assert.deepEqual(validateFact(fact({ jurisdiction: "KS" }), 90, allowed), ['eldercare-locator-phone: unknown jurisdiction "KS" (one of: US, MO, practice)']);
+  assert.match(validateFact(fact({ jurisdiction: "mo" }), 90, allowed).join(), /unknown jurisdiction "mo"/, "values are case-sensitive");
+  assert.match(validateFact(fact({ jurisdiction: ["US"] }), 90, allowed).join(), /unknown jurisdiction \["US"\]/);
+  const f = { "references/aging-services.md": "1-800-677-1116" };
+  assert.match(run(ledger([fact({ jurisdiction: "federal" })]), "2026-11-01", f).errors.join(), /unknown jurisdiction "federal"/);
+  assert.match(run(ledger([fact({ jurisdiction: undefined })]), "2026-11-01", f).errors.join(), /missing "jurisdiction"/);
+});
+
+test("jurisdiction: a ledger without a jurisdictions object fails, and every fact's value is then unknown", () => {
+  const f = { "references/aging-services.md": "1-800-677-1116" };
+  for (const bad of [undefined, {}, ["US"], "US"]) {
+    const res = run(ledger([fact()], { jurisdictions: bad }), "2026-11-01", f);
+    assert.match(res.errors[0], /ledger: "jurisdictions" must be an object/);
+    assert.match(res.errors.join(), /unknown jurisdiction "US" \(one of: none defined/);
+  }
 });

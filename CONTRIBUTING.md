@@ -37,7 +37,21 @@ corrections to facts are the most valuable contribution.
     checked it. Anchor its `match` strings on the text that states the figure itself, not a
     heading: CI fails when the claim states a number that no match string contains. Set
     `recheck_on` to the date the rule next changes and name the `cycle` (see the ledger's
-    `$comment`); when you re-verify a fact, move `recheck_on` to the next cycle.
+    `$comment`); when you re-verify a fact, move `recheck_on` to the next cycle. Every fact
+    also needs a `jurisdiction` (placed after `source`), one of the keys of the ledger's
+    `jurisdictions` object: `US` (federal law, a federal court or a federal agency, including
+    911/988 and agency-run lines such as the Eldercare Locator), `MO` (Missouri law or a
+    Missouri body: RSMo, MO DOLIR, MO DSS, DHSS, POST, the Attorney General, LAGERS, the
+    Missouri Association of Counties) or `practice` (not a rule of any government: common
+    plan design, statistics conventions, vendor facts, hotlines run by nonprofits such as
+    Childhelp, the National Domestic Violence Hotline, RAINN and the National Human
+    Trafficking Hotline). Start from the source host (mo.gov hosts and molagers.org: `MO`;
+    other .gov: `US`; anything else: `practice`), then read the claim: a claim that states a
+    Missouri rule, even next to a federal one or as "Missouri has no such rule", is `MO`; a
+    federal rule that only names Missouri as an example stays `US`. `check-facts.mjs` fails
+    on a missing or unknown value, and `scripts/test/mo-fact-labels.test.mjs` fails when a
+    match string of an `MO` fact sits on a line that rule 9 would not count as labelled
+    Missouri.
 12. **No new unledgered numbers.** `scripts/scan-unledgered.mjs` reads every dollar amount,
     deadline ("15 calendar days", "within 24 hours", "at least 3 years", "thirty (30) days"),
     RSMo / CFR / U.S.C. citation and phone number in SKILL.md, `references/`, `templates/` and
