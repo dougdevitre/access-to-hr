@@ -9166,10 +9166,11 @@
     },
     {
       "id": "cobra-phsa-employee-notice-60-300bb-6",
-      "claim": "Under the Public Health Service Act continuation coverage rules for state and local government plans, each covered employee or qualified beneficiary is responsible for notifying the plan administrator of a divorce or legal separation, or of a dependent child ceasing to be a dependent child, within 60 days after the date of the qualifying event (42 U.S.C. 300bb-6(3)).",
+      "claim": "Under the Public Health Service Act continuation coverage rules for state and local government plans, each covered employee or qualified beneficiary is responsible for notifying the plan administrator of a divorce or legal separation, or of a dependent child ceasing to be a dependent child, within 60 days after the date of the qualifying event (42 U.S.C. 300bb-6(3)). The employer must notify the plan administrator of the employee's death, termination or reduction of hours, or Medicare entitlement (42 U.S.C. 300bb-6(2)).",
       "value": "within 60 days after the date of the qualifying event (42 U.S.C. 300bb-6(3))",
       "match": [
-        "The employee or the qualified beneficiary must notify the plan administrator of a divorce or legal separation, or of a dependent child ceasing to be a dependent child, within 60 days after the date of the qualifying event (42 U.S.C. 300bb-6(3))."
+        "The employee or the qualified beneficiary must notify the plan administrator of a divorce or legal separation, or of a dependent child ceasing to be a dependent child, within 60 days after the date of the qualifying event (42 U.S.C. 300bb-6(3)).",
+        "For the employee's death, termination or reduction of hours, or Medicare entitlement, the county as employer notifies the plan administrator (42 U.S.C. 300bb-6(2);"
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm",
       "jurisdiction": "US",
@@ -9179,14 +9180,17 @@
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation",
-      "verification_note": "Verbatim, 42 U.S.C. 300bb-6 (U.S. Code 2024 edition, govinfo, read 2026-12-18): \"In accordance with regulations prescribed by the Secretary— ... (2) the employer of an employee under a plan must notify the plan administrator of a qualifying event described in paragraph (1), (2), or (4) of section 300bb–3 of this title within 30 days of the date of the qualifying event, (3) each covered employee or qualified beneficiary is responsible for notifying the plan administrator of the occurrence of any qualifying event described in paragraph (3) or (5) of section 300bb–3 of this title within 60 days after the date of the qualifying event\". 42 U.S.C. 300bb-3: \"(3) The divorce or legal separation of the covered employee from the employee's spouse.\" \"(5) A dependent child ceasing to be a dependent child under the generally applicable requirements of the plan.\" Added for the Life Events guide (backlog #46)."
+      "verification_note": "Verbatim, 42 U.S.C. 300bb-6 (U.S. Code 2024 edition, govinfo, read 2026-12-18): \"In accordance with regulations prescribed by the Secretary— ... (2) the employer of an employee under a plan must notify the plan administrator of a qualifying event described in paragraph (1), (2), or (4) of section 300bb–3 of this title within 30 days of the date of the qualifying event, (3) each covered employee or qualified beneficiary is responsible for notifying the plan administrator of the occurrence of any qualifying event described in paragraph (3) or (5) of section 300bb–3 of this title within 60 days after the date of the qualifying event\". 42 U.S.C. 300bb-3: \"(3) The divorce or legal separation of the covered employee from the employee's spouse.\" \"(5) A dependent child ceasing to be a dependent child under the generally applicable requirements of the plan.\" Added for the Life Events guide (backlog #46). 300bb-3: \"(1) The death of the covered employee.\" \"(2) The termination (other than by reason of such employee's gross misconduct), or reduction of hours, of the covered employee's employment.\" \"(4) The covered employee becoming entitled to benefits under title XVIII of the Social Security Act\". Re-read 2026-12-18 for the employer-notice sentence in Note B (review of backlog #46)."
     },
     {
       "id": "cobra-phsa-qualified-beneficiary-300bb-8",
-      "claim": "Under 42 U.S.C. 300bb-8(3), a qualified beneficiary is an individual who, on the day before the qualifying event, is a beneficiary under the plan as the spouse or a dependent child of the covered employee; for a termination or reduction of hours, the covered employee is also a qualified beneficiary.",
+      "claim": "Under 42 U.S.C. 300bb-8(3), a qualified beneficiary is an individual who, on the day before the qualifying event, is a beneficiary under the plan as the spouse or a dependent child of the covered employee; for a termination or reduction of hours, the covered employee is also a qualified beneficiary. A child born to or placed for adoption with the covered employee during the period of continuation coverage is also a qualified beneficiary; an event is a qualifying event only if it would result in the loss of coverage of a qualified beneficiary (42 U.S.C. 300bb-3).",
       "value": "(42 U.S.C. 300bb-8(3))",
       "match": [
-        "A qualified beneficiary is a spouse or dependent child who, on the day before the qualifying event, is covered under the plan; for termination or reduction of hours, the covered employee is also a qualified beneficiary (42 U.S.C. 300bb-8(3))."
+        "A qualified beneficiary is a spouse or dependent child who, on the day before the qualifying event, is covered under the plan; for termination or reduction of hours, the covered employee is also a qualified beneficiary (42 U.S.C. 300bb-8(3)).",
+        "An event counts only if it would result in the loss of coverage of a qualified beneficiary (42 U.S.C. 300bb-3).",
+        "A child born to or placed for adoption with the covered employee during the period of continuation coverage is also a qualified beneficiary (42 U.S.C. 300bb-8(3)(A)).",
+        "when the ex-spouse was covered the day before and the plan ends their coverage"
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm",
       "jurisdiction": "US",
@@ -9196,7 +9200,7 @@
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation",
-      "verification_note": "Verbatim, 42 U.S.C. 300bb-8(3) (U.S. Code 2024 edition, govinfo, read 2026-12-18): \"(A) In general The term \"qualified beneficiary\" means, with respect to a covered employee under a group health plan, any other individual who, on the day before the qualifying event for that employee, is a beneficiary under the plan— (i) as the spouse of the covered employee, or (ii) as the dependent child of the employee. ... (B) Special rule for terminations and reduced employment In the case of a qualifying event described in section 300bb–3(2) of this title, the term \"qualified beneficiary\" includes the covered employee.\" Added for the Life Events guide (backlog #46)."
+      "verification_note": "Verbatim, 42 U.S.C. 300bb-8(3) (U.S. Code 2024 edition, govinfo, read 2026-12-18): \"(A) In general The term \"qualified beneficiary\" means, with respect to a covered employee under a group health plan, any other individual who, on the day before the qualifying event for that employee, is a beneficiary under the plan— (i) as the spouse of the covered employee, or (ii) as the dependent child of the employee. ... (B) Special rule for terminations and reduced employment In the case of a qualifying event described in section 300bb–3(2) of this title, the term \"qualified beneficiary\" includes the covered employee.\" Added for the Life Events guide (backlog #46). Also verbatim, 300bb-8(3)(A): \"Such term shall also include a child who is born to or placed for adoption with the covered employee during the period of continuation coverage under this subchapter.\" 42 U.S.C. 300bb-3: \"the term \"qualifying event\" means, with respect to any covered employee, any of the following events which, but for the continuation coverage required under this subchapter, would result in the loss of coverage of a qualified beneficiary\". Re-read 2026-12-18 (review of backlog #46)."
     },
     {
       "id": "aca-ale-definition-4980h-1a4",

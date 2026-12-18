@@ -295,7 +295,7 @@ the table.
 | Event | Documents (examples; the plan decides) | Workday | COBRA triggered? | Beneficiary reminder | Deduction timing | HR checks |
 |---|---|---|---|---|---|---|
 | Marriage | Marriage certificate or other proof the plan accepts | Change Benefits, marriage event type | No: not a qualifying event in the COBRA table above | Yes (note C) | New tier from the coverage effective date the plan sets | Spouse eligible under the plan; request within the plan window; coverage effective date per plan; EOI for added life coverage where the carrier requires it |
-| Divorce or legal separation | Only the pages of the decree or order that show the parties and the date, or other proof the plan accepts. Do not ask for the whole decree, the settlement terms or the reasons | Change Benefits, divorce event type; remove the ex-spouse (and anyone else who loses eligibility under the plan) | Yes: the ex-spouse loses eligibility and is a COBRA qualified beneficiary (note A); notice timing in note B | Yes (note C). A court order that mentions retirement or deferred compensation goes to that plan's administrator; HR does not interpret it | Tier drops from the coverage end date the plan sets; no refund promised before the plan and payroll rules are checked | Coverage end date per plan; COBRA notice route started; who lost eligibility under the plan; retro deductions or refunds only as the plan and payroll rules allow |
+| Divorce or legal separation | Only the pages of the decree or order that show the parties and the date, or other proof the plan accepts. Do not ask for the whole decree, the settlement terms or the reasons | Change Benefits, divorce event type; remove the ex-spouse (and anyone else who loses eligibility under the plan) | Yes: the ex-spouse loses eligibility and is a COBRA qualified beneficiary when the ex-spouse was covered the day before and the plan ends their coverage (note A; for legal separation, check whether the plan ends eligibility); notice timing in note B | Yes (note C). A court order that mentions retirement or deferred compensation goes to that plan's administrator; HR does not interpret it | Tier drops from the coverage end date the plan sets; no refund promised before the plan and payroll rules are checked | Coverage end date per plan; COBRA notice route started; who lost eligibility under the plan; retro deductions or refunds only as the plan and payroll rules allow |
 | Birth, adoption or placement for adoption | Birth certificate, hospital record, adoption or placement papers, or other proof the plan accepts (the plan may accept a later certificate) | Change Benefits, birth or adoption event type; add the child | No | Yes (note C) | New tier from the coverage effective date the plan sets | Child eligible under the plan; request date (the request, not the document, may be what the window counts); coverage effective date per plan; never deny without the plan's written rule |
 | Loss of other coverage | Letter from the other plan or employer showing who lost coverage and the date | Change Benefits, loss of coverage event type | No (the county plan is adding coverage) | No, unless the event also changes the family | From the coverage effective date the plan sets | Loss is the kind the plan accepts (not, for example, a voluntary drop the plan excludes); request within the plan window; only the people who lost coverage are added unless the plan allows more |
 | Gain of other coverage | Proof of the new coverage and its start date | Change Benefits, gain of coverage event type; drop the people now covered elsewhere | Not one of the qualifying events in the COBRA table above; if unsure, ask the COBRA vendor | No | Deduction stops or drops from the date the plan sets | Change consistent with the event under the plan's permitted election change rules; no gap the employee did not ask for |
@@ -307,14 +307,22 @@ the table.
 
 **Note A: who is a qualified beneficiary.** COBRA qualifying events (COBRA table above):
 Death, divorce or legal separation, Medicare entitlement, dependent child losing eligibility,
-and the covered employee's termination or reduction of hours. A qualified beneficiary is a spouse or dependent child who, on the day before the qualifying event, is covered under the plan; for termination or reduction of hours, the covered employee is also a qualified beneficiary (42 U.S.C. 300bb-8(3)).
+and the covered employee's termination or reduction of hours. An event counts only if it would
+result in the loss of coverage of a qualified beneficiary (42 U.S.C. 300bb-3). A qualified
+beneficiary is a spouse or dependent child who, on the day before the qualifying event, is
+covered under the plan; for termination or reduction of hours, the covered employee is also a
+qualified beneficiary (42 U.S.C. 300bb-8(3)). A child born to or placed for adoption with the
+covered employee during the period of continuation coverage is also a qualified beneficiary
+(42 U.S.C. 300bb-8(3)(A)).
 A dependent child's event is a child ceasing to be a dependent child under the generally
 applicable requirements of the plan.
 
-**Note B: who gives notice.** The employee or the qualified beneficiary must notify the plan administrator of a divorce or legal separation, or of a dependent child ceasing to be a dependent child, within 60 days after the date of the qualifying event (42 U.S.C. 300bb-6(3)).
-For a termination or reduction of hours, the county as employer notifies the plan
-administrator (COBRA table above: employer notice, and the administrator's notice to
-beneficiaries). When HR learns of a divorce or a dependent's loss of eligibility, start the
+**Note B: who gives notice.** The employee or the qualified beneficiary must notify the plan
+administrator of a divorce or legal separation, or of a dependent child ceasing to be a
+dependent child, within 60 days after the date of the qualifying event (42 U.S.C. 300bb-6(3)).
+For the employee's death, termination or reduction of hours, or Medicare entitlement, the
+county as employer notifies the plan administrator (42 U.S.C. 300bb-6(2); COBRA table above:
+employer notice, and the administrator's notice to beneficiaries). When HR learns of a divorce or a dependent's loss of eligibility, start the
 COBRA notice route at once whatever the date; how a late notice affects the ex-spouse's or the
 child's rights is a question for the COBRA vendor and benefits counsel, not for HR to decide.
 

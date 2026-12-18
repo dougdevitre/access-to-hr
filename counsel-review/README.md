@@ -586,7 +586,7 @@ items.csv is sorted in this order.
 
 **Benefits — Benefits Data Privacy**
 
-- `L-e9ae8a0dda` [references/benefits.md:396](../references/benefits.md#L396) — county plan's HIPAA status with benefits counsel
+- `L-e9ae8a0dda` [references/benefits.md:404](../references/benefits.md#L404) — county plan's HIPAA status with benefits counsel
 
 **Benefits — Carrier File Reconciliation (Before the First File)**
 
@@ -594,7 +594,7 @@ items.csv is sorted in this order.
 
 **Benefits — Denials and Late Requests**
 
-- `L-ce19bfb1c0` [references/benefits.md:363](../references/benefits.md#L363) — appeal or claims review route and deadline in the plan document or carrier contract
+- `L-ce19bfb1c0` [references/benefits.md:371](../references/benefits.md#L371) — appeal or claims review route and deadline in the plan document or carrier contract
 
 **Benefits — Life Events**
 
