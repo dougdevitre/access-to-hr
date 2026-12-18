@@ -170,7 +170,8 @@ restricted tracker below.
 - **PWFA documentation:** many pregnancy-related requests need no paperwork. Under the EEOC's
   rule, the county may seek supporting documentation only when it is reasonable under the circumstances (29 CFR 1636.3(l)),
   for example not when the limitation and the change needed are obvious and the employee
-  confirms them. Check the EEOC's PWFA pages for court orders affecting parts of the rule.
+  confirms them. It is also not reasonable when a pregnant employee asks for water, extra restroom breaks, sitting or standing, or breaks to eat and drink and confirms the need; when HR already has enough information; for pumping or nursing changes the employee confirms; or when the change is available to other employees without paperwork (29 CFR 1636.3(l)(1)(ii)-(v)).
+  Check the EEOC's PWFA pages for court orders affecting parts of the rule.
 - **Religious requests are not medical.** Don't send a medical inquiry or ask for a provider's
   note. Take the practice and the change needed in the employee's words; any question about
   the belief itself goes to the county counselor before it is asked.
@@ -195,8 +196,11 @@ option is reasonable or an undue hardship.
 ### Accommodation Tracker (Restricted)
 
 Where Workday has no accommodation case object configured (see "Workday Touchpoints"), HR
-keeps a restricted tracker: a log of where each request stands, not a medical file. It holds
-dates, status and a link to the confidential file location, never the medical content.
+keeps a restricted tracker: a log of where each request stands. It holds dates, status and a
+link to the confidential file location, never the medical content. Even so, each row shows
+that an employee asked, on what basis and for what kind of change, so treat the tracker
+itself as confidential: store and protect it like the Confidential — Medical category,
+separate from personnel files.
 
 | Field | Notes |
 |---|---|

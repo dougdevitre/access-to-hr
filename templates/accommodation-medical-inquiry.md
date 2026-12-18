@@ -130,8 +130,18 @@ sought or received genetic services, and genetic information of a fetus carried 
 individual or an individual's family member or an embryo lawfully held by an individual or
 family member receiving assistive reproductive services.
 
+Disability or other medical requests (Variant A): answer question 1. Pregnancy-related
+requests (Variant B): answer questions 1B and 1C instead of question 1.
+
 1. Does the employee have a physical or mental condition that limits their ability to do
    any part of the job? [YES OR NO]
+
+1B. Does the employee have a physical or mental condition (it may be minor or come and go),
+    a need related to maintaining their health or the health of the pregnancy, or a need
+    for related health care? [YES OR NO]
+
+1C. Is it related to, affected by or arising out of pregnancy, childbirth or a related
+    medical condition? [YES OR NO]
 
 2. Describe the limitation in functional terms: what the employee cannot do, or can do
    only with difficulty or for a limited time (for example, lifting, standing, schedule,
@@ -139,7 +149,8 @@ family member receiving assistive reproductive services.
    [FUNCTIONAL LIMITATION]
 
 3. Which of the job functions on the attached job description does the limitation affect,
-   and how?
+   and how? (For a pregnancy-related request, answer only if it helps describe the change
+   needed.)
    [JOB FUNCTIONS AFFECTED AND HOW]
 
 4. How long is the limitation expected to last?
@@ -164,8 +175,8 @@ Date: [DATE]
 - Pregnancy-related requests (Variant B): under the PWFA rule, the county may seek supporting documentation only when it is reasonable under the circumstances (29 CFR 1636.3(l)).
   It is not reasonable when the limitation and the change needed are obvious and the employee confirms them.
   When it is sought, it is limited to the minimum sufficient to confirm the limitation and describe the change needed, and the county may not require a specific form.
-  The rule gives more examples where documentation is not reasonable; read it with the
-  county counselor before asking. The EEOC's PWFA pages list court orders that affect parts
+  It is also not reasonable when a pregnant employee asks for water, extra restroom breaks, sitting or standing, or breaks to eat and drink and confirms the need; when HR already has enough information; for pumping or nursing changes the employee confirms; or when the change is available to other employees without paperwork (29 CFR 1636.3(l)(1)(ii)-(v)).
+  Read the rule with the county counselor before asking. The EEOC's PWFA pages list court orders that affect parts
   of the rule; check them for current status.
 - The genetic-information paragraph in the questionnaire is the EEOC's safe-harbor wording (29 CFR 1635.8(b)(1)(i)(B)).
   Keep it word for word. If genetic information arrives anyway, don't use it; file it in the
@@ -177,6 +188,10 @@ Date: [DATE]
   The returned questionnaire goes straight to that file, not to Workday comments, email
   folders or the tracker. Record in the restricted tracker only the date requested and the
   date received, and the link to the file location.
+- The role that receives the returned questionnaire must be in the access group for the
+  Confidential — Medical file (references/privacy-and-redaction.md, "Where Sensitive Files
+  Belong"). If the county's group does not include the HR Partner or ADA Coordinator, have it
+  returned to a role that is in the group, or have the group widened first.
 - Whoever reads the answers passes the supervisor only the functional restriction, how long
   it lasts and the accommodation, never the diagnosis or anything on the questionnaire.
 - If the answers are not enough to decide, talk with the employee first, then with the

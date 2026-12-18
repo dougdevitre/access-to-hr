@@ -108,8 +108,8 @@ affected and the changes that would help, with the GINA safe-harbor notice word 
 for a religious request), the decision record and decision letter (options considered and
 reasons, the undue-hardship standard for each request type; the letter carries the
 counsel-review line even though it is routine) and the follow-up check-in. None has a diagnosis
-field. They are filed as Confidential — Medical (a religious request's records go in the same
-restricted location), and the restricted accommodation tracker that links to them is specified
+field. They are filed as Confidential — Medical (a religious request's records hold no medical content but go in the same
+restricted location, the closest category available), and the restricted accommodation tracker that links to them is specified
 in references/employee-relations.md, "Accommodation Tracker (Restricted)". The acknowledgment,
 decision and follow-up timing are county practice targets, not legal deadlines.
 

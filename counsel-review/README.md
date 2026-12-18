@@ -146,7 +146,7 @@ items.csv is sorted in this order.
 
 **Employee relations — Accommodation Tracker (Restricted)**
 
-- `Q-db20181923` [references/employee-relations.md:234](../references/employee-relations.md#L234) — Public records note: Missouri: tracker rows are individually identifiable personnel and medical-adjacent records; the county counselor decides any request (states/missouri.md, references/open-records-requests.md).
+- `Q-db20181923` [references/employee-relations.md:238](../references/employee-relations.md#L238) — Public records note: Missouri: tracker rows are individually identifiable personnel and medical-adjacent records; the county counselor decides any request (states/missouri.md, references/open-records-requests.md).
 
 **Employee relations — Documentation**
 
