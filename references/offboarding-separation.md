@@ -24,7 +24,7 @@ the reason documented accurately.
 | Involuntary — performance or conduct | Civil service and MOU steps complete? Pre-termination notice and opportunity to respond given? Counsel reviewed? |
 | Layoff / reduction in force | Board action? Seniority and bumping rules in MOU or civil service rules? Recall list? |
 | End of temporary or seasonal appointment | End date in Workday? Any ACA measurement implications? See references/seasonal-temp-workforce.md |
-| Death of employee | Final pay to estate or beneficiary per policy; life insurance and retirement notifications; COBRA for dependents |
+| Death of employee | Family liaison named? Final pay to estate or beneficiary per policy; life insurance and retirement notifications; COBRA for dependents. Full owner-per-step checklist and family letter: references/death-in-service.md |
 | Job abandonment | Policy definition met? Written notice attempts documented? |
 
 > **Government note:** in *Cleveland Board of Education v. Loudermill*, 470 U.S. 532 (1985),

@@ -57,6 +57,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Recruiting and position management | references/recruiting.md |
 | Job classification and reclassification | references/job-classification.md |
 | Offboarding, separation, final pay | references/offboarding-separation.md |
+| Death of an employee in service: owner-per-step checklist, family liaison, benefits referrals (Missouri: LAGERS survivor benefits, WC death benefits, line-of-duty compensation) | references/death-in-service.md |
 | Leave management, FMLA, accruals | references/leave-absence.md |
 | Performance management, PIPs, discipline | references/performance.md |
 | Compensation, merit, pay equity | references/compensation.md |

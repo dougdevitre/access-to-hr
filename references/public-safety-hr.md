@@ -384,6 +384,7 @@ Following a traumatic incident (officer-involved shooting, line-of-duty death, m
 - HR coordinates with CISM team or EAP for debriefing
 - Officers should not be required to return to duty before clearance
 - Document administrative leave or modified duty in Workday (neutral leave type — not disciplinary)
+- After a line-of-duty death, follow the owner-per-step checklist in references/death-in-service.md (family liaison, benefits referrals, Missouri line-of-duty compensation and the POST question)
 
 ### Peer Support Programs
 

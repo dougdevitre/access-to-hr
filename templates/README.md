@@ -71,6 +71,7 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/accommodation-meeting-invitation.md` | routine | No |
 | `templates/sunshine-request-acknowledgment.md` | routine | Yes |
 | `templates/separation-benefits-information-letter.md` | separation | No |
+| `templates/missouri-death-in-service-family-letter.md` | separation | Yes |
 | `templates/records-request-delay.md` | routine | Yes |
 | `templates/records-request-cost-estimate.md` | routine | Yes |
 | `templates/records-request-fulfilled.md` | routine | Yes |

@@ -149,3 +149,5 @@ Checked 2026-10-23.
 - Missouri RSMo 290.500 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.500
 - Missouri RSMo 290.502 (Minimum wage rate), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.502
 - Missouri RSMo 610.021 (Closed meetings and closed records authorized when, exceptions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.021
+- Missouri RSMo 290.420 (Female may register complaint), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.420
+- Missouri RSMo 290.430 (Labor and industrial relations commission to mediate wage disputes), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.430

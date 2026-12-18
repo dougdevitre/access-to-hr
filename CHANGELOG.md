@@ -12,7 +12,51 @@ Federal text was read on uscis.gov (Form I-9 page, Form I-9 instructions edition
 - **Ledger:** ten new facts (current edition, remote procedure, reverification date, employee choice and do-not-reverify list, 90-day notice suggestion, employee document choice, 8 U.S.C. 1324b(a)(6), E-Verify mismatch handling, Missouri enforcement, Missouri every-new-employee rule); eleven existing I-9 and Missouri E-Verify facts now list the new file.
 - **Open items** (`[VERIFY]`): current edition before each audit, the remote procedure's conditions, EAD automatic-extension rules, mismatch steps against the User Manual and county MOU, Missouri scope for rehires and returning seasonal staff, and which RSMo 285.535 remedies apply to a county.
 - **Cross-links** from onboarding.md, compliance.md, records-management.md and missouri-specific.md.
-- **Evals:** evals.json 41–43 and three cases.json entries: an EAD expiring next month (Supplement B by the date, employee chooses, no termination advice), E-Verify for a seasonal parks worker (Missouri yes under RSMo 285.530; other states check locally), and a request for a passport specifically (no; over-documentation).
+- **Evals:** evals.json 44–46 and three cases.json entries: an EAD expiring next month (Supplement B by the date, employee chooses, no termination advice), E-Verify for a seasonal parks worker (Missouri yes under RSMo 285.530; other states check locally), and a request for a passport specifically (no; over-documentation).
+
+### Death-in-service checklist and family letter (backlog #82)
+Federal text was read on govinfo.gov (42 U.S.C. 300bb-2, 300bb-3), dol.gov (COBRA) and irs.gov (Publication 15 (2027), deceased worker); Missouri text on revisor.mo.gov (RSMo 70.661, 287.240, 287.243, 287.380, 287.430, 590.070), labor.mo.gov (DWC injury reporting) and molagers.org (Life Events: Survivors & Beneficiaries; Contact Us). All read 2026-12-17.
+- **New reference: references/death-in-service.md** (listed in SKILL.md and README): a state-neutral, owner-per-step checklist for an employee who dies in service. How to treat the family and coworkers (one family liaison; first contact by phone or in person, never by email; trauma-informed; no estimates; privacy and the family's wishes; EAP and CISM). Immediate steps (leadership, liaison, team, carrier, work-related death reporting: federal OSHA excludes political subdivisions, 29 U.S.C. 652(5); the 8-hour federal rule under 29 CFR 1904.39(a) applies only to covered employers). Workday and payroll (terminate with the death reason, stop future payroll, final pay recipient through the county counselor `[CHECK LOCALLY]`, IRS deceased-worker tax rule, securing the record). Benefits (life and AD&D, COBRA: death is a qualifying event with up to 36 months for the spouse and dependents, FSA, HSA, 457(b), EAP). Property, records and staff communications. Missouri-only sections: DWC report of "every injury or death" within 30 days (RSMo 287.380.1); LAGERS survivor benefits (RSMo 70.661 and the LAGERS site; refer the family, never estimate); WC death benefits (RSMo 287.240, 287.430); Line of Duty Compensation Act (RSMo 287.243, including the beneficiary designation on file with the agency); POST notice under RSMo 590.070.2, whose text does not mention death (`[VERIFY]`). A "Counties Outside Missouri" section and a closing checklist.
+- **New template: templates/missouri-death-in-service-family-letter.md** (separation, Missouri only): condolences, one contact person, and who decides each benefit (final pay, COBRA, life insurance, Missouri LAGERS, deferred compensation, Missouri WC and line-of-duty sections used only when they fit), with no amounts and the counsel-review line.
+- **Cross-links:** offboarding-separation.md (death row), workers-compensation.md (death benefits), public-safety-hr.md (CISM).
+- **New facts (3):** `lagers-preretirement-death-70661`, `lagers-survivor-benefits-website`, `irs-deceased-worker-wages` (irs-annual). Each quotes its source in `verification_note`. Extended to the new reference (and, where marked, the template): `osha-no-coverage-public-employees`, `mo-no-osha-state-plan`, `osha-1904-39-reporting-skill` (new match), `mo-wc-froi-division-30-days` (new match), `mo-wc-burial-5000`, `mo-wc-survivor-benefits`, `mo-wc-claim-2-years` (new match), `mo-line-of-duty-100000` (new match), `mo-line-of-duty-claim-2-years` (new matches; + template), `mo-post-separation-notice-590070-2` (new match), `cobra-qualifying-events` (new match), `cobra-duration` (new match), `cobra-public-cms`, `lagers-office-phone` (new match; + template). The unledgered baseline did not grow.
+- **Evals:** evals.json 41–43 and three cases.json entries: a Road & Bridge employee who died at home (trauma-informed, owner per step, no estimates, LAGERS referral, no WC report without a work connection); a deputy killed responding to a call (line of duty, WC death benefits, CISM, family liaison, POST question routed to POST and counsel, no amounts beyond the ledgered statute); an Iowa county (no LAGERS or RSMo).
+
+### Missouri public-sector bargaining statute range
+Missouri only. Read on 2026-12-17: revisor.mo.gov (RSMo 105.500 current and 2018 text, the 105.500 to 105.598 range listing, each section from 105.503 to 105.598, the 1967 text of 105.520, 105.525 and 105.530, and RSMo 290.500), labor.mo.gov/sbm, the *MNEA v. DOLIR* slip opinion (No. SC98412, June 1, 2021) on courts.mo.gov, and 29 U.S.C. 203 on govinfo.gov.
+- **references/labor-relations.md, Governing Law:** "pre-2018 text applies" is replaced. The line now says 105.500–105.530 is the range the State Board of Mediation says it administers, and that H.B. 1413 (2018) was declared void in its entirety in *MNEA v. DOLIR*, 623 S.W.3d 585 (Mo. banc 2021). The slip opinion does not print the reporter citation; it is taken from the Revisor's annotations.
+- **references/labor-relations.md, how the Revisor prints the sections:** the "pre-2018 text is a shorthand" paragraph is replaced with what the Revisor shows: 105.510 in its 1969 text; 105.520 (repealed by H.B. 1413), 105.525 and 105.530 with Revisor's notes that the 2018 change was declared unconstitutional and their 1967 text listed as the earlier version; the Revisor's "(all or part is unconstitutional)" flag on the 1967 text of 105.520, with no reason given on that page; the sections H.B. 1413 added (105.503, 105.505 and 105.533 to 105.598) still printed with annotations that H.B. 1413 was held invalid; and 105.500 as amended in 2023 (H.B. 402 merged with S.B. 24, effective Aug. 28, 2023), which keeps the 2018 opening "For purposes of sections 105.500 to 105.598" and the 2018 "public safety labor organization" definition with some job titles removed, and is not marked unconstitutional. What the 2023 amendment means for the voided 2018 sections is not settled in the sources read; the text sends the question of which version applies to the county counselor.
+- **Facts:** `mo-public-sector-bargaining-statute` updated (new match line, claim no longer refers to a "Public Sector Labor Relations Act" name the skill no longer uses, `verification_note` quotes the SBM page and the slip opinion). New `mo-105-500-2023-text-range` (RSMo 105.500, mo-session cycle, recheck 2027-09-15). New `flsa-public-agency-volunteer-203e4` (29 U.S.C. 203(e)(4)(A), topic-rotation cycle, recheck 2027-04-15) ledgers the existing sentence in references/missouri-specific.md, which was accurate and is unchanged.
+- **Baseline:** facts/unledgered-baseline.json shrank by one entry (references/missouri-specific.md, 29 U.S.C. 203(e)(4)).
+- **Closes** the `mo-public-sector-bargaining-statute` part of the "Left for review" bullet under "Missouri citation pass" below. The records-management.md 285.530.4 part stays open.
+- **Not verified:** the 623 S.W.3d 585 reporter text, the bill text of H.B. 402 and S.B. 24 (2023), and why the Revisor flags the 1967 text of 105.520.
+
+### Missouri statute sweep
+Every Missouri RSMo section the skill cited without a ledger fact or Sources link (43 sections)
+was read on revisor.mo.gov on 2026-12-17, and each claim was checked against the statute text.
+- **New-hire reporting penalty (missouri-specific.md):** "$25 per employee" corrected. The fine
+  is up to $25 for each failure to submit the information, and $350 for each failure or false
+  report if employer and employee conspired (RSMo 285.302).
+- **LAGERS rate cap (hr-budget-finance.md):** the one-percentage-point cap on yearly rate
+  increases (RSMo 70.730.6) has more exceptions than the one listed: public safety (70.631.3),
+  rule of 80 (70.646.3), larger benefit programs or final average salary (70.655.6, 70.656.3)
+  and eliminating or refunding member contributions (70.705.6, 70.707.2). The list is now marked as partial, and the
+  text says to ask LAGERS how a planned election would change the rate.
+- **SEMA disaster volunteers (emergency-management-hr.md):** the five-consecutive-day limit applies
+  to in-state deployments only (RSMo 44.023).
+- **Records reproductions (records-management.md):** worded to match RSMo 109.130. A reproduction
+  must be equal in resolution to microfilm or electronic process produced under the standards in
+  RSMo 109.241(4), and it is admissible in evidence.
+- **Rule of 80 (workforce-planning.md):** now also cites RSMo 70.646, where the election is.
+- The rest were confirmed accurate. 52.222 is a FAR clause (48 CFR 52.222-54), not a Missouri
+  statute, and was left as is.
+- Reconciled with #22 (Missouri citation pass), which checked most of the same sections. #22's
+  ledger facts are kept, and their match strings now point at the more precise wording above.
+  This branch adds only three facts #22 lacks (RSMo 105.300–105.430 range, RSMo 109.200–109.310
+  range, Missouri child-labor "child" definition). The LAGERS cap list keeps #22's 70.707.2 refund
+  exception. 447 facts pass.
+
+## 2026-12-17 — Merged to main: #18–#24 (ledger CI, Sunshine playbook, mandated reporters, Missouri citation pass, LAGERS reporting, public safety gaps)
 
 ### Public safety gaps: 7(k) coverage, POST separation reporting, Brady/Giglio (backlog #50)
 Federal text was read on govinfo.gov (29 U.S.C. 203, 207; 29 CFR 553.210, 553.211, 553.212, 2025-07-01 annual edition; U.S. Reports volumes 373 and 405) and dol.gov (Fact Sheet #8); Missouri text on revisor.mo.gov (RSMo 590.070, 590.180). All read 2026-12-17 and ledgered.
@@ -126,6 +170,8 @@ Each figure below was read on its primary source on 2026-12-17 and checked by a 
   - Eval expectations: FLSA full-day disciplinary suspensions of exempt employees, 29 CFR 541.602(b)(5) (`flsa-exempt-full-day-suspension`, performance.md, rechecked with the other FLSA-exemption facts); I-9 rehire within 3 years and reverification, 8 CFR 274a.2(c)(1) (a match string and verification note on the existing `i9-rehire`); the FCRA citations 15 U.S.C. 1681b(b)(2), 1681b(b)(3) and 1681m(a) were added as match strings to the existing `fcra-disclosure-authorization`, `fcra-pre-adverse-action` and `fcra-adverse-action-notice` facts.
   - Existing facts anchored where the same verified figure appears in another block: `mo-min-wage-15-2026` (compensation.md, time-tracking-payroll.md) and `mo-wc-employer-report-5-days` (the FROI paragraph in workers-compensation.md).
 - No skill text changed. `scripts/check-mo-labels.mjs` now exports its paragraph/table context helper for the scanner. Tests: `scripts/test/scan-unledgered.test.mjs` (extractor cases and negatives such as URLs, years, version numbers, list numbering, ranges and "30-day"; citation suffixes and chapter-vs-section coverage; block-local coverage; allowlist validation and counts; ratchet new/more/stale/lower and growth against the base branch; evals).
+
+## 2026-12-17 — Missouri source checks: POST, unemployment notice, workers' comp, Weingarten (PR #17)
 
 ### Content (Missouri source checks)
 - **Unemployment notice at separation (offboarding):** combined with #15's wording (DES employer

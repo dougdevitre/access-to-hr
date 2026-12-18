@@ -168,6 +168,7 @@ If the employee is unable to return to any employment (RSMo 287.020.6):
 
 - Burial expenses up to $5,000 (RSMo 287.240(1))
 - Weekly benefits to dependents, including a spouse and children under 18 (or older in listed cases) (RSMo 287.240(2)–(3))
+- For the full death-in-service checklist (family liaison, Workday, benefits, survivor referrals) and the family information letter, see references/death-in-service.md
 
 ---
 
