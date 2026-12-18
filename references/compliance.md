@@ -132,7 +132,7 @@ Full self-audit steps: references/records-management.md. Reverification, documen
 | Missouri new hire reports within 20 days | 100% | State reporting integration log |
 | EEO-4 filed on time | Each cycle | HR admin log |
 | Job profiles with EEO-4 category | 100% | Workday job profile report |
-| Sunshine requests answered within 3 business days | 100% | Records request log |
+| Missouri Sunshine requests answered within 3 business days | 100% | Records request log |
 | Compliance calendar items completed on time | 100% | HR compliance tracker |
 
 ---

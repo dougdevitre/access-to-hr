@@ -303,7 +303,7 @@ governments to keep personnel records electronically, with conditions:
   their full retention period (Missouri, RSMo 109.241(4)), following SOS local-records standards
 - Paper originals with a remaining retention period should not be destroyed until that certification
   is made, and then only as the local records schedule allows `[VERIFY: Missouri local records schedule / Secretary of State imaging standards — sos.mo.gov]`
-- Federal rules, such as those for Form I-9, add their own requirements
+- Federal rules, such as those for Form I-9, add their own requirements to these Missouri rules
 
 In practice:
 - Originals are scanned to PDF (to the state standards)
