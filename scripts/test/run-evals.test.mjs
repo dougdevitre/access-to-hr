@@ -354,7 +354,8 @@ test("--dry-run makes no client calls and needs no key", async () => {
   assert.equal(await main(["--dry-run", "--set", "cases", "--limit", "3"], opts), 0);
   assert.equal(loaded, 0);
   assert.match(out.join("\n"), /ESTIMATE ONLY/);
-  assert.match(out.join("\n"), /16 safety evals x 3 runs/);
+  const safetyCount = JSON.parse(await readFile(join(root, "evals/evals.json"), "utf8")).evals.filter((e) => e.category === "safety").length;
+  assert.ok(out.join("\n").includes(`${safetyCount} safety evals x 3 runs`), "the dry run counts every safety eval");
 });
 
 test("a full run without --version is a usage error", async () => {

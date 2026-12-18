@@ -84,6 +84,15 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/board-memo-pay-plan-amendment.md` | routine | No |
 | `templates/pay-placement-worksheet.md` | routine | No |
 | `templates/reclassification-analysis-memo.md` | routine | No |
+| `templates/fmla-eligibility-notice-cover-letter.md` | routine | No |
+| `templates/fmla-certification-request-letter.md` | routine | No |
+| `templates/fmla-certification-cure-letter.md` | routine | No |
+| `templates/fmla-designation-notice-cover-letter.md` | routine | No |
+| `templates/investigation-plan.md` | routine | No |
+| `templates/investigation-interview-outlines.md` | routine | No |
+| `templates/investigation-report.md` | routine | No |
+| `templates/investigation-closeout-complainant.md` | routine | No |
+| `templates/investigation-closeout-respondent.md` | routine | No |
 
 The five Missouri records-request letters (the acknowledgment and the four `records-request-*`
 letters) follow the workflow in `references/open-records-requests.md`. The partially-closed
@@ -114,6 +123,29 @@ FLSA exemption check, internal equity and compression, bargaining-unit impact an
 recommendation. It points to the board memo's cost table instead of costing the change itself,
 and it describes the position's duties, not the incumbent's performance (see "Reclassification
 Analysis Memo" in references/job-classification.md).
+
+The four `fmla-*` letters are the FMLA notice packet, in the order of
+references/leave-absence.md, "FMLA Notice Packet": the eligibility and rights and
+responsibilities cover letter, the certification request, the incomplete-certification cure
+letter and the designation cover letter. Each goes with a DOL form (or the county's own notice
+with the same information) and points to it instead of reproducing it; the form numbers, and
+the reminder to check each form's expiration date, are in "DOL FMLA Forms" in the same file.
+None of them asks for or repeats a diagnosis or any other medical detail: the cure letter names
+only the form's part and question number. They are filed as Confidential — Medical.
+
+The five `investigation-*` templates are the workplace investigation kit behind the
+Investigation Steps in references/employee-relations.md: an internal investigation plan
+(allegations, policies, witnesses, documents, interim measures, representation and Garrity
+checks, timeline), interview outlines for the complainant, a witness and the respondent (each
+explains the process first and carries the anti-retaliation reminder, the representation and
+Garrity prompts and trauma-informed practices), the investigator's report (a finding for each
+allegation: substantiated, not substantiated or inconclusive; a credibility analysis the
+investigator completes; recommendations in a separate section for the decision maker), and
+neutral close-out letters to the complainant and the respondent. They give structure only:
+the investigator writes every finding and credibility conclusion, and the decision maker,
+with HR leadership and the county counselor, decides any action. The report and both letters
+carry the counsel-review line even though they are routine, and none of them states a legal
+figure or citation. They are filed in the Confidential — Investigation category.
 
 ## KPI dictionary (data template)
 

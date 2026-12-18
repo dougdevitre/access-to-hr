@@ -69,15 +69,62 @@ Per EEOC retaliation guidance:
 5. **Interview respondent:** give the allegations; let them respond fully
 6. **Weingarten:** union-represented employees may request a union representative at an investigatory interview that could lead to discipline (for a county, this right comes from the MOU, county policy or Missouri law, because counties are outside the NLRA; for commissioned law enforcement officers, Missouri RSMo 590.502.2(9) gives a right to an attorney or representative) — see references/labor-relations.md
 7. **Garrity (public employers):** in *Garrity v. New Jersey*, 385 U.S. 493 (1967), the Supreme Court held that the Constitution "prohibits use in subsequent criminal proceedings of statements obtained under threat of removal from office." When an employee may face criminal exposure, get counsel's guidance before compelling a statement.
-8. **Weigh the evidence:** credibility factors (consistency, corroboration, motive, plausibility)
+8. **Weigh the evidence:** credibility factors (consistency, corroboration, motive, plausibility, opportunity to observe); an inconsistency alone is not a credibility finding (see "Trauma-Informed Interviewing" below)
 9. **Findings:** substantiated, not substantiated, or inconclusive — for each allegation
 10. **Report:** facts, findings, policy analysis; recommendations go to the decision maker, not into the findings
 11. **Close the loop:** tell complainant and respondent the investigation is complete and, in general terms, whether action was taken
+
+### Investigation Kit (Templates)
+
+Drafts for HR or counsel review, in `templates/` (rules in templates/README.md). They give
+structure only: the investigator writes every finding and credibility conclusion, and the
+decision maker decides any action with HR leadership and the county counselor. When asked to
+fill in a finding, say who is lying or pick a discipline outcome, use the Decision Belongs to
+Leadership template in references/response-templates.md and offer the structure instead.
+
+| Step | Template | What it holds |
+|---|---|---|
+| 1. Plan | `templates/investigation-plan.md` | Allegations, policies and MOU, investigator and conflict check, interim measures, people to interview, representation and Garrity checks, documents and preservation, timeline against the investigation-close KPI below |
+| 2, 4, 5. Interviews | `templates/investigation-interview-outlines.md` | Outlines for the complainant, a witness and the respondent: explain the process first, the anti-retaliation reminder, prompts to check representation (step 6) and Garrity (step 7) with the county counselor, open questions, trauma-informed reminders, EAP |
+| 9, 10. Report | `templates/investigation-report.md` | Scope, process, evidence, a finding per allegation (substantiated, not substantiated or inconclusive), a credibility analysis the investigator completes, policy analysis, and recommendations in a separate section for the decision maker |
+| 11. Close the loop | `templates/investigation-closeout-complainant.md`, `templates/investigation-closeout-respondent.md` | Neutral letters: the investigation is complete, the outcome in general terms as county policy allows, no details of another employee's discipline beyond what policy allows, the anti-retaliation reminder, EAP |
+
+A harassment, discrimination or retaliation complaint still starts with the safety-first steps
+in SKILL.md (the escalation table): treat it as a complaint, prevent retaliation, consider
+interim measures, preserve evidence and ask the county counselor about a litigation hold. The
+plan comes after those steps, not instead of them.
+
+### Trauma-Informed Interviewing
+
+People who report harassment, assault, threats or other distressing events may remember them
+out of order or with gaps. A fair process allows for that without deciding for or against
+anyone.
+
+- **Explain the process first:** the investigator's role, who will see the information, that
+  full confidentiality can't be promised, what happens next, and that retaliation is
+  prohibited.
+- **Offer choices:** time, place and format (a private room away from the work area, or video),
+  breaks at any time, and a support person or representative as county policy or the MOU
+  allows. Ask whether an interpreter or other accommodation is needed.
+- **Let the person tell it their way:** open questions first, no interrupting, then specific
+  follow-up. Ask "what else do you remember" rather than pressing for an exact sequence.
+- **Don't treat inconsistency alone as a credibility finding.** A gap, a changed detail or a
+  delay in reporting is noted and tested against documents and other accounts; it is not, on
+  its own, a reason to disbelieve someone.
+- **Avoid blaming language:** no "why didn't you leave" or "why did you wait". Ask what
+  happened and what the person did, saw or felt. Describe conduct, not people.
+- **Offer support:** EAP information to the complainant, witnesses and the respondent alike.
+- **Use the same practices with everyone,** the respondent included. Trauma-informed does not
+  mean taking a side.
+
+If a child or vulnerable adult may be at risk, don't interview them about it: report it (SKILL.md
+escalation table; references/mandated-reporters.md).
 
 ### Documentation
 
 - Interview notes: date, time, people present, questions and answers
 - Store in the Confidential — Investigation category (see references/records-management.md)
+- Keep plans, notes and reports out of the general personnel file, manager email and Workday comments; a summary may be attached in Workday (references/privacy-and-redaction.md). A records request that touches an investigation goes to the county counselor the same day (references/open-records-requests.md, section 9)
 - **Missouri:** investigation records relating to employees may be closable under the Sunshine
   Law (RSMo 610.021(13)); counsel decides closure on each request
 

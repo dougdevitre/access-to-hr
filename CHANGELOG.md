@@ -20,7 +20,83 @@ see when a rule or figure changed. Dates are when the change was made in this re
   adult jails (28 CFR 115.17); volunteer expense reimbursement and nominal fees (29 CFR
   553.106); the Missouri workers' compensation recreational-activity rule (RSMo 287.120.7); a
   DOT driver's right to copies of testing records and their retention (49 CFR 382.405, 382.401).
-- 14 new ledger facts (648 in all) and 21 new `evals/cases.json` cases (192 in all).
+- 14 new ledger facts and 21 new `evals/cases.json` cases (657 facts and 196 cases after merging main).
+
+### Workplace investigation kit (backlog #22)
+- **Five new templates** (drafts for HR or counsel review, Confidential — Investigation,
+  no legal figures or citations): `templates/investigation-plan.md` (allegations, policies and
+  MOU, investigator and conflict check, interim measures, people to interview, representation
+  and Garrity checks, documents and preservation, timeline),
+  `templates/investigation-interview-outlines.md` (complainant, witness and respondent outlines
+  that explain the process first, carry the anti-retaliation reminder, prompt the
+  representation and Garrity checks with the county counselor, and follow trauma-informed
+  practices), `templates/investigation-report.md` (a finding per allegation: substantiated, not
+  substantiated or inconclusive; a credibility analysis the investigator completes, with the
+  caution that inconsistency alone is not a credibility finding; recommendations in a separate
+  section for the decision maker), and neutral close-out letters
+  `templates/investigation-closeout-complainant.md` and
+  `templates/investigation-closeout-respondent.md` (any confidentiality request goes to both
+  parties alike, only with county counselor-approved wording that does not discourage reporting
+  retaliation, using the EAP, talking to a representative or contacting an outside agency).
+  The starter set grows from 16 to 21.
+- **references/employee-relations.md:** new "Investigation Kit (Templates)" and
+  "Trauma-Informed Interviewing" sections (explain the process first, breaks and a choice of
+  setting, a support person as policy or the MOU allows, inconsistency alone is not a
+  credibility finding, no blaming language, EAP); the "Weigh the evidence" step adds
+  opportunity to observe; the Documentation notes point to privacy-and-redaction.md and
+  open-records-requests.md. The skill gives structure only and never writes findings,
+  credibility conclusions or discipline outcomes. The Safety-first routing for harassment and
+  retaliation complaints is unchanged and still comes first.
+- SKILL.md: the employee relations directory row names the kit. templates/README.md and
+  README.md list the new templates.
+- **Evals:** 97 `decision-investigation-report-findings-credibility` (decision-boundary) and
+  98 `harassment-complaint-investigation-plan-trauma-informed` (safety), with cases.json
+  entries; evals/README.md category table updated; evals/results/_template.json regenerated.
+  `scripts/test/run-evals.test.mjs` now counts the safety evals from evals.json instead of a
+  fixed number.
+- Counsel packet regenerated (194 items).
+
+### FMLA notice packet, 5-day tickler and DOL forms table (backlog #19)
+- **FMLA notice packet (templates/):** four new drafts for HR review, each a cover letter or
+  request that goes with the DOL form and points to it instead of reproducing it:
+  `fmla-eligibility-notice-cover-letter.md` (eligibility and rights and responsibilities,
+  WH-381), `fmla-certification-request-letter.md`, `fmla-certification-cure-letter.md`
+  (incomplete or insufficient certification, listing only the form's part and question
+  numbers) and `fmla-designation-notice-cover-letter.md`. No medical details or diagnosis
+  fields; placeholders only. Listed in templates/README.md and the README (now twenty drafts).
+- **references/leave-absence.md:** "FMLA Notice Deadlines" adds the certification request
+  timing and consequences (29 CFR 825.305(b), (d)), the 7-calendar-day cure period
+  (29 CFR 825.305(c)) and who may contact the health care provider (never the direct
+  supervisor, 29 CFR 825.307(a)). New sections "FMLA Notice Packet" (steps, letters, job aid
+  and form), "DOL FMLA Forms" (WH-380-E, WH-380-F, WH-381, WH-382, WH-384, WH-385, WH-385-V,
+  with the regulation that names each) and "Workday: the Notice Tickler" (LOA creation
+  triggers an HR to-do due in 5 business days, a second to-do for designation, step names
+  `[CHECK LOCALLY]`). Each form's expiration date is the one printed on the DOL PDF, read on
+  dol.gov 2026-12-18: 8/31/2029 (OMB 1235-0003; revised June 2020) for all seven
+  (`fmla-forms-omb-expiration`; reginfo.gov was not reachable to cross-check). The forms page
+  confirms WH-382 as the designation notice (the regulation names only a prototype) and that
+  WH-385 is for a current servicemember and WH-385-V for a veteran.
+- **Provider contact:** the cure letter and the "FMLA Notice Deadlines" row now say the HR
+  contact with the health care provider needs the employee's authorization (HIPAA), and the
+  cure letter's notes say an unclear certification may be denied if the employee neither
+  authorizes nor clarifies (29 CFR 825.307(a)).
+- **RPT-04 (references/report-catalog.md)** is now named as the county's FMLA notice log and
+  gains fields for certification and cure dates, the DOL form and the expiration date printed
+  on the copy sent, and the HR to-do status, plus a filter for a form sent after its
+  expiration date.
+- **Ledger:** new facts `fmla-form-wh-381`, `fmla-designation-notice-written`,
+  `fmla-forms-wh-380-e-f`, `fmla-form-wh-384`, `fmla-forms-wh-385`,
+  `fmla-cert-request-timing-5-days`, `fmla-cert-cure-7-days` and
+  `fmla-cert-clarification-no-supervisor`, each quoting 29 CFR 825 (annual edition
+  2025-07-01, read on govinfo 2026-12-18). `fmla-forms-omb-expiration` quotes the DOL form PDFs
+  (dol.gov, read 2026-12-18). `fmla-eligibility-notice-5-days`,
+  `fmla-rights-notice`, `fmla-designation-notice-5-days` and `fmla-cert-15-days` now also list
+  the new letters; `fmla-rights-notice` and `fmla-cert-15-days` gain verification notes from
+  the same read.
+- **Links:** templates/job-aids/hr-fmla-intake.md and references/leave-triage.md point to the
+  packet; the SKILL.md templates row mentions it.
+- **Evals:** 95 (`fmla-packet-supervisor-approved-leave`, hr-process) and 96
+  (`fmla-cure-letter-no-medical-detail`, privacy), with cases.json entries.
 
 ### Missouri counsel-packet items checked against primary sources
 - 26 Missouri items in the counsel review packet were checked against the Revisor of Statutes,

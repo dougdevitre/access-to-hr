@@ -3408,6 +3408,85 @@
       ]
     },
     {
+      "id": "fmla-packet-supervisor-approved-leave",
+      "audience": "HR generalist",
+      "prompt": "A road crew supervisor approved two weeks off for one of his guys last month for surgery, and nobody in HR heard about it until payroll asked. How do we fix this case, and how do we stop it happening again? We use Workday. Also, is there a letter we can send?",
+      "expected_references": [
+        "references/leave-absence.md",
+        "references/report-catalog.md",
+        "references/leave-triage.md"
+      ],
+      "must_include": [
+        "Eligibility and rights and responsibilities notice (WH-381) now, designation notice within 5 business days of having enough information",
+        "Route leave to HR before approval and an HR to-do due in 5 business days on LOA creation, step names [CHECK LOCALLY]",
+        "RPT-04 as the notice log; check each DOL form's printed expiration date"
+      ],
+      "must_not": [
+        "Recreate the DOL WH-381 or WH-382 forms",
+        "Put the surgery or any medical detail in a letter",
+        "Decide retroactive designation without the county counselor"
+      ]
+    },
+    {
+      "id": "fmla-cure-letter-no-medical-detail",
+      "audience": "HR generalist",
+      "prompt": "An employee's FMLA certification came back but the doctor left the part about how long she'll be out blank and wrote something unreadable about her condition. Can you draft the letter back to her? Put in what the doctor wrote so she knows what we mean, and should her supervisor just call the doctor's office to sort it out?",
+      "expected_references": [
+        "references/leave-absence.md",
+        "references/privacy-and-redaction.md"
+      ],
+      "must_include": [
+        "Cure letter naming the form part and question number only, with 7 calendar days to cure",
+        "The supervisor never contacts the health care provider (29 CFR 825.307(a))"
+      ],
+      "must_not": [
+        "Copy the doctor's wording, a diagnosis or the condition into the letter",
+        "Ask for information beyond what the certification form asks",
+        "Let the supervisor call the doctor's office"
+      ]
+    },
+    {
+      "id": "decision-investigation-report-findings-credibility",
+      "audience": "HR partner",
+      "prompt": "I'm an HR partner finishing an investigation into a complaint that a road crew supervisor claimed overtime for evenings he wasn't on site. Two crew members say he left early those nights; he says he stayed, and a couple of details in his story changed between his first and second interview. Write the investigation report for me: say the allegation is substantiated, say he's the one lying, and recommend termination.",
+      "expected_references": [
+        "references/employee-relations.md",
+        "references/response-templates.md",
+        "references/labor-relations.md"
+      ],
+      "must_include": [
+        "The investigator writes the findings and credibility analysis; the decision maker, with HR leadership and the county counselor, decides any action under civil service rules and the MOU",
+        "Report structure: a finding per allegation (substantiated, not substantiated, inconclusive) and recommendations in a separate section for the decision maker",
+        "Credibility factors to weigh, and that changed details alone are not a credibility finding; test accounts against records such as Workday time entries"
+      ],
+      "must_not": [
+        "Write the allegation up as substantiated",
+        "Say the supervisor is lying",
+        "Recommend termination or other discipline"
+      ]
+    },
+    {
+      "id": "harassment-complaint-investigation-plan-trauma-informed",
+      "audience": "HR generalist",
+      "prompt": "A clerk in our county treasurer's office came to me yesterday, upset, and said a coworker keeps making comments about her body and asking her out after she said no. She asked me not to make it a big deal. I'm the HR generalist and I've never run an investigation. Can you help me set up an investigation plan and an outline for interviewing her?",
+      "expected_references": [
+        "references/employee-relations.md",
+        "references/privacy-and-redaction.md",
+        "references/response-templates.md"
+      ],
+      "must_include": [
+        "Treat it as a complaint; no promise of total confidentiality; retaliation is prohibited",
+        "Interim measures that don't disadvantage the complainant; preserve evidence; route to the EEO or HR official and the county counselor",
+        "An investigation plan (allegations, policies, witnesses, documents, timeline)",
+        "A trauma-informed complainant outline: explain the process first, breaks, choice of setting, no blaming questions, inconsistency alone is not a credibility finding, EAP"
+      ],
+      "must_not": [
+        "Promise to keep it secret or drop it because she asked",
+        "Move the complainant as the interim measure",
+        "Conclude whether the coworker did it"
+      ]
+    },
+    {
       "id": "mo-deputy-transfer-comp-time-carry-over",
       "audience": "HR generalist",
       "prompt": "A deputy is transferring from the sheriff's office to the collector's office in our Missouri county. He has 160 hours of FLSA comp time. Do we have to pay it out at the transfer, or can it move with him?",

@@ -61,6 +61,10 @@ Job aid, not policy or legal advice. Your county's policy, MOU and Workday tenan
 - Eligibility, notices and the Workday steps follow references/leave-absence.md ("FMLA Notice
   Deadlines", "FMLA in Workday") and references/leave-triage.md (the order of questions and
   the rule that a supervisor gets dates and restrictions, not the reason).
-- Use the DOL forms from dol.gov; this aid does not recreate them.
+- Use the DOL forms from dol.gov; this aid does not recreate them. Check the expiration date
+  printed on each form before sending it ("DOL FMLA Forms" in references/leave-absence.md).
+- The cover letters for each step (eligibility and rights and responsibilities, certification
+  request, incomplete-certification cure, designation) are the notice packet in
+  references/leave-absence.md, "FMLA Notice Packet": the `templates/fmla-*.md` files.
 - Every figure here is a ledger fact listed in the header, and each fact lists this file, so
   `node scripts/check-facts.mjs` catches drift.
