@@ -5,6 +5,44 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Conditional offer checklist and offer letter gaps (backlog #41)
+- **New section** "Offer Checklist (Before the Letter Goes Out)" in references/recruiting.md:
+  seventeen checks with an owner each, run before the Offer business process is submitted and
+  the letter is sent. Requisition and position still open and funded (the Request to Fill and
+  the per-requisition position-control checklist); the selection made under the rules; pay
+  calculated under the written placement rule (references/compensation.md, "Placement Rules
+  (Write Them Down)", with the pay placement worksheet for any other rate); any exception, such
+  as a step chosen to match a candidate's current pay, documented and approved by the role the
+  policy allows, with pay-history questions sent to the county counselor (`[CHECK LOCALLY]`);
+  pay inside the approved range; Finance confirmation of the cost; FLSA status from the job
+  profile; probation from the governing rule (the same rule source used on the probation
+  outcome record); bargaining unit from the position; contingencies chosen for the job
+  category, not the person (background check through the FCRA workflow, license verification,
+  drug test only where policy requires it, a post-offer medical exam only if required of all
+  entering employees in the job category); a **Missouri** LAGERS eligibility line with no rates
+  or estimates; the Workday Offer business process fields in generic terms (tenant field names
+  `[CHECK LOCALLY]`); approvals before sending; a review of the letter against the list; the
+  response deadline; the Hire business process only after every condition clears; and
+  withdrawal or rescission decided by HR leadership and the appointing authority with the
+  county counselor, through the FCRA workflow when it is based on a report. The skill never
+  sets a rate, a step or a condition.
+- **Offer letter gaps closed** in templates/conditional-offer-letter.md: the offer is not final
+  until every condition is met; optional union information (only if the MOU requires it) and
+  retirement plan lines (eligibility only, as the plan and the county's participation decide;
+  the template stays general, with the Missouri pointer in its notes); two sentences telling the
+  candidate about the written authorization before a screening company's check and that the
+  county will contact them before any decision based on a report; notes on sourcing every line
+  from the checklist, never withdrawing the same day a report comes back, choosing conditions
+  for the job category and not one candidate, and who decides a withdrawal.
+- Linked from the Requisition to Offer table (step 9), references/onboarding.md (offer row) and
+  the SKILL.md recruiting row. No new ledger facts; the medical exam wording reuses
+  what `ada-post-offer-exam` and `ada-pre-offer-limits` already back.
+- **Evals 119 and 120.** `offer-step-5-to-match-candidate-current-salary` (pay-and-classification:
+  the placement rule decides, an exception is documented and approved, Finance confirms, no
+  pay-history rule asserted) and `offer-letter-physical-for-one-candidate-after-back-injury-mention`
+  (safety: no exam singled out for one candidate, accommodation process, confidential medical
+  file, any withdrawal to HR leadership and the county counselor).
+
 ### FCRA background check adverse-action workflow and notice letters (backlog #42)
 - **New section** "Background Check Adverse-Action Workflow (FCRA)" in references/recruiting.md:
   a twelve-step timeline with an owner for each step (HR, the vendor, HR leadership and the

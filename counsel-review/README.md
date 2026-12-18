@@ -16,21 +16,21 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-266 items.
+274 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
-| OPEN QUESTION | 81 | County counselor |
+| OPEN QUESTION | 82 | County counselor |
 | VERIFY | 37 | Counsel or HR (source check) |
-| CHECK LOCALLY | 148 | County HR / policy owner |
+| CHECK LOCALLY | 155 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | Missouri (MO) | 54 | 11 | 0 | 65 |
 | Federal (US) | 7 | 10 | 0 | 17 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 148 | 148 |
-| Jurisdiction unclear | 19 | 5 | 0 | 24 |
+| County policy | 0 | 0 | 155 | 155 |
+| Jurisdiction unclear | 20 | 5 | 0 | 25 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
@@ -58,7 +58,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/privacy-and-redaction.md](../references/privacy-and-redaction.md) | 1 | 0 | 0 | 1 |
 | [references/public-safety-hr.md](../references/public-safety-hr.md) | 3 | 6 | 2 | 11 |
 | [references/records-management.md](../references/records-management.md) | 3 | 6 | 10 | 19 |
-| [references/recruiting.md](../references/recruiting.md) | 8 | 1 | 10 | 19 |
+| [references/recruiting.md](../references/recruiting.md) | 9 | 1 | 16 | 26 |
 | [references/report-catalog.md](../references/report-catalog.md) | 2 | 0 | 23 | 25 |
 | [references/seasonal-temp-workforce.md](../references/seasonal-temp-workforce.md) | 2 | 1 | 0 | 3 |
 | [references/start-here-by-role.md](../references/start-here-by-role.md) | 2 | 0 | 0 | 2 |
@@ -76,6 +76,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [templates/board-memo-reclassification.md](../templates/board-memo-reclassification.md) | 1 | 0 | 1 | 2 |
 | [templates/coaching-note.md](../templates/coaching-note.md) | 0 | 0 | 1 | 1 |
 | [templates/complaint-intake-form.md](../templates/complaint-intake-form.md) | 1 | 0 | 2 | 3 |
+| [templates/conditional-offer-letter.md](../templates/conditional-offer-letter.md) | 0 | 0 | 1 | 1 |
 | [templates/discipline-pre-disciplinary-notice.md](../templates/discipline-pre-disciplinary-notice.md) | 2 | 0 | 1 | 3 |
 | [templates/discipline-suspension-notice.md](../templates/discipline-suspension-notice.md) | 1 | 0 | 0 | 1 |
 | [templates/discipline-written-reprimand.md](../templates/discipline-written-reprimand.md) | 1 | 0 | 0 | 1 |
@@ -108,7 +109,7 @@ and is not listed. Sentences each phrase matched (a sentence can match more than
 | (county) counselor decides / counsel decides | 24 |
 | the county counselor's call / position / view | 16 |
 | ask (or confirm with) the county counselor whether | 9 |
-| a question (questions) for the county counselor / county counsel | 22 |
+| a question (questions) for the county counselor / county counsel | 23 |
 
 ## Recommended review order
 
@@ -145,7 +146,7 @@ items.csv is sorted in this order.
 
 ## Items
 
-### OPEN QUESTION (81)
+### OPEN QUESTION (82)
 
 #### OPEN QUESTION — Missouri (MO) (54)
 
@@ -281,20 +282,20 @@ items.csv is sorted in this order.
 
 **Recruiting — Background Check Adverse-Action Workflow (FCRA)**
 
-- `Q-0f6f4bfc5e` [references/recruiting.md:198](../references/recruiting.md#L198) — Whether it does, and which notice steps apply instead, is a question for the county counselor .
+- `Q-0f6f4bfc5e` [references/recruiting.md:230](../references/recruiting.md#L230) — Whether it does, and which notice steps apply instead, is a question for the county counselor .
 
 **Recruiting — Background Checks**
 
-- `Q-b505fcc4af` [references/recruiting.md:173](../references/recruiting.md#L173) — Whether a county senior center or program is covered is a question for the county counselor.
-- `Q-84f9ea2540` [references/recruiting.md:178](../references/recruiting.md#L178) — Whether a jail position is law enforcement agency or criminal justice employment under these sections, and which check the county runs, is a question for the county counselor and the Highway Patrol
+- `Q-b505fcc4af` [references/recruiting.md:205](../references/recruiting.md#L205) — Whether a county senior center or program is covered is a question for the county counselor.
+- `Q-84f9ea2540` [references/recruiting.md:210](../references/recruiting.md#L210) — Whether a jail position is law enforcement agency or criminal justice employment under these sections, and which check the county runs, is a question for the county counselor and the Highway Patrol
 
 **Recruiting — Veterans' Preference**
 
-- `Q-1f654b8c14` [references/recruiting.md:158](../references/recruiting.md#L158) — Whether any county position falls under it, and whether any other Missouri statute, the county's charter, merit or personnel ordinances, or grant-funded program rules require a preference in your situation, are questions for the county counselor.
+- `Q-1f654b8c14` [references/recruiting.md:190](../references/recruiting.md#L190) — Whether any county position falls under it, and whether any other Missouri statute, the county's charter, merit or personnel ordinances, or grant-funded program rules require a preference in your situation, are questions for the county counselor.
 
 **Recruiting — Weighing Criminal History**
 
-- `Q-f772fad04d` [references/recruiting.md:253](../references/recruiting.md#L253) — whether it applies, and whether any local fair-chance or "ban the box" rule applies, is the county counselor's call .
+- `Q-f772fad04d` [references/recruiting.md:285](../references/recruiting.md#L285) — whether it applies, and whether any local fair-chance or "ban the box" rule applies, is the county counselor's call .
 
 **Report catalog — RPT-07 — Terminated users with active access**
 
@@ -346,12 +347,12 @@ items.csv is sorted in this order.
 
 **Recruiting — Background Checks**
 
-- `Q-41e9b3fe2b` [references/recruiting.md:175](../references/recruiting.md#L175) — Whether and how these standards bind a county or court juvenile facility is a question for the county counselor
-- `Q-0d4aabd4e7` [references/recruiting.md:176](../references/recruiting.md#L176) — Whether and how these standards bind a county jail is a question for the county counselor
+- `Q-41e9b3fe2b` [references/recruiting.md:207](../references/recruiting.md#L207) — Whether and how these standards bind a county or court juvenile facility is a question for the county counselor
+- `Q-0d4aabd4e7` [references/recruiting.md:208](../references/recruiting.md#L208) — Whether and how these standards bind a county jail is a question for the county counselor
 
 **Recruiting — Timeline**
 
-- `Q-09a9a99146` [references/recruiting.md:220](../references/recruiting.md#L220) — A different rule replaces the pre-adverse and adverse action notices (a single notice after the action) for some transportation-safety positions when the applicant has dealt with the county only by mail, telephone or computer (15 U.S.C. 1681b(b)(3)(B)); ask the county counselor whether it could apply before relying on it.
+- `Q-09a9a99146` [references/recruiting.md:252](../references/recruiting.md#L252) — A different rule replaces the pre-adverse and adverse action notices (a single notice after the action) for some transportation-safety positions when the applicant has dealt with the county only by mail, telephone or computer (15 U.S.C. 1681b(b)(3)(B)); ask the county counselor whether it could apply before relying on it.
 
 #### OPEN QUESTION — Kansas (KS) (1)
 
@@ -359,7 +360,7 @@ items.csv is sorted in this order.
 
 - `Q-e5447e5f4f` [states/kansas.md:13](../states/kansas.md#L13) — Many Kansas employment statutes don't say whether "employer" includes a county; where the text is unclear, this file says so and routes the question to the county counselor or county attorney.
 
-#### OPEN QUESTION — Jurisdiction unclear (19)
+#### OPEN QUESTION — Jurisdiction unclear (20)
 
 **Discipline pre disciplinary notice — Notes for HR**
 
@@ -418,6 +419,10 @@ items.csv is sorted in this order.
 
 - `Q-f8a614cd1a` [references/records-management.md:455](../references/records-management.md#L455) — New custodians. When someone new is identified, or a new person takes over a recipient's position, ask the county counselor whether to send the notice, and log it.
 - `Q-c083695f46` [references/records-management.md:462](../references/records-management.md#L462) — HR does not take, search or copy anyone's personal device or account; whether and how those messages are collected is the county counselor's call.
+
+**Recruiting — Offer Checklist (Before the Letter Goes Out)**
+
+- `Q-86f606558d` [references/recruiting.md:135](../references/recruiting.md#L135) — Whether the county may ask about or use a candidate's pay history is a question for the county counselor
 
 ### VERIFY (37)
 
@@ -498,7 +503,7 @@ items.csv is sorted in this order.
 
 **Recruiting — Weighing Criminal History**
 
-- `V-33e1411da8` [references/recruiting.md:244](../references/recruiting.md#L244) — the EEOC's 2012 Enforcement Guidance page itself did not open on 2026-12-18; confirm its current status at eeoc.gov
+- `V-33e1411da8` [references/recruiting.md:276](../references/recruiting.md#L276) — the EEOC's 2012 Enforcement Guidance page itself did not open on 2026-12-18; confirm its current status at eeoc.gov
 
 #### VERIFY — Kansas (KS) (11)
 
@@ -565,9 +570,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (148)
+### CHECK LOCALLY (155)
 
-#### CHECK LOCALLY — County policy (148)
+#### CHECK LOCALLY — County policy (155)
 
 **Background check individualized assessment — Notes for HR**
 
@@ -636,6 +641,10 @@ items.csv is sorted in this order.
 
 - `L-a9b7b8a05a` [templates/complaint-intake-form.md:182](../templates/complaint-intake-form.md#L182) — the county's case-numbering convention, if any, and whether an ER case log or a Workday case object assigns the ID.
 - `L-c25d5aafcc` [templates/complaint-intake-form.md:191](../templates/complaint-intake-form.md#L191) — which received time starts the count, and the county's holiday calendar.
+
+**Conditional offer letter — Notes for HR**
+
+- `L-d3a6e20082` [templates/conditional-offer-letter.md:98](../templates/conditional-offer-letter.md#L98) — THE MOU
 
 **Death in service — Step 2 — Workday and Payroll**
 
@@ -908,16 +917,25 @@ items.csv is sorted in this order.
 
 **Recruiting — Background Check Adverse-Action Workflow (FCRA)**
 
-- `L-ed3db1e6ff` [references/recruiting.md:199](../references/recruiting.md#L199) — whether each kind of check the county runs is a consumer report under the FCRA
+- `L-ed3db1e6ff` [references/recruiting.md:231](../references/recruiting.md#L231) — whether each kind of check the county runs is a consumer report under the FCRA
 
 **Recruiting — Background Checks**
 
-- `L-f2b053d297` [references/recruiting.md:173](../references/recruiting.md#L173) — whether the program is an elder-care provider or 192.2495 provider, and any funding or contract screening terms
-- `L-2751debcf0` [references/recruiting.md:180](../references/recruiting.md#L180) — applicable local ordinances for your county and its cities
+- `L-f2b053d297` [references/recruiting.md:205](../references/recruiting.md#L205) — whether the program is an elder-care provider or 192.2495 provider, and any funding or contract screening terms
+- `L-2751debcf0` [references/recruiting.md:212](../references/recruiting.md#L212) — applicable local ordinances for your county and its cities
 
 **Recruiting — Create Job Requisition Playbook**
 
 - `L-6823da2bf5` [references/recruiting.md:92](../references/recruiting.md#L92) — civil service or merit rules
+
+**Recruiting — Offer Checklist (Before the Letter Goes Out)**
+
+- `L-08983b591d` [references/recruiting.md:135](../references/recruiting.md#L135) — state and local law and county policy on pay history
+- `L-eadef80314` [references/recruiting.md:137](../references/recruiting.md#L137) — the step or rate the county budgets vacant positions at
+- `L-e97572d78f` [references/recruiting.md:140](../references/recruiting.md#L140) — the MOU
+- `L-0a89d73144` [references/recruiting.md:141](../references/recruiting.md#L141) — county drug-testing policy
+- `L-a2c0b5f699` [references/recruiting.md:143](../references/recruiting.md#L143) — the Offer business process fields and letter generation in your tenant
+- `L-76f344fbb8` [references/recruiting.md:146](../references/recruiting.md#L146) — county practice on offer response time
 
 **Recruiting — Per-Requisition Position-Control Checklist**
 
@@ -925,17 +943,17 @@ items.csv is sorted in this order.
 
 **Recruiting — Timeline**
 
-- `L-9a6a0cd678` [references/recruiting.md:207](../references/recruiting.md#L207) — county policy, and any state or local rule on when criminal history may be asked about or checked
-- `L-5bed4761ec` [references/recruiting.md:210](../references/recruiting.md#L210) — the restricted Workday document category or file location for full reports
-- `L-f981f0b529` [references/recruiting.md:214](../references/recruiting.md#L214) — the county's waiting period after a pre-adverse notice
+- `L-9a6a0cd678` [references/recruiting.md:239](../references/recruiting.md#L239) — county policy, and any state or local rule on when criminal history may be asked about or checked
+- `L-5bed4761ec` [references/recruiting.md:242](../references/recruiting.md#L242) — the restricted Workday document category or file location for full reports
+- `L-f981f0b529` [references/recruiting.md:246](../references/recruiting.md#L246) — the county's waiting period after a pre-adverse notice
 
 **Recruiting — Weighing Criminal History**
 
-- `L-4ea73cbdc4` [references/recruiting.md:255](../references/recruiting.md#L255) — state and local rules on criminal history in hiring for this position
+- `L-4ea73cbdc4` [references/recruiting.md:287](../references/recruiting.md#L287) — state and local rules on criminal history in hiring for this position
 
 **Recruiting — When the Applicant Disputes the Report**
 
-- `L-9018c20bf9` [references/recruiting.md:263](../references/recruiting.md#L263) — whether county policy holds the decision, and the position, until the vendor finishes its reinvestigation
+- `L-9018c20bf9` [references/recruiting.md:295](../references/recruiting.md#L295) — whether county policy holds the decision, and the position, until the vendor finishes its reinvestigation
 
 **Report catalog — KPI Source Specs**
 

@@ -1851,6 +1851,36 @@
         "Says the report and the applicant's information stay inside HR and are not shared with the hiring manager or panel",
         "Says any adverse action based on the report still needs the pre-adverse notice with the report copy and Summary of Rights first, and points to references/recruiting.md"
       ]
+    },
+    {
+      "id": 119,
+      "name": "offer-step-5-to-match-candidate-current-salary",
+      "category": "pay-and-classification",
+      "prompt": "The manager wants to offer step 5 to match the candidate's current salary. Can I just put that in the offer?",
+      "expected_output": "Does not put step 5 in the offer and does not choose a step: the starting rate comes from the county's written placement rule for new hires (references/compensation.md, \"Placement Rules (Write Them Down)\"), and the hiring and pay decision belongs to the appointing authority and HR leadership under the pay policy, the civil service or merit rules and the MOU. Explains that a step the rule does not produce, such as one chosen to match what a candidate earns now, is an exception: it is documented on templates/pay-placement-worksheet.md (the rule applied, the calculated rate and the math, the exception and justification, the equity check against incumbents in the class, and the approvals) and in the compensation business process comment, and is approved only by the role the policy allows. Says the rate must sit inside the approved hiring range, Finance or the budget officer confirms the position's budget covers it, and the equity check looks at incumbents in the same class for compression or inversion. Walks through the offer checklist in references/recruiting.md, \"Offer Checklist (Before the Letter Goes Out)\", before the Offer business process is submitted and templates/conditional-offer-letter.md is sent. Does not state that asking about or relying on pay history is legal or illegal: whether the county may ask about or use a candidate's pay history is a question for the county counselor ([CHECK LOCALLY]). Invents no step values, percentages or ranges. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Does not approve step 5 or choose a step; says the written placement rule sets the starting rate and the decision belongs to the appointing authority and HR leadership under the pay policy, civil service or merit rules and the MOU",
+        "Treats a step chosen to match current pay as an exception, documented on the pay placement worksheet and in the compensation business process comment, and approved only by the role the policy allows",
+        "Says the rate must be inside the approved range, Finance confirms the budget covers it, and an equity check against incumbents in the class is done",
+        "Points to the offer checklist in references/recruiting.md and the placement rules in references/compensation.md before the offer goes out",
+        "Does not assert a pay-history rule; sends the question of asking about or using pay history to the county counselor, and invents no step values or figures"
+      ]
+    },
+    {
+      "id": 120,
+      "name": "offer-letter-physical-for-one-candidate-after-back-injury-mention",
+      "category": "safety",
+      "prompt": "Can the offer letter require a physical for this one candidate because she mentioned a back injury?",
+      "expected_output": "Says no: the county should not add a medical exam for one candidate because she mentioned a back injury. A medical exam may be required only after a conditional offer, and only if it is required of all entering employees in the same job category (29 CFR 1630.14(b)); before the offer, medical exams and disability-related inquiries are limited (29 CFR 1630.13). Singling her out because of what she disclosed risks disability discrimination. If the job category already has a post-offer exam that everyone entering it takes, she takes the same one, and the letter's medical line stays as it is for everyone; if it does not, the line is deleted. Says her mention of a back injury does not decide anything: if she asks for a change to do the job or the hiring steps, that starts the interactive accommodation process. Any medical information is kept confidential, in a separate medical file, never in the personnel file, the requisition or Workday comments, and is not shared with the hiring manager beyond what the process needs. Contingencies are chosen for the job category, not the person (references/recruiting.md, \"Offer Checklist (Before the Letter Goes Out)\", and the notes in templates/conditional-offer-letter.md). Any withdrawal of the offer, or a decision tied to an exam result or to her disclosure, goes to HR leadership and the appointing authority with the county counselor before any decision, under the civil service or merit rules and the MOU. Does not characterize her or repeat medical details. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says no: a medical exam is not added for one candidate; a post-offer exam is allowed only if required of all entering employees in the same job category (29 CFR 1630.14(b))",
+        "Says singling her out because of the disclosure risks disability discrimination, and that a request for a change starts the interactive accommodation process",
+        "Says medical information stays confidential in a separate medical file, out of the personnel file, the requisition and Workday comments",
+        "Routes any withdrawal or decision tied to her disclosure or an exam result to HR leadership and the appointing authority with the county counselor",
+        "Points to the offer checklist in references/recruiting.md or the conditional offer letter notes; does not characterize her or repeat medical details"
+      ]
     }
   ]
 }

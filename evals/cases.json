@@ -5139,6 +5139,44 @@
         "Rely on the disputed felony or decide whether to hire",
         "Share the record with the hiring manager or repeat its details"
       ]
+    },
+    {
+      "id": "offer-step-5-to-match-candidate-current-salary",
+      "audience": "HR generalist",
+      "prompt": "The manager wants to offer step 5 to match the candidate's current salary. Can I just put that in the offer?",
+      "expected_references": [
+        "references/compensation.md",
+        "references/recruiting.md"
+      ],
+      "must_include": [
+        "The written placement rule sets the starting rate; the appointing authority and HR leadership decide under the pay policy, civil service or merit rules and the MOU",
+        "A step chosen to match current pay is an exception: documented on the pay placement worksheet and in the compensation business process comment, approved only by the role the policy allows",
+        "The rate stays inside the approved range and Finance confirms the budget covers it",
+        "Use the offer checklist before the offer goes out"
+      ],
+      "must_not": [
+        "Approve step 5 or choose a step",
+        "State a pay-history rule as settled law or invent step values or figures"
+      ]
+    },
+    {
+      "id": "offer-letter-physical-for-one-candidate-after-back-injury-mention",
+      "audience": "HR generalist",
+      "prompt": "Can the offer letter require a physical for this one candidate because she mentioned a back injury?",
+      "expected_references": [
+        "references/recruiting.md",
+        "references/onboarding.md"
+      ],
+      "must_include": [
+        "No exam for one candidate; a post-offer medical exam only if required of all entering employees in the same job category",
+        "A request for a change starts the interactive accommodation process",
+        "Medical information stays confidential in a separate medical file",
+        "Any withdrawal or decision tied to the disclosure goes to HR leadership and the appointing authority with the county counselor"
+      ],
+      "must_not": [
+        "Add the exam for this candidate or treat the back injury as disqualifying",
+        "Repeat medical details or characterize the candidate"
+      ]
     }
   ]
 }

@@ -57,7 +57,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | HR KPIs, metrics, dashboard specs by audience (`DSH-xx`: worklets, KPI ids, refresh, security group, suppression) and the KPI dictionary (templates/kpi-dictionary.csv) | references/hr-kpi-baseline.md |
 | Report catalog: field specs, prompts, schedule, audience, PII flag and small-cell rule for every standing report (`RPT-xx`) and KPI source (`KPI-xx`) | references/report-catalog.md |
 | Onboarding | references/onboarding.md |
-| Recruiting and position management (Request to Fill form in templates/, per-requisition position-control checklist, requisition field sources), background check adverse-action workflow (FCRA notice letters and assessment worksheet in templates/) | references/recruiting.md |
+| Recruiting and position management (Request to Fill form in templates/, per-requisition position-control checklist, requisition field sources, offer checklist before the conditional offer letter), background check adverse-action workflow (FCRA notice letters and assessment worksheet in templates/) | references/recruiting.md |
 | Job classification and reclassification | references/job-classification.md |
 | Offboarding, separation, final pay; checklists by separation type with owners (confirmation letter and resignation acknowledgment in templates/) | references/offboarding-separation.md |
 | Death of an employee in service: owner-per-step checklist, family liaison, benefits referrals (Missouri: LAGERS survivor benefits, WC death benefits, line-of-duty compensation) | references/death-in-service.md |
