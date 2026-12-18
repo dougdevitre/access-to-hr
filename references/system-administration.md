@@ -119,6 +119,25 @@ older than the service level.
 
 ---
 
+## Data Retention and Purge
+
+Workday keeps worker history and the audit trail; terminating a worker does not remove their data.
+Whether your tenant can purge data for terminated workers or applicants, what a purge removes, and
+which security domain allows it vary by tenant `[CHECK LOCALLY: purge features enabled in your
+tenant and the security domain that controls them]`.
+
+- Limit purge permissions to named administrators, and review that group in the monthly security audit
+- Run a purge only after the records officer and county counselor approve it under the retention
+  schedule and confirm there is no hold (litigation, charge, audit, records request, investigation)
+- Test it in the sandbox first, and log it like any other records destruction
+- Purging Workday does not purge copies held by integrations and vendors (payroll, carriers, I-9 or
+  background check vendors) or report output saved elsewhere
+
+Retention periods, holds, the destruction log and the Workday purge checklist are in
+references/records-management.md ("Destroying Records at the End of Retention").
+
+---
+
 ## System Administration KPIs
 
 | KPI | Target | Source |

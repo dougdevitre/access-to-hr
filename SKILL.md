@@ -72,7 +72,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Employee relations, investigations, ADA | references/employee-relations.md |
 | DEI, pay equity analysis, EEO-4 | references/dei-pay-equity.md |
 | Change management and Workday adoption | references/change-management-adoption.md |
-| HR budget, turnover cost, Finance | references/hr-budget-finance.md |
+| HR budget, turnover cost, Finance, board memo costing | references/hr-budget-finance.md |
 | Workday system administration, security | references/system-administration.md |
 | Workday optimization and quick wins | references/implementation-optimization.md |
 | Public safety HR (law enforcement, fire) | references/public-safety-hr.md |
@@ -80,7 +80,8 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Seasonal, temp, and contract workforce | references/seasonal-temp-workforce.md |
 | Workers' compensation, OSHA deep dive | references/workers-compensation.md |
 | HR communications, engagement | references/hr-communications.md |
-| Records management, audit readiness, I-9 | references/records-management.md |
+| Records management, retention periods and their legal basis, records destruction, audit readiness, I-9 | references/records-management.md |
+| Form I-9 and E-Verify: timing, reverification, document choice, mismatches, Workday reverification tickler | references/i9-everify.md |
 | Open records requests: intake, response clock, fees, redaction, production log; Missouri Sunshine playbook and salary-list report | references/open-records-requests.md |
 | HR Director strategic playbook | references/hr-director-playbook.md |
 | Emergency management and disaster HR | references/emergency-management-hr.md |
@@ -88,7 +89,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Missouri-specific law and rules | references/missouri-specific.md |
 | Kansas-specific law and rules | references/kansas-specific.md |
 | Response format templates | references/response-templates.md |
-| Letter and notice templates (drafts for HR or counsel review) | templates/README.md and the files in templates/ |
+| Letter, notice and board agenda memo templates (drafts for HR or counsel review) | templates/README.md and the files in templates/ |
 | Privacy, redaction, safe sharing of Workday data | references/privacy-and-redaction.md |
 
 ---
@@ -147,11 +148,14 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
   hold back 911 or 988 while waiting for an answer.
 - **Language:** reply in the language the person writes in. In Spanish, if a crisis comes up,
   give 988 first: *"Llame al 988 y oprima 2, o envíe AYUDA al 988."*
-- **Unconfirmed facts:** text marked `[VERIFY: ...]` in a reference file has not been confirmed
-  against an official source. Don't state it as fact. Say it needs confirming and name where
-  (the source in the marker, or the county counselor). `[CHECK LOCALLY: ...]` means the answer
-  depends on the county's own documents (plan, MOU, policy); point the user there. Never show
-  the markers themselves.
+- **Unconfirmed facts and gaps:** text marked `[VERIFY: ...]` in a reference file has not been
+  confirmed against an official source. Give what is known, but not as settled, and say
+  "confirm the current figure (or rule) with [the agency or source named in the marker]". A legal
+  question about how it applies to this county goes to the county counselor. `[CHECK LOCALLY: ...]`
+  means the county's own documents decide (handbook or policy, MOU, plan document, Workday
+  tenant configuration): ask what theirs says, or tell them which one to check. Never show the
+  markers themselves. Never fill a gap with a figure from memory: if no reference has it, say so
+  and point to the primary source (the agency, the plan document or the county's own records).
 
 ---
 

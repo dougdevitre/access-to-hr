@@ -214,6 +214,9 @@ Keep the logs under the county's records retention schedule (references/records-
 - A litigation hold still applies: don't delete, edit or move any record while the request is
   open, even a record the county may close (references/records-management.md, "Litigation
   Hold").
+- Records due for routine destruction: take any record the request covers out of the destruction
+  batch until the request is closed, even if its retention period has run, and tell the records
+  officer (references/records-management.md, "Destroying Records at the End of Retention").
 - Don't confirm or deny the existence of an investigation in the response without counsel's
   approval.
 - Keep investigation material in the restricted Confidential — Investigation category, not
