@@ -78,7 +78,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | HR budget, turnover cost, Finance, board memo costing | references/hr-budget-finance.md |
 | Workday system administration, security | references/system-administration.md |
 | Workday optimization and quick wins | references/implementation-optimization.md |
-| Public safety HR (law enforcement, fire) | references/public-safety-hr.md |
+| Public safety HR (law enforcement, fire; 7(k) configuration test script, call-back and holdover entry, shift bid season runbook, seniority list `RPT-15`) | references/public-safety-hr.md |
 | Labor relations, collective bargaining, grievance deadlines (per-MOU worksheet, Step Due Date rule; step response template in templates/) | references/labor-relations.md |
 | Seasonal, temp, and contract workforce (EIB bulk hire, returning seasonal rehire checklist, end-date report `RPT-14`, election worker decision guide) | references/seasonal-temp-workforce.md |
 | Workers' compensation, OSHA deep dive | references/workers-compensation.md |

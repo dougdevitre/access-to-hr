@@ -164,7 +164,7 @@ periods to avoid overtime: the start and end may be changed only if the change i
 be permanent and is not designed to evade overtime (29 CFR 553.224(a)).
 
 **Sample timecards.** Hours are illustrative shift totals, every hour is treated as hours
-worked, and each period is assumed to start on the first day of the pattern unless the row
+worked, Pitman 2-2-3 here is the 14-day cycle 2 on, 2 off, 3 on, 2 off, 2 on, 3 off, and each period is assumed to start on the first day of the pattern unless the row
 says otherwise. Thresholds are the ones in the table above; the last column is the formula.
 
 | Test | Pattern and group | Work period tested | Hours worked in the period | Threshold | Expected FLSA overtime hours |
@@ -180,7 +180,7 @@ says otherwise. Thresholds are the ones in the table above; the last column is t
 | T9 | Pitman, same cycle, week one starting on the cycle's third day | 7-day, two periods | 3 shifts = 36, then 4 shifts = 48 | 43 each | 0, then 48 − 43 = 5 |
 | T10 | Pitman, law enforcement | 28-day | 14 shifts × 12 = 168 | 171 | 0 |
 | T11 | Pitman plus one 4-hour holdover | 28-day | 168 + 4 = 172 | 171 | 172 − 171 = 1 |
-| T12 | Civilian dispatcher on the Pitman rotation (not 7(k)) | 40-hour workweek | 48 in the heavy week | 40 | 48 − 40 = 8 |
+| T12 | Civilian dispatcher on the Pitman rotation (not 7(k)) | 40-hour workweek | 5 shifts × 12 = 60 in the heavy week | 40 | 60 − 40 = 20 |
 | T13 | 24/48, fire, period holding 9 shifts, no Kelly day | 28-day | 9 shifts × 24 = 216 | 212 | 216 − 212 = 4 |
 | T14 | 24/48, fire, 9 shifts with one Kelly day off | 28-day | 8 shifts × 24 = 192 | 212 | 0 |
 | T15 | 24/48, fire, period holding 10 shifts with one Kelly day off | 28-day | 9 shifts × 24 = 216 | 212 | 216 − 212 = 4 |
