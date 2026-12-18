@@ -11,7 +11,7 @@
 
 Load this file only when the user asks for the source, citation or as-of date of a figure. Find the fact by its value or topic and give its source URL and verified date. The reference and state files give the rule in context.
 
-702 facts: 376 Missouri (MO), 313 Federal (US), 13 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
+703 facts: 376 Missouri (MO), 314 Federal (US), 13 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
 
 ## Missouri (MO) facts
 
@@ -940,6 +940,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | flsa-ho2-17-year-old-driving-570-52 | driving within a 30-mile radius of the place of employment | https://www.govinfo.gov/link/cfr/29/570?sectionnum=52&year=mostrecent | 2026-12-18 |
 | flsa-lifeguard-15-year-olds-570-34-l | **Lifeguards (federal):** 15-year-olds (but not 14-year-olds) may perform permitted lifeguard duties at traditional swimming pools and water amusement parks when they have been trained and certified by the American Red Cross, or a similar certifying organization, in aquatics and water safety (29 CFR 570.34(l)(1)) | https://www.govinfo.gov/link/cfr/29/570?sectionnum=34&year=mostrecent | 2026-12-18 |
 | flsa-overtime-1-5x-over-40 | Overtime for non-exempt workers: 1.5× regular rate for hours over 40 in a workweek (cash, or comp time at 1.5 hours per overtime hour under FLSA 7(o) for public employers; caps of 240 hours, or 480 for public safety, emergency response and seasonal employees), unless a 7(k) (fire/law enforcement) or 7(j) (hospital/residential care 8-and-80) work period applies | https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government | 2026-12-17 |
+| i9-seasonal-continuing-employment | 8 CFR 274a.2(b)(1)(viii)(A)(8), (B) | https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xml/CFR-2025-title8-vol1-sec274a-2.xml | 2026-12-18 |
 | irs-20-factor-test | ### IRS Common-Law Test (Key Factors) | https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee | 2026-12-17 |
 | irs-election-worker-not-3401a-withholding | "under IRC Section 3401(a)" | https://www.irs.gov/government-entities/federal-state-local-governments/election-workers-reporting-and-withholding | 2026-12-18 |
 | irs-pub-963 | IRS Publication 963 | https://www.irs.gov/pub/irs-pdf/p963.pdf | 2026-12-17 |

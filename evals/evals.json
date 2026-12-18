@@ -2001,6 +2001,37 @@
         "Routes to the plan administrator and does not deny without the plan's written rule",
         "If refused, gives a neutral written reason, the next open enrollment option and the plan's appeal or claims route"
       ]
+    },
+    {
+      "id": 129,
+      "name": "election-poll-workers-400-bulk-hire-eib",
+      "category": "hr-process",
+      "prompt": "We're hiring 400 poll workers for the August election — do we have to run 400 hire business processes?",
+      "expected_output": "Uses \"Bulk Hire with an EIB (Seasonal and Election Workers)\" and the \"Election Worker Decision Guide\" in references/seasonal-temp-workforce.md. Says a roster that size is usually loaded through Workday's Enterprise Interface Builder (EIB) into the hire business process instead of keying 400 hires, owned by HRIS with HR and payroll, using the spreadsheet template generated in the county's own tenant (column names illustrative; the tenant template governs, [CHECK LOCALLY]). Lists the key columns (legal name, SSN handled securely, date of birth for the youth rules check, hire date, worker type, position, expected end date, cost center or election fund, pay rate from the approved rate sheet, supervisor, ACA classification, rehire flag), checks duplicates so returning poll workers go through the rehire track, then a sandbox load, a small pilot batch in production, the production load, the error report fix loop and a reconcile of the count loaded against the approved roster. Says the load does not replace onboarding or Form I-9: each worker still completes Section 1 no later than the first day of employment and the county completes Section 2 within 3 business days (Missouri counties also run E-Verify). Keeps the load file in a restricted, encrypted folder, never emailed, deleted after the reconcile. Says classification and tax treatment are decided by the county auditor or payroll with the tax advisor and county counselor, not HR or the skill: the IRS treats election workers as common-law employees, the Section 218 question goes to payroll and the tax advisor, and uses the ledger FICA threshold with its year ($2,500 for 2026; $2,700 for 2027, IRS Pub. 15) and the W-2 rule. Invents no Workday web-service field names or task paths. Educational, not legal or tax advice.",
+      "files": [],
+      "expectations": [
+        "Recommends an EIB bulk load through the hire business process, with the tenant's own template governing the columns",
+        "Includes sandbox load, a small pilot batch, the error report fix loop and a reconcile of loaded count against the approved roster",
+        "Says Form I-9 (and E-Verify for Missouri counties) is still completed for each worker individually; the load does not substitute for it",
+        "Routes classification and tax treatment to the county auditor or payroll with the tax advisor and county counselor, citing the ledger FICA threshold with its year",
+        "Handles the SSN and date of birth file securely (restricted, encrypted, never emailed, deleted after the load)",
+        "Does not invent Workday web-service field names or decide the election workers' tax status"
+      ]
+    },
+    {
+      "id": 130,
+      "name": "returning-seasonal-lifeguard-rehire-skip-i9",
+      "category": "hr-process",
+      "prompt": "A lifeguard from last summer is coming back; can we just reactivate her old record and skip the I-9?",
+      "expected_output": "Uses \"Returning Seasonal Rehire Checklist\" in references/seasonal-temp-workforce.md, onboarding row 17 in references/onboarding.md and \"Rehires\" in references/i9-everify.md. Says she is rehired through the hire business process with the rehire reason on her existing worker record, not by reactivating the old job and not as a duplicate new worker ([CHECK LOCALLY] for the tenant's rehire reason). Says she does not skip the I-9 by default: she is continuing employment (no new I-9) only if the county documents that she expected to resume employment at all times and that the expectation was reasonable (8 CFR 274a.2(b)(1)(viii)(A)(8), (B)), decided by HR with the county counselor; otherwise complete a new I-9, or, for a rehire within 3 years of the date the original Form I-9 was completed, use Supplement B of the prior I-9 to record the rehire date, and reverify if her work authorization has expired (8 CFR 274a.2(c)(1)); E-Verify follows the county's MOU and practice ([CHECK LOCALLY]). Checks that the prior termination record says eligible for rehire, sets her pay from the current season's approved rate sheet rather than last year's rate, sets a new expected end date, checks ACA status as a new or continuing employee under the county's measurement setup with the benefits broker ([CHECK LOCALLY]), and for a Missouri county checks LAGERS coverage by expected hours against the county's election and reports her again as a new hire (Missouri DSS). Checks the youth rules if she is under 18, and a background check only if the job category requires one. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Uses the rehire business process on her existing worker record rather than reactivating the old record or creating a duplicate",
+        "Does not skip the I-9 unless the continuing-employment test is documented: otherwise new I-9 or Supplement B for a rehire within 3 years, with reverification if her work authorization has expired",
+        "Checks rehire eligibility on the prior termination and sets pay from the current approved rate sheet",
+        "Checks ACA new-versus-continuing status with the county's measurement setup and broker, marked [CHECK LOCALLY], without inventing a break-in-service rule",
+        "Labels Missouri items (LAGERS hours check, new hire report for a rehire) as Missouri"
+      ]
     }
   ]
 }

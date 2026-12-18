@@ -55,6 +55,136 @@ Benefits of tracking end dates:
 - Ensure automatic benefits eligibility review at ACA measurement period
 - Prevent workers from continuing on payroll past their intended end date
 
+### Bulk Hire with an EIB (Seasonal and Election Workers)
+
+Workday's Enterprise Interface Builder (EIB) loads a spreadsheet of hires through the hire
+business process in one batch instead of one hire at a time. It suits a large seasonal or
+election-worker roster. This section describes the load generically: the column names below are
+illustrative, and the spreadsheet template generated in the county's own tenant governs
+`[CHECK LOCALLY: the tenant's hire EIB template, its required fields and the security to launch it — HRIS administrator]`.
+
+**When to use it.** When the roster is large enough that keying each hire would delay Day 1 or
+invite errors. The volume at which the county switches to a load is a county choice
+`[CHECK LOCALLY: the roster size at which the county uses an EIB instead of individual hires]`.
+A handful of hires goes through the normal hire business process.
+
+**Who owns it.** HRIS builds, tests and runs the load. HR supplies and approves the roster and
+checks rehires; payroll checks pay rates, tax setup and cost centers before production. The
+department supplies the roster, not the load file.
+
+**Column spec** (one row per worker; illustrative names):
+
+| Column | Required? | Source | Validation |
+|---|---|---|---|
+| Legal name | Yes | Approved roster; the worker's own entry | Matches the name the worker gives for Form I-9 and payroll |
+| Address | Yes | Worker | Complete mailing address; used for tax and the W-2 |
+| SSN | Yes | Worker, collected securely | Never typed into email, chat or a shared drive; see "Data security" below |
+| Date of birth | Yes | Worker | Flags anyone under 18 for the youth rules check ("Youth Employment (Under 18)" above) before the hire date |
+| Hire date | Yes | Roster | The first day the worker actually works or trains |
+| Worker type / employment type | Yes | HR | Temporary or seasonal per "Employment Types in Workday" above |
+| Position or job profile | Yes | HR position control | An existing temporary or evergreen seasonal position; no new positions created by the load |
+| Expected end date | Yes | Roster (season or election end) | Set for every row; see "Setting End Dates" above |
+| Cost center / fund | Yes | Finance or the department budget | A valid, open cost center or fund for the program (for example the election fund) |
+| Pay rate | Yes | The approved rate sheet for the season or election | Matches the rate sheet; never typed from memory. Missouri counties: at or above the Missouri minimum wage (states/missouri.md, "Missouri — Minimum Wage") |
+| FLSA status | Yes | Job profile | Usually non-exempt for hourly seasonal work; confirm on the job profile |
+| Time type | Yes | HR | Part-time or full-time as the position defines it; seasonal flag where the tenant has one |
+| Location | Yes | Roster | A valid work location (park, polling place group, garage) |
+| Supervisor / supervisory organization | Yes | Department | A real supervisory organization with a manager in it |
+| ACA status / measurement classification | Yes | Benefits | Variable-hour or seasonal measurement group per "Workday ACA Configuration for Seasonal/Temp" and "Measurement Periods for Variable-Hour Employees" below |
+| Rehire flag | Yes | HR check against existing workers | Yes if the person already has a worker record; those rows leave the new-hire load (see step 3) |
+
+**Steps**
+
+1. **Template from the tenant.** HRIS generates the current hire template from the tenant; do not
+   reuse last year's file, because fields change with releases.
+2. **Populate from the approved roster.** Use only the roster the department head and HR
+   approved, with the rate sheet and cost centers Finance confirmed.
+3. **Validate.** Check for duplicates against existing workers (name plus date of birth or the
+   last digits the tenant's duplicate check uses). A match is a rehire, not a new hire: move it
+   to the "Returning Seasonal Rehire Checklist" below, because loading a new hire for someone who
+   already has a worker record creates a duplicate worker. Check every required column, every
+   end date and every cost center.
+4. **Sandbox load.** Load the whole file into the sandbox first and read the results.
+5. **Pilot batch.** Load a small batch into production (a few rows, including one of each worker
+   type) and have HR, payroll and the department confirm the records, positions and pay.
+6. **Production load.** Load the remainder.
+7. **Error report fix loop.** Read the load's error report, fix the source data (in the roster or
+   in Workday, not by forcing the load), and reload only the failed rows. Repeat until no errors
+   remain.
+8. **Reconcile.** Count the workers loaded against the approved roster; every roster row is
+   either loaded, moved to the rehire track, or listed with a reason. Payroll reconciles again
+   after the first pay run.
+9. **Onboarding and Form I-9 still happen per person.** The load creates worker records; it does
+   not verify anyone's identity or work authorization. Form I-9 is required for every new hire, including temporary, seasonal and part-time employees. Each worker completes Section 1 no later than the first day of employment, and the county completes Section 2 within 3 business days of the first day of employment (by the first day if the job lasts less than 3 business days), in person or by the method references/i9-everify.md allows. Missouri counties also run E-Verify for each new hire (references/i9-everify.md, "Missouri — E-Verify for public employers"). Bulk loading never substitutes for Form I-9.
+10. **Delete the file.** When the reconcile is signed off, delete the load file and any copies
+    (downloads, email drafts, the sandbox upload, and the copy attached to the load's
+    integration event in the sandbox and production tenants, under the tenant's retention or
+    purge setting `[CHECK LOCALLY: who can view integration event attachments and how long the
+    tenant keeps them — HRIS administrator]`) and record the deletion date with the load log.
+
+**Data security.** The load file holds SSNs and dates of birth, data references/system-administration.md
+("Sensitive Data to Restrict") limits to HR, payroll and benefits admins. Keep it in a restricted
+folder that only the HRIS staff running the load can open, encrypted at rest, and never send it by
+email or put it on a shared drive. Limit who can view the load's integration events in Workday,
+which keep a copy of the file, to the same HRIS staff. Collect SSNs from workers through a secure channel, not a
+spreadsheet passed between departments. Follow references/privacy-and-redaction.md ("Sharing
+Workday Output Safely") for any error report that holds the same fields.
+
+### Returning Seasonal Rehire Checklist
+
+A returning seasonal worker (a lifeguard back for another summer, a poll worker from the last
+election) already has a worker record. Rehire them through the hire business process with the
+rehire reason on that existing record, not a new worker record and not by "reactivating" the old
+job `[CHECK LOCALLY: the tenant's rehire reason and how the rehire business process finds the prior worker record]`.
+Onboarding row 17 (references/onboarding.md) is the same check in the onboarding spec.
+
+| # | Check | Owner | Rule or source |
+|---|---|---|---|
+| R1 | Eligible for rehire: the prior termination record says yes, and the reason is recorded | HR | references/offboarding-separation.md, "Workday — Terminate Employee" (Eligible for rehire field) |
+| R2 | Form I-9 path | HR | Complete a new I-9, or, for a rehire within 3 years of the date the original Form I-9 was completed, use Supplement B of the prior I-9 to record the rehire date instead; reverify if the employee's work authorization has expired (8 CFR 274a.2(c)(1)). Do not skip the I-9 by default. A returning seasonal worker is "continuing in his or her employment" (no new I-9) only if the county can show "the individual expected to resume employment at all times and that the individual's expectation is reasonable" (8 CFR 274a.2(b)(1)(viii)(A)(8), (B)); that call is HR's with the county counselor, and is unlikely when the worker was terminated in Workday at season end. Otherwise one of the two paths above is completed and filed (references/i9-everify.md, "Rehires") |
+| R3 | E-Verify | HR | Per the county's E-Verify MOU and practice for rehires (references/i9-everify.md) `[CHECK LOCALLY: whether the county creates a new E-Verify case for a returning seasonal worker — county counselor]` |
+| R4 | ACA status: new or continuing employee after the break between seasons | Benefits | The county's ACA measurement setup decides whether the worker returns as a new or continuing employee (this reference does not state the rehire rule; see "Measurement Periods for Variable-Hour Employees" below for the look-back method); the benefits broker applies it `[CHECK LOCALLY: the county's break-in-service rule for rehires in its ACA measurement setup — benefits broker]` |
+| R5 | Missouri: LAGERS coverage | Benefits | Missouri counties: the "temporary" label alone does not decide LAGERS coverage; the hours the position requires do. Compare the worker's expected annual hours with the county's LAGERS hours election and ask LAGERS about a borderline case (references/lagers-reporting-retirement.md). A rehired LAGERS retiree goes through onboarding row 18 |
+| R6 | Pay rate | HR and payroll | The current season's approved rate sheet, not last year's rate on the old record |
+| R7 | Background check | HR | Only if the job category requires one (references/recruiting.md) |
+| R8 | Missouri: new hire report | Payroll or HRIS | Missouri DSS: a rehired or recalled employee who is required to submit a W-4 must be reported again as a new hire (Missouri DSS new hire FAQ; states/missouri.md, "Missouri — New Hire Reporting") |
+| R9 | Expected end date, position, cost center and youth rules | HR | As for a new seasonal hire ("Bulk Hire with an EIB" above) |
+
+Returning workers can be rehired in a batch only if the tenant's load supports the rehire
+business process; otherwise rehire them one at a time while the new hires go through the EIB
+`[CHECK LOCALLY: whether the tenant's EIB template supports rehires]`.
+
+### End-Date Termination Report and Procedure
+
+Report spec: `RPT-14` in references/report-catalog.md (end-date exceptions: expected end date
+inside the county's look-ahead window, end date passed but still active, and end date extended
+without a recorded approval). `RPT-02` remains the full list of workers with expected end dates.
+
+> Whether Workday terminates a worker automatically when the expected end date passes depends on
+> the tenant's configuration `[CHECK LOCALLY: whether the tenant auto-terminates at the expected end date or only reports it — HRIS administrator]`.
+> Do not assume it does. Until HRIS confirms otherwise, treat the expected end date as a reminder
+> and process each termination.
+
+**Procedure**
+
+1. **Weekly review.** HR runs `RPT-14` each week and works every row.
+2. **Confirm with the supervisor.** Ask whether the worker's last day is still the expected end
+   date, or whether the assignment is ending early or needs to continue.
+3. **Extend only with approval.** An extension needs the department head's approval (and
+   Finance's, if it changes the budget) before HR updates the date (Worker Profile > Actions >
+   Change Job > Update Expected End Date, under "Setting End Dates" above). Record the approval;
+   a date moved without it appears on `RPT-14` as an exception.
+4. **Process the termination.** Terminate through the termination business process and work the
+   "End of Temporary or Seasonal Appointment" checklist in references/offboarding-separation.md
+   (E1 to E4, including rehire eligibility for the next season).
+5. **Final pay.** Follow references/offboarding-separation.md, "Final Pay" (Missouri counties:
+   the Missouri section there, and the county counselor's position on whether the final-pay
+   statute reaches counties) and the payroll calendar in references/time-tracking-payroll.md.
+6. **Unemployment.** Follow references/offboarding-separation.md, "Unemployment" (posting and
+   claim-response duties). Do not tell a seasonal worker whether they can collect.
+7. **ACA impact.** Benefits checks the measurement and stability period effects before the
+   termination is final (checklist item E2), including any coverage the worker was offered.
+
 ---
 
 ## ACA and the Temporary/Seasonal Workforce
@@ -265,7 +395,7 @@ withholding):
 
 ### Workday Options for Election Workers
 
-Given the special tax treatment and low volume, many counties process election workers
+Given the special tax treatment and volume (often low in smaller counties), many counties process election workers
 outside Workday's regular payroll:
 - Because the IRS treats election workers as common-law employees, paying them as independent
   contractors through Accounts Payable on a Form 1099 is not consistent with the IRS guidance above
@@ -274,6 +404,28 @@ outside Workday's regular payroll:
 
 > Get explicit guidance from your county auditor/tax advisor on election worker classification
   before processing in Workday.
+
+### Election Worker Decision Guide
+
+This guide routes the decisions; it does not make them. Worker classification and the tax
+treatment of election workers are decided by the county auditor, treasurer or payroll with the
+county's tax advisor and the county counselor. HR's part is to bring them the questions below,
+record their written answers, and set up Workday to match. Educational information, not legal or
+tax advice.
+
+| # | Question | Who decides | What the references hold |
+|---|---|---|---|
+| D1 | Are poll workers and election judges employees of the county, and paid through payroll on a W-2? | Auditor or payroll with the tax advisor and county counselor | The IRS says election workers "are common-law employees" ("Special FICA (Tax) Status" above); paying them as independent contractors on a Form 1099 is not consistent with that guidance |
+| D2 | Section 218: are the county's employees, or its election workers specifically, covered under Missouri's Section 218 Agreement? | Payroll with the tax advisor | Check whether your county participates in Social Security (via a Section 218 agreement, or mandatory coverage since July 2, 1991 for employees not in a qualifying public retirement system). If the workers are covered by the agreement, the agreement decides whether their pay is subject to Social Security and Medicare `[CHECK LOCALLY: the county's Section 218 coverage and any election-worker threshold in Missouri's agreement — payroll and tax advisor]` |
+| D3 | Without Section 218 coverage, is the worker's pay for the calendar year under the FICA threshold? | Payroll applies the tax advisor's answer | Election workers paid less than the annual indexed threshold ($2,500 for 2026; $2,700 for 2027) are generally not subject to Social Security and Medicare, per IRS Pub. 15 (see "Special FICA (Tax) Status" above for the IRS source and the first-dollar rule). Use the figure for the calendar year paid, and recheck it each year in the current IRS Pub. 15 |
+| D4 | Which form, and when is a W-2 required? | Payroll | Report election worker pay on Form W-2, never Form 1099-MISC. A W-2 is required for any amount if FICA or income tax was withheld; if nothing was withheld, once pay reaches the threshold ($2,000 for 2026, $2,100 for 2027; P.L. 119-21, indexed; $600 through 2025). See "IRS Reporting" above, including the note on the IRS election worker page |
+| D5 | Missouri: unemployment | The Missouri Division of Employment Security (DES) decides claims | Missouri: see "Unemployment Insurance (Missouri)" above; the Missouri government-service exclusion list there names no exclusion for election workers. Whether a poll worker's pay counts toward a claim, and whether the worker is eligible, is decided by the Missouri Division of Employment Security (DES). Don't tell poll workers they can't file |
+| D6 | Missouri: state withholding | Payroll with the tax advisor or Missouri DOR | Missouri: see the state withholding item under "IRS Reporting" above; confirm the state treatment before setting up the pay component |
+| D7 | Which Workday option? | HR, HRIS and payroll, after D1 to D6 are answered in writing | Choose one of the existing options under "Workday Options for Election Workers" above (a separate election-worker pay run, or hiring as temporary workers in Workday with a special tax designation). The tax designation follows the D2 to D4 answers |
+| D8 | How are they hired? | HRIS with HR | If D7 hires them as workers in Workday, a large roster goes through "Bulk Hire with an EIB (Seasonal and Election Workers)" above; whichever option is chosen, each worker's Form I-9 is still completed individually; returning poll workers go through the "Returning Seasonal Rehire Checklist" |
+
+Record the D1 to D6 answers, who gave them and the date, with the election's payroll setup, and
+revisit them each election year and whenever the IRS threshold changes.
 
 ---
 

@@ -4550,7 +4550,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/hr-budget-finance.md"
+        "references/hr-budget-finance.md",
+        "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation"
@@ -4852,7 +4853,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/compliance.md",
-        "references/i9-everify.md"
+        "references/i9-everify.md",
+        "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -4878,7 +4880,8 @@
         "references/records-management.md",
         "references/i9-everify.md",
         "templates/job-aids/new-hire-day-one.md",
-        "references/federal-baseline.md"
+        "references/federal-baseline.md",
+        "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation",
@@ -4902,7 +4905,8 @@
         "references/records-management.md",
         "references/i9-everify.md",
         "templates/job-aids/new-hire-day-one.md",
-        "references/federal-baseline.md"
+        "references/federal-baseline.md",
+        "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation",
@@ -4921,7 +4925,8 @@
       "files": [
         "references/onboarding.md",
         "references/i9-everify.md",
-        "templates/job-aids/new-hire-day-one.md"
+        "templates/job-aids/new-hire-day-one.md",
+        "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -5054,11 +5059,29 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/onboarding.md",
-        "references/i9-everify.md"
+        "references/i9-everify.md",
+        "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation",
       "verification_note": "The 3-year rehire rule and the reverification duty were also read in 8 CFR 274a.2(c)(1)(i)-(ii) on govinfo, which the second match string cites: https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xml/CFR-2025-title8-vol1-sec274a-2.xml (8 CFR revised as of 2025-01-01; the 2026 edition was not yet on govinfo; ecfr.gov could not be reached from the session)."
+    },
+    {
+      "id": "i9-seasonal-continuing-employment",
+      "claim": "An employer is not deemed to have hired an individual who is continuing in his or her employment with a reasonable expectation of employment at all times; seasonal employment is one listed situation, and the employer claiming it must establish that the individual expected to resume employment at all times and that the expectation is reasonable (8 CFR 274a.2(b)(1)(viii)(A)(8), (B)).",
+      "value": "8 CFR 274a.2(b)(1)(viii)(A)(8), (B)",
+      "match": [
+        "\"the individual expected to resume employment at all times and that the individual's expectation is reasonable\" (8 CFR 274a.2(b)(1)(viii)(A)(8), (B))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xml/CFR-2025-title8-vol1-sec274a-2.xml",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Read on govinfo on 2026-12-18 in 8 CFR 274a.2(b)(1)(viii) (revised as of 2025-01-01; the 2026 edition was not yet on govinfo): \"An employer will not be deemed to have hired an individual for employment if the individual is continuing in his or her employment and has a reasonable expectation of employment at all times.\" (A)(8): \"An individual is engaged in seasonal employment.\" (B): \"The employer who is claiming that an individual is continuing in his or her employment must also establish that the individual expected to resume employment at all times and that the individual's expectation is reasonable.\""
     },
     {
       "id": "mo-everify-public-employers",

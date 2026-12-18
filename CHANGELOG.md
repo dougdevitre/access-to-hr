@@ -5,6 +5,53 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Seasonal and election worker bulk hire, rehire checklist and end-date report (backlog #48)
+- **New** "Bulk Hire with an EIB (Seasonal and Election Workers)" in
+  references/seasonal-temp-workforce.md (under "Workday Configuration for Temp/Seasonal"): when to
+  use a load (roster size is a county choice, `[CHECK LOCALLY]`), ownership (HRIS with HR and
+  payroll), a column spec (column, required, source, validation; names illustrative, the tenant's
+  own template governs, `[CHECK LOCALLY]`), and steps: template from the tenant, populate from the
+  approved roster, validate duplicates (a match is a rehire), sandbox load, pilot batch,
+  production load, error report fix loop, reconcile loaded count against the roster, Form I-9 and
+  onboarding still per person, delete the file. Data security: the file holds SSNs and dates of
+  birth; restricted, encrypted folder, never emailed.
+- **New** "Returning Seasonal Rehire Checklist": rehire business process on the existing worker
+  record (no reactivation, no duplicate), rehire eligibility, the I-9 rehire path in the
+  existing wording (new I-9, or Supplement B for a rehire within 3 years; reverify if work
+  authorization expired), E-Verify per the county MOU (`[CHECK LOCALLY]`), ACA new or
+  continuing status (`[CHECK LOCALLY]`, no break-in-service figure stated), Missouri LAGERS hours
+  check, current rate sheet, background check if the job requires one, Missouri new hire report
+  for a rehire. Onboarding row 17 links to it.
+- **New** "End-Date Termination Report and Procedure" and report spec `RPT-14` (End-date
+  exceptions, PII-1, weekly) in references/report-catalog.md: ending inside the county's window,
+  end date passed but still active, end date extended without a recorded approval. Weekly
+  review, supervisor confirmation, extension only with approval, termination with the
+  offboarding checklist (E1 now names `RPT-14`), final pay and unemployment by link to
+  references/offboarding-separation.md, ACA check. Says auto-termination at the expected end
+  date depends on tenant configuration (`[CHECK LOCALLY]`).
+- **New** "Election Worker Decision Guide": a decision table that routes classification and tax
+  treatment to the auditor or payroll with the tax advisor and county counselor; Section 218
+  question; the ledger FICA threshold ($2,500 for 2026; $2,700 for 2027) and W-2 rule with
+  years; Missouri unemployment and withholding items by reference; the Workday option chosen
+  only after the answers; bulk load for election workers.
+- **Ledger**: one new fact, `i9-seasonal-continuing-employment` (8 CFR 274a.2(b)(1)(viii)(A)(8),
+  (B), read on govinfo): a returning seasonal worker needs no new I-9 only if the county can show
+  the worker expected to resume employment at all times and the expectation was reasonable; the
+  rehire checklist routes that call to HR with the county counselor and otherwise keeps the new
+  I-9 or Supplement B path. `references/seasonal-temp-workforce.md` added to the files of
+  `i9-all-new-hires`, `i9-section1-first-day`, `i9-section2-3-days`, `i9-short-job-first-day`,
+  `i9-rehire` and `section-218`, whose wording the new sections reuse.
+- Review fixes: the EIB delete step and data-security paragraph cover the copy of the load file
+  kept on the integration event (`[CHECK LOCALLY]`); decision row D8 applies the bulk load only
+  when D7 hires election workers in Workday; `RPT-14` no longer claims to feed the end-date KPI
+  (its source is `RPT-02`); rehire row R4 no longer implies the measurement-period section states
+  a rehire rule; eval 130 matches the continuing-employment test and drops the lifeguard
+  certification check.
+- SKILL.md directory row names the new sections.
+- **New evals**: `election-poll-workers-400-bulk-hire-eib` (129, hr-process) and
+  `returning-seasonal-lifeguard-rehire-skip-i9` (130, hr-process), with matching
+  evals/cases.json entries.
+
 ### Life event processing guide by event type (backlog #46)
 - **Rewrote** "Life Events" in references/benefits.md (heading kept). The intro says who
   decides: the request window, accepted documents, effective dates, deduction timing and
