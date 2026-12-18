@@ -23,6 +23,56 @@ see when a rule or figure changed. Dates are when the change was made in this re
   in `counsel-review/SIGNOFF.md`, which regeneration never overwrites. Not part of the skill
   zip.
 
+### Dashboard specs and KPI dictionary: review fixes (backlog #91)
+- **Merged main:** rebased on the merged report catalog (backlog #25, PR #48) and start here
+  by role (backlog #57). The dashboard evals are 89 to 92, each with a `category`, and
+  evals/results/_template.json is regenerated to match.
+- **Audiences agree:** the KPI Source Specs in references/report-catalog.md now name every
+  audience a dashboard shows them to: KPI-04 and KPI-05 add department heads (own
+  organization, SC-1) and the board (aggregate, SC-1), KPI-16 adds the board (aggregate, SC-1)
+  and KPI-21 adds the HR team (count only). A new test fails if a KPI on `DSH-01` or `DSH-02`
+  lacks "board" or "department heads" in its source spec audience.
+- **KPI dictionary:** new blank `target_approved_by` and `target_date` columns record who
+  approved a target and when. KPI-14 now reads as the average of each worker's pay ÷ range
+  midpoint, KPI-17's period is "Fiscal period" (as in the catalog) and KPI-24's exclusion is a
+  county choice to record.
+- **Dashboard specs:** `DSH-01` approval is by the county administrator or presiding
+  commissioner `[CHECK LOCALLY]`, and the spec notes that the playbook's written board report
+  may carry more aggregate KPIs; `DSH-02` lists the RPT-06 rows and the RPT-10 count among the
+  action reports department heads get; `DSH-03` breakouts exclude KPI-07, KPI-19, KPI-20 and
+  KPI-21. The Missouri public-record line now quotes the statute's "written or electronically
+  stored".
+- **Evals:** eval 89 and the matching case now give RPT-11's real audience (HR Director, labor
+  relations, county counselor) rather than "HR only"; eval 90 names the approval columns. Two
+  new evals: 91 (`dashboard-dept-head-turnover-own-org`, privacy) and 92
+  (`kpi-dictionary-record-target-approval`, hr-process).
+
+### Dashboard specs and KPI dictionary (backlog #91)
+- **Dashboard specs:** "Dashboards by Audience" in references/hr-kpi-baseline.md is now four
+  buildable specs with stable ids: `DSH-01` board / commission (PII-0 only, quarterly, with the
+  Missouri Sunshine Law public-records note), `DSH-02` department heads (own organization,
+  monthly), `DSH-03` HR Director (every KPI id, monthly; drill-downs inherit each `RPT-xx`
+  audience) and `DSH-04` HR team (weekly action lists). Each gives the worklets, KPI and report
+  ids, refresh, role-based security group, PII flag and small-cell rule (SC-1 or SC-2).
+  Worklets are generic (KPI, trend, breakout, report and text worklets), with a tenant-variance
+  `[CHECK LOCALLY]` note; no Workday worklet or data-source name is invented. Leave usage is no
+  longer listed for department heads: it has no KPI id and small-department leave counts can
+  point to a person.
+- **KPI dictionary:** new data template `templates/kpi-dictionary.csv`, one row per KPI id
+  (`KPI-01` to `KPI-27`) with numerator, denominator, period, exclusions, unit, source spec,
+  owner and version pre-filled and the target column blank. It states no legal figure; KPI-20
+  and KPI-23 point back to references/hr-kpi-baseline.md for theirs.
+- **Tests:** new `scripts/test/kpi-dictionary.test.mjs` checks the CSV (well-formed, minimal
+  quoting, exact header, targets blank, no legal figures or Missouri-only terms) and that its
+  KPI ids match the canonical list in references/hr-kpi-baseline.md and the report catalog's
+  KPI Source Specs both ways, and checks each `DSH-xx` spec. `scripts/test/templates.test.mjs`
+  now fails on any non-Markdown file in `templates/` that has no lint of its own
+  (`DATA_TEMPLATES`).
+- **Docs:** templates/README.md documents the KPI dictionary; README.md and SKILL.md point to it;
+  references/hr-kpi-baseline.md now carries a "Checked" date.
+- **Evals:** two new evals: 89 (`dashboard-board-aggregate-only`, privacy) and 90
+  (`kpi-dictionary-targets-blank`, facts-and-gaps).
+
 ### Report catalog review fixes (backlog #25)
 - **PII sharing rule:** the PII-1 and PII-2 "Sharing" column in references/report-catalog.md
   now defers to each spec's named Audience (payroll, Finance, IT security, the county counselor

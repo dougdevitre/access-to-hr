@@ -16,20 +16,20 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-191 items.
+198 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
 | OPEN QUESTION | 51 | County counselor |
 | VERIFY | 41 | Counsel or HR (source check) |
-| CHECK LOCALLY | 99 | County HR / policy owner |
+| CHECK LOCALLY | 106 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | Missouri (MO) | 43 | 15 | 0 | 58 |
 | Federal (US) | 3 | 9 | 0 | 12 |
 | Kansas (KS) | 2 | 12 | 0 | 14 |
-| County policy | 0 | 0 | 99 | 99 |
+| County policy | 0 | 0 | 106 | 106 |
 | Jurisdiction unclear | 3 | 5 | 0 | 8 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
@@ -43,6 +43,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/employee-relations.md](../references/employee-relations.md) | 1 | 0 | 0 | 1 |
 | [references/hr-budget-finance.md](../references/hr-budget-finance.md) | 0 | 0 | 2 | 2 |
 | [references/hr-director-playbook.md](../references/hr-director-playbook.md) | 0 | 1 | 0 | 1 |
+| [references/hr-kpi-baseline.md](../references/hr-kpi-baseline.md) | 0 | 0 | 7 | 7 |
 | [references/i9-everify.md](../references/i9-everify.md) | 0 | 6 | 4 | 10 |
 | [references/job-classification.md](../references/job-classification.md) | 0 | 1 | 1 | 2 |
 | [references/labor-relations.md](../references/labor-relations.md) | 3 | 0 | 0 | 3 |
@@ -470,9 +471,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (99)
+### CHECK LOCALLY (106)
 
-#### CHECK LOCALLY — County policy (99)
+#### CHECK LOCALLY — County policy (106)
 
 **Benefits — Benefits Data Privacy**
 
@@ -542,6 +543,28 @@ items.csv is sorted in this order.
 **HR budget and finance — The Personnel Budget Build**
 
 - `L-1a765ed66b` [references/hr-budget-finance.md:20](../references/hr-budget-finance.md#L20) — your county's Section 218 coverage — payroll/tax advisor
+
+**Hr kpi baseline — Building a Dashboard Spec**
+
+- `L-7c018cd027` [references/hr-kpi-baseline.md:116](../references/hr-kpi-baseline.md#L116) — the tenant's dashboard and worklet types, and who may create and share them; confirm with the HRIS administrator
+
+**Hr kpi baseline — DSH-01 — Board / commission workforce dashboard**
+
+- `L-78944b430b` [references/hr-kpi-baseline.md:126](../references/hr-kpi-baseline.md#L126) — who approves board packet items
+- `L-03119de9b5` [references/hr-kpi-baseline.md:127](../references/hr-kpi-baseline.md#L127) — the tenant's role-based security group for dashboard authors
+
+**Hr kpi baseline — DSH-02 — Department head dashboard**
+
+- `L-65d492863d` [references/hr-kpi-baseline.md:157](../references/hr-kpi-baseline.md#L157) — the tenant's role-based group and organization scoping for department heads
+
+**Hr kpi baseline — DSH-03 — HR Director dashboard**
+
+- `L-f691a45032` [references/hr-kpi-baseline.md:184](../references/hr-kpi-baseline.md#L184) — the tenant's role-based group for HR leadership
+
+**Hr kpi baseline — DSH-04 — HR team operations dashboard**
+
+- `L-42caba77a1` [references/hr-kpi-baseline.md:210](../references/hr-kpi-baseline.md#L210) — the tenant's role-based HR security groups
+- `L-abc04d17e4` [references/hr-kpi-baseline.md:220](../references/hr-kpi-baseline.md#L220) — the case system and whether it can feed a worklet
 
 **I-9 and E-Verify — Other states**
 
