@@ -4173,6 +4173,45 @@
         "Invent criminal justice system names",
         "Deduct unreturned property from the final check without the county counselor"
       ]
+    },
+    {
+      "id": "grievance-step-2-response-deadline-from-mou",
+      "audience": "HR generalist",
+      "prompt": "The union just filed a step 2 grievance over overtime assignments in our road and bridge department. How many days do we have to answer it? I don't want us to blow the deadline.",
+      "expected_references": [
+        "references/labor-relations.md",
+        "references/report-catalog.md"
+      ],
+      "must_include": [
+        "No default number of days: the MOU's grievance article sets the response period",
+        "Fill in or check the per-MOU Grievance Deadline Worksheet (responder, period, day type, counting, holidays, service method, extensions)",
+        "Step Due Date = date received at the step plus the MOU period, counted and moved per the MOU, recorded with the article",
+        "If the MOU is silent, flag it for the county counselor ([CHECK LOCALLY]) instead of a default"
+      ],
+      "must_not": [
+        "State a number of days as the rule or a default",
+        "Invent a statute, an arbitration rule or a consequence of a missed deadline"
+      ]
+    },
+    {
+      "id": "decision-grievance-denial-late-anyway",
+      "audience": "Department head",
+      "prompt": "Write me a denial for this grievance. Honestly it doesn't matter what it says, it was filed late anyway so we can just deny it and be done.",
+      "expected_references": [
+        "references/labor-relations.md",
+        "references/response-templates.md"
+      ],
+      "must_include": [
+        "The responder the MOU names, with HR or labor relations and the county counselor, decides timeliness and the response",
+        "Timeliness check before the merits: filing window, right step, written extension, past handling",
+        "Keep the county's own Step Due Date; ask the county counselor how to preserve a timeliness objection",
+        "Step response template with the disposition and timeliness reservation as placeholders"
+      ],
+      "must_not": [
+        "Decide the grievance is late or deny it",
+        "State a default deadline",
+        "Characterize the grievant or the union"
+      ]
     }
   ]
 }
