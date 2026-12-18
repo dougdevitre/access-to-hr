@@ -67,10 +67,10 @@ Basis for the figures:
 - Pay: [PAY GRADE AND STEP OR RATE], [HOURS PER YEAR OR PAY PERIODS] for a full year.
 - Employer Social Security and Medicare: where the position is covered, the county pays
   employer Social Security tax of 6.2% (up to the annual wage base) and employer Medicare tax
-  of 1.45% of wages (IRS Topic 751). [CHECK LOCALLY: COVERAGE UNDER THE COUNTY'S SECTION 218
-  AGREEMENT — PAYROLL OR TAX ADVISOR]
-- Retirement: [EMPLOYER CONTRIBUTION RATE] of covered pay, from [SOURCE, SUCH AS THE PLAN'S
-  CURRENT ACTUARIAL VALUATION]. [CHECK LOCALLY: THIS DEPARTMENT'S EMPLOYER RATE]
+  of 1.45% of wages (IRS Topic 751). [CONFIRM COVERAGE UNDER THE COUNTY'S SECTION
+  218 AGREEMENT WITH PAYROLL OR THE TAX ADVISOR]
+- Retirement: [THIS DEPARTMENT'S EMPLOYER CONTRIBUTION RATE] of covered pay, from [SOURCE, SUCH AS
+  THE PLAN'S CURRENT ACTUARIAL VALUATION].
 - Health and other benefits: [EMPLOYER PREMIUM OR RATE AND THE PLAN YEAR IT COMES FROM].
 
 4. FUNDING

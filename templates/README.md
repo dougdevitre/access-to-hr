@@ -106,7 +106,9 @@ are added.
 `scripts/test/templates.test.mjs` runs with the other tests (`node --test scripts/test/*.test.mjs`).
 It checks every `templates/*.md` file except this README, and every `letter` block in
 `references/`, for: the banner; the header fields; placeholders in brackets only; no SSNs,
-email addresses, realistic names or unverified phone numbers; Missouri labels; the
+email addresses, realistic names or unverified phone numbers; no `[VERIFY` marker anywhere
+(a template states only ledger facts) and no `[CHECK LOCALLY` marker inside a letter (use a
+`[PLACEHOLDER]` for the county's own detail; the marker may appear in Notes for HR); Missouri labels; the
 counsel-review line on discipline and separation templates; and that every figure and
 citation comes from a ledger fact the header lists, and that each of those facts lists the
 template in its `files`.
