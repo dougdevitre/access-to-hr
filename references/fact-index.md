@@ -11,7 +11,7 @@
 
 Load this file only when the user asks for the source, citation or as-of date of a figure. Find the fact by its value or topic and give its source URL and verified date. The reference and state files give the rule in context.
 
-634 facts: 349 Missouri (MO), 271 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
+643 facts: 349 Missouri (MO), 280 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
 
 ## Missouri (MO) facts
 
@@ -727,16 +727,25 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | fmla-12-weeks | Up to 12 weeks of unpaid, job-protected leave per year | https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=200&year=mostrecent | 2026-12-17 |
 | fmla-1250-hours | at least 1,250 hours in the past 12 months | https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=110&year=mostrecent | 2026-12-18 |
 | fmla-50-75-mile-test | 50+ employees within 75 miles | https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=110&year=mostrecent | 2026-12-18 |
-| fmla-cert-15-days | Employee returns it generally within **15 calendar days** after the employer's request \| 29 CFR 825.305(b) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-17 |
+| fmla-cert-15-days | Employee returns it generally within **15 calendar days** after the employer's request \| 29 CFR 825.305(b) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-18 |
+| fmla-cert-clarification-no-supervisor | never the employee's direct supervisor (29 CFR 825.307(a)) | https://www.govinfo.gov/link/cfr/29/825?sectionnum=307&year=mostrecent | 2026-12-18 |
+| fmla-cert-cure-7-days | Say in writing what additional information is needed, and allow 7 calendar days to cure it | https://www.govinfo.gov/link/cfr/29/825?sectionnum=305&year=mostrecent | 2026-12-18 |
+| fmla-cert-request-timing-5-days | In most cases, ask for it when the employee gives notice of the need for leave or within 5 business days after (unforeseen leave: within 5 business days after the leave starts), and say at the same time what happens if it is not provided | https://www.govinfo.gov/link/cfr/29/825?sectionnum=305&year=mostrecent | 2026-12-18 |
 | fmla-designation-notice-paid-leave-substitution | If the county requires paid leave to be substituted, it says so when it designates the leave as FMLA leave (29 CFR 825.300(d)(1)) | https://www.govinfo.gov/link/cfr/29/825?sectionnum=300&year=mostrecent | 2026-12-18 |
+| fmla-designation-notice-written | The designation notice must be in writing (29 CFR 825.300(d)(4)) | https://www.govinfo.gov/link/cfr/29/825?sectionnum=300&year=mostrecent | 2026-12-18 |
 | fmla-exigency-12 | Up to 12 workweeks | https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=200&year=mostrecent | 2026-12-17 |
 | fmla-fitness-for-duty | collect fitness-for-duty certification | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-17 |
+| fmla-form-wh-381 | the Department of Labor's Notice of Eligibility & Rights and Responsibilities (Form WH-381) | https://www.govinfo.gov/link/cfr/29/825?sectionnum=300&year=mostrecent | 2026-12-18 |
+| fmla-form-wh-384 | WH-384 \| DOL optional certification for leave because of a qualifying exigency \| 29 CFR 825.309(c) | https://www.govinfo.gov/link/cfr/29/825?sectionnum=309&year=mostrecent | 2026-12-18 |
+| fmla-forms-omb-expiration | 8/31/2029 (OMB 1235-0003; revised June 2020), read 2026-12-18 | https://www.dol.gov/agencies/whd/forms | 2026-12-18 |
+| fmla-forms-wh-380-e-f | WH-380-E \| DOL optional medical certification for leave due to the employee's own serious health condition \| 29 CFR 825.306(b) | https://www.govinfo.gov/link/cfr/29/825?sectionnum=306&year=mostrecent | 2026-12-18 |
+| fmla-forms-wh-385 | WH-385 \| DOL optional certification for military caregiver leave to care for a current servicemember with a serious injury or illness \| 29 CFR 825.310(d) | https://www.govinfo.gov/link/cfr/29/825?sectionnum=310&year=mostrecent | 2026-12-18 |
 | fmla-health-maintained | Group health benefits must be maintained during leave | https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=209&year=mostrecent | 2026-12-17 |
 | fmla-leave-year-change-60 | at least 60 days' notice to all employees (29 CFR 825.200(d)) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-17 |
 | fmla-leave-year-methods | calendar year, fixed year, rolling forward from | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-17 |
 | fmla-military-caregiver-26 | Up to 26 workweeks in a single 12-month period | https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=127&year=mostrecent | 2026-12-17 |
 | fmla-public-agency-coverage | "FMLA applies to all public agencies" — every county, regardless of size | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-18 |
-| fmla-rights-notice | Each time an eligibility notice is given | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-17 |
+| fmla-rights-notice | Each time an eligibility notice is given | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-18 |
 | pump-act | for one year after the child's birth | https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers | 2026-12-17 |
 | pump-act-pay-and-small-employer | fewer than 50 employees | https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers | 2026-12-18 |
 | pwfa-effective-date | effective June 27, 2023 | https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act | 2026-12-17 |

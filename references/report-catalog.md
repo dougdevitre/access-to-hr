@@ -211,9 +211,19 @@ types) joined to the notice dates. `[CHECK LOCALLY: whether the tenant records n
 | Designation notice sent date | Blank until sent |
 | Business days remaining for each open notice (calculated) | Uses the county's holiday calendar |
 | Notice status | Due, overdue, sent on time, sent late, extenuating circumstances recorded |
+| Certification requested date, due date and returned date | Only if the county required certification; dates only, never the form's content |
+| Cure letter sent date and cure due date | Only if the certification came back incomplete or insufficient |
+| DOL form and version sent | Form number and the expiration date printed on the copy sent (for example "WH-381, expires [DATE]"), so an expired form is caught; see "DOL FMLA Forms" in references/leave-absence.md |
+| HR to-do status | Open or completed, from the 5-day tickler in references/leave-absence.md, "Workday: the Notice Tickler" `[CHECK LOCALLY: whether the to-do status can be reported or only viewed in the inbox]` |
 
-**Filters and prompts:** as-of date; filter to any notice not yet sent. A second, aggregate
-view (sent on time ÷ notices due, by month) feeds KPI-20.
+**Filters and prompts:** as-of date; filter to any notice not yet sent, any certification or
+cure date not yet met, and any row whose "DOL form and version sent" shows an expiration date
+before the sent date. A second, aggregate view (sent on time ÷ notices due, by month) feeds
+KPI-20.
+
+This report is the county's FMLA notice log. Keep one log, here; the letters in the notice
+packet (references/leave-absence.md, "FMLA Notice Packet") each tell HR to record their dates
+in it.
 
 **Schedule:** daily on business days. **Audience:** HR leave/ADA staff security group only.
 **PII flag:** PII-2. **Small cells:** SC-2 for the action list; KPI-20 is reported only as a
@@ -221,7 +231,9 @@ county-wide rate, with SC-1 if broken out by department.
 
 **Public records note:** Missouri: see the note below. Other states: check your state's law.
 
-**Process:** references/leave-absence.md and the intake steps in references/leave-triage.md.
+**Process:** references/leave-absence.md ("FMLA Notice Packet", "DOL FMLA Forms" and
+"Workday: the Notice Tickler"), the intake steps in references/leave-triage.md and the job aid
+templates/job-aids/hr-fmla-intake.md.
 **Feeds:** KPI-20; the leave KPIs "Eligibility notice sent within 5 business days" and
 "Designation notice sent within 5 business days of sufficient information".
 
