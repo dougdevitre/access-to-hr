@@ -11649,6 +11649,273 @@
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
       "verification_note": "29 CFR 825.307(a), annual edition 2025-07-01, read on govinfo 2026-12-18: \"the employer may contact the health care provider for purposes of clarification and authentication of the medical certification ... after the employer has given the employee an opportunity to cure any deficiencies as set forth in § 825.305(c). To make such contact, the employer must use a health care provider, a human resources professional, a leave administrator, or a management official. Under no circumstances, however, may the employee's direct supervisor contact the employee's health care provider. ... Employers may not ask health care providers for additional information beyond that required by the certification form.\" Same section: \"The requirements of the Health Insurance Portability and Accountability Act (HIPAA) Privacy Rule ... must be satisfied when individually-identifiable health information of an employee is shared with an employer by a HIPAA-covered health care provider. If an employee chooses not to provide the employer with authorization allowing the employer to clarify the certification with the health care provider, and does not otherwise clarify the certification, the employer may deny the taking of FMLA leave if the certification is unclear.\""
+    },
+    {
+      "id": "flsa-comp-time-transfer-carry-over-553-24b",
+      "claim": "29 CFR 553.24(b): employees engaged in public safety, emergency response or seasonal activities who transfer to positions subject to the 240-hour limit may carry over accrued compensatory time; the employer is not required to cash out the excess over the lower limit, but must pay cash for subsequent overtime until the balance falls below the 240-hour limit. 553.24(a): the work performed, not classification, controls the cap.",
+      "value": "may carry over to the new position any accrued compensatory time",
+      "match": [
+        "may carry over to the new position any accrued compensatory time",
+        "must pay cash wages for later overtime hours until the balance falls below the 240-hour limit (29 CFR 553.24(b))",
+        "The higher cap follows the work regularly performed, not a title or classification (29 CFR 553.24(a))"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/29/553?sectionnum=24&year=mostrecent",
+      "verification_note": "Verbatim, 29 CFR 553.24(b) (annual edition 2025-07-01): \"Employees engaged in 'public safety', 'emergency response', or 'seasonal' activities, who transfer to positions subject to the 240-hour limit, may carry over to the new position any accrued compensatory time. The employer will not be required to cash out the accrued compensatory time which is in excess of the lower limit. However, the employee must be compensated in cash wages for any subsequent overtime hours worked until the number of accrued hours of compensatory time falls below the 240-hour limit.\" 553.24(a): \"If the employee's work regularly involves the activities included in the 480-hour limit, the employee will be covered by that limit. A public agency cannot utilize the higher cap by simple classification or designation of an employee. The work performed is controlling.\"",
+      "files": [
+        "references/time-tracking-payroll.md"
+      ],
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "recheck_on": "2027-12-01",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "mo-deputy-sheriff-salary-supplementation-fund",
+      "claim": "Missouri RSMo 57.278 creates the Deputy Sheriff Salary Supplementation Fund in the state treasury, consisting of charges for service received by sheriffs under RSMo 57.280.4; the money shall be used solely to supplement the salaries, and employee benefits resulting from such salary increases, of county deputy sheriffs; the Missouri sheriff methamphetamine relief taskforce (MoSMART) administers it.",
+      "value": "The money in the fund shall be used solely to supplement the salaries, and employee benefits resulting from such salary increases, of county deputy sheriffs",
+      "match": [
+        "### Missouri Deputy Sheriff Salary Supplementation Fund (RSMo 57.278)",
+        "RSMo 57.278 creates the Deputy Sheriff Salary Supplementation Fund in the state treasury, built from an added charge sheriffs collect for serving a summons, writ, subpoena or other court order (RSMo 57.280.4)",
+        "shall be used solely to supplement the salaries, and employee benefits resulting from such salary increases, of county deputy sheriffs\" (RSMo 57.278.1)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=57.278",
+      "verification_note": "Verbatim, RSMo 57.278.1 (effective 28 Aug 2008): \"There is hereby created in the state treasury the 'Deputy Sheriff Salary Supplementation Fund', which shall consist of money collected from charges for service received by county sheriffs under subsection 4 of section 57.280. The money in the fund shall be used solely to supplement the salaries, and employee benefits resulting from such salary increases, of county deputy sheriffs. ... The Missouri sheriff methamphetamine relief taskforce created under section 650.350 shall administer the fund.\" RSMo 57.280.4(1) (eff. 28 Aug 2025): the added charge is \"for service of any summons, writ, subpoena, or other order of the court\"; 57.280.4(2)-(3) direct ten dollars of each added charge to the fund.",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "jurisdiction": "MO",
+      "verified_on": "2026-12-18",
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-dsssf-sfy2027-nofo-eligibility",
+      "claim": "Missouri DPS, SFY 2027 Deputy Sheriff Salary Supplementation Fund notice of funding opportunity: funds supplement full-time deputies who are licensed peace officers commissioned by the employing agency (or full-time deputies appointed under RSMo 57.530); supplanting is not allowable; applications through DPS WebGrants were due May 13, 2026, for the July 1, 2026 to June 30, 2027 period.",
+      "value": "The county deputy sheriffs must be full-time, licensed peace officers commissioned by the employing law enforcement agency, or be full-time deputies appointed pursuant to the authority set forth in Section 57.530 RSMo. ... Supplanting is not allowable.",
+      "match": [
+        "(or deputies appointed under RSMo 57.530) and says \"Supplanting is not allowable\"",
+        "The SFY 2027 Missouri application deadline was May 13, 2026"
+      ],
+      "source": "https://dps.mo.gov/dir/programs/dpsgrants/documents/2027-dsssf-nofo.pdf",
+      "verification_note": "Verbatim, SFY 2027 DSSSF NOFO (linked from https://dps.mo.gov/dir/programs/dpsgrants/dsssf.php): \"The county deputy sheriffs must be full-time, licensed peace officers commissioned by the employing law enforcement agency, or be full-time deputies appointed pursuant to the authority set forth in Section 57.530 RSMo.\" \"Supplanting is not allowable. Supplanting occurs when a state or unit of local government reduces state or local funds for an activity, specifically because federal and/or state funds are available\". \"Application Submission Deadline: May 13, 2026, 5:00 pm CST\". \"A county Sheriff's Office may apply for monies from the DSSSF\". DPS page: \"Period of Performance: July 1, 2026 – June 30, 2027\".",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "jurisdiction": "MO",
+      "verified_on": "2026-12-18",
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180"
+    },
+    {
+      "id": "mo-sunshine-arrest-incident-reports-open",
+      "claim": "Missouri RSMo 610.100.2(1): all incident reports and arrest reports shall be open records; 610.100.2(3): if a person is arrested and not charged within thirty days, the arrest report becomes a closed record except the disposition portion; 610.100.2(2): investigative reports are closed until the investigation becomes inactive.",
+      "value": "All incident reports and arrest reports shall be open records.",
+      "match": [
+        "Under RSMo 610.100.2(1), \"All incident reports and arrest reports shall be open records.\"",
+        "not charged within thirty days, the arrest report becomes a closed record, except that the disposition portion may be accessed (Missouri, RSMo 610.100.2(3))",
+        "Investigative reports are closed until the investigation becomes inactive (Missouri, RSMo 610.100.2(2))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.100",
+      "verification_note": "Verbatim, RSMo 610.100.2 (effective 28 Aug 2020): \"(1) ... All incident reports and arrest reports shall be open records. (2) ... investigative reports of all law enforcement agencies ... are closed records until the investigation becomes inactive. (3) If any person is arrested and not charged with an offense against the law within thirty days of the person's arrest, the arrest report shall thereafter be a closed record except that the disposition portion of the record may be accessed and except as provided in section 610.120.\"",
+      "files": [
+        "references/open-records-requests.md"
+      ],
+      "jurisdiction": "MO",
+      "verified_on": "2026-12-18",
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "irs-gift-cards-never-de-minimis",
+      "claim": "IRS Publication 15-B (2026): cash and cash equivalent fringe benefits, such as gift certificates, gift cards and the use of a charge or credit card, no matter how little, are never excludable as a de minimis benefit.",
+      "value": "never excludable as a de minimis benefit",
+      "match": [
+        "\"Cash and cash equivalent fringe benefits (for example, gift certificates, gift cards, and the use of a charge card or credit card), no matter how little, are never excludable as a de minimis benefit\" (IRS Publication 15-B)"
+      ],
+      "source": "https://www.irs.gov/publications/p15b",
+      "verification_note": "Verbatim, IRS Publication 15-B (2026), De Minimis (Minimal) Benefits: \"Cash and cash equivalent fringe benefits (for example, gift certificates, gift cards, and the use of a charge card or credit card), no matter how little, are never excludable as a de minimis benefit.\"",
+      "files": [
+        "references/hr-communications.md"
+      ],
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "recheck_on": "2027-11-15",
+      "cycle": "irs-annual"
+    },
+    {
+      "id": "flsa-ho2-17-year-old-driving-570-52",
+      "claim": "29 CFR 570.52 (Hazardous Occupations Order 2): driving a motor vehicle on a public road is particularly hazardous for minors 16 and 17, except that a 17-year-old may drive an automobile or truck on public roads when all of 570.52(b) is met, including a vehicle not over 6,000 pounds gross vehicle weight with seat belts, daylight hours, a valid state license with no moving violations at hire, a State-approved driver education course, no towing, route or urgent deliveries and no more than three passengers, a 30-mile radius, and occasional and incidental driving (no more than one-third of worktime in a workday and no more than 20 percent in a workweek, 570.52(c)(5)). Order 14 (29 CFR 570.65) covers circular saws, band saws, guillotine shears, chain saws, reciprocating saws, wood chippers and abrasive cutting discs.",
+      "value": "driving within a 30-mile radius of the place of employment",
+      "match": [
+        "driving within a 30-mile radius of the place of employment",
+        "no more than one-third of worktime in a workday and no more than 20 percent of worktime in a workweek (29 CFR 570.52(b), (c)(5))",
+        "the vehicle does not exceed 6,000 pounds gross vehicle weight",
+        "Chain saws, wood chippers, circular saws and similar cutting equipment fall under a separate order (Order 14, 29 CFR 570.65)",
+        "driving a motor vehicle on any public road is a hazardous occupation for minors 16 and 17 (Hazardous Occupations Order 2, 29 CFR 570.52(a)), with one exception for 17-year-olds. A 17-year-old may drive an automobile or truck on public roads only when every condition in 29 CFR 570.52(b) is met"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/29/570?sectionnum=52&year=mostrecent",
+      "verification_note": "29 CFR 570.52, annual edition 2025-07-01 (7-1-25 Edition), read 2026-12-18: \"(a) ... the occupations of motor-vehicle driver and outside helper on any public road, highway ... are particularly hazardous for the employment of minors between 16 and 18 years of age.\" \"(b) Exemption—Incidental and occasional driving by 17-year-olds. Minors who are at least 17 years of age may drive automobiles and trucks on public roadways when all the following criteria are met: (1) The automobile or truck does not exceed 6,000 pounds gross vehicle weight, and the vehicle is equipped with a seat belt ... (2) The driving is restricted to daylight hours; (3) The minor holds a State license valid for the type of driving involved in the job performed and has no records of any moving violations at the time of hire; (4) The minor has successfully completed a State-approved driver education course; (5) The driving does not involve: the towing of vehicles; route deliveries or route sales; the transportation for hire of property, goods, or passengers; urgent, time-sensitive deliveries; or the transporting at any one time of more than three passengers ... (8) The driving takes place within a thirty (30) mile radius of the minor's place of employment; and, (9) The driving is only occasional and incidental\" ; \"(c)(5) The term occasional and incidental means no more than one-third of an employee's worktime in any workday and no more than 20 percent of an employee's worktime in any workweek.\" 29 CFR 570.65 heading: \"Occupations involving the operation of circular saws, band saws, guillotine shears, chain saws, reciprocating saws, wood chippers, and abrasive cutting discs (Order 14).\"",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "mo-ui-reimbursing-employer-billing-288-090",
+      "claim": "Missouri RSMo 288.090: a governmental entity that elected payments in lieu of contributions pays all regular and extended benefits attributable to service for it, prorated by base period wages when there was more than one base period employer (288.090.3(4)); the Division bills at the end of each calendar quarter or other period the director sets and payment is due within 30 days after the bill is mailed or delivered (288.090.3(2)(a)-(b)); and a reimbursing employer is liable for all benefit payments and does not have charges relieved under RSMo 288.100.1(4)(a)-(f) (288.090.5).",
+      "value": "payment is due within 30 days after the bill is mailed or delivered",
+      "match": [
+        "payment is due within 30 days after the bill is mailed or delivered (Missouri, RSMo 288.090.3(2)(a)–(b))",
+        "A reimbursing employer is liable for all benefit payments and does not get the charge relief in RSMo 288.100.1(4)(a)–(f) (Missouri, RSMo 288.090.5)",
+        "pays the Division an amount equal to all regular and extended benefits paid that are attributable to service for it; when the claimant had base period wages from more than one employer, its share is the benefits paid times its share of the base period wages (Missouri, RSMo 288.090.3(4))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=288.090",
+      "verification_note": "RSMo 288.090 (effective 28 Aug 2011), read 2026-12-18: 3(2)(a) \"At the end of each calendar quarter, or at the end of any other period as determined by the director, the division shall bill the governmental entity ... which has elected to make payments in lieu of contributions\"; 3(2)(b) \"Payment of any bill rendered under paragraph (a) of this subdivision shall be due and shall be made not later than thirty days after such bill was mailed to the last known address of the governmental entity ... or was otherwise delivered to it.\"; 3(4) \"a governmental entity that is liable for payments in lieu of contributions shall pay to the division for the fund the amount of all regular benefits and all extended benefits paid that are attributable to service in the employ of such employer. If benefits paid to an individual are based on wages paid by more than one employer in the base period of the claim, the amount chargeable to each employer shall be obtained by multiplying the benefits paid by a ratio obtained by dividing the base period wages from such employer by the total wages appearing in the base period.\"; 5 \"any employer which elects to make payments in lieu of contributions pursuant to subsection 3 of this section shall be liable for all benefit payments and shall not have charges relieved pursuant to the provisions of paragraphs (a) through (f) of subdivision (4) of subsection 1 of section 288.100.\"",
+      "files": [
+        "references/offboarding-separation.md"
+      ],
+      "jurisdiction": "MO",
+      "verified_on": "2026-12-18",
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "prea-adult-jail-hiring-checks-115-17",
+      "claim": "28 CFR 115.17 (PREA, adult prisons and jails): before hiring new employees who may have contact with inmates, the agency performs a criminal background records check and makes its best efforts, consistent with federal, state and local law, to contact all prior institutional employers about substantiated allegations of sexual abuse or any resignation during a pending investigation (c); asks applicants directly about the misconduct in (a) (f); and conducts criminal background checks of current employees at least every five years or has another system for capturing that information (e).",
+      "value": "makes its best efforts to contact all prior institutional employers",
+      "match": [
+        "makes its best efforts to contact all prior institutional employers about substantiated allegations of sexual abuse or any resignation during a pending investigation of one (28 CFR 115.17(c))",
+        "it rechecks current employees at least every five years or has another system for capturing that information (28 CFR 115.17(e))",
+        "It asks applicants directly about the misconduct listed in 28 CFR 115.17(a) (28 CFR 115.17(f))"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/28/115?sectionnum=17&year=mostrecent",
+      "verification_note": "28 CFR 115.17, annual edition 2025-07-01, read 2026-12-18: \"(c) Before hiring new employees who may have contact with inmates, the agency shall: (1) Perform a criminal background records check; and (2) Consistent with Federal, State, and local law, make its best efforts to contact all prior institutional employers for information on substantiated allegations of sexual abuse or any resignation during a pending investigation of an allegation of sexual abuse.\" \"(e) The agency shall either conduct criminal background records checks at least every five years of current employees and contractors who may have contact with inmates or have in place a system for otherwise capturing such information for current employees.\" \"(f) The agency shall ask all applicants and employees who may have contact with inmates directly about previous misconduct described in paragraph (a) of this section in written applications or interviews\".",
+      "files": [
+        "references/recruiting.md"
+      ],
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "mo-msph-qualified-entity-fingerprint-43-540",
+      "claim": "Missouri RSMo 43.540: a county office that makes fitness determinations on applications for county employment is a qualified entity (43.540.1(6)(b)); it registers with the Missouri State Highway Patrol and signs the Patrol's agreement, choosing whether to enroll applicants in the Missouri and National Rap Back programs (43.540.2(1), (4)); the review is by fingerprint card and includes closed record information under RSMo 610.120, with a national FBI review (43.540.2(5), 43.540.3); the applicant must be told in writing of the right to a copy and to challenge accuracy before a final decision (43.540.2(10)); and disclosing the information beyond its internal purpose is a class A misdemeanor (43.540.5). The Patrol provides the qualified entity the applicant's state criminal history records that are not exempt from disclosure under chapter 610 or are otherwise confidential under law (43.540.2(7)).",
+      "value": "including closed record information under section 610.120",
+      "match": [
+        "a county office that makes fitness determinations on applications for county employment is a \"qualified entity\" (Missouri, RSMo 43.540.1(6)(b))",
+        "disclosing them beyond that is a class A misdemeanor (Missouri, RSMo 43.540.5)",
+        "chooses whether to enroll applicants in the Missouri and National Rap Back programs (Missouri, RSMo 43.540.2(1), (4))",
+        "and the fingerprints go to the FBI for a national review (Missouri, RSMo 43.540.2(5), 43.540.3)",
+        "The county tells the applicant in writing of the right to a copy of the review and to challenge its accuracy before a final decision (Missouri, RSMo 43.540.2(10))",
+        "\"that are not exempt from disclosure under chapter 610 or are otherwise confidential under law\" (Missouri, RSMo 43.540.2(7))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=43.540",
+      "verification_note": "RSMo 43.540 (effective 28 Aug 2023), read 2026-12-18: 1(6) \"'Qualified entity', an entity that is: ... (b) An office or division of state, county, or municipal government ... to make fitness determinations on applications for state, county, or municipal government employment\"; 2(1) \"The qualified entity shall register with the Missouri state highway patrol prior to submitting a request for screening under this section. As part of such registration, the qualified entity shall indicate if it chooses to enroll their applicants in the Missouri and National Rap Back programs\"; 2(5) \"using a completed fingerprint card\"; 2(10) \"The qualified entity shall notify the applicant, in writing, of his or her right to obtain a copy of any criminal record review ... and of the applicant's right to challenge the accuracy and completeness ... before a final determination\"; 3 \"The criminal record review shall include the submission of fingerprints to the Missouri state highway patrol, who shall conduct a Missouri criminal record review, including closed record information under section 610.120. The Missouri state highway patrol shall also forward a copy of the applicant's fingerprints to the Federal Bureau of Investigation for a national criminal record review.\"; 5 \"All criminal record check information shall be confidential and any person who discloses the information beyond the scope allowed is guilty of a class A misdemeanor.\" 2(7) \"The Missouri state highway patrol shall provide, directly to the qualified entity, the applicant's state criminal history records that are not exempt from disclosure under chapter 610 or are otherwise confidential under law\".",
+      "files": [
+        "references/recruiting.md"
+      ],
+      "jurisdiction": "MO",
+      "verified_on": "2026-12-18",
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-closed-expunged-records-employment-610",
+      "claim": "Missouri RSMo 610.120.1: closed records are available to criminal justice agencies for criminal justice employment and screening persons with access to criminal justice facilities, and to qualified entities for the purpose of screening providers defined in chapter 43. RSMo 610.140.11: a person granted an expungement may answer no to an employer's inquiry if no public record of a crime remains; 610.140.10(3), (6): an expunged crime must be disclosed on applications for employment with any emergency services provider, including any law enforcement agency, or an employer required by law to exclude certain convictions; an expunged crime is not grounds for automatic disqualification but may be a factor, except for applications under 610.140.10(4)-(6).",
+      "value": "a person granted an expungement shall disclose any expunged crime when the disclosure of such information is necessary to complete any application for ... any emergency services provider, including any law enforcement agency",
+      "match": [
+        "may generally answer \"no\" to an employer's question about arrests, charges or convictions if no public record of a crime remains (Missouri, RSMo 610.140.11)",
+        "must disclose an expunged crime when applying for paid or unpaid employment with \"any emergency services provider, including any law enforcement agency\", or with an employer that federal or state law requires to exclude applicants with certain convictions (Missouri, RSMo 610.140.10(3), (6))",
+        "except that it may be grounds for automatic disqualification for an application under 610.140.10(4)–(6) (Missouri, RSMo 610.140.10)",
+        "closed records are available to criminal justice agencies for \"criminal justice employment, screening persons with access to criminal justice facilities\" and \"to qualified entities for the purpose of screening providers defined in chapter 43\" (Missouri, RSMo 610.120.1)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.140",
+      "verification_note": "RSMo 610.140 (effective 01 Jan 2025), read 2026-12-18: 10 \"a person granted an expungement shall disclose any expunged crime when the disclosure of such information is necessary to complete any application for: ... (3) Paid or unpaid employment with an entity licensed under chapter 313, any state-operated lottery, or any emergency services provider, including any law enforcement agency; ... (6) Employment with any employer that is required to exclude applicants with certain criminal convictions from employment due to federal or state law ... an expunged crime shall not be grounds for automatic disqualification of an applicant, but may be a factor for denying employment ... except that, a crime expunged under the provisions of this section may be grounds for automatic disqualification if the application is for employment under subdivisions (4) to (6)\"; 11 \"A person who has been granted an expungement of records pertaining to a crime may answer 'no' to an employer's inquiry into whether the person has ever been arrested, charged, or convicted of a crime if, after the granting of the expungement, the person has no public record of a crime.\" RSMo 610.120.1 (effective 28 Aug 2021), read 2026-12-18 at https://revisor.mo.gov/main/OneSection.aspx?section=610.120: \"Closed records shall be available to: criminal justice agencies for the administration of criminal justice pursuant to section 43.500, criminal justice employment, screening persons with access to criminal justice facilities, procedures, and sensitive information; ... to qualified entities for the purpose of screening providers defined in chapter 43\".",
+      "files": [
+        "references/recruiting.md"
+      ],
+      "jurisdiction": "MO",
+      "verified_on": "2026-12-18",
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "flsa-volunteer-expenses-nominal-fee-553-106",
+      "claim": "29 CFR 553.106: public agency volunteers may be paid expenses, reasonable benefits, a nominal fee, or a combination without losing volunteer status (a), including approximate out-of-pocket expenses such as meals and transportation (b); a nominal fee is not a substitute for compensation and must not be tied to productivity (though a nominal per-call or similar payment to volunteer firefighters is not precluded), judged by factors including distance traveled and time and effort, availability, and as-needed or year-round service (e); and the total amount of payments is examined in the context of the economic realities (f).",
+      "value": "A nominal fee is not a substitute for compensation and must not be tied to productivity",
+      "match": [
+        "A nominal fee is not a substitute for compensation and must not be tied to productivity",
+        "Volunteers may receive expenses, reasonable benefits, a nominal fee, or a combination (29 CFR 553.106(a))",
+        "the rule does not preclude a nominal amount paid \"per call\" or on a similar basis to volunteer firefighters (553.106(e))"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/29/553?sectionnum=106&year=mostrecent",
+      "verification_note": "29 CFR 553.106, annual edition 2025-07-01, read 2026-12-18: \"(a) Volunteers may be paid expenses, reasonable benefits, a nominal fee, or any combination thereof, for their service without losing their status as volunteers.\" \"(b) ... Such individuals would not lose their volunteer status because they are reimbursed for the approximate out-of-pocket expenses incurred incidental to providing volunteer services, for example, payment for the cost of meals and transportation expenses.\" \"(e) ... A nominal fee is not a substitute for compensation and must not be tied to productivity. However, this does not preclude the payment of a nominal amount on a 'per call' or similar basis to volunteer firefighters. The following factors will be among those examined in determining whether a given amount is nominal: The distance traveled and the time and effort expended by the volunteer; whether the volunteer has agreed to be available around-the-clock or only during certain specified time periods; and whether the volunteer provides services as needed or throughout the year.\" \"(f) Whether the furnishing of expenses, benefits, or fees would result in individuals' losing their status as volunteers under the FLSA can only be determined by examining the total amount of payments made (expenses, benefits, fees) in the context of the economic realities of the particular situation.\"",
+      "files": [
+        "references/time-tracking-payroll.md"
+      ],
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "mo-wc-recreational-activity-forfeiture-287-120-7",
+      "claim": "Missouri WC: where the employee's participation in a recreational activity or program is the prevailing cause of the injury, benefits for death or disability are forfeited even if the employer promoted, sponsored or supported it, unless the employee was directly ordered to participate, was paid wages or travel expenses while participating, or was injured on the employer's premises due to an unsafe condition the employer knew of and failed to curtail or cure (RSMo 287.120.7).",
+      "value": "RSMo 287.120.7(1)-(3): \"Where the employee's participation in a recreational activity or program is the prevailing cause of the injury, benefits or compensation otherwise payable under this chapter for death or disability shall be forfeited\"",
+      "match": [
+        "is the prevailing cause of the injury, benefits for death or disability are forfeited",
+        "was paid wages or travel expenses while participating"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.120",
+      "jurisdiction": "MO",
+      "verification_note": "Verbatim, RSMo 287.120.7 (revisor.mo.gov, read 2026-12-18): \"Where the employee's participation in a recreational activity or program is the prevailing cause of the injury, benefits or compensation otherwise payable under this chapter for death or disability shall be forfeited regardless that the employer may have promoted, sponsored or supported the recreational activity or program, expressly or impliedly, in whole or in part. The forfeiture of benefits or compensation shall not apply when: (1) The employee was directly ordered by the employer to participate in such recreational activity or program; (2) The employee was paid wages or travel expenses while participating in such recreational activity or program; or (3) The injury from such recreational activity or program occurs on the employer's premises due to an unsafe condition and the employer had actual knowledge of the employee's participation in the recreational activity or program and of the unsafe condition of the premises and failed to either curtail the recreational activity or program or cure the unsafe condition.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "dot-driver-record-copies-382-405b",
+      "claim": "A DOT-covered driver is entitled, upon written request, to copies of any records pertaining to his or her alcohol or controlled substances use, including test records, and the employer shall promptly provide them (49 CFR 382.405(b)); otherwise an employer may not release driver information in 382.401 records except as required by law or expressly authorized in 382.405 (49 CFR 382.405(a)); blanket releases are prohibited (49 CFR 40.321(b)).",
+      "value": "A driver is entitled, upon written request, to obtain copies of any records pertaining to the driver's use of alcohol or controlled substances, including any records pertaining to his or her alcohol or controlled substances tests.",
+      "match": [
+        "upon written request, to copies of any records about his or her alcohol or controlled substances use, including test records, and the employer must provide them promptly (49 CFR 382.405(b))",
+        "a blanket release is not valid consent (49 CFR 40.321(b))",
+        "except as required by law or as 382.405 expressly allows (49 CFR 382.405(a))"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/49/382?sectionnum=405&year=mostrecent",
+      "jurisdiction": "US",
+      "verification_note": "Verbatim, 49 CFR 382.405 (2025-10-01 edition, govinfo): \"(a) Except as required by law or expressly authorized or required in this section, no employer shall release driver information that is contained in records required to be maintained under § 382.401. (b) A driver is entitled, upon written request, to obtain copies of any records pertaining to the driver's use of alcohol or controlled substances, including any records pertaining to his or her alcohol or controlled substances tests. The employer shall promptly provide the records requested by the driver.\" 49 CFR 40.321(b) (https://www.govinfo.gov/link/cfr/49/40?sectionnum=321&year=mostrecent): \"'Blanket releases,' in which an employee agrees to a release of a category of information ... are prohibited under this part.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "dot-record-retention-382-401",
+      "claim": "DOT (FMCSA) record retention: verified positive controlled substances results, alcohol results of 0.02 or greater and refusals at least 5 years; collection-process records at least 2 years; negative and canceled controlled substances results and alcohol results below 0.02 at least 1 year; records kept in a secure location with controlled access (49 CFR 382.401).",
+      "value": "Five years ... Two years ... One year (minimum retention periods by record type, 49 CFR 382.401(b))",
+      "match": [
+        "at least 5 years; collection-process records: at least 2 years; negative and canceled drug results and alcohol results below 0.02: at least 1 year (49 CFR 382.401(b))",
+        "Keep the records in a secure location with controlled access (49 CFR 382.401(a))"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/49/382?sectionnum=401&year=mostrecent",
+      "jurisdiction": "US",
+      "verification_note": "Verbatim, 49 CFR 382.401 (2025-10-01 edition, govinfo): \"(a) ... The records shall be maintained in a secure location with controlled access. (b) ... (1) Five years. The following records shall be maintained for a minimum of five years: (i) Records of driver alcohol test results indicating an alcohol concentration of 0.02 or greater, (ii) Records of driver verified positive controlled substances test results, (iii) Documentation of refusals to take required alcohol and/or controlled substances tests ... (2) Two years. Records related to the alcohol and controlled substances collection process ... (3) One year. Records of negative and canceled controlled substances test results ... and alcohol test results with a concentration of less than 0.02 shall be maintained for a minimum of one year.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
     }
   ]
 }
