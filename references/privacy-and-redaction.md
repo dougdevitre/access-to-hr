@@ -83,7 +83,8 @@ Before a Workday report leaves HR (a board packet, a vendor file, an email to a 
   state's public records law.
 
 Use the PII flag in the Report Request template (references/response-templates.md) on every
-report answer.
+report answer. Standing reports already have a PII flag (PII-0, PII-1 or PII-2), an audience and
+a small-cell rule in references/report-catalog.md; use the spec there rather than a new one.
 
 ---
 

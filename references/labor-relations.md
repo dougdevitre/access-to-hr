@@ -123,7 +123,8 @@ Every time an MOU is negotiated or renewed, HR must audit Workday to ensure conf
 ## Grievance Tracking System
 
 Workday does not have a native grievance management module. HR needs a separate system.
-At minimum, maintain a grievance log with:
+The weekly open-grievances view of the log is `RPT-11` in references/report-catalog.md (fields,
+PII flag, audience). At minimum, maintain a grievance log with:
 
 | Field | Description |
 |---|---|

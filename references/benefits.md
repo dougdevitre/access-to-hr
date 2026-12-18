@@ -94,7 +94,7 @@ for measurement periods.
 | 6 | Test elections for sample employees in each eligibility group |
 | 4 | Communications launch (see references/hr-communications.md) |
 | 0 | OE opens: Benefits > Open Enrollment event |
-| +2–3 | OE closes; non-completers default per plan rules |
+| +2–3 | OE closes; non-completers default per plan rules. While OE is open, the benefits team sends private reminders from `RPT-10` (open enrollment non-completers; spec in references/report-catalog.md) |
 | +4 | Send carrier files; reconcile; confirm deductions for first pay period of new plan year |
 
 ### Common OE Errors
@@ -156,7 +156,7 @@ employment status. Employees request changes in Workday (Me > Benefits > Change 
 
 | KPI | Target | Source |
 |---|---|---|
-| OE completion rate | >95% active elections | Workday OE report |
+| OE completion rate | >95% of eligible workers submitted their OE event | OE report (`RPT-10`; `KPI-18`) |
 | Carrier file errors per cycle | 0 unresolved after 5 days | Integration log |
 | COBRA notices issued on time | 100% | COBRA vendor report |
 | New hire benefits enrollment within window | >98% | Workday benefits report |

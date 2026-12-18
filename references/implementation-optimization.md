@@ -45,9 +45,9 @@ Do the highest totals first. Anything scoring high on risk goes first regardless
 | Turn on approval delegation reminders | Fewer stuck transactions | references/system-administration.md |
 | Route leave requests through an HR step | FMLA notice deadlines | references/leave-absence.md |
 | Add an HR review of termination reason codes | Defensible records | references/offboarding-separation.md |
-| Build a "Sunshine salary list" report with only open fields | Faster, safer **Missouri** records responses | states/missouri.md |
-| Certification expiration report, monthly | Prevents lapsed licenses | references/learning-development.md |
-| Comp time balance report flagged at 90% of cap | FLSA cap compliance | references/time-tracking-payroll.md |
+| Build a "Sunshine salary list" report with only open fields | Faster, safer **Missouri** records responses | states/missouri.md; references/report-catalog.md (`RPT-08`) |
+| Certification expiration report, monthly (`RPT-12`) | Prevents lapsed licenses | references/report-catalog.md; references/learning-development.md |
+| Comp time balance report flagged at 80% and 95% of cap (`RPT-06`) | FLSA cap compliance | references/report-catalog.md; references/time-tracking-payroll.md |
 
 ## Medium Projects (One Quarter)
 

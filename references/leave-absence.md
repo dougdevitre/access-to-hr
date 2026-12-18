@@ -129,13 +129,16 @@ mirror all three.
 
 ## Leave KPIs
 
+Report specs (fields, PII flag, the HR leave/ADA security group as audience): `RPT-03` and
+`RPT-04` in references/report-catalog.md.
+
 | KPI | Target | Source |
 |---|---|---|
-| Eligibility notice sent within 5 business days | 100% | HR leave log |
-| Designation notice sent within 5 business days of sufficient information | 100% | HR leave log |
+| Eligibility notice sent within 5 business days | 100% | HR leave log (`RPT-04`) |
+| Designation notice sent within 5 business days of sufficient information | 100% | HR leave log (`RPT-04`) |
 | Leave requests routed to HR before approval | 100% | Workday business process audit |
 | Accrual plans audited against MOUs | Annually + each new MOU | HR admin log |
-| Open leaves past expected return date with no update | 0 | Workday leave report |
+| Open leaves past expected return date with no update | 0 | Leave report (`RPT-03`) |
 | Intermittent FMLA balances reconciled | Quarterly | Workday absence report |
 
 ---

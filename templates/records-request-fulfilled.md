@@ -55,7 +55,7 @@ Sincerely,
 - Before sending, check the production against the redaction checklist in
   `references/open-records-requests.md`: only what was requested, no SSNs, birth dates, home
   addresses, medical or leave-reason detail.
-- If you used the "Sunshine Salary List" report, confirm it still holds only name, position,
+- If you used the "Sunshine Salary List" report (`RPT-08`, `references/report-catalog.md`), confirm it still holds only name, position,
   salary and length of service (`references/open-records-requests.md`).
 - If any record or field is closed or redacted, this is the wrong letter: the custodian and
   the county counselor decide the closure, and `templates/records-request-partially-closed.md`

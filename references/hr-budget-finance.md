@@ -30,7 +30,8 @@ that nobody forecast.
 
 Run at least quarterly, and before every budget submission.
 
-1. Export Workday positions (filled and vacant) with department, fund, job profile and FTE
+1. Run `RPT-09` (position control reconciliation; field spec in references/report-catalog.md)
+   for Workday positions, filled and vacant
 2. Export Finance's authorized position list
 3. Match by position ID
 4. Investigate: in Workday not Finance; in Finance not Workday; FTE or fund mismatches

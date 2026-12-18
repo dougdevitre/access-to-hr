@@ -866,6 +866,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | comp-time-1-5-rate | At least 1.5 hours of comp time per overtime hour worked | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf | 2026-12-17 |
 | comp-time-advance-agreement | 29 CFR 553.23 | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf | 2026-12-17 |
 | comp-time-allowed-public | public agencies may give comp time instead of cash overtime | https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters | 2026-12-17 |
+| comp-time-caps-240-480 | Up to 240 hours | https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap8-sec207.htm | 2026-12-17 |
 | comp-time-use-request | Use \| Employees must be allowed to use comp time within a reasonable period after requesting it (DOL Fact Sheet #8: on the date requested) unless doing so would unduly disrupt agency operations; mere inconvenience is not enough to deny | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf | 2026-12-17 |
 | flsa-covers-public-employees | FLSA covers state and local government employees | https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government | 2026-12-17 |
 | flsa-hce-threshold | $107,432 per year, including at least $684 per week | https://www.dol.gov/agencies/whd/overtime/salary-levels | 2026-12-17 |
@@ -885,12 +886,6 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | fcra-adverse-action-notice | Provide pre-adverse action notice if planning to deny based on results (with copy of report + Summary of Rights) | https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm | 2026-12-17 |
 | hipaa-834 | 834 file to carriers | https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-162/subpart-O/section-162.1502 | 2026-12-17 |
 | hipaa-baa | Business Associate Agreement | https://www.govinfo.gov/link/cfr/45/164?sectionnum=502&year=mostrecent | 2026-12-17 |
-
-### Federal (US): Workday optimization (references/implementation-optimization.md)
-
-| Federal (US) fact | Value | Source | Verified |
-|---|---|---|---|
-| comp-time-caps-240-480 | Up to 240 hours | https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap8-sec207.htm | 2026-12-17 |
 
 ### Federal (US): Workers' compensation and OSHA (references/workers-compensation.md)
 

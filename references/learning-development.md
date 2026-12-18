@@ -57,7 +57,7 @@ Build one list of every required training, with its authority and frequency.
 ## Certification and License Tracking
 
 - Store each certification with issue date, expiration date and issuing body
-- Report: certifications expiring in the next 90 days, by department, monthly
+- Report spec: `RPT-12` (certification expirations) in references/report-catalog.md, monthly by department; HR contacts the employee and manager privately about each upcoming renewal
 - Set the job profile's required certifications so gaps show at hire and on transfer
 - Decide in policy what happens when a required license lapses (reassignment, unpaid leave,
   separation) and apply it consistently; involve labor relations for union positions
@@ -99,7 +99,7 @@ Target: complete within the supervisor's first 6 months.
 | KPI | Target | Source |
 |---|---|---|
 | Required training completion by due date | >95% | Workday learning campaign report |
-| Certifications expired while still assigned to the job | 0 | Certification expiration report |
+| Certifications expired while still assigned to the job | 0 | Certification expiration report (`RPT-12`) |
 | New supervisors completing core program within 6 months | >90% | Learning report |
 | Employees with a development goal | Track; aim to increase | Goals report |
 | Internal promotion rate | Track trend | Workday job change report |

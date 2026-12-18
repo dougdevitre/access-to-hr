@@ -49,7 +49,7 @@ certain conditions:
 
 - Build a Comp Time Earned time code that credits 1.5 hours per OT hour
 - Set the plan maximum to 240 or 480 by eligibility group, and stop accrual (pay cash) once at cap
-- Report: comp time balances by employee, monthly, flagged at 90% of cap
+- Report spec: `RPT-06` (comp time balances at 80% and 95% of cap) in references/report-catalog.md. At the 80% band, the supervisor and employee plan comp time off; at the 95% band, HR confirms a plan is in place so accrual stops at the cap and further overtime is paid in cash
 - Map each comp time group to the MOU that authorizes it
 
 ---
@@ -137,7 +137,7 @@ references/public-safety-hr.md, "Who Qualifies for 7(k)". Full configuration gui
 | Timesheets approved by deadline | >98% | Workday time report |
 | Payroll corrections per pay period | Track trend; aim downward | Payroll log |
 | Exempt job profiles audited | 100% annually | FLSA audit log |
-| Comp time balances over 90% of cap | 0 without a plan | Workday absence report |
+| Comp time balances at 95% of cap or more | 0 without a plan | `RPT-06` (references/report-catalog.md) |
 | Retroactive time corrections | Track trend | Workday audit report |
 
 ---

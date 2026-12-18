@@ -170,7 +170,7 @@ ordinance and each MOU. Check:
 
 | System | Owner | Timing |
 |---|---|---|
-| Workday account | HRIS | Effective at termination; confirm daily report of terminated users with active accounts |
+| Workday account | HRIS | Effective at termination; confirm daily report of terminated users with active accounts (`RPT-07`, references/report-catalog.md) |
 | Email / network | IT | End of last shift |
 | Building badges, keys | Facilities | Last day |
 | Criminal justice systems (law enforcement) | Agency terminal coordinator | Immediately |
@@ -185,7 +185,7 @@ See references/system-administration.md for the terminated-user security audit.
 | KPI | Target | Source |
 |---|---|---|
 | Workday termination processed within 1 business day of last day | >95% | Workday BP report |
-| Terminated users with active system access | 0 | Security audit report |
+| Terminated users with active system access | 0 | Security audit report (`RPT-07`; `KPI-21`) |
 | Final pay errors | 0 | Payroll correction log |
 | COBRA notices issued on time | 100% | Benefits vendor report |
 | Exit survey response rate (voluntary) | >50% | Survey tool |

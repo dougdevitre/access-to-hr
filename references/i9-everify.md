@@ -202,21 +202,12 @@ its expiration alerts and feed only the date to Workday if needed. Otherwise, st
 in a restricted field (for example, a visa or work-authorization expiration field on the
 worker's personal data, or a custom date field) secured to HR. `[CHECK LOCALLY: which Workday field the tenant uses, and who can see it]`
 
-**The report.** Create a custom report (Reports > Create Custom Report) on Workers, with:
+**The report.** Report spec: `RPT-05` (I-9 reverification tickler) in
+references/report-catalog.md: business object, the field list (one tracked date, days until
+expiration, alert band, Supplement B date), filters, schedule, the HR I-9 security group as the
+only audience, and its PII flag. Do not share it with managers.
 
-| Field | Note |
-|---|---|
-| Employee ID, preferred name, supervisory organization | Needed to act; no SSN, birth date or address |
-| Work-authorization expiration date | The one tracked date |
-| Days until expiration (calculated field) | Expiration date minus today |
-| Alert band (calculated field) | Days before the expiration date: 90, 60, 30, then expired |
-| Supplement B completed date | Clears the row once reverified |
-
-Filter to active workers whose expiration date falls in the first alert band or has passed, with
-no Supplement B date after it. Share the report only with the HR security group that handles
-I-9s; do not share it with managers.
-
-**The alert.** Schedule the report to run weekly (the Schedule Report related action on the custom report) and deliver it to the
+**The alert.** Schedule `RPT-05` on the cadence in its spec (the Schedule Report related action on the custom report) and deliver it to the
 HR I-9 group, or build a Workday custom notification on the report if the tenant uses them.
 `[CHECK LOCALLY: scheduled report or custom notification options in the tenant]` At the first
 band, HR sends the employee a private, neutral notice that reverification is due by the date and
@@ -224,7 +215,7 @@ that they may present any acceptable List A or List C document. Log the notice d
 
 **Housekeeping.**
 - Run the report again after every rehire and every Supplement B entry.
-- Review the field's security group membership in the quarterly security audit
+- Review the field's security group membership in the monthly security audit
   (references/system-administration.md).
 - Remove the date when the employee separates and the I-9 retention date is set.
 - Never use the report for any purpose other than reverification, and never share it in a

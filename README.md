@@ -16,7 +16,7 @@
 
 ## What this is
 
-This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 38 reference files and a states module (one file per state) that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
+This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 39 reference files and a states module (one file per state) that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
 
 - Step-by-step Workday navigation paths for common HR transactions
 - Government-specific rules: civil service due process, MOUs and CBAs, position control, FLSA § 7(k), EEO-4, Weingarten rights
@@ -52,7 +52,7 @@ It is written for **county and local government** HR. Private employers can use 
 | State law (in [`states/`](states/)) | `missouri`, `kansas` |
 | Public safety | `public-safety-hr`, `emergency-management-hr` |
 | Workday administration | `system-administration`, `implementation-optimization`, `vendor-hr-technology`, `change-management-adoption` |
-| Leadership and planning | `hr-director-playbook`, `workforce-planning`, `hr-kpi-baseline`, `learning-development`, `hr-communications` |
+| Leadership and planning | `hr-director-playbook`, `workforce-planning`, `hr-kpi-baseline`, `report-catalog` (field specs, PII flags and small-cell rules for every standing report and KPI source), `learning-development`, `hr-communications` |
 | Getting started | `start-here-by-role` (top tasks, files to load and answer shape for each role; for broad "I'm new to this role" questions) |
 | Answer format | `response-templates` |
 

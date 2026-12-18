@@ -248,15 +248,18 @@ Gaps in skills → training, cross-training, or hiring.
 
 Pin these to your Workday home dashboard:
 
+Report specs (fields, PII flag, audience) and KPI source specs are in references/report-catalog.md;
+KPI definitions are in references/hr-kpi-baseline.md.
+
 | Report | Cadence | Why |
 |---|---|---|
-| Headcount by Organization | Weekly | Operational awareness |
+| Headcount by Organization (`KPI-01`) | Weekly | Operational awareness |
 | Position Vacancy Summary | Weekly | Recruiting urgency |
 | Turnover YTD by Department | Monthly | Retention hotspots |
 | Open Requisitions by Age | Weekly | Recruiting pipeline health |
 | Performance Review Completion | During cycle | Compliance; manager accountability |
 | Leave of Absence (Active) | Weekly | Coverage planning |
-| Expiring Certifications (90 days) | Monthly | Compliance (law enforcement, fire) |
+| Expiring Certifications (`RPT-12`) | Monthly | Compliance (law enforcement, fire) |
 | Merit Cycle Status | During cycle | Budget and completion |
 | Onboarding Status (new hires <30 days) | Weekly | First-year retention risk |
 | I-9 Outstanding (new hires) | Daily during heavy hiring | Federal compliance |

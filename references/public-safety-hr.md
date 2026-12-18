@@ -195,11 +195,14 @@ For each officer, track:
 - Continuing education hours completed / remaining in cycle
 - Specialized certifications with expiration dates
 
-Build a custom report:
-- Business object: Worker
-- Filter: Job Profile = [sworn law enforcement profiles]
-- Fields: Name, Certification Name, Certification Number, Expiration Date, Hours Completed
-- Schedule: Quarterly, to HR and Police Chief
+Report spec: `RPT-12` (Certification expirations) in references/report-catalog.md, run with
+the job profile group prompt set to sworn law enforcement profiles. Its spec sends the sworn
+view monthly to HR and the agency's chief executive (sheriff or chief). Process:
+- Record each certification, its expiration date and continuing education hours as they are earned
+- Each month, contact the officer and supervisor privately about any license or hours due
+  within the window, and schedule the training
+- If a license has lapsed, tell HR leadership and the county counselor the same day (see the
+  warning below); labor relations joins for represented officers. Leadership decides the next step
 
 > ⚠️ A lapsed Missouri POST license means the officer (unless a statutory exception applies) cannot legally function as a peace officer.
 > Without a valid license, a person may not hold a commission as a peace officer (RSMo 590.020.1).
@@ -442,8 +445,8 @@ service minimum in the statute. In both cases the three-physician committee repo
 
 | KPI | Target | Source |
 |---|---|---|
-| POST certification compliance | 100% of sworn officers current | Custom certification report |
-| Firearms qualification compliance | 100% annually | Custom certification report |
+| POST certification compliance | 100% of sworn officers current | Certification report (RPT-12, references/report-catalog.md) |
+| Firearms qualification compliance | 100% annually | Certification report (RPT-12) |
 | Vacancy rate (sworn positions) | <8% | Position Fill Report (sworn filter) |
 | Academy pipeline (recruits in training) | Track against projected vacancy | HR + Academy records |
 | Overtime as % of total hours | <15% (flag if higher) | Time & Attendance Reports |

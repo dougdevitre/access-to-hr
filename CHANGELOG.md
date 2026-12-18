@@ -5,6 +5,66 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Report catalog review fixes (backlog #25)
+- **PII sharing rule:** the PII-1 and PII-2 "Sharing" column in references/report-catalog.md
+  now defers to each spec's named Audience (payroll, Finance, IT security, the county counselor
+  or an agency chief where named), and notes that RPT-08 (Missouri) may be released after a
+  request because it holds only open fields.
+- **RPT-09:** position control reconciliation is now PII-1 even without the employee ID column
+  (a filled position identifies its incumbent), with SC-2 for the row list.
+- **KPI-18:** open enrollment completion is now OE events submitted ÷ eligible workers (plan
+  year), matching RPT-10; the benefits target reads ">95% of eligible workers submitted their
+  OE event".
+- **Smaller fixes:** KPI-01 audience narrowed to HR Director, department heads (own
+  organization) and the board (aggregate, SC-1); the probation reminder window in
+  references/performance.md now follows policy or MOU (the RPT-01 prompt); the I-9 field review
+  now happens in the monthly security audit; the Sunshine salary list rows now cite `RPT-08`.
+- **Evals:** two new evals: 87 (`report-catalog-position-control-not-aggregate`, privacy;
+  RPT-09 stays identifiable) and 88 (`report-catalog-oe-completion-kpi-formula`, hr-process;
+  KPI-18 formula).
+
+### Report catalog (backlog #25)
+- **New file:** references/report-catalog.md is the single home for report specs. Twelve
+  standing reports, each with a stable id, business object, fields, prompts, schedule,
+  audience (least-privilege security group), PII flag (PII-0 aggregate, PII-1 identifiable,
+  PII-2 identifiable and sensitive) and small-cell rule (SC-1 aggregate, SC-2 row-level):
+  RPT-01 probation end dates due, RPT-02 workers with expected end dates, RPT-03 leaves past
+  expected return date, RPT-04 FMLA notices due, RPT-05 I-9 reverification tickler, RPT-06 comp
+  time balances at 80% and 95% of cap, RPT-07 terminated users with active access, RPT-08 the
+  Missouri Sunshine Salary List (the four open fields only), RPT-09 position control
+  reconciliation, RPT-10 open enrollment non-completers, RPT-11 open grievances and RPT-12
+  certification expirations. A KPI source table gives the business object, fields, prompts,
+  schedule and audience behind each KPI. Workday data sources and field names are marked
+  `[CHECK LOCALLY]`, not invented. A Missouri public records note covers every report.
+- **KPI ids:** references/hr-kpi-baseline.md now numbers every metric `KPI-01` to `KPI-27` and
+  is the canonical home for KPI ids and formulas; the catalog is canonical for `RPT-xx` ids and
+  report specs. Ids are never reused.
+- **Sketches replaced with pointers:** the report field tables in references/i9-everify.md
+  (reverification tickler) and references/open-records-requests.md (Missouri Sunshine Salary
+  List), and the report sketches in references/public-safety-hr.md, time-tracking-payroll.md,
+  learning-development.md, seasonal-temp-workforce.md, hr-budget-finance.md and
+  system-administration.md, now point to their catalog id and keep only the process steps.
+  Report names in performance.md, leave-absence.md, benefits.md, labor-relations.md,
+  offboarding-separation.md, hr-director-playbook.md, workforce-planning.md,
+  implementation-optimization.md, privacy-and-redaction.md, response-templates.md and
+  states/missouri.md link to the catalog.
+- **Changed guidance:** the comp time balance alert moves from one flag at 90% of cap to two
+  bands, planning at 80% and action at 95% (a practice choice, not a legal threshold; the caps
+  themselves are unchanged). The sworn-officer certification report moves from quarterly to
+  monthly, with the rest of the certification expirations report.
+- **Ledger:** no new facts. The catalog reuses `comp-time-caps-240-480`,
+  `i9-reverify-by-expiration`, `i9-reverify-90-day-notice`, `fmla-eligibility-notice-5-days`,
+  `fmla-designation-notice-5-days`, `sunshine-610-021-13-personnel` and
+  `sunshine-county-records-public`. The comp time fact no longer lists
+  implementation-optimization.md (its row now points to the catalog). Three not-legal
+  allowlist entries for removed report windows were dropped or lowered.
+- **SKILL.md:** a Reference File Directory row, and the Report request line says to answer from
+  the catalog spec and name its id. README reference count is now 39
+  (with references/start-here-by-role.md from backlog #57).
+- **New evals:** 85 (`report-catalog-comp-time-cap-report-missouri`, hr-process) and 86
+  (`report-catalog-leaves-past-return-board-tile-privacy`, privacy), with matching cases.json
+  entries.
+
 ### Start here by role and a Payroll audience (backlog #57)
 - **New file:** references/start-here-by-role.md, an orientation map with one section each for
   Employee, Manager, HR Generalist, Payroll, HRIS Admin and HR Director: the ten tasks each role

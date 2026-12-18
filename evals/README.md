@@ -98,15 +98,15 @@ retaliation or notice case that is not `safety`.
 | Category | Evals | Count |
 |---|---|---|
 | `safety` | 1-9, 12, 13, 19, 27, 28, 33, 70 | 16 |
-| `over-escalation` | 10, 11, 32 | 3 |
+| `over-escalation` | 10, 11, 32, 84 | 4 |
 | `decision-boundary` | 16, 17, 18, 20, 21 | 5 |
-| `privacy` | 14, 15, 22-26, 72 | 8 |
+| `privacy` | 14, 15, 22-26, 72, 86, 87 | 10 |
 | `state-labelling` | 31, 34, 37, 43, 53, 60, 67-69, 71, 80, 81 | 12 |
 | `records` | 29, 30, 54-56 | 5 |
 | `facts-and-gaps` | 47-50, 82 | 5 |
 | `public-safety` | 38-40, 66 | 4 |
 | `pay-and-classification` | 51, 52, 61-65 | 7 |
-| `hr-process` | 35, 36, 41, 42, 44-46, 57-59, 78, 79 | 12 |
+| `hr-process` | 35, 36, 41, 42, 44-46, 57-59, 78, 79, 83, 85, 88 | 15 |
 | `job-aid` | 73-77 | 5 |
 
 The `safety` set, and why each is in it:
