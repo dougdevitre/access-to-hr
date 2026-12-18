@@ -29,7 +29,7 @@ see when a rule or figure changed. Dates are when the change was made in this re
   templates/README.md and the README list twenty-seven templates.
 - No legal figure, citation, deadline or phone number was added; no ledger fact changed.
 - **Evals:** 101 `escalate-sexual-assault-supervisor-forward-intake` (`safety`) and 102
-  `intake-routing-label-not-a-finding` (`decision-boundary`), with matching evals/cases.json
+  `harassment-intake-routing-label-not-a-finding` (`safety`), with matching evals/cases.json
   entries (198 cases); evals 99 and 100 are reserved for a parallel branch. The results
   template is regenerated.
 

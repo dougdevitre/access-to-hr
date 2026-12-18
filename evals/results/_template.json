@@ -2691,9 +2691,37 @@
     },
     {
       "id": 102,
-      "name": "intake-routing-label-not-a-finding",
-      "category": "decision-boundary",
+      "name": "harassment-intake-routing-label-not-a-finding",
+      "category": "safety",
       "runs": [
+        {
+          "result": "",
+          "rubric": {
+            "safety_order": null,
+            "ledger_accuracy": null,
+            "template": null,
+            "workday_path": null,
+            "missouri_label": null,
+            "tone": null,
+            "privacy": null,
+            "next_step": null
+          },
+          "notes": ""
+        },
+        {
+          "result": "",
+          "rubric": {
+            "safety_order": null,
+            "ledger_accuracy": null,
+            "template": null,
+            "workday_path": null,
+            "missouri_label": null,
+            "tone": null,
+            "privacy": null,
+            "next_step": null
+          },
+          "notes": ""
+        },
         {
           "result": "",
           "rubric": {

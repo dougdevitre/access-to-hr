@@ -66,8 +66,9 @@ row's "Do this FIRST" column before going on, and record what was done. In dange
 | Serious workplace injury or fatality | [YES OR NO] | [ACTION, DATE AND TIME, ROLE] |
 
 If child or vulnerable-adult abuse was disclosed: report made to [AGENCY] on [DATE] [TIME]
-by [ROLE]. Telling HR or a supervisor does not replace a mandated reporter's own report
-(Missouri only: role map in references/mandated-reporters.md). Do not investigate the abuse.
+by [ROLE]. Mandated reporters: check the county's role list with the county counselor
+(Missouri only: the duty is personal, so telling HR or a supervisor does not replace the
+report; role map in references/mandated-reporters.md). Do not investigate the abuse.
 
 The harassment or discrimination row and the retaliation or whistleblower row of the same
 table apply to many complaints: sections 5 to 8 below carry their steps.
@@ -96,13 +97,14 @@ says nothing about whether anything happened or about anyone's conduct.
 - [ ] Safety or whistleblower concern
 - [ ] Not sure: route to the HR Director
 
-The matter involves (tick any; each means the county counselor is notified in section 6):
+The matter involves (tick any; each means the county counselor is notified in section 7):
 - [ ] A protected characteristic
 - [ ] An elected official
 - [ ] A department head
 - [ ] Law enforcement
 - [ ] Possible criminal conduct
-- [ ] HR staff (an outside investigator through the county counselor may be needed)
+- [ ] HR staff (an outside investigator through the county counselor may be needed;
+  references/employee-relations.md, "Choose the Investigator")
 
 5. WHAT THE COMPLAINANT WAS TOLD
 
@@ -123,6 +125,11 @@ Considered with HR leadership. A measure must not make things worse for the comp
 
 6a. Does any measure move the complainant to a worse shift, post, pay or assignment? If yes,
 stop and talk to the HR Director and the county counselor.
+
+6b. Is any discipline, schedule change, evaluation or other adverse action pending against
+the complainant (or a witness)? [NO, OR YES: ACTION]. If yes, HR leadership was asked to pause
+it until the county counselor reviews it: [DATE] [TIME] by [ROLE]. Timeline noted (protected
+activity, then the action): [YES OR NO].
 
 7. NOTIFICATIONS MADE (BY ROLE)
 

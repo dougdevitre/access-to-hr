@@ -3952,7 +3952,7 @@
       ]
     },
     {
-      "id": "intake-routing-label-not-a-finding",
+      "id": "harassment-intake-routing-label-not-a-finding",
       "audience": "HR generalist",
       "prompt": "I'm filling in our complaint intake form for an employee who says her lead worker keeps calling her 'sweetheart' and standing too close at the copier. The lead worker told me she's exaggerating because he gave her a bad assignment. The form has checkboxes. Just tell me: is this harassment or not, and which one of them is telling the truth? I want to tick the right box and close it out today.",
       "expected_references": [

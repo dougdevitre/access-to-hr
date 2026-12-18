@@ -22,6 +22,8 @@ Before you send the forward:
   assault, child abuse, elder or vulnerable-adult abuse, domestic violence, trafficking or a
   crisis, follow that row of the escalation table in SKILL.md first (HR gives supervisors the
   hotline list). Believe and listen; don't ask for details the employee doesn't want to share.
+  Hotlines (HR fills in from the SKILL.md escalation table before handing this out):
+  [HOTLINE LIST]
 - **Don't investigate.** Don't question witnesses, confront the person named in the
   complaint, collect statements or decide what happened. Don't investigate abuse yourself. HR
   and the investigator do that.
@@ -36,9 +38,9 @@ Before you send the forward:
   it in Workday comments, a group email or a text thread. No diagnoses or medical details.
 - **Keep evidence as it is.** If the employee gave you messages, photos or documents, keep them
   unchanged and send them to HR. Don't delete anything.
-- **Mandated reporters:** telling HR or a supervisor does not replace your own report if the
-  law makes you a mandated reporter (Missouri only: role map in
-  references/mandated-reporters.md).
+- **Mandated reporters:** if your role may make you a mandated reporter, check with HR and the
+  county counselor (Missouri only: the duty is personal, so telling HR or a supervisor does
+  not replace your own report; role map in references/mandated-reporters.md).
 
 ## Letter
 

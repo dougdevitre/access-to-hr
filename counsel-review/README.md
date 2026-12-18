@@ -143,7 +143,7 @@ items.csv is sorted in this order.
 
 **Complaint intake form — Notes for HR**
 
-- `Q-a7cdfb122b` [templates/complaint-intake-form.md:203](../templates/complaint-intake-form.md#L203) — What may be closed is the county counselor's call; for a Missouri county, also states/missouri.md and the Documentation note in references/employee-relations.md.
+- `Q-a7cdfb122b` [templates/complaint-intake-form.md:210](../templates/complaint-intake-form.md#L210) — What may be closed is the county counselor's call; for a Missouri county, also states/missouri.md and the Documentation note in references/employee-relations.md.
 
 **Emergency management hr — Voluntary Emergency Response Leave**
 
@@ -522,8 +522,8 @@ items.csv is sorted in this order.
 
 **Complaint intake form — Notes for HR**
 
-- `L-a9b7b8a05a` [templates/complaint-intake-form.md:175](../templates/complaint-intake-form.md#L175) — the county's case-numbering convention, if any, and whether an ER case log or a Workday case object assigns the ID.
-- `L-c25d5aafcc` [templates/complaint-intake-form.md:184](../templates/complaint-intake-form.md#L184) — which received time starts the count, and the county's holiday calendar.
+- `L-a9b7b8a05a` [templates/complaint-intake-form.md:182](../templates/complaint-intake-form.md#L182) — the county's case-numbering convention, if any, and whether an ER case log or a Workday case object assigns the ID.
+- `L-c25d5aafcc` [templates/complaint-intake-form.md:191](../templates/complaint-intake-form.md#L191) — which received time starts the count, and the county's holiday calendar.
 
 **Death in service — Step 2 — Workday and Payroll**
 
