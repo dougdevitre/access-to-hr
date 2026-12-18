@@ -4187,28 +4187,11 @@
       "cycle": "volatile-180"
     },
     {
-      "id": "sec125-30-day",
-      "claim": "A Section 125 life-event election window of 30 days is common plan-design practice; no DOL source states it.",
-      "value": "commonly 30 days",
-      "match": [
-        "commonly 30 days"
-      ],
-      "source": "https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/faqs/hipaa-compliance-faqs.pdf",
-      "jurisdiction": "practice",
-      "verified_on": "2026-12-18",
-      "files": [
-        "references/benefits.md"
-      ],
-      "recheck_on": "2027-05-15",
-      "cycle": "topic-rotation",
-      "verification_note": "Read the DOL EBSA FAQs on HIPAA Portability and Nondiscrimination Requirements for Employers and Advisers with pdftotext 2026-12-18 (the earlier URL .../ebsa/.../faqs/hipaa-compliance.pdf redirects to this one). The FAQ does not mention Section 125 or cafeteria plans, so it does not support a Section 125 window; \"commonly 30 days\" stays labelled plan-design practice in a [CHECK LOCALLY] marker. The HIPAA special enrollment floors it does state are ledgered separately as hipaa-special-enrollment-30-60."
-    },
-    {
       "id": "hipaa-special-enrollment-30-60",
       "claim": "HIPAA special enrollment: a group health plan must allow at least 30 days to request coverage after a marriage, birth, adoption or placement for adoption, or loss of other coverage, and at least 60 days after losing Medicaid or CHIP eligibility or becoming eligible for state premium assistance.",
       "value": "at least 30 days to request coverage",
       "match": [
-        "The 30 days is plan-design practice, not a DOL figure. For group health coverage, HIPAA special enrollment sets a floor: the plan must allow at least 30 days to request coverage after a marriage, birth, adoption or placement for adoption, or loss of other coverage, and at least 60 days after losing Medicaid or CHIP eligibility"
+        "For group health coverage, HIPAA special enrollment sets a floor: the plan must allow at least 30 days to request coverage after a marriage, birth, adoption or placement for adoption, or loss of other coverage, and at least 60 days after losing Medicaid or CHIP eligibility"
       ],
       "source": "https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/faqs/hipaa-compliance-faqs.pdf",
       "jurisdiction": "US",
@@ -4218,7 +4201,7 @@
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation",
-      "verification_note": "The ledger's earlier URL (.../ebsa/.../faqs/hipaa-compliance.pdf) redirects to this one; read with pdftotext 2026-12-18. DOL EBSA, FAQs on HIPAA Portability and Nondiscrimination Requirements for Employers and Advisers, Q8: \"The plan has to provide at least 30 days for the employee or dependent to request coverage after the loss of other coverage or termination of employer contributions.\" Q9: \"The plan has to provide at least 30 days for the employee or dependents to request coverage after the occurrence of one of these events.\" Q10: \"The plan must provide at least 60 days for the employee or dependent to request coverage after the employee or dependent loses eligibility for coverage or becomes eligible for premium assistance.\" The FAQ does not mention Section 125 or cafeteria plans; the Section 125 \"commonly 30 days\" figure is the separate practice fact sec125-30-day."
+      "verification_note": "The ledger's earlier URL (.../ebsa/.../faqs/hipaa-compliance.pdf) redirects to this one; read with pdftotext 2026-12-18. DOL EBSA, FAQs on HIPAA Portability and Nondiscrimination Requirements for Employers and Advisers, Q8: \"The plan has to provide at least 30 days for the employee or dependent to request coverage after the loss of other coverage or termination of employer contributions.\" Q9: \"The plan has to provide at least 30 days for the employee or dependents to request coverage after the occurrence of one of these events.\" Q10: \"The plan must provide at least 60 days for the employee or dependent to request coverage after the employee or dependent loses eligibility for coverage or becomes eligible for premium assistance.\" The FAQ does not mention Section 125 or cafeteria plans. The former practice fact sec125-30-day (\"commonly 30 days\") was retired 2026-12-18 (backlog #46): references/benefits.md now points to the Section 125 plan document for the window and states no typical figure."
     },
     {
       "id": "hipaa-self-funded",
@@ -9180,6 +9163,44 @@
         "20"
       ],
       "anchor_skip_reason": "The under-20-employee exception is stated in the claim for accuracy; the file line ledgered here names only the statute, not the exception."
+    },
+    {
+      "id": "cobra-phsa-employee-notice-60-300bb-6",
+      "claim": "Under the Public Health Service Act continuation coverage rules for state and local government plans, each covered employee or qualified beneficiary is responsible for notifying the plan administrator of a divorce or legal separation, or of a dependent child ceasing to be a dependent child, within 60 days after the date of the qualifying event (42 U.S.C. 300bb-6(3)). The employer must notify the plan administrator of the employee's death, termination or reduction of hours, or Medicare entitlement (42 U.S.C. 300bb-6(2)).",
+      "value": "within 60 days after the date of the qualifying event (42 U.S.C. 300bb-6(3))",
+      "match": [
+        "The employee or the qualified beneficiary must notify the plan administrator of a divorce or legal separation, or of a dependent child ceasing to be a dependent child, within 60 days after the date of the qualifying event (42 U.S.C. 300bb-6(3)).",
+        "For the employee's death, termination or reduction of hours, or Medicare entitlement, the county as employer notifies the plan administrator (42 U.S.C. 300bb-6(2);"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/benefits.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 42 U.S.C. 300bb-6 (U.S. Code 2024 edition, govinfo, read 2026-12-18): \"In accordance with regulations prescribed by the Secretary— ... (2) the employer of an employee under a plan must notify the plan administrator of a qualifying event described in paragraph (1), (2), or (4) of section 300bb–3 of this title within 30 days of the date of the qualifying event, (3) each covered employee or qualified beneficiary is responsible for notifying the plan administrator of the occurrence of any qualifying event described in paragraph (3) or (5) of section 300bb–3 of this title within 60 days after the date of the qualifying event\". 42 U.S.C. 300bb-3: \"(3) The divorce or legal separation of the covered employee from the employee's spouse.\" \"(5) A dependent child ceasing to be a dependent child under the generally applicable requirements of the plan.\" Added for the Life Events guide (backlog #46). 300bb-3: \"(1) The death of the covered employee.\" \"(2) The termination (other than by reason of such employee's gross misconduct), or reduction of hours, of the covered employee's employment.\" \"(4) The covered employee becoming entitled to benefits under title XVIII of the Social Security Act\". Re-read 2026-12-18 for the employer-notice sentence in Note B (review of backlog #46)."
+    },
+    {
+      "id": "cobra-phsa-qualified-beneficiary-300bb-8",
+      "claim": "Under 42 U.S.C. 300bb-8(3), a qualified beneficiary is an individual who, on the day before the qualifying event, is a beneficiary under the plan as the spouse or a dependent child of the covered employee; for a termination or reduction of hours, the covered employee is also a qualified beneficiary. A child born to or placed for adoption with the covered employee during the period of continuation coverage is also a qualified beneficiary; an event is a qualifying event only if it would result in the loss of coverage of a qualified beneficiary (42 U.S.C. 300bb-3).",
+      "value": "(42 U.S.C. 300bb-8(3))",
+      "match": [
+        "A qualified beneficiary is a spouse or dependent child who, on the day before the qualifying event, is covered under the plan; for termination or reduction of hours, the covered employee is also a qualified beneficiary (42 U.S.C. 300bb-8(3)).",
+        "An event counts only if it would result in the loss of coverage of a qualified beneficiary (42 U.S.C. 300bb-3).",
+        "A child born to or placed for adoption with the covered employee during the period of continuation coverage is also a qualified beneficiary (42 U.S.C. 300bb-8(3)(A)).",
+        "when the ex-spouse was covered the day before and the plan ends their coverage"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/benefits.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 42 U.S.C. 300bb-8(3) (U.S. Code 2024 edition, govinfo, read 2026-12-18): \"(A) In general The term \"qualified beneficiary\" means, with respect to a covered employee under a group health plan, any other individual who, on the day before the qualifying event for that employee, is a beneficiary under the plan— (i) as the spouse of the covered employee, or (ii) as the dependent child of the employee. ... (B) Special rule for terminations and reduced employment In the case of a qualifying event described in section 300bb–3(2) of this title, the term \"qualified beneficiary\" includes the covered employee.\" Added for the Life Events guide (backlog #46). Also verbatim, 300bb-8(3)(A): \"Such term shall also include a child who is born to or placed for adoption with the covered employee during the period of continuation coverage under this subchapter.\" 42 U.S.C. 300bb-3: \"the term \"qualifying event\" means, with respect to any covered employee, any of the following events which, but for the continuation coverage required under this subchapter, would result in the loss of coverage of a qualified beneficiary\". Re-read 2026-12-18 (review of backlog #46)."
     },
     {
       "id": "aca-ale-definition-4980h-1a4",

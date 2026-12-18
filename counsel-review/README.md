@@ -16,26 +16,26 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-299 items.
+308 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
 | OPEN QUESTION | 82 | County counselor |
 | VERIFY | 37 | Counsel or HR (source check) |
-| CHECK LOCALLY | 180 | County HR / policy owner |
+| CHECK LOCALLY | 189 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | Missouri (MO) | 54 | 11 | 0 | 65 |
 | Federal (US) | 7 | 10 | 0 | 17 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 180 | 180 |
+| County policy | 0 | 0 | 189 | 189 |
 | Jurisdiction unclear | 20 | 5 | 0 | 25 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | [SKILL.md](../SKILL.md) | 1 | 0 | 0 | 1 |
-| [references/benefits.md](../references/benefits.md) | 0 | 0 | 9 | 9 |
+| [references/benefits.md](../references/benefits.md) | 0 | 0 | 18 | 18 |
 | [references/compensation.md](../references/compensation.md) | 1 | 0 | 20 | 21 |
 | [references/compliance.md](../references/compliance.md) | 1 | 0 | 0 | 1 |
 | [references/death-in-service.md](../references/death-in-service.md) | 0 | 1 | 4 | 5 |
@@ -572,9 +572,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (180)
+### CHECK LOCALLY (189)
 
-#### CHECK LOCALLY — County policy (180)
+#### CHECK LOCALLY — County policy (189)
 
 **Background check individualized assessment — Notes for HR**
 
@@ -586,15 +586,30 @@ items.csv is sorted in this order.
 
 **Benefits — Benefits Data Privacy**
 
-- `L-e9ae8a0dda` [references/benefits.md:298](../references/benefits.md#L298) — county plan's HIPAA status with benefits counsel
+- `L-e9ae8a0dda` [references/benefits.md:404](../references/benefits.md#L404) — county plan's HIPAA status with benefits counsel
 
 **Benefits — Carrier File Reconciliation (Before the First File)**
 
-- `L-1b1f5007ac` [references/benefits.md:255](../references/benefits.md#L255) — reconciliation cadence agreed with each carrier
+- `L-1b1f5007ac` [references/benefits.md:256](../references/benefits.md#L256) — reconciliation cadence agreed with each carrier
+
+**Benefits — Denials and Late Requests**
+
+- `L-ce19bfb1c0` [references/benefits.md:371](../references/benefits.md#L371) — appeal or claims review route and deadline in the plan document or carrier contract
 
 **Benefits — Life Events**
 
-- `L-4e75014c19` [references/benefits.md:265](../references/benefits.md#L265) — window length in your Section 125 plan document — commonly 30 days
+- `L-d35a62b4ae` [references/benefits.md:271](../references/benefits.md#L271) — the life event request window for each event type in the Section 125 plan document and each plan, and the date it counts from
+- `L-c077f5de86` [references/benefits.md:274](../references/benefits.md#L274) — permitted election change rules in the Section 125 plan document; ask benefits counsel how they apply
+- `L-f2409147f8` [references/benefits.md:276](../references/benefits.md#L276) — whether the plan allows any late life event request, and on what terms
+- `L-79bcc14a91` [references/benefits.md:282](../references/benefits.md#L282) — whether dependent verification documents are kept in Workday, with the carrier or with a verification vendor
+
+**Benefits — Life Events by Type**
+
+- `L-953006f195` [references/benefits.md:289](../references/benefits.md#L289) — life event type names and approval steps in the county's Workday tenant
+- `L-4ba3eac645` [references/benefits.md:291](../references/benefits.md#L291) — when a life event change reaches the paycheck, and the cutoff for each pay period
+- `L-e8d3a6a705` [references/benefits.md:303](../references/benefits.md#L303) — dependent age limit and the date coverage ends in each plan document
+- `L-c51ea7d5f9` [references/benefits.md:305](../references/benefits.md#L305) — premium payment during unpaid leave and on return
+- `L-0455657609` [references/benefits.md:306](../references/benefits.md#L306) — the plan's window for Medicaid or CHIP events
 
 **Benefits — OE Launch and Close Runbook**
 

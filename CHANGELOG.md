@@ -5,6 +5,39 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Life event processing guide by event type (backlog #46)
+- **Rewrote** "Life Events" in references/benefits.md (heading kept). The intro says who
+  decides: the request window, accepted documents, effective dates, deduction timing and
+  dependent eligibility come from the county's plan documents, Section 125 cafeteria plan
+  document, carrier contracts and MOU. The window now points to the Section 125 plan document
+  (`[CHECK LOCALLY]`) instead of a typical "30 days"; the HIPAA special enrollment floor
+  sentence and its private-plan caveat are kept. Late requests usually wait for open enrollment
+  unless the plan says otherwise (`[CHECK LOCALLY]`). Documents are stored with benefits
+  records, not the personnel file.
+- **Life Events by Type**: a table for marriage; divorce or legal separation; birth, adoption
+  or placement; loss and gain of other coverage; dependent death; a dependent ceasing to be a
+  dependent under the plan's rules; employee status changes (full-time to part-time, reduced
+  hours, unpaid leave and return); and loss of Medicaid or CHIP eligibility. Columns: documents
+  (examples; the plan decides), Workday (Change Benefits; event type names `[CHECK LOCALLY]`),
+  whether COBRA is triggered, beneficiary update reminder, deduction timing (plan and payroll
+  calendar, `[CHECK LOCALLY]`) and HR checks. Notes on who is a COBRA qualified beneficiary, who
+  gives notice, and the beneficiary reminder (employee designates; HR never changes a
+  designation; Missouri: LAGERS designations are filed with LAGERS).
+- **Processing Steps** (submit, document review, approve or deny with a reason, effective date,
+  next-payroll deduction check, carrier file via "Carrier File Reconciliation", COBRA notice
+  route, records) and **Denials and Late Requests** (neutral written reason; appeal or claims
+  route per the plan document, `[CHECK LOCALLY]`). The OE runbook's late-requests step links to
+  it.
+- **Ledger**: new US facts `cobra-phsa-employee-notice-60-300bb-6` (the covered employee or
+  qualified beneficiary notifies the plan administrator of a divorce, legal separation or a
+  dependent child ceasing to be a dependent within 60 days, 42 U.S.C. 300bb-6(3)) and
+  `cobra-phsa-qualified-beneficiary-300bb-8` (42 U.S.C. 300bb-8(3)), read on govinfo
+  2026-12-18. Retired the practice fact `sec125-30-day` ("commonly 30 days"), which the
+  skill no longer states; `hipaa-special-enrollment-30-60` now matches the kept floor sentence.
+- **New evals**: `life-event-divorce-reported-late-drop-ex-spouse` (hr-process) and
+  `life-event-newborn-request-after-plan-window` (facts-and-gaps), with matching
+  evals/cases.json entries.
+
 ### Open enrollment test matrix, launch runbook and carrier reconciliation (backlog #45)
 - **Expanded** "Open Enrollment" in references/benefits.md (Timeline and Common OE Errors kept,
   figures unchanged; their rows now point to the new parts). It opens with who decides: plan
