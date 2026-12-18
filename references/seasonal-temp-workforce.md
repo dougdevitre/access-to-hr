@@ -250,6 +250,11 @@ withholding):
   https://www.irs.gov/pub/irs-pdf/p963.pdf
 - Missouri: state withholding applies to "wages" as defined in IRC 3401(a) (RSMo 143.191.2). The IRS says election worker pay isn't subject to income tax withholding "under IRC Section 3401(a)" (IRS election worker page); ask DOR or the tax advisor how that interacts with the Missouri rule. Missouri DOR's withholding pages give no separate rule for election workers, so confirm the state treatment with DOR or the county's tax advisor before setting up the pay component
 
+### Unemployment Insurance (Missouri)
+
+- Missouri RSMo 288.034.7 makes service for a political subdivision "employment" under the Missouri unemployment law when it is excluded from employment under the Federal Unemployment Tax Act by Section 3306(c)(7) of that act and is not excluded by RSMo 288.034.9. The government-service exclusions in Missouri RSMo 288.034.9(3) are: an elected official; a member of a legislative body or of the judiciary; a member of the state National Guard or Air National Guard; an employee serving on a temporary basis in case of fire, storm, snow, earthquake, flood or similar emergency; and certain policy-making or advisory positions. That list names no exclusion for election workers.
+- Whether a poll worker's pay counts toward a claim, and whether the worker is eligible, is decided by the Missouri Division of Employment Security (DES). Don't tell poll workers they can't file. Posting duties and claim-response deadlines are in references/offboarding-separation.md.
+
 ### Workday Options for Election Workers
 
 Given the special tax treatment and low volume, many counties process election workers
@@ -365,6 +370,7 @@ Checked 2026-12-17.
 - Missouri DOLIR, Work Certificates and Work Permits (school-term and non-school-term certificates for ages 14 and 15), read 2026-12-17: https://labor.mo.gov/dls/youth-employment/work-certificates-permits
 - DOL WHD, Employment of Workers with Disabilities (Section 14(c); December 23, 2024 proposed rule, withdrawn by Federal Register notice of July 7, 2025), read 2026-12-17: https://www.dol.gov/agencies/whd/workers-with-disabilities
 - Missouri RSMo 287.020 (workers' compensation definitions; minors), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.020
+- Missouri RSMo 288.034 (unemployment law: employment defined; government-service exclusions), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=288.034
 - IRS Publication 15 (2027), election workers and W-2 threshold: https://www.irs.gov/publications/p15
 - IRS Publication 15 (2026): https://www.irs.gov/pub/irs-prior/p15--2026.pdf
 - Missouri RSMo 294.011 (child labor definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=294.011

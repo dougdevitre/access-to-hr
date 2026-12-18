@@ -9396,6 +9396,492 @@
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation"
+    },
+    {
+      "id": "mo-cerf-coverage-50-1000",
+      "claim": "Missouri CERF covers every county except first classification charter counties and any city not within a county (RSMo 50.1000(5)); an \"employee\" is a county elective or appointive officer or employee hired and fired by the county (or by the circuit court in a first class noncharter county not participating in LAGERS), paid directly from county funds, whose position requires at least 1,000 hours of duties per year, excluding prosecuting attorneys covered by RSMo 56.800-56.840, circuit clerks and deputy circuit clerks in the state system, and sheriffs covered by RSMo 57.949-57.997 (RSMo 50.1000(8)). LAGERS members can also be CERF members, with a different contribution and benefit (RSMo 50.1040.2, 50.1060.2).",
+      "value": "at least 1,000 hours of duties per year",
+      "match": [
+        "CERF covers every county except counties of the first classification with a charter form of government and any city not within a county (RSMo 50.1000(5))",
+        "whose position requires at least 1,000 hours of duties per year; county prosecuting attorneys covered by the prosecuting attorneys' system, circuit clerks and deputy circuit clerks in the state retirement system, and sheriffs covered by the sheriffs' system are excluded (RSMo 50.1000(8))",
+        "LAGERS members can also be CERF members, with a different contribution and benefit (RSMo 50.1040.2, 50.1060.2)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=50.1000",
+      "verification_note": "Verbatim, RSMo 50.1000 (effective 28 Aug 2001), read 2026-12-18: (5) \"\"County\" , each county in the state, except any city not within a county and counties of the first classification with a charter form of government\"; (8) \"\"Employee\" , any county elective or appointive officer or employee who is hired and fired by the county or by the circuit court located in a county of the first classification without a charter form of government which is not participating in LAGERS ... who is compensated directly from county funds, and whose position requires the actual performance of duties during not less than one thousand hours per year, except county prosecuting attorneys covered pursuant to sections 56.800 to 56.840, circuit clerks and deputy circuit clerks covered under the Missouri state retirement system and county sheriffs covered pursuant to sections 57.949 to 57.997\". RSMo 50.1040.2 (version effective 11 Jul 2002): \"A member who is not a member of LAGERS shall be subject to a payroll deduction equal to two percent\"; RSMo 50.1060.2: \"The normal annuity of a retired member who is also a member of LAGERS shall be sixty-six and two-thirds percent of the normal annuity\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-cerf-contributions-50-1040",
+      "claim": "Missouri CERF: a member who is not a LAGERS member has a payroll deduction of 2% of compensation (RSMo 50.1040.2); for employees hired or rehired on or after February 25, 2002, the county deposits 4% of compensation each payroll period, from county funds or, at the county's election, through an additional payroll deduction of up to 4% (RSMo 50.1020.6, 50.1040.2); the county clerk makes the deductions and the treasurer transmits them monthly (RSMo 50.1020.5).",
+      "value": "payroll deduction of 2% of compensation (RSMo 50.1040.2)",
+      "match": [
+        "a member who is not a LAGERS member has a payroll deduction of 2% of compensation (RSMo 50.1040.2)",
+        "the county deposits 4% of compensation each payroll period, from county funds or, at the county's election, through an additional payroll deduction of up to 4% (RSMo 50.1020.6, 50.1040.2)",
+        "The county clerk makes the deductions and the county treasurer sends them to CERF monthly (RSMo 50.1020.5)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=50.1040",
+      "verification_note": "Verbatim, RSMo 50.1040.2 (version effective 11 Jul 2002, titled 'Membership in system — payroll deduction for nonLAGERS members'; one fetch of the same URL on 2026-12-18 returned an older 1994 text titled 'Normal annuity, qualifications', so confirm the version shown), read 2026-12-18: \"A member who is not a member of LAGERS shall be subject to a payroll deduction equal to two percent of the member's compensation. In addition, in order to meet the deposit required by subsection 6 of section 50.1020, a county may, in its discretion, subject any member, including a member of LAGERS, hired or rehired by that county on or after February 25, 2002, to an additional payroll deduction not to exceed four percent of the member's compensation.\" RSMo 50.1020.6 (https://revisor.mo.gov/main/OneSection.aspx?section=50.1020): \"... an amount equal to four percent of the compensation paid in such payroll period to each employee hired or rehired by that county on or after February 25, 2002. Such deposit shall be paid out of the county funds or, at the county's election, in whole or in part through payroll deduction\"; 50.1020.5: \"Each county clerk ... shall make the payroll deductions mandated pursuant to subsection 2 or 3 of section 50.1040, and the county treasurer shall transmit these moneys monthly to the board\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-cerf-vesting-8-years-50-1140",
+      "claim": "Missouri CERF: a member who terminates employment with less than 8 years of creditable service forfeits all rights in the fund, including accrued creditable service, but may receive a refund of contributions (RSMo 50.1140.1); a member who ceases to be a member before vesting is paid the accumulated contributions on written application to the board (RSMo 50.1140.3); a member who terminates with at least 8 years of creditable service is entitled to an annuity (RSMo 50.1140.2).",
+      "value": "less than 8 years of creditable service",
+      "match": [
+        "a member who leaves with less than 8 years of creditable service forfeits all rights in the fund, including accrued creditable service, but may receive a refund of contributions (RSMo 50.1140.1)",
+        "is paid the accumulated contributions in the members' deposit fund (RSMo 50.1140.3)",
+        "A member who leaves with at least 8 years of creditable service is entitled to an annuity (RSMo 50.1140.2)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=50.1140",
+      "verification_note": "Verbatim, RSMo 50.1140 (effective 28 Aug 2012), read 2026-12-18: 1 \"Upon termination of employment, any member with less than eight years of creditable service shall forfeit all rights in the fund, including the member's accrued creditable service as of the date of the member's termination of employment, but may receive any refund of contributions to which the member is entitled\"; 2 \"A member who terminates employment with at least eight years of creditable service shall be entitled to an annuity from the fund\"; 3 \"In the event a member ceases to be a member other than by death before the date the member becomes vested in the system, the member shall be paid, upon his or her written application filed with the board, the member's accumulated contributions standing to his or her credit in the members' deposit fund.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-pacars-member-56-805",
+      "claim": "Missouri prosecuting attorneys and circuit attorneys' retirement system: \"Employee\" means an elected or appointed prosecuting attorney or circuit attorney who is employed by a county or a city not within a county (RSMo 56.805(8)).",
+      "value": "RSMo 56.805(8)",
+      "match": [
+        "\"an elected or appointed prosecuting attorney or circuit attorney who is employed by a county or a city not within a county\" (RSMo 56.805(8))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=56.805",
+      "verification_note": "Verbatim, RSMo 56.805(8) (effective 28 Aug 2018), read 2026-12-18: \"\"Employee\" , an elected or appointed prosecuting attorney or circuit attorney who is employed by a county or a city not within a county\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-pacars-county-payment-56-807-5",
+      "claim": "Missouri: each county treasurer pays the prosecuting attorneys and circuit attorneys' retirement system a monthly amount from county general revenue, set by county class (RSMo 56.807.5(1)) and, beginning August 28, 2015, adjusted by the system's funding ratio (RSMo 56.807.5(2)).",
+      "value": "RSMo 56.807.5",
+      "match": [
+        "set by county class and adjusted by the system's funding ratio (RSMo 56.807.5)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=56.807",
+      "verification_note": "Verbatim, RSMo 56.807.5 (effective 28 Aug 2018), read 2026-12-18: \"(1) Beginning August 28, 2003, each county treasurer shall pay to the system the following amounts to be drawn from the general revenues of the county\" (by classification); \"(2) Beginning August 28, 2015, the county contribution set forth in paragraphs (a) to (c) of subdivision (1) of this subsection shall be adjusted in accordance with the following schedule based upon the prosecuting attorneys and circuit attorneys' retirement system's\" funding ratio.",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-pacars-member-contribution-56-807-10",
+      "claim": "Missouri: prosecuting attorney and circuit attorney members who on vesting and retiring are eligible for a normal annuity equal to 50% of final average compensation contribute 4% of gross salary beginning January 1, 2020; the county treasurer deducts it from the prosecuting attorney's or circuit attorney's gross salary and transmits it at least monthly (RSMo 56.807.10).",
+      "value": "contribute 4% of gross salary",
+      "match": [
+        "eligible for a normal annuity equal to 50% of final average compensation contribute 4% of gross salary from January 1, 2020; the county treasurer deducts it from the prosecuting attorney's or circuit attorney's gross salary and sends it to the system at least monthly (RSMo 56.807.10)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=56.807",
+      "verification_note": "Verbatim, RSMo 56.807.10 (effective 28 Aug 2018), read 2026-12-18: \"Beginning January 1, 2019, all members, who upon vesting and retiring are eligible to receive a normal annuity equal to fifty percent of the final average compensation, shall, as a condition of participation, contribute two percent of their gross salary to the fund. Beginning on January 1, 2020, each such member shall contribute four percent of the member's gross salary to the fund. Each county treasurer shall deduct the appropriate amount from the gross salary of the prosecuting attorney or circuit attorney and, at least monthly, shall transmit the sum\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-pacars-vesting-12-years-56-840",
+      "claim": "Missouri prosecuting attorneys and circuit attorneys' retirement system: employees with at least 12 years of creditable service have vested rights (RSMo 56.840.1); a nonvested member who separates receives a lump sum equal to the member's total contributions without interest (RSMo 56.807.11).",
+      "value": "at least 12 years of creditable service",
+      "match": [
+        "employees with at least 12 years of creditable service have vested rights (RSMo 56.840.1)",
+        "A nonvested member who leaves receives a lump sum equal to the member's total contributions, without interest (RSMo 56.807.11)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=56.840",
+      "verification_note": "Verbatim, RSMo 56.840.1 (effective 28 Aug 2018), read 2026-12-18: \"employees with at least twelve years of creditable service shall have vested rights and upon reaching the required age shall be entitled to retirement benefits.\" RSMo 56.807.11 (https://revisor.mo.gov/main/OneSection.aspx?section=56.807): \"Upon separation from the system, a nonvested member shall receive a lump sum payment equal to the total contribution of the member without interest or other increases in value.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-recorder-deputies-59-257",
+      "claim": "Missouri recorder of deeds deputies: where the recorder is separate from the circuit clerk, the recorder appoints deputies with the approval of the county commission and fixes their salaries with the commission's approval (RSMo 59.257; second class counties, RSMo 59.290); in first class noncharter counties the recorder appoints deputies and may set their compensation within the commission's allocations (RSMo 59.270); where the circuit clerk is ex officio recorder, deputy recorders are approved by the circuit judge (RSMo 59.300).",
+      "value": "RSMo 59.257",
+      "match": [
+        "\"with the approval of the county commission\", deems necessary, and the deputies \"receive the salaries that are fixed by the recorder of deeds, with the approval of the county commission\" (RSMo 59.257; second class counties, RSMo 59.290)",
+        "\"may set their compensation within the limits of the allocations made for that purpose by the county commission\" (RSMo 59.270)",
+        "deputy recorders are approved by the circuit judge (RSMo 59.300)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=59.257",
+      "verification_note": "Verbatim, read 2026-12-18. RSMo 59.257 (effective 1 Jul 2001): \"The recorder of deeds in counties wherein there is a separate circuit clerk and recorder is entitled to appoint the deputies that the recorder of deeds, with the approval of the county commission, deems necessary ... The deputies appointed pursuant to this section shall receive the salaries that are fixed by the recorder of deeds, with the approval of the county commission, from the general revenue of the county.\" RSMo 59.290 (second class counties; https://revisor.mo.gov/main/OneSection.aspx?section=59.290): same appointment and salary language. RSMo 59.270 (https://revisor.mo.gov/main/OneSection.aspx?section=59.270): \"The recorder of deeds of all counties of the first class not having a charter form of government shall appoint such assistants and deputies as he deems necessary ... and may set their compensation within the limits of the allocations made for that purpose by the county commission.\" RSMo 59.300 (https://revisor.mo.gov/main/OneSection.aspx?section=59.300): \"The circuit clerk and recorder in counties wherein the offices are combined, as recorder of the county, may appoint in writing one or more deputies, to be approved by the circuit judge of the circuit court\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-assessor-deputies-137-715",
+      "claim": "Missouri: each county assessor, subject to the approval of the governing body of the county, appoints the clerks and deputies the assessor deems necessary (RSMo 137.715); their salaries are paid from the assessment fund (RSMo 137.725). The Revisor's annotation to 137.715 cites State ex rel. Lack v. Melton, 692 S.W.2d 302 (Mo. banc 1985): the assessor makes the final decision on who is employed in the office, rather than the commission approving each hire.",
+      "value": "RSMo 137.715",
+      "match": [
+        "appoints the clerks and deputies the assessor deems necessary (RSMo 137.715), and their salaries are paid from the assessment fund (RSMo 137.725)",
+        "State ex rel. Lack v. Melton, 692 S.W.2d 302 (Mo. banc 1985): the assessor makes the final decision on who is employed in the office"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=137.715",
+      "verification_note": "Verbatim, RSMo 137.715 (effective 28 Aug 1980), read 2026-12-18: \"Each county assessor shall, subject to the approval of the governing body of the county, appoint the additional clerks and deputies that he or she deems necessary for the prompt and proper discharge of the duties of his office.\" Revisor annotation: \"(1985) Held that the county assessor makes the final decision concerning who is employed in his office, rather than requiring the county commission to specifically approve each person hired. State ex rel. Lack v. Melton, 692 S.W.2d 302 (Mo. en banc.)\" RSMo 137.725 (https://revisor.mo.gov/main/OneSection.aspx?section=137.725): \"The salary of the assessor, the clerks, deputies, employees and all costs and expenses of the assessor shall be paid monthly or semimonthly by the county from the assessment fund\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-mental-injury-287-120-8",
+      "claim": "Missouri WC: mental injury resulting from work-related stress does not arise out of and in the course of the employment unless the stress is shown to be work related and extraordinary and unusual, measured by objective standards and actual events (RSMo 287.120.8); a mental injury resulting from good-faith disciplinary action, work evaluation, job transfer, layoff, demotion, termination or similar action does not qualify (RSMo 287.120.9).",
+      "value": "RSMo 287.120.8",
+      "match": [
+        "\"by objective standards and actual events\" (RSMo 287.120.8)",
+        "or similar action taken in good faith by the employer does not qualify (RSMo 287.120.9)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.120",
+      "verification_note": "Verbatim, RSMo 287.120 (effective 28 Aug 2017), read 2026-12-18: 8 \"Mental injury resulting from work-related stress does not arise out of and in the course of the employment, unless it is demonstrated that the stress is work related and was extraordinary and unusual. The amount of work stress shall be measured by objective standards and actual events.\" 9 \"A mental injury is not considered to arise out of and in the course of the employment if it resulted from any disciplinary action, work evaluation, job transfer, layoff, demotion, termination or any similar action taken in good faith by the employer.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-ptsd-first-responder-287-067-9",
+      "claim": "Missouri WC: PTSD (DSM-5) is a compensable occupational disease when diagnosed in a first responder as defined in RSMo 67.145 (RSMo 287.067.9(1)(a)); benefits don't require a physical injury, but are compensable only if shown by clear and convincing evidence to result from the course and scope of employment, with diagnosis by an authorized treating physician, due to one of the statute's listed qualifying events (RSMo 287.067.9(1)(b)-(c)).",
+      "value": "RSMo 287.067.9(1)(a)",
+      "match": [
+        "is a compensable occupational disease when diagnosed in a \"first responder\" as defined in RSMo 67.145 (RSMo 287.067.9(1)(a))",
+        "\"Seeing for oneself a deceased minor\" or \"Witnessing directly the death of a minor\" (RSMo 287.067.9(1)(b)-(c))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.067",
+      "verification_note": "Verbatim, RSMo 287.067.9 (effective 28 Aug 2023), read 2026-12-18: \"(1) (a) Posttraumatic stress disorder (PTSD), as described in the Diagnostic and Statistical Manual of Mental Health Disorders, Fifth Edition ... (DSM-5) is recognized as a compensable occupational disease for purposes of this chapter when diagnosed in a first responder, as that term is defined under section 67.145. (b) Benefits payable to a first responder under this section shall not require a physical injury to the first responder, and are not subject to any preexisting PTSD. (c) Benefits payable to a first responder under this section are compensable only if demonstrated by clear and convincing evidence that PTSD has resulted from the course and scope of employment, and the first responder is examined and diagnosed with PTSD by an authorized treating physician, due to the first responder experiencing one of the following qualifying events: a. Seeing for oneself a deceased minor; b. Witnessing directly the death of a minor; ...\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-first-responder-definition-67-145",
+      "claim": "Missouri RSMo 67.145.2: \"first responder\" means any person trained and authorized by law or rule to render emergency medical assistance or treatment, and may include emergency first responders, telecommunicator first responders, police officers, sheriffs, deputy sheriffs, firefighters, emergency medical technicians, registered nurses or physicians.",
+      "value": "RSMo 67.145.2",
+      "match": [
+        "That definition names \"telecommunicator first responders\", police officers, sheriffs, deputy sheriffs, firefighters, emergency medical technicians, registered nurses and physicians, among others (RSMo 67.145.2)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=67.145",
+      "verification_note": "Verbatim, RSMo 67.145.2 (effective 28 Aug 2023), read 2026-12-18: \"As used in this section, \"first responder\" means any person trained and authorized by law or rule to render emergency medical assistance or treatment. Such persons may include, but shall not be limited to, emergency first responders, telecommunicator first responders, police officers, sheriffs, deputy sheriffs, firefighters, emergency medical technicians, registered nurses, or physicians.\" 287.067.9(1)(a) adopts this definition for PTSD.",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-ptsd-notice-287-067-9-2",
+      "claim": "Missouri WC: for compensable first-responder PTSD, the time for notice runs from exposure to a qualifying stressor or diagnosis, whichever is later, and a claim must be properly noticed within fifty-two weeks after the qualifying exposure or the diagnosis, whichever is later (RSMo 287.067.9(2)).",
+      "value": "RSMo 287.067.9(2)",
+      "match": [
+        "\"properly noticed within fifty-two weeks after the qualifying exposure, or the diagnosis of the disorder, whichever is later\" (RSMo 287.067.9(2))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.067",
+      "verification_note": "Verbatim, RSMo 287.067.9(2) (effective 28 Aug 2023), read 2026-12-18: \"The time for notice of injury or death in cases of compensable PTSD under this section is measured from exposure to one of the qualifying stressors listed in the DSM-5 criteria, or the diagnosis of the disorder, whichever is later. Any claim for compensation for such injury shall be properly noticed within fifty-two weeks after the qualifying exposure, or the diagnosis of the disorder, whichever is later.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-cism-first-responder-190-1010",
+      "claim": "Missouri RSMo 590.192.1 gives \"first responder\" the RSMo 190.1010 meaning for the Critical Incident Stress Management program, and 190.1010.1(3) defines \"first responder\" as a 911 dispatcher, paramedic, emergency medical technician, or a volunteer or full-time paid firefighter; the 590.192.2 mental health check-in applies to all peace officers and first responders.",
+      "value": "RSMo 190.1010",
+      "match": [
+        "\"first responder\" has the Missouri RSMo 190.1010 meaning: a 911 dispatcher, paramedic, emergency medical technician, or volunteer or full-time paid firefighter (RSMo 590.192.1)",
+        "for that section \"first responder\" has the RSMo 190.1010 meaning, which names a 911 dispatcher (RSMo 590.192.1)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.192",
+      "verification_note": "Verbatim, read 2026-12-18. RSMo 590.192 (effective 28 Aug 2026): 1 \"... For purposes of this section, the term \"first responder\" shall have the same meaning as first responder in section 190.1010.\" 2 \"All peace officers and first responders shall be required to meet with a program service provider once every three to five years for a mental health check-in, or participate in a department-established behavioral health or mental health program ...\". RSMo 190.1010.1(3) (https://revisor.mo.gov/main/OneSection.aspx?section=190.1010, effective 28 Aug 2023): \"\"First responder\" , a 911 dispatcher, paramedic, emergency medical technician, or a volunteer or full-time paid firefighter\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md",
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-ui-government-service-288-034",
+      "claim": "Missouri RSMo 288.034.7 makes service for the state or a political subdivision employment under the Missouri unemployment law when it is excluded from FUTA employment by FUTA Section 3306(c)(7) and not excluded by 288.034.9; the government-service exclusions in 288.034.9(3) are elected officials, members of a legislative body or the judiciary, state National Guard or Air National Guard members, temporary emergency employees, and certain policy-making or advisory positions, with no listed exclusion for election workers.",
+      "value": "RSMo 288.034.7",
+      "match": [
+        "Missouri RSMo 288.034.7 makes service for a political subdivision \"employment\" under the Missouri unemployment law when it is excluded from employment under the Federal Unemployment Tax Act by Section 3306(c)(7) of that act and is not excluded by RSMo 288.034.9",
+        "The government-service exclusions in Missouri RSMo 288.034.9(3) are: an elected official"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=288.034",
+      "verification_note": "Verbatim, RSMo 288.034 (effective 28 Aug 2010), read 2026-12-18: 7 \"Service performed by an individual in the employ of this state or any political subdivision thereof ... provided that such service is excluded from employment as defined in the Federal Unemployment Tax Act by Section 3306(c)(7) of that act and is not excluded from employment pursuant to subsection 9 of this section, shall be employment subject to this law.\" 9(3) \"In the employ of a governmental entity ... if such service is performed by an individual in the exercise of duties: (a) As an elected official; (b) As a member of a legislative body, or a member of the judiciary, of a state or political subdivision; (c) As a member of the state National Guard or Air National Guard; (d) As an employee serving on a temporary basis in case of fire, storm, snow, earthquake, flood or similar emergency; (e) In a position which ... is designated as (i) a major nontenured policy-making or advisory position, or (ii) a policy-making or advisory position the performance of the duties of which ordinarily does not require more than eight hours per week\". A search of the full section text for 'election' finds no election-worker exclusion; DES decides eligibility.",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "sunshine-610-022-closing-procedure",
+      "claim": "Missouri RSMo 610.022: no meeting or vote may be closed without an affirmative public vote of the majority of a quorum; each member's vote on closing and the specific reason, by reference to a specific section of chapter 610, are announced publicly at an open meeting and entered in the minutes (610.022.1); notice of a closed meeting gives its time, date, place and reason by reference to the specific 610.021 exception, following 610.020 notice procedures (610.022.2); a closed meeting discusses only business directly relating to the announced reason (610.022.3); a member's objection to a motion to close is stated at or before the vote and entered in the minutes (610.022.6).",
+      "value": "affirmative public vote of the majority of a quorum",
+      "match": [
+        "affirmative public vote of the majority of a quorum",
+        "(Missouri, RSMo 610.022.1)",
+        "citing the specific 610.021 exception, under the 610.020 notice procedures (610.022.2)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.022",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-leo-adverse-material-response-590502-5",
+      "claim": "Missouri RSMo 590.502.5: law enforcement officers have the opportunity to provide a written response to any adverse materials placed in their personnel file, and the response is permanently attached to the adverse material.",
+      "value": "written response permanently attached",
+      "match": [
+        "and the response is permanently attached to that material (Missouri, RSMo 590.502.5)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.502",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md",
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-leo-investigation-record-copy-590502-13",
+      "claim": "Missouri RSMo 590.502.2(13): the agency keeps a complete record of the administrative investigation and, on completion, provides a copy of the entire record, including audio, video and transcribed statements, to the officer or the officer's representative within five business days of the officer's written request; the agency may request a protective order to redact all personal identifying witness information.",
+      "value": "within five business days",
+      "match": [
+        "within five business days of a written request",
+        "redact witnesses' personal identifying information (Missouri, RSMo 590.502.2(13))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.502",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md",
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-const-extra-compensation-iii-39",
+      "claim": "Missouri Constitution art. III, §39(3): the General Assembly has no power to grant or to authorize any county or municipal authority to grant any extra compensation, fee or allowance to a public officer, agent, servant or contractor after service has been rendered or a contract has been entered into and performed in whole or in part.",
+      "value": "the General Assembly has no power \"to grant or to authorize any county or municipal authority to grant any extra compensation, fee or allowance to a public officer, agent, servant or contractor after service has been rendered or a contract has been entered into and performed in whole or in part.\"",
+      "match": [
+        "the General Assembly has no power \"to grant or to authorize any county or municipal authority to grant any extra compensation, fee or allowance to a public officer, agent, servant or contractor after service has been rendered or a contract has been entered into and performed in whole or in part.\""
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=III%20%20%2039&constit=y",
+      "verification_note": "Verbatim, Mo. Const. art. III, §39(3): \"To grant or to authorize any county or municipal authority to grant any extra compensation, fee or allowance to a public officer, agent, servant or contractor after service has been rendered or a contract has been entered into and performed in whole or in part;\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-const-local-grant-public-money-vi-25",
+      "claim": "Missouri Constitution art. VI, §25: no county, city or other political subdivision shall be authorized to lend its credit or grant public money or property to any private individual, association or corporation, except as that section provides.",
+      "value": "Missouri Constitution art. VI, §25 also says no county shall be authorized to \"grant public money or property to any private individual,\" except as that section provides",
+      "match": [
+        "Missouri Constitution art. VI, §25 also says no county shall be authorized to \"grant public money or property to any private individual,\" except as that section provides"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=VI%20%20%2025&constit=y",
+      "verification_note": "Verbatim, Mo. Const. art. VI, §25: \"No county, city or other political corporation or subdivision of the state shall be authorized to lend its credit or grant public money or property to any private individual, association or corporation except as provided in Article VI, Section 23(a) and except that the general assembly may authorize ... the retirement or pensioning of its officers and employees ...\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-mhra-age-40-to-70",
+      "claim": "Missouri: the MHRA defines age as forty or more years but less than seventy years (RSMo 213.010(1)); the federal ADEA has no upper age limit (29 U.S.C. 631(a)).",
+      "value": "The MHRA defines \"age\" as \"an age of forty or more years but less than seventy years\" (RSMo 213.010(1))",
+      "match": [
+        "The MHRA defines \"age\" as \"an age of forty or more years but less than seventy years\" (RSMo 213.010(1))",
+        "the federal ADEA has no upper age limit (29 U.S.C. 631(a))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.010",
+      "verification_note": "Verbatim, RSMo 213.010(1): \"Age\", an age of forty or more years but less than seventy years, except that it shall not be an unlawful employment practice for an employer to require the compulsory retirement of any person who has attained the age of sixty-five and who, for the two-year period immediately before retirement, is employed in a bona fide executive or high policy-making position ...\". 29 U.S.C. 631(a) (govinfo, https://www.govinfo.gov/link/uscode/29/631?link-type=html): \"The prohibitions in this chapter shall be limited to individuals who are at least 40 years of age.\" (no upper limit).",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "adea-age-limits-631-623j",
+      "claim": "The ADEA's prohibitions are limited to individuals who are at least 40 years of age, with no upper age limit (29 U.S.C. 631(a)); 631(c) allows compulsory retirement at age 65 of certain bona fide executives or high policymakers with a qualifying retirement benefit; 623(j) allows a State or political subdivision to refuse to hire or discharge firefighters and law enforcement officers at hiring or retirement ages under state or local law, pursuant to a bona fide hiring or retirement plan.",
+      "value": "There is no upper age limit: the ADEA protects individuals who are at least 40 years of age (29 U.S.C. 631(a))",
+      "match": [
+        "There is no upper age limit: the ADEA protects individuals who are at least 40 years of age (29 U.S.C. 631(a))",
+        "bona fide executives or high policymakers at age 65 who meet a pension test (29 U.S.C. 631(c)), and, for state and local governments, firefighters and law enforcement officers under a bona fide hiring or retirement plan tied to state or local law (29 U.S.C. 623(j))"
+      ],
+      "source": "https://www.govinfo.gov/link/uscode/29/631?link-type=html",
+      "verification_note": "Verbatim, 29 U.S.C. 631(a): \"The prohibitions in this chapter shall be limited to individuals who are at least 40 years of age.\" 631(c)(1): \"Nothing in this chapter shall be construed to prohibit compulsory retirement of any employee who has attained 65 years of age and who, for the 2-year period immediately before retirement, is employed in a bona fide executive or a high policymaking position, if such employee is entitled to an immediate nonforfeitable annual retirement benefit ...\" 29 U.S.C. 623(j) (https://www.govinfo.gov/link/uscode/29/623?link-type=html): \"It shall not be unlawful for an employer which is a State, a political subdivision of a State ... to fail or refuse to hire or to discharge any individual because of such individual's age if such action is taken (1) with respect to the employment of an individual as a firefighter or as a law enforcement officer ... and (2) pursuant to a bona fide hiring or retirement plan that is not a subterfuge to evade the purposes of this chapter.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/compliance.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "ccpa-garnishment-caps-1673",
+      "claim": "Federal CCPA garnishment caps (15 U.S.C. 1673): ordinary garnishment is limited to the lesser of 25% of weekly disposable earnings or the amount by which they exceed 30 times the federal minimum hourly wage; support orders are limited to 50% (employee supporting another spouse or dependent child) or 60% (not), rising to 55% and 65% for support owed for a period more than 12 weeks back.",
+      "value": "The lesser of 25% of weekly disposable earnings or the amount by which weekly disposable earnings exceed 30 times the federal minimum hourly wage (15 U.S.C. 1673(a))",
+      "match": [
+        "The lesser of 25% of weekly disposable earnings or the amount by which weekly disposable earnings exceed 30 times the federal minimum hourly wage (15 U.S.C. 1673(a))",
+        "50% of weekly disposable earnings if the employee is supporting another spouse or dependent child, 60% if not; 55% and 65% to the extent the order enforces support for a period more than 12 weeks back (15 U.S.C. 1673(b)(2))"
+      ],
+      "source": "https://www.govinfo.gov/link/uscode/15/1673?link-type=html",
+      "verification_note": "Verbatim, 15 U.S.C. 1673(a): \"may not exceed (1) 25 per centum of his disposable earnings for that week, or (2) the amount by which his disposable earnings for that week exceed thirty times the Federal minimum hourly wage ... whichever is less.\" 1673(b)(2): \"(A) where such individual is supporting his spouse or dependent child (other than a spouse or child with respect to whose support such order is used), 50 per centum ...; (B) where such individual is not supporting such a spouse or dependent child ..., 60 per centum ...; except that ... the 50 per centum ... shall be deemed to be 55 per centum and the 60 per centum ... 65 per centum, if and to the extent that such earnings are subject to garnishment to enforce a support order with respect to a period which is prior to the twelve-week period which ends with the beginning of such workweek.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/time-tracking-payroll.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "mo-garnishment-cap-525-030",
+      "claim": "Missouri: the part of weekly earnings (after amounts required by law to be withheld) subject to garnishment may not exceed the least of 25%, the amount over 30 times the federal minimum hourly wage, or 10% if the employee is head of a family and a Missouri resident (RSMo 525.030.2(1)); the limits do not apply to support orders, chapter XIII bankruptcy orders or state or federal tax debts (525.030.2(2)) and apply to wages of political subdivision employees (525.030.2(4)); federal law does not override stricter state limits (15 U.S.C. 1677).",
+      "value": "The least of 25% of the week's earnings after legally required withholding, the amount over 30 times the federal minimum hourly wage, or 10% if the employee is the head of a family and a Missouri resident (RSMo 525.030.2(1))",
+      "match": [
+        "The least of 25% of the week's earnings after legally required withholding, the amount over 30 times the federal minimum hourly wage, or 10% if the employee is the head of a family and a Missouri resident (RSMo 525.030.2(1))",
+        "These limits don't apply to support orders, chapter XIII bankruptcy orders or state or federal tax debts (RSMo 525.030.2(2)), and they apply to wages of political subdivision employees (RSMo 525.030.2(4)). Federal law leaves stricter state limits in place (15 U.S.C. 1677)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=525.030",
+      "verification_note": "Verbatim, RSMo 525.030.2(1): \"may not exceed (a) twenty-five percentum, or, (b) the amount by which his aggregate earnings for that week ... exceed thirty times the federal minimum hourly wage ..., or, (c) if the employee is the head of a family and a resident of this state, ten percentum, whichever is less.\" (2): \"The restrictions on the maximum earnings subjected to garnishment do not apply in the case of any order of any court for the support of any person, any order of any court of bankruptcy under chapter XIII of the Bankruptcy Act or any debt due for any state or federal tax.\" (4): \"shall also be applicable to all proceedings involving the sequestration of wages of employees of all political subdivisions.\" 15 U.S.C. 1677 (https://www.govinfo.gov/link/uscode/15/1677?link-type=html): does not affect state laws \"providing for more limited garnishment than are allowed under this subchapter\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/time-tracking-payroll.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-garnishment-political-subdivision-525-310",
+      "claim": "Missouri: a political subdivision employer served with a garnishment has the same duties and obligations as a private employer, and its employees' pay is subject to garnishment to the same extent as any other garnishment (RSMo 525.310).",
+      "value": "A political subdivision served with a garnishment has the same duties as a private employer, and its employees' pay is subject to garnishment to the same extent (RSMo 525.310)",
+      "match": [
+        "A political subdivision served with a garnishment has the same duties as a private employer, and its employees' pay is subject to garnishment to the same extent (RSMo 525.310)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=525.310",
+      "verification_note": "Verbatim, RSMo 525.310.1: \"The state, municipal, or other political subdivision employer served with a garnishment shall have the same duties and obligations as those imposed upon a private employer when served with a garnishment.\" 525.310.2: \"Pay of any officer, appointee, or employee of the state of Missouri, or any municipal corporation or other political subdivision of the state, shall be subject to garnishment to the same extent as in any other garnishment.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/time-tracking-payroll.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-support-withholding-priority-454-505-7",
+      "claim": "Missouri: an income withholding order for support issued under RSMo 454.505.1 has priority over any other legal process under state law against the same wages; where the other process is an order under 454.505 or 452.350, they run concurrently up to the withholding limits (RSMo 454.505.7).",
+      "value": "An income withholding order for support issued under Missouri RSMo 454.505.1 \"shall have priority over any other legal process pursuant to state law against the same wages\"; where the other process is another support withholding order under 454.505 or 452.350, they run concurrently, up to the withholding limits (RSMo 454.505.7)",
+      "match": [
+        "An income withholding order for support issued under Missouri RSMo 454.505.1 \"shall have priority over any other legal process pursuant to state law against the same wages\"; where the other process is another support withholding order under 454.505 or 452.350, they run concurrently, up to the withholding limits (RSMo 454.505.7)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=454.505",
+      "verification_note": "Verbatim, RSMo 454.505.7: \"An order issued pursuant to subsection 1 of this section shall have priority over any other legal process pursuant to state law against the same wages, except that where the other legal process is an order issued pursuant to this section or section 452.350, the processes shall run concurrently, up to applicable wage withholding limitations.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/time-tracking-payroll.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "garnishment-no-discharge-one-debt",
+      "claim": "No employer may discharge an employee because earnings have been subjected to garnishment for any one indebtedness (15 U.S.C. 1674(a); Missouri RSMo 525.030.5); a willful violation is a federal offense (1674(b)) and a Missouri misdemeanor (525.030.6).",
+      "value": "No employer may discharge an employee because earnings were garnished for any one indebtedness (15 U.S.C. 1674(a); Missouri RSMo 525.030.5)",
+      "match": [
+        "No employer may discharge an employee because earnings were garnished for any one indebtedness (15 U.S.C. 1674(a); Missouri RSMo 525.030.5)",
+        "A willful violation is a federal offense (15 U.S.C. 1674(b)) and a Missouri misdemeanor (RSMo 525.030.6)"
+      ],
+      "source": "https://www.govinfo.gov/link/uscode/15/1674?link-type=html",
+      "verification_note": "Verbatim, 15 U.S.C. 1674(a): \"No employer may discharge any employee by reason of the fact that his earnings have been subjected to garnishment for any one indebtedness.\" 1674(b): \"Whoever willfully violates subsection (a) of this section shall be fined not more than $1,000, or imprisoned not more than one year, or both.\" RSMo 525.030.5 (https://revisor.mo.gov/main/OneSection.aspx?section=525.030): \"No employer may discharge any employee by reason of the fact that his earnings have been subjected to garnishment or sequestration for any one indebtedness.\" 525.030.6: \"Whoever willfully violates the provisions of subsection 5 of this section is guilty of a misdemeanor.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/time-tracking-payroll.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "mo-continuation-376-428",
+      "claim": "Missouri RSMo 376.428 requires group health insurance policies issued in Missouri to provide COBRA-style continuation, but applies only to persons not subject to the continuation provisions of ERISA Title I, Subtitle B, Part 6 or PHSA Title XXII (RSMo 376.428.4); PHSA continuation does not apply to plans of employers that normally employed fewer than 20 employees (42 U.S.C. 300bb-1(b)(1)).",
+      "value": "Missouri RSMo 376.428 requires COBRA-style continuation in a group health insurance policy issued in Missouri, but only for people who are not subject to the continuation provisions of ERISA or Title XXII of the Public Health Service Act (RSMo 376.428.4). A county plan covered by the PHSA follows the PHSA; RSMo 376.428 can matter for an insured plan of a county with fewer than 20 employees",
+      "match": [
+        "Missouri RSMo 376.428 requires COBRA-style continuation in a group health insurance policy issued in Missouri, but only for people who are not subject to the continuation provisions of ERISA or Title XXII of the Public Health Service Act (RSMo 376.428.4). A county plan covered by the PHSA follows the PHSA; RSMo 376.428 can matter for an insured plan of a county with fewer than 20 employees"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=376.428",
+      "verification_note": "Verbatim, RSMo 376.428.1: \"A group policy delivered or issued for delivery in this state by a health carrier or health benefit plan ... shall provide that employees or members whose coverage ... would otherwise terminate because of termination of employment or membership shall be entitled to continue ... in the same manner as continuation of coverage is required under the continuation of coverage p[rovisions]\" (COBRA). 376.428.4: \"This section shall only apply to those persons who are not subject to the continuation and conversion provisions set forth in Title I, Subtitle B, Part 6 of the Employment Retirement Income Security Act of 1974 or Title XXII of the Public Health Service Act, as said acts were in effect on January 1, 1987.\" 42 U.S.C. 300bb-1(b)(1) (govinfo): exception for plans \"if all employers maintaining such plan normally employed fewer than 20 employees on a typical business day during the preceding calendar year\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/benefits.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-military-leave-without-loss-verbatim",
+      "claim": "Missouri RSMo 105.270.1: public employees in the National Guard or a reserve component are entitled to military leave without loss of time, pay, regular leave, impairment of efficiency rating, or of any other rights or benefits to which otherwise entitled.",
+      "value": "**\"without loss of time, pay, regular leave, impairment of efficiency rating, or of any other rights or benefits\"** to which they are otherwise entitled",
+      "match": [
+        "**\"without loss of time, pay, regular leave, impairment of efficiency rating, or of any other rights or benefits\"** to which they are otherwise entitled"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=105.270",
+      "verification_note": "Verbatim, RSMo 105.270.1: \"shall be entitled to leave of absence from their respective duties, without loss of time, pay, regular leave, impairment of efficiency rating, or of any other rights or benefits, to which otherwise entitled\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     }
   ]
 }

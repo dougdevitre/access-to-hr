@@ -55,7 +55,7 @@ supports each one.
 | Law | Coverage | Source |
 |---|---|---|
 | Title VII, ADA, GINA (race, color, religion, sex, national origin, disability, genetic information) | 15 or more employees for 20+ calendar weeks (this year or last). Separately, the Justice Department's ADA Title II regulation bars disability discrimination in employment by a public entity and states no employee minimum; it applies Title I (29 CFR part 1630) standards to an entity also covered by Title I, and Section 504 standards otherwise (28 CFR 35.140). A county with fewer than 15 employees should not assume it is outside the ADA; ask the county counselor how this applies | EEOC coverage page; 28 CFR 35.140 |
-| ADEA (age 40+) | For private employers, 20 or more employees; for states and political subdivisions, the 20-employee threshold does not apply | EEOC coverage page; *Mount Lemmon Fire District v. Guido* (2018) |
+| ADEA (age 40+) | For private employers, 20 or more employees; for states and political subdivisions, the 20-employee threshold does not apply. There is no upper age limit: the ADEA protects individuals who are at least 40 years of age (29 U.S.C. 631(a)). Its mandatory-retirement exceptions are narrow: bona fide executives or high policymakers at age 65 who meet a pension test (29 U.S.C. 631(c)), and, for state and local governments, firefighters and law enforcement officers under a bona fide hiring or retirement plan tied to state or local law (29 U.S.C. 623(j)). The county counselor decides whether either applies | EEOC coverage page; *Mount Lemmon Fire District v. Guido* (2018); 29 U.S.C. 623(j), 631 |
 | Equal Pay Act | Virtually all employers | EEOC coverage page |
 | PWFA | 15 or more employees, including state and local governments | EEOC |
 | Missouri Human Rights Act (Missouri only) | Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees for each working day in each of 20 or more calendar weeks (this year or last), or employing 6 or more persons in Missouri; employers owned or operated by religious or sectarian organizations are excluded; see references/missouri-specific.md | RSMo 213.010(8) |
@@ -160,6 +160,8 @@ Checked 2026-10-23.
 - MO DOLIR, 2026 Minimum Wage: https://labor.mo.gov/dls/minimum-wage
 - MO DOLIR, Quick Guide for New Employers: https://labor.mo.gov/new-employer
 - Missouri RSMo 213.010 (MHRA employer definition), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=213.010
+- 29 U.S.C. 631 (ADEA age limits), read 2026-12-18: https://www.govinfo.gov/link/uscode/29/631?link-type=html
+- 29 U.S.C. 623 (ADEA prohibited practices; (j) firefighters and law enforcement officers), read 2026-12-18: https://www.govinfo.gov/link/uscode/29/623?link-type=html
 - 28 CFR 35.140 (ADA Title II, employment discrimination by public entities), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/content/pkg/CFR-2025-title28-vol1/xml/CFR-2025-title28-vol1-sec35-140.xml
 - Missouri RSMo 285.530 (E-Verify, public employers), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.530
 - IRS, Instructions for Forms 1094-C and 1095-C (2026), read 2026-12-17: https://www.irs.gov/instructions/i109495c
