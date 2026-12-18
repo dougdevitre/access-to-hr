@@ -1,5 +1,5 @@
 {
-  "$comment": "Allowlist for scripts/check-mo-labels.mjs. That lint flags a line in SKILL.md or references/*.md that mentions a Missouri-only term (RSMo, LAGERS, MHRA, MCHR, Sunshine Law, POST, a 1-800-392- number) when neither the line, its table header nor its heading says Missouri or MO. List a line here only when it is a true false positive: the term is used generically and states no Missouri rule. Each entry needs the file, a `match` substring of the flagged line and a `reason`. An entry that stops matching an unlabelled line fails the lint, so remove it when the line changes. Prefer adding a 'Missouri' label to the text over adding an entry here.",
+  "$comment": "Allowlist for scripts/check-mo-labels.mjs. That lint flags a line in SKILL.md, references/*.md, states/*.md or templates/ that mentions a Missouri-only term (RSMo, LAGERS, MHRA, MCHR, Sunshine Law, POST, a 1-800-392- number) when neither the line, its table header nor its heading says Missouri or MO. List a line here only when it is a true false positive: the term is used generically and states no Missouri rule. Each entry needs the file, a `match` substring of the flagged line and a `reason`. An entry that stops matching an unlabelled line fails the lint, so remove it when the line changes. Prefer adding a 'Missouri' label to the text over adding an entry here.",
   "entries": [
     {
       "file": "references/public-safety-hr.md",
@@ -15,6 +15,21 @@
       "file": "references/records-management.md",
       "match": "Professional licenses, POST certs, training records",
       "reason": "Generic record type (any state's POST certificates) in a records-ownership table. No Missouri rule is stated."
+    },
+    {
+      "file": "states/README.md",
+      "match": "8. POST Agency",
+      "reason": "Generic: the name of a required heading in every state file (each state's peace officer standards and training agency). No Missouri rule is stated."
+    },
+    {
+      "file": "states/_template.md",
+      "match": "## POST Agency",
+      "reason": "Generic: the required heading in the blank state-file template, for whatever state is filled in. No Missouri rule is stated."
+    },
+    {
+      "file": "states/kansas.md",
+      "match": "## Kansas — POST Agency: Law Enforcement Certification (KS-CPOST",
+      "reason": "Kansas section: the required state-file heading name for Kansas's own officer certification agency (KS-CPOST). It states no Missouri rule, and labelling it Missouri would be wrong."
     }
   ]
 }

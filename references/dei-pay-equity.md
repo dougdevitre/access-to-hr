@@ -29,7 +29,7 @@ characteristic) carry legal risk and need counsel review before adoption.
 | Equal Pay Act | Virtually all employers | EEOC coverage page |
 | PWFA | 15+ employees, including state and local governments | EEOC |
 | EEO-4 report | State and local governments with 100+ employees; historically biennial (odd years). The EEOC voted Dec 8, 2026 to rescind it, effective 60 days after Federal Register publication; the EEOC had not opened a 2025 EEO-4 collection. Confirm status at eeoc.gov before any self-identification campaign | EEOC |
-| **Missouri** Human Rights Act | Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees for each working day in each of 20 or more calendar weeks (this year or last), or employing 6 or more persons in Missouri; employers owned or operated by religious or sectarian organizations are excluded; see references/missouri-specific.md | RSMo 213.010(8) |
+| **Missouri** Human Rights Act | Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees for each working day in each of 20 or more calendar weeks (this year or last), or employing 6 or more persons in Missouri; employers owned or operated by religious or sectarian organizations are excluded; see states/missouri.md | RSMo 213.010(8) |
 
 ---
 

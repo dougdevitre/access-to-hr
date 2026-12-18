@@ -6,7 +6,7 @@
 // law, so CONTRIBUTING.md makes "label Missouri law" a ground rule. This script
 // enforces it (exit 1 on any hit).
 //
-// It flags a line in SKILL.md, references/*.md, templates/*.md or
+// It flags a line in SKILL.md, references/*.md, states/*.md, templates/*.md or
 // templates/job-aids/*.md that mentions a
 // Missouri-only term:
 //   RSMo, LAGERS, MHRA, MCHR, Sunshine Law, POST (Missouri's Peace Officer
@@ -189,6 +189,14 @@ export async function loadFiles(root) {
   files.set("SKILL.md", await readFile(join(root, "SKILL.md"), "utf8"));
   const refs = (await readdir(join(root, "references"))).filter((f) => f.endsWith(".md")).sort();
   for (const f of refs) files.set(`references/${f}`, await readFile(join(root, "references", f), "utf8"));
+  // states/ (one file per state, plus _template.md and README.md) is optional;
+  // check every .md in it when present, the template and README included.
+  const sdir = join(root, "states");
+  const states = await readdir(sdir).then((l) => l.filter((f) => f.endsWith(".md")).sort(), (e) => {
+    if (e.code === "ENOENT" || e.code === "ENOTDIR") return [];
+    throw e;
+  });
+  for (const f of states) files.set(`states/${f}`, await readFile(join(sdir, f), "utf8"));
   // templates/ (letter and notice drafts) is optional; check it when present.
   const tdir = join(root, "templates");
   const tpls = await readdir(tdir).then((l) => l.filter((f) => f.endsWith(".md")).sort(), (e) => {

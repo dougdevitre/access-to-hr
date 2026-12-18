@@ -29,7 +29,7 @@ corrections to facts are the most valuable contribution.
 7. **Tone:** calm, practical, plain language. Describe behavior, not people. Keep the
    "educational information, not legal advice" framing.
 8. **No personal data** in examples: no names, employee IDs, case numbers, or medical details.
-9. **Label Missouri law.** Missouri is the default. Keep Missouri-only rules clearly marked so a county in another state isn't misled. `scripts/check-mo-labels.mjs` enforces this: a line in SKILL.md, `references/` or `templates/` that mentions RSMo, LAGERS, MHRA, MCHR, the Sunshine Law, POST or a 1-800-392- number fails CI unless that line (or its wrapped list item or paragraph), its table header or any heading above it says Missouri or MO. Because every sub-heading under a Missouri heading is treated as Missouri, don't put another state's rules (or a generic, all-states section) under a Missouri heading; give them their own heading at the same level. Add the label to the text. Only a true false positive (the term used generically, stating no Missouri rule) goes in `facts/mo-label-allowlist.json`, with a reason.
+9. **Label Missouri law.** Missouri is the default. Keep Missouri-only rules clearly marked so a county in another state isn't misled. `scripts/check-mo-labels.mjs` enforces this: a line in SKILL.md, `references/`, `states/` or `templates/` that mentions RSMo, LAGERS, MHRA, MCHR, the Sunshine Law, POST or a 1-800-392- number fails CI unless that line (or its wrapped list item or paragraph), its table header or any heading above it says Missouri or MO. Because every sub-heading under a Missouri heading is treated as Missouri, don't put another state's rules (or a generic, all-states section) under a Missouri heading; give them their own heading at the same level. Add the label to the text. Only a true false positive (the term used generically, stating no Missouri rule) goes in `facts/mo-label-allowlist.json`, with a reason.
 10. **Safety first.** Don't weaken or move the 911/988 escalation guidance in `SKILL.md`. Add an
    eval in `evals/evals.json` when you change it.
 11. **Ledger facts.** A legal number, deadline, rate or phone number tracked in
@@ -55,7 +55,7 @@ corrections to facts are the most valuable contribution.
     Missouri.
 12. **No new unledgered numbers.** `scripts/scan-unledgered.mjs` reads every dollar amount,
     deadline ("15 calendar days", "within 24 hours", "at least 3 years", "thirty (30) days"),
-    RSMo / CFR / U.S.C. citation and phone number in SKILL.md, `references/`, `templates/` and
+    RSMo / CFR / U.S.C. citation and phone number in SKILL.md, `references/`, `states/`, `templates/` and
     the eval expectations. Each must be one of:
     - stated by a match string (or value) of a ledger fact that lists that file. A citation or
       phone number counts anywhere in the file (a section covers its subsections, but
@@ -85,10 +85,15 @@ See [MAINTENANCE.md](MAINTENANCE.md) for the yearly refresh calendar.
 ## Structure rules
 
 - Every file in `references/` must be listed in the directory table in `SKILL.md`.
-- Every `references/*.md` path mentioned anywhere must exist.
+- Every `references/*.md` and `states/*.md` path mentioned anywhere must exist.
+- State law goes in `states/<state>.md`, one file per state, never in `references/`. Every
+  state file is listed in `SKILL.md` and has the required headings in `states/README.md`
+  (minimum wage, final pay, public records clock, retention source, civil-rights agency and
+  deadline, OSHA State Plan status, bargaining law, POST agency, hotlines), checked by
+  `scripts/test/states.test.mjs`. To add a state, start from `states/_template.md`.
 - The `SKILL.md` frontmatter must meet the claude.ai upload rules (name up to 64 characters of
   `a-z0-9-`; description up to 1,024 characters, no XML tags).
-- Eval cases in `evals/cases.json` may only point to reference files that exist.
+- Eval cases in `evals/cases.json` may only point to reference and state files that exist.
 
 CI checks all of these. Run them locally first:
 

@@ -58,7 +58,7 @@ supports each one.
 | ADEA (age 40+) | For private employers, 20 or more employees; for states and political subdivisions, the 20-employee threshold does not apply. There is no upper age limit: the ADEA protects individuals who are at least 40 years of age (29 U.S.C. 631(a)). Its mandatory-retirement exceptions are narrow: bona fide executives or high policymakers at age 65 who meet a pension test (29 U.S.C. 631(c)), and, for state and local governments, firefighters and law enforcement officers under a bona fide hiring or retirement plan tied to state or local law (29 U.S.C. 623(j)). The county counselor decides whether either applies | EEOC coverage page; *Mount Lemmon Fire District v. Guido* (2018); 29 U.S.C. 623(j), 631 |
 | Equal Pay Act | Virtually all employers | EEOC coverage page |
 | PWFA | 15 or more employees, including state and local governments | EEOC |
-| Missouri Human Rights Act (Missouri only) | Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees for each working day in each of 20 or more calendar weeks (this year or last), or employing 6 or more persons in Missouri; employers owned or operated by religious or sectarian organizations are excluded; see references/missouri-specific.md | RSMo 213.010(8) |
+| Missouri Human Rights Act (Missouri only) | Expressly includes the state and its political subdivisions, such as counties; other employers at 6 or more employees for each working day in each of 20 or more calendar weeks (this year or last), or employing 6 or more persons in Missouri; employers owned or operated by religious or sectarian organizations are excluded; see states/missouri.md | RSMo 213.010(8) |
 
 ---
 
