@@ -112,6 +112,9 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/grievance-step-response.md` | routine | No |
 | `templates/request-to-fill.md` | routine | No |
 | `templates/probation-outcome-record.md` | routine | No |
+| `templates/background-check-individualized-assessment.md` | routine | No |
+| `templates/background-check-pre-adverse-notice.md` | routine | No |
+| `templates/background-check-adverse-action-notice.md` | routine | No |
 
 The two separation letters added with the checklists by separation type in
 references/offboarding-separation.md ("Separation Checklists by Type") carry out a separation
@@ -325,6 +328,28 @@ extension rules and return rights are placeholders from the county's rules. Its 
 date measures the KPI "Probation end dates acted on before expiry". It describes no protected
 activity, accommodation or leave request or medical detail, states no legal figure or citation,
 carries the counsel-review line even though it is routine, and is filed as General HR.
+
+The three `background-check-*` templates follow "Background Check Adverse-Action Workflow
+(FCRA)" in references/recruiting.md. `templates/background-check-individualized-assessment.md`
+is HR's internal worksheet (never sent, never shown to the hiring manager): the job's essential
+functions, each item in the report (confirmed to be the applicant's; conviction, arrest without
+a conviction or pending charge; disputed or not), the nature and seriousness of the offense, the
+time that has passed and how it relates to the job, the applicant's explanation and other
+information, a consistency check, and a decision section that only HR leadership and the
+appointing authority complete with the county counselor. It is filed as Confidential —
+Investigation, the closest restricted category, with the full report and never in the
+personnel file. `templates/background-check-pre-adverse-notice.md` is the cover letter that
+encloses a copy of the report and "A Summary of Your Rights Under the Fair Credit Reporting
+Act", says no final decision has been made, and invites the applicant to respond or to dispute
+the report with the agency by a response date taken from the county's written waiting period
+(the FCRA sets none). `templates/background-check-adverse-action-notice.md` goes out only after
+that period and the final decision: it gives the agency's name, address and telephone number, says
+the agency did not make the decision and cannot give the specific reasons, and states the rights
+to a free copy of the report within the 60-day period and to dispute it with the agency. **Neither letter
+decides anything or describes the offense or the applicant;** whether a record disqualifies
+someone is decided by HR leadership and the appointing authority with the county counselor under
+the civil service or merit rules and the MOU. Both letters carry the counsel-review line even
+though they are routine and are filed as Recruiting, without the report.
 
 ## KPI dictionary (data template)
 

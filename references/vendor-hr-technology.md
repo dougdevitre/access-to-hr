@@ -103,6 +103,7 @@ Background check vendors are regulated by the **Fair Credit Reporting Act (FCRA)
 - Provide pre-adverse action notice if planning to deny based on results (with copy of report + Summary of Rights) (15 U.S.C. 1681b(b)(3))
 - Provide adverse action notice if denying (CRA name/address/phone, statement that the CRA did not make the decision, right to a free report copy within 60 days and to dispute) (15 U.S.C. 1681m(a))
 - Allow applicant time to dispute inaccuracies (FCRA sets no fixed period; 5 business days is common practice). Set your waiting period with the county counselor
+- The full adverse-action timeline (owners, individualized assessment, the notice letters and the log) is in references/recruiting.md, "Background Check Adverse-Action Workflow (FCRA)"
 
 ### Workday Integration with Background Check Vendor
 

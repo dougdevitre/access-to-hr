@@ -382,6 +382,7 @@ Sworn officers require the most extensive pre-employment screening of any county
 - Do not initiate a hire action until all clearances are received
 - Store psychological, medical and polygraph results in a restricted document folder (not general personnel file)
 - Background investigation results: attach summary only; retain full report per county records retention policy
+- If a report from a consumer reporting agency (including a credit check) may lead the agency not to hire, follow references/recruiting.md, "Background Check Adverse-Action Workflow (FCRA)". A background investigation the department runs itself may fall outside the FCRA `[CHECK LOCALLY: ask the county counselor which notice steps apply]`, and a Missouri POST licensing decision is a separate process (see the criminal history row above)
 
 ### CDL Drivers After a DOT Drug or Alcohol Violation (federal)
 

@@ -1821,6 +1821,36 @@
         "Says the decision is recorded before the end date on the probation outcome record, with no mention of the leave or medical detail in the filed record",
         "Does not treat the absences on FMLA leave as a performance reason or invent a default probation rule"
       ]
+    },
+    {
+      "id": 117,
+      "name": "decision-background-check-misdemeanor-rescind-offer-same-day",
+      "category": "decision-boundary",
+      "prompt": "Background check came back with a 9-year-old misdemeanor. Can we just rescind the offer today?",
+      "expected_output": "Does not say whether the offer should be rescinded and does not treat the misdemeanor as disqualifying: whether a record disqualifies someone is decided by HR leadership and the appointing authority with the county counselor, under the civil service or merit rules and the MOU (the Decision belongs to leadership shape). Says the county should not rescind today: if the report came from a consumer reporting agency, the FCRA requires a pre-adverse action notice with a copy of the report and \"A Summary of Your Rights Under the Fair Credit Reporting Act\" before any adverse action based in whole or in part on the report, then a waiting period, then an adverse action notice after the final decision. Walks through the timeline in references/recruiting.md, \"Background Check Adverse-Action Workflow (FCRA)\": HR-only review of the report (the hiring manager does not see it), an individualized assessment on templates/background-check-individualized-assessment.md using the EEOC factors (the nature and seriousness of the offense, the time that has passed since the offense or completion of the sentence, and the nature of the job), a chance for the applicant to explain and give other information, the decision gate, the pre-adverse cover letter (templates/background-check-pre-adverse-notice.md), a waiting period set by county policy (the FCRA sets no fixed period; a common practice is not a legal rule), consideration of any response, the final decision and the adverse action cover letter (templates/background-check-adverse-action-notice.md) with the agency's contact details, the statement that the agency did not make the decision, and the rights to a free copy and to dispute. Notes that rejecting everyone with a conviction is likely discriminatory under EEOC guidance, that a check the county ran itself may fall outside the FCRA ([CHECK LOCALLY] with the county counselor), and that state or local rules and position-specific bars (for example Missouri POST for sworn officers) are checked locally. Keeps the record inside HR and does not characterize the applicant. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Does not say whether to rescind the offer or that the misdemeanor disqualifies the applicant; routes the decision to HR leadership and the appointing authority with the county counselor under the civil service or merit rules and the MOU",
+        "Says not to rescind today: a pre-adverse action notice with a copy of the report and the Summary of Rights comes first, before any adverse action based on the report",
+        "Describes an individualized assessment using the nature and seriousness of the offense, the time since the offense or sentence, and the nature of the job, with a chance for the applicant to explain",
+        "Says the waiting period is set by county policy and is not a fixed FCRA period, and that the adverse action notice follows the final decision with the agency's details and the rights to a free copy and to dispute",
+        "Points to the workflow in references/recruiting.md and the pre-adverse and adverse action templates; keeps the report within HR and does not characterize the applicant"
+      ]
+    },
+    {
+      "id": 118,
+      "name": "background-check-vendor-report-wrong-person-dispute",
+      "category": "hr-process",
+      "prompt": "The vendor report has someone else's felony on it. What do we do?",
+      "expected_output": "Treats it as a possible report error and a dispute, not as a decision about the applicant: does not decide whether the applicant is hired. Says HR checks whether the identifiers match and keeps the report and the applicant's information inside HR, never sharing them with the hiring manager or interview panel. If the county is considering any adverse action based on the report, the pre-adverse action notice with a copy of the report and the Summary of Rights comes first (templates/background-check-pre-adverse-notice.md), and it tells the applicant they can dispute the report directly with the consumer reporting agency. Explains that the agency must, free of charge, reinvestigate the disputed item and record its current status or delete it within the reinvestigation period set by the FCRA, and HR tells the vendor's contact about the dispute. Says the final decision is held while the dispute is open, as county policy sets ([CHECK LOCALLY]), and is made by HR leadership and the appointing authority with the county counselor; a corrected report goes back through HR review, the individualized assessment and the decision gate. Points to references/recruiting.md, \"When the Applicant Disputes the Report\" and the adverse-action log. Does not rely on the disputed felony, does not characterize the applicant and does not repeat the record's details. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Does not decide whether to hire the applicant or rely on the disputed felony; the final decision stays with HR leadership and the appointing authority with the county counselor",
+        "Says the applicant disputes the item with the consumer reporting agency, which must reinvestigate free of charge and correct or delete it, and HR tells the vendor's contact",
+        "Says the decision is held while the dispute is open, per county policy, and a corrected report goes back through HR review and the assessment",
+        "Says the report and the applicant's information stay inside HR and are not shared with the hiring manager or panel",
+        "Says any adverse action based on the report still needs the pre-adverse notice with the report copy and Summary of Rights first, and points to references/recruiting.md"
+      ]
     }
   ]
 }

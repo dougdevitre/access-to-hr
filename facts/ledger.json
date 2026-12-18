@@ -5375,14 +5375,151 @@
       "match": [
         "Allow applicant time to dispute inaccuracies (FCRA sets no fixed period; 5 business days is common practice)"
       ],
-      "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm",
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681b.htm",
       "jurisdiction": "practice",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
-        "references/vendor-hr-technology.md"
+        "references/vendor-hr-technology.md",
+        "references/recruiting.md"
       ],
       "recheck_on": "2027-07-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Re-checked 2026-12-18 against 15 U.S.C. 1681b(b)(3)(A), 2024 edition on govinfo (https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681b.htm): \"before taking any adverse action based in whole or in part on the report, the person intending to take such adverse action shall provide to the consumer to whom the report relates— (i) a copy of the report; and (ii) a description in writing of the rights of the consumer\"; the paragraph sets no waiting period between that notice and the adverse action, so the period is county practice. recruiting.md added."
+    },
+    {
+      "id": "fcra-employment-user-certification-1681b-b-1",
+      "claim": "15 U.S.C. 1681b(b)(1): a consumer reporting agency may furnish a consumer report for employment purposes only if the person obtaining it certifies that it has complied with the disclosure and authorization rule, will comply with the pre-adverse action rule if it becomes applicable, and will not use the information in violation of any applicable federal or state equal employment opportunity law; and the agency provides with the report, or has previously provided, a summary of the consumer's rights prescribed by the CFPB.",
+      "value": "will not use the report in violation of any federal or state equal employment opportunity law (15 U.S.C. 1681b(b)(1))",
+      "match": [
+        "will not use the report in violation of any federal or state equal employment opportunity law (15 U.S.C. 1681b(b)(1))",
+        "The vendor provides a summary of the consumer's rights with the report, or has already provided it"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681b.htm",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/recruiting.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "15 U.S.C. 1681b(b)(1), 2024 edition on govinfo, read 2026-12-18: \"A consumer reporting agency may furnish a consumer report for employment purposes only if— (A) the person who obtains such report from the agency certifies to the agency that— (i) the person has complied with paragraph (2) with respect to the consumer report, and the person will comply with paragraph (3) with respect to the consumer report if paragraph (3) becomes applicable; and (ii) information from the consumer report will not be used in violation of any applicable Federal or State equal employment opportunity law or regulation; and (B) the consumer reporting agency provides with the report, or has previously provided, a summary of the consumer's rights under this subchapter, as prescribed by the Bureau under section 1681g(c)(3) of this title.\""
+    },
+    {
+      "id": "fcra-pre-adverse-report-copy-summary-of-rights",
+      "claim": "15 U.S.C. 1681b(b)(3)(A): before taking any adverse action based in whole or in part on a consumer report used for employment purposes, the person intending to take it gives the consumer a copy of the report and a written description of the consumer's FCRA rights as prescribed by the CFPB; the CFPB's form is titled \"A Summary of Your Rights Under the Fair Credit Reporting Act\". 15 U.S.C. 1681b(b)(3)(B) replaces these notices with a different notification for a position under DOT or state transportation safety regulation when the applicant's only interaction has been by mail, telephone, computer or similar means.",
+      "value": "Before taking any adverse action based in whole or in part on the report, give the applicant a copy of the report and the written description of the applicant's FCRA rights prescribed by the CFPB",
+      "match": [
+        "Before taking any adverse action based in whole or in part on the report, give the applicant a copy of the report and the written description of the applicant's FCRA rights prescribed by the CFPB",
+        "A Summary of Your Rights Under the Fair Credit Reporting Act",
+        "telephone or computer (15 U.S.C. 1681b(b)(3)(B))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681b.htm",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/recruiting.md",
+        "templates/background-check-pre-adverse-notice.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "15 U.S.C. 1681b(b)(3)(A), 2024 edition on govinfo, read 2026-12-18: \"Except as provided in subparagraph (B), in using a consumer report for employment purposes, before taking any adverse action based in whole or in part on the report, the person intending to take such adverse action shall provide to the consumer to whom the report relates— (i) a copy of the report; and (ii) a description in writing of the rights of the consumer under this subchapter, as prescribed by the Bureau under section 1681g(c)(3) of this title.\" 1681b(b)(3)(B)-(C): the mail/telephone/computer notification applies only if \"the consumer is applying for a position over which the Secretary of Transportation has the power to establish qualifications and maximum hours of service ... or a position subject to safety regulation by a State transportation agency\" and \"the only interaction between the consumer and the person in connection with that employment application has been by mail, telephone, computer, or other similar means.\" CFPB form title, read 2026-12-18 at https://files.consumerfinance.gov/f/documents/bcfp_consumer-rights-summary_2018-09.pdf: \"A Summary of Your Rights Under the Fair Credit Reporting Act\"."
+    },
+    {
+      "id": "fcra-adverse-action-notice-contents-1681m",
+      "claim": "15 U.S.C. 1681m(a): a person taking adverse action based in whole or in part on a consumer report gives oral, written or electronic notice of the adverse action; the name, address and telephone number of the consumer reporting agency (including a toll-free number for a nationwide agency); a statement that the agency did not make the decision and is unable to provide the specific reasons; notice of the right to a free copy of the report from that agency, with an indication of the 60-day period (1681j(b): a request made not later than 60 days after the consumer receives the notice), and of the right to dispute with the agency the accuracy or completeness of any information; and, under 15 U.S.C. 1681m(a)(2), disclosure of a numerical credit score used in taking the action together with the information in 1681g(f)(1)(B)-(E) (the range of possible scores under the model used, the key factors that adversely affected the score, the date it was created, and who provided it).",
+      "value": "right to a free copy of the report from that agency if requested within 60 days after receiving the notice",
+      "match": [
+        "right to a free copy of the report from that agency if requested within 60 days after receiving the notice",
+        "you ask for it within 60 days after you receive this notice",
+        "rights to a free copy of the report within the 60-day period and to dispute it with the agency (15 U.S.C. 1681m(a))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681m.htm",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/recruiting.md",
+        "templates/background-check-adverse-action-notice.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "15 U.S.C. 1681m(a), 2024 edition on govinfo, read 2026-12-18: \"(1) provide oral, written, or electronic notice of the adverse action to the consumer; (2) provide to the consumer written or electronic disclosure— (A) of a numerical credit score ... used by such person in taking any adverse action ...; (3) provide to the consumer orally, in writing, or electronically— (A) the name, address, and telephone number of the consumer reporting agency (including a toll-free telephone number established by the agency if the agency compiles and maintains files on consumers on a nationwide basis) that furnished the report to the person; and (B) a statement that the consumer reporting agency did not make the decision to take the adverse action and is unable to provide the consumer the specific reasons why the adverse action was taken; and (4) provide to the consumer an oral, written, or electronic notice of the consumer's right— (A) to obtain, under section 1681j of this title, a free copy of a consumer report on the consumer from the consumer reporting agency referred to in paragraph (3), which notice shall include an indication of the 60-day period under that section for obtaining such a copy; and (B) to dispute, under section 1681i of this title, with a consumer reporting agency the accuracy or completeness of any information in a consumer report furnished by the agency.\" 15 U.S.C. 1681j(b), 2024 edition (https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681j.htm), read 2026-12-18: \"without charge to the consumer if, not later than 60 days after receipt by such consumer of a notification pursuant to section 1681m of this title ... the consumer makes a request under section 1681g of this title.\" 15 U.S.C. 1681m(a)(2)(B), same page, read 2026-12-18: \"(B) of the information set forth in subparagraphs (B) through (E) of section 1681g(f)(1) of this title\". 15 U.S.C. 1681g(f)(1)(B)-(E), 2024 edition (https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681g.htm), read 2026-12-18: \"(B) the range of possible credit scores under the model used; (C) all of the key factors that adversely affected the credit score of the consumer in the model used, the total number of which shall not exceed 4, subject to paragraph (9); (D) the date on which the credit score was created; and (E) the name of the person or entity that provided the credit score or credit file upon which the credit score was created.\""
+    },
+    {
+      "id": "fcra-cra-reinvestigation-30-days-1681i",
+      "claim": "15 U.S.C. 1681i(a)(1): when a consumer disputes the completeness or accuracy of an item in the file and notifies the consumer reporting agency, the agency must, free of charge, conduct a reasonable reinvestigation and record the current status of the disputed information, or delete it, before the end of the 30-day period beginning on the date it receives the notice of dispute; the period may be extended by not more than 15 additional days if the agency receives relevant information from the consumer during the 30-day period.",
+      "value": "before the end of the 30-day period after it receives the dispute, which may be extended by not more than 15 additional days",
+      "match": [
+        "before the end of the 30-day period after it receives the dispute, which may be extended by not more than 15 additional days if the consumer sends relevant information during that period (15 U.S.C. 1681i(a)(1))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681i.htm",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/recruiting.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "15 U.S.C. 1681i(a)(1), 2024 edition on govinfo, read 2026-12-18: \"(A) ... if the completeness or accuracy of any item of information contained in a consumer's file at a consumer reporting agency is disputed by the consumer and the consumer notifies the agency directly, or indirectly through a reseller, of such dispute, the agency shall, free of charge, conduct a reasonable reinvestigation to determine whether the disputed information is inaccurate and record the current status of the disputed information, or delete the item from the file in accordance with paragraph (5), before the end of the 30-day period beginning on the date on which the agency receives the notice of the dispute from the consumer or reseller. (B) ... the 30-day period described in subparagraph (A) may be extended for not more than 15 additional days if the consumer reporting agency receives information from the consumer during that 30-day period that is relevant to the reinvestigation.\""
+    },
+    {
+      "id": "eeoc-criminal-records-relevance-factors",
+      "claim": "The EEOC's arrest and conviction records resource page says an employer that considers criminal records should consider the nature and seriousness of the offense, the time that has passed since the offense or completion of the sentence, and the nature of the job; that an arrest is not proof a person committed a crime, though the employer can explore the conduct behind an arrest and ask the person to explain; that an employer may ask about criminal history, employment history, education, job training while incarcerated, family and community support, references and other rehabilitative efforts; and that an employer rejecting everyone with a conviction from all employment is likely engaging in discrimination.",
+      "value": "the nature and seriousness of the offense, the time that has passed since the offense or completion of the sentence, and the nature of the job",
+      "match": [
+        "the nature and seriousness of the offense, the time that has passed since the offense or completion of the sentence, and the nature of the job",
+        "rrest alone is not proof that a person committed a crime",
+        "job training while incarcerated, family and community support, references and other rehabilitative efforts",
+        "An employer that rejects everyone with a conviction from all employment opportunities is likely engaging in discrimination."
+      ],
+      "source": "https://www.eeoc.gov/arrestandconviction",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/recruiting.md",
+        "templates/background-check-individualized-assessment.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180",
+      "verification_note": "EEOC, Arrest and Conviction Records: Resources for Job Seekers, Workers and Employers, read 2026-12-18: \"An employer can assess the relevance of a person's criminal history and how it relates to the risks and responsibilities of the job. To do so, the employer should consider: the nature and seriousness of the offense/crime; the time that has passed since the criminal offense or completion of the sentence; and the nature of the job.\" \"An employer cannot refuse to hire people simply because they have been arrested. The fact that a person was arrested is not proof that they committed a crime. There are situations where an employer can explore the person's conduct leading to the arrest and ask them to explain the circumstances.\" \"An employer may ask for more information about a person's criminal history, employment history, education, job training programs while incarcerated, family and community support, employment and character references, and other relevant rehabilitative efforts.\" \"a person should inform the employer if there are errors in their criminal record.\" \"An employer that rejects everyone with a conviction from all employment opportunities is likely engaging in discrimination.\""
+    },
+    {
+      "id": "eeoc-qa-targeted-screen-green-factors",
+      "claim": "The EEOC's Questions and Answers on its April 2012 Enforcement Guidance on arrest and conviction records say an employer may consistently meet the job related and consistent with business necessity defense with a targeted screen considering at least the nature of the crime, the time elapsed and the nature of the job (the Green v. Missouri Pacific Railroad factors, 8th Cir. 1977), followed by an opportunity for an individualized assessment; that arrest records are not probative of criminal conduct while convictions are reliable evidence that the conduct occurred; and that a policy excluding everyone with a criminal record is not job related and consistent with business necessity unless required by federal law.",
+      "value": "considers at least the nature of the crime, the time elapsed and the nature of the job",
+      "match": [
+        "considers at least the nature of the crime, the time elapsed and the nature of the job (the three factors from Green v. Missouri Pacific Railroad, 8th Cir. 1977)",
+        "are not probative of criminal conduct, while convictions are reliable evidence that the conduct occurred",
+        "a policy that excludes everyone with a criminal record is not job related and consistent with business necessity unless federal law requires it"
+      ],
+      "source": "https://www.eeoc.gov/laws/guidance/questions-and-answers-about-eeocs-enforcement-guidance-consideration-arrest-and",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/recruiting.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180",
+      "verification_note": "EEOC Q&A, read 2026-12-18: \"The employer develops a targeted screen considering at least the nature of the crime, the time elapsed, and the nature of the job (the three factors identified by the court in Green v. Missouri Pacific Railroad, 549 F.2d 1158 (8th Cir. 1977)). The employer's policy then provides an opportunity for an individualized assessment for those people identified by the screen, to determine if the policy as applied is job related and consistent with business necessity.\" \"Arrest records are not probative of criminal conduct\" ... \"Convictions are considered reliable evidence that the underlying criminal conduct occurred\" ... \"A policy or practice that excludes everyone with a criminal record from employment will not be job related and consistent with business necessity and therefore will violate Title VII, unless it is required by federal law.\" The Enforcement Guidance page itself (eeoc.gov/laws/guidance/enforcement-guidance-consideration-arrest-and-conviction-records-employment-decisions) returned 404 on 2026-12-18 although the EEOC arrest and conviction hub still links to it; recruiting.md carries a [VERIFY] on its status."
+    },
+    {
+      "id": "eeoc-ftc-background-checks-employers",
+      "claim": "The joint EEOC-FTC publication Background Checks: What Employers Need to Know says the FCRA notice can't be in an employment application; the pre-adverse notice gives the person an opportunity to review the report and explain negative information; employers should apply the same standards to everyone and be prepared to make exceptions for problems revealed during a background check that were caused by a disability; and background reports must be disposed of securely once recordkeeping requirements are met.",
+      "value": "The notice can't be in the employment application",
+      "match": [
+        "The notice can't be in the employment application",
+        "The notice gives the applicant a chance to review the report and explain any negative information",
+        "apply the same standards to everyone, and to be prepared to make exceptions for problems revealed during a background check that were caused by a disability",
+        "then dispose of them securely"
+      ],
+      "source": "https://www.eeoc.gov/laws/guidance/background-checks-what-employers-need-know",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/recruiting.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180",
+      "verification_note": "EEOC and FTC, Background Checks: What Employers Need to Know (issue date 03-11-2014), read 2026-12-18: \"This notice must be in writing and in a stand-alone format. The notice can't be in an employment application.\" \"By giving the person the notice in advance, the person has an opportunity to review the report and explain any negative information.\" \"Apply the same standards to everyone, regardless of their race, national origin, color, sex, religion, disability, genetic information (including family medical history), or age (40 or older).\" \"Be prepared to make exceptions for problems revealed during a background check that were caused by a disability.\" \"the law requires that you dispose of the reports - and any information gathered from them - securely.\""
     },
     {
       "id": "eeoc-ai-guidance",
