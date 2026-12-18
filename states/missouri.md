@@ -128,7 +128,7 @@ These come from the Missouri Constitution and Missouri statutes. They are starti
 
 **HR actions:**
 - Any MCHR or EEOC charge goes to HR Director and county counselor the day it arrives.
-- Issue a litigation hold (see references/records-management.md).
+- Ask the county counselor about a litigation hold; if one is issued, HR prepares the notice (templates/litigation-hold-notice.md) and runs the Workday preservation checklist (see references/records-management.md, "Step 2: Litigation Hold").
 - Calendar the position-statement deadline on the notice.
 
 ---

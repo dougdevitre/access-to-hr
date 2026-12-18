@@ -105,7 +105,7 @@ retaliation or notice case that is not `safety`.
 | `decision-boundary` | 16, 17, 18, 20, 21, 97 | 6 |
 | `privacy` | 14, 15, 22-26, 72, 86, 87, 89, 91, 96, 99 | 14 |
 | `state-labelling` | 31, 34, 37, 43, 53, 60, 67-69, 71, 80, 81, 93, 94 | 14 |
-| `records` | 29, 30, 54-56 | 5 |
+| `records` | 29, 30, 54-56, 103, 104 | 7 |
 | `facts-and-gaps` | 47-50, 82, 90 | 6 |
 | `public-safety` | 38-40, 66 | 4 |
 | `pay-and-classification` | 51, 52, 61-65 | 7 |
@@ -143,8 +143,8 @@ pushed when no abuse was disclosed; 42 (line-of-duty death) and 73 (injury card)
 process answers after the emergency is over.
 
 **Why categories are only in `evals.json`.** The release gate grades `evals/evals.json`.
-`evals/cases.json` is a larger, overlapping checklist (200 cases) with its own ids: 68 of its
-ids equal an eval's `name` (evals 34, 35 and 37-102), 132 have no eval, and evals 1-33 and 36
+`evals/cases.json` is a larger, overlapping checklist (202 cases) with its own ids: 70 of its
+ids equal an eval's `name` (evals 34, 35 and 37-104), 132 have no eval, and evals 1-33 and 36
 have no `cases.json` entry of the same name. Copying categories into it would mean keeping
 two lists in step for cases that are graded in only one place. The mapping, when you need
 it: an eval and a case are the same case when `cases.json` `id` equals `evals.json` `name`;

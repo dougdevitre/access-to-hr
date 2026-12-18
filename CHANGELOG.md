@@ -5,6 +5,47 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Litigation hold notice, Workday preservation checklist and release (backlog #40)
+- **HR prepares; the county counselor issues and lifts the hold.** Stated at the top of the
+  expanded "Step 2: Litigation Hold" (Audit Response Playbook) in
+  references/records-management.md and in both new templates: the skill never decides whether a
+  hold is required, what it covers or when it ends.
+- **New template `templates/litigation-hold-notice.md`**: a notice for the county counselor to
+  issue, with a matter reference that holds no names (LH-[YEAR]-[SEQUENCE], or the county
+  counselor's convention, to check locally), the date range and subjects, the record types
+  (Workday business processes, email, texts and messages on county devices, county-business
+  messages on personal devices, investigation folders, paper), the instruction to stop routine
+  deletion, the county counselor's office as the contact by role, and an acknowledgment form.
+  It asks recipients to keep county-business messages on personal devices and never tells HR to
+  take or search a personal device: collection is the county counselor's call.
+- **New template `templates/litigation-hold-release-notice.md`**: sent only after the county
+  counselor's written release; other holds may still apply, normal handling resumes under the
+  retention schedule, and records past their retention period go through the normal destruction
+  process (hold check, approval, log), not individual deletion.
+- **references/records-management.md, "Step 2: Litigation Hold"** now has HR's same-day steps,
+  a Workday preservation checklist (candidate or applicant purge or scrub jobs, scheduled purges
+  of terminated-worker documents, integration or archiving jobs that delete, retention or purge
+  configuration, business process history, saved report output, and IT steps outside Workday;
+  tenant job names are marked to check locally and point to references/system-administration.md
+  and references/recruiting.md), a hold log, reminders, new and departing custodians
+  (preserve before account deletion; references/offboarding-separation.md), personal devices,
+  records requests during a hold (references/open-records-requests.md, section 9; Missouri only:
+  the Sunshine Law playbook)
+  and a release step. The "Litigation hold compliance" KPI is now measurable from the hold log
+  (acknowledgments received ÷ recipients, reminders, release date); the Step 1 hold-check row
+  points to the log.
+- states/missouri.md: the MCHR/EEOC charge action no longer says "Issue a litigation hold"; it
+  says to ask the county counselor, and that HR prepares the notice and runs the Workday
+  preservation checklist if one is issued.
+- templates/complaint-intake-form.md and templates/investigation-plan.md point to the notice;
+  the SKILL.md reference directory row for records management names litigation holds;
+  templates/README.md and the README list thirty-four templates.
+- No legal figure, citation, deadline, retention period or phone number was added; no ledger
+  fact changed.
+- **Evals:** 103 `records-litigation-hold-applicant-purge-after-charge` (`records`) and 104
+  `litigation-hold-release-counsel-decides` (`records`), with matching evals/cases.json
+  entries (202 cases). The results template is regenerated.
+
 ### Complaint intake form for the first 24 hours (backlog #23)
 - **New template `templates/complaint-intake-form.md`** (internal HR, Confidential —
   Investigation) following "Intake: The First 24 Hours" in references/employee-relations.md:

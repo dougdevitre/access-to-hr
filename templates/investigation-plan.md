@@ -155,7 +155,9 @@ Records requests touching this matter go to: [COUNTY COUNSELOR ROLE], the same d
 - If the matter is a harassment, discrimination or retaliation complaint, the safety-first
   steps in SKILL.md (the escalation table) come before this plan: treat it as a complaint,
   prevent retaliation, consider interim measures, preserve evidence and ask the county
-  counselor about a litigation hold.
+  counselor about a litigation hold. If the county counselor issues one, HR prepares the
+  notice from `templates/litigation-hold-notice.md` and records the matter reference on the
+  "Litigation hold" line of section 8.
 - Use roles and placeholders, never names, in anything shared outside the investigation file.
   Keep the plan in the restricted Confidential — Investigation category, not the general
   personnel file or email (references/privacy-and-redaction.md).
