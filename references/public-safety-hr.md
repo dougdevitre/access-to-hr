@@ -470,7 +470,7 @@ Checked 2026-12-17.
 - 29 CFR 553.210 (fire protection activities), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=210&year=mostrecent
 - 29 CFR 553.211 (law enforcement activities, including correctional security and excluded civilian support), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=211&year=mostrecent
 - 29 CFR 553.212 (twenty percent limitation on nonexempt work, law enforcement), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=212&year=mostrecent
-- U.S. Department of Labor, Fact Sheet #8: Law Enforcement and Fire Protection Employees Under the FLSA, read 2026-12-17: https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters
+- U.S. Department of Labor, Fact Sheet #8: Law Enforcement and Fire Protection Employees Under the FLSA (revised March 2011), read 2026-12-18: https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters
 - 29 CFR 553.224 (work period defined), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=224&year=mostrecent
 - 29 CFR 553.230 (7(k) maximum hours standards), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=230&year=mostrecent
 - 29 CFR 553.51 (7(k) recordkeeping), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=51&year=mostrecent

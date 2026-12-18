@@ -387,7 +387,7 @@ items.csv is sorted in this order.
 
 **Job classification — Common FLSA Misclassification in County Government**
 
-- `V-e9b9fad574` [references/job-classification.md:328](../references/job-classification.md#L328) — any later appeal, rulemaking or CFR correction, and the salary level DOL currently enforces — dol.gov/agencies/whd/overtime
+- `V-84856b5ad2` [references/job-classification.md:328](../references/job-classification.md#L328) — any later appeal, rulemaking or CFR correction — Federal Register and govinfo CFR; DOL's Salary Levels page, read 2026-12-18, does not mention one
 
 **Public safety HR — National/State Certifications**
 
