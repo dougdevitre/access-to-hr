@@ -86,6 +86,27 @@ cause, if any, of the discharge or resignation. A violation can lead to compensa
 
 ---
 
+## Missouri — Reference Requests From Prospective Employers (RSMo 290.152)
+
+- Missouri RSMo 290.152 defines "employer" to include a political subdivision, so it can reach a county.
+- Missouri RSMo 290.152.2: an employer may respond in writing to a written request about a current or former employee from an entity it reasonably believes is a prospective employer, disclosing the nature and character of service and its duration, and truly stating for what cause, if any, the employee was discharged or quit. The response must be consistent with any service letter issued under RSMo 290.140 for the same employee.
+- Missouri RSMo 290.152.3: the employer must send a copy of the letter to the employee at the last known address, and the employee may request a copy for up to one year after the letter's date.
+- Missouri RSMo 290.152.4: the employer is immune from civil liability for a response under this section unless it was false and made with knowledge that it was false or with reckless disregard for whether it was true or false. An employer that violates subsection 2 is liable for compensatory but not punitive damages (RSMo 290.152.5), and a letter under this section is not admitted as evidence in an unemployment compensation claim (RSMo 290.152.6).
+- Missouri practice: a phone call is outside this written process. Take a message, ask for the request in writing, and route it to one point of contact. For a peace officer, investigation records stay confidential (see references/public-safety-hr.md). Ask the county counselor how the county uses this section, who signs, and the approved wording for the cause.
+
+---
+
+## Missouri — Other County Rules HR Gets Asked About
+
+These come from the Missouri Constitution and Missouri statutes. They are starting points: the county counselor applies them to the facts, and HR does not decide them.
+
+- **Nepotism (Missouri Constitution art. VII, §6):** "Any public officer or employee in this state who by virtue of his office or employment names or appoints to public office or employment any relative within the fourth degree, by consanguinity or affinity, shall thereby forfeit his office or employment." The Missouri Revisor's annotation cites State ex inf. Attorney General v. Shull, 887 S.W.2d 397 (Mo. banc 1994): a presiding commissioner who voted for a relative's appointment violated the provision even though the other commissioners' votes were enough. Before any offer to an official's relative, send the county counselor the relationship, the position, and who appoints, votes, supervises and approves pay, and hold the hire until a written answer.
+- **Elected officers' pay (Missouri Constitution art. VII, §13):** "The compensation of state, county and municipal officers shall not be increased during the term of office." Missouri RSMo 50.333.1 creates a salary commission in every nonchartered county, and the compensation it sets is paid beginning with the start of each officer's next term (RSMo 50.333.9). The Missouri Revisor's annotation notes that a midterm increase produced by a statutory formula in place before the official took office was held not to violate art. VII, §13 (State ex rel. George v. Verkamp, 365 S.W.3d 598 (Mo. banc 2012)). Don't enter a midterm raise for an elected officer in Workday until the county counselor confirms in writing that it is lawful and gives the effective date. Charter counties: ask the county counselor what the charter provides.
+- **Medical marijuana (Missouri Constitution art. XIV, §1.7(15)):** unless failing to do so would cost the employer a monetary or licensing-related benefit under federal law, a Missouri employer may not discriminate in hiring, termination or any term or condition of employment based on (a) a person's status as a qualifying patient with a valid identification card, including legal use off the employer's premises during nonworking hours, unless the person was under the influence on the premises or during the hours of employment; or (b) a cardholder's positive marijuana test, unless the person used, possessed or was under the influence of medical marijuana on the premises or during the hours of employment. It does not apply to a position in which legal use affects in any manner the person's ability to perform job-related responsibilities or the safety of others, or conflicts with a bona fide occupational qualification. Missouri art. XIV, §1.7(1) also gives no right to operate a dangerous device or motor vehicle while under the influence (§1.7(1)(c)), and no claim over discipline, up to and including termination, for working or attempting to work under the influence (§1.7(1)(d)). Federal DOT rule for CDL drivers, as of the 2025-10-01 annual edition: an MRO must not verify a test negative based on a physician's recommendation of a Schedule I drug, such as under a state medical marijuana law (49 CFR 40.151(e)). Marijuana's federal scheduling has been under review, so confirm the current DOT rule with the MRO. Whether a non-CDL position falls in the Missouri safety exception is for the county counselor.
+- **Firearms in county buildings (Missouri RSMo 571.107.1):** a county may, by rule, administrative regulation or ordinance, prohibit or limit concealed carry by permit holders in the portion of a building it owns, leases or controls. The restricted area must be clearly identified by signs posted at its entrance, and the rule may not set a criminal penalty but may provide that county employees who violate it are subject to discipline (RSMo 571.107.1(6)). Courtrooms and court offices are listed separately (RSMo 571.107.1(4)); for those areas, possession of a firearm in a vehicle on the premises is not a criminal offense so long as it is not removed from the vehicle or brandished. Missouri RSMo 21.750 preempts local firearms regulation except as that section provides. The county authority in 571.107.1(6) speaks of buildings: ask the county counselor what the county may say about firearms in employees' locked personal vehicles on county lots, and coordinate courthouse rules with the presiding judge and the sheriff.
+
+---
+
 ## Missouri — Human Rights Act (MHRA, RSMo Chapter 213)
 
 | Item | Rule | Status |
@@ -235,6 +256,24 @@ Which county roles must report child abuse or neglect (RSMo 210.115.1) and abuse
 
 ---
 
+## Missouri — Holidays, Breaks, Pay Frequency and Tobacco
+
+| Item | Rule (Missouri) | Source |
+|---|---|---|
+| State public holidays | Missouri RSMo 9.010 declares these public holidays: January 1, the third Monday of January, February 12, the third Monday in February, May 8, the last Monday in May, June 19, July 4, the first Monday in September, the second Monday in October, November 11, the fourth Thursday in November and December 25. When one of them falls on a Sunday, the Monday after it is the holiday | RSMo 9.010 |
+| Meal and rest breaks | MO DOLIR: "There are no state laws regarding breaks or lunch periods." County policy and MOUs set them; federal hours-worked rules still apply (references/time-tracking-payroll.md) | MO DOLIR, Wages, Hours & Dismissal Rights FAQ |
+| Pay frequency | Missouri RSMo 290.080 requires "corporations doing business in this state" (and railroad operators) to pay wages at least semimonthly, within 16 days of the close of each payroll period; executive, administrative and professional employees, and employees paid in whole or in part by commission, may be paid monthly at the employer's option. Its text does not name counties | RSMo 290.080 |
+| Off-duty tobacco and alcohol use | Missouri RSMo 290.145: an employer may not refuse to hire, discharge or otherwise disadvantage someone because they use lawful alcohol or tobacco products off the employer's premises while not working, unless the use interferes with the employee's duties and performance, coworkers, or the employer's operations. Lower health premiums or deductibles for non-users are allowed. The section says it creates no cause of action for injunctive relief, damages or other relief | RSMo 290.145 |
+| Indoor smoking | Missouri: no smoking in a public place or public meeting except in a designated smoking area (RSMo 191.767.1). A public place is any enclosed indoor area used by the general public or serving as a place of work (RSMo 191.765(5)). "Smoking" means possession of burning tobacco (RSMo 191.765(7)), so these sections do not mention vapor products or building entrances | RSMo 191.765, 191.767 |
+
+**County action (Missouri):** whether RSMo 290.080 and 290.145 reach a county, whether the
+county must close on or pay for each RSMo 9.010 holiday, and how a smoking or vaping rule
+applies at entrances and in county vehicles are questions for the county counselor. The
+county's adopted holiday schedule, personnel policy and each MOU set the Workday holiday
+calendar, breaks and pay frequency.
+
+---
+
 ## Quick Reference — Missouri vs. Federal
 
 | Topic | Federal | Missouri |
@@ -275,6 +314,14 @@ Missouri statute sections cited in this file were re-read on revisor.mo.gov on 2
 - RSMo 105.055 (public-employee whistleblower protection), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=105.055
 - RSMo 290.110 (final pay): https://revisor.mo.gov/main/OneSection.aspx?section=290.110
 - RSMo 290.140 (service letter): https://revisor.mo.gov/main/OneSection.aspx?section=290.140
+- Missouri RSMo 290.152 (Employer response to request for information about current or former employee), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=290.152
+- Missouri RSMo 50.333 (Salary commission, noncharter counties), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=50.333
+- Missouri RSMo 571.107 (Permit does not authorize concealed firearms, where), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=571.107
+- Missouri RSMo 21.750 (Firearms legislation preemption by general assembly), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=21.750
+- Missouri Constitution art. VII, §6 (Penalty for nepotism), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=VII%20%20%20%206&constit=y
+- Missouri Constitution art. VII, §13 (Limitation on increase of compensation), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=VII%20%20%20%2013&constit=y
+- Missouri Constitution art. XIV, §1 (medical marijuana; employment, 7(1) and 7(15)), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=XIV%20%20%20%201&constit=y
+- 49 CFR 40.151 (What are MROs prohibited from doing), annual edition 2025-10-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/49/40?sectionnum=151&year=mostrecent
 - RSMo 105.270 (military leave, public employees): https://revisor.mo.gov/main/OneSection.aspx?section=105.270
 - RSMo 494.460 (jury service): https://revisor.mo.gov/main/OneSection.aspx?section=494.460
 - RSMo 115.639 (time off to vote): https://revisor.mo.gov/main/OneSection.aspx?section=115.639
@@ -301,3 +348,9 @@ Missouri statute sections cited in this file were re-read on revisor.mo.gov on 2
 - Missouri RSMo 290.642 (Repealed L. 2025 H.B. 567, et al.), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.642
 - Missouri RSMo 70.670 (Early retirement, application — requirements — option — benefits, how computed), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.670
 - Missouri DSS, New Hire Reporting FAQs (who must be reported, including re-hires), read 2026-12-18: https://missouriemployer.dss.mo.gov/Help/FAQs.htm
+- Missouri RSMo 9.010 (Public holidays), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=9.010
+- Missouri DOLIR, Wages, Hours & Dismissal Rights FAQ (breaks and lunch periods), read 2026-12-18: https://labor.mo.gov/faq/topic/wages-hours-dismissal-rights
+- Missouri RSMo 290.080 (Employees paid semimonthly), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=290.080
+- Missouri RSMo 290.145 (Alcohol or tobacco use not during working hours), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=290.145
+- Missouri RSMo 191.765 (Smoking in public places, definitions), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=191.765
+- Missouri RSMo 191.767 (No smoking in public places except designated areas), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=191.767

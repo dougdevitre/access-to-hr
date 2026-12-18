@@ -5,6 +5,49 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Missouri answer audit, round 2
+22 more Missouri county HR questions (Q23–Q44) were run the same way as round 1: answered from
+the skill alone, then each answer was checked against primary sources (revisor.mo.gov, including
+the Missouri Constitution; labor.mo.gov; govinfo; DOL), and the findings were re-checked
+independently. No answer stated wrong law. Six answers missed a rule the user needed, and these
+gaps are now filled:
+- **References (missouri-specific.md):** Missouri RSMo 290.152 reaches political subdivisions.
+  A written reply to a written request from a prospective employer must be copied to the
+  employee, and the employer is immune unless the reply was knowingly false or made with
+  reckless disregard for the truth.
+- **Medical marijuana (missouri-specific.md, public-safety-hr.md):** Missouri Constitution
+  art. XIV, §1.7 employment protections and their limits (on-premises or on-duty use, safety
+  positions, the federal-benefit exception). For CDL drivers, the federal rule that an MRO does
+  not verify a test as negative because of a state medical marijuana recommendation
+  (49 CFR 40.151(e)).
+- **Firearms (missouri-specific.md):** a county may restrict concealed carry in buildings it
+  owns, leases or controls (RSMo 571.107.1(6)), with signs at the entrance and no criminal
+  penalty. Vehicles in county lots are a question for the county counselor.
+- **Holidays (missouri-specific.md):** the RSMo 9.010 list, including the Sunday-to-Monday rule.
+  The county's schedule and MOUs set the Workday calendar.
+- **Payroll cards and pay frequency:** Regulation E bars requiring an account at a particular
+  institution as a condition of employment (12 CFR 1005.10(e)(2)). Missouri RSMo 290.080
+  (semimonthly pay) is named, and whether it reaches a county is a question for counsel.
+- **Deputy dismissal (public-safety-hr.md):** the RSMo 57.275 written-grounds and hearing
+  procedure (request within three working days; the sheriff decides), with the RSMo 57.015
+  definitions.
+
+Smaller additions:
+- nepotism (Mo. Const. art. VII, §6) and elected-officer pay during a term (art. VII, §13;
+  RSMo 50.333)
+- the Hatch Act remedy and exceptions, and the Missouri rule against spending public funds on
+  candidates
+- the pumping-break pay rule and the small-employer limit
+- Missouri tobacco law
+- no state break law, plus the federal hours-worked rules for breaks
+- CDL post-positive steps (49 CFR 382 and Part 40)
+- the ADEA waiver elements
+- ADA Title II employment coverage for counties of any size (28 CFR 35.140)
+
+The audit added 28 new ledger facts (555 pass) and 22 new eval cases.
+
+## 2026-12-18 — Missouri answer audit, round 1 (PR #34)
+
 ### Missouri answer audit
 22 realistic Missouri county HR questions were answered from the skill's own files, then each
 answer was checked against primary sources (revisor.mo.gov, labor.mo.gov, Missouri DSS, govinfo,
@@ -36,7 +79,7 @@ missed a critical rule and about 9 were incomplete; the skill text behind each g
 - 21 new ledger facts (468 pass) and 21 new eval cases in `evals/cases.json`, one for each audited
   question except Q20 (E-Verify), which the existing `e-verify-county` case covers.
 
-## 2026-12-18 — Merged to main: #26–#33 (bargaining range, death-in-service, I-9/E-Verify, [VERIFY] answer guidance, board memos, retention basis, leave triage, federal citations)
+## 2026-12-18 — Merged to main: #26–#33 and #35–#37 (evals, reclassification, pay placement, bargaining range, death-in-service, I-9/E-Verify, [VERIFY] answer guidance, board memos, retention basis, leave triage, federal citations)
 
 ### Non-Missouri and multi-turn evals (backlog #65)
 No reference file or SKILL.md rule changed, and no figure or citation was added: the new evals reuse rules already in SKILL.md and the references, and the unledgered baseline did not grow.

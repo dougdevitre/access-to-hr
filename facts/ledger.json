@@ -8926,6 +8926,476 @@
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
+    },
+    {
+      "id": "mo-reference-requests-290152",
+      "claim": "Missouri RSMo 290.152: 'employer' includes a political subdivision; an employer may respond in writing to a written request from a reasonably believed prospective employer, disclosing nature, character and duration of service and truly stating the cause, if any, of discharge or quitting, consistent with any RSMo 290.140 service letter; it must send a copy to the employee's last known address (employee may request a copy for up to one year); it is immune from civil liability unless the response was knowingly false or made with reckless disregard for its truth; a violation of subsection 2 carries compensatory but not punitive damages.",
+      "value": "RSMo 290.152",
+      "match": [
+        "Missouri RSMo 290.152 defines \"employer\" to include a political subdivision, so it can reach a county.",
+        "The response must be consistent with any service letter issued under RSMo 290.140 for the same employee.",
+        "the employee may request a copy for up to one year after the letter's date",
+        "Missouri RSMo 290.152.4: the employer is immune from civil liability for a response under this section unless it was false",
+        "liable for compensatory but not punitive damages (RSMo 290.152.5)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.152",
+      "verification_note": "Verbatim, RSMo 290.152 (effective 28 Aug 1999): 1(1) \"'Employer', any individual, organization, partnership, political subdivision, corporation or other legal entity ...\"; 2 \"An employer may: (1) Respond in writing to a written request concerning a current or former employee from an entity or person which the employer reasonably believes to be a prospective employer ... The information provided pursuant to this section shall be consistent with the content of any service letter provided pursuant to section 290.140 for the same employee.\" 3 \"The employer shall send a copy of any letter ... to the current employee or former employee at the employee's last known address. The current or former employee may request ... a copy of the letter ... for up to one year following the date of such letter.\" 4 \"... immune from civil liability ... unless such response was false and made with knowledge that it was false or with reckless disregard for whether such response was true or false.\" 5 \"Any employer who violates the provisions of subsection 2 of this section shall be liable for compensatory damages but not punitive damages.\" 6 \"Any letter issued pursuant to this section shall not be admitted as evidence in an unemployment compensation claim.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-const-nepotism-vii-6",
+      "claim": "Missouri Constitution art. VII, §6: a public officer or employee who by virtue of office or employment names or appoints to public office or employment any relative within the fourth degree, by consanguinity or affinity, forfeits the office or employment; the Revisor's annotation cites State ex inf. Attorney General v. Shull, 887 S.W.2d 397 (Mo. banc 1994) (a presiding commissioner's vote for a relative violated the provision even though other votes sufficed).",
+      "value": "art. VII, §6",
+      "match": [
+        "names or appoints to public office or employment any relative within the fourth degree, by consanguinity or affinity, shall thereby forfeit his office or employment.",
+        "State ex inf. Attorney General v. Shull, 887 S.W.2d 397 (Mo. banc 1994)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=VII%20%20%20%206&constit=y",
+      "verification_note": "Verbatim, Mo. Const. art. VII §6: \"Any public officer or employee in this state who by virtue of his office or employment names or appoints to public office or employment any relative within the fourth degree, by consanguinity or affinity, shall thereby forfeit his office or employment.\" Revisor annotation: \"(1994) Although other county commissioners cast sufficient number of votes to assure appointment, when presiding commissioner of county participated in appointment process by voting for the appointment of presiding commissioner's sister-in- law as trustee of county board (a nonpaying position), appointment violated an antinepotism provision of constitution. State ex inf. Attorney General v. Shull, 887 S.W.2d 397 (Mo. en banc).\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-const-officer-pay-vii-13",
+      "claim": "Missouri Constitution art. VII, §13: the compensation of state, county and municipal officers shall not be increased during the term of office; the Revisor's annotation cites State ex rel. George v. Verkamp, 365 S.W.3d 598 (Mo. banc 2012) (a midterm increase from a statutory formula in place before the official took office does not violate it).",
+      "value": "art. VII, §13",
+      "match": [
+        "\"The compensation of state, county and municipal officers shall not be increased during the term of office.\"",
+        "(State ex rel. George v. Verkamp, 365 S.W.3d 598 (Mo. banc 2012))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=VII%20%20%20%2013&constit=y",
+      "verification_note": "Verbatim, Mo. Const. art. VII §13: \"The compensation of state, county and municipal officers shall not be increased during the term of office; nor shall the term of any officer be extended.\" Revisor annotation: \"(2012) Section is not violated by midterm increase in compensation resulting from application of a statutory formula for calculating compensation in place prior to time official was elected or took office. State ex rel. George v. Verkamp, 365 S.W.3d 598 (Mo.banc).\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-salary-commission-50333",
+      "claim": "Missouri RSMo 50.333.1: there is a salary commission in every nonchartered county; 50.333.9: the compensation it sets is paid beginning with the start of the subsequent term of office of each officer.",
+      "value": "RSMo 50.333",
+      "match": [
+        "Missouri RSMo 50.333.1 creates a salary commission in every nonchartered county, and the compensation it sets is paid beginning with the start of each officer's next term (RSMo 50.333.9)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=50.333",
+      "verification_note": "Verbatim, RSMo 50.333 (effective 28 Aug 2026): 1 \"There shall be a salary commission in every nonchartered county.\" 9 \"The salary commission shall issue, not later than December fifteenth of any year in which it meets, a report of compensation to be paid to each officer and the compensation so set shall be paid beginning with the start of the subsequent term of office of each officer.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-const-medical-marijuana-employment-xiv",
+      "claim": "Missouri Constitution art. XIV, §1.7(15): unless it would cost the employer a monetary or licensing-related benefit under federal law, an employer may not discriminate in hiring, termination or terms of employment based on (a) qualifying-patient cardholder status, including legal off-premises use during nonworking hours, unless the person was under the influence on the premises or during hours of employment, or (b) a cardholder's positive marijuana test, unless the person used, possessed or was under the influence on the premises or during hours of employment; it does not apply to positions where legal use affects job performance or the safety of others, or conflicts with a BFOQ. Art. XIV, §1.7(1)(c): no right to operate a dangerous device or motor vehicle under the influence; §1.7(1)(d): no claim for discipline, up to termination, for working or attempting to work under the influence.",
+      "value": "art. XIV, §1.7(15)",
+      "match": [
+        "unless failing to do so would cost the employer a monetary or licensing-related benefit under federal law, a Missouri employer may not discriminate in hiring, termination or any term or condition of employment",
+        "It does not apply to a position in which legal use affects in any manner the person's ability to perform job-related responsibilities or the safety of others",
+        "no claim over discipline, up to and including termination, for working or attempting to work under the influence (§1.7(1)(d))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=XIV%20%20%20%201&constit=y",
+      "verification_note": "Verbatim, Mo. Const. art. XIV §1 (effective 08 Dec 2022), 7(15): \"Unless a failure to do so would cause an employer to lose a monetary or licensing-related benefit under federal law, an employer may not discriminate against a person in hiring, termination or any term or condition of employment or otherwise penalize a person, if the discrimination is based upon either of the following: (a) The person's status as a qualifying patient or primary caregiver who has a valid identification card, including the person's legal use of a lawful marijuana product off the employer's premises during nonworking hours, unless the person was under the influence of medical marijuana on the premises of the place of employment or during the hours of employment; or (b) A positive drug test for marijuana components or metabolites of a person who has a valid qualifying patient identification card, unless the person used, possessed, or was under the influence of medical marijuana on the premises of the place of employment or during the hours of employment. Nothing in this subdivision shall apply to an employee in a position in which legal use of a lawful marijuana product affects in any manner a person's ability to perform job-related employment responsibilities or the safety of others, or conflicts with a bona fide occupational qualification that is reasonably related to the person's employment.\" 7(1): \"Nothing in this section permits a person to: ... (c) Operate, navigate, or be in actual physical control of any dangerous device or motor vehicle, aircraft or motorboat while under the influence of marijuana ... (d) Bring a claim against any employer ... based on the employer ... disciplining the employee or former employee, up to and including termination from employment, for working or attempting to work while under the influence of marijuana.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "dot-mro-no-medical-marijuana-negative-40151e",
+      "claim": "Under 49 CFR 40.151(e) (2025-10-01 annual edition), an MRO must not verify a DOT drug test negative based on information that a physician recommended a Schedule I drug, e.g. under a state medical marijuana law.",
+      "value": "49 CFR 40.151(e)",
+      "match": [
+        "an MRO must not verify a test negative based on a physician's recommendation of a Schedule I drug, such as under a state medical marijuana law (49 CFR 40.151(e))"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/49/40?sectionnum=151&year=mostrecent",
+      "verification_note": "Verbatim, 49 CFR 40.151(e) (10-1-25 edition): \"You must not verify a test negative based on information that a physician recommended that the employee use a drug listed in Schedule I of the Controlled Substances Act. (e.g., under a state law that purports to authorize such recommendations, such as the 'medical marijuana' laws that some states have adopted).\" The most recent 21 CFR 1308.11 annual edition on govinfo (4-1-25) still lists marihuana in Schedule I; later rescheduling action could not be checked from allowed sources.",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-11-01",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "mo-firearms-county-buildings-571107",
+      "claim": "Missouri RSMo 571.107.1(6): a county may by rule, administrative regulation or ordinance prohibit or limit concealed carry by permit holders in the portion of a building it owns, leases or controls; the area must be identified by signs at its entrance; no criminal penalty, but employees may be disciplined. 571.107.1(4) separately covers courtrooms and court offices, where a firearm in a vehicle on the premises is not a criminal offense if not removed or brandished.",
+      "value": "RSMo 571.107.1",
+      "match": [
+        "prohibit or limit concealed carry by permit holders in the portion of a building it owns, leases or controls",
+        "may provide that county employees who violate it are subject to discipline (RSMo 571.107.1(6)). Courtrooms and court offices are listed separately (RSMo 571.107.1(4))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=571.107",
+      "verification_note": "Verbatim, RSMo 571.107.1(6): \"The general assembly, supreme court, county or municipality may by rule, administrative regulation, or ordinance prohibit or limit the carrying of concealed firearms by permit or endorsement holders in that portion of a building owned, leased or controlled by that unit of government. Any portion of a building in which the carrying of concealed firearms is prohibited or limited shall be clearly identified by signs posted at the entrance to the restricted area. ... The statute, rule or ordinance shall not specify any criminal penalty for its violation but may specify that persons violating the statute, rule or ordinance may be denied entrance to the building, ordered to leave the building and if employees of the unit of government, be subjected to disciplinary measures ...\" 571.107.1(4): \"Any courthouse solely occupied by the circuit, appellate or supreme court, or any courtrooms, administrative offices, libraries or other rooms of any such court ... Possession of a firearm in a vehicle on the premises of any of the areas listed in this subdivision shall not be a criminal offense so long as the firearm is not removed from the vehicle or brandished while the vehicle is on the premises\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-firearms-preemption-21750",
+      "claim": "Missouri RSMo 21.750 preempts the field of firearms legislation to the exclusion of any political subdivision's order, ordinance or regulation, except as provided in subsection 3.",
+      "value": "RSMo 21.750",
+      "match": [
+        "Missouri RSMo 21.750 preempts local firearms regulation except as that section provides."
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=21.750",
+      "verification_note": "Verbatim, RSMo 21.750.1: \"The general assembly hereby occupies and preempts the entire field of legislation touching in any way firearms, components, ammunition and supplies to the complete exclusion of any order, ordinance or regulation by any political subdivision of this state. Any existing or future orders, ordinances or regulations in this field are hereby and shall be null and void except as provided in subsection 3 of this section.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-public-holidays-9-010",
+      "claim": "Missouri RSMo 9.010 declares as public holidays January 1, the third Monday of January, February 12, the third Monday in February, May 8, the last Monday in May, June 19, July 4, the first Monday in September, the second Monday in October, November 11, the fourth Thursday in November and December 25; a holiday that falls on a Sunday is observed the following Monday.",
+      "value": "RSMo 9.010",
+      "match": [
+        "Missouri RSMo 9.010 declares these public holidays: January 1, the third Monday of January, February 12, the third Monday in February, May 8, the last Monday in May, June 19, July 4, the first Monday in September, the second Monday in October, November 11, the fourth Thursday in November and December 25. When one of them falls on a Sunday, the Monday after it is the holiday",
+        "RSMo 9.010"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=9.010",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "verification_note": "RSMo 9.010 (effective 8/28/2022), read 2026-12-18: \"The first day of January, the third Monday of January, the twelfth day of February, the third Monday in February, the eighth day of May, the last Monday in May, the nineteenth day of June, the fourth day of July, the first Monday in September, the second Monday in October, the eleventh day of November, the fourth Thursday in November, and the twenty-fifth of December, are declared and established public holidays; and when any of such holidays falls upon Sunday, the Monday next following shall be considered the holiday.\""
+    },
+    {
+      "id": "mo-no-state-break-law",
+      "claim": "Missouri: MO DOLIR states there are no state laws regarding breaks or lunch periods.",
+      "value": "There are no state laws regarding breaks or lunch periods.",
+      "match": [
+        "MO DOLIR: \"There are no state laws regarding breaks or lunch periods.\""
+      ],
+      "source": "https://labor.mo.gov/faq/topic/wages-hours-dismissal-rights",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "verification_note": "MO DOLIR FAQ, read 2026-12-18: \"Are breaks or lunch periods required? ... There are no state laws regarding breaks or lunch periods. These issues might be addressed by company policy, or could be covered by union contract.\""
+    },
+    {
+      "id": "mo-pay-frequency-290-080",
+      "claim": "Missouri RSMo 290.080 requires corporations doing business in Missouri and railroad operators to pay wages at least semimonthly, within 16 days of the close of each payroll period; executive, administrative and professional employees and commissioned employees may be paid monthly at the employer's option. Its text does not name counties.",
+      "value": "RSMo 290.080",
+      "match": [
+        "Missouri RSMo 290.080 requires \"corporations doing business in this state\" (and railroad operators) to pay wages at least semimonthly, within 16 days of the close of each payroll period",
+        "Missouri pay frequency for corporations is set by RSMo 290.080"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.080",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md",
+        "references/time-tracking-payroll.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "verification_note": "RSMo 290.080 (effective 8/28/1955), read 2026-12-18: \"All corporations doing business in this state, and all persons operating railroads or railroad shops in this state, shall pay the wages and salaries of their employees as often as semimonthly, within sixteen days of the close of each payroll period; provided, however, that executive, administrative and professional employees, and sales people and other employees compensated in whole or in part on a commission basis, at the option of such employers, may be paid their salaries or commissions monthly.\""
+    },
+    {
+      "id": "mo-off-duty-tobacco-290-145",
+      "claim": "Missouri RSMo 290.145 makes it an improper employment practice to refuse to hire, discharge or otherwise disadvantage an individual for lawful alcohol or tobacco use off the employer's premises during non-working hours, unless the use interferes with duties, coworkers or operations; reduced health premiums or deductibles for non-users are allowed; the section creates no cause of action for injunctive relief, damages or other relief.",
+      "value": "RSMo 290.145",
+      "match": [
+        "Missouri RSMo 290.145: an employer may not refuse to hire, discharge or otherwise disadvantage someone because they use lawful alcohol or tobacco products off the employer's premises while not working"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=290.145",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "verification_note": "RSMo 290.145 (effective 8/28/2006), read 2026-12-18: \"It shall be an improper employment practice for an employer to refuse to hire, or to discharge, any individual, or to otherwise disadvantage any individual, with respect to compensation, terms or conditions of employment because the individual uses lawful alcohol or tobacco products off the premises of the employer during hours such individual is not working for the employer, unless such use interferes with the duties and performance of the employee, the employee's coworkers, or the overall operation of the employer's business; except that, nothing in this section shall prohibit an employer from providing or contracting for health insurance benefits at a reduced premium rate or at a reduced deductible level for employees who do not smoke or use tobacco products. ... The provisions of this section shall not be deemed to create a cause of action for injunctive relief, damages or other relief.\""
+    },
+    {
+      "id": "mo-public-place-smoking-191-767",
+      "claim": "Missouri RSMo 191.767.1: a person may not smoke in a public place or public meeting except in a designated smoking area; RSMo 191.765(5) defines a public place as any enclosed indoor area used by the general public or serving as a place of work; RSMo 191.765(7) defines smoking as possession of burning tobacco.",
+      "value": "RSMo 191.767.1",
+      "match": [
+        "no smoking in a public place or public meeting except in a designated smoking area (RSMo 191.767.1)",
+        "\"Smoking\" means possession of burning tobacco (RSMo 191.765(7))",
+        "A public place is any enclosed indoor area used by the general public or serving as a place of work (RSMo 191.765(5))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=191.767",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/missouri-specific.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "verification_note": "RSMo 191.767.1 (effective 8/28/1992), read 2026-12-18: \"A person shall not smoke in a public place or in a public meeting except in a designated smoking area.\" RSMo 191.765 (https://revisor.mo.gov/main/OneSection.aspx?section=191.765): \"(5) 'Public place', any enclosed indoor area used by the general public or serving as a place of work including, but not limited to: ... (c) Any vehicle used for public transportation ...\"; \"(7) 'Smoking', possession of burning tobacco in the form of a cigarette, cigar, pipe or other smoking equipment.\""
+    },
+    {
+      "id": "mo-public-funds-candidates-115-646",
+      "claim": "Missouri RSMo 115.646: no officer, employee or agent of a political subdivision may make a contribution or expenditure of public funds to advocate, support or oppose a ballot measure or a candidate for public office; a purposeful violation is a class four election offense.",
+      "value": "RSMo 115.646",
+      "match": [
+        "Missouri: no officer, employee or agent of a political subdivision may make a contribution or expenditure of public funds to advocate, support or oppose a candidate or ballot measure; a purposeful violation is a class four election offense (RSMo 115.646)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=115.646",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/onboarding.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "verification_note": "RSMo 115.646 (effective 8/28/2026, A.L. 2026 H.B. 1871), read 2026-12-18: \"No contribution or expenditure of public funds shall be made directly by any officer, employee, or agent of any political subdivision, special district, or charter school to advocate, support, or oppose the passage or defeat of any ballot measure or the nomination or election of any candidate for public office ... Any purposeful violation of this section shall be punished as a class four election offense.\""
+    },
+    {
+      "id": "hatch-act-nonpartisan-and-withholding",
+      "claim": "Hatch Act (state and local): the candidacy bar in 5 U.S.C. 1502(a)(3) does not apply in an election in which no candidate represents a party whose presidential-elector candidates received votes in the last presidential election (5 U.S.C. 1503); if an employee whose violation warrants removal is not removed within 30 days after notice, the MSPB orders the federal agency to withhold from its loans or grants an amount equal to 2 years' pay (5 U.S.C. 1506(a)).",
+      "value": "5 U.S.C. 1506(a)",
+      "match": [
+        "The candidacy bar does not apply in an election in which no candidate is to be nominated or elected as representing a party whose candidates for presidential elector received votes in the last presidential election (5 U.S.C. 1503), so check whether the race is partisan",
+        "If the Merit Systems Protection Board finds that a violation warrants removal and the employee is not removed within 30 days after notice, it orders the federal agency to withhold from its loans or grants to the county an amount equal to 2 years' pay (5 U.S.C. 1506(a))"
+      ],
+      "source": "https://www.govinfo.gov/link/uscode/5/1506?link-type=html",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/onboarding.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "5 U.S.C. 1506(a) (2025 edition), read 2026-12-18: \"When the Merit Systems Protection Board finds— (1) that a State or local officer or employee has not been removed from his office or employment within 30 days after notice of a determination by the Board that he has violated section 1502 of this title and that the violation warrants removal ... the Board shall make and certify to the appropriate Federal agency an order requiring that agency to withhold from its loans or grants to the State or local agency to which notice was given an amount equal to 2 years' pay\". 5 U.S.C. 1503 (https://www.govinfo.gov/link/uscode/5/1503?link-type=html): \"Section 1502(a)(3) of this title does not prohibit any State or local officer or employee from being a candidate in any election if none of the candidates is to be nominated or elected at such election as representing a party any of whose candidates for Presidential elector received votes in the last preceding election at which Presidential electors were selected.\""
+    },
+    {
+      "id": "pump-act-pay-and-small-employer",
+      "claim": "FLSA pump breaks must be paid unless the employee is completely relieved from duty; an employee who uses paid break time to pump is paid the same way as others; employers with fewer than 50 employees are exempt only if compliance would impose an undue hardship, counting all employees at every worksite.",
+      "value": "fewer than 50 employees",
+      "match": [
+        "The break must be paid unless the employee is completely relieved from duty, and an employee who uses paid break time to pump is paid the same way as other employees. An employer with fewer than 50 employees is exempt only if compliance would impose an undue hardship (all employees at every worksite count)"
+      ],
+      "source": "https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/leave-absence.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation",
+      "verification_note": "DOL Fact Sheet #73, read 2026-12-18: \"Under the FLSA, when an employee is using break time at work to express breast milk they either: Must be completely relieved from duty; or Must be paid for the break time. Further, when employers provide paid breaks, an employee who uses such break time to pump breast milk must be compensated in the same way that other employees are compensated for break time.\" and \"Employers with fewer than 50 employees are not subject to the FLSA break time and space requirements if compliance with the provision would impose an undue hardship. ... All employees who work for the covered employer, regardless of work site, are counted when determining whether this exemption may apply.\""
+    },
+    {
+      "id": "flsa-rest-meal-785-18-19",
+      "claim": "29 CFR 785.18: rest periods of about 5 to 20 minutes must be counted as hours worked; 29 CFR 785.19(a): bona fide meal periods (ordinarily 30 minutes or more) are not worktime, and the employee must be completely relieved from duty.",
+      "value": "29 CFR 785.19(a)",
+      "match": [
+        "a bona fide meal period (ordinarily 30 minutes or more) is not worktime only if the employee is completely relieved from duty (29 CFR 785.19(a)); rest periods of about 5 to 20 minutes must be counted as hours worked (29 CFR 785.18)"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/29/785?sectionnum=19&year=mostrecent",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/time-tracking-payroll.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR (7-1-25 edition), read 2026-12-18. 785.18: \"Rest periods of short duration, running from 5 minutes to about 20 minutes ... They must be counted as hours worked.\" 785.19(a): \"Bona fide meal periods are not worktime. ... The employee must be completely relieved from duty for the purposes of eating regular meals. Ordinarily 30 minutes or more is long enough for a bona fide meal period.\""
+    },
+    {
+      "id": "reg-e-compulsory-use-payroll",
+      "claim": "Regulation E, 12 CFR 1005.10(e)(2): no financial institution or other person may require a consumer to establish an account for receipt of electronic fund transfers with a particular institution as a condition of employment; 12 CFR 1005.2(j) defines person to include a government agency.",
+      "value": "12 CFR 1005.10(e)(2)",
+      "match": [
+        "Regulation E: no financial institution \"or other person may require a consumer to establish an account for receipt of electronic fund transfers with a particular institution as a condition of employment\" (12 CFR 1005.10(e)(2)); \"person\" includes a government agency (12 CFR 1005.2(j))"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/12/1005?sectionnum=10&year=mostrecent",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/time-tracking-payroll.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "12 CFR 1005.10(e)(2) (1-1-26 edition), read 2026-12-18: \"Employment or government benefit. No financial institution or other person may require a consumer to establish an account for receipt of electronic fund transfers with a particular institution as a condition of employment or receipt of a government benefit.\" 12 CFR 1005.2(j) (https://www.govinfo.gov/link/cfr/12/1005?sectionnum=2&year=mostrecent): \"'Person' means a natural person or an organization, including a corporation, government agency, estate, trust, partnership, proprietorship, cooperative, or association.\""
+    },
+    {
+      "id": "mo-deputy-dismissal-hearing-57-275",
+      "claim": "Missouri RSMo 57.275.1: a full-time deputy sheriff who is dismissed is furnished written notice of the grounds and may request a hearing, in writing to the sheriff, within three working days of receipt of the grounds; the sheriff schedules a closed hearing before a hearing board the sheriff appoints, within thirty days after receiving the written request; the board's written report of the facts goes to the sheriff, who has the final decision-making authority. An agency complies if it has published dismissal policies, gives written grounds, allows the officer to request and have a hearing, and gives written results (57.275.1(1)-(4)).",
+      "value": "may then request a hearing in writing to the sheriff within three working days of receipt of the grounds (RSMo 57.275.1)",
+      "match": [
+        "may then request a hearing in writing to the sheriff within three working days of receipt of the grounds (RSMo 57.275.1)",
+        "within thirty days after the written request was received; the board sends the sheriff a written report of the facts, and the sheriff \"has the final decision-making authority\" (RSMo 57.275.1)",
+        "gives the deputy the written results (RSMo 57.275.1(1)-(4))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=57.275",
+      "verification_note": "Verbatim, RSMo 57.275.1 (effective 28 Aug 1998): \"Any full-time deputy sheriff upon dismissal shall be furnished with a written notice of the grounds for the dismissal. Upon receipt of the written grounds for the dismissal, the deputy sheriff may request a hearing. The request must be made to the sheriff, in writing, within three working days of receipt of the grounds for dismissal. Such hearing shall take place before the hearing board to be appointed by the sheriff. The sheriff shall schedule a closed hearing within a reasonable time but within thirty days after the written request was received by the sheriff. A written report of the facts determined during the hearing shall be forwarded to the sheriff. The sheriff will review the findings, and has the final decision-making authority. Any law enforcement agency shall be deemed to be in compliance with this section if the agency: (1) Has published and distributed department policies and procedures which include provisions for dismissal of deputy sheriffs or other employees; (2) Provides a deputy sheriff who has been dismissed written notification of the grounds for the dismissal; (3) Allows the officer to request and have a hearing; and (4) Provides the officer with written results of such hearing.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-deputy-at-will-57-275-2",
+      "claim": "Missouri RSMo 57.275.2: the section's procedural requirements create no new substantive due process rights, and nothing in chapter 57 confers an employment status for deputy sheriffs other than at-will status.",
+      "value": "says nothing in chapter 57 gives deputies an employment status other than at-will (RSMo 57.275.2)",
+      "match": [
+        "The section creates no new substantive due process rights, and it says nothing in chapter 57 gives deputies an employment status other than at-will (RSMo 57.275.2)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=57.275",
+      "verification_note": "Verbatim, RSMo 57.275.2: \"The procedural requirements created pursuant to this section shall not be interpreted as creating any new substantive due process rights. Nothing in this chapter shall be interpreted as conferring or creating an employment status for deputy sheriffs other than at-will status and nothing in this chapter shall be interpreted as depriving any person of any rights which are conferred as a matter of employment, including postemployment benefits such as workers' compensation and unemployment compensation.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-deputy-definition-57-015",
+      "claim": "Missouri RSMo 57.015: for section 57.275, 'deputy sheriff' means a full-time deputy employed by a law enforcement agency and certified under chapter 590, excluding an officer serving in probationary status or one year, whichever is longer, upon initial employment, and deputies ranked lieutenant and above, chief deputies, under sheriffs and command staff (57.015(1)); at the hearing, witnesses may attend to testify, and the dismissed deputy's attorney and the sheriff and the sheriff's attorney may attend only as observers (57.015(2)).",
+      "value": "under sheriffs and command staff (RSMo 57.015(1))",
+      "match": [
+        "excludes an officer serving in probationary status or one year after initial employment, whichever is longer, and deputies ranked lieutenant and above, chief deputies, under sheriffs and command staff (RSMo 57.015(1))",
+        "may attend only as observers (RSMo 57.015(2))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=57.015",
+      "verification_note": "Verbatim, RSMo 57.015 (effective 28 Aug 2014): \"(1) 'Deputy sheriff' or 'officer', any deputy sheriff who is employed full time by a law enforcement agency, authorized by this chapter and certified pursuant to chapter 590. This term shall not include an officer serving in probationary status or one year, whichever is longer, upon initial employment. This term shall not include any deputy sheriff with the rank of lieutenant and above, or any chief deputies, under sheriffs and the command staff as defined by the sheriff's department policy and procedure manual; (2) 'Hearing', a closed meeting conducted by a hearing board appointed by the sheriff for the purpose of receiving evidence in order to determine the facts regarding the dismissal of a deputy sheriff. Witnesses to the event that triggered the dismissal may attend the hearing for the limited purpose of providing testimony; the attorney for the deputy dismissed may attend the hearing, but only to serve as an observer; the sheriff and his or her attorney may attend the hearing, but only to serve as an observer\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-deputy-appointment-57-201-57-250",
+      "claim": "Missouri: in first class counties without a charter form of government, the sheriff appoints deputies and may set their compensation within the limits of the county commission's allocations (RSMo 57.201.1); in third and fourth class counties, the sheriff appoints deputies with the approval of a majority of the circuit judges, whose order fixes their number and compensation (RSMo 57.250). Both sections say a deputy sheriff as defined in 57.015 holds office under 57.015 and 57.275.",
+      "value": "the sheriff appoints them and sets their pay within the county commission's allocations (RSMo 57.201.1)",
+      "match": [
+        "in first class counties without a charter, the sheriff appoints them and sets their pay within the county commission's allocations (RSMo 57.201.1)",
+        "in third and fourth class counties, the sheriff appoints them with the approval of a majority of the circuit judges, whose order fixes their number and pay (RSMo 57.250)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=57.250",
+      "verification_note": "Verbatim, RSMo 57.201.1 (https://revisor.mo.gov/main/OneSection.aspx?section=57.201, effective 28 Aug 2014): \"The sheriff of all counties of the first class not having a charter form of government shall appoint such deputies, assistants and other employees as he deems necessary for the proper discharge of the duties of his office and may set their compensation within the limits of the allocations made for that purpose by the county commission.\"; 57.201.3: \"A deputy sheriff, as the term deputy sheriff is defined under section 57.015 shall hold office pursuant to the provisions of sections 57.015 and 57.275.\" RSMo 57.250 (effective 28 Aug 2014): \"The sheriff in counties of the third and fourth classifications shall be entitled to such number of deputies and assistants, to be appointed by such official, with the approval of a majority of the circuit judges of the circuit court ... Such judges of the circuit court, in their order permitting the sheriff to appoint deputies or assistants, shall fix the compensation of such deputies or assistants.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "dot-removal-382-501",
+      "claim": "No employer may permit a driver to perform safety-sensitive functions, including driving a commercial motor vehicle, if the employer has determined that the driver has violated the Part 382 prohibitions (49 CFR 382.501(b)).",
+      "value": "once the employer has determined the driver violated the rule (49 CFR 382.501(b))",
+      "match": [
+        "once the employer has determined the driver violated the rule (49 CFR 382.501(b))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/xml/CFR-2025-title49-vol5-sec382-501.xml",
+      "verification_note": "Verbatim, 49 CFR 382.501(b) (2025-10-01 edition): \"No employer shall permit any driver to perform safety-sensitive functions, including driving a commercial motor vehicle, if the employer has determined that the driver has violated this section.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "dot-sap-list-40-287",
+      "claim": "An employer must give each employee who violates a DOT drug and alcohol regulation a listing of SAPs readily available to the employee and acceptable to the employer, with names, addresses and telephone numbers, and may not charge a fee for it (49 CFR 40.287).",
+      "value": "and charge no fee for it (49 CFR 40.287)",
+      "match": [
+        "with names, addresses and telephone numbers, and charge no fee for it (49 CFR 40.287)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol1/xml/CFR-2025-title49-vol1-sec40-287.xml",
+      "verification_note": "Verbatim, 49 CFR 40.287 (2025-10-01 edition): \"As an employer, you must provide to each employee (including an applicant or new employee) who violates a DOT drug and alcohol regulation a listing of SAPs readily available to the employee and acceptable to you, with names, addresses, and telephone numbers. You cannot charge the employee any fee for compiling or providing this list.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "dot-return-to-duty-382-503-40-289",
+      "claim": "A driver who violated Part 382 may not perform safety-sensitive functions until the requirements of 49 CFR Part 40, subpart O are met (49 CFR 382.503(a)); the employer is not required to provide a SAP evaluation or treatment, but if it offers a return to safety-sensitive duty the employee must first be evaluated by a SAP and successfully comply with the SAP's recommendations, and payment is for employers and employees (or labor agreements) to decide (49 CFR 40.289).",
+      "value": "the return-to-duty requirements of 49 CFR Part 40, subpart O are met (49 CFR 382.503(a))",
+      "match": [
+        "the return-to-duty requirements of 49 CFR Part 40, subpart O are met (49 CFR 382.503(a))",
+        "or the labor agreement, to decide (49 CFR 40.289)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/xml/CFR-2025-title49-vol5-sec382-503.xml",
+      "verification_note": "Verbatim, 49 CFR 382.503(a) (2025-10-01 edition): \"No employer shall permit a driver who has engaged in conduct prohibited by subpart B of this part to perform safety-sensitive functions, including driving a commercial motor vehicle, unless the driver has met the requirements of part 40, subpart O, of this title.\" 49 CFR 40.289 (https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol1/xml/CFR-2025-title49-vol1-sec40-289.xml): \"(a) As an employer, you are not required to provide a SAP evaluation or any subsequent recommended education or treatment for an employee who has violated a DOT drug and alcohol regulation. (b) However, if you offer that employee an opportunity to return to a DOT safety-sensitive duty following a violation, you must, before the employee again performs that duty, ensure that the employee receives an evaluation by a SAP meeting the requirements of § 40.281 and that the employee successfully complies with the SAP's evaluation recommendations. (c) Payment for SAP evaluations and services is left for employers and employees to decide and may be governed by existing management-labor agreements and health care benefits.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "dot-clearinghouse-reporting-382-705",
+      "claim": "MROs report verified positive, adulterated or substituted drug test results to the FMCSA Clearinghouse within 2 business days of the verification (49 CFR 382.705(a)(1)); employers report, among other items, an alcohol confirmation result of 0.04 or greater, refusals they determine, a negative return-to-duty test result and completion of follow-up testing, by the close of the third business day after obtaining the information (49 CFR 382.705(b)(1)).",
+      "value": "reports a verified positive drug test to the FMCSA Drug and Alcohol Clearinghouse within 2 business days (49 CFR 382.705(a)(1))",
+      "match": [
+        "reports a verified positive drug test to the FMCSA Drug and Alcohol Clearinghouse within 2 business days (49 CFR 382.705(a)(1))",
+        "by the close of the third business day after it obtains the information (49 CFR 382.705(b)(1))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/xml/CFR-2025-title49-vol5-sec382-705.xml",
+      "verification_note": "Verbatim, 49 CFR 382.705 (2025-10-01 edition): \"(a) MROs. (1) Within 2 business days of making a determination or verification, MROs must report the following information about a driver to the Clearinghouse: (i) Verified positive, adulterated, or substituted controlled substances test results ... (b) Employers. (1) Employers must report the following information about a driver to the Clearinghouse by the close of the third business day following the date on which they obtained that information: (i) An alcohol confirmation test result with an alcohol concentration of 0.04 or greater; (ii) A negative return-to-duty test result; (iii) A refusal to take an alcohol test pursuant to 49 CFR 40.261; (iv) A refusal to test determination made in accordance with 49 CFR 40.191 ... (v) A report that the driver has successfully completed all follow-up tests as prescribed in the SAP report\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "owbpa-waiver-minimum-elements",
+      "claim": "An ADEA waiver is not knowing and voluntary unless, at a minimum, it is written in a manner calculated to be understood, refers specifically to ADEA rights or claims, does not waive claims arising after execution, is given for consideration beyond anything of value the individual is already entitled to, and the individual is advised in writing to consult an attorney (29 U.S.C. 626(f)(1)(A)-(E)); for a group program the (H) information is given in writing at the commencement of the 45-day period and covers the class, unit or group, eligibility factors and time limits (626(f)(1)(H)(i)).",
+      "value": "in writing to consult an attorney before signing (29 U.S.C. 626(f)(1)(A)–(E)).",
+      "match": [
+        "in writing to consult an attorney before signing (29 U.S.C. 626(f)(1)(A)–(E)).",
+        "The group disclosures are given in writing at the start of the 45-day period and also name the"
+      ],
+      "source": "https://www.govinfo.gov/link/uscode/29/626?link-type=html",
+      "verification_note": "Verbatim, 29 U.S.C. 626(f)(1): \"(A) the waiver is part of an agreement between the individual and the employer that is written in a manner calculated to be understood by such individual, or by the average individual eligible to participate; (B) the waiver specifically refers to rights or claims arising under this chapter; (C) the individual does not waive rights or claims that may arise after the date the waiver is executed; (D) the individual waives rights or claims only in exchange for consideration in addition to anything of value to which the individual already is entitled; (E) the individual is advised in writing to consult with an attorney prior to executing the agreement; ... (H) if a waiver is requested in connection with an exit incentive or other employment termination program offered to a group or class of employees, the employer (at the commencement of the period specified in subparagraph (F)) informs the individual in writing ... as to (i) any class, unit, or group of individuals covered by such program, any eligibility factors for such program, and any time limits applicable to such program\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/offboarding-separation.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "ada-title-ii-employment-35-140",
+      "claim": "The Justice Department's ADA Title II regulation bars disability discrimination in employment under any service, program or activity of a public entity and states no minimum number of employees; Title I (29 CFR part 1630) standards apply if the public entity is also subject to Title I, and Section 504 standards (28 CFR part 41) apply if it is not (28 CFR 35.140).",
+      "value": "ADA Title II regulation bars disability discrimination in employment by a public entity and states no employee minimum",
+      "match": [
+        "the Justice Department's ADA Title II regulation bars disability discrimination in employment by a public entity and states no employee minimum; it applies Title I (29 CFR part 1630) standards to an entity also covered by Title I, and Section 504 standards otherwise (28 CFR 35.140)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title28-vol1/xml/CFR-2025-title28-vol1-sec35-140.xml",
+      "verification_note": "Verbatim, 28 CFR 35.140 (2025-07-01 edition): \"(a) No qualified individual with a disability shall, on the basis of disability, be subjected to discrimination in employment under any service, program, or activity conducted by a public entity. (b)(1) For purposes of this part, the requirements of title I of the Act, as established by the regulations of the Equal Employment Opportunity Commission in 29 CFR part 1630, apply to employment in any service, program, or activity conducted by a public entity if that public entity is also subject to the jurisdiction of title I. (2) ... the requirements of section 504 of the Rehabilitation Act of 1973, as established by the regulations of the Department of Justice in 28 CFR part 41, as those requirements pertain to employment, apply ... if that public entity is not also subject to the jurisdiction of title I.\" The section states no employee-count threshold, unlike Title I's 15 employees.",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/compliance.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation"
     }
   ]
 }
