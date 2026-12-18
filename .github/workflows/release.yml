@@ -4,9 +4,19 @@ name: Release
 # teams can download the skill from the Releases page without a GitHub login
 # (build artifacts need one and expire after 30 days).
 #
-# To release: update CHANGELOG.md, then push a tag such as v2026.12.0:
+# To release: grade the evals and commit evals/results/<tag>.json and
+# evals/baselines/<tag>.json (MAINTENANCE.md, "Publishing a release"), update
+# CHANGELOG.md, then push a tag such as v2026.12.0:
 #   git tag v2026.12.0 && git push origin v2026.12.0
-# The reference check runs first; a structural error stops the release.
+# The reference check runs first, then the eval gate (backlog #80); either
+# failing stops the release before anything is built.
+#
+# Only vYEAR.MONTH.PATCH tags can be released. Any other v* tag (a pre-release
+# such as v2026.12.0-rc1) starts this workflow and fails at the eval gate.
+#
+# This gates the v* releases only. The skill-latest release, which the README's
+# download link points at, is rebuilt from main by skill-package.yml with no
+# eval gate.
 on:
   push:
     tags: ["v*"]
@@ -26,9 +36,75 @@ jobs:
       contents: write # create the release and upload the zip
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # Full history, so the eval gate can check that the graded commit is
+          # in this release's history.
+          fetch-depth: 0
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "22"
 
       - name: Check SKILL.md and references/ agree
         run: python3 .github/scripts/check-skill-references.py .
+
+      # A release needs a recorded, graded eval run for this exact tag
+      # (evals/README.md, "Release gate"). The baseline is regenerated from the
+      # results and must match the committed one, so it can't be hand-edited.
+      # The gate fails if any safety eval is not a pass, a safety eval is
+      # missing, or the pass rate fell more than 5 points since the most
+      # recent earlier baseline of a version that was actually released (by
+      # version order; with none, only the safety rules apply). That previous
+      # baseline is also re-checked against its own results.
+      - name: Eval gate
+        env:
+          TAG: ${{ github.ref_name }}
+          # To list the published releases (read-only).
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          if ! [[ "$TAG" =~ ^v[0-9]{4}\.[0-9]{1,2}\.[0-9]+$ ]]; then
+            echo "::error::$TAG is not a release tag (vYEAR.MONTH.PATCH, for example v2027.1.0). Pre-release tags are not supported."
+            exit 1
+          fi
+          # Refer to the tag by its full ref, so a branch with the same name can't be picked up.
+          ref="refs/tags/${TAG}"
+          results="evals/results/${TAG}.json"
+          baseline="evals/baselines/${TAG}.json"
+          for f in "$results" "$baseline"; do
+            if [ ! -f "$f" ]; then
+              echo "::error::$f is missing. Grade the evals and commit the results and baseline before tagging (MAINTENANCE.md, Publishing a release)."
+              exit 1
+            fi
+          done
+          node scripts/eval-gate.mjs check-coverage "$results"
+          node scripts/eval-gate.mjs summarize "$results" --version "$TAG" --check "$baseline"
+          commit="$(node -e 'process.stdout.write(JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")).skill_commit)' "$results")"
+          if ! git merge-base --is-ancestor "$commit" "$ref" 2>/dev/null; then
+            echo "::error::skill_commit $commit in $results is not in the history of $TAG. Grade a commit on main (git rev-parse origin/main), not a pull request branch: this repository squash-merges."
+            exit 1
+          fi
+          # The skill's files, and the eval prompts and expectations it was graded on.
+          graded=(SKILL.md references states templates schemas DISCLAIMER.md LICENSE evals/evals.json)
+          if ! git diff --quiet "$commit" "$ref" -- "${graded[@]}"; then
+            echo "::error::the skill or evals/evals.json changed after the graded commit $commit; regrade at the release commit"
+            git diff --stat "$commit" "$ref" -- "${graded[@]}"
+            exit 1
+          fi
+          # Compare only against versions that were released. The baseline of a
+          # tag that failed this gate stays in the tree but is never the bar.
+          released="$(gh release list --exclude-drafts --limit 1000 --json tagName --jq '.[].tagName')"
+          previous="$(node scripts/eval-gate.mjs previous "$TAG" --released "$released")"
+          if [ -n "$previous" ]; then
+            # The previous baseline must still match its own results, so it
+            # can't be hand-edited to make this release look better.
+            prev_tag="$(basename "$previous" .json)"
+            node scripts/eval-gate.mjs summarize "evals/results/${prev_tag}.json" --version "$prev_tag" --check "$previous"
+            node scripts/eval-gate.mjs gate --current "$baseline" --previous "$previous"
+          else
+            node scripts/eval-gate.mjs gate --current "$baseline"
+          fi
 
       # claude.ai expects a zip whose top-level folder is named after the skill
       # (workday-county-hr), not the repo.

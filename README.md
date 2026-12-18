@@ -122,14 +122,14 @@ Employment law and benefit limits change every year: IRS and ACA figures in Janu
 | [Skill package](.github/workflows/skill-package.yml) | Builds `workday-county-hr.zip` with `scripts/build-skill-zip.sh` and attaches it to the run; on `main` it republishes the zip on the `skill-latest` release | The build fails |
 | [Fact freshness](.github/workflows/fact-freshness.yml) | Weekly: facts past or within 30 days of their recheck date | Never fails; it opens or comments on one issue |
 | [Annual refresh reminder](.github/workflows/annual-refresh.yml) | Opens a checklist issue each January for the yearly figures | Never fails; it only opens an issue |
-| [Release](.github/workflows/release.yml) | On a `v*` tag, reruns the reference check, builds `workday-county-hr.zip` and publishes a GitHub Release with it attached | The reference check fails, so nothing is published |
+| [Release](.github/workflows/release.yml) | On a `v*` tag, reruns the reference check, runs the eval gate (`scripts/eval-gate.mjs`: a graded run for the tag must be committed in `evals/results/`, its baseline in `evals/baselines/` must match it, every safety eval must pass and the pass rate may not drop more than 5 points; see [evals/README.md](evals/README.md), "Release gate"), then builds `workday-county-hr.zip` and publishes a GitHub Release with it attached. The `skill-latest` release that the install link uses is rebuilt from `main` by Skill package and is not eval-gated | The reference check or the eval gate fails, so nothing is published |
 
 Run the same checks locally:
 
 ```bash
 python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr   # needs: pip install pyyaml
 python3 .github/scripts/check-skill-references.py .
-node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, fact-index, eval and zip-build tests
+node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, fact-index, eval, eval-gate and zip-build tests
 node scripts/check-facts.mjs                  # fact ledger: in date, values present
 node scripts/check-mo-labels.mjs              # Missouri-only law is labelled Missouri
 node scripts/scan-unledgered.mjs              # no legal number outside the ledger

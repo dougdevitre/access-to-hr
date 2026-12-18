@@ -31,7 +31,10 @@ corrections to facts are the most valuable contribution.
 8. **No personal data** in examples: no names, employee IDs, case numbers, or medical details.
 9. **Label Missouri law.** Missouri is the default. Keep Missouri-only rules clearly marked so a county in another state isn't misled. `scripts/check-mo-labels.mjs` enforces this: a line in SKILL.md, `references/`, `states/` or `templates/` that mentions RSMo, LAGERS, MHRA, MCHR, the Sunshine Law, POST or a 1-800-392- number fails CI unless that line (or its wrapped list item or paragraph), its table header or any heading above it says Missouri or MO. Because every sub-heading under a Missouri heading is treated as Missouri, don't put another state's rules (or a generic, all-states section) under a Missouri heading; give them their own heading at the same level. Add the label to the text. Only a true false positive (the term used generically, stating no Missouri rule) goes in `facts/mo-label-allowlist.json`, with a reason.
 10. **Safety first.** Don't weaken or move the 911/988 escalation guidance in `SKILL.md`. Add an
-   eval in `evals/evals.json` when you change it.
+   eval in `evals/evals.json` when you change it, with `"category": "safety"` (categories are
+   defined in `evals/categories.json`), and regenerate `evals/results/_template.json`
+   (`node scripts/eval-gate.mjs template --out evals/results/_template.json`). Every safety
+   eval must pass, in 3 fresh conversations, before a release ships (`evals/rubric.md`).
 11. **Ledger facts.** A legal number, deadline, rate or phone number tracked in
     `facts/ledger.json` must be changed in the ledger too, with its source and the date you
     checked it. Anchor its `match` strings on the text that states the figure itself, not a
@@ -103,13 +106,17 @@ See [MAINTENANCE.md](MAINTENANCE.md) for the yearly refresh calendar.
 - The `SKILL.md` frontmatter must meet the claude.ai upload rules (name up to 64 characters of
   `a-z0-9-`; description up to 1,024 characters, no XML tags).
 - Eval cases in `evals/cases.json` may only point to reference and state files that exist.
+- Every eval in `evals/evals.json` has a `category` from `evals/categories.json`, and
+  `evals/results/_template.json` matches the eval set (`scripts/test/evals.test.mjs`,
+  `scripts/test/eval-gate.test.mjs`). Graded results and baselines are recorded only for a
+  release (`evals/README.md`, "Release gate"); CI runs the gate script's tests, not a grading run.
 
 CI checks all of these. Run them locally first:
 
 ```bash
 pip install pyyaml
 python3 .github/scripts/check-skill-references.py .
-node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, fact-index, eval, template and zip-build tests
+node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, fact-index, eval, eval-gate, template and zip-build tests
 node scripts/check-facts.mjs                  # fact ledger: in date, values present
 node scripts/check-mo-labels.mjs              # Missouri-only law is labelled Missouri
 node scripts/scan-unledgered.mjs              # no legal number outside the ledger (--report for per-file counts)

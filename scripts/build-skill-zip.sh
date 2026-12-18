@@ -18,7 +18,11 @@ set -euo pipefail
 # What goes into the zip (taken from the repo root when present). Folders are
 # copied whole, subfolders included (templates/job-aids/ goes in with templates/;
 # states/ goes in whole: every state file, _template.md and README.md).
+# Development folders never go in: evals/ (eval cases, rubric, graded results
+# and baselines), scripts/, facts/ and .github/. Step 4 fails if one does.
 INCLUDE=(SKILL.md references states templates schemas DISCLAIMER.md LICENSE)
+# Top-level folders that must never be in the zip.
+EXCLUDED_DIRS=(evals scripts facts dist .github)
 # Files that must be present.
 REQUIRED=(SKILL.md DISCLAIMER.md LICENSE)
 # Folders whose paths, when SKILL.md names them, must be in the zip.
@@ -101,6 +105,11 @@ done
 
 if printf '%s\n' "$entries" | grep -E '(^|/)\.|(^|/)dist/|\.pdf$' >/dev/null; then
   die "zip contains files it must not: $(printf '%s\n' "$entries" | grep -E '(^|/)\.|(^|/)dist/|\.pdf$' | tr '\n' ' ')"
+fi
+
+excluded_re="$(IFS='|'; echo "${EXCLUDED_DIRS[*]}" | sed 's/\./\\./g')"
+if printf '%s\n' "$entries" | grep -E "^$name/($excluded_re)/" >/dev/null; then
+  die "zip contains development files: $(printf '%s\n' "$entries" | grep -E "^$name/($excluded_re)/" | head -5 | tr '\n' ' ')"
 fi
 
 dirs_re="$(IFS='|'; echo "${LINKED_DIRS[*]}")"

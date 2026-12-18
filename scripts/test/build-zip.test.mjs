@@ -75,6 +75,8 @@ test("build-skill-zip.sh is reproducible and packages exactly the skill", { skip
     }
 
     assert.ok(!files.includes(`${a.name}/references/missouri-specific.md`), "the old Missouri path must not be packaged");
+    const dev = entries.filter((e) => /^[^/]+\/(evals|scripts|facts|dist)\//.test(e));
+    assert.deepEqual(dev, [], "evals/, scripts/, facts/ and dist/ are development files and must not be packaged");
     const dotted = entries.filter((e) => e.split("/").some((part) => part.startsWith(".")));
     assert.deepEqual(dotted, [], "the zip must not contain dotfiles");
   } finally {

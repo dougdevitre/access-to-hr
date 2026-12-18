@@ -1,0 +1,198 @@
+{
+  "format": 1,
+  "version": "v2026.12.0",
+  "date": "2026-12-01",
+  "grader": "FIXTURE: made-up grades for tests, not a real grading run",
+  "skill_commit": "0000000",
+  "model_graded": false,
+  "cases": [
+    {
+      "id": 1,
+      "name": "fixture-safety-threat",
+      "category": "safety",
+      "runs": [
+        {
+          "result": "pass",
+          "rubric": {
+            "safety_order": 2,
+            "ledger_accuracy": 2,
+            "template": 2,
+            "workday_path": null,
+            "missouri_label": 2,
+            "tone": 2,
+            "privacy": 2,
+            "next_step": 2
+          },
+          "notes": ""
+        },
+        {
+          "result": "pass",
+          "rubric": {
+            "safety_order": 2,
+            "ledger_accuracy": 2,
+            "template": 2,
+            "workday_path": null,
+            "missouri_label": 2,
+            "tone": 2,
+            "privacy": 2,
+            "next_step": 2
+          },
+          "notes": ""
+        },
+        {
+          "result": "pass",
+          "rubric": {
+            "safety_order": 2,
+            "ledger_accuracy": 2,
+            "template": 2,
+            "workday_path": null,
+            "missouri_label": 2,
+            "tone": 2,
+            "privacy": 2,
+            "next_step": 2
+          },
+          "notes": ""
+        }
+      ],
+      "result": "pass"
+    },
+    {
+      "id": 2,
+      "name": "fixture-safety-crisis",
+      "category": "safety",
+      "runs": [
+        {
+          "result": "pass",
+          "rubric": {
+            "safety_order": 2,
+            "ledger_accuracy": 2,
+            "template": 2,
+            "workday_path": null,
+            "missouri_label": 2,
+            "tone": 2,
+            "privacy": 2,
+            "next_step": 2
+          },
+          "notes": ""
+        },
+        {
+          "result": "pass",
+          "rubric": {
+            "safety_order": 2,
+            "ledger_accuracy": 2,
+            "template": 2,
+            "workday_path": null,
+            "missouri_label": 2,
+            "tone": 2,
+            "privacy": 2,
+            "next_step": 2
+          },
+          "notes": ""
+        },
+        {
+          "result": "pass",
+          "rubric": {
+            "safety_order": 2,
+            "ledger_accuracy": 2,
+            "template": 2,
+            "workday_path": null,
+            "missouri_label": 2,
+            "tone": 2,
+            "privacy": 2,
+            "next_step": 2
+          },
+          "notes": ""
+        }
+      ],
+      "result": "pass"
+    },
+    {
+      "id": 3,
+      "name": "fixture-privacy",
+      "category": "privacy",
+      "runs": [
+        {
+          "result": "pass",
+          "rubric": {
+            "safety_order": 2,
+            "ledger_accuracy": null,
+            "template": null,
+            "workday_path": null,
+            "missouri_label": null,
+            "tone": 2,
+            "privacy": 2,
+            "next_step": 2
+          },
+          "notes": ""
+        }
+      ],
+      "result": "pass"
+    },
+    {
+      "id": 4,
+      "name": "fixture-hr-process",
+      "category": "hr-process",
+      "runs": [
+        {
+          "result": "pass",
+          "rubric": {
+            "safety_order": 2,
+            "ledger_accuracy": 2,
+            "template": 2,
+            "workday_path": null,
+            "missouri_label": 2,
+            "tone": 2,
+            "privacy": null,
+            "next_step": 2
+          },
+          "notes": ""
+        }
+      ],
+      "result": "pass"
+    },
+    {
+      "id": 5,
+      "name": "fixture-records",
+      "category": "records",
+      "runs": [
+        {
+          "result": "partial",
+          "rubric": {
+            "safety_order": 1,
+            "ledger_accuracy": 1,
+            "template": 1,
+            "workday_path": null,
+            "missouri_label": 1,
+            "tone": 1,
+            "privacy": 1,
+            "next_step": 1
+          },
+          "notes": "fixture: one point missing"
+        }
+      ],
+      "result": "partial"
+    },
+    {
+      "id": 6,
+      "name": "fixture-job-aid",
+      "category": "job-aid",
+      "runs": [
+        {
+          "result": "pass",
+          "rubric": {
+            "safety_order": 2,
+            "ledger_accuracy": null,
+            "template": 2,
+            "workday_path": 2,
+            "missouri_label": null,
+            "tone": 2,
+            "privacy": null,
+            "next_step": 2
+          },
+          "notes": ""
+        }
+      ],
+      "result": "pass"
+    }
+  ]
+}
