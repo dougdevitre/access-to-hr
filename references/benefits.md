@@ -44,6 +44,7 @@ Per the CMS COBRA fact sheet:
 | Beneficiary notice of divorce or similar event | Within 60 days |
 | First premium | Within 45 days after the COBRA election |
 | Election period | At least 60 days, ending no earlier than 60 days after the later of loss of coverage or the date of the election notice (42 U.S.C. 300bb-5(a)(1)); not stated on the CMS fact sheet |
+| State continuation (Missouri) | Missouri RSMo 376.428 requires COBRA-style continuation in a group health insurance policy issued in Missouri, but only for people who are not subject to the continuation provisions of ERISA or Title XXII of the Public Health Service Act (RSMo 376.428.4). A county plan covered by the PHSA follows the PHSA; RSMo 376.428 can matter for an insured plan of a county with fewer than 20 employees. Ask benefits counsel how it applies to each county plan, insured or self-insured |
 
 ### COBRA in Workday
 
@@ -175,6 +176,7 @@ Checked 2026-10-23.
 - 29 U.S.C. 1003 (ERISA coverage exceptions), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/1003
 - 29 U.S.C. 1002(32) (governmental plan), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/1002
 - 42 U.S.C. 300bb-1, 300bb-5, 300bb-6 (PHSA continuation coverage for state and local plans), read 2026-12-17: https://www.govinfo.gov/link/uscode/42/300bb-1
+- Missouri RSMo 376.428 (Federal COBRA provisions to apply to group health insurance policies), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=376.428
 - 29 CFR 2590.606-4 (DOL COBRA election notice rule, ERISA plans), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/2590?sectionnum=606-4&year=mostrecent
 - 26 CFR 54.4980H-1 (ACA definitions), annual edition 2025-04-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-1&year=mostrecent
 

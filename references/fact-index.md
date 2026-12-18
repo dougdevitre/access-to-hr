@@ -11,7 +11,7 @@
 
 Load this file only when the user asks for the source, citation or as-of date of a figure. Find the fact by its value or topic and give its source URL and verified date. The reference and state files give the rule in context.
 
-555 facts: 279 Missouri (MO), 262 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
+584 facts: 305 Missouri (MO), 265 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
 
 ## Missouri (MO) facts
 
@@ -29,6 +29,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 |---|---|---|---|
 | lagers-membership-hours-threshold | Current LAGERS minimum service hours for membership eligibility: the employer's election of 1,500, 1,250 or 1,000 hours per year. | https://www.molagers.org/members/eligibility/ | 2026-12-17 |
 | lagers-system-overview | Missouri Local Government Employees Retirement | https://revisor.mo.gov/main/OneSection.aspx?section=70.645 | 2026-12-17 |
+| mo-continuation-376-428 | Missouri RSMo 376.428 requires COBRA-style continuation in a group health insurance policy issued in Missouri, but only for people who are not subject to the continuation provisions of ERISA or Title XXII of the Public Health Service Act (RSMo 376.428.4). A county plan covered by the PHSA follows the PHSA; RSMo 376.428 can matter for an insured plan of a county with fewer than 20 employees | https://revisor.mo.gov/main/OneSection.aspx?section=376.428 | 2026-12-18 |
 | sunshine-610-021-13-personnel | § 610.021(13) | https://revisor.mo.gov/main/OneSection.aspx?section=610.021 | 2026-12-18 |
 
 ### Missouri (MO): Compensation and pay equity (references/compensation.md)
@@ -220,15 +221,18 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 |---|---|---|---|
 | ems-recert | EMT / Paramedic \| State EMS office \| MO license: 5-year term (RSMo 190.142); NREMT certification: 2-year recertification cycle | https://revisor.mo.gov/main/OneSection.aspx?section=190.142 | 2026-12-17 |
 | lagers-disability-retirement | may be eligible for disability retirement through LAGERS | https://revisor.mo.gov/main/OneSection.aspx?section=70.680 | 2026-12-17 |
+| mo-cism-first-responder-190-1010 | RSMo 190.1010 | https://revisor.mo.gov/main/OneSection.aspx?section=590.192 | 2026-12-18 |
 | mo-deputy-appointment-57-201-57-250 | the sheriff appoints them and sets their pay within the county commission's allocations (RSMo 57.201.1) | https://revisor.mo.gov/main/OneSection.aspx?section=57.250 | 2026-12-18 |
 | mo-deputy-at-will-57-275-2 | says nothing in chapter 57 gives deputies an employment status other than at-will (RSMo 57.275.2) | https://revisor.mo.gov/main/OneSection.aspx?section=57.275 | 2026-12-18 |
 | mo-deputy-definition-57-015 | under sheriffs and command staff (RSMo 57.015(1)) | https://revisor.mo.gov/main/OneSection.aspx?section=57.015 | 2026-12-18 |
 | mo-deputy-dismissal-hearing-57-275 | may then request a hearing in writing to the sheriff within three working days of receipt of the grounds (RSMo 57.275.1) | https://revisor.mo.gov/main/OneSection.aspx?section=57.275 | 2026-12-18 |
 | mo-dfs-voluntary-certification-320202 | voluntary training and certification program "based upon nationally recognized standards" (RSMo 320.202.1(5)) | https://revisor.mo.gov/main/OneSection.aspx?section=320.202 | 2026-12-17 |
 | mo-lagers-disability-retirement-70680 | has not yet met the normal-retirement age and service requirements of section 70.645 | https://revisor.mo.gov/main/OneSection.aspx?section=70.680 | 2026-12-17 |
+| mo-leo-adverse-material-response-590502-5 | written response permanently attached | https://revisor.mo.gov/main/OneSection.aspx?section=590.502 | 2026-12-18 |
 | mo-leo-investigation-90-days-590502 | The agency has 90 days from receipt of a citizen complaint to finish the investigation and decide on discipline | https://revisor.mo.gov/main/OneSection.aspx?section=590.502 | 2026-12-17 |
 | mo-leo-investigation-findings-5-days-590502 | The officer must get written findings within 5 days of the conclusion | https://revisor.mo.gov/main/OneSection.aspx?section=590.502 | 2026-12-17 |
 | mo-leo-investigation-notice-24-hours-590502 | a copy of the complaint at least 24 hours before an interview | https://revisor.mo.gov/main/OneSection.aspx?section=590.502 | 2026-12-17 |
+| mo-leo-investigation-record-copy-590502-13 | within five business days | https://revisor.mo.gov/main/OneSection.aspx?section=590.502 | 2026-12-18 |
 | mo-no-polygraph-crime-victims-595-223 | the one section limiting law enforcement use bars requiring certain crime victims to take one (Missouri, RSMo 595.223) | https://revisor.mo.gov/main/OneSection.aspx?section=595.223 | 2026-12-18 |
 | mo-peace-officer-mental-health-checkin | once every three to five years | https://revisor.mo.gov/main/OneSection.aspx?section=590.192 | 2026-12-17 |
 | mo-post-590-050-statutory-ce | Statute adds 3 hours of racial-profiling training each three-year reporting period | https://revisor.mo.gov/main/OneSection.aspx?section=590.050 | 2026-12-17 |
@@ -290,6 +294,13 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | lagers-refund-needs-zero-wage-report | refunds for terminated members cannot be processed until the employer report showing no wages paid to the member is received | https://www.molagers.org/members/leaving-covered-employment/ | 2026-12-17 |
 | lagers-reportable-compensation | One-time lump sum payments | https://www.molagers.org/employers/quick-guide-to-lagers-reporting/ | 2026-12-17 |
 | lagers-retirement-application-window | 30-90 days prior to when you want to start receiving your monthly benefit | https://www.molagers.org/members/nearing-retirement/retirement-process/ | 2026-12-17 |
+| mo-cerf-contributions-50-1040 | payroll deduction of 2% of compensation (RSMo 50.1040.2) | https://revisor.mo.gov/main/OneSection.aspx?section=50.1040 | 2026-12-18 |
+| mo-cerf-coverage-50-1000 | at least 1,000 hours of duties per year | https://revisor.mo.gov/main/OneSection.aspx?section=50.1000 | 2026-12-18 |
+| mo-cerf-vesting-8-years-50-1140 | less than 8 years of creditable service | https://revisor.mo.gov/main/OneSection.aspx?section=50.1140 | 2026-12-18 |
+| mo-pacars-county-payment-56-807-5 | RSMo 56.807.5 | https://revisor.mo.gov/main/OneSection.aspx?section=56.807 | 2026-12-18 |
+| mo-pacars-member-56-805 | RSMo 56.805(8) | https://revisor.mo.gov/main/OneSection.aspx?section=56.805 | 2026-12-18 |
+| mo-pacars-member-contribution-56-807-10 | contribute 4% of gross salary | https://revisor.mo.gov/main/OneSection.aspx?section=56.807 | 2026-12-18 |
+| mo-pacars-vesting-12-years-56-840 | at least 12 years of creditable service | https://revisor.mo.gov/main/OneSection.aspx?section=56.840 | 2026-12-18 |
 
 ### Missouri (MO): Seasonal, temporary and contract workforce (references/seasonal-temp-workforce.md)
 
@@ -306,6 +317,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-ddd | Missouri Division of Developmental Disabilities | https://revisor.mo.gov/main/OneSection.aspx?section=633.010 | 2026-12-17 |
 | mo-min-wage-public-employer-this-section-seasonal | RSMo 290.502.4 brings public employers under "the provisions of this section" | https://revisor.mo.gov/main/OneSection.aspx?section=290.502 | 2026-12-18 |
 | mo-overtime-amusement-recreation-52-hours | Missouri RSMo 290.505.2 requires overtime after 52 hours in a week | https://revisor.mo.gov/main/OneSection.aspx?section=290.505 | 2026-12-18 |
+| mo-ui-government-service-288-034 | RSMo 288.034.7 | https://revisor.mo.gov/main/OneSection.aspx?section=288.034 | 2026-12-18 |
 | mo-wc-minors-are-employees | RSMo 287.020.1 | https://revisor.mo.gov/main/OneSection.aspx?section=287.020 | 2026-12-17 |
 | mo-withholding-wages-irc-3401a | RSMo 143.191.2 | https://revisor.mo.gov/main/OneSection.aspx?section=143.191 | 2026-12-17 |
 | mo-work-certificate-file-post-return | (Missouri, RSMo 294.060) | https://revisor.mo.gov/main/OneSection.aspx?section=294.060 | 2026-12-18 |
@@ -324,6 +336,9 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | lagers-rsmo-70-646-rule-of-80 | RSMo 70.646 | https://revisor.mo.gov/main/OneSection.aspx?section=70.646 | 2026-12-17 |
 | mhra-right-to-sue-timing | Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery) | https://revisor.mo.gov/main/OneSection.aspx?section=213.111 | 2026-12-17 |
 | mhra-rsmo-213 | Human Rights Act (MHRA, RSMo Chapter 213) | https://revisor.mo.gov/main/OneChapter.aspx?chapter=213 | 2026-12-17 |
+| mo-assessor-deputies-137-715 | RSMo 137.715 | https://revisor.mo.gov/main/OneSection.aspx?section=137.715 | 2026-12-18 |
+| mo-const-extra-compensation-iii-39 | the General Assembly has no power "to grant or to authorize any county or municipal authority to grant any extra compensation, fee or allowance to a public officer, agent, servant or contractor after service has been rendered or a contract has been entered into and performed in whole or in part." | https://revisor.mo.gov/main/OneSection.aspx?section=III%20%20%2039&constit=y | 2026-12-18 |
+| mo-const-local-grant-public-money-vi-25 | Missouri Constitution art. VI, §25 also says no county shall be authorized to "grant public money or property to any private individual," except as that section provides | https://revisor.mo.gov/main/OneSection.aspx?section=VI%20%20%2025&constit=y | 2026-12-18 |
 | mo-const-medical-marijuana-employment-xiv | art. XIV, §1.7(15) | https://revisor.mo.gov/main/OneSection.aspx?section=XIV%20%20%20%201&constit=y | 2026-12-18 |
 | mo-const-nepotism-vii-6 | art. VII, §6 | https://revisor.mo.gov/main/OneSection.aspx?section=VII%20%20%20%206&constit=y | 2026-12-18 |
 | mo-const-officer-pay-vii-13 | art. VII, §13 | https://revisor.mo.gov/main/OneSection.aspx?section=VII%20%20%20%2013&constit=y | 2026-12-18 |
@@ -341,7 +356,9 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-jury-service | RSMo 494.460 | https://revisor.mo.gov/main/OneSection.aspx?section=494.460 | 2026-12-18 |
 | mo-laws-effective-aug-28 | new laws usually take effect August 28 | https://revisor.mo.gov/main/OneSection.aspx?section=III%20%20%2029&constit=y | 2026-12-17 |
 | mo-learner-amusement-recreation-90-working-days | ninety working days (RSMo 290.500(5)) | https://revisor.mo.gov/main/OneSection.aspx?section=290.500 | 2026-12-18 |
+| mo-mhra-age-40-to-70 | The MHRA defines "age" as "an age of forty or more years but less than seventy years" (RSMo 213.010(1)) | https://revisor.mo.gov/main/OneSection.aspx?section=213.010 | 2026-12-18 |
 | mo-military-leave | 160 hours per federal fiscal year | https://revisor.mo.gov/main/OneSection.aspx?section=105.270 | 2026-12-18 |
+| mo-military-leave-without-loss-verbatim | **"without loss of time, pay, regular leave, impairment of efficiency rating, or of any other rights or benefits"** to which they are otherwise entitled | https://revisor.mo.gov/main/OneSection.aspx?section=105.270 | 2026-12-18 |
 | mo-min-wage-cpi-repealed | HB 567 (2025) removed the annual Consumer Price Index adjustment | https://labor.mo.gov/news/press-releases/minimum-wage-increases-1500-hour-2026 | 2026-12-17 |
 | mo-min-wage-learner-apprentice | RSMo 290.517 | https://revisor.mo.gov/main/OneSection.aspx?section=290.517 | 2026-12-17 |
 | mo-min-wage-small-retail-exemption | annual gross sales or business done under $500,000 | https://revisor.mo.gov/main/OneSection.aspx?section=290.500 | 2026-12-17 |
@@ -356,6 +373,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-prop-a-paid-sick-created | Proposition A (2024) created a state earned paid sick time requirement. | https://revisor.mo.gov/main/PageSelect.aspx?section=290.600&bid=54968 | 2026-12-17 |
 | mo-public-holidays-9-010 | RSMo 9.010 | https://revisor.mo.gov/main/OneSection.aspx?section=9.010 | 2026-12-18 |
 | mo-public-place-smoking-191-767 | RSMo 191.767.1 | https://revisor.mo.gov/main/OneSection.aspx?section=191.767 | 2026-12-18 |
+| mo-recorder-deputies-59-257 | RSMo 59.257 | https://revisor.mo.gov/main/OneSection.aspx?section=59.257 | 2026-12-18 |
 | mo-reference-requests-290152 | RSMo 290.152 | https://revisor.mo.gov/main/OneSection.aspx?section=290.152 | 2026-12-18 |
 | mo-salary-commission-50333 | RSMo 50.333 | https://revisor.mo.gov/main/OneSection.aspx?section=50.333 | 2026-12-18 |
 | mo-service-letter-90-days | **at least 90 days** | https://revisor.mo.gov/main/OneSection.aspx?section=290.140 | 2026-12-17 |
@@ -380,9 +398,18 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-whistleblower-no-notice-discuss-auditor | RSMo 105.055.2, 105.055.3 | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
 | mo-whistleblower-posting | RSMo 105.055.6 | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
 | sunshine-610-021-3-closed-meetings | § 610.021(3) | https://revisor.mo.gov/main/OneSection.aspx?section=610.021 | 2026-12-18 |
+| sunshine-610-022-closing-procedure | affirmative public vote of the majority of a quorum | https://revisor.mo.gov/main/OneSection.aspx?section=610.022 | 2026-12-18 |
 | sunshine-610-026-copy-fees | ten cents per page | https://revisor.mo.gov/main/OneSection.aspx?section=610.026 | 2026-12-17 |
 | sunshine-closed-vote-72-hours | within **72 hours of the close of the meeting** | https://revisor.mo.gov/main/OneSection.aspx?section=610.021 | 2026-12-17 |
 | sunshine-denial-statement-610-023-4 | no later than the end of the third business day after that request is received | https://revisor.mo.gov/main/OneSection.aspx?section=610.023 | 2026-12-17 |
+
+### Missouri (MO): Time tracking, FLSA, payroll (references/time-tracking-payroll.md)
+
+| Missouri (MO) fact | Value | Source | Verified |
+|---|---|---|---|
+| mo-garnishment-cap-525-030 | The least of 25% of the week's earnings after legally required withholding, the amount over 30 times the federal minimum hourly wage, or 10% if the employee is the head of a family and a Missouri resident (RSMo 525.030.2(1)) | https://revisor.mo.gov/main/OneSection.aspx?section=525.030 | 2026-12-18 |
+| mo-garnishment-political-subdivision-525-310 | A political subdivision served with a garnishment has the same duties as a private employer, and its employees' pay is subject to garnishment to the same extent (RSMo 525.310) | https://revisor.mo.gov/main/OneSection.aspx?section=525.310 | 2026-12-18 |
+| mo-support-withholding-priority-454-505-7 | An income withholding order for support issued under Missouri RSMo 454.505.1 "shall have priority over any other legal process pursuant to state law against the same wages"; where the other process is another support withholding order under 454.505 or 452.350, they run concurrently, up to the withholding limits (RSMo 454.505.7) | https://revisor.mo.gov/main/OneSection.aspx?section=454.505 | 2026-12-18 |
 
 ### Missouri (MO): Vendor management and HR technology (references/vendor-hr-technology.md)
 
@@ -396,6 +423,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | Missouri (MO) fact | Value | Source | Verified |
 |---|---|---|---|
 | mo-dwc-administers | administered by the Missouri Division of Workers' Compensation | https://labor.mo.gov/dwc/employers/reporting-responsibilities | 2026-12-17 |
+| mo-first-responder-definition-67-145 | RSMo 67.145.2 | https://revisor.mo.gov/main/OneSection.aspx?section=67.145 | 2026-12-18 |
 | mo-mac-trust-listed | the Missouri Association of Counties lists a "MAC Trust" program on its website (mocounties.com) | https://www.mocounties.com/ | 2026-12-17 |
 | mo-political-subdivision-insurance-pool | Three or more political subdivisions may also form a joint entity to provide insurance (RSMo 537.620) | https://revisor.mo.gov/main/OneSection.aspx?section=537.620 | 2026-12-17 |
 | mo-wc-3-day-waiting | TTD begins on the 4th day of disability (3-day waiting period) | https://revisor.mo.gov/main/OneSection.aspx?section=287.160 | 2026-12-17 |
@@ -411,12 +439,15 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-wc-exempt-employment-287090 | inmate labor performed exclusively for the county that holds the inmate (RSMo 287.090.1(3)); unpaid volunteers of 501(c)(3)/(c)(19) organizations (RSMo 287.090.1(4)) | https://revisor.mo.gov/main/OneSection.aspx?section=287.090 | 2026-12-17 |
 | mo-wc-form-wc1 | Complete First Report of Injury form (FROI) — Missouri Report of Injury, Form WC-1-EDI (filed electronically with DWC via IAIABC EDI, usually by your carrier/pool/TPA within 30 days of knowledge, RSMo 287.380); report the injury to your carrier/TPA within 5 days | https://labor.mo.gov/media/21606/download | 2026-12-17 |
 | mo-wc-liability-no-fault-287120 | employer is liable "irrespective of negligence" — RSMo 287.120.1) | https://revisor.mo.gov/main/OneSection.aspx?section=287.120 | 2026-12-17 |
+| mo-wc-mental-injury-287-120-8 | RSMo 287.120.8 | https://revisor.mo.gov/main/OneSection.aspx?section=287.120 | 2026-12-18 |
 | mo-wc-mileage | up to 250 miles each way (RSMo 287.140.1) | https://revisor.mo.gov/main/OneSection.aspx?section=287.140 | 2026-12-17 |
 | mo-wc-no-copays | No copays or deductibles for the employee | https://revisor.mo.gov/main/OneSection.aspx?section=287.140 | 2026-12-17 |
 | mo-wc-posting-287127 | give it in writing to employees who would not reasonably see the posting (Missouri, RSMo 287.127.1) | https://revisor.mo.gov/main/OneSection.aspx?section=287.127 | 2026-12-17 |
 | mo-wc-ppd-max-2026-27 | $678.18/week for injuries July 1, 2026 – June 30, 2027 | https://labor.mo.gov/sites/labor/files/media/pdf/2026/06/WC-110-AI.pdf | 2026-12-17 |
 | mo-wc-ppd-schedule | PPD benefits calculated as percentage of disability × weeks for that body part in the RSMo 287.190 schedule of losses (unscheduled injuries are rated against the body as a whole, max 400 weeks) × the PPD weekly rate (capped; maximum reset each July 1) | https://revisor.mo.gov/main/OneSection.aspx?section=287.190 | 2026-12-17 |
 | mo-wc-ptd-life | Weekly benefits from MMI for the employee's lifetime | https://revisor.mo.gov/main/OneSection.aspx?section=287.200 | 2026-12-17 |
+| mo-wc-ptsd-first-responder-287-067-9 | RSMo 287.067.9(1)(a) | https://revisor.mo.gov/main/OneSection.aspx?section=287.067 | 2026-12-18 |
+| mo-wc-ptsd-notice-287-067-9-2 | RSMo 287.067.9(2) | https://revisor.mo.gov/main/OneSection.aspx?section=287.067 | 2026-12-18 |
 | mo-wc-retro-14-days | if disability exceeds 14 days | https://revisor.mo.gov/main/OneSection.aspx?section=287.160 | 2026-12-17 |
 | mo-wc-second-injury-fund | Second Injury Fund may pay part of PTD | https://revisor.mo.gov/main/OneSection.aspx?section=287.220 | 2026-12-17 |
 | mo-wc-self-insurance-approval | requires Division approval (RSMo 287.280.1) | https://revisor.mo.gov/main/OneSection.aspx?section=287.280 | 2026-12-17 |
@@ -508,6 +539,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | Federal (US) fact | Value | Source | Verified |
 |---|---|---|---|
 | ada-title-ii-employment-35-140 | ADA Title II regulation bars disability discrimination in employment by a public entity and states no employee minimum | https://www.govinfo.gov/content/pkg/CFR-2025-title28-vol1/xml/CFR-2025-title28-vol1-sec35-140.xml | 2026-12-18 |
+| adea-age-limits-631-623j | There is no upper age limit: the ADEA protects individuals who are at least 40 years of age (29 U.S.C. 631(a)) | https://www.govinfo.gov/link/uscode/29/631?link-type=html | 2026-12-18 |
 | adea-applies-regardless-size | the 20-employee threshold does not apply | https://www.eeoc.gov/coverage-state-and-local-governments | 2026-12-17 |
 | eeo4-100-employees | 100+ employees | https://www.eeoc.gov/data/eeo-data-collections | 2026-12-17 |
 | eeo4-biennial | collection. Confirm status at eeoc.gov before running any self-identification campaign | https://www.eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements | 2026-12-17 |
@@ -809,6 +841,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | Federal (US) fact | Value | Source | Verified |
 |---|---|---|---|
 | 7k-small-agency-exemption | Section 13(b)(20) | https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec553-200.xml | 2026-12-17 |
+| ccpa-garnishment-caps-1673 | The lesser of 25% of weekly disposable earnings or the amount by which weekly disposable earnings exceed 30 times the federal minimum hourly wage (15 U.S.C. 1673(a)) | https://www.govinfo.gov/link/uscode/15/1673?link-type=html | 2026-12-18 |
 | comp-time-1-5-rate | At least 1.5 hours of comp time per overtime hour worked | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf | 2026-12-17 |
 | comp-time-advance-agreement | 29 CFR 553.23 | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf | 2026-12-17 |
 | comp-time-allowed-public | public agencies may give comp time instead of cash overtime | https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters | 2026-12-17 |
@@ -819,6 +852,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | flsa-rest-meal-785-18-19 | 29 CFR 785.19(a) | https://www.govinfo.gov/link/cfr/29/785?sectionnum=19&year=mostrecent | 2026-12-18 |
 | flsa-salary-level-684 | 2. Confirm each salary is at or above $684/week | https://www.dol.gov/agencies/whd/overtime/salary-levels | 2026-12-17 |
 | flsa-timecards-2-years | \| Time cards and wage-rate tables retention \| 2 years \| DOL Fact Sheet #21 \| | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec516-6.xml | 2026-12-17 |
+| garnishment-no-discharge-one-debt | No employer may discharge an employee because earnings were garnished for any one indebtedness (15 U.S.C. 1674(a); Missouri RSMo 525.030.5) | https://www.govinfo.gov/link/uscode/15/1674?link-type=html | 2026-12-18 |
 | public-employee-volunteer-rule | 29 CFR 553.102 | https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec553-102.xml | 2026-12-17 |
 | reg-e-compulsory-use-payroll | 12 CFR 1005.10(e)(2) | https://www.govinfo.gov/link/cfr/12/1005?sectionnum=10&year=mostrecent | 2026-12-18 |
 

@@ -286,6 +286,10 @@ Establish these categories with appropriate security:
 | Classification / reclassification notices | Union grievance files |
 | Separation documentation | Polygraph records (if applicable) |
 
+### Employee Access to Their Own File (Missouri)
+
+Missouri: the sources read for this skill name no Missouri statute that gives county employees in general a right to inspect their own personnel file. Follow the county personnel policy, civil service rules and any MOU, and ask the county counselor whether any law reaches a particular position. For law enforcement officers covered by RSMo 590.502: officers may give a written response to any adverse material placed in their personnel file, and the response is permanently attached to that material (Missouri, RSMo 590.502.5); after an administrative investigation, the officer or representative gets a copy of the entire record within five business days of a written request, and the agency may ask for a protective order to redact witnesses' personal identifying information (Missouri, RSMo 590.502.2(13)). Keep medical, I-9 and investigation files separate (table above).
+
 ### Physical vs. Electronic Personnel Files
 
 Many counties maintain both:
@@ -467,3 +471,4 @@ Checked 2026-12-18.
 - Missouri RSMo 109.230 (Duties of director; schedules and disposal lists), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=109.230
 - Missouri RSMo 109.260 (Destruction of records and nonrecord materials), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=109.260
 - Missouri RSMo 610.027 (Sunshine Law enforcement; no destruction once suit served), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=610.027
+- Missouri RSMo 590.502 (law enforcement officer investigations; record copy and personnel-file response), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=590.502
