@@ -31,6 +31,15 @@ When a complaint arrives (in person, email, hotline, through a supervisor):
 5. **Notify** HR Director; notify county counselor for anything involving protected characteristics, elected officials, department heads, law enforcement, or possible criminal conduct.
 6. **Open a case file** outside general HR folders (restricted access).
 
+**Intake form.** Record these steps on `templates/complaint-intake-form.md` (rules in
+templates/README.md): received date and time, channel, a safety check against the SKILL.md
+escalation table rows, preliminary routing labels for step 3 (labels that choose a process, not
+findings), interim measures, notifications made (by role), the litigation hold question, the
+acknowledgment date and time, and the case ID. A supervisor who hears a complaint forwards it
+to HR the same day with `templates/complaint-intake-supervisor-forward.md`. The received and
+acknowledged times go into the ER case log, the source of the complaint-acknowledgment KPI in
+"Employee Relations KPIs" below.
+
 ---
 
 ## Retaliation — The Risk That Outlasts the Complaint
@@ -84,6 +93,7 @@ Leadership template in references/response-templates.md and offer the structure 
 
 | Step | Template | What it holds |
 |---|---|---|
+| Intake (before step 1) | `templates/complaint-intake-form.md`, `templates/complaint-intake-supervisor-forward.md` | Received and acknowledged date and time, channel, safety check against the SKILL.md escalation rows, preliminary routing labels (not findings), interim measures, notifications by role, the litigation hold question, case ID; and the supervisor's same-day forward to HR |
 | 1. Plan | `templates/investigation-plan.md` | Allegations, policies and MOU, investigator and conflict check, interim measures, people to interview, representation and Garrity checks, documents and preservation, timeline against the investigation-close KPI below |
 | 2, 4, 5. Interviews | `templates/investigation-interview-outlines.md` | Outlines for the complainant, a witness and the respondent: explain the process first, the anti-retaliation reminder, prompts to check representation (step 6) and Garrity (step 7) with the county counselor, open questions, trauma-informed reminders, EAP |
 | 9, 10. Report | `templates/investigation-report.md` | Scope, process, evidence, a finding per allegation (substantiated, not substantiated or inconclusive), a credibility analysis the investigator completes, policy analysis, and recommendations in a separate section for the decision maker |
@@ -258,7 +268,7 @@ references/open-records-requests.md). Other states: check your state's public re
 
 | KPI | Target | Source |
 |---|---|---|
-| Complaint acknowledged within 1 business day | 100% | ER case log |
+| Complaint acknowledged within 1 business day | 100% | ER case log (received and acknowledged times from templates/complaint-intake-form.md) |
 | Investigations closed within 30 days (routine) | >80% | ER case log |
 | Accommodation requests acknowledged within 3 business days | 100% | Restricted accommodation tracker |
 | Accommodation decisions within 30 days | >90% | Restricted accommodation tracker |

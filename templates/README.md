@@ -98,6 +98,8 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/investigation-report.md` | routine | No |
 | `templates/investigation-closeout-complainant.md` | routine | No |
 | `templates/investigation-closeout-respondent.md` | routine | No |
+| `templates/complaint-intake-form.md` | routine | No |
+| `templates/complaint-intake-supervisor-forward.md` | routine | No |
 
 The six `accommodation-*` templates are the accommodation kit behind the Interactive Process
 Steps in references/employee-relations.md: the request acknowledgment (variants for a
@@ -165,6 +167,21 @@ the investigator writes every finding and credibility conclusion, and the decisi
 with HR leadership and the county counselor, decides any action. The report and both letters
 carry the counsel-review line even though they are routine, and none of them states a legal
 figure or citation. They are filed in the Confidential — Investigation category.
+
+The two `complaint-intake-*` templates come before the investigation kit, at "Intake: The
+First 24 Hours" in references/employee-relations.md. `templates/complaint-intake-form.md` is
+HR's record of the first day: received date and time (when the county first heard and when HR
+received it), channel, a safety check whose rows are the SKILL.md escalation table rows as
+written, preliminary routing labels, interim measures, notifications by role, the litigation
+hold question (pointing to references/records-management.md), the acknowledgment date and time
+and the case ID. The received and acknowledged times are what the complaint-acknowledgment KPI
+in references/employee-relations.md ("Employee Relations KPIs", source: ER case log) is
+measured from. The routing labels are the intake taker's preliminary labels for choosing a
+process, not findings. `templates/complaint-intake-supervisor-forward.md` is a short checklist
+and message for a supervisor who hears a complaint: safety first, don't investigate, don't
+promise confidentiality beyond county policy, forward it to HR the same day and make sure
+retaliation does not happen. Neither states a legal figure or citation; both are filed in the
+Confidential — Investigation category.
 
 ## KPI dictionary (data template)
 

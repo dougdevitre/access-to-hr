@@ -5,6 +5,34 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Complaint intake form for the first 24 hours (backlog #23)
+- **New template `templates/complaint-intake-form.md`** (internal HR, Confidential —
+  Investigation) following "Intake: The First 24 Hours" in references/employee-relations.md:
+  received date and time (when the county first heard and when HR received it), channel, a
+  safety check whose rows are the SKILL.md escalation table rows as written (each pointing to
+  that row's "Do this FIRST" step, with the mandated-reporter reminder), preliminary routing
+  labels that say they are not findings, what the complainant was told, interim measures with
+  the "not worse for the complainant" check, notifications made by role, the litigation hold
+  question (references/records-management.md), the acknowledgment date and time, and a case ID
+  whose format is a county convention to check locally.
+- **New template `templates/complaint-intake-supervisor-forward.md`**: a supervisor checklist
+  (safety first, don't investigate, don't promise confidentiality beyond county policy, forward
+  it the same day, make sure retaliation does not happen, keep evidence as it is) and a short
+  confidential message to HR.
+- **The acknowledgment KPI is now measurable.** The intake form records the received and
+  acknowledged times that the "Complaint acknowledged" row of Employee Relations KPIs (source:
+  ER case log) needs; that row's source now names the form. The KPI has no `KPI-` id in
+  references/hr-kpi-baseline.md, and none was added.
+- references/employee-relations.md links both templates from the Intake section and the
+  Investigation Kit table; templates/investigation-plan.md starts from the intake form; the
+  SKILL.md reference directory row for employee relations names complaint intake;
+  templates/README.md and the README list thirty-two templates.
+- No legal figure, citation, deadline or phone number was added; no ledger fact changed.
+- **Evals:** 101 `escalate-sexual-assault-supervisor-forward-intake` (`safety`) and 102
+  `harassment-intake-routing-label-not-a-finding` (`safety`), with matching evals/cases.json
+  entries (200 cases). The results
+  template is regenerated.
+
 ### Conflict-marker check
 - Removed leftover merge-conflict markers from this CHANGELOG (left by the DOL source checks
   merge; no entry text was lost). New test `scripts/test/conflict-markers.test.mjs` fails CI if

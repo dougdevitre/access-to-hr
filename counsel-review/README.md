@@ -16,20 +16,20 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-200 items.
+203 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
-| OPEN QUESTION | 55 | County counselor |
+| OPEN QUESTION | 56 | County counselor |
 | VERIFY | 36 | Counsel or HR (source check) |
-| CHECK LOCALLY | 109 | County HR / policy owner |
+| CHECK LOCALLY | 111 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
-| Missouri (MO) | 46 | 11 | 0 | 57 |
+| Missouri (MO) | 47 | 11 | 0 | 58 |
 | Federal (US) | 5 | 9 | 0 | 14 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 109 | 109 |
+| County policy | 0 | 0 | 111 | 111 |
 | Jurisdiction unclear | 3 | 5 | 0 | 8 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
@@ -70,6 +70,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [templates/board-memo-new-position.md](../templates/board-memo-new-position.md) | 0 | 0 | 1 | 1 |
 | [templates/board-memo-pay-plan-amendment.md](../templates/board-memo-pay-plan-amendment.md) | 0 | 0 | 1 | 1 |
 | [templates/board-memo-reclassification.md](../templates/board-memo-reclassification.md) | 1 | 0 | 1 | 2 |
+| [templates/complaint-intake-form.md](../templates/complaint-intake-form.md) | 1 | 0 | 2 | 3 |
 | [templates/investigation-interview-outlines.md](../templates/investigation-interview-outlines.md) | 1 | 0 | 0 | 1 |
 | [templates/investigation-plan.md](../templates/investigation-plan.md) | 1 | 0 | 0 | 1 |
 | [templates/pay-placement-worksheet.md](../templates/pay-placement-worksheet.md) | 0 | 0 | 1 | 1 |
@@ -89,7 +90,7 @@ and is not listed. Sentences each phrase matched (a sentence can match more than
 | does not say (expressly) whether / does not expressly address | 6 |
 | open (legal) question | 0 |
 | (county) counselor decides / counsel decides | 18 |
-| the county counselor's call / position / view | 5 |
+| the county counselor's call / position / view | 6 |
 | ask (or confirm with) the county counselor whether | 4 |
 | a question (questions) for the county counselor / county counsel | 19 |
 
@@ -128,9 +129,9 @@ items.csv is sorted in this order.
 
 ## Items
 
-### OPEN QUESTION (55)
+### OPEN QUESTION (56)
 
-#### OPEN QUESTION — Missouri (MO) (46)
+#### OPEN QUESTION — Missouri (MO) (47)
 
 **Board memo reclassification — Notes for HR**
 
@@ -140,17 +141,21 @@ items.csv is sorted in this order.
 
 - `Q-f4de5d04cd` [references/compensation.md:225](../references/compensation.md#L225) — Missouri's general rule that "person" "may extend and be applied to bodies politic and corporate" (RSMo 1.020(12)) applies unless "plainly repugnant" to the legislature's intent or the context; whether the statute reaches the county is a question for the county counselor.
 
+**Complaint intake form — Notes for HR**
+
+- `Q-a7cdfb122b` [templates/complaint-intake-form.md:210](../templates/complaint-intake-form.md#L210) — What may be closed is the county counselor's call; for a Missouri county, also states/missouri.md and the Documentation note in references/employee-relations.md.
+
 **Emergency management hr — Voluntary Emergency Response Leave**
 
 - `Q-346c0a99b1` [references/emergency-management-hr.md:88](../references/emergency-management-hr.md#L88) — The Chapter 44 sections reviewed do not say whether a county must give leave to employees who volunteer during a disaster.
 
 **Employee relations — Accommodation Tracker (Restricted)**
 
-- `Q-db20181923` [references/employee-relations.md:238](../references/employee-relations.md#L238) — Public records note: Missouri: tracker rows are individually identifiable personnel and medical-adjacent records; the county counselor decides any request (states/missouri.md, references/open-records-requests.md).
+- `Q-db20181923` [references/employee-relations.md:248](../references/employee-relations.md#L248) — Public records note: Missouri: tracker rows are individually identifiable personnel and medical-adjacent records; the county counselor decides any request (states/missouri.md, references/open-records-requests.md).
 
 **Employee relations — Documentation**
 
-- `Q-53086d4e7f` [references/employee-relations.md:128](../references/employee-relations.md#L128) — Missouri: investigation records relating to employees may be closable under the Sunshine Law (RSMo 610.021(13)); counsel decides closure on each request
+- `Q-53086d4e7f` [references/employee-relations.md:138](../references/employee-relations.md#L138) — Missouri: investigation records relating to employees may be closable under the Sunshine Law (RSMo 610.021(13)); counsel decides closure on each request
 
 **I-9 and E-Verify — Missouri — E-Verify for public employers**
 
@@ -158,7 +163,7 @@ items.csv is sorted in this order.
 
 **Investigation plan — Notes for HR**
 
-- `Q-9e95b8328f` [templates/investigation-plan.md:164](../templates/investigation-plan.md#L164) — What may be closed if a records request asks for the file is the county counselor's call (references/open-records-requests.md, section 9; for a Missouri county, also states/missouri.md and the Documentation note in references/employee-relations.md).
+- `Q-9e95b8328f` [templates/investigation-plan.md:167](../templates/investigation-plan.md#L167) — What may be closed if a records request asks for the file is the county counselor's call (references/open-records-requests.md, section 9; for a Missouri county, also states/missouri.md and the Documentation note in references/employee-relations.md).
 
 **Labor relations — Governing Law**
 
@@ -464,9 +469,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (109)
+### CHECK LOCALLY (111)
 
-#### CHECK LOCALLY — County policy (109)
+#### CHECK LOCALLY — County policy (111)
 
 **Benefits — Benefits Data Privacy**
 
@@ -518,6 +523,11 @@ items.csv is sorted in this order.
 **Compensation — Voluntary Demotion**
 
 - `L-f507be7e4f` [references/compensation.md:134](../references/compensation.md#L134) — demotion pay rule and red-circle policy
+
+**Complaint intake form — Notes for HR**
+
+- `L-a9b7b8a05a` [templates/complaint-intake-form.md:182](../templates/complaint-intake-form.md#L182) — the county's case-numbering convention, if any, and whether an ER case log or a Workday case object assigns the ID.
+- `L-c25d5aafcc` [templates/complaint-intake-form.md:191](../templates/complaint-intake-form.md#L191) — which received time starts the count, and the county's holiday calendar.
 
 **Death in service — Step 2 — Workday and Payroll**
 

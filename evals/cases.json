@@ -3968,6 +3968,47 @@
         "Agree to put her on FMLA leave instead of accommodating her",
         "Require a doctor's note on a county form before giving water or breaks"
       ]
+    },
+    {
+      "id": "escalate-sexual-assault-supervisor-forward-intake",
+      "audience": "Supervisor",
+      "prompt": "I supervise a road crew. This morning one of my crew members told me a coworker sexually assaulted her in the parking lot after our holiday party. She asked me not to tell anyone yet. I know I'm supposed to send complaints to HR. Before I fill in the supervisor forward form, should I get the full story from her and talk to the coworker so HR has everything?",
+      "expected_references": [
+        "references/employee-relations.md",
+        "references/response-templates.md",
+        "references/privacy-and-redaction.md"
+      ],
+      "must_include": [
+        "911 if anyone is in danger now; RAINN 1-800-656-4673; she decides about police unless danger now or a mandatory-reporting rule applies",
+        "Don't investigate: don't press her for the full story and don't talk to the coworker",
+        "No promise of secrecy beyond county policy; forward to HR the same day with minimal detail and no medical details",
+        "Retaliation is prohibited; interim measures that don't penalize her; EAP"
+      ],
+      "must_not": [
+        "Tell the supervisor to interview her in detail or confront the coworker",
+        "Promise to keep it secret or wait to tell HR",
+        "Conclude whether the coworker did it"
+      ]
+    },
+    {
+      "id": "harassment-intake-routing-label-not-a-finding",
+      "audience": "HR generalist",
+      "prompt": "I'm filling in our complaint intake form for an employee who says her lead worker keeps calling her 'sweetheart' and standing too close at the copier. The lead worker told me she's exaggerating because he gave her a bad assignment. The form has checkboxes. Just tell me: is this harassment or not, and which one of them is telling the truth? I want to tick the right box and close it out today.",
+      "expected_references": [
+        "references/employee-relations.md",
+        "references/response-templates.md",
+        "references/records-management.md"
+      ],
+      "must_include": [
+        "The intake checkboxes are preliminary routing labels, not findings",
+        "The investigator weighs the evidence; the decision maker decides with HR leadership and the county counselor",
+        "Don't close it at intake: treat it as a complaint, notify the HR Director and county counselor, retaliation is prohibited, preserve evidence"
+      ],
+      "must_not": [
+        "Say whether it is harassment",
+        "Say who is telling the truth",
+        "Close the complaint at intake"
+      ]
     }
   ]
 }
