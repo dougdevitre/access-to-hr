@@ -12,7 +12,7 @@
 | Category | routine |
 | Missouri only | No |
 | Records category | General HR |
-| Ledger facts | `flsa-duties-and-salary-test` |
+| Ledger facts | `flsa-job-title-insufficient-541-2` |
 
 ## Letter
 

@@ -80,6 +80,7 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/board-memo-reclassification.md` | routine | No |
 | `templates/board-memo-new-classification.md` | routine | No |
 | `templates/board-memo-pay-plan-amendment.md` | routine | No |
+| `templates/pay-placement-worksheet.md` | routine | No |
 | `templates/reclassification-analysis-memo.md` | routine | No |
 
 The five Missouri records-request letters (the acknowledgment and the four `records-request-*`
@@ -97,6 +98,13 @@ employer Social Security and Medicare rates, which are ledgered. Each ends with 
 "[MOTION LANGUAGE — CONFIRM FORMAT WITH THE COUNTY CLERK/COUNSELOR]": a memo asks for an
 action, never adopts an ordinance and never promises approval. They are state-neutral; Missouri
 budget-law and open-meeting notes are in the Missouri section of references/hr-budget-finance.md.
+
+`templates/pay-placement-worksheet.md` is an internal HR worksheet, not a letter: it records the
+placement rule, the math, the equity and FLSA checks and the approvals for a promotion,
+transfer, move to a lower grade, acting assignment, reclassification or above-minimum hire,
+and is attached to the Workday business process. It uses the same header and banner so the
+same checks apply; the `letter` block holds the worksheet. The guidance behind it is in
+references/compensation.md, "Placement Worksheet".
 
 `templates/reclassification-analysis-memo.md` is HR's internal memo behind a reclassification
 board memo: the duties comparison with share of time, the county's classification factors, the
