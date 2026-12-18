@@ -5,6 +5,31 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Discipline notice drafts, just cause gate and restricted discipline log (backlog #28)
+- **Three new discipline templates**, each headed "Draft for HR leadership and county counselor
+  review; follow your civil service rules and MOU" with the counsel-review line:
+  `templates/discipline-pre-disciplinary-notice.md` (a *Loudermill* notice skeleton: the
+  charges, a summary of the evidence, the date and time to respond and representation as the MOU
+  or county rules provide), `templates/discipline-written-reprimand.md` and
+  `templates/discipline-suspension-notice.md`. The templates count is now thirty-nine.
+- **Just cause gate.** Each template opens with the seven questions of the Just Cause Checklist
+  in references/performance.md, word for word, answered by HR and the county counselor with
+  evidence references; the notice is not issued until HR leadership and the county counselor
+  sign off.
+- **Restricted discipline log for question 6 (consistency).** references/performance.md now
+  specifies a county-held, restricted log in Workday or the HR case system: case ID with no names
+  in the log view, rule or policy category, department, prior steps, step and penalty imposed,
+  decision date and role, pre-disciplinary notice, appeal filed and outcome, with role-based
+  access like a PII-2 report. HR and the county counselor review it themselves; the skill
+  explains what to compare and never receives, ranks or analyzes the records.
+- **The skill never recommends a penalty.** Step, penalty, suspension length, response date and
+  appeal fields are placeholders for the appointing authority or the county's rules; no response
+  window or appeal period is stated. The suspension notice reuses the ledgered FLSA rule for
+  unpaid suspensions of exempt employees (fact `flsa-exempt-full-day-suspension`, which now also
+  lists the template); no new legal figure was added.
+- **Evals 107 and 108**: a request to write that just cause is established and pick the penalty in
+  a Loudermill notice (decision-boundary), and a pasted discipline spreadsheet with names to
+  check for consistency and rank (privacy), with matching evals/cases.json entries.
 ### PIP template with check-in log and coaching note template (backlog #29)
 - **Structure only; the decision makers decide.** Both templates, and the new text in
   references/performance.md, say that whether to start, extend, close or end a PIP, and any

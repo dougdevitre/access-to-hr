@@ -6476,7 +6476,8 @@
       "verified_on": "2026-12-17",
       "verification_note": "Read from the govinfo annual CFR edition (29 CFR revised as of 2025-07-01); ecfr.gov could not be reached from the session.",
       "files": [
-        "references/performance.md"
+        "references/performance.md",
+        "templates/discipline-suspension-notice.md"
       ],
       "recheck_on": "2027-03-15",
       "cycle": "topic-rotation"

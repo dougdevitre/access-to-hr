@@ -104,6 +104,9 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/litigation-hold-release-notice.md` | routine | No |
 | `templates/coaching-note.md` | routine | No |
 | `templates/performance-improvement-plan.md` | routine | No |
+| `templates/discipline-pre-disciplinary-notice.md` | discipline | No |
+| `templates/discipline-written-reprimand.md` | discipline | No |
+| `templates/discipline-suspension-notice.md` | discipline | No |
 
 The six `accommodation-*` templates are the accommodation kit behind the Interactive Process
 Steps in references/employee-relations.md: the request acknowledgment (variants for a
@@ -232,6 +235,26 @@ template holds medical detail. Both are filed in the Disciplinary category, as t
 "Documentation in Workday" table in references/performance.md says; the plan carries the
 counsel-review line even though it is routine. A PIP is a performance tool, not a discipline
 template.
+The three `discipline-*` templates follow "Progressive Discipline" in
+references/performance.md: a pre-disciplinary (*Loudermill*) notice skeleton (the charges, a
+summary of the evidence, the date and time to respond, and any representation the MOU or county
+rules provide), a written reprimand and a suspension notice. Each carries, at the top of the
+file and inside the letter, "Draft for HR leadership and county counselor review; follow your
+civil service rules and MOU" with the counsel-review line. Each opens with a "Just cause gate":
+the seven questions of the Just Cause Checklist in references/performance.md, word for word,
+which HR and the county counselor answer with evidence references, and sign-offs by HR
+leadership and the county counselor before the notice is issued. Question 6 (consistency) is
+answered from the county's restricted discipline log, whose fields are in references/performance.md,
+"Restricted Discipline Log (Just Cause Question 6)"; HR and the county counselor review it
+themselves, and the skill never receives, ranks or analyzes the records. **The templates never
+recommend, choose or rank a penalty**, and never decide whether just cause exists, whether the
+charges are proven or the outcome of the pre-disciplinary meeting: the step, penalty,
+suspension, response date and appeal fields are [PLACEHOLDERS] filled in by the appointing
+authority or from civil service rules, the merit system and the MOU. The suspension notice
+repeats the ledgered FLSA rule for unpaid suspensions of exempt employees and sends the pay
+check to payroll and the county counselor; the other two state no legal figure or citation
+number; they name *Loudermill* and *Garrity* only by pointing to the reference files.
+All three are filed in the Disciplinary category.
 
 ## KPI dictionary (data template)
 
@@ -321,10 +344,6 @@ Merit worksheet steps, how to read a pay slip, and Spanish versions of the emplo
 not in the set yet: the skill does not document those Workday paths, and translations need a
 fluent review first. To ask the skill for a new aid, use the Job Aid shape in
 references/response-templates.md; it follows the same rules.
-
-Discipline templates (warnings, suspensions, pre-disciplinary notices) are not in the starter
-set (the coaching note and the PIP are performance tools, not discipline). They depend heavily
-on civil service rules and MOUs and need counsel review before they are added.
 
 ## Checks
 

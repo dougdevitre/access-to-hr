@@ -63,7 +63,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Death of an employee in service: owner-per-step checklist, family liaison, benefits referrals (Missouri: LAGERS survivor benefits, WC death benefits, line-of-duty compensation) | references/death-in-service.md |
 | Leave management, FMLA, accruals | references/leave-absence.md |
 | Absence intake: decision tree for any leave request (safety first, workers' comp, FMLA eligibility, PWFA, ADA, military/USERRA, state leaves) and which Workday leave record to open | references/leave-triage.md |
-| Performance management, coaching notes, PIPs (templates with a check-in log in templates/), discipline | references/performance.md |
+| Performance management, coaching notes, PIPs (templates with a check-in log in templates/), discipline (just cause gate, restricted discipline log; notice templates in templates/) | references/performance.md |
 | Compensation, merit, pay equity; pay placement for promotions, transfers, demotions and acting pay (placement worksheet) | references/compensation.md |
 | Benefits, COBRA, ACA, open enrollment | references/benefits.md |
 | LAGERS monthly reporting reconciliation and retirement timeline; CERF and prosecuting attorneys' retirement basics (Missouri only) | references/lagers-reporting-retirement.md |

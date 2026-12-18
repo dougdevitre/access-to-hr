@@ -132,6 +132,76 @@ Before discipline, answer:
 
 If any answer is "no" or "not sure," stop and talk with HR.
 
+**The checklist is a gate in the discipline templates.** Each discipline template copies these
+seven questions into a "Just cause gate" table: HR and the county counselor answer each one
+with an evidence reference, and the notice is not issued until HR leadership and the county
+counselor have signed off. The skill never answers the questions for the county: it does not
+decide whether just cause exists, whether charges are proven or what the outcome of a
+pre-disciplinary meeting is, and it never recommends, chooses or ranks a penalty. The
+appointing authority, with HR leadership and the county counselor, decides under civil
+service rules and the MOU (SKILL.md, "Decision belongs to leadership").
+
+### Discipline Notice Templates
+
+Drafts for HR leadership and county counselor review; follow your civil service rules and MOU.
+
+| Template | Use it for |
+|---|---|
+| `templates/discipline-pre-disciplinary-notice.md` | Notice of the charges, a summary of the evidence, the date and time to respond (set from civil service rules, the merit system or the MOU) and any representation the MOU or county rules provide, before a proposed suspension, demotion or termination (*Loudermill*; see the step 4 row above) |
+| `templates/discipline-written-reprimand.md` | A written reprimand the appointing authority has decided to issue (step 2 above) |
+| `templates/discipline-suspension-notice.md` | A suspension the appointing authority has decided to impose (step 3 above), with the FLSA-exempt pay check |
+
+Every penalty, step, suspension length, response date and appeal field is a [PLACEHOLDER]
+filled in by the decision maker or from the county's rules. The templates state facts and the
+rule, not character, and are filed in the Disciplinary category (see "Documentation in
+Workday" below).
+
+### Restricted Discipline Log (Just Cause Question 6)
+
+Question 6 asks whether the rule has been applied consistently to others. Answering it needs
+the county's own history of comparable cases. The county keeps that history in a restricted
+discipline log in Workday (a custom object or case management, if configured) or in the HR
+case system, and **HR and the county counselor review it themselves**. The skill explains what
+to compare; it never receives, ranks or analyzes the actual records. Do not paste the log, or
+any names, into a chat with the skill.
+
+| Field | Notes |
+|---|---|
+| Case ID | The county's case number; links to the restricted case file. The log view holds no names |
+| Rule or policy category | The rule, policy section or MOU article charged, from a fixed list (for example attendance, safety rule, use of county property, conduct toward others) |
+| Department | Department or division |
+| Job classification group | A broad group (for example road crew, corrections, office support), not a title that points to one person |
+| Prior steps at the time | The step the employee was already at under the discipline policy or MOU (none, verbal, written, suspension) |
+| Step imposed | Documented verbal warning, written reprimand, suspension, demotion or termination |
+| Penalty imposed | As decided by the appointing authority (for a suspension, its length); or "no action" |
+| Decision date | |
+| Decided by (role) | The appointing authority's role, never a name |
+| Pre-disciplinary notice given | Yes, no or not required, and the date |
+| Appeal or grievance filed | Yes or no, and the date |
+| Appeal or grievance outcome | Upheld, modified, overturned, settled or pending |
+| Notes on comparability | Facts that make cases more or less alike (for example the employee's record, a safety risk, a mitigating fact), written by HR, not by the skill |
+
+Access and handling:
+- Restrict the log to a role-based security group (HR Director or labor relations and the
+  county counselor), like a PII-2 report in references/report-catalog.md: never to managers,
+  the board or vendors. The key that ties a case ID to an employee stays in the restricted case
+  file, not in the log view (references/privacy-and-redaction.md).
+- Any count drawn from the log for a wider audience follows the small-cell rules (SC-1) in
+  references/report-catalog.md.
+- Record facts (the rule, the step, the penalty imposed, the appeal outcome), not opinions
+  about the employee.
+- Keep the log under the retention schedule and any litigation hold
+  (references/records-management.md). **Missouri only:** the log is a personnel record;
+  whether it may be closed under the Sunshine Law (RSMo 610.021(13)) is the custodian's and the
+  county counselor's call (references/open-records-requests.md).
+
+What HR and the county counselor compare, for Question 6: cases with the same rule or policy
+category, over a period the county sets, across departments; the prior steps at the time; the
+step and penalty imposed; and appeal or grievance outcomes (an overturned or modified penalty
+tells you how the rule was applied in the end). Note the differences that may justify a
+different result, and write the comparison down by case ID in the just cause gate. Whether the
+cases are alike enough, and what follows, is their decision.
+
 ### Union-Represented Employees
 
 - Investigatory interviews: Weingarten rights — see references/labor-relations.md
@@ -144,7 +214,7 @@ If any answer is "no" or "not sure," stop and talk with HR.
 
 | Document | Category |
 |---|---|
-| Coaching note, written reprimand | Disciplinary |
+| Coaching note, written reprimand, pre-disciplinary notice, suspension notice | Disciplinary |
 | PIP | Disciplinary |
 | Investigation report | Confidential — Investigation |
 | Medical documentation | Confidential — Medical |
@@ -165,7 +235,7 @@ references/records-management.md.
 | Employees with current-year goals | >90% | Workday goals report |
 | Probation end dates acted on before expiry | 100% | Probation report (`RPT-01`) |
 | PIPs with documented check-ins | 100% | HR case log (each check-in recorded in the check-in log of `templates/performance-improvement-plan.md`) |
-| Discipline overturned on appeal or grievance | Track; aim for 0 | Labor relations log |
+| Discipline overturned on appeal or grievance | Track; aim for 0 | Labor relations log or the restricted discipline log (above) |
 | Rating distribution by department | Review for outliers each cycle | Workday calibration report |
 
 ---
