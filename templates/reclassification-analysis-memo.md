@@ -147,6 +147,7 @@ Department head: [DEPARTMENT HEAD TITLE], [CONCURS OR DOES NOT CONCUR], [DATE]
 - **Tracker.** Record the dates and the recommendation in the Reclassification Tracker
   (references/job-classification.md). Stage targets are set by the county, not by this memo.
 - **Records.** Keep the memo in the classification file for the position. It may be a public
-  record once it supports a board action; keep performance and personal information out of it.
+  record once it supports a board action; ask the county counselor whether it is open or closed
+  under your state's records law. Keep performance and personal information out of it.
 - **No promise to the employee.** Until every required approval is given, tell the incumbent
   only where the request stands. Do not give a new title, grade or pay date in advance.
