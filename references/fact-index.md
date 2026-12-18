@@ -55,7 +55,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-everify-public-employers | RSMo 285.530.3 | https://revisor.mo.gov/main/OneSection.aspx?section=285.530 | 2026-12-17 |
 | mo-min-wage-poster | RSMo 290.522 | https://revisor.mo.gov/main/OneSection.aspx?section=290.522 | 2026-12-17 |
 | mo-new-hire-20-days | 20 calendar days | https://revisor.mo.gov/main/OneSection.aspx?section=285.300 | 2026-12-17 |
-| mo-no-osha-state-plan | No State Plan | https://www.osha.gov/stateplans | 2026-12-17 |
+| mo-no-osha-state-plan | No State Plan | https://www.osha.gov/stateplans | 2026-12-18 |
 
 ### Missouri (MO): Core skill instructions (SKILL.md)
 

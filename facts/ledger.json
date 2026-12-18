@@ -1298,7 +1298,7 @@
       ],
       "recheck_on": "2027-04-15",
       "cycle": "topic-rotation",
-      "verification_note": "Read 2026-12-18 on govinfo, 29 U.S.C. 207(o) (United States Code, 2024 edition, https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec207.htm): \"(1) Employees of a public agency which is a State, a political subdivision of a State, or an interstate governmental agency may receive, in accordance with this subsection and in lieu of overtime compensation, compensatory time off at a rate not less than one and one-half hours for each hour of employment for which overtime compensation is required by this section. (2) A public agency may provide compensatory time under paragraph (1) only— (A) pursuant to— (i) applicable provisions of a collective bargaining agreement, memorandum of understanding, or any other agreement ... or (ii) ... an agreement or understanding arrived at between the employer and employee before the performance of the work; and (B) if the employee has not accrued compensatory time in excess of the limit\". Also 29 CFR 553.20 (2025-07-01 edition, govinfo): section 7(o) \"authorizes a public agency which is a State, a political subdivision of a State, or an interstate governmental agency, to provide compensatory time off (with certain limitations, as provided in § 553.21) in lieu of monetary overtime compensation\". Re-sourced from dol.gov Fact Sheet #8 (blocked, not reread). time-tracking-payroll.md attributes the sentence to DOL Fact Sheet #7, which was not read."
+      "verification_note": "Read 2026-12-18 on govinfo, 29 U.S.C. 207(o) (United States Code, 2024 edition, https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec207.htm): \"(1) Employees of a public agency which is a State, a political subdivision of a State, or an interstate governmental agency may receive, in accordance with this subsection and in lieu of overtime compensation, compensatory time off at a rate not less than one and one-half hours for each hour of employment for which overtime compensation is required by this section. (2) A public agency may provide compensatory time under paragraph (1) only— (A) pursuant to— (i) applicable provisions of a collective bargaining agreement, memorandum of understanding, or any other agreement ... or (ii) ... an agreement or understanding arrived at between the employer and employee before the performance of the work; and (B) if the employee has not accrued compensatory time in excess of the limit\". Also 29 CFR 553.20 (2025-07-01 edition, govinfo): section 7(o) \"authorizes a public agency which is a State, a political subdivision of a State, or an interstate governmental agency, to provide compensatory time off (with certain limitations, as provided in § 553.21) in lieu of monetary overtime compensation\". Re-sourced from dol.gov Fact Sheet #8 (blocked, not reread). time-tracking-payroll.md attributes the sentence to DOL Fact Sheet #7 (not read) and, since 2026-12-18, to 29 U.S.C. 207(o) (read)."
     },
     {
       "id": "comp-time-1-5-rate",
@@ -3441,7 +3441,7 @@
       ],
       "source": "https://www.osha.gov/stateplans",
       "jurisdiction": "MO",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/compliance.md",
         "references/death-in-service.md",
@@ -3450,7 +3450,7 @@
       ],
       "recheck_on": "2027-11-01",
       "cycle": "topic-rotation",
-      "verification_note": "29 CFR Part 1952 checked 2026-12-18 (2025-07-01 edition, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/xml/CFR-2025-title29-vol8-part1952.xml): Subpart A lists approved State Plans for private and public sector employees and Subpart B (\"List of Approved State Plans for State and Local Government Employees\") lists §§ 1952.1-1952.29 (South Carolina, Oregon, Utah, Washington, North Carolina, Iowa, California, Minnesota, Maryland, Tennessee, Kentucky, Alaska, Michigan, Vermont, Nevada, Hawaii, Indiana, Wyoming, Arizona, New Mexico, Virginia, Puerto Rico, Connecticut, New York, New Jersey, Illinois, Maine, Massachusetts); Missouri does not appear anywhere in the part."
+      "verification_note": "29 CFR Part 1952 checked 2026-12-18 (2025-07-01 edition, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/xml/CFR-2025-title29-vol8-part1952.xml): Subpart A (\"List of Approved State Plans for Private-Sector and State and Local Government Employees\") lists §§ 1952.1-1952.22 (South Carolina, Oregon, Utah, Washington, North Carolina, Iowa, California, Minnesota, Maryland, Tennessee, Kentucky, Alaska, Michigan, Vermont, Nevada, Hawaii, Indiana, Wyoming, Arizona, New Mexico, Virginia, Puerto Rico) and Subpart B (\"List of Approved State Plans for State and Local Government Employees\") lists §§ 1952.23-1952.29 (Connecticut, New York, New Jersey, The Virgin Islands, Illinois, Maine, Massachusetts); Missouri does not appear anywhere in the part. Subpart ranges re-read and corrected 2026-12-18."
     },
     {
       "id": "osha-no-coverage-public-employees",
@@ -4181,7 +4181,7 @@
     },
     {
       "id": "hipaa-834",
-      "claim": "Benefits enrollment data is sent to carriers via the HIPAA-standard ANSI X12 834 transaction.",
+      "claim": "Benefits enrollment data is sent to carriers via the HIPAA-standard ASC X12 834 transaction (45 CFR 162.1502 names \"ASC X12\").",
       "value": "834 file to carriers",
       "match": [
         "834 file to carriers"
@@ -9061,7 +9061,7 @@
       ],
       "recheck_on": "2027-10-15",
       "cycle": "topic-rotation",
-      "verification_note": "Read 2026-12-18 on govinfo. 44 CFR 206.228 (revised as of 2025-10-01, https://www.govinfo.gov/content/pkg/CFR-2025-title44-vol1/xml/CFR-2025-title44-vol1-sec206-228.xml): \"General policies for determining allowable costs are established in 2 CFR 200, subpart E.\" 2 CFR 200.430(g)(1) (annual edition 2026-01-01, https://www.govinfo.gov/content/pkg/CFR-2026-title2-vol01/xml/CFR-2026-title2-vol01-sec200-430.xml): \"Charges to Federal awards for salaries and wages must be based on records that accurately reflect the work performed. These records must: ... (vi) Support the distribution of the employee's salary or wages among specific activities or cost objectives if the employee works on more than one Federal award; a Federal award and non-Federal award; ...\" The 2026-12-17 wording (\"records of the actual hours worked and the work performed, coded to the FEMA project\") was reworded on 2026-12-18 to the CFR text; the FEMA project code is now a how-to step in SKILL.md, not a stated FEMA rule. 200.430(g)(3), same edition: \"charges for the salaries and wages of nonexempt employees, in addition to the supporting documentation described in this section, must also be supported by records indicating the total number of hours worked each day.\" Closes needs-human-check row fema-pa-labor-documentation."
+      "verification_note": "Read 2026-12-18 on govinfo. 44 CFR 206.228 (revised as of 2025-10-01, https://www.govinfo.gov/content/pkg/CFR-2025-title44-vol1/xml/CFR-2025-title44-vol1-sec206-228.xml): \"General policies for determining allowable costs are established in 2 CFR 200, subpart E.\" 2 CFR 200.430(g)(1) (annual edition 2026-01-01, https://www.govinfo.gov/content/pkg/CFR-2026-title2-vol01/xml/CFR-2026-title2-vol01-sec200-430.xml): \"Charges to Federal awards for salaries and wages must be based on records that accurately reflect the work performed. These records must: ... (vi) Support the distribution of the employee's salary or wages among specific activities or cost objectives if the employee works on more than one Federal award; a Federal award and non-Federal award; ...\" The 2026-12-17 wording (\"records of the actual hours worked and the work performed, coded to the FEMA project\") was reworded on 2026-12-18 to the CFR text; the FEMA project code is now a how-to step in SKILL.md, labelled \"(county practice: code disaster hours to the FEMA project)\" since 2026-12-18, not a stated FEMA rule. 200.430(g)(3), same edition: \"charges for the salaries and wages of nonexempt employees, in addition to the supporting documentation described in this section, must also be supported by records indicating the total number of hours worked each day.\" Closes needs-human-check row fema-pa-labor-documentation."
     },
     {
       "id": "uniform-guidance-personnel-documentation-200-430g",

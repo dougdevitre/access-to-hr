@@ -6,6 +6,17 @@ see when a rule or figure changed. Dates are when the change was made in this re
 ## Unreleased
 
 ### Source checks from govinfo and dps.mo.gov (human-check follow-up)
+- **Kansas sources (states/kansas.md):** the Sources section now lists 29 CFR Part 1952
+  (annual edition 2025-07-01, read on govinfo 2026-12-18), which the Kansas OSHA State Plan
+  paragraph relies on; the closing "Checked" date is now 2026-12-18. Kansas only.
+- **Missouri OSHA State Plan note (facts/ledger.json `mo-no-osha-state-plan`):** the
+  verification note now gives the subparts as re-read on govinfo: Subpart A §§ 1952.1-1952.22,
+  Subpart B §§ 1952.23-1952.29 (including The Virgin Islands). Missouri is still not listed.
+- **SKILL.md FEMA line:** "code disaster hours to the FEMA project" is now labelled county
+  practice, not a FEMA rule.
+- **Comp time (references/time-tracking-payroll.md):** the sentence now also cites
+  29 U.S.C. 207(o), the source the ledger fact was checked against.
+- **`hipaa-834` claim:** "ANSI X12" changed to "ASC X12", the name 45 CFR 162.1502 uses.
 - **Kansas OSHA State Plan (states/kansas.md):** the `[VERIFY]` marker is replaced with what
   29 CFR Part 1952 (2025-07-01 edition, read on govinfo) shows: Kansas is not listed in either
   subpart of approved State Plans, so Kansas has no OSHA-approved State Plan for county

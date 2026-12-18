@@ -33,7 +33,7 @@ now subject to it. See states/missouri.md.
 
 ## Compensatory Time (Public Agencies Only)
 
-Per DOL Fact Sheet #7, public agencies may give comp time instead of cash overtime under
+Per DOL Fact Sheet #7 and 29 U.S.C. 207(o), public agencies may give comp time instead of cash overtime under
 certain conditions:
 
 | Rule | Detail |
