@@ -157,7 +157,7 @@ items.csv is sorted in this order.
 
 **Compensation — Equal Pay**
 
-- `Q-f4de5d04cd` [references/compensation.md:331](../references/compensation.md#L331) — Missouri's general rule that "person" "may extend and be applied to bodies politic and corporate" (RSMo 1.020(12)) applies unless "plainly repugnant" to the legislature's intent or the context; whether the statute reaches the county is a question for the county counselor.
+- `Q-f4de5d04cd` [references/compensation.md:336](../references/compensation.md#L336) — Missouri's general rule that "person" "may extend and be applied to bodies politic and corporate" (RSMo 1.020(12)) applies unless "plainly repugnant" to the legislature's intent or the context; whether the statute reaches the county is a question for the county counselor.
 
 **Complaint intake form — Notes for HR**
 
@@ -621,9 +621,9 @@ items.csv is sorted in this order.
 
 **Compensation — Create Merit Process Configuration Checklist**
 
-- `L-10fd38450e` [references/compensation.md:256](../references/compensation.md#L256) — merit plan, eligibility rule and worksheet setup in your tenant
-- `L-9c119621f1` [references/compensation.md:267](../references/compensation.md#L267) — pay policy
-- `L-36805b958a` [references/compensation.md:269](../references/compensation.md#L269) — pay policy and payroll
+- `L-10fd38450e` [references/compensation.md:260](../references/compensation.md#L260) — merit plan, eligibility rule and worksheet setup in your tenant
+- `L-9c119621f1` [references/compensation.md:271](../references/compensation.md#L271) — pay policy
+- `L-36805b958a` [references/compensation.md:273](../references/compensation.md#L273) — pay policy and payroll
 
 **Compensation — Lateral Transfer**
 
@@ -632,16 +632,16 @@ items.csv is sorted in this order.
 **Compensation — Merit Calendar (Worked Backward from the Effective Date)**
 
 - `L-8e2c46bd67` [references/compensation.md:184](../references/compensation.md#L184) — county calendar — budget adoption, payroll close and processing dates, and the time the HRIS team needs to build and test
-- `L-23e6b46b06` [references/compensation.md:191](../references/compensation.md#L191) — budget adoption calendar
-- `L-17cb3bfb73` [references/compensation.md:193](../references/compensation.md#L193) — snapshot date
-- `L-877e917b53` [references/compensation.md:198](../references/compensation.md#L198) — county calendar
-- `L-68dbf79e97` [references/compensation.md:202](../references/compensation.md#L202) — retro pay rule in the pay policy and the county counselor's answer
-- `L-9d646326b6` [references/compensation.md:203](../references/compensation.md#L203) — payroll close date
-- `L-c5bec5b218` [references/compensation.md:205](../references/compensation.md#L205) — sample size
+- `L-23e6b46b06` [references/compensation.md:192](../references/compensation.md#L192) — budget adoption calendar
+- `L-17cb3bfb73` [references/compensation.md:194](../references/compensation.md#L194) — snapshot date
+- `L-877e917b53` [references/compensation.md:199](../references/compensation.md#L199) — county calendar
+- `L-68dbf79e97` [references/compensation.md:203](../references/compensation.md#L203) — retro pay rule in the pay policy and the county counselor's answer
+- `L-9d646326b6` [references/compensation.md:204](../references/compensation.md#L204) — payroll close date
+- `L-c5bec5b218` [references/compensation.md:206](../references/compensation.md#L206) — sample size
 
 **Compensation — Merit Eligibility Rules**
 
-- `L-65796689ab` [references/compensation.md:213](../references/compensation.md#L213) — pay policy or merit rules
+- `L-65796689ab` [references/compensation.md:214](../references/compensation.md#L214) — pay policy or merit rules
 
 **Compensation — Placement Worksheet**
 

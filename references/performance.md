@@ -31,7 +31,7 @@ apply to each employee.
 ### Launching a Review Cycle
 
 1. Confirm the review template (ratings scale, competencies, comment fields)
-2. Confirm eligibility rules (exclude employees hired after a cutoff date, on leave, or in probation if they have a separate review)
+2. Confirm eligibility rules (exclude employees hired after a cutoff date, on leave (their merit eligibility is then set under references/compensation.md, "Merit Eligibility Rules", not by the missing rating), or in probation if they have a separate review)
 3. Start the cycle: Performance > Manage Review Cycles
 4. Communicate deadlines to managers (see references/hr-communications.md)
 5. Monitor completion weekly: Monitor > Business Process > In Progress

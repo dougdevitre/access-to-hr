@@ -17,12 +17,13 @@ see when a rule or figure changed. Dates are when the change was made in this re
   counties), rules confirmed in writing, eligibility snapshot, ratings locked
   (references/performance.md), sandbox configuration and test (references/system-administration.md),
   production build, manager communication, worksheets open and close, HR equity and outlier
-  review, approvals, a retroactive pay decision only when the effective date comes before the
-  load (for Missouri counties, the county counselor answers in writing first; states/missouri.md,
-  "Extra compensation after service"), the load, employee communication, the first-paycheck
+  review, approvals and the load. A retroactive pay decision, only when the effective date comes
+  before the load, is made after the rules and before approvals (for Missouri counties, the
+  county counselor answers in writing first; states/missouri.md, "Extra compensation after
+  service"). Then come employee communication, the first-paycheck
   audit (with the Missouri LAGERS reconciliation) and records with a pay equity re-run. Gaps are
   the county's calendar (`[CHECK LOCALLY]`); when time is short the gaps shrink but no milestone
-  is dropped. The old "spot-check 10–20 employees" line is now a sample size the county sets.
+  is dropped; if they cannot fit, a later effective date is raised. The old "spot-check 10–20 employees" line is now a sample size the county sets.
 - **New subsections**: "Merit Eligibility Rules" (hire or job-change cutoff, probation, leave
   status handled neutrally so protected leave is not a reason for a lower rating or increase,
   with any proration rule that touches leave reviewed by HR leadership and the county counselor

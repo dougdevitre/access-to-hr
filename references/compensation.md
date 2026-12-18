@@ -183,7 +183,8 @@ Start from the effective date, usually the first day of a pay period, and place 
 before the one that depends on it. The gaps between milestones are set with Finance, payroll
 and the HRIS administrator `[CHECK LOCALLY: county calendar — budget adoption, payroll close
 and processing dates, and the time the HRIS team needs to build and test]`. When time is short,
-shorten the gaps; do not drop a milestone. Ratings lock, the sandbox test and the HR equity and
+shorten the gaps; do not drop a milestone. If the milestones cannot fit, raise a later effective
+date with HR leadership, Finance and the appointing authority. Ratings lock, the sandbox test and the HR equity and
 outlier review stay in every cycle.
 
 | # | Milestone | Owner | Depends on | When |
@@ -198,8 +199,8 @@ outlier review stay in every cycle.
 | 8 | **Worksheets open** | Managers | 6, 7 | `[CHECK LOCALLY: county calendar]` |
 | 9 | **Worksheets close.** HR follows up on open worksheets (Monitor > Business Process > In Progress, as in references/performance.md) | Managers; HR follows up | 8 | Before the HR review starts |
 | 10 | **HR equity and outlier review.** See "HR Equity and Outlier Review" below | HR, with Finance for the budget totals | 9 | Before approvals |
-| 11 | **Approvals.** Department heads, HR leadership and the appointing authority, and the governing body where the pay policy requires it | As the pay policy names | 10 | Before the load |
-| 12 | **Retroactive pay decision**, only if the effective date will be earlier than the load. Missouri counties: see states/missouri.md, "Extra compensation after service", and get the county counselor's answer in writing before a retroactive payment is promised or entered | Payroll and HR, with the county counselor | 11 | Before the load `[CHECK LOCALLY: retro pay rule in the pay policy and the county counselor's answer]` |
+| 11 | **Approvals.** Department heads, HR leadership and the appointing authority, and the governing body where the pay policy requires it | As the pay policy names | 10, 12 | Before the load |
+| 12 | **Retroactive pay decision**, only if the effective date will be earlier than the load. Missouri counties: see states/missouri.md, "Extra compensation after service", and get the county counselor's answer in writing before a retroactive payment is promised or entered | Payroll and HR, with the county counselor | 2 | Before approvals (11) and before managers or employees are told an effective date earlier than the load `[CHECK LOCALLY: retro pay rule in the pay policy and the county counselor's answer]` |
 | 13 | **Load.** Approved increases entered in Workday, by the merit process or a mass entry the HRIS administrator has tested | HRIS administrator, with payroll | 11, 12 | Before payroll close for the first pay period at the new rates `[CHECK LOCALLY: payroll close date]` |
 | 14 | **Employee communication.** Each employee hears the new rate from the manager or in writing, at or before the first paycheck at that rate | Managers, with HR's wording | 13 | At or before the first pay date at the new rates |
 | 15 | **First-paycheck audit.** Spot-check a sample of employees against the approved worksheet, reconcile total cost to the pool with Finance, and correct errors with a correction, never by editing the paid record (references/time-tracking-payroll.md, "Timesheet Approval in Workday"). Missouri counties: check the month's reportable wages in the LAGERS reconciliation (references/lagers-reporting-retirement.md, "Reconcile Workday to the LAGERS file (Missouri)") | Payroll and HR | 13 | The first pay date at the new rates `[CHECK LOCALLY: sample size]` |
@@ -222,7 +223,10 @@ Write these before the snapshot and apply them the same way to everyone:
   rule covers. An employee on leave when worksheets open is still reviewed; the increase is
   entered on the effective date as for everyone else.
 - **Rating minimum.** Whether an increase needs a minimum rating, taken from the locked rating
-  only.
+  only. An employee with no locked rating because of leave or a separate review is not treated
+  as below the minimum; how the rating or increase is set is decided by HR leadership with the
+  county counselor under the pay policy, applied the same way to every kind of leave, before
+  worksheets open.
 - **At-max and over-max.** Employees at or above the range maximum are handled as the policy
   says (see the checklist below), never by a manager's choice.
 - **Bargaining units.** Excluded, or included only as the MOU says.
@@ -276,7 +280,8 @@ year's cycle.
       exported or shared outside the approval chain.
 - [ ] **Sandbox test cases** run and signed off: an employee in each rating band; one at the
       range maximum and one above it; a new hire on each side of the cutoff; an employee in
-      probation; an employee on leave at the snapshot; a part-time employee; a represented
+      probation; an employee on leave at the snapshot; an employee with no rating because of
+      leave; a part-time employee; a represented
       employee (confirm excluded or handled per the MOU); a transfer or promotion during the
       year; an out-of-guideline recommendation (confirm it needs a reason and the extra
       approval); and totals against the pool.

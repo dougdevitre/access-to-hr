@@ -15,7 +15,7 @@
 
 **Complete your merit worksheet**
 
-**Workday path (verify in your tenant):** path varies by tenant — check with your HRIS admin. The worksheet usually arrives as a Workday inbox task.
+**Workday path (verify in your tenant):** path varies by tenant — check with your HRIS admin. HR will tell you where the worksheet appears in Workday.
 
 **What you see**
 
@@ -40,7 +40,7 @@
 
 **What must not affect an increase**
 
-- Time on protected leave: FMLA, military leave, workers' compensation or other approved leave.
+- Time on protected leave (FMLA, military leave, workers' compensation) or other approved leave. Any proration the policy sets is applied by HR, not by you.
 - A complaint, grievance, report of a concern or any other protected activity.
 - A request for an accommodation, or any medical condition or pregnancy.
 - Race, color, religion, sex, national origin, age, disability, genetic information or any other protected characteristic.
