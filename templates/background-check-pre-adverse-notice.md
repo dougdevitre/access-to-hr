@@ -53,7 +53,8 @@ You may also dispute the accuracy or completeness of the report directly with
 let [CONTACT ROLE] know.
 
 The county will consider any information you provide before it makes a final decision.
-What you send will be seen only by the HR staff and decision makers handling this review.
+What you send will be kept confidential within HR and the decision makers handling this review,
+as county policy and the law allow.
 
 If you need an accommodation to respond, please let [CONTACT ROLE] know.
 

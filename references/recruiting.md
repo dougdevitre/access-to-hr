@@ -217,10 +217,10 @@ right to a copy and to challenge its accuracy before a final decision (the Misso
 | 11 | Adverse action notice | HR | After deciding, give the notice described below. Cover letter: `templates/background-check-adverse-action-notice.md` |
 | 12 | Records | HR | File both letters (without the report) in the Recruiting category; keep the report, the assessment and the applicant's response in the restricted HR file; retain them as "Records and EEO" below and the county's schedule require, then dispose of them securely |
 
-A narrower rule replaces the pre-adverse and adverse action notices for some
-transportation-safety positions when the applicant has dealt with the county only by mail,
-telephone or computer (15 U.S.C. 1681b(b)(3)(B)); ask the county counselor whether it could
-apply before relying on it.
+A different rule replaces the pre-adverse and adverse action notices (a single notice after the
+action) for some transportation-safety positions when the applicant has dealt with the county
+only by mail, telephone or computer (15 U.S.C. 1681b(b)(3)(B)); ask the county counselor
+whether it could apply before relying on it.
 
 ### Weighing Criminal History
 
@@ -248,8 +248,8 @@ The EEOC and FTC also tell employers to apply the same standards to everyone, an
 prepared to make exceptions for problems revealed during a background check that were caused
 by a disability.
 
-Where a federal or state rule bars a record for a particular job (the PREA, Missouri elder-care
-and Missouri closed and expunged record bullets above, and Missouri POST licensing for sworn
+Where a federal or state rule bars a record for a particular job (the PREA, the Missouri elder-care
+and 192.2495 provider screening, and the Missouri closed and expunged record bullets above, and Missouri POST licensing for sworn
 officers in references/public-safety-hr.md), note the rule on the worksheet; whether it applies,
 and whether any local fair-chance or "ban the box" rule applies, is the county counselor's call
 `[CHECK LOCALLY: state and local rules on criminal history in hiring for this position]`.
@@ -271,8 +271,10 @@ not make the decision and is unable to provide the specific reasons for it, and 
 right to a free copy of the report from that agency if requested within 60 days after receiving
 the notice and the right to dispute with the agency the accuracy or completeness of any
 information in the report (15 U.S.C. 1681m(a)). If a numerical credit score was used, the
-notice also discloses the score (15 U.S.C. 1681m(a)(2)); ask the vendor whether any score was
-used.
+notice also discloses the score and the related information 15 U.S.C. 1681m(a)(2)(B) requires
+(the range of possible scores, the key factors that adversely affected it, the date it was
+created and who provided it, from 1681g(f)(1)(B)-(E)); ask the vendor whether any score was
+used and for that information.
 
 ### Adverse-Action Log
 

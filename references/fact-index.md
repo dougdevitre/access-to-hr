@@ -1063,7 +1063,7 @@ Industry practice, plan design, vendor facts and nonprofit hotlines.
 
 | Practice fact | Value | Source | Verified |
 |---|---|---|---|
-| fcra-dispute-period | Allow applicant time to dispute inaccuracies (FCRA sets no fixed period; 5 business days is common practice) | https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm | 2026-12-18 |
+| fcra-dispute-period | Allow applicant time to dispute inaccuracies (FCRA sets no fixed period; 5 business days is common practice) | https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681b.htm | 2026-12-18 |
 
 ### Practice: Workday system administration (references/system-administration.md)
 

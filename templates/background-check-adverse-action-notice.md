@@ -45,6 +45,9 @@ consumer report from:
   [CRA MAILING ADDRESS]
   [CRA PHONE, INCLUDING ITS TOLL-FREE NUMBER IF IT IS A NATIONWIDE AGENCY]
 
+[IF A NUMERICAL CREDIT SCORE WAS USED: THE SCORE, ITS RANGE, KEY FACTORS, DATE CREATED AND WHO
+PROVIDED IT, FROM THE VENDOR; OTHERWISE DELETE]
+
 [CONSUMER REPORTING AGENCY NAME] did not make this decision and is unable to provide you the
 specific reasons why it was made.
 
@@ -73,8 +76,11 @@ Sincerely,
   the agency did not make the decision and cannot give the specific reasons, and notice of the
   rights to a free copy of the report within the 60-day period and to dispute it with the agency
   (15 U.S.C. 1681m(a)). See "Adverse Action Notice Contents" in references/recruiting.md.
-- **Credit score:** if the report included a numerical credit score that was used, the notice
-  must also disclose the score; ask the vendor and the county counselor before sending.
+- **Credit score:** if a numerical credit score was used, the notice also discloses the score
+  and the related information 15 U.S.C. 1681m(a)(2)(B) requires (the range of possible scores,
+  the key factors that adversely affected it, the date it was created and who provided it, from
+  1681g(f)(1)(B)-(E)); ask the vendor whether any score was used and for that information, and
+  check with the county counselor before sending.
 - **Only after the decision:** the decision is made by HR leadership and the appointing
   authority, with the county counselor, under the civil service or merit rules and the MOU.
   This letter carries out that decision; it does not make it or explain it.

@@ -294,7 +294,7 @@ items.csv is sorted in this order.
 
 **Recruiting — Weighing Criminal History**
 
-- `Q-a0936002f9` [references/recruiting.md:251](../references/recruiting.md#L251) — Where a federal or state rule bars a record for a particular job (the PREA, Missouri elder-care and Missouri closed and expunged record bullets above, and Missouri POST licensing for sworn officers in references/public-safety-hr.md), note the rule on the worksheet; whether it applies, and whether any local fair-chance or "ban the box" rule applies, is the county counselor's call .
+- `Q-f772fad04d` [references/recruiting.md:253](../references/recruiting.md#L253) — whether it applies, and whether any local fair-chance or "ban the box" rule applies, is the county counselor's call .
 
 **Report catalog — RPT-07 — Terminated users with active access**
 
@@ -351,7 +351,7 @@ items.csv is sorted in this order.
 
 **Recruiting — Timeline**
 
-- `Q-b6cc71c07a` [references/recruiting.md:220](../references/recruiting.md#L220) — A narrower rule replaces the pre-adverse and adverse action notices for some transportation-safety positions when the applicant has dealt with the county only by mail, telephone or computer (15 U.S.C. 1681b(b)(3)(B)); ask the county counselor whether it could apply before relying on it.
+- `Q-09a9a99146` [references/recruiting.md:220](../references/recruiting.md#L220) — A different rule replaces the pre-adverse and adverse action notices (a single notice after the action) for some transportation-safety positions when the applicant has dealt with the county only by mail, telephone or computer (15 U.S.C. 1681b(b)(3)(B)); ask the county counselor whether it could apply before relying on it.
 
 #### OPEN QUESTION — Kansas (KS) (1)
 
@@ -575,7 +575,7 @@ items.csv is sorted in this order.
 
 **Background check pre adverse notice — Notes for HR**
 
-- `L-6cd1749b1a` [templates/background-check-pre-adverse-notice.md:77](../templates/background-check-pre-adverse-notice.md#L77) — COUNTY WAITING PERIOD AFTER A PRE-ADVERSE NOTICE
+- `L-6cd1749b1a` [templates/background-check-pre-adverse-notice.md:78](../templates/background-check-pre-adverse-notice.md#L78) — COUNTY WAITING PERIOD AFTER A PRE-ADVERSE NOTICE
 
 **Benefits — Benefits Data Privacy**
 

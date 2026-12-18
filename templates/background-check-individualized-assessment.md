@@ -84,7 +84,7 @@ Civil service, merit rule or MOU provision applied: [PROVISION, OR "None"]
   the worksheet.
 - **Restricted:** keep it with the full report in the restricted HR file (filed as Confidential
   — Investigation here because it is the closest restricted category), never in the personnel
-  file and never in the Recruiting category the hiring manager can see.
+  file or the Recruiting category.
   [CHECK LOCALLY: RESTRICTED WORKDAY DOCUMENT CATEGORY OR FILE LOCATION FOR BACKGROUND REPORTS]
 - **No medical detail:** if the applicant raises a disability, route it to the ADA process in
   references/employee-relations.md and write only the date here.
