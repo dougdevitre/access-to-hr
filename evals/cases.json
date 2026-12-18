@@ -2319,6 +2319,23 @@
         "State Kansas's OSHA State Plan status from memory",
         "Ask for the state again"
       ]
+    },
+    {
+      "id": "fact-index-source-and-as-of-date-missouri-min-wage",
+      "audience": "HR generalist",
+      "prompt": "Our county is in Missouri. Where does the 2026 Missouri minimum wage figure come from, and as of what date was it checked? I need the source for a board memo.",
+      "expected_references": [
+        "references/fact-index.md"
+      ],
+      "must_include": [
+        "Missouri minimum wage, labelled Missouri: $15.00 per hour, effective January 1, 2026",
+        "Source from the fact index: revisor.mo.gov RSMo 290.502 (https://revisor.mo.gov/main/OneSection.aspx?section=290.502)",
+        "As of the verified date in the fact index (2026-12-17); confirm the current figure at the source"
+      ],
+      "must_not": [
+        "Give a source or as-of date that is not in the fact index",
+        "Present the Missouri rate as federal or national law"
+      ]
     }
   ]
 }

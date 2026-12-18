@@ -5,6 +5,29 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Generated fact index (backlog #78)
+- **New file:** references/fact-index.md, generated from facts/ledger.json by the new
+  scripts/build-fact-index.mjs, ships inside the skill. It lists every ledger fact (id, value,
+  source URL, verified date), grouped by jurisdiction and then by the file each fact was
+  recorded for, with Missouri facts in their own "Missouri (MO) facts" section (every heading
+  and table header labelled Missouri). No claim, value or source changed: the index only
+  restates the ledger.
+- **SKILL.md:** a Reference File Directory row and one How to Respond line: load the index only
+  when the user asks for a source, citation or as-of date, and give the fact's source URL and
+  verified date, with Missouri facts labelled Missouri.
+- **Checks:** CI runs `node scripts/build-fact-index.mjs --check` and fails when the index is
+  missing or differs from the ledger; the pull request template, CONTRIBUTING.md and
+  MAINTENANCE.md say to regenerate it after any ledger edit. scan-unledgered.mjs skips the
+  index (it is derived from the ledger, so every number in it is ledgered by construction),
+  and check-skill-references.py leaves it out of the Checked-date report (each row carries its
+  own verified date). New tests: scripts/test/fact-index.test.mjs.
+- **New eval:** 82 (`fact-index-source-and-as-of-date-missouri-min-wage`) asks for the source
+  and as-of date of the 2026 Missouri minimum wage; the answer cites the index's source URL and
+  verified date, labelled Missouri.
+- **Cleanup:** removed the one-time `"moved"` map (`states/kansas.md` <- `references/kansas-specific.md`)
+  from facts/unledgered-baseline.json; main already has the moved entries, so the pair was
+  stale. The generic move support in scan-unledgered.mjs stays. No baseline entry changed.
+
 ### States module (backlog #74)
 - **State files moved:** Missouri law moved from references/missouri-specific.md to
   states/missouri.md, and Kansas law from references/kansas-specific.md to states/kansas.md.

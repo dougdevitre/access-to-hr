@@ -5,7 +5,9 @@
 // finds the legal-looking numbers the skill states and the ledger does not
 // know about, so a new deadline, dollar figure, citation or phone number
 // cannot slip in unverified. It extracts these tokens from SKILL.md,
-// references/*.md, states/*.md, templates/*.md and templates/job-aids/*.md:
+// references/*.md, states/*.md, templates/*.md and templates/job-aids/*.md
+// (not references/fact-index.md, which is generated from the ledger; see
+// GENERATED_FILES):
 //   - dollar amounts: $1,234  $24,500  $7.25  $1.2 million
 //   - deadlines: "N calendar days", "N business days", "N working days",
 //     "N days", and "N hours|weeks|months|years" after "within", "at least",
@@ -104,6 +106,15 @@ import { existsSync } from "node:fs";
 import { resolve, join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { loadFiles, contexts } from "./check-mo-labels.mjs";
+import { INDEX_PATH } from "./build-fact-index.mjs";
+
+// Files generated from the ledger itself and therefore not scanned:
+// references/fact-index.md (scripts/build-fact-index.mjs) repeats every ledger
+// fact's value next to its source, so every number in it is ledgered by
+// construction, and `build-fact-index.mjs --check` fails CI when it drifts from
+// the ledger. Scanning it would need the index in every fact's `files`, which
+// would make check-facts compare every fact against a copy of itself.
+export const GENERATED_FILES = [INDEX_PATH];
 
 // A marker that tells the reader the figure is unconfirmed or county-specific.
 // "[VERIFY: ...]" / "[CHECK LOCALLY: ...]" with a literal "..." is the
@@ -574,6 +585,7 @@ export async function main(argv = process.argv.slice(2)) {
   const opts = parseArgs(argv);
   const root = opts.root ? resolve(opts.root) : resolve(new URL("..", import.meta.url).pathname);
   const files = await loadFiles(root);
+  for (const rel of GENERATED_FILES) files.delete(rel);
   const ledger = JSON.parse(await readFile(join(root, "facts", "ledger.json"), "utf8"));
   const allowlist = (await readJson(join(root, "facts", "not-legal.json"), { entries: [] })).entries ?? [];
   const baselinePath = join(root, "facts", "unledgered-baseline.json");

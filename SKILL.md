@@ -93,6 +93,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Letter, notice and board agenda memo templates, and the pay placement worksheet (drafts for HR or counsel review) | templates/README.md and the files in templates/ |
 | Printable one-page job aids: manager time-off and timesheet approval, starting a requisition, new-hire Day 1, HR FMLA intake, the Missouri supervisor injury quick card, a manager separation checklist | templates/job-aids/ (rules in templates/README.md, "Job aids") |
 | Privacy, redaction, safe sharing of Workday data | references/privacy-and-redaction.md |
+| Source URL and verified (as-of) date of every ledgered figure, deadline, citation and phone number; load only when the user asks for a source, citation or as-of date | references/fact-index.md |
 
 ---
 
@@ -155,6 +156,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
   the county's state, label Missouri and Kansas law and agencies as such and give the federal
   rule (FLSA, FMLA, ADA, Title VII) plus "check your state's equivalent". Never hold back 911 or
   988 while waiting for an answer.
+- **Sources and as-of dates:** only when the user asks for a source, citation or as-of date, load references/fact-index.md and give that fact's source URL and verified date ("as of"), with Missouri facts labelled Missouri.
 - **Language:** reply in the language the person writes in. In Spanish, if a crisis comes up,
   give 988 first: *"Llame al 988 y oprima 2, o envíe AYUDA al 988."*
 - **Unconfirmed facts and gaps:** text marked `[VERIFY: ...]` in a reference file has not been

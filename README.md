@@ -16,7 +16,7 @@
 
 ## What this is
 
-This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 36 reference files and a states module (one file per state) that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
+This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 37 reference files and a states module (one file per state) that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
 
 - Step-by-step Workday navigation paths for common HR transactions
 - Government-specific rules: civil service due process, MOUs and CBAs, position control, FLSA § 7(k), EEO-4, Weingarten rights
@@ -109,13 +109,14 @@ Employment law and benefit limits change every year: IRS and ACA figures in Janu
 - Reference files that have been checked against official sources end with a **`Checked YYYY-MM-DD.`** line and a list of sources.
 - Facts that could not yet be confirmed are marked **`[VERIFY: ...]`**. Confirm them before you rely on them.
 - `facts/ledger.json` lists every legal number, deadline and phone number with its primary source and a recheck date. CI fails a pull request when a fact is overdue or the text drifts from the ledger, and a weekly job opens an issue 30 days before facts come due.
+- [`references/fact-index.md`](references/fact-index.md) is generated from the ledger and ships inside the skill: each fact's value, source URL and verified date, grouped by topic, with Missouri facts in their own labelled section. Claude loads it only when someone asks for a source, citation or as-of date. Regenerate it with `node scripts/build-fact-index.mjs` after editing the ledger; CI fails when it is out of date.
 - On every pull request and every push to `main`, the [Skill references](.github/workflows/skill-references.yml) workflow posts a table of each file's Checked date and open `[VERIFY]` items to the job summary.
 
 ## Quality checks
 
 | Workflow | What it checks | Fails the build when |
 |---|---|---|
-| [CI](.github/workflows/ci.yml) | The one required check, on every pull request and push to `main`: unit tests, the fact ledger, the Missouri-label lint, the unledgered-number scan (a dollar amount, deadline, citation or phone number in the skill or an eval expectation that no ledger fact states, beyond the shrink-only baseline in `facts/unledgered-baseline.json`, which on a pull request may not grow against the target branch), the `SKILL.md` frontmatter (claude.ai upload rules) and the zip build | Any of those fails |
+| [CI](.github/workflows/ci.yml) | The one required check, on every pull request and push to `main`: unit tests, the fact ledger, the Missouri-label lint, the fact index being up to date with the ledger, the unledgered-number scan (a dollar amount, deadline, citation or phone number in the skill or an eval expectation that no ledger fact states, beyond the shrink-only baseline in `facts/unledgered-baseline.json`, which on a pull request may not grow against the target branch), the `SKILL.md` frontmatter (claude.ai upload rules) and the zip build | Any of those fails |
 | [Skill references](.github/workflows/skill-references.yml) | Every reference or state file named in `SKILL.md` exists, every file in `references/` and `states/` (except the template) is listed, and `evals/cases.json` is valid. Also packages the skill. | A path is missing, a file is unlisted, or an eval case is broken. Missing Checked dates and open `[VERIFY]` items show as warnings only. |
 | [Link check](.github/workflows/link-check.yml) | Every external link in the docs still works | A pull request adds a broken link. The monthly run opens an issue instead. |
 | [Skill package](.github/workflows/skill-package.yml) | Builds `workday-county-hr.zip` with `scripts/build-skill-zip.sh` and attaches it to the run; on `main` it republishes the zip on the `skill-latest` release | The build fails |
@@ -128,10 +129,11 @@ Run the same checks locally:
 ```bash
 python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr   # needs: pip install pyyaml
 python3 .github/scripts/check-skill-references.py .
-node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, eval and zip-build tests
+node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, fact-index, eval and zip-build tests
 node scripts/check-facts.mjs                  # fact ledger: in date, values present
 node scripts/check-mo-labels.mjs              # Missouri-only law is labelled Missouri
 node scripts/scan-unledgered.mjs              # no legal number outside the ledger
+node scripts/build-fact-index.mjs --check     # the packaged fact index matches the ledger
 ```
 
 ## Contributing

@@ -53,6 +53,11 @@ corrections to facts are the most valuable contribution.
     on a missing or unknown value, and `scripts/test/mo-fact-labels.test.mjs` fails when a
     match string of an `MO` fact sits on a line that rule 9 would not count as labelled
     Missouri.
+    After any ledger edit, run `node scripts/build-fact-index.mjs` and commit the regenerated
+    `references/fact-index.md` (the packaged index of each fact's value, source and verified
+    date). Never edit it by hand: CI runs `--check` and fails when it differs from the ledger.
+    The index is skipped by `scan-unledgered.mjs` (it is the ledger itself, so every number in
+    it is ledgered by construction); don't add it to any fact's `files`.
 12. **No new unledgered numbers.** `scripts/scan-unledgered.mjs` reads every dollar amount,
     deadline ("15 calendar days", "within 24 hours", "at least 3 years", "thirty (30) days"),
     RSMo / CFR / U.S.C. citation and phone number in SKILL.md, `references/`, `states/`, `templates/` and
@@ -77,8 +82,8 @@ corrections to facts are the most valuable contribution.
     branch's and fails on any added entry or higher count. Only a change to the extractor
     itself may grow it (`--write-baseline --allow-growth`, and the `baseline-growth-approved`
     label on the pull request); reviewers check every added entry and reject growth from
-    anything else. Lines with a URL under a "## Sources" heading, URLs themselves and the short
-    codes 911, 988 and 711 are not scanned.
+    anything else. Lines with a URL under a "## Sources" heading, URLs themselves, the short
+    codes 911, 988 and 711, and the generated `references/fact-index.md` are not scanned.
 
 See [MAINTENANCE.md](MAINTENANCE.md) for the yearly refresh calendar.
 
@@ -100,11 +105,12 @@ CI checks all of these. Run them locally first:
 ```bash
 pip install pyyaml
 python3 .github/scripts/check-skill-references.py .
-node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, eval, template and zip-build tests
+node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, fact-index, eval, template and zip-build tests
 node scripts/check-facts.mjs                  # fact ledger: in date, values present
 node scripts/check-mo-labels.mjs              # Missouri-only law is labelled Missouri
 node scripts/scan-unledgered.mjs              # no legal number outside the ledger (--report for per-file counts)
 node scripts/scan-unledgered.mjs --base-baseline <file>   # also fail if the baseline grew against <file> (CI does this on PRs)
+node scripts/build-fact-index.mjs --check     # references/fact-index.md matches the ledger (run without --check to regenerate)
 python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr
 scripts/build-skill-zip.sh                    # builds dist/workday-county-hr.zip
 ```
