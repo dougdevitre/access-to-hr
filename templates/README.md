@@ -81,6 +81,7 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/board-memo-new-classification.md` | routine | No |
 | `templates/board-memo-pay-plan-amendment.md` | routine | No |
 | `templates/pay-placement-worksheet.md` | routine | No |
+| `templates/reclassification-analysis-memo.md` | routine | No |
 
 The five Missouri records-request letters (the acknowledgment and the four `records-request-*`
 letters) follow the workflow in `references/open-records-requests.md`. The partially-closed
@@ -104,6 +105,13 @@ transfer, move to a lower grade, acting assignment, reclassification or above-mi
 and is attached to the Workday business process. It uses the same header and banner so the
 same checks apply; the `letter` block holds the worksheet. The guidance behind it is in
 references/compensation.md, "Placement Worksheet".
+
+`templates/reclassification-analysis-memo.md` is HR's internal memo behind a reclassification
+board memo: the duties comparison with share of time, the county's classification factors, the
+FLSA exemption check, internal equity and compression, bargaining-unit impact and the
+recommendation. It points to the board memo's cost table instead of costing the change itself,
+and it describes the position's duties, not the incumbent's performance (see "Reclassification
+Analysis Memo" in references/job-classification.md).
 
 Discipline templates (warnings, suspensions, pre-disciplinary notices) are not in the starter
 set. They depend heavily on civil service rules and MOUs and need counsel review before they

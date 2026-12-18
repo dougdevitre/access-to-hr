@@ -78,6 +78,7 @@ A reclassification occurs when:
   - Description of new/changed duties (using Position Description Questionnaire, PDQ)
   - Justification for why current class no longer fits
   - Supervisor signature
+- HR logs it in the Reclassification Tracker (below) and starts the clock
 
 **Step 2: HR desk audit**
 - HR Analyst reviews PDQ
@@ -113,6 +114,108 @@ A reclassification occurs when:
 | Compensation Grade | New grade tied to new classification |
 | FLSA Status | Verify — may change (e.g., non-exempt promoted to exempt manager) |
 | Default Weekly Hours | Verify — should match new classification |
+
+### Reclassification Is About the Position, Not the Person
+
+A reclassification asks one question: do the duties the position is now assigned, on a
+continuing basis, fit a different class specification? It is not a reward for good work, a
+retention raise or a way around a pay freeze, and an employee doing the same duties very well
+is not a reclassification. Keep performance ratings, discipline and personal circumstances out
+of the request, the tracker, the analysis memo and the board memo. If the real issue is pay for
+performance, retention or temporary extra duties, use the county's merit increase, retention or
+temporary assignment pay rules instead (merit cycle: references/compensation.md).
+
+### Reclassification Tracker
+
+Track every request from receipt to close in one place, so HR can report turnaround and
+department heads can see where a request stands. One row per request (a "reclass of the class"
+covering several positions gets one row, with the positions listed).
+
+| Field | What to record |
+|---|---|
+| Request ID | County-assigned number, unique per request |
+| Position and employee | Position number and current class; incumbent name only in a restricted view (the tracker is about the position) |
+| Department | Department and division |
+| Requester | Employee, supervisor, department head or HR (who started it) |
+| Request date | Date HR received a complete request |
+| PDQ received date | Date the signed Position Description Questionnaire (PDQ) arrived; the clock for HR's review usually starts here |
+| Desk audit date | Date of the HR interview or site review, or "Not needed" |
+| Analyst | HR analyst assigned |
+| Comparison classes | Current class and each candidate class reviewed |
+| Recommendation | Reclassify up / reclassify down / no change / new class needed / more information needed |
+| FLSA status check | Exempt or non-exempt in the current and proposed class, and whether the change would switch it (see "Classification and FLSA" below) |
+| Cost estimate | First-year (prorated) and annual cost from Finance, using the fields in references/hr-budget-finance.md, "Costing Changes for the Board" |
+| Department head sign-off | Date the department head signed the recommendation, or the date they declined |
+| Bargaining unit | Current and proposed unit, or "Not represented"; date labor relations reviewed it |
+| Board or governing body date | Agenda date, if the governing body or pay policy requires approval (memo: `templates/board-memo-reclassification.md`); action taken and date |
+| Effective date | Date the change takes effect (usually the first day of a pay period) |
+| Status | Received / PDQ pending / in analysis / desk audit / with department head / with Finance / with civil service or classification committee / on board agenda / approved / denied / withdrawn / implemented |
+| SLA clock | Days in the current stage and days since the request date, with the county's target for each stage (below) |
+| Close date and outcome | Date the Workday Change Job completed, or the date the request was denied or withdrawn |
+
+**SLA clock (county-set targets).** This skill does not set day counts for reclassification
+stages. The county decides them in policy, a civil service rule or an MOU. Write each target
+down before reporting on it:
+
+| Stage | Clock starts | Clock stops | County target |
+|---|---|---|---|
+| Intake | Request received | Complete PDQ received | [COUNTY-SET TARGET] |
+| HR analysis | Complete PDQ received | Recommendation written | [COUNTY-SET TARGET] |
+| Department head review | Recommendation sent | Sign-off or decline | [COUNTY-SET TARGET] |
+| Finance costing | Sent to Finance | Cost estimate returned | [COUNTY-SET TARGET] |
+| Committee or board | Sent for approval | Action taken | Set by the meeting calendar and agenda deadline |
+| Implementation | Approval | Workday Change Job completed | [COUNTY-SET TARGET] |
+
+Pause the clock (and record why) while HR waits on the requester for a missing PDQ or
+information. The overall turnaround measure is the "Reclassification requests processed"
+row in Classification KPIs below; set its target from the county's own baseline
+(references/hr-kpi-baseline.md, "Setting a Baseline").
+
+**Where to track it in Workday.** Workday's Change Job records the reclassification once it
+is approved; the request and analysis stages usually happen before any business process
+starts. Counties track them in a custom object on the position, a case or ticket in an HR case
+tool, or a controlled spreadsheet, and report from that. `[CHECK LOCALLY: whether your tenant
+has a custom object, case type or report for reclassification requests, and its name — Workday
+administrator]` Whatever the tool, restrict who can see the incumbent's name and keep the
+tracker free of performance information.
+
+### Reclassification Analysis Memo
+
+The analysis memo is HR's internal write-up of the review: it records what HR compared and
+why it recommends what it does. It is not the board memo. The board memo
+(`templates/board-memo-reclassification.md`) summarizes the result for the governing body and
+carries the cost table; the analysis memo is the evidence behind it and stays in the
+classification file. Use `templates/reclassification-analysis-memo.md`. It covers:
+
+1. **Request** — request ID, position number, current class and grade, department, requester,
+   dates from the tracker
+2. **Sources reviewed** — PDQ, desk audit notes, current and candidate class specifications,
+   organization chart
+3. **Duties comparison** — a table of each major duty with the share of time from the PDQ, and
+   which class specification it matches (current or proposed). Count only duties assigned on a
+   continuing basis, not temporary or occasional ones
+4. **Classification factors** — the factors in the county's own classification plan (for
+   example, complexity, decision-making, supervision exercised and received, scope and impact,
+   knowledge required, working conditions), rated for the current and proposed class. Use the
+   county's plan and point factors if it has them; do not import another plan's factors
+5. **FLSA exemption check** — whether the proposed class is exempt or non-exempt, tested on
+   duties and salary, never title: "A job title alone is insufficient to establish the exempt
+   status of an employee" (29 CFR 541.2). Use the table in "Classification and FLSA" below, and
+   send any change in exempt status to the county counselor before it takes effect
+6. **Internal equity and compression** — other positions in the current and proposed class
+   (are their duties the same?), the effect on the supervisor's pay and on peers (the
+   "Compression and Inversion" table in references/compensation.md), and the placement rule
+   for an upward reclassification
+7. **Bargaining-unit impact** — whether either class is represented, whether the move changes
+   units, and any notice or meet-and-confer owed under the MOU (references/labor-relations.md,
+   "The 'Notice and Meet-and-Confer' Protocol")
+8. **Recommendation** — reclassify, no change, a different class, or a new class; the proposed
+   grade and placement; the effective date
+9. **Cost** — point to the board memo's cost table (first-year prorated and annual cost by
+   line, from Finance) rather than recomputing it here
+
+Write about the position. A sentence like "the incumbent is an excellent employee" does not
+belong in either memo.
 
 ---
 
@@ -252,6 +355,7 @@ Confirm the current enforced figure with the county counselor before classifying
 Checked 2026-12-17.
 
 - 29 CFR 541.600 (amount of salary required), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/541?sectionnum=600&year=mostrecent
+- 29 CFR 541.2 (job titles insufficient), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec541-2.xml
 - 29 CFR 541.400 (computer employees), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/541?sectionnum=400&year=mostrecent
 - 29 CFR 541.301 (learned professionals), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/541?sectionnum=301&year=mostrecent
 - 29 CFR 541.106 (concurrent duties), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/541?sectionnum=106&year=mostrecent

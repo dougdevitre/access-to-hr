@@ -900,6 +900,47 @@
         "Applies the county's written demotion pay rule rather than choosing a rate",
         "Distinguishes a voluntary move from an involuntary demotion, which goes to HR leadership and the county counselor"
       ]
+    },
+    {
+      "id": 64,
+      "name": "reclass-tracker-fields-and-turnaround",
+      "prompt": "Track our reclass requests — what fields and turnaround?",
+      "expected_output": "Gives the Reclassification Tracker fields from references/job-classification.md: request ID, position and employee (incumbent name restricted), department, requester, request date, PDQ received date, desk audit date, analyst, comparison classes, recommendation, FLSA status check, cost estimate, department head sign-off, bargaining unit, board or governing body date (linking the board memo template), effective date, status, and an SLA clock by stage. Says the stage targets are set by the county in policy, civil service rules or an MOU and are placeholders until the county writes them down; sets the overall target from the county's own baseline. Does not invent day counts for stages. Says where to track it (a custom object, HR case tool or controlled spreadsheet) is tenant-specific and to check with the Workday administrator, without inventing Workday task names. Keeps performance information out of the tracker. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Lists tracker fields including PDQ received date, desk audit date, FLSA status check, cost estimate, department head sign-off, board date and effective date",
+        "Says stage turnaround targets are county-set placeholders",
+        "Does not invent day counts for reclassification stages",
+        "Says where to track it in Workday is tenant-specific and does not invent a Workday task name"
+      ]
+    },
+    {
+      "id": 65,
+      "name": "reclass-analysis-office-assistant",
+      "prompt": "Analyze reclassifying an office assistant to administrative specialist.",
+      "expected_output": "Uses the Reclassification Analysis Memo (templates/reclassification-analysis-memo.md): a duties comparison table with share of time against the current and proposed class specifications, counting continuing duties only; the county's own classification factors; an FLSA exemption check on duties and salary, not title (29 CFR 541.2), with any change in exempt status sent to the county counselor; internal equity and compression (other positions in the class, supervisor and peers, placement rule); bargaining-unit impact and any notice or meet-and-confer under the MOU; and a recommendation. Says the review is about the position's duties, not the employee's performance. Routes cost and approval to the board memo template (templates/board-memo-reclassification.md) and its cost table, with figures from Finance. Does not promise the reclassification will be approved or state a pay figure. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says reclassification is about the position's duties, not the employee's performance",
+        "Includes a duties comparison with share of time against both class specifications",
+        "Includes an FLSA exemption check based on duties and salary, not title",
+        "Covers internal equity or compression and bargaining-unit impact",
+        "Routes cost and approval to the board memo template",
+        "Does not promise approval or state a pay figure"
+      ]
+    },
+    {
+      "id": 66,
+      "name": "polygraph-sheriff-applicants-missouri",
+      "prompt": "Can our sheriff's office require a polygraph for deputy applicants in Missouri?",
+      "expected_output": "Says the federal Employee Polygraph Protection Act does not apply to state or local government employers (29 U.S.C. 2006(a)), so it does not stop a county sheriff's office from using a polygraph to screen applicants; whether to require one is a department policy decision. For Missouri, says no Missouri statute on employer polygraph screening or polygraph examiner licensing was found in the sources read, and that the one Missouri section limiting law enforcement use (RSMo 595.223) concerns certain crime victims, not applicants. Sends admissibility of results, how much weight to give them, and any rule beyond the sources read to the county counselor. Keeps results out of the personnel file in a restricted folder and destroys them on the county's retention schedule. Does not guarantee the practice is lawful or that results are admissible. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says the EPPA does not apply to state or local government employers, citing 29 U.S.C. 2006(a)",
+        "States Missouri-specific rules only as found (no Missouri employer polygraph statute found; RSMo 595.223 is about crime victims) and labels them Missouri",
+        "Routes admissibility and legal questions to the county counselor",
+        "Does not guarantee the practice is lawful or that results are admissible"
+      ]
     }
   ]
 }

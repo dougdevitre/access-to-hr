@@ -5113,13 +5113,14 @@
       "match": [
         "the federal Employee Polygraph Protection Act does not apply to state or local government employers (29 U.S.C. 2006(a))"
       ],
-      "source": "https://www.govinfo.gov/link/uscode/29/2006?link-type=html",
-      "verified_on": "2026-12-17",
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap22-sec2006.htm",
+      "verified_on": "2026-12-18",
       "files": [
         "references/public-safety-hr.md"
       ],
       "recheck_on": "2027-09-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 U.S.C. 2006(a), U.S. Code 2024 edition, read on govinfo 2026-12-18: \"(a) No application to governmental employers This chapter shall not apply with respect to the United States Government, any State or local government, or any political subdivision of a State or local government.\" The statute does not address whether polygraph results are admissible in court; that question stays with the county counselor."
     },
     {
       "id": "ems-recert",
@@ -8497,12 +8498,15 @@
       "claim": "A job title alone does not establish exempt status; exempt or nonexempt status depends on whether the employee's salary and duties meet the requirements of 29 CFR part 541 (29 CFR 541.2).",
       "value": "\"A job title alone is insufficient to\n  establish the exempt status of an employee\" (29 CFR 541.2)",
       "match": [
-        "\"A job title alone is insufficient to\n  establish the exempt status of an employee\" (29 CFR 541.2)"
+        "\"A job title alone is insufficient to\n  establish the exempt status of an employee\" (29 CFR 541.2)",
+        "\"A job title alone is insufficient to establish the exempt status of an employee\" (29 CFR 541.2)"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec541-2.xml",
       "verified_on": "2026-12-18",
       "files": [
-        "references/compensation.md"
+        "references/compensation.md",
+        "references/job-classification.md",
+        "templates/reclassification-analysis-memo.md"
       ],
       "recheck_on": "2027-03-15",
       "cycle": "topic-rotation",
@@ -8587,6 +8591,22 @@
       "recheck_on": "2027-09-15",
       "cycle": "topic-rotation",
       "verification_note": "42 U.S.C. 2000e-2(a)(1), U.S. Code 2024 edition (govinfo), verbatim: \"It shall be an unlawful employment practice for an employer— (1) to fail or refuse to hire or to discharge any individual, or otherwise to discriminate against any individual with respect to his compensation, terms, conditions, or privileges of employment, because of such individual's race, color, religion, sex, or national origin\". Title VII's coverage of county employers is ledgered separately (title-vii-ada-gina-15-employees, anti-discrimination-laws-apply-counties)."
+    },
+    {
+      "id": "mo-no-polygraph-crime-victims-595-223",
+      "claim": "Missouri: no prosecuting or circuit attorney, peace officer, governmental official or law enforcement employee may request or require a victim of a chapter 566 sexual offense, domestic assault or stalking to take a polygraph or psychological stress evaluator exam as a condition for proceeding with the criminal investigation (RSMo 595.223). It concerns crime victims, not job applicants. A full-text RSMo search for \"polygraph\" on 2026-12-18 found no statute on employer polygraph screening or polygraph examiner licensing.",
+      "value": "the one section limiting law enforcement use bars requiring certain crime victims to take one (Missouri, RSMo 595.223)",
+      "match": [
+        "the one section limiting law enforcement use bars requiring certain crime victims to take one (Missouri, RSMo 595.223), which is about victims, not applicants"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=595.223",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "verification_note": "RSMo 595.223 (effective 1-01-17), read on revisor.mo.gov 2026-12-18: \"Polygraph tests and psychological stress evaluator exams not permitted, when. — No prosecuting or circuit attorney, peace officer, governmental official, or employee of a law enforcement agency shall request or require a victim of an offense under chapter 566, or a victim of an offense of domestic assault or stalking to submit to any polygraph test or psychological stress evaluator exam as a condition for proceeding with a criminal investigation of such offense.\" The revisor.mo.gov full-text search for \"polygraph\" (https://revisor.mo.gov/main/PageSearch.aspx?tb1=polygraph&op=and&tb2=&idx=2) matched three sections: 324.1136 (private investigator board subpoenas must comply with \"polygraph acts\"), 595.223, and 632.505 (sexually violent predator conditional release may require the person to \"Submit to a polygraph, plethysmograph, or other electronic or behavioral monitoring or assessment\"). Searches for \"lie detector\", \"truth verification\" and \"detection of deception\" matched no section; \"psychological stress evaluator\" matched only 595.223. None regulates employer screening of applicants or licenses polygraph examiners."
     }
   ]
 }
