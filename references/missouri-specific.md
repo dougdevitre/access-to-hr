@@ -218,6 +218,8 @@ federal work authorization program" (RSMo 285.530.3). A "public employer" is "ev
 on county contracts or grants over $5,000 must give the county a sworn affidavit with documentation of E-Verify enrollment and participation, and an affidavit that they do not knowingly employ unauthorized aliens, in each case for the employees working on the contracted services; contractors "shall only be required to provide the affidavits ... on an annual basis", so the county may require them once a year; the enrollment requirement is suspended for 15 working days during or immediately after an emergency such as a major storm, flood or tornado (RSMo 285.530.2). The county must keep a copy of each dated E-Verify verification report (RSMo 285.530.4). HB 2366 & 2511 (effective Aug. 28, 2026) changed only subsection 5: a general contractor or subcontractor is now liable when it knows its direct subcontractor employs unauthorized aliens, and must cooperate with Attorney General investigations. The public-employer duty (subsection 3) and the contractor affidavit (subsection 2) did not change. E-Verify
 supplements Form I-9; it does not replace it. See references/compliance.md.
 
+Missouri E-Verify in practice (new-employee scope, mismatches, enforcement) and the Form I-9 reverification tickler: references/i9-everify.md.
+
 ---
 
 ## Missouri — Peace Officers (POST)

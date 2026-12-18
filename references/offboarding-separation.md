@@ -24,7 +24,7 @@ the reason documented accurately.
 | Involuntary — performance or conduct | Civil service and MOU steps complete? Pre-termination notice and opportunity to respond given? Counsel reviewed? |
 | Layoff / reduction in force | Board action? Seniority and bumping rules in MOU or civil service rules? Recall list? |
 | End of temporary or seasonal appointment | End date in Workday? Any ACA measurement implications? See references/seasonal-temp-workforce.md |
-| Death of employee | Final pay to estate or beneficiary per policy; life insurance and retirement notifications; COBRA for dependents |
+| Death of employee | Family liaison named? Final pay to estate or beneficiary per policy; life insurance and retirement notifications; COBRA for dependents. Full owner-per-step checklist and family letter: references/death-in-service.md |
 | Job abandonment | Policy definition met? Written notice attempts documented? |
 
 > **Government note:** in *Cleveland Board of Education v. Loudermill*, 470 U.S. 532 (1985),
@@ -143,8 +143,8 @@ ordinance and each MOU. Check:
   disclosure requirements under the OWBPA (29 U.S.C. 626(f)), including at least 21 days to
   consider the agreement (45 days for a group exit incentive or termination program) and
   7 days after signing to revoke it (29 U.S.C. 626(f)(1)(F)–(G)). A group program also
-  requires written disclosures, including the job titles and ages of those selected and not
-  selected (29 U.S.C. 626(f)(1)(H)).
+  requires written disclosures, including the job titles and ages of those eligible or selected
+  and the ages of those in the same job classification or unit who are not (29 U.S.C. 626(f)(1)(H)).
 - Board approval may be required for any payment; check county rules.
 - Agreements may be public records under the Missouri Sunshine Law.
 

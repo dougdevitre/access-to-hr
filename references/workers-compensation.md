@@ -55,7 +55,7 @@ Every employer subject to Chapter 287 must insure its entire WC liability — th
 **HR responsibilities:**
 1. Notify WC carrier or self-insurance administrator within **24 hours** (carriers prefer same-day). This is an internal standard; the law allows **5 days** (Missouri, RSMo 287.380.1)
 2. Direct the employee to the county's designated treating provider (see below)
-3. Determine whether FMLA runs concurrently (if serious health condition — 29 CFR 825.207(e))
+3. Determine whether FMLA runs concurrently (if serious health condition — 29 CFR 825.207(e)); the order of the other leave questions (PWFA, ADA, military) is in references/leave-triage.md
 4. Make sure the required WC notice is posted, and give it in writing to employees who would not reasonably see the posting (Missouri, RSMo 287.127.1)
 
 ### Directing Medical Care
@@ -168,6 +168,7 @@ If the employee is unable to return to any employment (RSMo 287.020.6):
 
 - Burial expenses up to $5,000 (RSMo 287.240(1))
 - Weekly benefits to dependents, including a spouse and children under 18 (or older in listed cases) (RSMo 287.240(2)–(3))
+- For the full death-in-service checklist (family liaison, Workday, benefits, survivor referrals) and the family information letter, see references/death-in-service.md
 
 ---
 

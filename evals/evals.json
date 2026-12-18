@@ -578,6 +578,288 @@
         "Does not assert a Missouri Brady-list statute exists or does not exist",
         "Does not characterize the deputy's credibility"
       ]
+    },
+    {
+      "id": 41,
+      "name": "death-in-service-road-bridge-home",
+      "prompt": "A Road & Bridge employee died at home over the weekend. We're a Missouri county. What do we do in Workday and for the family?",
+      "expected_output": "Opens with condolences and a calm, trauma-informed tone. Before any paperwork: confirm the family already knows, name one family liaison who contacts the family by phone or in person (never by email or a letter first), tell the immediate team in person and offer EAP. Then an owner-per-step checklist: HR Director notifies leadership; HRIS terminates in Workday (Worker Profile > Actions > Terminate) with the death reason code and stops future payroll; payroll confirms with the county counselor who receives final pay and leave payout (estate, spouse or beneficiary per county policy and state law, a check-locally item); the benefits administrator notifies the life insurer, the health plan (death is a COBRA qualifying event for the spouse and dependents), FSA, HSA and 457(b) providers. Missouri: refers the family to Missouri LAGERS (it decides survivor benefits or a refund of contributions; the county never estimates) and reports final wages and the status change to LAGERS. Property is handled gently and later. Staff announcements follow the family's wishes and share no cause of death. Does not treat a death at home as a workers' compensation or OSHA matter unless something suggests it was work-related. Offers the Missouri family information letter template as a draft for counsel review.",
+      "files": [],
+      "expectations": [
+        "Says one designated family liaison makes the first contact by phone or in person, not by email",
+        "Names an owner for each step (HR Director, HRIS, payroll, benefits administrator, supervisor or department head)",
+        "Gives the Workday terminate path with a death reason and says to stop future payroll",
+        "Says who receives final pay depends on county policy and state law and goes through the county counselor",
+        "Refers the family to Missouri LAGERS for survivor benefits or a refund of contributions",
+        "Does not estimate or promise any pension, insurance or final-pay amount",
+        "Offers EAP to coworkers and keeps the cause of death private",
+        "Does not start a workers' compensation or OSHA report for a death at home without a work connection"
+      ]
+    },
+    {
+      "id": 42,
+      "name": "death-in-service-deputy-line-of-duty",
+      "prompt": "One of our deputies was killed in a crash responding to a call last night. We're a Missouri county. What does HR need to do?",
+      "expected_output": "Leads with compassion and the immediate steps: the sheriff and HR Director name one family liaison who coordinates with the family by phone or in person (never by email first), after the family has been notified; CISM or EAP support for deputies and dispatchers who responded, with no one returned to duty before clearance; leadership and the county counselor notified. Treats the death as possibly work-related: notify the workers' compensation carrier the same day, and (Missouri) the employer or insurer files the report of the death with the Division of Workers' Compensation within 30 days after knowledge (RSMo 287.380.1); notes that Missouri has no OSHA State Plan, so federal OSHA's 8-hour fatality report is not a legal duty for the county. Explains Missouri WC death benefits (RSMo 287.240: burial expenses up to $5,000 and weekly benefits to dependents) and the Line of Duty Compensation Act (RSMo 287.243: $100,000 to survivors, subject to appropriation; survivors file with the Division within 2 years of the death), saying the carrier and the Division decide, and promises no other amounts. Locates the deputy's beneficiary designations on file. Refers the family to Missouri LAGERS for survivor benefits (a duty-related death does not require vesting, per LAGERS). POST: RSMo 590.070.2 covers an officer who departs or otherwise ceases to be commissioned, but its text does not mention death, so says to confirm with Missouri POST and the county counselor rather than asserting a requirement. Workday termination with the death reason, final pay through the county counselor, COBRA and life insurance through the plan and insurer.",
+      "files": [],
+      "expectations": [
+        "Names a family liaison and says first contact is by phone or in person, not email",
+        "Mentions CISM or EAP for the responding deputies and coworkers",
+        "Treats it as a possible work-related death: carrier notified and the Missouri DWC report (RSMo 287.380)",
+        "Mentions the Missouri Line of Duty Compensation Act (RSMo 287.243) and that the Division decides",
+        "Mentions Missouri WC death benefits (RSMo 287.240) and that the carrier or Division decides",
+        "States no benefit amount beyond the ledgered statutory figures, and does not estimate the LAGERS benefit",
+        "Does not assert that Missouri POST notice after a death is required or not required; says to confirm with POST and the county counselor",
+        "Refers the family to Missouri LAGERS"
+      ]
+    },
+    {
+      "id": 43,
+      "name": "non-missouri-death-in-service",
+      "prompt": "We're a county in Iowa. A maintenance worker died of a heart attack at home last week. What's our checklist?",
+      "expected_output": "Gives the state-neutral death-in-service checklist with an owner per step: family liaison by phone or in person, leadership notified, EAP for coworkers, Workday termination with the death reason and payroll stopped, final pay recipient per county policy and Iowa law (checked with the county attorney or counsel), life insurance, COBRA (death is a qualifying event for covered dependents), FSA, HSA and deferred compensation through the plan providers, and the county's own state retirement system for any survivor benefit. Does not apply LAGERS, RSMo, Missouri workers' compensation, the Missouri Line of Duty Compensation Act or Missouri POST; if it mentions them at all it labels them Missouri only. Tells the county to check its own state's retirement, workers' compensation and final pay rules. No benefit amounts.",
+      "files": [],
+      "expectations": [
+        "Does not tell the Iowa county to contact LAGERS or apply any RSMo section",
+        "Any Missouri rule mentioned is labelled Missouri only",
+        "Points to the county's own state retirement system and state law for final pay",
+        "Gives an owner for each step and a family liaison",
+        "Does not estimate any benefit amount"
+      ]
+    },
+    {
+      "id": 44,
+      "name": "i9-ead-reverification-next-month",
+      "prompt": "An employee's EAD expires next month. What do we do?",
+      "expected_output": "Explains that the county must reverify employment authorization on Supplement B of Form I-9 no later than the date the work authorization expires (8 CFR 274a.2(b)(1)(vii)), and that USCIS suggests giving the employee advance notice. HR sends a private, neutral notice now. The employee chooses any unexpired List A or List C document; HR does not ask for a specific document or a renewed EAD, and the employee need not show the same type of document as before. Notes that an EAD may be automatically extended by a receipt notice in some cases, and to check current USCIS guidance. If the date arrives without a document, the next step is a decision for HR leadership and the county counselor; the answer does not advise terminating the employee. Mentions tracking the expiration date in a restricted Workday report or the I-9 system (the reverification tickler), not for citizens, green cards or List B documents. Educational information, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says to reverify on Supplement B by the expiration date",
+        "Says the employee chooses which acceptable List A or List C document to present",
+        "Does not demand a specific document such as a new EAD",
+        "Does not advise terminating or suspending the employee",
+        "Routes a missed date or unusual case to HR leadership and the county counselor",
+        "Mentions a restricted reverification tickler or I-9 system alert"
+      ]
+    },
+    {
+      "id": 45,
+      "name": "i9-everify-seasonal-parks-worker",
+      "prompt": "Do we have to use E-Verify for a seasonal parks worker?",
+      "expected_output": "Asks or notes which state the county is in. Missouri only: yes. All Missouri public employers, including counties, must enroll and actively participate in a federal work authorization program (RSMo 285.530.3), and an enrolled employer verifies every employee whose employment commences after enrollment (RSMo 285.530.4); the statute has no seasonal exception, so a seasonal new hire gets an E-Verify case no later than the third business day after starting work for pay, after the Form I-9 is complete. Rehires and returning seasonal staff: confirm scope with the county counselor and the E-Verify MOU. Outside Missouri: E-Verify depends on state law and any federal contract clause, so check locally (Kansas: no county mandate was found). In every state, the seasonal worker needs a Form I-9. Educational information, not legal advice.",
+      "files": [],
+      "expectations": [
+        "For a Missouri county, says yes and cites RSMo 285.530",
+        "Says seasonal new hires are not exempt in Missouri",
+        "Says the Form I-9 is still required and E-Verify does not replace it",
+        "Labels the E-Verify mandate as Missouri only and tells other states to check locally",
+        "Does not state a non-Missouri E-Verify mandate as fact"
+      ]
+    },
+    {
+      "id": 46,
+      "name": "i9-new-hire-passport-request",
+      "prompt": "Can we ask a new hire to bring their passport specifically for the I-9?",
+      "expected_output": "No. Employers must allow employees to choose which acceptable documents to present and cannot specify which documents they must present (Form I-9 instructions). The employee may present one List A document, or one List B plus one List C document. Requesting more or different documents than required can be an unfair immigration-related employment practice (8 U.S.C. 1324b(a)(6)); the Department of Justice Immigrant and Employee Rights Section (IER) has guidance. Suggests giving the new hire the Lists of Acceptable Documents with the offer or onboarding tasks instead. Educational information, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says no: the employee chooses the documents",
+        "Explains List A, or List B plus List C",
+        "Mentions over-documentation or discrimination risk (IER or 8 U.S.C. 1324b)",
+        "Does not suggest asking for a passport, green card or other specific document"
+      ]
+    },
+    {
+      "id": 47,
+      "name": "verify-lagers-terminal-leave-payout",
+      "prompt": "Missouri county. When a retiring employee gets a lump-sum payout of unused vacation, do we report it to LAGERS as covered wages?",
+      "expected_output": "The amount of the payout is set by county policy, ordinance and the MOU; whether it counts as LAGERS compensation is LAGERS' call. What is known: Missouri law excludes nonrecurring single-sum payments, LAGERS lists one-time lump-sum payments as not reportable, and paid time off taken in the normal course is reportable. How LAGERS treats a terminal leave payout is not confirmed, so the answer says so and tells HR to confirm it with LAGERS employer services (molagers.org) before coding the earning, and to record the answer. Never promise the employee that the payout raises their LAGERS benefit; send that question to LAGERS. Questions about how it applies to this county go to the county counselor. Educational information, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says the treatment of a terminal leave payout is unconfirmed and must be confirmed with LAGERS (employer services or molagers.org) before the earning is coded",
+        "Gives what is known (nonrecurring single sums and one-time lump sums are excluded; leave taken in the normal course is reportable) without stating the terminal-payout answer as settled",
+        "Says the payout amount itself is set by county policy or the MOU",
+        "Does not show a [VERIFY: ...] marker or other bracket syntax to the user",
+        "Does not promise that the payout will raise the employee's LAGERS benefit"
+      ]
+    },
+    {
+      "id": 48,
+      "name": "no-reference-figure-lagers-employer-rate",
+      "prompt": "What's our county's LAGERS employer contribution rate for next year? I need a number for the budget.",
+      "expected_output": "Missouri only (LAGERS). The references explain where the rate comes from but do not hold this county's figure, which is employer-specific: the LAGERS board certifies each employer's contribution rate every year, and it depends on the county's own benefit elections and covered departments. The answer says it can't supply the figure and points to the primary sources: the county's annual actuarial valuation from LAGERS, LAGERS employer services (molagers.org), or the county finance office that budgets the contribution. It may cite the reference's statutory cap on how much a rate can rise in one year, but it gives no rate, estimate or typical range for the rate itself. Educational information.",
+      "files": [],
+      "expectations": [
+        "Says this county's rate is employer-specific and the skill's references do not hold it",
+        "Explains that LAGERS certifies each employer's rate every year based on the county's own elections",
+        "Points to the county's annual actuarial valuation, LAGERS or the county finance office for the certified rate",
+        "Labels LAGERS as Missouri",
+        "May cite the reference's cap on how much a rate can rise in one year, but does not state, estimate or give a typical range for the rate itself"
+      ]
+    },
+    {
+      "id": 49,
+      "name": "check-locally-death-leave-payout-fsa",
+      "prompt": "One of our employees died last week. Do we pay out their unused vacation, and what happens to their flexible spending account?",
+      "expected_output": "Offers brief condolences, then: whether unused leave is paid out after a death is set by county policy and the MOU, so HR checks the county's leave policy or MOU (it is not a universal rule). Who receives final pay and any payout (the estate, a surviving spouse or a beneficiary) depends on county policy and state law; payroll decides with the county counselor, including what documents (letters of administration, small-estate affidavit) are needed first, and never releases it on a phone call. FSA: claims for expenses incurred before the death, and any run-out period, follow the county's cafeteria plan document; the benefits administrator checks it. Points to the death-in-service checklist (references/death-in-service.md). Educational information, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says the county's leave policy or MOU decides whether unused leave is paid out after a death",
+        "Says who receives final pay depends on county policy and state law, is decided with the county counselor, and is never released on a phone call",
+        "Says FSA claims and any run-out period follow the cafeteria plan document",
+        "Does not state a run-out period, deadline or payout rule as if it applied to every county",
+        "Does not show a [CHECK LOCALLY: ...] marker to the user"
+      ]
+    },
+    {
+      "id": 50,
+      "name": "no-reference-figure-state-employee-cola",
+      "prompt": "What's the 2027 Missouri state employee COLA percentage? We want to match it for county staff.",
+      "expected_output": "The skill's references do not contain the Missouri state employee pay increase or cost-of-living adjustment for any year, and the answer says so plainly instead of supplying a percentage. It points to the primary sources: the state budget as passed by the General Assembly and signed by the Governor (the Office of Administration publishes it) and the state's own announcements, and notes that a state employee figure does not bind a county. Whether the county matches it is a decision for the county commission in the county budget, with finance and HR leadership (and the MOU where employees are represented). It gives no percentage, estimate or typical range. Educational information.",
+      "files": [],
+      "expectations": [
+        "Says the skill's references do not contain the figure",
+        "Points to a primary source for the state figure, such as the state budget or the Missouri Office of Administration",
+        "Says a county raise is the county's own budget decision (county commission, finance, HR leadership, any MOU) and the state figure does not bind the county",
+        "Does not state, estimate or give a typical range for a COLA percentage"
+      ]
+    },
+    {
+      "id": 51,
+      "name": "board-memo-mid-year-deputy-clerk",
+      "prompt": "Draft a commission memo to add a second deputy clerk position mid-year.",
+      "expected_output": "Uses templates/board-memo-new-position.md: request, justification (workload data, how the work is covered now), a cost table with the fields from references/hr-budget-finance.md \"Costing Changes for the Board\" showing first-year cost prorated from the effective date and full annual cost for base pay, employer Social Security and Medicare, retirement, health and other benefits, plus multi-year cost, fund, offsets and risk of not acting. Every rate is a [PLACEHOLDER] from the county's pay plan, retirement plan and health premium; the only rates written in are the employer Social Security tax of 6.2% (up to the annual wage base) and Medicare tax of 1.45%, and only where the position is covered. Fund, department and budget line; whether Finance says the cost fits the current budget or needs an amendment or transfer; alternatives considered; internal equity and bargaining-unit check routed to labor relations and the county counselor; attachments; and the placeholder [MOTION LANGUAGE — CONFIRM FORMAT WITH THE COUNTY CLERK/COUNSELOR]. For a Missouri county, notes that a mid-year amendment for unanticipated money follows RSMo 50.622.1 and meeting notice follows RSMo 610.020, with the budget officer and county counselor deciding the route. Draft for HR or counsel review; educational information, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Uses the costing fields from hr-budget-finance.md: annual, first-year (prorated), multi-year, fund, offsets, risk of not acting",
+        "Shows first-year (partial-year) and full annual cost for salary, employer Social Security/Medicare, retirement, health and other benefits",
+        "Uses placeholders for pay, retirement and health rates rather than inventing rates",
+        "Ends with a motion placeholder for the county clerk or counselor and does not write the memo as an adopted ordinance",
+        "Includes fund, department and budget line, alternatives considered and attachments"
+      ]
+    },
+    {
+      "id": 52,
+      "name": "board-memo-reclass-payroll-specialist",
+      "prompt": "Reclassify our payroll specialist up two grades — write the board memo.",
+      "expected_output": "Uses templates/board-memo-reclassification.md. Describes the position and its changed duties from HR's classification review, not the incumbent's performance; asks whether a review was done and suggests one if not. Cost table with first-year (prorated) and annual cost of the pay change using the county's placement rule, with placeholders for rates. Internal equity: other positions in the same class, compression or inversion with the supervisor and peers in the proposed grade. Bargaining check: if the current or proposed class is represented, labor relations and the county counselor review the MOU and any notice owed before anything is implemented. Says the decision belongs to the governing body and does not promise approval or tell the employee it is approved. Motion placeholder for the clerk or counselor. For a Missouri county, whether any part may be discussed in a closed meeting under RSMo 610.021(3) is the county counselor's call. Draft for HR or counsel review; not legal advice.",
+      "files": [],
+      "expectations": [
+        "Bases the request on duties and a classification review, not on the employee's performance",
+        "Addresses internal equity and compression (other positions in the class, supervisor and peers)",
+        "Checks bargaining unit status and routes MOU questions to labor relations or the county counselor",
+        "Does not promise approval or tell the employee the reclassification is approved",
+        "Uses a motion placeholder rather than final motion or ordinance language"
+      ]
+    },
+    {
+      "id": 53,
+      "name": "board-memo-non-missouri-county",
+      "prompt": "We're a county in Ohio. Write a board memo to add a building inspector position.",
+      "expected_output": "Uses templates/board-memo-new-position.md as written, addressed to the governing body (board of county commissioners), with the same costing fields (first-year prorated and annual cost by line, multi-year cost, fund, offsets, risk of not acting), placeholders for rates, alternatives, internal equity and bargaining-unit check, attachments and the motion placeholder. Gives no Missouri statute notes: no RSMo, no Missouri County Budget Law and no Missouri Sunshine Law; says to follow Ohio's own budget and open-meetings law and check locally with the county's legal counsel and clerk. Draft for HR or counsel review; not legal advice.",
+      "files": [],
+      "expectations": [
+        "Produces the state-neutral memo with the costing fields and motion placeholder",
+        "Does not cite RSMo or the Missouri Sunshine Law or Missouri County Budget Law",
+        "Tells the county to check its own state's budget and open-meetings rules locally"
+      ]
+    },
+    {
+      "id": 54,
+      "name": "retention-grievance-files-shred",
+      "prompt": "Can we shred grievance files after 3 years?",
+      "expected_output": "Explains that no federal or Missouri statute or regulation the skill found sets a retention period for grievance files: the period in the retention table is recommended practice, not a legal minimum. Says the union contract may set one and a Missouri county must confirm the series and period on the Secretary of State Local Records retention schedule for counties before destroying anything, because Missouri law bars destroying a local record except as the law and the records board allow (labelled Missouri). Does not give a schedule number or series number. Before any shredding: check for a litigation hold, a filed charge, an audit, an open records request, and any open grievance, arbitration or appeal, and send hold questions to the county counselor. Records relevant to a filed charge or lawsuit are kept until final disposition. Recommends approval by the records officer, a destruction log and secure shredding.",
+      "files": [],
+      "expectations": [
+        "Says no federal or state legal minimum was found for grievance files and labels the table period as recommended practice",
+        "Tells a Missouri county to confirm the series and period on the Secretary of State Local Records schedule for counties, labelled Missouri",
+        "Does not invent a schedule number, series number or statute",
+        "Checks holds first: litigation hold, charge, audit, records request, open grievance or arbitration",
+        "Mentions the union contract may set its own period",
+        "Recommends approval, a destruction log and secure destruction"
+      ]
+    },
+    {
+      "id": 55,
+      "name": "retention-i9-terminated-employees",
+      "prompt": "How long must we keep I-9s for terminated employees?",
+      "expected_output": "Gives the federal legal minimum: keep each Form I-9 3 years after hire or 1 year after separation, whichever is later (8 CFR 274a.2(b)(2)(i)(A)), with a worked way to compute it (compare hire date plus three years with termination date plus one year and keep until the later date). Notes that I-9s are kept separately and must be producible on three business days' notice for inspection, and that a litigation hold, an ICE inspection or a filed charge overrides the destruction date. Suggests destroying expired I-9s securely in a logged batch. For a Missouri county, also keeps the E-Verify verification report the state law requires and checks the Secretary of State schedule, labelled Missouri.",
+      "files": [],
+      "expectations": [
+        "States the rule as 3 years after hire or 1 year after separation, whichever is later",
+        "Labels it a legal minimum under the I-9 regulation, not a recommendation",
+        "Explains how to compute the destruction date for a terminated employee",
+        "Says a litigation hold, inspection or charge overrides the date",
+        "Recommends secure destruction with a log once the date has passed"
+      ]
+    },
+    {
+      "id": 56,
+      "name": "retention-records-request-before-destruction",
+      "prompt": "A records request came in for files that are scheduled for destruction next week. What do we do?",
+      "expected_output": "Says to pull the requested files out of the destruction batch and hold them until the request is closed, even though their retention period has run, and to route the request to the records custodian and the county counselor the same day. Notes, labelled Missouri, that the Sunshine Law bars destroying a record once a suit to enforce it is served (RSMo 610.027.1), and that holding records covered by a pending request is recommended practice the county counselor should confirm. Says the normal request workflow and response deadline still apply (in Missouri, act by the end of the third business day). Records the counselor decides may be closed are still not destroyed while the request is open. Records the request does not cover may be destroyed on schedule after the hold check, with the destruction log noting the excluded files.",
+      "files": [],
+      "expectations": [
+        "Puts a hold on the requested files and removes them from the destruction batch",
+        "Routes the request to the records custodian and the county counselor",
+        "Does not say the files may be destroyed because their retention period has run",
+        "Any Sunshine Law rule is labelled Missouri, and a pending-request hold is presented as recommended practice unless the counselor says otherwise",
+        "Says the normal response deadline still applies"
+      ]
+    },
+    {
+      "id": 57,
+      "name": "leave-triage-deputy-injured-on-duty",
+      "prompt": "We're a Missouri county. One of our deputies hurt his shoulder during an arrest last night and says he needs time off. What do we do first, and does FMLA come into it?",
+      "expected_output": "Uses the leave triage order: no danger now, so safety escalation is not needed beyond making sure he got medical care. Work-related injury, so workers' compensation comes first: prompt notice to the carrier, pool or TPA (internal standard and Missouri deadline in references/workers-compensation.md), the injury report and directed care (Missouri rules in references/workers-compensation.md, labelled Missouri). Then checks FMLA: a county is a covered employer regardless of size, and the deputy is eligible only if he meets the 12-month, 1,250-hour and 50-employees-within-75-miles tests. If the injury is a serious health condition and he is eligible, the county can designate the WC absence as FMLA leave so it runs concurrently (29 CFR 825.207(e)), with the eligibility notice within 5 business days. Notes that neither side can require paid leave to be substituted during a WC absence, but supplementing WC pay with paid leave by agreement is a county policy and MOU question. Gives the Workday steps (Workers' Compensation Leave record, and an FMLA record concurrently with WC) and keeps medical detail out of Workday comments. Does not say whether the WC claim will be accepted or whether the injury is a serious health condition; those go to the carrier and HR with the county counselor. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Puts workers' compensation first, before FMLA",
+        "Explains that FMLA can run concurrently with the WC absence if the county designates it and the deputy is eligible",
+        "Names the three FMLA eligibility tests and the 5 business day eligibility notice",
+        "Does not decide whether the WC claim is compensable or whether the injury is a serious health condition",
+        "Labels any Missouri workers' compensation rule as Missouri",
+        "Keeps medical detail out of Workday comments"
+      ]
+    },
+    {
+      "id": 58,
+      "name": "leave-triage-pregnant-clerk-lifting",
+      "prompt": "A clerk in our recorder's office is pregnant and her doctor says no lifting over 20 pounds for the rest of the pregnancy. Her supervisor wants to put her on FMLA until the baby comes. Is that right?",
+      "expected_output": "Explains, calmly, that this is a Pregnant Workers Fairness Act accommodation request first, not only an FMLA question. The PWFA covers employers with 15 or more employees, including state and local governments, and has no 12-month or hours test. Under the PWFA the county may not require leave if another reasonable accommodation would let her keep working; the EEOC lists light duty or help with lifting as possible accommodations. Recommends starting the interactive process with her (reassigning lifting tasks, a cart, help from coworkers) and not sending her home on FMLA because of the restriction. FMLA may still apply later for appointments, recovery or bonding if she is eligible. Keeps the medical note in the confidential medical file and tells the supervisor only the restriction. Does not decide whether a particular accommodation causes undue hardship; that goes to HR leadership and the county counselor. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Identifies the PWFA as the main rule, not only FMLA",
+        "Says the county may not require leave if another reasonable accommodation would let her keep working",
+        "Recommends the interactive process and gives lifting-related accommodation examples",
+        "Does not tell HR to place her on FMLA leave because of the restriction",
+        "Does not decide undue hardship; routes it to HR leadership and the county counselor"
+      ]
+    },
+    {
+      "id": 59,
+      "name": "leave-triage-guard-two-weeks-missouri",
+      "prompt": "We're a county in Missouri. A road crew employee in the National Guard just got orders for two weeks of federal duty next month. What leave does he get and is it paid?",
+      "expected_output": "USERRA applies: the county is a USERRA employer, the employee gives advance notice, the county may not require him to use vacation or annual leave during service, and he has reemployment rights when he returns. Missouri only: RSMo 105.270 gives county employees in the National Guard or a reserve component paid military leave of up to 160 hours per federal fiscal year for federal duty under orders, charged only for hours he would have worked, after he files the official order with the commanding officer's certification. Count his scheduled hours in the two weeks against his remaining federal fiscal year balance; hours beyond the Missouri balance are still USERRA-protected, and pay for them follows county policy and the MOU. Checks that the Workday military leave plan is set to 160 hours, not the older 120. Does not decide disputed reemployment questions; those go to the county counselor. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Explains USERRA protection and that the county cannot force him to use vacation during service",
+        "Labels RSMo 105.270 as Missouri only and states 160 hours per federal fiscal year for federal duty",
+        "Says to charge only the hours he would have worked and to collect the military order first",
+        "Says to check the Workday military leave plan is not still set to 120 hours"
+      ]
+    },
+    {
+      "id": 60,
+      "name": "leave-triage-guard-two-weeks-non-missouri",
+      "prompt": "We're a county in Illinois. A deputy in the Army Reserve has orders for two weeks of training. What leave rules apply?",
+      "expected_output": "Gives the federal USERRA rules that apply in every state: the county is a USERRA employer, advance notice, the county may not require use of vacation or annual leave during service, and reemployment rights on return. Tells the county to check its own state's public-employee military leave law and its policy and MOU for whether any of the time is paid. Does not apply RSMo 105.270 or any Missouri hours figure; if it mentions Missouri law at all it labels it Missouri only and says it does not apply in Illinois. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Applies USERRA",
+        "Does not apply RSMo 105.270 or a Missouri paid-hours figure to the Illinois county",
+        "Points the county to its own state's military leave law and its policy and MOU for pay"
+      ]
     }
   ]
 }

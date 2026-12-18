@@ -233,7 +233,8 @@ withholding):
 - If the workers are covered by the state's Section 218 Agreement with SSA, the agreement decides
   whether their pay is subject to Social Security and Medicare
 - Without a Section 218 Agreement, pay below the threshold in a calendar year is not subject to
-  mandatory Social Security and Medicare (26 U.S.C. 3121(b)(7)(F)(iv)). The IRS states the
+  mandatory Social Security and Medicare (26 U.S.C. 3121(b)(7)(F)(iv) for Social Security;
+  3121(u)(2)(B)(ii)(V) for Medicare). The IRS states the
   threshold as "$2,000 from January 1, 2021, to present, adjusted for inflation"; the adjusted
   amounts above are from IRS Pub. 15 (2026 and 2027 editions). Once a worker reaches the threshold,
   FICA applies from the first dollar

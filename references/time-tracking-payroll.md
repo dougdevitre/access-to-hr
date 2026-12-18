@@ -41,7 +41,7 @@ certain conditions:
 | Rate | At least 1.5 hours of comp time per overtime hour worked |
 | Cap — public safety, emergency response, seasonal | Up to 480 hours |
 | Cap — all other employees | Up to 240 hours |
-| Use | Employees must be allowed to use comp time within a reasonable period after requesting it (DOL Fact Sheet #8: on the date requested) unless doing so would unduly disrupt agency operations; mere inconvenience is not enough to deny (29 U.S.C. 207(o)(5)) |
+| Use | Employees must be allowed to use comp time within a reasonable period after requesting it (DOL Fact Sheet #8: on the date requested) unless doing so would unduly disrupt agency operations; mere inconvenience is not enough to deny (29 U.S.C. 207(o)(5); 29 CFR 553.25(d)) |
 | Agreement | Comp time must be agreed to in advance, before the work is performed: through the CBA/MOU or other agreement with the employees' representative where there is one; otherwise with each employee individually (29 CFR 553.23) |
 | Payout at separation | Unused comp time is paid at no less than the higher of the employee's average regular rate over the last 3 years of employment or their final regular rate (29 CFR 553.27(b)). Payouts during employment are at the regular rate at the time of payment (29 CFR 553.27(a)) |
 
@@ -147,6 +147,7 @@ Checked 2026-10-23.
 - MO DOLIR, "Minimum Wage Increases to $15.00 per Hour for 2026": https://labor.mo.gov/news/press-releases/minimum-wage-increases-1500-hour-2026
 - 29 CFR 553.23 (comp time agreements), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=23&year=mostrecent
 - 29 CFR 553.27 (comp time payout), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=27&year=mostrecent
+- 29 CFR 553.25 (comp time use: reasonable period, unduly disrupt), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec553-25.xml
 - 29 CFR 553.102 (volunteers, same agency), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=102&year=mostrecent
 - IRS, Instructions for Forms 1094-C and 1095-C (2026), read 2026-12-17: https://www.irs.gov/instructions/i109495c
 - RSMo 285.300 (Missouri new hire reporting), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.300

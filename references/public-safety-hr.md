@@ -362,7 +362,7 @@ Sworn officers require the most extensive pre-employment screening of any county
 | Physical fitness test | Department standard at hire | POPAT or department-specific |
 | Medical examination | Department standard | NFPA 1580 (formerly NFPA 1582) [VERIFY: NFPA] or department physical standards |
 | Background investigation | Department standard; set the employment/residential history lookback period in county or department policy. Missouri: RSMo chapter 590 sets no lookback period; it requires a fingerprint-based state and FBI criminal history check and Rap Back enrollment each time an officer is commissioned with a different law enforcement agency (RSMo 590.030.5(3)) | Investigator interviews; weeks-long process |
-| Drug testing | Department policy; random ongoing | Federal DOT testing (49 CFR Part 382) applies to drivers required to hold a CDL, not to drivers a State waives from CDL rules (49 CFR 382.103) |
+| Drug testing | Department policy; random ongoing | Federal DOT testing (49 CFR Part 382) applies to drivers required to hold a CDL, not to drivers a State waives or exempts from CDL rules, such as certain firefighters and emergency-vehicle operators (49 CFR 382.103) |
 | Credit check | Optional; some departments | FCRA compliance required: written stand-alone disclosure and written authorization before obtaining the report (15 U.S.C. 1681b(b)(2)) |
 
 ### Workday Process
@@ -384,6 +384,7 @@ Following a traumatic incident (officer-involved shooting, line-of-duty death, m
 - HR coordinates with CISM team or EAP for debriefing
 - Officers should not be required to return to duty before clearance
 - Document administrative leave or modified duty in Workday (neutral leave type — not disciplinary)
+- After a line-of-duty death, follow the owner-per-step checklist in references/death-in-service.md (family liaison, benefits referrals, Missouri line-of-duty compensation and the POST question)
 
 ### Peer Support Programs
 

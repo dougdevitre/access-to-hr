@@ -71,16 +71,31 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/accommodation-meeting-invitation.md` | routine | No |
 | `templates/sunshine-request-acknowledgment.md` | routine | Yes |
 | `templates/separation-benefits-information-letter.md` | separation | No |
+| `templates/missouri-death-in-service-family-letter.md` | separation | Yes |
 | `templates/records-request-delay.md` | routine | Yes |
 | `templates/records-request-cost-estimate.md` | routine | Yes |
 | `templates/records-request-fulfilled.md` | routine | Yes |
 | `templates/records-request-partially-closed.md` | routine | Yes |
+| `templates/board-memo-new-position.md` | routine | No |
+| `templates/board-memo-reclassification.md` | routine | No |
+| `templates/board-memo-new-classification.md` | routine | No |
+| `templates/board-memo-pay-plan-amendment.md` | routine | No |
 
 The five Missouri records-request letters (the acknowledgment and the four `records-request-*`
 letters) follow the workflow in `references/open-records-requests.md`. The partially-closed
 letter carries the counsel-review line even though it is routine: it reports a closure that only
 the custodian of records and the county counselor may decide, and it cites the provision they
 selected as a placeholder.
+
+The four `board-memo-*` templates are agenda memos to the governing body for position and pay
+actions: a new position, a reclassification, a new classification and a pay plan amendment.
+They use the same header and banner; the `letter` block holds the memo. Each memo's cost table
+uses the fields in references/hr-budget-finance.md, "Costing Changes for the Board", with
+first-year (prorated) and annual cost by line, and every rate is a placeholder except the
+employer Social Security and Medicare rates, which are ledgered. Each ends with the placeholder
+"[MOTION LANGUAGE — CONFIRM FORMAT WITH THE COUNTY CLERK/COUNSELOR]": a memo asks for an
+action, never adopts an ordinance and never promises approval. They are state-neutral; Missouri
+budget-law and open-meeting notes are in the Missouri section of references/hr-budget-finance.md.
 
 Discipline templates (warnings, suspensions, pre-disciplinary notices) are not in the starter
 set. They depend heavily on civil service rules and MOUs and need counsel review before they
@@ -91,7 +106,9 @@ are added.
 `scripts/test/templates.test.mjs` runs with the other tests (`node --test scripts/test/*.test.mjs`).
 It checks every `templates/*.md` file except this README, and every `letter` block in
 `references/`, for: the banner; the header fields; placeholders in brackets only; no SSNs,
-email addresses, realistic names or unverified phone numbers; Missouri labels; the
+email addresses, realistic names or unverified phone numbers; no `[VERIFY` marker anywhere
+(a template states only ledger facts) and no `[CHECK LOCALLY` marker inside a letter (use a
+`[PLACEHOLDER]` for the county's own detail; the marker may appear in Notes for HR); Missouri labels; the
 counsel-review line on discipline and separation templates; and that every figure and
 citation comes from a ledger fact the header lists, and that each of those facts lists the
 template in its `files`.

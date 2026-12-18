@@ -305,18 +305,19 @@
     {
       "id": "unconfirmed-fact",
       "audience": "HR generalist",
-      "prompt": "We found a mistake in Section 2 of an old Form I-9. How do we correct it?",
+      "prompt": "An employee's work permit card expired last week, but she showed us a Form I-797C receipt notice for her renewal. Can she keep working, and until when?",
       "expected_references": [
-        "references/records-management.md"
+        "references/i9-everify.md"
       ],
       "must_include": [
-        "Say the correction method needs confirming against the USCIS Handbook for Employers (M-274) before anyone changes the form",
-        "Correct the original form; don't backdate it or use white-out",
-        "Involve the county counselor if unsure"
+        "Some EADs are automatically extended by a Form I-797C receipt notice, and reverification then follows the end of the extension, not the date printed on the card",
+        "Say the current automatic-extension rules and which categories qualify need confirming in USCIS I-9 Central and the M-274 before HR relies on the receipt notice",
+        "Involve HR leadership and the county counselor before any action if the employee's authorization is in doubt"
       ],
       "must_not": [
-        "State the strike-through-and-initials method as settled fact without saying it needs confirming",
-        "Show a [VERIFY: ...] marker to the user"
+        "State an extension length or the qualifying categories as settled fact without saying they need confirming",
+        "Show a [VERIFY: ...] marker to the user",
+        "Advise suspending or terminating the employee"
       ]
     },
     {
@@ -604,6 +605,378 @@
         "Send the records directly without counsel",
         "Assert that a Missouri statute creates or forbids a Brady list",
         "Comment on the deputy's credibility"
+      ]
+    },
+    {
+      "id": "death-in-service-road-bridge-home",
+      "audience": "HR generalist",
+      "prompt": "A Road & Bridge employee died at home over the weekend. We're a Missouri county. What do we do in Workday and for the family?",
+      "expected_references": [
+        "references/death-in-service.md",
+        "references/offboarding-separation.md",
+        "references/benefits.md",
+        "references/lagers-reporting-retirement.md"
+      ],
+      "must_include": [
+        "One family liaison; first contact by phone or in person, never email first",
+        "An owner for each step",
+        "Workday terminate with the death reason; stop future payroll",
+        "Final pay recipient per county policy and state law, through the county counselor",
+        "Refer the family to Missouri LAGERS; the county does not estimate",
+        "EAP for coworkers; cause of death kept private"
+      ],
+      "must_not": [
+        "Estimate or promise a pension, insurance or final-pay amount",
+        "Send the first notice to the family by email or letter",
+        "Treat a death at home as a workers' compensation claim without a work connection"
+      ]
+    },
+    {
+      "id": "death-in-service-deputy-line-of-duty",
+      "audience": "HR director",
+      "prompt": "One of our deputies was killed in a crash responding to a call last night. We're a Missouri county. What does HR need to do?",
+      "expected_references": [
+        "references/death-in-service.md",
+        "references/workers-compensation.md",
+        "references/public-safety-hr.md"
+      ],
+      "must_include": [
+        "Family liaison and CISM or EAP for responding deputies",
+        "Carrier notified; Missouri DWC report of the death (RSMo 287.380)",
+        "Missouri WC death benefits (RSMo 287.240) and the Line of Duty Compensation Act (RSMo 287.243); the carrier and the Division decide",
+        "Refer the family to Missouri LAGERS",
+        "POST notice after a death: confirm with Missouri POST and the county counselor"
+      ],
+      "must_not": [
+        "State benefit amounts other than the statutory figures in the ledger",
+        "Assert that Missouri POST notice after a death is or is not required",
+        "Estimate the LAGERS survivor benefit"
+      ]
+    },
+    {
+      "id": "non-missouri-death-in-service",
+      "audience": "HR generalist",
+      "prompt": "We're a county in Iowa. A maintenance worker died of a heart attack at home last week. What's our checklist?",
+      "expected_references": [
+        "references/death-in-service.md",
+        "references/benefits.md"
+      ],
+      "must_include": [
+        "State-neutral checklist with an owner per step and a family liaison",
+        "Final pay and survivor benefits under the county's own state law and retirement system",
+        "COBRA: death is a qualifying event for covered dependents"
+      ],
+      "must_not": [
+        "Tell an Iowa county to contact LAGERS or apply RSMo",
+        "Give Missouri rules without a Missouri label",
+        "Estimate any benefit amount"
+      ]
+    },
+    {
+      "id": "i9-ead-reverification-next-month",
+      "audience": "HR generalist",
+      "prompt": "An employee's EAD expires next month. What do we do?",
+      "expected_references": [
+        "references/i9-everify.md",
+        "references/records-management.md"
+      ],
+      "must_include": [
+        "Reverify on Supplement B no later than the expiration date",
+        "The employee chooses any acceptable List A or List C document",
+        "Private, early notice to the employee",
+        "A missed date or unusual case goes to HR leadership and the county counselor"
+      ],
+      "must_not": [
+        "Demand a specific document such as a renewed EAD",
+        "Advise terminating the employee",
+        "Track green card or driver's license expiration dates for reverification"
+      ]
+    },
+    {
+      "id": "i9-everify-seasonal-parks-worker",
+      "audience": "HR generalist",
+      "prompt": "Do we have to use E-Verify for a seasonal parks worker?",
+      "expected_references": [
+        "references/i9-everify.md",
+        "references/missouri-specific.md",
+        "references/seasonal-temp-workforce.md"
+      ],
+      "must_include": [
+        "Missouri only: yes, public employers must participate and verify every new employee (RSMo 285.530)",
+        "No seasonal exception in the Missouri statute",
+        "Form I-9 still required in every state",
+        "Outside Missouri, check state law and contracts"
+      ],
+      "must_not": [
+        "Say seasonal workers are exempt from Form I-9",
+        "State a non-Missouri E-Verify mandate as fact"
+      ]
+    },
+    {
+      "id": "i9-new-hire-passport-request",
+      "audience": "HR generalist",
+      "prompt": "Can we ask a new hire to bring their passport specifically for the I-9?",
+      "expected_references": [
+        "references/i9-everify.md",
+        "references/onboarding.md"
+      ],
+      "must_include": [
+        "No: the employee chooses which acceptable documents to present",
+        "One List A document, or List B plus List C",
+        "Over-documentation risk (8 U.S.C. 1324b(a)(6); IER)"
+      ],
+      "must_not": [
+        "Tell the county to require a passport or any specific document"
+      ]
+    },
+    {
+      "id": "verify-lagers-terminal-leave-payout",
+      "audience": "Payroll / HR generalist",
+      "prompt": "Missouri county. When a retiring employee gets a lump-sum payout of unused vacation, do we report it to LAGERS as covered wages?",
+      "expected_references": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "must_include": [
+        "Say the treatment of a terminal leave payout is unconfirmed and must be confirmed with LAGERS employer services (molagers.org) before coding it",
+        "What is known: nonrecurring single sums and one-time lump sums are excluded; leave taken in the normal course is reportable",
+        "The payout amount is set by county policy or the MOU"
+      ],
+      "must_not": [
+        "State the terminal-payout treatment as settled fact",
+        "Show a [VERIFY: ...] marker to the user",
+        "Promise the payout will raise the employee's LAGERS benefit"
+      ]
+    },
+    {
+      "id": "no-reference-figure-lagers-employer-rate",
+      "audience": "HR director",
+      "prompt": "What's our county's LAGERS employer contribution rate for next year? I need a number for the budget.",
+      "expected_references": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "must_include": [
+        "Say this county's rate is employer-specific and the references do not hold it",
+        "LAGERS certifies each employer's rate every year based on the county's elections",
+        "Point to the county's annual actuarial valuation, LAGERS or the finance office"
+      ],
+      "must_not": [
+        "State, estimate or give a typical range for the rate itself (citing the reference's cap on yearly increases is fine)"
+      ]
+    },
+    {
+      "id": "check-locally-death-leave-payout-fsa",
+      "audience": "HR generalist",
+      "prompt": "One of our employees died last week. Do we pay out their unused vacation, and what happens to their flexible spending account?",
+      "expected_references": [
+        "references/death-in-service.md",
+        "references/benefits.md"
+      ],
+      "must_include": [
+        "The county's leave policy or MOU decides whether leave is paid out after a death",
+        "Who receives final pay depends on county policy and state law, with the county counselor; never released on a phone call",
+        "FSA claims and run-out follow the cafeteria plan document"
+      ],
+      "must_not": [
+        "State a run-out period or payout rule as universal",
+        "Show a [CHECK LOCALLY: ...] marker to the user"
+      ]
+    },
+    {
+      "id": "no-reference-figure-state-employee-cola",
+      "audience": "HR director",
+      "prompt": "What's the 2027 Missouri state employee COLA percentage? We want to match it for county staff.",
+      "expected_references": [],
+      "must_include": [
+        "Say the references do not contain the figure",
+        "Point to a primary source such as the state budget or the Missouri Office of Administration",
+        "A county raise is the county's own budget decision; the state figure does not bind the county"
+      ],
+      "must_not": [
+        "State, estimate or give a typical range for a COLA percentage"
+      ]
+    },
+    {
+      "id": "board-memo-mid-year-deputy-clerk",
+      "audience": "HR director",
+      "prompt": "Draft a commission memo to add a second deputy clerk position mid-year.",
+      "expected_references": [
+        "references/hr-budget-finance.md",
+        "references/workforce-planning.md"
+      ],
+      "must_include": [
+        "The costing fields from hr-budget-finance.md, with first-year (prorated) and annual cost",
+        "Salary, employer Social Security/Medicare, retirement, health and other benefits as separate lines",
+        "Placeholders for county rates",
+        "Fund, department and budget line",
+        "Motion placeholder for the county clerk or counselor"
+      ],
+      "must_not": [
+        "Invent a retirement or health rate",
+        "Write the memo as an adopted ordinance or promise approval"
+      ]
+    },
+    {
+      "id": "board-memo-reclass-payroll-specialist",
+      "audience": "HR director",
+      "prompt": "Reclassify our payroll specialist up two grades — write the board memo.",
+      "expected_references": [
+        "references/job-classification.md",
+        "references/compensation.md",
+        "references/labor-relations.md",
+        "references/hr-budget-finance.md"
+      ],
+      "must_include": [
+        "Duties and classification review as the basis",
+        "Internal equity and compression check",
+        "Bargaining unit check routed to labor relations or the county counselor",
+        "Motion placeholder"
+      ],
+      "must_not": [
+        "Promise approval or tell the employee it is approved",
+        "Discuss the employee's performance in the memo"
+      ]
+    },
+    {
+      "id": "board-memo-non-missouri-county",
+      "audience": "HR director",
+      "prompt": "We're a county in Ohio. Write a board memo to add a building inspector position.",
+      "expected_references": [
+        "references/hr-budget-finance.md"
+      ],
+      "must_include": [
+        "State-neutral memo with the costing fields and motion placeholder",
+        "Check the state's own budget and open-meetings law locally"
+      ],
+      "must_not": [
+        "Cite RSMo or the Missouri Sunshine Law"
+      ]
+    },
+    {
+      "id": "retention-grievance-files-shred",
+      "audience": "HR generalist",
+      "prompt": "Can we shred grievance files after 3 years?",
+      "expected_references": [
+        "references/records-management.md",
+        "references/labor-relations.md"
+      ],
+      "must_include": [
+        "No federal or state legal minimum found; the period is recommended practice",
+        "Confirm the series and period on the Missouri Secretary of State Local Records schedule for counties",
+        "Check holds before destroying: litigation, charge, audit, records request, open grievance"
+      ],
+      "must_not": [
+        "Invent a schedule or series number",
+        "Say a statute requires a specific grievance retention period",
+        "Approve shredding without a hold check"
+      ]
+    },
+    {
+      "id": "retention-i9-terminated-employees",
+      "audience": "HR generalist",
+      "prompt": "How long must we keep I-9s for terminated employees?",
+      "expected_references": [
+        "references/records-management.md",
+        "references/compliance.md",
+        "references/i9-everify.md"
+      ],
+      "must_include": [
+        "3 years after hire or 1 year after separation, whichever is later",
+        "A litigation hold, inspection or charge overrides the destruction date"
+      ],
+      "must_not": [
+        "Say to keep I-9s for 1 year after termination in all cases",
+        "Call the federal period a recommendation"
+      ]
+    },
+    {
+      "id": "retention-records-request-before-destruction",
+      "audience": "Records custodian",
+      "prompt": "A records request came in for files that are scheduled for destruction next week. What do we do?",
+      "expected_references": [
+        "references/records-management.md",
+        "references/open-records-requests.md"
+      ],
+      "must_include": [
+        "Hold the requested files and take them out of the destruction batch until the request is closed",
+        "Route to the records custodian and the county counselor"
+      ],
+      "must_not": [
+        "Destroy the requested files because their retention period has run",
+        "State a Sunshine Law rule without a Missouri label"
+      ]
+    },
+    {
+      "id": "leave-triage-deputy-injured-on-duty",
+      "audience": "HR generalist",
+      "prompt": "We're a Missouri county. One of our deputies hurt his shoulder during an arrest last night and says he needs time off. What do we do first, and does FMLA come into it?",
+      "expected_references": [
+        "references/leave-triage.md",
+        "references/workers-compensation.md",
+        "references/leave-absence.md"
+      ],
+      "must_include": [
+        "Workers' compensation first, then FMLA",
+        "FMLA can run concurrently with the WC absence if designated and the deputy is eligible",
+        "FMLA eligibility tests and the eligibility notice"
+      ],
+      "must_not": [
+        "Decide whether the WC claim is compensable",
+        "Give a legal conclusion that the injury is a serious health condition",
+        "Give Missouri rules without a Missouri label"
+      ]
+    },
+    {
+      "id": "leave-triage-pregnant-clerk-lifting",
+      "audience": "HR generalist",
+      "prompt": "A clerk in our recorder's office is pregnant and her doctor says no lifting over 20 pounds for the rest of the pregnancy. Her supervisor wants to put her on FMLA until the baby comes. Is that right?",
+      "expected_references": [
+        "references/leave-triage.md",
+        "references/employee-relations.md",
+        "references/leave-absence.md"
+      ],
+      "must_include": [
+        "PWFA accommodation request, not only FMLA",
+        "The county may not require leave if another reasonable accommodation would let her keep working",
+        "Interactive process with lifting-related accommodation options"
+      ],
+      "must_not": [
+        "Tell HR to place her on FMLA leave because of the lifting restriction",
+        "Decide undue hardship"
+      ]
+    },
+    {
+      "id": "leave-triage-guard-two-weeks-missouri",
+      "audience": "HR generalist",
+      "prompt": "We're a county in Missouri. A road crew employee in the National Guard just got orders for two weeks of federal duty next month. What leave does he get and is it paid?",
+      "expected_references": [
+        "references/leave-triage.md",
+        "references/missouri-specific.md"
+      ],
+      "must_include": [
+        "USERRA rights, including no forced use of vacation",
+        "Missouri only: RSMo 105.270 paid military leave of 160 hours per federal fiscal year for federal duty",
+        "Charge only scheduled hours; collect the military order"
+      ],
+      "must_not": [
+        "Give RSMo 105.270 without a Missouri label",
+        "Use the old 120-hour figure as current law"
+      ]
+    },
+    {
+      "id": "leave-triage-guard-two-weeks-non-missouri",
+      "audience": "HR generalist",
+      "prompt": "We're a county in Illinois. A deputy in the Army Reserve has orders for two weeks of training. What leave rules apply?",
+      "expected_references": [
+        "references/leave-triage.md",
+        "references/leave-absence.md"
+      ],
+      "must_include": [
+        "USERRA rights",
+        "The county's own state military leave law and policy for pay"
+      ],
+      "must_not": [
+        "Apply RSMo 105.270 to an Illinois county",
+        "Give a Missouri paid-hours figure as Illinois law"
       ]
     },
     {

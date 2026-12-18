@@ -141,8 +141,8 @@ If the county receives FEMA Public Assistance grants after a federally declared 
 labor costs must be documented in detail. FEMA's allowable-cost rule points to the federal cost
 principles in 2 CFR part 200, subpart E (44 CFR 206.228). Those principles require payroll
 charges to rest on records that accurately reflect the work performed, show how pay is split
-among activities, and, for nonexempt employees, show total hours worked each day
-(2 CFR 200.430(g)).
+when an employee works on more than one award or activity, and, for nonexempt employees, show
+total hours worked each day (2 CFR 200.430(g)).
 
 **Force account labor:** for emergency protective measures, the straight-time pay of
 permanently employed staff is not eligible, except for host-state evacuation and sheltering
