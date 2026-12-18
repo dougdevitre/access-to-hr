@@ -5,6 +5,34 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Printable job aids (backlog #56)
+New `templates/job-aids/` folder with seven printable one-page job aids: manager time-off
+approval and timesheet approval (desktop and mobile), starting a job requisition, a new hire's
+first day, an HR FMLA intake checklist, a Missouri supervisor injury quick card and a manager
+separation checklist.
+- **Job-aid header:** templates/README.md, "Job aids", documents a job-aid variant of the
+  standard header (Purpose, Who uses it, Workday path, Missouri only, Ledger facts) and a
+  `## Job aid` section that prints on its own: a "Workday path (verify in your tenant)" line,
+  a blank Who to call box of role placeholders, and a closing note with a review date.
+- **No invented paths:** every Workday path comes from SKILL.md Quick Navigation or a reference
+  file. Where none is documented (mobile approvals, onboarding tasks, the injury report), the
+  aid says "path varies by tenant — check with your HRIS admin".
+- **Supervisor injury card (Missouri):** safety first, same-day report to HR for every injury,
+  scene and witness steps, and a "never discourage reporting" box. The Missouri reporting rule
+  (report to the carrier or TPA within 5 days; the Division report within 30 days after
+  knowledge, RSMo 287.380.1) comes from existing ledger facts, re-read on revisor.mo.gov.
+- **FMLA intake and Day 1 aids** reuse the existing FMLA eligibility, notice and certification
+  facts and the Form I-9 Section 1 and Section 2 facts; each fact now lists the aid.
+- **Job Aid answer shape:** references/response-templates.md adds a tenth shape, and SKILL.md
+  step 3 tells the skill when to offer an aid. references/change-management-adoption.md points
+  to the set.
+- **Checks:** scripts/test/templates.test.mjs lints every job aid (header, path line,
+  documented paths only, Who to call box, markers, ledger figures, Missouri labels, one page)
+  and fails if templates/ gains another subfolder. check-mo-labels.mjs and scan-unledgered.mjs
+  now read templates/job-aids/, and the zip build test checks the aids are packaged.
+- **Evals:** 73–75 (with matching cases.json entries) cover the injury card, the time-off aid
+  with an undocumented mobile path, and the FMLA intake checklist.
+
 ### Missouri answer audit
 22 realistic Missouri county HR questions were answered from the skill's own files, then each
 answer was checked against primary sources (revisor.mo.gov, labor.mo.gov, Missouri DSS, govinfo,

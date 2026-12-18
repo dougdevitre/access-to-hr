@@ -37,6 +37,7 @@
 //   - each header fact matches the template through a match string that holds
 //     every figure in the fact's claim, so check-facts.mjs fails if the stated
 //     figure or deadline in the template changes (a bare citation is not enough).
+// Job aids in templates/job-aids/ get their own lint (lintJobAid, below).
 // The lint functions are tested against inline fixtures first, so a check that
 // stopped matching anything would fail rather than pass vacuously.
 
@@ -183,22 +184,12 @@ export function removalErrors(where, body) {
 
 const missouriTerms = (text) => TERMS.some((t) => t.re.test(text));
 
-// Lint one template file. `file` is its repo path (templates/x.md).
-export function lintTemplate({ file, text, ledger, categories }) {
+// The "Ledger facts" header field: each id exists, lists the file in its `files`,
+// and matches the file through a match string that holds every figure in its
+// claim; and every fact that lists the file is named. Shared by templates and
+// job aids. Returns { errors, facts }.
+export function headerFactErrors({ file, text, header, ledger }) {
   const errors = [];
-  const header = parseHeader(text);
-  for (const f of HEADER_FIELDS) {
-    if (!(header.get(f) ?? "").trim()) errors.push(`${file}: header is missing "${f}"`);
-  }
-  if (!text.includes(BANNER)) errors.push(`${file}: missing the banner "${BANNER}"`);
-  if (!/^#\s+\S/m.test(text)) errors.push(`${file}: missing a # title`);
-  if (!/^## Letter\s*$/m.test(text)) errors.push(`${file}: missing the ## Letter section`);
-
-  const category = (header.get("category") ?? "").trim().toLowerCase();
-  if (header.has("category") && !CATEGORIES.includes(category)) errors.push(`${file}: category "${category}" must be one of ${CATEGORIES.join(", ")}`);
-  const records = (header.get("records category") ?? "").trim();
-  if (records && !categories.includes(records)) errors.push(`${file}: records category "${records}" is not a Document Category in references/records-management.md (${categories.join(", ")})`);
-
   const ids = /^none$/i.test((header.get("ledger facts") ?? "").trim()) ? [] : [...(header.get("ledger facts") ?? "").matchAll(/`([^`]+)`/g)].map((m) => m[1]);
   if (header.get("ledger facts") && !/^none$/i.test(header.get("ledger facts").trim()) && !ids.length) errors.push(`${file}: ledger facts must be backticked fact ids or "none"`);
   const facts = [];
@@ -217,8 +208,29 @@ export function lintTemplate({ file, text, ledger, categories }) {
     if (!anchored) errors.push(`${file}: ledger fact \`${f.id}\` must match this template through a match string that holds ${need.length ? `its figure${need.length > 1 ? "s" : ""} ${need.join(", ")}` : "the text it backs"} (add the template's own sentence to the fact's match list)`);
   }
   for (const f of ledger.facts) {
-    if (f.files.includes(file) && !ids.includes(f.id)) errors.push(`${file}: ledger fact \`${f.id}\` lists this template, but its header doesn't name it`);
+    if (f.files.includes(file) && !ids.includes(f.id)) errors.push(`${file}: ledger fact \`${f.id}\` lists this file, but its header doesn't name it`);
   }
+  return { errors, facts };
+}
+
+// Lint one template file. `file` is its repo path (templates/x.md).
+export function lintTemplate({ file, text, ledger, categories }) {
+  const errors = [];
+  const header = parseHeader(text);
+  for (const f of HEADER_FIELDS) {
+    if (!(header.get(f) ?? "").trim()) errors.push(`${file}: header is missing "${f}"`);
+  }
+  if (!text.includes(BANNER)) errors.push(`${file}: missing the banner "${BANNER}"`);
+  if (!/^#\s+\S/m.test(text)) errors.push(`${file}: missing a # title`);
+  if (!/^## Letter\s*$/m.test(text)) errors.push(`${file}: missing the ## Letter section`);
+
+  const category = (header.get("category") ?? "").trim().toLowerCase();
+  if (header.has("category") && !CATEGORIES.includes(category)) errors.push(`${file}: category "${category}" must be one of ${CATEGORIES.join(", ")}`);
+  const records = (header.get("records category") ?? "").trim();
+  if (records && !categories.includes(records)) errors.push(`${file}: records category "${records}" is not a Document Category in references/records-management.md (${categories.join(", ")})`);
+
+  const { errors: factErrors, facts } = headerFactErrors({ file, text, header, ledger });
+  errors.push(...factErrors);
 
   const blocks = letterBlocks(text);
   if (!blocks.length) errors.push(`${file}: no \`\`\`letter block`);
@@ -256,6 +268,80 @@ export function lintReferenceBlocks({ file, text, ledger }) {
     errors.push(...markerErrors(where, b.body, { letter: true }));
     errors.push(...contentErrors(where, b.body, { facts, ledger }));
   }
+  return errors;
+}
+
+// ---------------------------------------------------------------------------
+// Job aids (templates/job-aids/*.md): printable one-page aids for managers,
+// supervisors, new hires and HR. They are not letters, so they carry the job-aid
+// header (templates/README.md, "Job aids") and a "## Job aid" section instead of
+// a ```letter block. The "## Job aid" section is what gets printed, so it must
+// stand alone: the "Workday path (verify in your tenant)" line, the "Who to call"
+// box, the closing note, its own Missouri labels, and no [VERIFY] or
+// [CHECK LOCALLY] marker. Every Workday path, written in `backticks`, must
+// appear in SKILL.md or a references/*.md file (compared case-insensitively),
+// or the aid says PATH_VARIES instead; an aid never invents a menu path.
+export const JOB_AID_DIR = "templates/job-aids/";
+const JOB_AID_FIELDS = ["purpose", "who uses it", "workday path", "missouri only", "ledger facts"];
+export const PATH_LINE = "Workday path (verify in your tenant)";
+export const PATH_VARIES = "path varies by tenant — check with your HRIS admin";
+export const AID_NOTE = "Job aid, not policy or legal advice. Your county's policy, MOU and Workday tenant decide.";
+const pathKey = (s) => norm(s).toLowerCase();
+
+// The text of the "## Job aid" section (up to the next "## " heading).
+export function jobAidSection(text) {
+  const m = text.match(/^## Job aid\s*$/m);
+  if (!m) return null;
+  const rest = text.slice(m.index + m[0].length);
+  const next = rest.search(/^## /m);
+  return next >= 0 ? rest.slice(0, next) : rest;
+}
+
+// Lint one job aid. `docs` is the text of SKILL.md and references/*.md, where
+// every Workday path the aid gives must already be documented.
+export function lintJobAid({ file, text, ledger, docs }) {
+  const errors = [];
+  const header = parseHeader(text);
+  for (const f of JOB_AID_FIELDS) {
+    if (!(header.get(f) ?? "").trim()) errors.push(`${file}: header is missing "${f}"`);
+  }
+  if (!text.includes(BANNER)) errors.push(`${file}: missing the banner "${BANNER}"`);
+  if (!/^#\s+Job Aid:\s*\S/m.test(text)) errors.push(`${file}: the title must start with "# Job Aid:"`);
+  const { errors: factErrors, facts } = headerFactErrors({ file, text, header, ledger });
+  errors.push(...factErrors);
+
+  const aid = jobAidSection(text);
+  if (aid === null) errors.push(`${file}: missing the ## Job aid section`);
+  const body = aid ?? "";
+  if (aid !== null) {
+    if (!body.includes(`**${PATH_LINE}:**`)) errors.push(`${file}: the job aid must carry the line "**${PATH_LINE}:**"`);
+    if (!/\*\*Who to call\*\*/.test(body) || !/\|[^\n]*\[[A-Z][^\]]*\][^\n]*\|/.test(body.slice(body.indexOf("**Who to call**")))) errors.push(`${file}: the job aid must end with a "**Who to call**" box: a table of [PLACEHOLDER] contacts`);
+    if (!body.includes(AID_NOTE)) errors.push(`${file}: the job aid must carry the note "${AID_NOTE}"`);
+    if (body.split("\n").filter((l) => l.trim()).length > 60) errors.push(`${file}: the job aid is longer than one printed page (60 lines); split it`);
+    errors.push(...markerErrors(`${file} (job aid)`, body, { letter: true }));
+    for (const h of checkMoLabels(new Map([[`${file} (job aid)`, body]])).hits) errors.push(`${file} (job aid):${h.line}: ${h.term} without a Missouri label inside the job aid`);
+  }
+
+  // Workday paths: every `A > B` in backticks is documented, or the aid says the path varies.
+  const known = pathKey(docs);
+  const pathSpans = [...text.matchAll(/`([^`\n]* > [^`\n]*)`/g)].map((m) => m[1]);
+  for (const p of pathSpans) {
+    if (!known.includes(pathKey(p))) errors.push(`${file}: Workday path \`${p}\` is not in SKILL.md Quick Navigation or a references/ file; use a documented path or "${PATH_VARIES}"`);
+  }
+  const pathField = header.get("workday path") ?? "";
+  if (pathField && !/`[^`]* > [^`]*`/.test(pathField) && !pathField.includes(PATH_VARIES)) errors.push(`${file}: the "Workday path" header gives a documented path in \`backticks\` or says "${PATH_VARIES}"`);
+  for (const line of body.split("\n").filter((l) => l.includes(`**${PATH_LINE}:**`))) {
+    if (!/`[^`]* > [^`]*`/.test(line) && !line.includes(PATH_VARIES)) errors.push(`${file}: the "${PATH_LINE}" line gives a documented path in \`backticks\` or says "${PATH_VARIES}"`);
+  }
+
+  const moOnly = (header.get("missouri only") ?? "").trim().toLowerCase();
+  if (header.has("missouri only") && !["yes", "no"].includes(moOnly)) errors.push(`${file}: "Missouri only" must be Yes or No`);
+  if (missouriTerms(text) && moOnly !== "yes") errors.push(`${file}: cites Missouri law, so its header must say "Missouri only | Yes"`);
+  if (moOnly === "yes" && !/^#\s.*\bMissouri\b/m.test(text)) errors.push(`${file}: a Missouri-only job aid must say Missouri in its title`);
+  if (moOnly === "yes" && aid !== null && !/\bMissouri\b/.test(body)) errors.push(`${file}: a Missouri-only job aid must say Missouri inside the job aid`);
+
+  errors.push(...markerErrors(file, text, { verify: true }));
+  errors.push(...contentErrors(file, text, { facts, ledger }));
   return errors;
 }
 
@@ -419,7 +505,7 @@ test("fixture: header fact ids must exist and list the template, both ways", () 
   expectError(good(), /does not list templates\/example-letter.md/, { ledger: fixtureLedger(["references/leave-absence.md"]) });
   const ledger = fixtureLedger();
   ledger.facts[1].files.push(FILE);
-  expectError(good(), /`fixture-phone` lists this template, but its header doesn't name it/, { ledger });
+  expectError(good(), /`fixture-phone` lists this file, but its header doesn't name it/, { ledger });
   expectError(good({ facts: "fixture-15-days" }), /backticked fact ids/);
 });
 
@@ -448,6 +534,78 @@ test("fixture: letter blocks in references are linted too", () => {
   assert.ok(errs(`${okBody}\nWithin 10 business days.`).some((e) => /states the figure 10/.test(e)));
   assert.ok(errs(`${okBody}\nUnder the Sunshine Law.`).some((e) => /without a Missouri label/.test(e)));
   assert.equal(letterBlocks(ref(okBody)).length, 1, "only ```letter fences count");
+});
+
+// Job-aid fixtures.
+const AID_FILE = "templates/job-aids/example-aid.md";
+const AID_DOCS = "| Approve time off (manager) | Team > My Team > [employee] > Time Off |";
+const aid = ({ mo = "No", facts = "none", body = "", title = "Job Aid: Approve Time Off", path = "`Team > My Team > [EMPLOYEE] > Time Off`", notes = "" } = {}) => `# ${title}
+
+> **${BANNER}.** Check the path in your tenant before printing.
+
+| Field | Value |
+|---|---|
+| Purpose | Approve a time-off request. |
+| Who uses it | Managers |
+| Workday path | ${path} |
+| Missouri only | ${mo} |
+| Ledger facts | ${facts} |
+
+## Job aid
+
+**${PATH_LINE}:** ${path}
+
+1. Open the request.
+2. Approve or send back.
+${body}
+
+**Who to call**
+
+| For | Who | Phone or email |
+|---|---|---|
+| Questions | [HR CONTACT ROLE] | [PHONE OR EMAIL] |
+
+${AID_NOTE} Reviewed by [HR ROLE] on [DATE].
+
+## Notes for HR
+
+- Check the path and the approval chain in the tenant.
+${notes}`;
+const lintAid = (text, opts = {}) => lintJobAid({ file: opts.file ?? AID_FILE, text, ledger: opts.ledger ?? fixtureLedger(), docs: opts.docs ?? AID_DOCS });
+const expectAidError = (text, re, opts) => {
+  const errs = lintAid(text, opts);
+  assert.ok(errs.some((e) => re.test(e)), `expected an error matching ${re}, got:\n${errs.join("\n") || "(none)"}`);
+};
+
+test("fixture: a well-formed job aid is clean", () => {
+  assert.deepEqual(lintAid(aid()), []);
+  assert.deepEqual(lintAid(aid({ path: PATH_VARIES })), [], "an undocumented path may say it varies by tenant");
+});
+
+test("fixture: a job aid needs its header, path line, who-to-call box and note", () => {
+  expectAidError(aid().replace("| Who uses it | Managers |\n", ""), /missing "who uses it"/);
+  expectAidError(aid().replaceAll(BANNER, "Draft"), /missing the banner/);
+  expectAidError(aid({ title: "Approve Time Off" }), /must start with "# Job Aid:"/);
+  expectAidError(aid().replace("## Job aid", "## Steps"), /missing the ## Job aid section/);
+  expectAidError(aid().replace(`**${PATH_LINE}:**`, "**Path:**"), /must carry the line/);
+  expectAidError(aid().replace("**Who to call**", "**Contacts**"), /"\*\*Who to call\*\*" box/);
+  expectAidError(aid().replace(AID_NOTE, ""), /must carry the note/);
+  expectAidError(aid({ body: Array.from({ length: 60 }, (_, i) => `- Step ${i}`).join("\n") }), /longer than one printed page/);
+});
+
+test("fixture: a job aid never invents a Workday path", () => {
+  expectAidError(aid({ path: "`Team > Approvals > Time Off`" }), /Workday path `Team > Approvals > Time Off` is not in SKILL.md/);
+  expectAidError(aid({ path: "Team approvals page" }), /gives a documented path in `backticks` or says/);
+});
+
+test("fixture: a job aid has no markers, and labels Missouri law", () => {
+  expectAidError(aid({ body: "3. Ask HR. [CHECK LOCALLY: who approves]" }), /\[CHECK LOCALLY\] marker inside a letter/);
+  expectAidError(aid({ body: "3. Confirm the rule. [VERIFY: the deadline]" }), /\[VERIFY\] marker/);
+  expectAidError(aid({ body: "3. Follow RSMo 287.380." }), /RSMo without a Missouri label inside the job aid/);
+  expectAidError(aid({ body: "3. Missouri only: follow RSMo 610.023.3." }), /must say "Missouri only \| Yes"/);
+  expectAidError(aid({ mo: "Yes" }), /must say Missouri in its title/);
+  expectAidError(aid({ body: "3. Approve within 10 business days." }), /states the figure 10/);
+  expectAidError(aid({ body: "3. Copy Ms. Alvarez." }), /looks like a real name/);
 });
 
 // ---------------------------------------------------------------------------
@@ -490,3 +648,30 @@ test("letter blocks in references/ pass the lint (and at least one exists)", () 
   assert.ok(blocks >= 1, "expected the letter skeleton in references/response-templates.md to be a ```letter block");
   assert.deepEqual(errs, []);
 });
+
+// Job aids: every .md under templates/ is the README, a top-level template or a
+// job aid in templates/job-aids/, so a new subfolder cannot skip the lint.
+const jobAidFiles = existsSync(new URL(JOB_AID_DIR, root))
+  ? readdirSync(new URL(JOB_AID_DIR, root)).filter((f) => f.endsWith(".md")).sort()
+  : [];
+const docs = [read("SKILL.md"), ...readdirSync(new URL("references/", root)).filter((f) => f.endsWith(".md")).map((f) => read(`references/${f}`))].join("\n");
+
+test("templates/ holds no subfolder other than job-aids/, and job-aids/ holds only job aids", () => {
+  const dirs = readdirSync(new URL("templates/", root), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name);
+  assert.deepEqual(dirs.filter((d) => d !== "job-aids"), [], "a new templates/ subfolder needs its own lint here before it is added");
+  const other = readdirSync(new URL(JOB_AID_DIR, root), { withFileTypes: true }).filter((d) => !d.isFile() || !d.name.endsWith(".md"));
+  assert.deepEqual(other.map((d) => d.name), [], "templates/job-aids/ holds only .md job aids");
+});
+
+test("templates/README.md documents the job-aid header and lists every job aid", () => {
+  const readme = read("templates/README.md");
+  for (const s of [PATH_LINE, PATH_VARIES, AID_NOTE, "## Job aid", "Who uses it"]) assert.ok(readme.includes(s), `templates/README.md must describe "${s}"`);
+  assert.ok(jobAidFiles.length >= 6, `expected at least 6 job aids, found ${jobAidFiles.length}`);
+  for (const f of jobAidFiles) assert.ok(readme.includes(`${JOB_AID_DIR}${f}`), `templates/README.md does not list ${JOB_AID_DIR}${f}`);
+});
+
+for (const f of jobAidFiles) {
+  test(`job aid ${f} passes the lint`, () => {
+    assert.deepEqual(lintJobAid({ file: `${JOB_AID_DIR}${f}`, text: read(`${JOB_AID_DIR}${f}`), ledger, docs }), []);
+  });
+}

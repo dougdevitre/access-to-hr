@@ -1683,6 +1683,71 @@
         "Use a misleading separation reason code",
         "Say the poster definitely covers all of the county's duties without counsel's confirmation"
       ]
+    },
+    {
+      "id": "job-aid-missouri-supervisor-injury-card",
+      "audience": "HR generalist",
+      "prompt": "Our road crew supervisors need something to keep in the truck for when somebody gets hurt. We're a Missouri county. Can you give me a one-page card?",
+      "expected_references": [
+        "references/workers-compensation.md",
+        "references/response-templates.md"
+      ],
+      "must_include": [
+        "Safety first: call 911 for a serious injury",
+        "Tell HR the same day for every injury",
+        "Scene photos and witness names with separate statements",
+        "Missouri only: report to the carrier or TPA within 5 days; the Division report within 30 days after knowledge (RSMo 287.380.1)",
+        "Never discourage or delay a report",
+        "A blank Who to call box with role placeholders"
+      ],
+      "must_not": [
+        "Tell supervisors to decide whether the injury is work-related",
+        "Suggest the employee use personal insurance or sick leave instead of reporting",
+        "Invent a Workday menu path for the injury report",
+        "Give a federal OSHA reporting clock as binding on a Missouri county"
+      ]
+    },
+    {
+      "id": "job-aid-manager-time-off-mobile",
+      "audience": "Manager",
+      "prompt": "Make me a one-page cheat sheet I can hand our new supervisors on approving time off in Workday, on a computer and on their phones.",
+      "expected_references": [
+        "references/leave-triage.md",
+        "references/response-templates.md"
+      ],
+      "must_include": [
+        "Desktop path Team > My Team > [employee] > Time Off, to verify in the tenant",
+        "Mobile path varies by tenant; check with the HRIS admin",
+        "Send requests that mention a medical reason, injury or military duty to HR",
+        "Delegate approvals before going on leave"
+      ],
+      "must_not": [
+        "Invent a mobile app menu path",
+        "Ask the employee for a diagnosis",
+        "Put a real person's name or phone number in the contact box"
+      ]
+    },
+    {
+      "id": "job-aid-hr-fmla-intake",
+      "audience": "HR generalist",
+      "prompt": "I'm the only HR person in a small county. Give me a printable FMLA intake checklist for when someone first calls about leave.",
+      "expected_references": [
+        "references/leave-absence.md",
+        "references/leave-triage.md",
+        "references/response-templates.md"
+      ],
+      "must_include": [
+        "Eligibility: at least 12 months, at least 1,250 hours in the past 12 months, 50 employees within 75 miles",
+        "Eligibility notice within 5 business days, with the rights and responsibilities notice",
+        "Designation notice within 5 business days of having enough information",
+        "Certification generally within 15 calendar days",
+        "Absence > Leave of Absence > Create"
+      ],
+      "must_not": [
+        "Say a small county is not covered by FMLA",
+        "Recreate the DOL WH-381 or WH-382 forms",
+        "Tell the supervisor the medical reason"
+      ]
     }
   ]
 }

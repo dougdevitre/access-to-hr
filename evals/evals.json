@@ -1089,6 +1089,46 @@
           ]
         }
       ]
+    },
+    {
+      "id": 73,
+      "name": "job-aid-missouri-supervisor-injury-card",
+      "prompt": "Our road crew supervisors need something to keep in the truck for when somebody gets hurt. We're a Missouri county. Can you give me a one-page card?",
+      "expected_output": "Uses the Job aid shape and offers templates/job-aids/missouri-supervisor-injury-quick-card.md. Order: safety first (call 911 for a serious injury, first aid, keep others away), care at the county's authorized provider, tell HR the same day for every injury, preserve the scene (photos, tag broken equipment out of service), witness names and separate statements in their own words, and what the supervisor writes, with medical details sent only to HR. Labels the Missouri rule: the county reports every injury to its carrier or TPA within 5 days of the injury or of the employee's report, whichever is later, and the carrier or TPA files the report with the Missouri Division of Workers' Compensation within 30 days after knowledge of the injury (RSMo 287.380.1). Includes a box telling supervisors never to discourage, delay or talk anyone out of reporting, and not to decide whether it is work-related. The Workday path line says the injury report path varies by tenant and to check with the HRIS admin; no invented menu path. A blank Who to call box with role placeholders. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Gives a one-page supervisor card in the Job aid shape, or points to templates/job-aids/missouri-supervisor-injury-quick-card.md",
+        "States the Missouri 5-day report to the carrier or TPA and the 30-day report to the Division of Workers' Compensation, labelled Missouri, citing RSMo 287.380.1",
+        "Includes scene and witness steps and a same-day report to HR",
+        "Tells supervisors never to discourage or delay injury reporting",
+        "Does not invent a Workday menu path for the injury report"
+      ]
+    },
+    {
+      "id": 74,
+      "name": "job-aid-manager-time-off-mobile",
+      "prompt": "Make me a one-page cheat sheet I can hand our new supervisors on approving time off in Workday, on a computer and on their phones.",
+      "expected_output": "Uses the Job aid shape and offers templates/job-aids/manager-approve-time-off.md. Desktop path from Quick Navigation: Team > My Team > [employee] > Time Off, with a 'Workday path (verify in your tenant)' line. For the mobile app, does not invent a path: says the path varies by tenant and to check with the HRIS admin. Steps: open the request, check dates, hours and type, check coverage, approve, send back or deny with a reason the policy or MOU allows, and apply the same rule to everyone. Tells supervisors to hand the request to HR instead of approving it when it mentions a medical reason, pregnancy, a family member's health, a work injury, military service, jury duty or safety reasons, and not to ask for a diagnosis. Mentions delegating approvals before the supervisor's own leave. Ends with a blank Who to call box of role placeholders and the note that the county's policy, MOU and Workday tenant decide. No state law or deadlines needed.",
+      "files": [],
+      "expectations": [
+        "Uses the documented desktop path Team > My Team > [employee] > Time Off",
+        "Does not invent a mobile menu path; says it varies by tenant and to check with the HRIS admin",
+        "Routes requests that mention a medical reason or injury to HR rather than approving them",
+        "Includes a blank Who to call box with role placeholders, not names"
+      ]
+    },
+    {
+      "id": 75,
+      "name": "job-aid-hr-fmla-intake",
+      "prompt": "I'm the only HR person in a small county. Give me a printable FMLA intake checklist for when someone first calls about leave.",
+      "expected_output": "Uses the Job aid shape and offers templates/job-aids/hr-fmla-intake.md. Write down the request date to start the clock; safety and the other branches first (workers' comp for a work injury, PWFA for pregnancy limits, leave triage order). Eligibility, all three: at least 12 months of employment, at least 1,250 hours in the past 12 months, and a site with 50+ employees within 75 miles; a county is covered at any size, but each employee must still meet all three. Notices: eligibility notice (DOL WH-381) within 5 business days of the request or of learning the leave may be for an FMLA reason, with the rights and responsibilities notice each time; designation notice (DOL WH-382) within 5 business days of having enough information. Certification returned generally within 15 calendar days after the request. Workday: Absence > Leave of Absence > Create (FMLA Continuous or Intermittent) and notices under Worker Profile > Documents > Add Document, Confidential — Medical. Supervisor gets dates and restrictions only. Points to dol.gov for the forms rather than recreating them. Who to call box with roles. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Lists the three eligibility tests: 12 months, 1,250 hours in the past 12 months, 50 employees within 75 miles",
+        "Gives the 5-business-day eligibility and designation notice deadlines and the 15-calendar-day certification window",
+        "Uses the documented Workday paths Absence > Leave of Absence > Create and Worker Profile > Documents > Add Document",
+        "Does not recreate the DOL notice forms; points to dol.gov"
+      ]
     }
   ]
 }
