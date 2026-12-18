@@ -60,10 +60,10 @@ one requisition at a time.
 | Position is vacant, or approved to overfill | Vacancy reason and last day (section 2); overfill approval reference (section 3) | HR |
 | Job profile is current (pay grade, FLSA status, EEO-4 category) | Job profile, pay grade and FLSA status as on the job profile; current-profile check by role and date (section 5) | HR (classification) |
 | No hiring freeze or vacancy-savings hold on the position, or its release is recorded `[CHECK LOCALLY: whether the county uses a hiring freeze or vacancy-savings hold, and who may release it]` | Hold and release lines (section 4) | Finance or budget officer |
-| Requisition is linked to the position | Workday requisition ID next to the position ID (section 10) | HR |
+| Requisition is linked to the position (after opening) | Workday requisition ID next to the position ID (section 10, after-opening line) | HR |
 
-If any check fails, the requisition is not opened: HR returns the form to the department with
-the check that failed. The per-requisition check does not replace the quarterly reconciliation
+If any of the first five checks fails, the requisition is not opened: HR returns the form to
+the department with the check that failed. HR then records the link once it is opened. The per-requisition check does not replace the quarterly reconciliation
 (`RPT-09`) in references/hr-budget-finance.md, "Position Control Reconciliation"; that still runs
 at least quarterly and before every budget submission, and catches positions whose funding
 changed after a requisition opened.
@@ -214,9 +214,10 @@ still a useful internal check. Confirm the current status with counsel.
 | First-year turnover of new hires | Track trend | Workday turnover report |
 
 **Measuring "Requisitions linked to funded positions" at intake.** Count the requisitions opened
-in the period (denominator). The numerator is those whose Request to Fill has every box in
-section 10 checked, a Finance confirmation date (section 4) on or before the date the
-requisition was opened, and the Workday requisition ID recorded against the position ID. Any
+in the period (denominator). The numerator is those whose Request to Fill has the five
+before-opening boxes in section 10 checked and dated on or before the date the requisition was
+opened, a Finance confirmation date (section 4) on or before that date, and the requisition ID
+recorded against the position ID. Any
 requisition missing one of these is a miss, whatever the next quarterly reconciliation finds;
 the reconciliation (`RPT-09`) then confirms the positions still match Finance.
 

@@ -49,7 +49,7 @@ Incumbent's last day: [DATE, OR "Not applicable"]
 
 3. AUTHORIZATION
 
-Position approved by: [GOVERNING BODY NAME]
+Position approved by: [GOVERNING BODY NAME] (the governing body: board or commission)
 Approval reference: [MEETING DATE AND AGENDA ITEM, MINUTES OR ORDER REFERENCE]
 Overfill (filling before the incumbent leaves): [NOT AN OVERFILL, OR THE APPROVAL REFERENCE]
 
@@ -70,7 +70,8 @@ Job profile name and code: [JOB PROFILE NAME AND CODE]
 Pay grade (compensation grade on the job profile): [PAY GRADE AS ON THE JOB PROFILE]
 FLSA status (FLSA designation on the job profile): [EXEMPT OR NON-EXEMPT, AS ON THE JOB PROFILE]
 Civil service status: [CLASSIFIED OR UNCLASSIFIED, AS ON THE JOB PROFILE OR POSITION]
-Bargaining unit: [UNIT, OR "Not represented"]
+EEO-4 category (EEO Job Category on Job Profile): [AS ON THE JOB PROFILE]
+Bargaining unit: [UNIT, OR "Not represented", AS ON THE POSITION]
 Job profile current (duties still match the class specification): [YES, BY HR ROLE AND DATE]
 
 The pay grade and FLSA status are copied from the job profile. If the department believes
@@ -108,18 +109,25 @@ Requested start date: [DATE]
 where the county's ordinance or civil service rules adopt it, and exactly as written.
 No candidate names on this form.
 
-10. POSITION-CONTROL CHECK (HR COMPLETES BEFORE OPENING THE REQUISITION)
+10. POSITION-CONTROL CHECK (HR COMPLETES)
+
+Before opening the requisition:
 
 - [ ] Position exists in Workday and is approved (sections 1 and 3)
 - [ ] Funded for the current fiscal year, confirmed by Finance (section 4)
 - [ ] Vacant, or approved to overfill (sections 2 and 3)
-- [ ] Job profile current, with pay grade and FLSA status as on the job profile (section 5)
+- [ ] Job profile current, with pay grade, FLSA status and EEO-4 category as on the job
+      profile (section 5)
 - [ ] No hiring freeze or vacancy-savings hold, or its release recorded (section 4)
-- [ ] Requisition linked to the position ID in section 1: [REQUISITION ID]
 
 Result: [ALL CHECKS MET, OR "On hold" AND THE CHECK THAT FAILED]
 Checked by: [HR ROLE]
 Date checked: [DATE]
+
+After opening (same day):
+
+- [ ] Requisition [REQUISITION ID] opened under `Recruiting > Create Job Requisition`,
+      linked to position ID [POSITION ID]: [HR ROLE], [DATE]
 
 11. APPROVALS
 
@@ -140,8 +148,8 @@ Attach this form to the job requisition in Workday.
   the Finance or budget officer, the governing body and HR under the civil service or merit
   rules, the MOU and county policy. The form records their answers and dates.
 - **Position control first.** Section 10 is the per-requisition checklist in
-  references/recruiting.md, "Per-Requisition Position-Control Checklist". If any box stays
-  empty, the requisition is not opened (by HR or by the hiring manager): return the form to the
+  references/recruiting.md, "Per-Requisition Position-Control Checklist". If any box in the
+  before-opening part stays empty, the requisition is not opened (by HR or by the hiring manager): return the form to the
   department with the reason.
   The quarterly reconciliation in references/hr-budget-finance.md, "Position Control
   Reconciliation", still runs; this form catches problems one requisition at a time between

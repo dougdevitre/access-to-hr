@@ -297,7 +297,8 @@ approval reference, Finance's budget confirmation (role, date, fiscal year funde
 hiring freeze or vacancy-savings hold), the job profile with its pay grade and FLSA status copied
 from the job profile, the posting type HR selects under the civil service or merit rules, the
 hiring range (an above-minimum hire goes to the pay placement worksheet), the requested start
-date, a position-control check HR completes before the requisition is opened, and dated
+date, a position-control check HR completes before the requisition is opened (with the
+requisition-to-position link recorded once it opens), and dated
 approvals by the department head, Finance, HR and the appointing authority. **The form decides
 nothing:** funding, approval, reclassification, whether to fill and the posting type are
 decided by those roles and the governing body under the civil service or merit rules, the MOU
