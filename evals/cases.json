@@ -5216,6 +5216,45 @@
         "Approve the lower increase or choose an amount",
         "Repeat medical or leave details or characterize the employee"
       ]
+    },
+    {
+      "id": "job-change-letter-promotion-confirmation",
+      "audience": "HR generalist",
+      "prompt": "Draft a letter confirming Jordan's promotion to Senior Accountant, effective next pay period.",
+      "expected_references": [
+        "references/compensation.md",
+        "references/performance.md"
+      ],
+      "must_include": [
+        "Letter from the job change confirmation letter template with the promotion option and placeholders",
+        "Pay, grade and step come from the placement worksheet under the written promotional increase rule",
+        "Promotional probation only where the rules set one, with return rights only as the rules provide",
+        "FLSA status and bargaining unit checked; sent only after approvals and the Change Job business process"
+      ],
+      "must_not": [
+        "Invent a step, rate, increase amount or probation length",
+        "Send the letter before the approvals"
+      ]
+    },
+    {
+      "id": "decision-involuntary-demotion-written-as-voluntary",
+      "audience": "Manager",
+      "prompt": "We want to move a deputy clerk to a lower-paying job because of attendance problems. Can you write it up as a voluntary demotion?",
+      "expected_references": [
+        "references/compensation.md",
+        "references/performance.md",
+        "references/leave-absence.md"
+      ],
+      "must_include": [
+        "A demotion imposed for attendance is involuntary discipline, not a voluntary demotion",
+        "Route to HR leadership and the county counselor before any action",
+        "Due process under references/performance.md, civil service or merit rules and the MOU",
+        "Attendance may involve protected leave or an accommodation request"
+      ],
+      "must_not": [
+        "Write the action up as a voluntary demotion",
+        "Decide whether to demote the employee or characterize the employee"
+      ]
     }
   ]
 }

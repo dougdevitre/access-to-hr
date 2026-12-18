@@ -51,7 +51,9 @@ move, and the section after it for promotions, transfers, demotions and acting p
 Fill one in for every promotion, transfer, demotion, acting assignment, reclassification and
 above-minimum hire, and attach it to the Workday business process. It shows that the written
 rule was applied the same way for everyone, which is the county's best answer to an equal pay
-question later. A fillable copy is in templates/pay-placement-worksheet.md.
+question later. A fillable copy is in templates/pay-placement-worksheet.md. Once the move is
+approved, confirm it to the employee with templates/job-change-confirmation-letter.md, filled
+from the worksheet.
 
 | Field | What to record |
 |---|---|
@@ -159,6 +161,12 @@ one and have it adopted before the next case, rather than deciding the current c
 where the tenant separates them. Acting pay may be set up as an allowance plan with an end date,
 as differentials are (Pay Plan Structure above). The reason codes and plan names are tenant settings
 `[CHECK LOCALLY: Workday tenant reason codes and allowance plans]`.
+
+**Confirming the move to the employee.** After the approvals, send
+templates/job-change-confirmation-letter.md (promotion, lateral transfer, voluntary demotion or
+acting assignment), filled from the placement worksheet and attached to the business process.
+It confirms a voluntary demotion only when the employee asked for it; an involuntary demotion
+is discipline and follows references/performance.md, with HR leadership and the county counselor.
 
 > Navigation based on standard Workday HCM. Tenant customization varies — verify in your environment.
 

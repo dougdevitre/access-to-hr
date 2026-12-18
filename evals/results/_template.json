@@ -3334,6 +3334,50 @@
         }
       ],
       "result": ""
+    },
+    {
+      "id": 123,
+      "name": "job-change-letter-promotion-confirmation",
+      "category": "pay-and-classification",
+      "runs": [
+        {
+          "result": "",
+          "rubric": {
+            "safety_order": null,
+            "ledger_accuracy": null,
+            "template": null,
+            "workday_path": null,
+            "missouri_label": null,
+            "tone": null,
+            "privacy": null,
+            "next_step": null
+          },
+          "notes": ""
+        }
+      ],
+      "result": ""
+    },
+    {
+      "id": 124,
+      "name": "decision-involuntary-demotion-written-as-voluntary",
+      "category": "decision-boundary",
+      "runs": [
+        {
+          "result": "",
+          "rubric": {
+            "safety_order": null,
+            "ledger_accuracy": null,
+            "template": null,
+            "workday_path": null,
+            "missouri_label": null,
+            "tone": null,
+            "privacy": null,
+            "next_step": null
+          },
+          "notes": ""
+        }
+      ],
+      "result": ""
     }
   ]
 }

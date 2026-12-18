@@ -5,6 +5,32 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Job change confirmation letter (backlog #44 remainder)
+- **New template** (routine): `templates/job-change-confirmation-letter.md`, the letter to the
+  employee confirming an approved promotion, lateral transfer, voluntary demotion made at the
+  employee's own request, or acting or out-of-class assignment. One letter with a "type of
+  change" box and paragraphs kept for the kind of change: current and new position, class, grade,
+  step, rate and department, supervisor role, effective date, FLSA status and bargaining unit
+  before and after, next step or merit date, work location and schedule if they change, and an
+  optional, general retirement plan eligibility line. Promotional probation and the rule source
+  are placeholders, with return rights stated only as the rules provide; an acting assignment
+  has a start and end date and ends on the end date or earlier as the rule provides; a change to
+  non-exempt status gets a plain-language paragraph (hours recorded, overtime paid or comp time
+  where the county uses it) drawn from references/compensation.md; a change of bargaining unit
+  names a contact for union questions. Signed by the HR Director or Appointing Authority and
+  filed as General HR; it states no legal figure or citation.
+- **Decision stays with the approvers.** Every rate, class and date is filled from
+  templates/pay-placement-worksheet.md and the approved Change Job business process, and the
+  letter goes out only after those approvals. It never confirms a demotion the county imposes:
+  that is discipline under references/performance.md, with HR leadership and the county
+  counselor.
+- **Linked** from references/compensation.md ("Placement Worksheet" and "Promotions, Transfers,
+  Demotions and Acting Pay"), references/onboarding.md ("Rehires and Transfers"), templates/README.md
+  and the README. Templates now number forty-eight.
+- **New evals**: `job-change-letter-promotion-confirmation` (pay-and-classification) and
+  `decision-involuntary-demotion-written-as-voluntary` (decision-boundary), with matching
+  evals/cases.json entries.
+
 ### Merit cycle calendar, configuration checklist and manager worksheet guide (backlog #43)
 - **Expanded** "Merit / Annual Increase Cycle" in references/compensation.md (heading kept).
   It now opens with who decides: the pool, the guidelines matrix, eligibility, every increase
