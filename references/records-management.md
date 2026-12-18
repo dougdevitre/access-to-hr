@@ -131,7 +131,7 @@ the records is subject to:
 
 | Hold | Who to ask | Notes |
 |---|---|---|
-| Litigation hold (pending or reasonably anticipated lawsuit, claim or demand letter) | County counselor | Overrides every retention period. Includes Workday data, email, texts and paper |
+| Litigation hold (pending or reasonably anticipated lawsuit, claim or demand letter) | County counselor | Overrides every retention period. Includes Workday data, email, texts and paper. Check the hold log ("Step 2: Litigation Hold" in the Audit Response Playbook) |
 | Filed charge or agency action (EEOC, state human rights agency, DOL, OSHA or State Plan, ICE) | County counselor | A charge extends the Title VII period "until final disposition of the charge or the action" (29 CFR 1602.31); when an EEOC enforcement action is commenced under the ADEA, the EEOC requires the employer to keep the related records until final disposition (29 CFR 1627.3(b)(3)) |
 | Audit (state auditor, federal grant, IRS, DOL, insurer or carrier) | Finance, county counselor | Keep everything the audit period or request covers |
 | Open records request (any status short of closed) | Records custodian | Hold the records until the request is closed (recommended practice; Missouri: see the RSMo 610.027.1 note in "Missouri Sunshine Law and destruction" above) |
@@ -375,10 +375,118 @@ When a government agency (EEOC, DOL, ICE, DWC, IRS) contacts the county:
 - Note the response deadline on the cover letter
 
 ### Step 2: Litigation Hold (If Investigation or Lawsuit)
+
+**HR prepares; the county counselor issues and lifts the hold.** Whether a hold is needed, what
+it covers, who receives it and when it ends are the county counselor's decisions. This skill
+never decides any of them; it explains the steps HR takes once the county counselor has decided.
+
 - County counselor issues a legal hold notice
 - HR freezes deletion of all relevant Workday records
 - Notify IT: no routine data purging of affected records
 - Preserve: emails, Workday data, physical files, relevant to the matter
+
+#### Same day, once the county counselor decides to issue a hold
+
+1. **Draft the notice** from `templates/litigation-hold-notice.md`: a matter reference with no
+   names, the date range, the subjects, the record types (Workday business processes, email,
+   texts and messages on county devices and county-business messages on personal devices,
+   investigation folders, paper), the instruction to stop routine deletion, the acknowledgment
+   form, and the county counselor's office as the contact, by role. The county counselor
+   reviews, signs and issues it.
+2. **List the likely custodians** by position title for the county counselor: the people
+   involved, their supervisors and department heads, HR staff and the investigator, payroll,
+   and the HRIS and IT contacts who run purge and deletion jobs.
+3. **Run the Workday preservation checklist** below with the HRIS administrator, and give IT
+   its list the same day.
+4. **Open the hold log** (fields below).
+
+#### Workday preservation checklist
+
+Sending a notice does not stop an automated job. Work through each item with the HRIS
+administrator and record what was paused, by whom and when. Tenants differ, so this skill
+does not name the tasks or jobs `[CHECK LOCALLY: the purge, scrub, archiving and integration
+jobs configured in your tenant, the security domain that controls each, and who can pause
+them]`.
+
+- [ ] **Candidate or applicant data purge or scrub jobs.** Pause any scheduled purge or scrub of
+      candidate, applicant or requisition data that the hold covers (references/recruiting.md,
+      "Records and EEO"; references/system-administration.md, "Data Retention and Purge").
+- [ ] **Scheduled purges of terminated-worker data and documents.** Pause them for covered
+      workers, and keep terminated workers' documents (offer letters, discipline, investigation
+      and other document categories) in place.
+- [ ] **Integration or archiving jobs that delete.** Ask which outbound integrations, archiving
+      jobs or vendor feeds delete or overwrite data after they run, and pause or exclude covered
+      records. Copies held by vendors (payroll, carriers, I-9 or background check vendors) need
+      their own preservation request, through the county counselor.
+- [ ] **Retention or purge configuration.** Record the current settings before anything is
+      changed, and change nothing that would shorten retention while the hold is in place.
+- [ ] **Business process history and attachments.** Business processes, their comments and
+      attachments, and the audit trail stay in place; no one edits, cancels or rescinds a covered
+      business process to "clean it up" (see "Workday Audit Trail Features" below).
+- [ ] **Saved report output.** Reports already run and saved to drives or email are records too;
+      tell their owners they are covered.
+- [ ] **IT, outside Workday.** Email retention and auto-delete, mailbox and account deletion for
+      departing employees, chat and collaboration retention, phone resets, shared-drive clean-ups
+      and backup rotation `[CHECK LOCALLY: IT's preservation steps and who approves them]`.
+
+#### Hold log
+
+The hold log is the source for the "Litigation hold compliance" KPI below. Keep one row per hold,
+with a list of recipients under it, in the Confidential — Investigation category or the county
+counselor's file. Use the matter reference and position titles, not names, in any summary.
+
+| Field | What to enter |
+|---|---|
+| Matter reference | LH-[YEAR]-[SEQUENCE] or the county counselor's own convention `[CHECK LOCALLY: matter-numbering convention]` |
+| Issued by and date issued | The county counselor's role and the date the notice went out |
+| Scope | Date range and subjects, as the notice states them |
+| Recipients | Each recipient by position title, and the date the notice was sent to each |
+| Acknowledgments received | Date each acknowledgment came back; follow-up date for any missing |
+| Workday and IT steps | Each checklist item: what was paused, by whom (role) and when |
+| Reminders | Date of each reminder and who it went to |
+| Custodians added or leaving | Date, position title, and the step taken (notice sent; records preserved before an account was disabled or deleted) |
+| Release date | Date of the county counselor's written release, and the date the release notice went out |
+| Jobs restored | What was turned back on after the release, by whom and when |
+
+#### While the hold is in place
+
+- **Reminders.** Send reminders on the schedule the county counselor sets, and log each one.
+  A reminder does not change the hold.
+- **New custodians.** When someone new is identified, or a new person takes over a recipient's
+  position, ask the county counselor whether to send the notice, and log it.
+- **Departing custodians.** Before a recipient leaves, moves to another position or goes on
+  extended leave, tell the county counselor and preserve their mailbox, drives, county phone and
+  Workday documents before any account is disabled or deleted (references/offboarding-separation.md,
+  the access removal steps).
+- **Personal devices.** The notice asks recipients to keep county-business texts and messages on
+  personal phones and accounts and not to delete them. HR does not take, search or copy anyone's
+  personal device or account; whether and how those messages are collected is the county
+  counselor's call.
+- **Records requests.** A request that touches a held matter goes to the county counselor the
+  same day, and the hold still applies while the request is open (references/open-records-requests.md,
+  section 9). **Missouri only:** for a Sunshine Law request during a hold, follow section 9 and
+  the Missouri playbook in the same file.
+- **Destruction batches.** A hold suspends destruction under the retention schedule for the
+  records it covers: pull them out of any batch ("Step 1: Check for Holds" in "Destroying Records
+  at the End of Retention"). **Missouri only:** records are destroyed only as the State and Local
+  Records Law and the local records schedule allow ("Missouri-Specific Retention" above), and a
+  hold keeps covered records out of that process until it is released.
+
+#### Release (only on the county counselor's written release)
+
+1. **Confirm the release is in writing** from the county counselor, and file it with the hold
+   log. If anyone asks HR (or the skill) whether a hold can end, send the question to the county
+   counselor; HR does not decide it.
+2. **Check for other holds.** The same records may be covered by another matter, an audit or an
+   open records request ("Step 1: Check for Holds").
+3. **Send the release notice** from `templates/litigation-hold-release-notice.md` to everyone who
+   received the hold, and record the date in the hold log.
+4. **Restore paused jobs** (Workday purge, scrub, archiving and integration jobs; IT auto-delete)
+   only when the county counselor and the records officer confirm, and log what was restored.
+5. **Resume the normal schedule.** Records whose retention period ran during the hold are not
+   deleted at once or by individuals: they go through "Destroying Records at the End of
+   Retention" (hold check, approval, destruction log). If anything should be kept longer, ask the
+   county counselor and the records officer.
 
 ### Step 3: Records Pull from Workday
 - Work with IT/HRIS to pull requested data
@@ -428,7 +536,7 @@ Workday maintains a complete transaction history that is valuable in audits and 
 | Documents uploaded with correct security category | 100% (spot check quarterly) | Workday document audit |
 | Records retention schedule reviewed | Annually | HR admin log |
 | Response to EEOC charge within deadline | 100% | HR/Legal log |
-| Litigation hold compliance | 100% when issued | Legal hold log |
+| Litigation hold compliance: acknowledgments received ÷ recipients for each open hold, with reminders and any release date recorded | 100% by the acknowledgment due date | Legal hold log ("Hold log" in the Audit Response Playbook, Step 2) |
 | Personnel file completeness (required documents present) | >98% | Annual file audit |
 
 ---

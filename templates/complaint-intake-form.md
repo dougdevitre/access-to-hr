@@ -205,7 +205,9 @@ Records requests touching this matter go to: [COUNTY COUNSELOR ROLE], the same d
   through the accommodation process, never on this form.
 - **Litigation hold.** The county counselor decides whether a hold is issued
   (references/records-management.md, "Step 2: Litigation Hold" in the Audit Response
-  Playbook, and "Step 1: Check for Holds").
+  Playbook, and "Step 1: Check for Holds"). If one is issued, HR prepares the notice and
+  acknowledgment from `templates/litigation-hold-notice.md`, runs the Workday preservation
+  checklist the same day and records the hold's matter reference in section 8's result.
 - **Records requests.** A request that touches the complaint goes to the county counselor the
   same day (references/open-records-requests.md, section 9). What may be closed is the county
   counselor's call; for a Missouri county, also states/missouri.md and the Documentation note

@@ -100,6 +100,8 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/investigation-closeout-respondent.md` | routine | No |
 | `templates/complaint-intake-form.md` | routine | No |
 | `templates/complaint-intake-supervisor-forward.md` | routine | No |
+| `templates/litigation-hold-notice.md` | routine | No |
+| `templates/litigation-hold-release-notice.md` | routine | No |
 
 The six `accommodation-*` templates are the accommodation kit behind the Interactive Process
 Steps in references/employee-relations.md: the request acknowledgment (variants for a
@@ -181,6 +183,26 @@ process, not findings. `templates/complaint-intake-supervisor-forward.md` is a s
 and message for a supervisor who hears a complaint: safety first, don't investigate, don't
 promise confidentiality beyond county policy, forward it to HR the same day and make sure
 retaliation does not happen. Neither states a legal figure or citation; both are filed in the
+Confidential — Investigation category.
+
+The two `litigation-hold-*` templates follow "Step 2: Litigation Hold" in the Audit Response
+Playbook of references/records-management.md. **HR prepares them; the county counselor
+decides whether a hold is needed, issues it and is the only one who lifts it.** Neither
+template, and nothing the skill says, decides whether a hold is required or when it ends.
+`templates/litigation-hold-notice.md` is the notice and acknowledgment: a matter reference with
+no names (LH-[YEAR]-[SEQUENCE] or the county counselor's convention), the date range and
+subjects, the record types (Workday business processes, email, texts and messages on county
+devices, county-business messages on personal devices, investigation folders, paper), the
+instruction to stop routine deletion, the county counselor's office as the contact by role, and
+an acknowledgment form each recipient returns. It asks recipients to keep messages on personal
+devices; it never tells HR to take or search a personal device, because collection is the
+county counselor's call. `templates/litigation-hold-release-notice.md` is sent only after the
+county counselor's written release: other holds may still apply, normal handling resumes under
+the retention schedule, and records past their retention period go through the normal
+destruction process, not individual deletion. The Workday preservation checklist, the hold log
+(the source for the "Litigation hold compliance" KPI), reminders, new and departing custodians
+and the release step are in references/records-management.md. Both carry the counsel-review
+line even though they are routine, state no legal figure or citation, and are filed in the
 Confidential — Investigation category.
 
 ## KPI dictionary (data template)

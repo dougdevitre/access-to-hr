@@ -16,21 +16,21 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-203 items.
+220 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
-| OPEN QUESTION | 56 | County counselor |
+| OPEN QUESTION | 66 | County counselor |
 | VERIFY | 36 | Counsel or HR (source check) |
-| CHECK LOCALLY | 111 | County HR / policy owner |
+| CHECK LOCALLY | 118 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | Missouri (MO) | 47 | 11 | 0 | 58 |
 | Federal (US) | 5 | 9 | 0 | 14 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 111 | 111 |
-| Jurisdiction unclear | 3 | 5 | 0 | 8 |
+| County policy | 0 | 0 | 118 | 118 |
+| Jurisdiction unclear | 13 | 5 | 0 | 18 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
@@ -56,7 +56,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/open-records-requests.md](../references/open-records-requests.md) | 4 | 0 | 2 | 6 |
 | [references/privacy-and-redaction.md](../references/privacy-and-redaction.md) | 1 | 0 | 0 | 1 |
 | [references/public-safety-hr.md](../references/public-safety-hr.md) | 3 | 6 | 1 | 10 |
-| [references/records-management.md](../references/records-management.md) | 1 | 6 | 7 | 14 |
+| [references/records-management.md](../references/records-management.md) | 3 | 6 | 10 | 19 |
 | [references/recruiting.md](../references/recruiting.md) | 5 | 0 | 2 | 7 |
 | [references/report-catalog.md](../references/report-catalog.md) | 2 | 0 | 22 | 24 |
 | [references/seasonal-temp-workforce.md](../references/seasonal-temp-workforce.md) | 2 | 1 | 0 | 3 |
@@ -66,6 +66,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/workers-compensation.md](../references/workers-compensation.md) | 0 | 1 | 1 | 2 |
 | [states/kansas.md](../states/kansas.md) | 1 | 11 | 0 | 12 |
 | [states/missouri.md](../states/missouri.md) | 9 | 0 | 0 | 9 |
+| [templates/README.md](../templates/README.md) | 2 | 0 | 0 | 2 |
 | [templates/board-memo-new-classification.md](../templates/board-memo-new-classification.md) | 0 | 0 | 1 | 1 |
 | [templates/board-memo-new-position.md](../templates/board-memo-new-position.md) | 0 | 0 | 1 | 1 |
 | [templates/board-memo-pay-plan-amendment.md](../templates/board-memo-pay-plan-amendment.md) | 0 | 0 | 1 | 1 |
@@ -73,6 +74,8 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [templates/complaint-intake-form.md](../templates/complaint-intake-form.md) | 1 | 0 | 2 | 3 |
 | [templates/investigation-interview-outlines.md](../templates/investigation-interview-outlines.md) | 1 | 0 | 0 | 1 |
 | [templates/investigation-plan.md](../templates/investigation-plan.md) | 1 | 0 | 0 | 1 |
+| [templates/litigation-hold-notice.md](../templates/litigation-hold-notice.md) | 5 | 0 | 3 | 8 |
+| [templates/litigation-hold-release-notice.md](../templates/litigation-hold-release-notice.md) | 1 | 0 | 1 | 2 |
 | [templates/pay-placement-worksheet.md](../templates/pay-placement-worksheet.md) | 0 | 0 | 1 | 1 |
 | [templates/reclassification-analysis-memo.md](../templates/reclassification-analysis-memo.md) | 1 | 0 | 1 | 2 |
 | [templates/records-request-partially-closed.md](../templates/records-request-partially-closed.md) | 2 | 0 | 0 | 2 |
@@ -89,9 +92,9 @@ and is not listed. Sentences each phrase matched (a sentence can match more than
 | unclear whether / the text (statute, law) is unclear | 1 |
 | does not say (expressly) whether / does not expressly address | 6 |
 | open (legal) question | 0 |
-| (county) counselor decides / counsel decides | 18 |
-| the county counselor's call / position / view | 6 |
-| ask (or confirm with) the county counselor whether | 4 |
+| (county) counselor decides / counsel decides | 23 |
+| the county counselor's call / position / view | 9 |
+| ask (or confirm with) the county counselor whether | 6 |
 | a question (questions) for the county counselor / county counsel | 19 |
 
 ## Recommended review order
@@ -129,7 +132,7 @@ items.csv is sorted in this order.
 
 ## Items
 
-### OPEN QUESTION (56)
+### OPEN QUESTION (66)
 
 #### OPEN QUESTION — Missouri (MO) (47)
 
@@ -143,7 +146,7 @@ items.csv is sorted in this order.
 
 **Complaint intake form — Notes for HR**
 
-- `Q-a7cdfb122b` [templates/complaint-intake-form.md:210](../templates/complaint-intake-form.md#L210) — What may be closed is the county counselor's call; for a Missouri county, also states/missouri.md and the Documentation note in references/employee-relations.md.
+- `Q-a7cdfb122b` [templates/complaint-intake-form.md:212](../templates/complaint-intake-form.md#L212) — What may be closed is the county counselor's call; for a Missouri county, also states/missouri.md and the Documentation note in references/employee-relations.md.
 
 **Emergency management hr — Voluntary Emergency Response Leave**
 
@@ -163,7 +166,7 @@ items.csv is sorted in this order.
 
 **Investigation plan — Notes for HR**
 
-- `Q-9e95b8328f` [templates/investigation-plan.md:167](../templates/investigation-plan.md#L167) — What may be closed if a records request asks for the file is the county counselor's call (references/open-records-requests.md, section 9; for a Missouri county, also states/missouri.md and the Documentation note in references/employee-relations.md).
+- `Q-9e95b8328f` [templates/investigation-plan.md:169](../templates/investigation-plan.md#L169) — What may be closed if a records request asks for the file is the county counselor's call (references/open-records-requests.md, section 9; for a Missouri county, also states/missouri.md and the Documentation note in references/employee-relations.md).
 
 **Labor relations — Governing Law**
 
@@ -313,7 +316,22 @@ items.csv is sorted in this order.
 
 - `Q-e5447e5f4f` [states/kansas.md:13](../states/kansas.md#L13) — Many Kansas employment statutes don't say whether "employer" includes a county; where the text is unclear, this file says so and routes the question to the county counselor or county attorney.
 
-#### OPEN QUESTION — Jurisdiction unclear (3)
+#### OPEN QUESTION — Jurisdiction unclear (13)
+
+**Litigation hold notice — Litigation Hold Notice and Acknowledgment**
+
+- `Q-308b120065` [templates/litigation-hold-notice.md:3](../templates/litigation-hold-notice.md#L3) — Draft for HR or counsel review — not legal advice. HR prepares this draft; the county counselor decides whether a hold is needed, sets its scope and date range, issues the notice and is the only one who lifts it.
+
+**Litigation hold notice — Notes for HR**
+
+- `Q-d96a860f02` [templates/litigation-hold-notice.md:149](../templates/litigation-hold-notice.md#L149) — Who decides. The county counselor decides whether a hold is needed, what it covers, who receives it and when it ends.
+- `Q-c5d6e38571` [templates/litigation-hold-notice.md:158](../templates/litigation-hold-notice.md#L158) — The "Subjects" line describes topics, positions, processes and dates, not people; the county counselor decides how specific it needs to be.
+- `Q-2e663cbe73` [templates/litigation-hold-notice.md:181](../templates/litigation-hold-notice.md#L181) — Whether and how those messages are collected is the county counselor's decision.
+- `Q-9cb95d5114` [templates/litigation-hold-notice.md:188](../templates/litigation-hold-notice.md#L188) — New and departing custodians. When someone new is identified, or a new person takes over a recipient's position, ask the county counselor whether to send the notice and log it.
+
+**Litigation hold release notice — Notes for HR**
+
+- `Q-06c32465b7` [templates/litigation-hold-release-notice.md:58](../templates/litigation-hold-release-notice.md#L58) — If anyone asks HR, or the skill, whether a hold can now be lifted (the case settled, the charge was closed, time has passed), the answer is that the county counselor decides; send the question there (references/response-templates.md, "Decision Belongs to Leadership").
 
 **Mandated reporters — The field**
 
@@ -323,9 +341,19 @@ items.csv is sorted in this order.
 
 - `Q-488b4cc9fb` [references/open-records-requests.md:95](../references/open-records-requests.md#L95) — The county counselor decides how a format request applies.
 
+**README — The starter set**
+
+- `Q-9d85f2b844` [templates/README.md:189](../templates/README.md#L189) — HR prepares them; the county counselor decides whether a hold is needed, issues it and is the only one who lifts it. Neither template, and nothing the skill says, decides whether a hold is required or when it ends.
+- `Q-e3bf86e757` [templates/README.md:197](../templates/README.md#L197) — It asks recipients to keep messages on personal devices; it never tells HR to take or search a personal device, because collection is the county counselor's call.
+
 **Reclassification analysis memo — Notes for HR**
 
 - `Q-16ca222a1e` [templates/reclassification-analysis-memo.md:149](../templates/reclassification-analysis-memo.md#L149) — It may be a public record once it supports a board action; ask the county counselor whether it is open or closed under your state's records law.
+
+**Records management — While the hold is in place**
+
+- `Q-f8a614cd1a` [references/records-management.md:455](../references/records-management.md#L455) — New custodians. When someone new is identified, or a new person takes over a recipient's position, ask the county counselor whether to send the notice, and log it.
+- `Q-c083695f46` [references/records-management.md:462](../references/records-management.md#L462) — HR does not take, search or copy anyone's personal device or account; whether and how those messages are collected is the county counselor's call.
 
 ### VERIFY (36)
 
@@ -469,9 +497,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (111)
+### CHECK LOCALLY (118)
 
-#### CHECK LOCALLY — County policy (111)
+#### CHECK LOCALLY — County policy (118)
 
 **Benefits — Benefits Data Privacy**
 
@@ -647,6 +675,16 @@ items.csv is sorted in this order.
 - `L-b2bf7cb732` [references/leave-absence.md:116](../references/leave-absence.md#L116) — the leave of absence business process name, the step type that creates an HR to-do, and the HR leave security group
 - `L-5f164f2ec2` [references/leave-absence.md:126](../references/leave-absence.md#L126) — whether the to-do's due date can count business days on the county's holiday calendar, or needs a calculated field
 
+**Litigation hold notice — Notes for HR**
+
+- `L-9520add434` [templates/litigation-hold-notice.md:157](../templates/litigation-hold-notice.md#L157) — the county counselor's matter-numbering convention, if any, and who assigns it.
+- `L-6be23b3020` [templates/litigation-hold-notice.md:177](../templates/litigation-hold-notice.md#L177) — the purge, scrub, archiving and integration jobs in your tenant, and who can pause them.
+- `L-c946bb0646` [templates/litigation-hold-notice.md:186](../templates/litigation-hold-notice.md#L186) — the reminder schedule the county counselor wants, and who sends the reminders.
+
+**Litigation hold release notice — Notes for HR**
+
+- `L-723eae7a79` [templates/litigation-hold-release-notice.md:67](../templates/litigation-hold-release-notice.md#L67) — who in IT and HRIS restores each paused job, and who confirms it.
+
 **Mandated reporters — Counties Outside Missouri**
 
 - `L-ccd3627449` [references/mandated-reporters.md:205](../references/mandated-reporters.md#L205) — the state's reporter list and approved training
@@ -701,6 +739,10 @@ items.csv is sorted in this order.
 
 - `L-46be01f858` [references/records-management.md:120](../references/records-management.md#L120) — your state's local records law, retention schedule and destruction approval process
 
+**Records management — Hold log**
+
+- `L-a20415f730` [references/records-management.md:440](../references/records-management.md#L440) — matter-numbering convention
+
 **Records management — Retention Periods and Their Basis**
 
 - `L-ca7d46536f` [references/records-management.md:54](../references/records-management.md#L54) — the grievance article of each union contract
@@ -716,6 +758,11 @@ items.csv is sorted in this order.
 **Records management — Step 4: Destroy Securely**
 
 - `L-eac2052ddf` [references/records-management.md:184](../references/records-management.md#L184) — backup rotation and IT media sanitization standard
+
+**Records management — Workday preservation checklist**
+
+- `L-8837078139` [references/records-management.md:407](../references/records-management.md#L407) — the purge, scrub, archiving and integration jobs configured in your tenant, the security domain that controls each, and who can pause them
+- `L-d9172137f3` [references/records-management.md:430](../references/records-management.md#L430) — IT's preservation steps and who approves them
 
 **Records management — Workday: What It Can and Cannot Purge**
 

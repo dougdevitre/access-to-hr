@@ -91,13 +91,17 @@ and `type` = OPEN QUESTION.
 
 ## Not for you
 
-- **CHECK LOCALLY (111 items).** These depend on the county's own policy, MOU, plan document
+- **CHECK LOCALLY (118 items).** These depend on the county's own policy, MOU, plan document
   or Workday setup. County HR closes them.
 - **Missouri sources that need a person with a browser.** The Secretary of State's rules and
   records schedules (11 CSR 75, 8 CSR 10-3.070, county retention schedules), the DSS
   mandated-reporter course page, and the Ethics Commission site. They are listed with steps in
   [facts/needs-human-check.md](../facts/needs-human-check.md).
 - **Kansas items (12).** Only relevant if the county is in Kansas.
+- **Open questions marked `unclear` (13 items).** Most are in the litigation-hold templates
+  and records-management. They say the county counselor decides whether a hold is needed,
+  who receives it and when it is lifted. They describe your role when a case comes up, so no
+  position is needed before the pilot.
 
 ## How to record a decision
 
