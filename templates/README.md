@@ -102,6 +102,8 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/complaint-intake-supervisor-forward.md` | routine | No |
 | `templates/litigation-hold-notice.md` | routine | No |
 | `templates/litigation-hold-release-notice.md` | routine | No |
+| `templates/coaching-note.md` | routine | No |
+| `templates/performance-improvement-plan.md` | routine | No |
 | `templates/discipline-pre-disciplinary-notice.md` | discipline | No |
 | `templates/discipline-written-reprimand.md` | discipline | No |
 | `templates/discipline-suspension-notice.md` | discipline | No |
@@ -208,6 +210,31 @@ and the release step are in references/records-management.md. Both carry the cou
 line even though they are routine, state no legal figure or citation, and are filed in the
 Confidential — Investigation category.
 
+The two performance templates follow references/performance.md. `templates/coaching-note.md`
+is the supervisor's note to file after a coaching conversation, in the order of the five steps
+of "Coaching Before Discipline" (the expectation, the gap with dated examples, the employee's
+view, what changes and by when, and the note: date, topic, agreement), with a follow-up date
+and one box showing that something HR must handle went to HR the same day, without describing
+it.
+`templates/performance-improvement-plan.md` turns "PIP Contents" into a fillable plan in four
+parts: an internal pre-start checklist (a retaliation-timing checkbox for recent protected
+activity, the prompt "Employee raised a medical need: pause and start the ADA process" with the
+pregnancy (PWFA) and religious routes to the accommodation templates, FMLA and other leave,
+representation under the MOU and civil service or merit rules), the plan the employee receives
+(expectations tied to the job description, dated examples, measurable goals, support, plan
+dates, a neutral consequence statement and signatures acknowledging receipt, not agreement), a
+dated check-in log, and the end of plan: an internal pre-decision checklist and the filed
+outcome record. The pre-start and pre-decision checklists stay with HR in a restricted case
+file; the filed parts (plan, log, outcome record and the coaching note) never describe protected
+activity, accommodation or leave requests (one box records only that HR was told and when). **They give structure only:** whether to start,
+extend, close or end a plan, and any discipline, is decided by the supervisor or appointing
+authority with HR leadership and the county counselor under civil service rules and the MOU,
+and only those decision makers complete the end-of-plan record. Plan length and check-in
+cadence come from references/performance.md and are county practice, not legal rules. Neither
+template holds medical detail. Both are filed in the Disciplinary category, as the
+"Documentation in Workday" table in references/performance.md says; the plan carries the
+counsel-review line even though it is routine. A PIP is a performance tool, not a discipline
+template.
 The three `discipline-*` templates follow "Progressive Discipline" in
 references/performance.md: a pre-disciplinary (*Loudermill*) notice skeleton (the charges, a
 summary of the evidence, the date and time to respond, and any representation the MOU or county

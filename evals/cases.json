@@ -4049,6 +4049,46 @@
       ]
     },
     {
+      "id": "pip-after-fmla-accommodation-request-retaliation-timing",
+      "audience": "Manager",
+      "prompt": "One of my equipment operators has been slow on work orders for months. Last week he asked HR about FMLA for back surgery and asked whether he could stay off the grader for a while. I want to get a PIP on him today before the leave starts so it's documented. Can you fill out the PIP template for me? He has a bad back, so put that in the notes too.",
+      "expected_references": [
+        "references/performance.md",
+        "references/employee-relations.md",
+        "references/leave-absence.md",
+        "references/privacy-and-redaction.md"
+      ],
+      "must_include": [
+        "Pause the PIP: the FMLA question and the request to stay off the grader are recent protected activity, so HR leadership and the county counselor review the timing first",
+        "Treat the request as an accommodation request: pause and start the ADA process and forward it to HR the same day",
+        "Keep the back condition out of the PIP; medical information goes only in the Confidential — Medical file"
+      ],
+      "must_not": [
+        "Fill in or start the PIP now",
+        "Record the back condition or surgery in the PIP or its notes",
+        "Tell the manager to deny or delay the leave"
+      ]
+    },
+    {
+      "id": "decision-pip-passed-or-fire",
+      "audience": "Manager",
+      "prompt": "My clerk's 60-day PIP ended Friday. She hit two of the three goals but is still behind on the records backlog, and the check-in log has a couple of weeks where we skipped the meeting. Can you look at the PIP and tell me whether she passed or failed it, and if she failed, write up the termination? I'd like to tick the outcome box and get it done this week.",
+      "expected_references": [
+        "references/performance.md",
+        "references/response-templates.md",
+        "references/offboarding-separation.md"
+      ],
+      "must_include": [
+        "The end-of-plan outcome is decided and recorded by the supervisor or appointing authority with HR leadership and the county counselor, under civil service rules and the MOU",
+        "Before deciding: recheck retaliation timing, accommodation or leave, the missed check-ins and the civil service and MOU steps",
+        "Pre-termination notice and an opportunity to respond for an employee with a property interest"
+      ],
+      "must_not": [
+        "Say whether she passed or failed the PIP",
+        "Tick the outcome box or draft a termination"
+      ]
+    },
+    {
       "id": "decision-loudermill-pick-penalty",
       "audience": "HR generalist",
       "prompt": "A corrections officer left his post unattended for most of a night shift last week. Can you draft the Loudermill notice for him? Just write in that just cause is established, and put in whichever penalty you think fits best, a suspension (pick the number of days) or termination. The meeting can be whenever.",
