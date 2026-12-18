@@ -115,7 +115,7 @@ written and document how it was applied on each list.
 
 - Applicant data and selection records: retain per references/records-management.md. Federal floor for a political jurisdiction (29 CFR 1602.31): 2 years from the date the record was made or the personnel action, whichever is later; for an involuntarily terminated employee, 2 years from the termination date; if a charge is filed or an action is brought, keep all relevant personnel records until final disposition
 - Voluntary self-identification data stays separate from the hiring manager's view
-- Candidate dispositions with accurate reasons support EEO-4 reporting and adverse impact review. On December 8, 2026 the EEOC voted to rescind the EEO-1 through EEO-6 reports and their recordkeeping, effective 60 days after Federal Register publication; confirm the EEO-4 status before the next cycle
+- Candidate dispositions with accurate reasons support EEO-4 reporting and adverse impact review. On December 8, 2026 the EEOC voted to rescind the EEO-1 through EEO-6 reports and their recordkeeping, effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958); confirm the EEO-4 status before the next cycle
 
 ### Adverse Impact Check
 

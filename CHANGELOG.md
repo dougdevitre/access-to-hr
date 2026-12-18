@@ -5,6 +5,21 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Event-driven fact checks (EEO-4 date, POST CLEE rollover, UGESP status)
+- **EEO-4 rescission now has a date.** The EEOC's final rule removing the EEO-1 to EEO-6 reports was published Dec. 11, 2026 (91 FR 81958, FR Doc. 2026-25183) and states "This final rule is effective February 9, 2027." Every place that said "effective 60 days after Federal Register publication" now gives that date: SKILL.md, compliance, dei-pay-equity, hr-communications, hr-director-playbook and recruiting. Seven EEO-4 facts were re-read against the Federal Register text on govinfo.gov, and their recheck date moved to 2027-02-10. That is when the "until the rule takes effect" wording and the 29 CFR 1602.30 / 1602.32 statements need revising.
+- **Missouri POST continuing education (CLEE).** POST had not posted 2027 requirements as of 2026-12-18. public-safety-hr now labels the 24-hour figures as the most recent period POST has published (2026). It notes that RSMo 590.050.1 does not itself set the annual hour total. It adds POST's March 15, 2027 deadline to show 2026 compliance, after which a license may be made inactive at the Director's discretion. It keeps the statutory trafficking hours that begin in 2027. The rule text (11 CSR 75-15) was not read because its host is blocked. Recheck 2027-02-15.
+- **UGESP rescission:** no Federal Register publication was found in the issues from Dec. 8 to 17, 2026, so the "30 days after publication" wording stays. The fact's match strings were split so each one sits on a single line.
+
+### Counsel briefing
+- **`counsel-review/BRIEFING.md`:** a short cover note (about two printed pages) for the county counselor. It covers:
+  - what has and has not been verified;
+  - the Missouri open questions (47 at this writing), grouped into the decisions behind them: whether the
+    Missouri wage statutes reach a county, Sunshine Law closure, deputy and officer
+    discipline, and the leave statutes that bar only termination, which the pilot needs
+    first;
+  - what can wait, and what is not counsel's to decide;
+  - how to record a decision.
+  The packet script does not overwrite it. The pilot and main READMEs now point to it.
 ### Litigation hold notice, Workday preservation checklist and release (backlog #40)
 - **HR prepares; the county counselor issues and lifts the hold.** Stated at the top of the
   expanded "Step 2: Litigation Hold" (Audit Response Playbook) in
@@ -77,8 +92,7 @@ see when a rule or figure changed. Dates are when the change was made in this re
 ### Conflict-marker check
 - Removed leftover merge-conflict markers from this CHANGELOG (left by the DOL source checks
   merge; no entry text was lost). New test `scripts/test/conflict-markers.test.mjs` fails CI if
-  any tracked text file contains `<<<<<<< `, `=======` or `>>>>>>> ` lines.
-
+  any tracked text file contains `<<<<<<< `, `=======` or `
 ### ADA, PWFA and religious accommodation templates and restricted tracker (backlog #21)
 - **Five new templates** (drafts for HR or counsel review, Confidential — Medical, no diagnosis
   field anywhere), reusing `templates/accommodation-meeting-invitation.md` for the meeting:
