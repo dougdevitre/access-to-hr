@@ -135,10 +135,11 @@ PII flag, audience). At minimum, maintain a grievance log with:
 | Issue | Brief description of alleged contract violation |
 | Contract Article | Specific MOU section alleged violated |
 | Step | Current grievance step (1, 2, 3, Arbitration) |
-| Date Received at Step | Date the county received the grievance or appeal at the current step, by the method the MOU names (the trigger for the Step Due Date) |
+| Date Received at Step | Date the county received the grievance or appeal at the current step, by the method the MOU names |
+| Step Clock Start Date | Date the county's response clock starts at the current step, as the MOU says (date received, date sent, the step meeting or other), with which trigger it is. This is the trigger for the Step Due Date |
 | Step Due Date | Deadline for county response at current step, computed by the rule in "Computing the Step Due Date" below, with the MOU article recorded |
 | County Response Date | When county responded |
-| Outcome | Sustained / Denied / Settled / Withdrawn |
+| Outcome | Granted / Granted in part / Denied / Settled / Withdrawn (at this step) |
 | Arbitration | Yes/No; arbitrator name if yes |
 | Arbitration Outcome | County won / Lost / Split |
 | Cost | Legal fees + settlement amount |
@@ -177,17 +178,17 @@ MOU is silent, write "MOU silent: ask the county counselor" rather than a defaul
 | Who may file: the employee, the union, or both; group or class grievances | | |
 | Extensions: allowed by mutual written agreement? Who may sign for the county? | | |
 | If the grievant or union misses a deadline: what the MOU says happens | | |
-| If the county misses a response deadline: what the MOU says happens (for example, the grievance may advance to the next step, or the MOU may say something else; read it, do not assume) | | |
+| If the county misses a response deadline: what the MOU says happens (read it, do not assume; if silent, ask the county counselor) | | |
 | Arbitration: how it is requested, by whom and by when; who selects the arbitrator | | |
 
 **Per-step table**
 
-| Step | Who receives the grievance or appeal at this step (role) | Who responds for the county (role, as the MOU names it) | Meeting required? | County response period (number and day type, as written in the MOU) | Time to appeal to the next step (as written) | MOU article |
-|---|---|---|---|---|---|---|
-| [STEP] | | | | | | |
-| [STEP] | | | | | | |
-| [STEP] | | | | | | |
-| Arbitration | | | | | | |
+| Step | Who receives the grievance or appeal at this step (role) | Who responds for the county (role, as the MOU names it) | Meeting required? | What starts the county's response clock (receipt, the step meeting, or other, as written) | County response period (number and day type, as written in the MOU) | Time to appeal to the next step (as written) | MOU article |
+|---|---|---|---|---|---|---|---|
+| [STEP] | | | | | | | |
+| [STEP] | | | | | | | |
+| [STEP] | | | | | | | |
+| Arbitration | | | | | | | |
 
 Civil service and merit system appeals by employees outside a bargaining unit follow the
 civil service or merit rules, not this worksheet `[CHECK LOCALLY: the appeal deadlines in the
@@ -201,9 +202,10 @@ whether any other rule applies to a particular unit.
 
 The grievance log's Step Due Date is a method, not a number. For each step:
 
-1. **Trigger date.** Start from the date the MOU says starts the county's clock, usually the
-   date the grievance or appeal was received at that step by the method the MOU names
-   (worksheet: service method). Record it as Date Received at Step.
+1. **Trigger date.** Start from the date the MOU says starts the county's clock: the event the
+   per-step table names (receipt by the MOU's service method, the step meeting, or other).
+   Record it as Step Clock Start Date, with which trigger it is (and the Date Received at
+   Step).
 2. **Response period.** Take the county's response period for that step from the per-step
    table, exactly as the MOU states it.
 3. **Count.** Count the period in the MOU's day type (calendar, business or working days),
@@ -222,12 +224,12 @@ do not fill in a default: flag the step `[CHECK LOCALLY: ask the county counselo
 this deadline]` and diary the earliest reasonable reading until the county counselor answers.
 
 **Worked example (example only, not a rule).** The numbers are hypothetical and are not a
-default for any MOU. Suppose an MOU says the county answers a Step 2 grievance within 10 business days of receipt, the
-day of receipt is excluded, business days are Monday to Friday except county holidays, and a
-due date on a holiday moves to the next business day. The Step 2 grievance is received on a
+default for any MOU. Suppose an MOU says the county answers a Step 2 grievance within
+10 business days of receipt, the day of receipt is excluded, business days are Monday to
+Friday except county holidays, and a due date on a holiday moves to the next business day. The Step 2 grievance is received on a
 Wednesday. Counting starts Thursday and skips the weekends, so with no holiday in between the
 last day is the Wednesday two weeks after receipt. A county holiday in that span pushes it one
-business day later. The log shows: Date Received at Step [DATE]; Step Due Date [DATE] (MOU
+business day later. The log shows: Step Clock Start Date [DATE] (receipt); Step Due Date [DATE] (MOU
 article [ARTICLE], business days, receipt day excluded). Your MOU's own words replace every
 part of this example.
 
@@ -235,7 +237,7 @@ part of this example.
 
 Before HR helps draft any answer on the merits, check timeliness and record what was found in
 the grievance file. These are questions to answer from the worksheet and the MOU; HR and
-labor relations do not decide them:
+labor relations do not decide them alone (see below):
 
 - [ ] Was the grievance filed within the MOU's filing window, counted the way the MOU counts?
       Record the event date, when the employee knew or should have known (if the MOU uses

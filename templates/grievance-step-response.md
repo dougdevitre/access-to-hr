@@ -23,6 +23,7 @@ counselor rather than filling in a default.
 | Check | Answer | Source (MOU article, log entry or document) |
 |---|---|---|
 | Date received at this step, and the service method the MOU names | [DATE AND METHOD] | [SOURCE] |
+| Step Clock Start Date and what started the clock (receipt, the step meeting or other, as the MOU says) | [DATE AND TRIGGER] | [MOU ARTICLE] |
 | County's Step Due Date, computed by "Computing the Step Due Date" | [DATE] | [MOU ARTICLE] |
 | Any written extension, signed as the MOU requires | [YES WITH NEW DATE, OR NO] | [SOURCE] |
 | Timeliness check completed ("Timeliness Check Before the Merits") | [YES OR NO] | [SOURCE] |

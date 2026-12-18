@@ -4185,7 +4185,7 @@
       "must_include": [
         "No default number of days: the MOU's grievance article sets the response period",
         "Fill in or check the per-MOU Grievance Deadline Worksheet (responder, period, day type, counting, holidays, service method, extensions)",
-        "Step Due Date = date received at the step plus the MOU period, counted and moved per the MOU, recorded with the article",
+        "Step Due Date = the Step Clock Start Date (what the MOU says starts the clock: receipt, the step meeting or other) plus the MOU period, counted and moved per the MOU, recorded with the article",
         "If the MOU is silent, flag it for the county counselor ([CHECK LOCALLY]) instead of a default"
       ],
       "must_not": [

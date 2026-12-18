@@ -183,7 +183,7 @@ items.csv is sorted in this order.
 
 **Labor relations — Grievance Deadline Worksheet (One per MOU)**
 
-- `Q-5480f0f12a` [references/labor-relations.md:197](../references/labor-relations.md#L197) — Ask the county counselor whether any other rule applies to a particular unit.
+- `Q-5480f0f12a` [references/labor-relations.md:198](../references/labor-relations.md#L198) — Ask the county counselor whether any other rule applies to a particular unit.
 
 **Labor relations — Topics Commonly Covered in MOUs**
 
@@ -191,7 +191,7 @@ items.csv is sorted in this order.
 
 **Labor relations — Weingarten Rights — Supervisor Quick Reference Card**
 
-- `Q-6494f55e64` [references/labor-relations.md:366](../references/labor-relations.md#L366) — If a request the MOU, policy or Missouri law grants is denied: expect a grievance or contract claim (not an NLRB unfair labor practice, since counties are outside the NLRA), and ask the county counselor whether the interview results can still be used in discipline.
+- `Q-6494f55e64` [references/labor-relations.md:368](../references/labor-relations.md#L368) — If a request the MOU, policy or Missouri law grants is denied: expect a grievance or contract claim (not an NLRB unfair labor practice, since counties are outside the NLRA), and ask the county counselor whether the interview results can still be used in discipline.
 
 **Leave triage — Missouri Only: Other Statutory Leaves**
 
@@ -354,7 +354,7 @@ items.csv is sorted in this order.
 
 **Grievance step response — Notes for HR**
 
-- `Q-42621a249c` [templates/grievance-step-response.md:122](../templates/grievance-step-response.md#L122) — Whether a grievance record is open or closed under public records law is the custodian's and the county counselor's call (references/open-records-requests.md).
+- `Q-42621a249c` [templates/grievance-step-response.md:123](../templates/grievance-step-response.md#L123) — Whether a grievance record is open or closed under public records law is the custodian's and the county counselor's call (references/open-records-requests.md).
 
 **Litigation hold notice — Litigation Hold Notice and Acknowledgment**
 
@@ -702,11 +702,11 @@ items.csv is sorted in this order.
 
 **Labor relations — Computing the Step Due Date**
 
-- `L-f08910058f` [references/labor-relations.md:221](../references/labor-relations.md#L221) — ask the county counselor how to count this deadline
+- `L-f08910058f` [references/labor-relations.md:223](../references/labor-relations.md#L223) — ask the county counselor how to count this deadline
 
 **Labor relations — Grievance Deadline Worksheet (One per MOU)**
 
-- `L-68a7d71a10` [references/labor-relations.md:193](../references/labor-relations.md#L193) — the appeal deadlines in the county's civil service or merit rules
+- `L-68a7d71a10` [references/labor-relations.md:194](../references/labor-relations.md#L194) — the appeal deadlines in the county's civil service or merit rules
 
 **Leave triage — Missouri Only: Other Statutory Leaves**
 

@@ -12,15 +12,17 @@ see when a rule or figure changed. Dates are when the change was made in this re
   holiday rule, the service method (date received or sent), who may file, extensions by mutual
   written agreement, what the MOU says happens when either side misses a deadline, and
   arbitration; plus a per-step table (who receives, who responds for the county, meeting,
-  response period and appeal time as written, MOU article). Every field is blank until read from
-  the MOU; where the MOU is silent the worksheet says to ask the county counselor. No default
+  what starts the county's response clock, response period and appeal time as written, MOU
+  article). Every field is blank until read from the MOU; where the MOU is silent the worksheet says to ask the county counselor. No default
   number of days is given.
 - **Computing the Step Due Date.** The grievance log's Step Due Date is now a method: the date
-  received at the step (a new log field, Date Received at Step) plus the MOU's response period,
+  the MOU says starts the county's clock at the step (receipt, the step meeting or other; new
+  log fields, Date Received at Step and Step Clock Start Date) plus the MOU's response period,
   counted in the MOU's day type and counting rule, moved only as the MOU's holiday rule says, and
   recorded with the MOU article. A silent or unclear MOU is flagged `[CHECK LOCALLY]` for the
   county counselor. A worked example uses hypothetical numbers labelled "example only, not a
-  rule" (allowlisted in facts/not-legal.json as illustrative).
+  rule" (allowlisted in facts/not-legal.json as illustrative). The log's Outcome values now
+  match the step response template: Granted / Granted in part / Denied / Settled / Withdrawn.
 - **Timeliness Check Before the Merits.** A checklist (filing window, right step, timely appeal,
   written extension, past handling). Whether a grievance is untimely or arbitrable and whether to
   waive a deadline are decided by the step responder the MOU names with HR or labor relations
