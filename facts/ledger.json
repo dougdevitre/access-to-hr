@@ -4689,7 +4689,7 @@
       "claim": "Under the Missouri Sunshine Law, names, positions, salaries and lengths of service of public employees are open; other individually identifiable personnel records, performance ratings and applicant records may be closed (RSMo 610.021(13)), and medical/health records may be closed (610.021(5)). [Corrected 2026-12-17: most HR data is open; medical, SSN and home address are generally closable/confidential (RSMo 610.021(5),(13),(14); ADA confidentiality)] [Corrected again 2026-12-17: per 610.021(13) only names, positions, salaries and lengths of service are guaranteed open, and other individually identifiable personnel records may be closed; SKILL.md no longer makes an SSN/home-address claim]",
       "value": "names, positions, salaries and lengths of service are open",
       "match": [
-        "names, positions, salaries and lengths of service are open; other individually identifiable personnel records, performance ratings and applicant records may be closed (RSMo 610.021(13)); medical and health records may be closed (610.021(5))",
+        "names, positions, salaries and lengths of service are open; other individually identifiable personnel records, performance ratings and applicant records may be closed (RSMo 610.021(13)); records of nonjudicial mental or physical health proceedings involving identifiable persons, including medical diagnosis or treatment, may be closed (610.021(5))",
         "Names, positions, salaries and length of service remain public"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.021",
@@ -12224,6 +12224,363 @@
       ],
       "recheck_on": "2027-06-16",
       "cycle": "topic-rotation"
+    },
+    {
+      "id": "fmla-spouses-same-employer-combined-12-825-120",
+      "claim": "Under 29 CFR 825.120(a)(3), spouses who are eligible for FMLA leave and are employed by the same covered employer may be limited to a combined total of 12 weeks of leave during any 12-month period for birth and care after birth, adoption or foster placement and care after placement, or care for a parent with a serious health condition; each spouse keeps the difference between what they took for those reasons and 12 weeks for other FMLA purposes. Under 825.120(a)(4), the expectant mother is entitled to FMLA leave for incapacity due to pregnancy, prenatal care, or her own serious health condition following the birth.",
+      "value": "may be limited to a combined total of 12 weeks of leave during any 12-month period",
+      "match": [
+        "Spouses who are eligible for FMLA leave and are employed by the same covered employer may be limited to a combined total of 12 weeks of leave during any 12-month period",
+        "Each spouse keeps the difference between what they took for those reasons and 12 weeks for other FMLA reasons",
+        "is listed separately (29 CFR 825.120(a)(4))",
+        "is a county policy question for the county counselor | 29 CFR 825.120(a)(3) |"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/29/825?sectionnum=120&year=mostrecent",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/leave-absence.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 825.120(a)(3), annual edition 2025-07-01, read 2026-12-18: \"Spouses who are eligible for FMLA leave and are employed by the same covered employer may be limited to a combined total of 12 weeks of leave during any 12-month period if the leave is taken for birth of the employee's son or daughter or to care for the child after birth, for placement of a son or daughter with the employee for adoption or foster care or to care for the child after placement, or to care for the employee's parent with a serious health condition. ... Where spouses both use a portion of the total 12-week FMLA leave entitlement for either the birth of a child, for placement for adoption or foster care, or to care for a parent, the spouses would each be entitled to the difference between the amount he or she has taken individually and 12 weeks for FMLA leave for other purposes.\" 825.120(a)(4): \"The expectant mother is entitled to FMLA leave for incapacity due to pregnancy, for prenatal care, or for her own serious health condition following the birth of the child.\""
+    },
+    {
+      "id": "fmla-military-caregiver-single-12-month-period-825-127e",
+      "claim": "Under 29 CFR 825.127(e)(1) and (3), the single 12-month period for military caregiver leave begins on the first day the employee takes FMLA leave to care for a covered servicemember, regardless of the employer's method for other FMLA leave; in it the employee is entitled to a combined total of 26 workweeks for any FMLA-qualifying reason, with no more than 12 workweeks for other FMLA reasons; unused caregiver leave is forfeited at the end of the period.",
+      "value": "a combined total of 26 workweeks for any FMLA reason, with no more than 12 workweeks for other FMLA reasons",
+      "match": [
+        "In that period the employee has a combined total of 26 workweeks for any FMLA reason, with no more than 12 workweeks for other FMLA reasons",
+        "The single 12-month period begins on the first day the employee takes FMLA leave to care for a covered servicemember, regardless of the method the county uses for other FMLA leave",
+        "Unused caregiver weeks are forfeited when the period ends | 29 CFR 825.127(e)(1), (3) |"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/29/825?sectionnum=127&year=mostrecent",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/leave-absence.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 825.127(e)(1), annual edition 2025-07-01, read 2026-12-18 (section PDF from the sectionnum=127 link; (e)(2)-(3) run onto the page headed § 825.200): \"The single 12-month period described in paragraph (e) of this section begins on the first day the eligible employee takes FMLA leave to care for a covered servicemember and ends 12 months after that date, regardless of the method used by the employer to determine the employee's 12 workweeks of leave entitlement for other FMLA-qualifying reasons. If an eligible employee does not take all of his or her 26 workweeks of leave entitlement to care for a covered servicemember during this single 12-month period, the remaining part of his or her 26 workweeks of leave entitlement to care for the covered servicemember is forfeited.\" (e)(3): \"An eligible employee is entitled to a combined total of 26 workweeks of leave for any FMLA-qualifying reason during the single 12-month period described in paragraph (e) of this section, provided that the employee is entitled to no more than 12 workweeks of leave for one or more of the following: [birth and care; placement for adoption or foster care; care for a spouse, son, daughter, or parent with a serious health condition; the employee's own serious health condition; or a qualifying exigency].\""
+    },
+    {
+      "id": "fmla-employee-notice-usual-procedures-825-303c",
+      "claim": "Under 29 CFR 825.303(a) and (c), notice of unforeseeable FMLA leave is due as soon as practicable, and the employee must comply with the employer's usual and customary notice and procedural requirements absent unusual circumstances (an employee needing emergency medical treatment need not follow a call-in procedure until stabilized and able to use a phone); if the employee does not comply and no unusual circumstances justify it, FMLA-protected leave may be delayed or denied.",
+      "value": "FMLA-protected leave may be delayed or denied",
+      "match": [
+        "If the employee does not comply and no unusual circumstances justify it, FMLA-protected leave may be delayed or denied",
+        "The employee must comply with the county's usual and customary notice and procedural requirements (such as a call-in rule), absent unusual circumstances",
+        "is for HR leadership with the county counselor | 29 CFR 825.303(a), (c) |"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/29/825?sectionnum=303&year=mostrecent",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/leave-absence.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 825.303(a), annual edition 2025-07-01, read 2026-12-18: \"When the approximate timing of the need for leave is not foreseeable, an employee must provide notice to the employer as soon as practicable under the facts and circumstances of the particular case.\" 825.303(c): \"When the need for leave is not foreseeable, an employee must comply with the employer's usual and customary notice and procedural requirements for requesting leave, absent unusual circumstances. ... However, if an employee requires emergency medical treatment, he or she would not be required to follow the call-in procedure until his or her condition is stabilized and he or she has access to, and is able to use, a phone. ... If an employee does not comply with the employer's usual notice and procedural requirements, and no unusual circumstances justify the failure to comply, FMLA-protected leave may be delayed or denied.\""
+    },
+    {
+      "id": "fmla-wc-light-duty-not-required-825-702d",
+      "claim": "Under 29 CFR 825.702(d)(2), when a WC absence runs concurrently with FMLA leave and the employer offers a light-duty position, the employee is permitted but not required to accept it; the employee may no longer qualify for WC payments but is entitled to continue on unpaid FMLA leave until able to return to the same or an equivalent job or until the 12-week FMLA entitlement is exhausted. Under 825.702(d)(1), an employer may not, in lieu of FMLA leave, require an employee to take a job with a reasonable accommodation.",
+      "value": "permitted but not required to accept the position",
+      "match": [
+        "the employee is permitted but not required to accept the position",
+        "but is entitled to continue on unpaid FMLA leave until able to return to the same or an equivalent job or until the 12-week FMLA leave entitlement is exhausted (29 CFR 825.702(d)(2))",
+        "The county may not require a job with a reasonable accommodation in lieu of FMLA leave (29 CFR 825.702(d)(1))"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/29/825?sectionnum=702&year=mostrecent",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/leave-triage.md",
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 825.702(d)(1)-(2), annual edition 2025-07-01, read 2026-12-18: \"If FMLA entitles an employee to leave, an employer may not, in lieu of FMLA leave entitlement, require an employee to take a job with a reasonable accommodation. ... If the employer offers such a position, the employee is permitted but not required to accept the position. See § 825.220(d). As a result, the employee may no longer qualify for payments from the workers' compensation benefit plan, but the employee is entitled to continue on unpaid FMLA leave either until the employee is able to return to the same or equivalent job the employee left or until the 12-week FMLA leave entitlement is exhausted.\""
+    },
+    {
+      "id": "flsa-on-call-785-17",
+      "claim": "29 CFR 785.17: an employee required to remain on call on the employer's premises or so close thereto that he cannot use the time effectively for his own purposes is working while on call; an employee not required to remain on the premises but merely required to leave word where he may be reached is not working while on call.",
+      "value": "29 CFR 785.17",
+      "match": [
+        "is working while on call; one merely required to leave word where they can be reached is not (29 CFR 785.17)"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/29/785?sectionnum=17&year=mostrecent",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/time-tracking-payroll.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 785.17 (7-1-25 edition), read 2026-12-18: \"An employee who is required to remain on call on the employer's premises or so close thereto that he cannot use the time effectively for his own purposes is working while 'on call'. An employee who is not required to remain on the employer's premises but is merely required to leave word at his home or with company officials where he may be reached is not working while on call.\""
+    },
+    {
+      "id": "dol-fs22-on-call-at-home",
+      "claim": "DOL Fact Sheet #22: an employee required to remain on call at home, or within a reasonable distance of the employer's premises and readily reachable, is in many cases not working while on call, though additional constraints on the employee's freedom could require this time to be compensated.",
+      "value": "though additional constraints on the employee's freedom could require this time to be compensated",
+      "match": [
+        "though additional constraints on the employee's freedom could require this time to be compensated"
+      ],
+      "source": "https://www.dol.gov/agencies/whd/fact-sheets/22-flsa-hours-worked",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/time-tracking-payroll.md"
+      ],
+      "recheck_on": "2027-06-16",
+      "cycle": "volatile-180",
+      "verification_note": "DOL WHD Fact Sheet #22, read 2026-12-18: \"But an employee who is required to remain on call at home, or who must generally remain with reasonable distance of the employer's premises and readily reachable, is (in many cases) not working while on call because the employee is 'waiting to be engaged,' though additional constraints on the employee's freedom could require this time to be compensated.\""
+    },
+    {
+      "id": "flsa-callout-travel-785-36",
+      "claim": "29 CFR 785.36: if an employee who has gone home after completing the day's work is called out at night to travel a substantial distance to perform an emergency job (DOL's example: for one of the employer's customers), all time spent on that travel is working time; DOL takes no position on whether travel by an employee who receives an emergency call outside regular hours to report back to the regular place of business is working time.",
+      "value": "29 CFR 785.36",
+      "match": [
+        "DOL takes no position on travel by an employee called back to the regular place of business (29 CFR 785.36)"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/29/785?sectionnum=36&year=mostrecent",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/time-tracking-payroll.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 785.36 (7-1-25 edition), read 2026-12-18: \"There may be instances when travel from home to work is overtime. For example, if an employee who has gone home after completing his day's work is subsequently called out at night to travel a substantial distance to perform an emergency job for one of his employer's customers all time spent on such travel is working time. The Divisions are taking no position on whether travel to the job and back home by an employee who receives an emergency call outside of his regular hours to report back to his regular place of business to do a job is working time.\""
+    },
+    {
+      "id": "flsa-travel-one-day-assignment-785-37",
+      "claim": "FLSA: when an employee who regularly works at a fixed location is given a special one-day assignment in another city and returns home the same day, the travel time is counted as hours worked, but the employer may deduct the portion the employee would normally spend commuting to the regular work site (DOL Fact Sheet #22A; 29 CFR 785.37).",
+      "value": "29 CFR 785.37",
+      "match": [
+        "the employer may deduct the part the employee would normally spend commuting to the regular work site (DOL Fact Sheet #22A; 29 CFR 785.37)"
+      ],
+      "source": "https://www.dol.gov/agencies/whd/fact-sheets/22a-flsa-travel-time",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/time-tracking-payroll.md"
+      ],
+      "recheck_on": "2027-06-16",
+      "cycle": "volatile-180",
+      "verification_note": "Fact Sheet #22A, read 2026-12-18: \"When an employee who regularly works at a fixed location in one city is given a special one-day assignment in another city and returns home the same day, the time spent traveling to and returning from the other city is counted as hours worked. However, the FLSA permits the employer to deduct the portion of the travel time that the employee would normally spend commuting to the regular work site.\" 29 CFR 785.37 (7-1-25 edition): the travel 'cannot be regarded as ordinary home-to-work travel'; the travel between home and the railroad depot 'may be deducted, it being in the home-to-work category'."
+    },
+    {
+      "id": "flsa-travel-785-35-38",
+      "claim": "29 CFR 785.35: normal travel from home to work is not worktime; 29 CFR 785.38: travel as part of the principal activity, such as job site to job site during the workday, and travel from a required meeting place to the work place, must be counted as hours worked; 29 CFR 785.39 governs travel that keeps an employee away from home overnight.",
+      "value": "from job site to job site during the workday",
+      "match": [
+        "Normal home-to-work travel is not worktime (29 CFR 785.35)",
+        "or from a required meeting place to the work place, is hours worked (29 CFR 785.38). Overnight travel follows 29 CFR 785.39"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/29/785?sectionnum=37&year=mostrecent",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/time-tracking-payroll.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR (7-1-25 edition), read 2026-12-18. 785.35: \"Normal travel from home to work is not worktime.\" 785.38: \"Time spent by an employee in travel as part of his principal activity, such as travel from job site to job site during the workday, must be counted as hours worked. Where an employee is required to report at a meeting place to receive instructions or to perform other work there, or to pick up and to carry tools, the travel from the designated place to the work place is part of the day's work, and must be counted as hours worked regardless of contract, custom, or practice.\" 785.39: \"Travel that keeps an employee away from home overnight is travel away from home.\""
+    },
+    {
+      "id": "portal-act-employer-vehicle-254a",
+      "claim": "29 U.S.C. 254(a): use of an employer's vehicle for commuting, and incidental activities, are not part of the employee's principal activities if the travel is within the normal commuting area for the employer's business and the use is subject to an agreement between the employer and the employee or the employee's representative; 29 U.S.C. 254(b): the employer is not relieved where the activity is compensable by contract or by custom or practice.",
+      "value": "29 U.S.C. 254(a)",
+      "match": [
+        "is subject to an agreement between the employer and the employee or the employee's representative (29 U.S.C. 254(a)); a contract, custom or practice that makes the time compensable still controls (29 U.S.C. 254(b))"
+      ],
+      "source": "https://www.govinfo.gov/link/uscode/29/254?link-type=html",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/time-tracking-payroll.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "29 U.S.C. 254(a), read 2026-12-18: \"the use of an employer's vehicle for travel by an employee and activities performed by an employee which are incidental to the use of such vehicle for commuting shall not be considered part of the employee's principal activities if the use of such vehicle for travel is within the normal commuting area for the employer's business or establishment and the use of the employer's vehicle is subject to an agreement on the part of the employer and the employee or representative of such employee.\" 254(b): the employer shall not be so relieved if such activity is compensable by an express contract provision or by a custom or practice."
+    },
+    {
+      "id": "fmla-medical-records-separate-825-500g",
+      "claim": "29 CFR 825.500(g): records and documents relating to certifications, recertifications or medical histories of employees or family members, created for FMLA purposes, are maintained as confidential medical records in separate files/records from the usual personnel files; where GINA applies, FMLA records containing family medical history or genetic information are maintained under GINA Title II confidentiality requirements (29 CFR 1635.9).",
+      "value": "29 CFR 825.500(g)",
+      "match": [
+        "\"as confidential medical records in separate files/records from the usual personnel files\" (29 CFR 825.500(g))",
+        "FMLA records containing family medical history or genetic information follow GINA's confidentiality rules (29 CFR 825.500(g))"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/29/825?sectionnum=500&year=mostrecent",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 825.500(g) (7-1-25 edition), read 2026-12-18: \"Records and documents relating to certifications, recertifications or medical histories of employees or employees' family members, created for purposes of FMLA, shall be maintained as confidential medical records in separate files/records from the usual personnel files. If the Genetic Information Nondiscrimination Act of 2008 (GINA) is applicable, records and documents created for purposes of FMLA containing family medical history or genetic information as defined in GINA shall be maintained in accordance with the confidentiality requirements of Title II of GINA (see 29 CFR 1635.9)\""
+    },
+    {
+      "id": "gina-genetic-info-separate-1635-9",
+      "claim": "29 CFR 1635.9(a)(1): a covered entity that possesses genetic information in writing about an employee must keep it on forms and in medical files separate from personnel files and treat it as a confidential medical record.",
+      "value": "29 CFR 1635.9(a)(1)",
+      "match": [
+        "which keep genetic information in medical files separate from personnel files (29 CFR 1635.9(a)(1))"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/29/1635?sectionnum=9&year=mostrecent",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 1635.9(a)(1), read 2026-12-18: \"A covered entity that possesses genetic information in writing about an employee or member must maintain such information on forms and in medical files (including where the information exists in electronic forms and files) that are separate from personnel files and treat such information as a confidential medical record.\""
+    },
+    {
+      "id": "mo-lagers-deferred-allowance-70675",
+      "claim": "Missouri LAGERS, RSMo 70.675: a member with five or more years of credited service who ceases to be a member (other than by death or retirement) before attaining an age within five years of the minimum service retirement age is entitled to a deferred allowance, commencing the first day of the month after the later of attaining that age or the board's receipt of the written application; withdrawal of accumulated contributions eliminates contributory service from credited service for this purpose; the application may be received not earlier than ninety days before that age; an allowance commencing before the minimum service retirement age is reduced by 0.5% per month younger.",
+      "value": "reduced by 0.5% for each month younger (RSMo 70.675.4)",
+      "match": [
+        "is entitled to a deferred allowance (RSMo 70.675.1)",
+        "which LAGERS may receive no earlier than ninety days before that age (RSMo 70.675.1, .2)",
+        "reduced by 0.5% for each month younger (RSMo 70.675.4)",
+        "A member with five or more years of credited service who leaves before reaching an age within five years of the minimum service retirement age"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.675",
+      "jurisdiction": "MO",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "verification_note": "RSMo 70.675, read 2026-12-18. .1: \"Should a member with five or more years of credited service cease to be a member, except by death or retirement, before attaining an age which is within five years of his or her minimum service retirement age, the member shall be entitled to a deferred allowance provided for in this section; provided, if the former member withdraws his or her accumulated contributions from the members deposit fund, for purposes of this section there shall be eliminated from credited service any membership service or prior service for which the member was required to make member contributions ... Such deferred allowance shall commence as of the first day of the calendar month next following the later of: (1) The member's attainment of an age which is within five years of his or her minimum service retirement age; or (2) The date the member's written application therefor is received by the board\". .2: application \"received by the board from the former member not earlier than ninety days before his or her attainment of such age\". .4: \"one hundred percent reduced by one-half of one percent multiplied by the number of months\"."
+    },
+    {
+      "id": "mo-lagers-deferred-reemployment-70635-3",
+      "claim": "Missouri LAGERS, RSMo 70.635.3: a former member entitled to a deferred allowance who becomes employed in a LAGERS-covered position before becoming a retirant ceases to be entitled to the deferred allowance and becomes a member again with previous credited service reactivated.",
+      "value": "RSMo 70.635.3",
+      "match": [
+        "the deferred allowance ends and the earlier service is reactivated (RSMo 70.635.3)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.635",
+      "jurisdiction": "MO",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "verification_note": "RSMo 70.635.3, read 2026-12-18: \"Should a former member entitled to a deferred allowance provided for in section 70.675 become employed in a position covered by the system before becoming a retirant, he or she shall thereupon cease to be entitled to a deferred allowance, and he or she shall become a member, with his or her previous credited service reactivated and to be increased by such employment.\""
+    },
+    {
+      "id": "mo-lagers-70645-member-in-service",
+      "claim": "Missouri LAGERS, RSMo 70.645: the 30-90 day written retirement application window applies to 'any member in service'; a former member's deferred allowance application timing is set by RSMo 70.675.",
+      "value": "not less than thirty days nor more than ninety days",
+      "match": [
+        "The 30-90 day application window in RSMo 70.645 is written for a member in service."
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.645",
+      "jurisdiction": "MO",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session",
+      "verification_note": "RSMo 70.645, read 2026-12-18: \"Any member in service may retire with an allowance provided for in section 70.655 upon his written application to the board setting forth at what time not less than thirty days nor more than ninety days subsequent to the execution and filing of his application he desires to be retired\"."
+    },
+    {
+      "id": "mo-lagers-leaving-lump-sum-refund",
+      "claim": "Missouri LAGERS (Leaving Covered Employment): a vested member leaving the system with less than 10 years of service credit who is more than 10 years from normal retirement age may receive a lump-sum payment, which forfeits the future monthly benefit and any service credit should the member reemploy in the LAGERS system; taking a refund of accumulated contributions forfeits LAGERS service credit, and a member who reemploys with a LAGERS employer within 10 years may redeposit the funds plus applicable interest to reinstate it.",
+      "value": "less than 10 years of service credit and is more than 10 years from normal retirement age",
+      "match": [
+        "a lump-sum option for a vested member who leaves with less than 10 years of service credit and is more than 10 years from normal retirement age",
+        "a member who reemploys with a LAGERS employer within 10 years may redeposit the refund"
+      ],
+      "source": "https://www.molagers.org/members/leaving-covered-employment/",
+      "jurisdiction": "MO",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-06-16",
+      "cycle": "volatile-180",
+      "verification_note": "LAGERS, Leaving Covered Employment, read 2026-12-18: \"If you're vested, leaving the LAGERS system, have less than 10 years of service credit, and are more than 10 years from normal retirement age, you may receive a lump-sum payment. ... Any lump-sum payment will result in forfeiture of a future monthly benefit at retirement. It will also result in the forfeiture of any service credit should you ever reemploy within the LAGERS system.\"; \"Taking a refund of accumulated contributions forfeits your LAGERS service credit.\"; \"If a member takes a refund and later reemploys with a LAGERS employer within 10 years, he or she may redeposit those funds, plus any applicable interest, to reinstate that prior service credit.\""
+    },
+    {
+      "id": "mo-election-judge-115-102",
+      "claim": "Missouri RSMo 115.102: an employer shall not terminate, discipline, threaten or take adverse actions against an employee based on the employee's service as an election judge; an appointed election judge may be absent on election day for the time the election authority requires, and must notify the employer at least seven days before the election; a discharged employee may bring a civil action within 90 days of discharge for lost wages, other damages and reinstatement, with reasonable attorney's fees and costs if the employee prevails.",
+      "value": "employer shall not terminate, discipline, threaten or take adverse actions against an employee based on the employee's service as an election judge",
+      "match": [
+        "Missouri RSMo 115.102: an employer shall not terminate, discipline, threaten or take adverse actions against an employee based on the employee's service as an election judge",
+        "the employee must notify the employer at least seven days before the election. A discharged employee may sue within 90 days of discharge"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=115.102",
+      "jurisdiction": "MO",
+      "verification_note": "RSMo 115.102 (L. 2002 S.B. 675, effective 28 Aug 2002), read 2026-12-18: \"1. An employer shall not terminate, discipline, threaten or take adverse actions against an employee based on the employee's service as an election judge. 2. ... Employees must notify employers at least seven days prior to an election that they will be absent from work on election day due to service as an election judge. 3. An employee discharged in violation of this section may bring a civil action against the employer within ninety days of discharge for recovery of lost wages and other damages caused by the violation and for an order directing reinstatement of the employee. If the employee prevails, the employee shall be entitled to receive reasonable attorney's fees and costs.\" The section does not address pay for the absence.",
+      "verified_on": "2026-12-18",
+      "files": [
+        "states/missouri.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-lagers-repay-refund-70-705-4",
+      "claim": "Missouri RSMo 70.705.4: a LAGERS member deposits the amounts withdrawn from the members deposit fund and not repaid, with regular interest from the date of withdrawal to the date of repayment, by a single contribution or an increased rate of contributions as approved by the board; no credit is given for service before the withdrawal until the member returns all amounts due.",
+      "value": "with regular interest from the date of withdrawal to the date of repayment",
+      "match": [
+        "a member gets no credit for service before a withdrawal of contributions until the member repays the amount withdrawn, with regular interest from the date of withdrawal to the date of repayment, by a single contribution or an increased contribution rate as the LAGERS board approves (RSMo 70.705.4)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.705",
+      "jurisdiction": "MO",
+      "verification_note": "RSMo 70.705.4, read 2026-12-18: \"a member shall deposit in the members deposit fund, by a single contribution or by an increased rate of contributions, as approved by the board, the amount or amounts he may have withdrawn therefrom and not repaid thereto, together with regular interest from the date of withdrawal to the date of repayment. In no case shall a member be given credit for service rendered prior to the date he withdrew his accumulated contributions until he returns to the members deposit fund all amounts due the fund by him.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-lagers-returning-member-refund-10-years",
+      "claim": "Missouri LAGERS, Returning to LAGERS Covered Employment: taking a refund of member contributions forfeits credited service, but a member who took a refund \"may still be eligible to redeposit those funds plus interest to reinstate previous service\"; a non-vested member must re-employ within 10 years of the termination date to be eligible to receive credited service for the previous LAGERS employment.",
+      "value": "may still be eligible to redeposit those funds plus interest to reinstate previous service",
+      "match": [
+        "\"may still be eligible to redeposit those funds plus interest to reinstate previous service,\" and that a non-vested member must re-employ within 10 years of the termination date"
+      ],
+      "source": "https://www.molagers.org/members/returning-to-work/",
+      "jurisdiction": "MO",
+      "verification_note": "LAGERS page, read 2026-12-18: \"Taking a refund of your member contributions forfeits any credited service on that account. If you took a refund, you may still be eligible to redeposit those funds plus interest to reinstate previous service.\" and \"A non-vested member must re-employ within 10 years of their termination date in order to be eligible to receive credited service for their previous LAGERS employment.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "recheck_on": "2027-06-16",
+      "cycle": "volatile-180"
+    },
+    {
+      "id": "mo-lagers-contributions-no-allowance-70-690-2",
+      "claim": "Missouri RSMo 70.690.2: when a LAGERS member dies and no allowance becomes payable on account of the death, the accumulated contributions are paid to the person or persons the member nominated by written designation duly executed and filed with the board; if no designated person survives, to the surviving spouse, or to the estate if there is no surviving spouse.",
+      "value": "designee filed with the LAGERS board, then surviving spouse, then estate",
+      "match": [
+        "the member's accumulated contributions go to the person the member designated in writing and filed with the LAGERS board; if no designated person survives, to the surviving spouse, or to the estate if there is no surviving spouse (Missouri, RSMo 70.690.2)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=70.690",
+      "jurisdiction": "MO",
+      "verification_note": "RSMo 70.690.2 (as amended L. 2025 H.B. 147 merged with S.B. 71, effective 28 Aug 2025), read 2026-12-18: \"In the event a member dies, and no allowance becomes or will become payable by the system on account of his death, his accumulated contributions standing to his credit in the members deposit fund at the time of his death shall be paid to such person or persons as he shall have nominated by written designation duly executed and filed with the board. If there be no such designated person or persons surviving such member, such accumulated contributions shall be paid to his surviving spouse, or to his estate if there is no surviving spouse.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/death-in-service.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
     }
   ]
 }

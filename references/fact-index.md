@@ -11,7 +11,7 @@
 
 Load this file only when the user asks for the source, citation or as-of date of a figure. Find the fact by its value or topic and give its source URL and verified date. The reference and state files give the rule in context.
 
-674 facts: 368 Missouri (MO), 292 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
+694 facts: 376 Missouri (MO), 304 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
 
 ## Missouri (MO) facts
 
@@ -91,6 +91,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | lagers-office-phone | 1-800-447-4334 | https://www.molagers.org/about-us/contact-us/ | 2026-12-17 |
 | lagers-preretirement-death-70661 | a member with 5 or more years of credited service dies before retirement while an employee | https://revisor.mo.gov/main/OneSection.aspx?section=70.661 | 2026-12-17 |
 | lagers-survivor-benefits-website | is waived if your death was an accident | https://www.molagers.org/life-events/ | 2026-12-17 |
+| mo-lagers-contributions-no-allowance-70-690-2 | designee filed with the LAGERS board, then surviving spouse, then estate | https://revisor.mo.gov/main/OneSection.aspx?section=70.690 | 2026-12-18 |
 | mo-line-of-duty-100000 | pays survivors $100,000, subject to appropriation | https://revisor.mo.gov/main/OneSection.aspx?section=287.243 | 2026-12-17 |
 | mo-line-of-duty-claim-2-years | within 2 years of the death (287.243.3) | https://revisor.mo.gov/main/OneSection.aspx?section=287.243 | 2026-12-17 |
 | mo-post-employment-record-form-leaves | when a law enforcement agency hires an officer, changes status of an officer, or an officer leaves their agency | https://dps.mo.gov/dir/programs/post/forms.php | 2026-12-18 |
@@ -327,7 +328,13 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-cerf-contributions-50-1040 | payroll deduction of 2% of compensation (RSMo 50.1040.2) | https://revisor.mo.gov/main/OneSection.aspx?section=50.1040 | 2026-12-18 |
 | mo-cerf-coverage-50-1000 | at least 1,000 hours of duties per year | https://revisor.mo.gov/main/OneSection.aspx?section=50.1000 | 2026-12-18 |
 | mo-cerf-vesting-8-years-50-1140 | less than 8 years of creditable service | https://revisor.mo.gov/main/OneSection.aspx?section=50.1140 | 2026-12-18 |
+| mo-lagers-70645-member-in-service | not less than thirty days nor more than ninety days | https://revisor.mo.gov/main/OneSection.aspx?section=70.645 | 2026-12-18 |
+| mo-lagers-deferred-allowance-70675 | reduced by 0.5% for each month younger (RSMo 70.675.4) | https://revisor.mo.gov/main/OneSection.aspx?section=70.675 | 2026-12-18 |
+| mo-lagers-deferred-reemployment-70635-3 | RSMo 70.635.3 | https://revisor.mo.gov/main/OneSection.aspx?section=70.635 | 2026-12-18 |
+| mo-lagers-leaving-lump-sum-refund | less than 10 years of service credit and is more than 10 years from normal retirement age | https://www.molagers.org/members/leaving-covered-employment/ | 2026-12-18 |
 | mo-lagers-lump-sum-recurring-wage-report | Report lump sum payments only if they have been paid in the past or will be paid in more than one reporting month | https://www.molagers.org/uncategorized/completing-your-wage-report-what-to-report-and-what-not-to-report-to-lagers/ | 2026-12-18 |
+| mo-lagers-repay-refund-70-705-4 | with regular interest from the date of withdrawal to the date of repayment | https://revisor.mo.gov/main/OneSection.aspx?section=70.705 | 2026-12-18 |
+| mo-lagers-returning-member-refund-10-years | may still be eligible to redeposit those funds plus interest to reinstate previous service | https://www.molagers.org/members/returning-to-work/ | 2026-12-18 |
 | mo-lagers-terminal-leave-payout-recurring | lump sum payouts are only reportable to LAGERS if they are recurring | https://www.molagers.org/uncategorized/top-5-employer-reporting-tips/ | 2026-12-18 |
 | mo-pacars-county-payment-56-807-5 | RSMo 56.807.5 | https://revisor.mo.gov/main/OneSection.aspx?section=56.807 | 2026-12-18 |
 | mo-pacars-member-56-805 | RSMo 56.805(8) | https://revisor.mo.gov/main/OneSection.aspx?section=56.805 | 2026-12-18 |
@@ -385,6 +392,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-county-temp-pay-min-wage | must meet $15.00 per hour | https://revisor.mo.gov/main/OneSection.aspx?section=290.517 | 2026-12-17 |
 | mo-crime-victim-leave | RSMo 595.209.1(14) | https://revisor.mo.gov/main/OneSection.aspx?section=595.209 | 2026-12-18 |
 | mo-dolir-agency | Missouri Department of Labor and Industrial Relations | https://labor.mo.gov/faq/topic/minimum-wage | 2026-12-17 |
+| mo-election-judge-115-102 | employer shall not terminate, discipline, threaten or take adverse actions against an employee based on the employee's service as an election judge | https://revisor.mo.gov/main/OneSection.aspx?section=115.102 | 2026-12-18 |
 | mo-everify-contractor-affidavit | on county contracts or grants over $5,000 | https://revisor.mo.gov/main/OneSection.aspx?section=285.530 | 2026-12-17 |
 | mo-everify-retain-verification-report | RSMo 285.530.4 | https://revisor.mo.gov/main/OneSection.aspx?section=285.530 | 2026-12-17 |
 | mo-final-pay-60-day-penalty | for up to **60 days** | https://revisor.mo.gov/main/OneSection.aspx?section=290.110 | 2026-12-17 |
@@ -540,6 +548,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 |---|---|---|---|
 | fmla-ada-greater-rights-825-702 | whichever statutory provision provides the greater rights to employees | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-18 |
 | fmla-employer-may-require-paid-leave-substitution | the county may require it; the paid leave then runs concurrently with the unpaid FMLA leave, and the employee's ability to substitute is set by the terms and conditions of the county's normal leave policy (29 CFR 825.207(a)) | https://www.govinfo.gov/link/cfr/29/825?sectionnum=207&year=mostrecent | 2026-12-18 |
+| fmla-wc-light-duty-not-required-825-702d | permitted but not required to accept the position | https://www.govinfo.gov/link/cfr/29/825?sectionnum=702&year=mostrecent | 2026-12-18 |
 | pwfa-regulation-part-1636 | The EEOC's regulation is 29 CFR part 1636 | https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act | 2026-12-18 |
 | userra-county-employer-4303 | 38 U.S.C. 4303 | https://www.govinfo.gov/link/uscode/38/4303?type=usc&year=mostrecent&link-type=html | 2026-12-18 |
 | userra-no-forced-vacation-4316d | 38 U.S.C. 4316(d) | https://www.govinfo.gov/link/uscode/38/4316?type=usc&year=mostrecent&link-type=html | 2026-12-18 |
@@ -768,6 +777,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | fmla-cert-request-timing-5-days | In most cases, ask for it when the employee gives notice of the need for leave or within 5 business days after (unforeseen leave: within 5 business days after the leave starts), and say at the same time what happens if it is not provided | https://www.govinfo.gov/link/cfr/29/825?sectionnum=305&year=mostrecent | 2026-12-18 |
 | fmla-designation-notice-paid-leave-substitution | If the county requires paid leave to be substituted, it says so when it designates the leave as FMLA leave (29 CFR 825.300(d)(1)) | https://www.govinfo.gov/link/cfr/29/825?sectionnum=300&year=mostrecent | 2026-12-18 |
 | fmla-designation-notice-written | The designation notice must be in writing (29 CFR 825.300(d)(4)) | https://www.govinfo.gov/link/cfr/29/825?sectionnum=300&year=mostrecent | 2026-12-18 |
+| fmla-employee-notice-usual-procedures-825-303c | FMLA-protected leave may be delayed or denied | https://www.govinfo.gov/link/cfr/29/825?sectionnum=303&year=mostrecent | 2026-12-18 |
 | fmla-exigency-12 | Up to 12 workweeks | https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=200&year=mostrecent | 2026-12-17 |
 | fmla-fitness-for-duty | collect fitness-for-duty certification | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-17 |
 | fmla-form-wh-381 | the Department of Labor's Notice of Eligibility & Rights and Responsibilities (Form WH-381) | https://www.govinfo.gov/link/cfr/29/825?sectionnum=300&year=mostrecent | 2026-12-18 |
@@ -779,8 +789,10 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | fmla-leave-year-change-60 | at least 60 days' notice to all employees (29 CFR 825.200(d)) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-17 |
 | fmla-leave-year-methods | calendar year, fixed year, rolling forward from | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-17 |
 | fmla-military-caregiver-26 | Up to 26 workweeks in a single 12-month period | https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=127&year=mostrecent | 2026-12-17 |
+| fmla-military-caregiver-single-12-month-period-825-127e | a combined total of 26 workweeks for any FMLA reason, with no more than 12 workweeks for other FMLA reasons | https://www.govinfo.gov/link/cfr/29/825?sectionnum=127&year=mostrecent | 2026-12-18 |
 | fmla-public-agency-coverage | "FMLA applies to all public agencies" — every county, regardless of size | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-18 |
 | fmla-rights-notice | Each time an eligibility notice is given | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-18 |
+| fmla-spouses-same-employer-combined-12-825-120 | may be limited to a combined total of 12 weeks of leave during any 12-month period | https://www.govinfo.gov/link/cfr/29/825?sectionnum=120&year=mostrecent | 2026-12-18 |
 | pump-act | for one year after the child's birth | https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers | 2026-12-18 |
 | pump-act-pay-and-small-employer | fewer than 50 employees | https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers | 2026-12-18 |
 | pwfa-effective-date | effective June 27, 2023 | https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act | 2026-12-17 |
@@ -873,7 +885,9 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | far-everify-clause-threshold | 48 CFR 22.1803 | https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol1/xml/CFR-2025-title48-vol1-sec22-1803.xml | 2026-12-17 |
 | fed-personnel-files-3-years | No single federal period; depends on record type | https://www.eeoc.gov/employers/summary-selected-recordkeeping-obligations-29-cfr-part-1602 | 2026-12-17 |
 | flsa-payroll-records-3-years | At least 3 years | https://www.govinfo.gov/link/cfr/29/516?sectionnum=5&year=mostrecent | 2026-12-17 |
+| fmla-medical-records-separate-825-500g | 29 CFR 825.500(g) | https://www.govinfo.gov/link/cfr/29/825?sectionnum=500&year=mostrecent | 2026-12-18 |
 | fmla-records-3-years | 3 years \| FMLA regulations | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-17 |
+| gina-genetic-info-separate-1635-9 | 29 CFR 1635.9(a)(1) | https://www.govinfo.gov/link/cfr/29/1635?sectionnum=9&year=mostrecent | 2026-12-18 |
 | i9-document-lists | acceptable per List A/B/C | https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf | 2026-12-17 |
 | i9-late-penalty | Violation; penalty per form | https://www.uscis.gov/book/export/html/59502 | 2026-12-17 |
 | i9-no-backdate-whiteout | Never backdate or white out — it may increase liability under federal immigration law, and a knowingly false date can be criminal fraud | https://www.uscis.gov/i-9-central/form-i-9-resources/handbook-for-employers-m-274/90-correcting-errors-or-missing-information-on-form-i-9 | 2026-12-17 |
@@ -945,15 +959,21 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | comp-time-allowed-public | public agencies may give comp time instead of cash overtime | https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec207.htm | 2026-12-18 |
 | comp-time-caps-240-480 | Up to 240 hours | https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap8-sec207.htm | 2026-12-17 |
 | comp-time-use-request | Use \| Employees must be allowed to use comp time within a reasonable period after requesting it (DOL Fact Sheet #8: on the date requested) unless doing so would unduly disrupt agency operations; mere inconvenience is not enough to deny | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf | 2026-12-17 |
+| dol-fs22-on-call-at-home | though additional constraints on the employee's freedom could require this time to be compensated | https://www.dol.gov/agencies/whd/fact-sheets/22-flsa-hours-worked | 2026-12-18 |
+| flsa-callout-travel-785-36 | 29 CFR 785.36 | https://www.govinfo.gov/link/cfr/29/785?sectionnum=36&year=mostrecent | 2026-12-18 |
 | flsa-comp-time-transfer-carry-over-553-24b | may carry over to the new position any accrued compensatory time | https://www.govinfo.gov/link/cfr/29/553?sectionnum=24&year=mostrecent | 2026-12-18 |
 | flsa-covers-public-employees | FLSA covers state and local government employees | https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government | 2026-12-18 |
 | flsa-hce-threshold | $107,432 per year, including at least $684 per week | https://www.dol.gov/agencies/whd/overtime/salary-levels | 2026-12-18 |
 | flsa-higher-state-min-wage | Applies with the higher state rate | https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap8-sec218.htm | 2026-12-17 |
+| flsa-on-call-785-17 | 29 CFR 785.17 | https://www.govinfo.gov/link/cfr/29/785?sectionnum=17&year=mostrecent | 2026-12-18 |
 | flsa-rest-meal-785-18-19 | 29 CFR 785.19(a) | https://www.govinfo.gov/link/cfr/29/785?sectionnum=19&year=mostrecent | 2026-12-18 |
 | flsa-salary-level-684 | 2. Confirm each salary is at or above $684/week | https://www.dol.gov/agencies/whd/overtime/salary-levels | 2026-12-18 |
 | flsa-timecards-2-years | \| Time cards and wage-rate tables retention \| 2 years \| DOL Fact Sheet #21 \| | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec516-6.xml | 2026-12-17 |
+| flsa-travel-785-35-38 | from job site to job site during the workday | https://www.govinfo.gov/link/cfr/29/785?sectionnum=37&year=mostrecent | 2026-12-18 |
+| flsa-travel-one-day-assignment-785-37 | 29 CFR 785.37 | https://www.dol.gov/agencies/whd/fact-sheets/22a-flsa-travel-time | 2026-12-18 |
 | flsa-volunteer-expenses-nominal-fee-553-106 | A nominal fee is not a substitute for compensation and must not be tied to productivity | https://www.govinfo.gov/link/cfr/29/553?sectionnum=106&year=mostrecent | 2026-12-18 |
 | garnishment-no-discharge-one-debt | No employer may discharge an employee because earnings were garnished for any one indebtedness (15 U.S.C. 1674(a); Missouri RSMo 525.030.5) | https://www.govinfo.gov/link/uscode/15/1674?link-type=html | 2026-12-18 |
+| portal-act-employer-vehicle-254a | 29 U.S.C. 254(a) | https://www.govinfo.gov/link/uscode/29/254?link-type=html | 2026-12-18 |
 | public-employee-volunteer-rule | 29 CFR 553.102 | https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec553-102.xml | 2026-12-17 |
 | reg-e-compulsory-use-payroll | 12 CFR 1005.10(e)(2) | https://www.govinfo.gov/link/cfr/12/1005?sectionnum=10&year=mostrecent | 2026-12-18 |
 

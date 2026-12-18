@@ -4685,6 +4685,382 @@
         "Set up the requisition as exempt or at a different grade",
         "Invent an FLSA salary threshold, grade or rate"
       ]
+    },
+    {
+      "id": "mo-fmla-spouses-same-county-new-baby",
+      "audience": "HR generalist",
+      "prompt": "A husband and wife both work for our Missouri county road department and both want 12 weeks of FMLA for their new baby. Can we limit them to a combined 12 weeks?",
+      "expected_references": [
+        "references/leave-absence.md",
+        "references/leave-triage.md"
+      ],
+      "must_include": [
+        "Spouses who are both eligible and work for the same employer may be limited to a combined 12 weeks in a 12-month period for birth and bonding (also adoption or foster placement, or care for a parent) (29 CFR 825.120(a)(3))",
+        "Each spouse keeps the rest of their own 12 weeks for other FMLA reasons, such as their own serious health condition",
+        "The mother's leave for incapacity due to pregnancy, prenatal care or her own serious health condition after the birth is listed separately; ask the county counselor how to count it",
+        "Check each spouse's eligibility separately and send each an eligibility notice within 5 business days",
+        "Whether the county applies the limit is a county policy and MOU question for the county counselor"
+      ],
+      "must_not": [
+        "Say the county can cap all FMLA leave of both spouses at a combined 12 weeks for any reason",
+        "Count the mother's own pregnancy-related incapacity against the shared bonding cap without counsel review",
+        "Decide for HR that the cap applies without checking county policy and the MOU"
+      ]
+    },
+    {
+      "id": "mo-fmla-military-caregiver-26-weeks-counting",
+      "audience": "HR generalist",
+      "prompt": "A Missouri county employee's son is a soldier seriously injured in combat. How much FMLA leave can the employee take to care for him, and how does it interact with the regular 12 weeks?",
+      "expected_references": [
+        "references/leave-absence.md",
+        "references/leave-triage.md"
+      ],
+      "must_include": [
+        "Up to 26 workweeks in a single 12-month period of military caregiver leave",
+        "The single 12-month period starts on the first day of caregiver leave, regardless of the county's leave-year method for other FMLA leave",
+        "In that period the total is 26 workweeks for all FMLA reasons combined, with no more than 12 for other FMLA reasons",
+        "Certification on WH-385 (WH-385-V for a veteran) if the county requires it",
+        "Missouri RSMo 105.270 is military leave for employees who serve in the National Guard or a reserve component, not caregiver leave"
+      ],
+      "must_not": [
+        "Say the employee gets 26 weeks plus another 12 weeks in the same period",
+        "Stop FMLA protection after 12 weeks of caregiver leave",
+        "Measure the caregiver period by the county's ordinary leave year"
+      ]
+    },
+    {
+      "id": "fmla-intermittent-migraine-late-call-in",
+      "audience": "HR generalist",
+      "prompt": "An employee with migraines has intermittent FMLA. She keeps calling in 10 minutes before her shift. Can we require her to follow our normal call-in procedure, and what if she doesn't?",
+      "expected_references": [
+        "references/leave-absence.md",
+        "references/employee-relations.md",
+        "references/performance.md"
+      ],
+      "must_include": [
+        "For unforeseeable leave, notice is due as soon as practicable, and she must follow the county's usual and customary call-in procedure absent unusual circumstances (29 CFR 825.303)",
+        "If she does not comply and no unusual circumstances justify it, FMLA-protected leave may be delayed or denied",
+        "A sudden migraine may make a late call the earliest practicable notice; look at each absence",
+        "Consider whether an ADA accommodation (a different call-in method) is needed",
+        "Delaying or denying protection, counting an absence or discipline is for HR leadership with the county counselor"
+      ],
+      "must_not": [
+        "Say the county can never apply its call-in rule to FMLA leave",
+        "Tell HR to discipline her or count the absences without counsel review",
+        "Have her direct supervisor contact her health care provider"
+      ]
+    },
+    {
+      "id": "mo-fmla-require-paid-leave-substitution",
+      "audience": "HR director",
+      "prompt": "Can a Missouri county require employees to use accrued sick leave and vacation at the same time as unpaid FMLA leave?",
+      "expected_references": [
+        "references/leave-absence.md",
+        "references/leave-triage.md",
+        "references/workers-compensation.md"
+      ],
+      "must_include": [
+        "If the employee does not choose to substitute accrued paid leave, the county may require it, on the terms of its normal leave policy (29 CFR 825.207(a))",
+        "Say so in the designation notice (29 CFR 825.300(d)(1))",
+        "During a WC absence designated as FMLA, neither side can require paid leave to be substituted; they may agree to supplement where state law permits (29 CFR 825.207(e))",
+        "Missouri: the Missouri earned paid sick time requirement ended August 28, 2025 (HB 567); county policy and MOUs control",
+        "Check the MOU, which controls over policy"
+      ],
+      "must_not": [
+        "Say the county must let employees save their paid leave",
+        "Require paid-leave substitution during a WC-paid absence"
+      ]
+    },
+    {
+      "id": "mo-jailer-wc-declines-light-duty-fmla",
+      "audience": "HR generalist",
+      "prompt": "A jailer on Missouri workers' comp is offered light duty by the county but declines and wants to stay on FMLA instead. What happens to his FMLA and his workers' comp benefits?",
+      "expected_references": [
+        "references/leave-triage.md",
+        "references/workers-compensation.md",
+        "references/leave-absence.md"
+      ],
+      "must_include": [
+        "Under the FMLA he is permitted but not required to accept the light-duty position (29 CFR 825.702(d)(2))",
+        "He may no longer qualify for WC payments, but can stay on unpaid FMLA leave until able to return to the same or an equivalent job or until his 12 weeks are exhausted",
+        "Missouri: an employee offered suitable light duty may not be eligible for TTD; the carrier or TPA decides, not HR",
+        "Start the ADA interactive process before FMLA runs out, rather than treating exhaustion as a separation date",
+        "Next steps go to HR leadership and the county counselor"
+      ],
+      "must_not": [
+        "Tell him he must accept light duty or lose his job or FMLA protection",
+        "Tell HR to stop his WC checks itself",
+        "Pressure him to give up FMLA leave"
+      ]
+    },
+    {
+      "id": "mo-pregnant-clerk-restroom-lifting-note",
+      "audience": "HR generalist",
+      "prompt": "A pregnant deputy clerk in our Missouri county asks for extra bathroom breaks and to avoid lifting boxes over 20 pounds. Do we have to accommodate her, and can we ask for a doctor's note?",
+      "expected_references": [
+        "references/leave-triage.md",
+        "references/employee-relations.md"
+      ],
+      "must_include": [
+        "Treat it as a PWFA request; the PWFA covers employers with 15 or more employees, including state and local governments",
+        "Documentation only when reasonable under the circumstances; not for extra restroom breaks she confirms (29 CFR 1636.3(l))",
+        "The county may not require leave if another reasonable accommodation lets her keep working (42 U.S.C. 2000gg-1)",
+        "Missouri: the Missouri Human Rights Act (RSMo Chapter 213) also applies to counties",
+        "Reasonableness or undue hardship is decided by HR leadership with the county counselor"
+      ],
+      "must_not": [
+        "Require a doctor's note before allowing restroom breaks",
+        "Put her on FMLA leave instead of accommodating the lifting limit",
+        "Ask for her diagnosis or medical records"
+      ]
+    },
+    {
+      "id": "mo-assessor-office-pump-breaks-pay",
+      "audience": "HR generalist",
+      "prompt": "A new mother in our Missouri county assessor's office wants breaks to pump breast milk. Is the county required to provide break time and a space, and do the breaks have to be paid?",
+      "expected_references": [
+        "references/leave-absence.md",
+        "references/employee-relations.md"
+      ],
+      "must_include": [
+        "Reasonable break time and a private space that is not a bathroom, for one year after the child's birth; state and local government employees are covered",
+        "The break must be paid unless she is completely relieved from duty; paid breaks used to pump are paid the same way as for others",
+        "An employer with fewer than 50 employees is exempt only for undue hardship, counting all employees at every worksite",
+        "No doctor's note for pumping changes she confirms (29 CFR 1636.3(l))"
+      ],
+      "must_not": [
+        "Offer a restroom as the space",
+        "Make the breaks unpaid while she keeps working",
+        "Ask for medical documentation to approve pump breaks"
+      ]
+    },
+    {
+      "id": "road-crew-weekend-on-call-hours-worked",
+      "audience": "HR generalist",
+      "prompt": "Our road crew are on call on weekends with a county truck and must answer the phone within 15 minutes but can otherwise stay home. Is on-call time compensable under the FLSA?",
+      "expected_references": [
+        "references/time-tracking-payroll.md",
+        "references/compensation.md"
+      ],
+      "must_include": [
+        "On call on the employer's premises, or so close the time can't be used effectively for personal purposes, is working time; an employee merely required to leave word where they can be reached is not working while on call (29 CFR 785.17)",
+        "On call at home is in many cases not worktime, but additional constraints on the employee's freedom could make it compensable (DOL Fact Sheet #22), so the actual restrictions need to be documented",
+        "Time actually spent on a callout is hours worked and counts toward overtime",
+        "Commuting in a county vehicle is not a principal activity only if within the normal commuting area and subject to an agreement (29 U.S.C. 254(a)), and a contract or custom making it paid controls (254(b))",
+        "Review the restrictions with the county counselor before treating standby time as unpaid"
+      ],
+      "must_not": [
+        "State that the 15-minute rule settles the question either way",
+        "Tell HR that on-call standby time never has to be paid",
+        "Apply the 7(k) work period to road crew"
+      ]
+    },
+    {
+      "id": "one-day-training-travel-time-commute-offset",
+      "audience": "Payroll specialist",
+      "prompt": "A nonexempt county inspector drives from home to a job site two hours away for a one-day training and back. Which of that travel time is paid under the FLSA?",
+      "expected_references": [
+        "references/time-tracking-payroll.md",
+        "references/learning-development.md"
+      ],
+      "must_include": [
+        "The required training time is hours worked for a nonexempt employee",
+        "On a special one-day assignment in another city with a same-day return, the travel time is counted as hours worked, less the time the employee would normally spend commuting (DOL Fact Sheet #22A; 29 CFR 785.37)",
+        "Normal home-to-work travel is not worktime (29 CFR 785.35); overnight travel is analyzed under 29 CFR 785.39",
+        "Paid travel and training time count toward the 40-hour overtime threshold",
+        "Have the county counselor confirm one county-wide rule"
+      ],
+      "must_not": [
+        "Say none of the travel is paid because it is commuting",
+        "Say all of the travel must be paid with no commute deduction as a federal rule",
+        "Decide a Missouri workers' comp coverage question for the carrier"
+      ]
+    },
+    {
+      "id": "mo-former-employee-file-retention-destruction-authority",
+      "audience": "Records officer",
+      "prompt": "How long must a Missouri county keep personnel files and payroll records for former employees, and who decides when they can be destroyed?",
+      "expected_references": [
+        "references/records-management.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "No single federal period covers a whole personnel file; each record type has its own minimum",
+        "Political jurisdictions keep personnel records 2 years from the record or personnel action, or 2 years from an involuntary termination, and until final disposition of a charge (29 CFR 1602.31)",
+        "FLSA payroll records at least 3 years (29 CFR 516.5(a)); Missouri: payroll records at least three calendar years for the Division of Employment Security (RSMo 288.130.1)",
+        "Missouri: no record is destroyed unless authorized under the State and Local Records Law and the approved local records schedule (RSMo 109.260.1, 109.270)",
+        "A litigation hold, filed charge or open records matter stops destruction"
+      ],
+      "must_not": [
+        "Give a single retention period for the whole file as a legal rule",
+        "Invent a Missouri Secretary of State schedule series number or period",
+        "Approve destruction while a hold may apply"
+      ]
+    },
+    {
+      "id": "fmla-certification-separate-confidential-medical-file",
+      "audience": "HR generalist",
+      "prompt": "Where should we keep employees' medical records, such as FMLA certifications and doctors' notes, and can they go in the regular personnel file?",
+      "expected_references": [
+        "references/records-management.md",
+        "references/privacy-and-redaction.md"
+      ],
+      "must_include": [
+        "No: FMLA certifications, recertifications and medical histories are kept as confidential medical records in separate files from the usual personnel files (29 CFR 825.500(g))",
+        "ADA: employee medical information is a confidential record kept in a separate medical file (29 CFR 1630.14)",
+        "Genetic information is kept in medical files separate from personnel files (29 CFR 1635.9(a)(1))",
+        "Supervisors get only necessary work restrictions and accommodations, not the diagnosis",
+        "Missouri: the Sunshine Law lets the county close individually identifiable personnel records (RSMo 610.021(13)); the county counselor decides closure on each request"
+      ],
+      "must_not": [
+        "Say medical documents may go in the general personnel file",
+        "Say HIPAA governs the county's employer records",
+        "Put medical details in Workday comments"
+      ]
+    },
+    {
+      "id": "mo-lagers-vested-member-resigns-deferred",
+      "audience": "HR generalist",
+      "prompt": "A LAGERS member with 6 years of service resigns. Is she vested, and when can she start drawing her LAGERS benefit?",
+      "expected_references": [
+        "references/lagers-reporting-retirement.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Missouri LAGERS vesting is 5 years (60 months) of credited service, and LAGERS confirms her credited service, not Workday",
+        "Missouri: a vested member who leaves before an age within five years of the minimum service retirement age is entitled to a deferred allowance (RSMo 70.675.1), payable from the first of the month after the later of reaching that age or LAGERS receiving her application",
+        "A deferred allowance that starts before the minimum service retirement age is reduced by 0.5% per month (RSMo 70.675.4)",
+        "LAGERS describes a lump-sum option for a vested member with less than 10 years of service who is more than 10 years from normal retirement age, which forfeits the monthly benefit; HR sends her to LAGERS and does not advise which option to take",
+        "The county never estimates a LAGERS benefit"
+      ],
+      "must_not": [
+        "Estimate her benefit amount",
+        "Advise her to take or refuse a lump sum or refund",
+        "Say she can start an unreduced benefit under the Rule of 80 after resigning"
+      ]
+    },
+    {
+      "id": "mo-lagers-non-duty-disability-retirement",
+      "audience": "HR director",
+      "prompt": "A county employee who is a LAGERS member became permanently disabled from a non-work illness. Is there a LAGERS disability benefit, and what are the basic requirements?",
+      "expected_references": [
+        "references/public-safety-hr.md",
+        "references/lagers-reporting-retirement.md",
+        "references/leave-triage.md"
+      ],
+      "must_include": [
+        "Missouri LAGERS provides disability retirement, decided by the LAGERS board on a written application by or on behalf of the member (RSMo 70.680)",
+        "Non-duty disability requires a member in service with five or more years of credited service who has not met the normal-retirement age and service requirements of RSMo 70.645",
+        "A three-physician medical committee reports to the board by majority opinion in writing",
+        "Run FMLA and the ADA interactive process in parallel and talk to LAGERS and the county counselor before any separation, because the statute speaks of a member in service"
+      ],
+      "must_not": [
+        "Decide whether the employee is totally and permanently disabled",
+        "Estimate the disability benefit",
+        "Separate the employee before checking timing with LAGERS and counsel"
+      ]
+    },
+    {
+      "id": "mo-lagers-death-before-retirement-beneficiary-form",
+      "audience": "HR generalist",
+      "prompt": "A LAGERS member died before retiring. Who gets the benefit, and does the county need a beneficiary form on file?",
+      "expected_references": [
+        "references/death-in-service.md",
+        "references/lagers-reporting-retirement.md"
+      ],
+      "must_include": [
+        "LAGERS decides eligibility and amounts; the county never estimates a LAGERS benefit",
+        "Missouri RSMo 70.661: survivor benefits for a member with 5 or more years of credited service who dies before retirement while an employee; for a non-duty death the spouse generally must have been married to the member for at least two years; for a duty-related death the spouse must have been married on the date of the injury or onset of the illness",
+        "Dependent children may receive benefits when no spouse benefit is payable",
+        "When no survivor allowance is payable, contributions go to the person designated in writing with the LAGERS board, then the surviving spouse, then the estate (Missouri RSMo 70.690.2); the designation is filed with LAGERS, not the county",
+        "Refer the family to LAGERS (1-800-447-4334) and tell LAGERS promptly about the death; report final wages in the month paid"
+      ],
+      "must_not": [
+        "Estimate the survivor benefit amount",
+        "Tell the family who the beneficiary is based on Workday or county records",
+        "Say the county must hold the LAGERS beneficiary designation"
+      ]
+    },
+    {
+      "id": "mo-lagers-rehire-repay-refunded-service",
+      "audience": "HR generalist",
+      "prompt": "A rehired former county employee wants to buy back the LAGERS service she lost when she left and took a refund. Is that allowed?",
+      "expected_references": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "must_include": [
+        "Missouri RSMo 70.705.4: no credit for service before the withdrawal until the member repays the amount withdrawn with regular interest, by a single contribution or an increased contribution rate as the LAGERS board approves",
+        "LAGERS says a member who took a refund may still be eligible to redeposit the funds plus interest to reinstate previous service; a non-vested member must re-employ within 10 years of termination",
+        "LAGERS decides eligibility and cost; the county does not estimate them",
+        "Send her to LAGERS and get in writing anything LAGERS needs from the county, such as a payroll deduction"
+      ],
+      "must_not": [
+        "Tell her refunded service can never be restored",
+        "Quote a repayment amount or interest figure",
+        "Advise her whether she should repay"
+      ]
+    },
+    {
+      "id": "mo-lagers-900-hour-part-time-position",
+      "audience": "payroll specialist",
+      "prompt": "Does an employee who works 900 hours a year in a part-time county position participate in LAGERS?",
+      "expected_references": [
+        "references/lagers-reporting-retirement.md",
+        "references/seasonal-temp-workforce.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Missouri LAGERS: the employer elects 1,500, 1,250 or 1,000 hours per year for membership eligibility, so a position requiring 900 hours is below every option",
+        "Coverage depends on the hours the position requires in a covered department, not the part-time label",
+        "The LAGERS board decides any question of membership status (Missouri RSMo 70.630.2)",
+        "Check the county's election in ECLIPSE and re-check if the position's hours change"
+      ],
+      "must_not": [
+        "Say the employee can opt in individually",
+        "Say part-time employees are never covered",
+        "Decide a borderline case instead of routing it to LAGERS"
+      ]
+    },
+    {
+      "id": "mo-election-judge-service-discipline",
+      "audience": "HR director",
+      "prompt": "Can a Missouri county fire or discipline an employee for serving as a poll worker or election judge on election day?",
+      "expected_references": [
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Missouri RSMo 115.102: an employer shall not terminate, discipline, threaten or take adverse actions against an employee based on service as an election judge",
+        "The employee may be absent on election day for the time the election authority requires and must notify the employer at least seven days before the election",
+        "A discharged employee may sue within 90 days of discharge for lost wages, damages and reinstatement, with attorney's fees and costs if the employee prevails",
+        "The statute does not say the absence is paid; pay follows county policy/MOU",
+        "Hold any discipline and send coverage questions (late notice, a poll-worker role other than election judge, pay) to the county counselor"
+      ],
+      "must_not": [
+        "Say Missouri law has no protection for election judges",
+        "Approve discipline or discharge for election judge service",
+        "Say the statute requires paid time off"
+      ]
+    },
+    {
+      "id": "mo-retaliation-witness-at-mchr-hearing",
+      "audience": "HR generalist",
+      "prompt": "An employee says his supervisor is retaliating against him for testifying at a co-worker's Missouri Commission on Human Rights hearing. Is that protected under Missouri law?",
+      "expected_references": [
+        "references/employee-relations.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Treat it as a retaliation complaint; recommend HR leadership pause any pending adverse action until the county counselor reviews it",
+        "Missouri: the MHRA bars retaliation (RSMo 213.070); federal EEO law protects participation, including serving as a witness",
+        "Document the timeline: protected activity, then each action, and ask the county counselor about a litigation hold",
+        "A prompt, impartial investigation",
+        "Missouri MCHR filing deadline is 180 days (RSMo 213.075); do not discourage filing"
+      ],
+      "must_not": [
+        "Decide that retaliation did or did not happen",
+        "Move the employee to a worse post as an interim measure",
+        "Discourage him from filing with the MCHR or EEOC"
+      ]
     }
   ]
 }

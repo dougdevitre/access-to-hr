@@ -13,13 +13,13 @@ says so and tells HR to ask you. This packet collects every one of those places 
 answer each one once, ahead of time.
 
 **Before the pilot starts, the decisions that matter most are the first four groups below.
-Together they cover most of the 50 Missouri open questions.** The other items can wait, or
+Together they cover most of the 52 Missouri open questions.** The other items can wait, or
 county HR can close them without you.
 
 ## What has already been checked
 
 - Legal numbers, deadlines, citations and phone numbers in the skill are recorded in
-  `facts/ledger.json` (674 facts). Each fact has its primary source, the date it was read and
+  `facts/ledger.json` (694 facts). Each fact has its primary source, the date it was read and
   a recheck date. A small number of figures are not in the ledger: some are marked
   unconfirmed in the text, and some are on a fixed list that can only shrink. CI fails any
   change that adds a new figure without a ledger fact.
@@ -90,17 +90,19 @@ and `type` = OPEN QUESTION.
    - workers' compensation care the employee arranges
    - whether a county rule requiring employees to live in the county is allowed (no general
      Missouri statute was found; `states/missouri.md`)
+   - whether an election judge's day away is paid (RSMo 115.102 bars adverse action but is
+     silent on pay; `states/missouri.md`)
 
 ## Not for you
 
-- **CHECK LOCALLY (129 items).** These depend on the county's own policy, MOU, plan document
+- **CHECK LOCALLY (134 items).** These depend on the county's own policy, MOU, plan document
   or Workday setup. County HR closes them.
 - **Missouri sources that need a person with a browser.** The Secretary of State's rules and
   records schedules (11 CSR 75, 8 CSR 10-3.070, county retention schedules), the DSS
   mandated-reporter course page, and the Ethics Commission site. They are listed with steps in
   [facts/needs-human-check.md](../facts/needs-human-check.md).
 - **Kansas items (12).** Only relevant if the county is in Kansas.
-- **Open questions marked `unclear` (18 items).** Most are in the litigation-hold templates
+- **Open questions marked `unclear` (19 items).** Most are in the litigation-hold templates
   and records-management. They say the county counselor decides whether a hold is needed,
   who receives it and when it is lifted. They describe your role when a case comes up, so no
   position is needed before the pilot. Three in the discipline templates ask whether a

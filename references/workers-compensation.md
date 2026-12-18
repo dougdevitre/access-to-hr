@@ -227,6 +227,7 @@ A strong RTW program reduces WC costs and supports employee recovery.
 - HR and department determine if restrictions can be accommodated
 - Modified duty examples: desk assignment for a field worker; no lifting for a maintenance worker; seated work for someone with foot injury
 - Why it matters for benefits: an employee offered suitable light duty may not be eligible for TTD; light duty at less than full pay brings temporary partial disability benefits instead (DWC, Benefits Available; RSMo 287.180). TTD/TPD also stop if the employee voluntarily quits while compliant work was available, or is fired for post-injury misconduct (Missouri, RSMo 287.170.4–.5)
+- FMLA side: if the WC absence runs as FMLA leave and the county offers a light-duty position, the employee is permitted but not required to accept the position; the employee may no longer qualify for WC payments (the carrier decides), but is entitled to continue on unpaid FMLA leave until able to return to the same or an equivalent job or until the 12-week FMLA leave entitlement is exhausted (29 CFR 825.702(d)(2)). Route a refusal to the carrier and the county counselor; don't pressure the employee to accept.
 
 **Step 3: Document in Workday**
 - Update leave of absence end date
@@ -361,3 +362,4 @@ Checked 2026-12-17.
 - 29 CFR Part 1952 (approved State Plans), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1952?year=mostrecent&link-type=xml
 - 29 CFR 1904.7, 1904.32, 1904.33, 1904.39 (OSHA recordkeeping and reporting), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1904?sectionnum=7&year=mostrecent
 - 29 CFR 825.207 (FMLA and workers' compensation), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=207&year=mostrecent
+- 29 CFR 825.702 (FMLA and light duty after a WC injury), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=702&year=mostrecent

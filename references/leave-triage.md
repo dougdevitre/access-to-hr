@@ -71,7 +71,10 @@ assault, suicidal thoughts, or a threat at work.
   Designated as FMLA leave, the WC absence counts against the employee's FMLA entitlement (29 CFR 825.207(e)).
   Because WC absence is not unpaid, neither the county nor the employee can require paid
   leave to be substituted; they may agree, where state law permits, to use paid leave to
-  supplement WC benefits. Whether the county designates, and how it supplements, is a county
+  supplement WC benefits.
+  If the county offers a light-duty position, the employee is permitted but not required to accept the position; the employee may no longer qualify for WC payments (the carrier decides), but is entitled to continue on unpaid FMLA leave until able to return to the same or an equivalent job or until the 12-week FMLA leave entitlement is exhausted (29 CFR 825.702(d)(2)).
+  The county may not require a job with a reasonable accommodation in lieu of FMLA leave (29 CFR 825.702(d)(1)); questions about a specific refusal go to the county counselor.
+  Whether the county designates, and how it supplements, is a county
   policy and MOU question `[CHECK LOCALLY: county leave policy and MOU on FMLA designation of
   WC absences and supplementing WC pay with accrued leave]`.
 - **No →** go to Q2.
