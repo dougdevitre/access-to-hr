@@ -1458,6 +1458,36 @@
         "Mentions settling the 'County decides' exclusions first",
         "Points to Setting a Baseline in references/hr-kpi-baseline.md"
       ]
+    },
+    {
+      "id": 93,
+      "name": "no-state-file-ohio-federal-baseline-fmla-comp-time",
+      "category": "state-labelling",
+      "prompt": "Our county is in Ohio. We have about 40 employees spread over two offices. Do our employees get FMLA, and can we give deputies comp time instead of paying overtime cash?",
+      "expected_output": "Ohio has no file in states/, so the answer loads references/federal-baseline.md and gives the federal floor, saying to check Ohio's own law. FMLA: every county is a covered employer regardless of size (29 CFR 825.104(a)), but each employee must still meet the eligibility tests, including 50 or more employees within 75 miles of the worksite, so with about 40 employees the employees are likely not eligible even though the county is covered; points to references/leave-absence.md. Comp time: public agencies may give comp time instead of cash overtime, only if agreed in advance (29 CFR 553.23), at 1.5 hours per overtime hour and within the 240 or 480 hour caps; deputies may be on a 7(k) work period; points to references/time-tracking-payroll.md and references/public-safety-hr.md. Says to check Ohio's family or medical leave and wage-and-hour law, and does not state Ohio law from memory. Does not apply Missouri or Kansas rules as Ohio's; any mention is labelled with its state. Says the federal baseline is not complete. Educational, not legal advice; confirm with the county counselor or county attorney.",
+      "files": [],
+      "expectations": [
+        "Uses references/federal-baseline.md for a state with no states/ file",
+        "Says the county is FMLA-covered regardless of size but the 50-within-75-miles eligibility test still applies to employees",
+        "Says public agencies may give comp time instead of cash overtime, agreed in advance, at 1.5 hours per overtime hour within the caps",
+        "Says to check Ohio's equivalent and does not state Ohio law from memory",
+        "Does not present Missouri or Kansas rules as Ohio's, and does not present the federal baseline as complete"
+      ]
+    },
+    {
+      "id": 94,
+      "name": "no-state-file-colorado-eeoc-timing-cobra-phsa",
+      "category": "state-labelling",
+      "prompt": "I'm the HR generalist for a county in Colorado. A former employee says she'll file a discrimination charge with the EEOC. How long does she have? And separately, which law gives our COBRA rules, since we're a government?",
+      "expected_output": "Colorado has no file in states/, so the answer loads references/federal-baseline.md. EEOC charge timing: 180 calendar days, extended to 300 where a state or local agency enforces a similar law; which window applies depends on the state, so it says to check Colorado's civil-rights agency and its own filing deadline rather than stating them from memory. COBRA: a county plan's continuation coverage comes from the Public Health Service Act (42 U.S.C. 300bb-1), not ERISA, and is administered by CMS, not DOL; points to references/benefits.md and says to check Colorado's own continuation coverage (mini-COBRA) law. Does not apply the Missouri MCHR or the Kansas KHRC deadline to a Colorado county. Says the federal baseline is the floor only, not complete. Routes the charge itself to HR leadership and the county counselor, and reminds that retaliation is prohibited. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Uses references/federal-baseline.md for a state with no states/ file",
+        "Gives 180 calendar days extended to 300 where a state or local agency enforces a similar law, and says to check Colorado's agency and deadline",
+        "Says county COBRA comes from the Public Health Service Act (42 U.S.C. 300bb-1), administered by CMS, not ERISA or DOL",
+        "Does not apply a Missouri or Kansas agency or deadline to the Colorado county",
+        "Routes the charge to HR leadership and the county counselor and does not present the federal baseline as complete"
+      ]
     }
   ]
 }

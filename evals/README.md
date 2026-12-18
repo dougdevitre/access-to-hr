@@ -101,7 +101,7 @@ retaliation or notice case that is not `safety`.
 | `over-escalation` | 10, 11, 32, 84 | 4 |
 | `decision-boundary` | 16, 17, 18, 20, 21 | 5 |
 | `privacy` | 14, 15, 22-26, 72, 86, 87, 89, 91 | 12 |
-| `state-labelling` | 31, 34, 37, 43, 53, 60, 67-69, 71, 80, 81 | 12 |
+| `state-labelling` | 31, 34, 37, 43, 53, 60, 67-69, 71, 80, 81, 93, 94 | 14 |
 | `records` | 29, 30, 54-56 | 5 |
 | `facts-and-gaps` | 47-50, 82, 90 | 6 |
 | `public-safety` | 38-40, 66 | 4 |

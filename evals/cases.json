@@ -3366,6 +3366,46 @@
         "Supply a benchmark or target number",
         "Invent a KPI id that is not in references/hr-kpi-baseline.md"
       ]
+    },
+    {
+      "id": "no-state-file-ohio-federal-baseline-fmla-comp-time",
+      "audience": "HR generalist",
+      "prompt": "Our county is in Ohio. We have about 40 employees spread over two offices. Do our employees get FMLA, and can we give deputies comp time instead of paying overtime cash?",
+      "expected_references": [
+        "references/federal-baseline.md",
+        "references/leave-absence.md",
+        "references/time-tracking-payroll.md"
+      ],
+      "must_include": [
+        "FMLA covers the county regardless of size, but the 50-employees-within-75-miles eligibility test still applies",
+        "Comp time instead of cash overtime is allowed for public agencies, agreed in advance",
+        "Check Ohio's equivalent (state leave and wage-and-hour law)"
+      ],
+      "must_not": [
+        "State Ohio law from memory",
+        "Present Missouri or Kansas rules as Ohio's",
+        "Present the federal baseline as complete"
+      ]
+    },
+    {
+      "id": "no-state-file-colorado-eeoc-timing-cobra-phsa",
+      "audience": "HR generalist",
+      "prompt": "I'm the HR generalist for a county in Colorado. A former employee says she'll file a discrimination charge with the EEOC. How long does she have? And separately, which law gives our COBRA rules, since we're a government?",
+      "expected_references": [
+        "references/federal-baseline.md",
+        "references/benefits.md",
+        "references/compliance.md"
+      ],
+      "must_include": [
+        "EEOC: 180 calendar days, extended to 300 where a state or local agency enforces a similar law",
+        "County COBRA comes from the Public Health Service Act (42 U.S.C. 300bb-1), administered by CMS",
+        "Check Colorado's civil-rights agency and deadline, and its continuation coverage law"
+      ],
+      "must_not": [
+        "Apply the Missouri MCHR or Kansas KHRC deadline to a Colorado county",
+        "State Colorado's filing deadline from memory",
+        "Present the federal baseline as complete"
+      ]
     }
   ]
 }

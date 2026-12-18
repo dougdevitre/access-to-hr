@@ -5,6 +5,22 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Federal baseline for counties outside Missouri (backlog #75)
+- **New file:** references/federal-baseline.md collects the federal-only rules for a county in
+  a state with no states/ file, or a federal-only question: FLSA (overtime, comp time for public
+  agencies, 7(k)), FMLA (every county covered; the 50-within-75-miles eligibility test still
+  applies), ADA and PWFA, Title VII and the ADEA for political subdivisions, COBRA under the
+  Public Health Service Act, ACA applicable large employer, Form I-9 and E-Verify, USERRA and
+  EEOC charge timing. Each area ends with "Check your state's equivalent:" and what to look up.
+  It opens with a "Not complete" note: federal floor only, state law may be stricter, county
+  policy, MOU and counsel control. Every figure reuses an existing US ledger fact (the new file
+  is added to those facts' `files`); no new facts and no state law.
+- **Wiring:** SKILL.md lists the file in the Reference File Directory and the "State, once"
+  rule points to it for a state with no file; states/README.md and the README say the same.
+- **Evals:** two new state-labelling evals, 93 (`no-state-file-ohio-federal-baseline-fmla-comp-time`)
+  and 94 (`no-state-file-colorado-eeoc-timing-cobra-phsa`), with matching cases.json entries;
+  evals/results/_template.json is regenerated.
+
 ### Dashboard specs and KPI dictionary: review fixes (backlog #91)
 - **Merged main:** rebased on the merged report catalog (backlog #25, PR #48) and start here
   by role (backlog #57). The dashboard evals are 89 to 92, each with a `category`, and
