@@ -103,6 +103,7 @@ Claude Code picks up skills in `~/.claude/skills/` (for you) or `.claude/skills/
 - **Check your own state.** The state-law detail is Missouri and Kansas. The skill asks which state you're in, uses that state's file and labels the other state's rules. In any other state, confirm the rule for your state.
 - **Contracts control.** Where an MOU or CBA says something different from policy, the contract usually governs. The skill will remind you of this.
 - **Safety comes first.** If someone may be in danger, call 911. For crisis support, call or text 988.
+- **Start with a pilot.** [pilot/](pilot/README.md) has a plan, usage policy, question log, smoke test, data-handling checklist and training outline for a limited pilot with a person reviewing every answer. Send the county counselor the [counsel review packet](counsel-review/README.md) first.
 
 ## How current the content is
 
@@ -131,7 +132,7 @@ Run the same checks locally:
 ```bash
 python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr   # needs: pip install pyyaml
 python3 .github/scripts/check-skill-references.py .
-node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, fact-index, eval, eval-gate, eval-runner, counsel-packet and zip-build tests
+node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, fact-index, eval, eval-gate, eval-runner, counsel-packet, pilot-kit and zip-build tests
 node scripts/check-facts.mjs                  # fact ledger: in date, values present
 node scripts/check-mo-labels.mjs              # Missouri-only law is labelled Missouri
 node scripts/scan-unledgered.mjs              # no legal number outside the ledger
