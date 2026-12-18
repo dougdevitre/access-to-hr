@@ -105,9 +105,10 @@ test("the repo passes the lint (CLI exits 0)", () => {
   assert.equal(res.status, 0, res.stderr || res.stdout);
 });
 
-test("loadFiles checks templates/ as well as SKILL.md and references/", async () => {
+test("loadFiles checks templates/ and templates/job-aids/ as well as SKILL.md and references/", async () => {
   const files = await loadFiles(new URL("../../", import.meta.url).pathname);
   assert.ok(files.has("SKILL.md"));
   assert.ok([...files.keys()].some((f) => f.startsWith("references/")));
   assert.ok(files.has("templates/sunshine-request-acknowledgment.md"), "templates/*.md should be checked");
+  assert.ok(files.has("templates/job-aids/missouri-supervisor-injury-quick-card.md"), "templates/job-aids/*.md should be checked");
 });
