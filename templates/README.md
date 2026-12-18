@@ -71,6 +71,11 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/interview-invitation.md` | routine | No |
 | `templates/conditional-offer-letter.md` | routine | No |
 | `templates/accommodation-meeting-invitation.md` | routine | No |
+| `templates/accommodation-request-acknowledgment.md` | routine | No |
+| `templates/accommodation-interactive-meeting-notes.md` | routine | No |
+| `templates/accommodation-medical-inquiry.md` | routine | No |
+| `templates/accommodation-decision-record.md` | routine | No |
+| `templates/accommodation-follow-up.md` | routine | No |
 | `templates/sunshine-request-acknowledgment.md` | routine | Yes |
 | `templates/separation-benefits-information-letter.md` | separation | No |
 | `templates/missouri-death-in-service-family-letter.md` | separation | Yes |
@@ -93,6 +98,22 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/investigation-report.md` | routine | No |
 | `templates/investigation-closeout-complainant.md` | routine | No |
 | `templates/investigation-closeout-respondent.md` | routine | No |
+| `templates/complaint-intake-form.md` | routine | No |
+| `templates/complaint-intake-supervisor-forward.md` | routine | No |
+
+The six `accommodation-*` templates are the accommodation kit behind the Interactive Process
+Steps in references/employee-relations.md: the request acknowledgment (variants for a
+disability, pregnancy-related or religious request), the meeting invitation, internal meeting
+notes, a medical inquiry (cover letters for ADA and PWFA requests and a provider questionnaire
+limited to the functional limitation, how long it is expected to last, the job functions
+affected and the changes that would help, with the GINA safe-harbor notice word for word; never
+for a religious request), the decision record and decision letter (options considered and
+reasons, the undue-hardship standard for each request type; the letter carries the
+counsel-review line even though it is routine) and the follow-up check-in. None has a diagnosis
+field. They are filed as Confidential — Medical (a religious request's records hold no medical content but go in the same
+restricted location, the closest category available), and the restricted accommodation tracker that links to them is specified
+in references/employee-relations.md, "Accommodation Tracker (Restricted)". The acknowledgment,
+decision and follow-up timing are county practice targets, not legal deadlines.
 
 The five Missouri records-request letters (the acknowledgment and the four `records-request-*`
 letters) follow the workflow in `references/open-records-requests.md`. The partially-closed
@@ -146,6 +167,21 @@ the investigator writes every finding and credibility conclusion, and the decisi
 with HR leadership and the county counselor, decides any action. The report and both letters
 carry the counsel-review line even though they are routine, and none of them states a legal
 figure or citation. They are filed in the Confidential — Investigation category.
+
+The two `complaint-intake-*` templates come before the investigation kit, at "Intake: The
+First 24 Hours" in references/employee-relations.md. `templates/complaint-intake-form.md` is
+HR's record of the first day: received date and time (when the county first heard and when HR
+received it), channel, a safety check whose rows are the SKILL.md escalation table rows as
+written, preliminary routing labels, interim measures, notifications by role, the litigation
+hold question (pointing to references/records-management.md), the acknowledgment date and time
+and the case ID. The received and acknowledged times are what the complaint-acknowledgment KPI
+in references/employee-relations.md ("Employee Relations KPIs", source: ER case log) is
+measured from. The routing labels are the intake taker's preliminary labels for choosing a
+process, not findings. `templates/complaint-intake-supervisor-forward.md` is a short checklist
+and message for a supervisor who hears a complaint: safety first, don't investigate, don't
+promise confidentiality beyond county policy, forward it to HR the same day and make sure
+retaliation does not happen. Neither states a legal figure or citation; both are filed in the
+Confidential — Investigation category.
 
 ## KPI dictionary (data template)
 

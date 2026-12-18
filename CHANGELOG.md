@@ -16,6 +16,75 @@ see when a rule or figure changed. Dates are when the change was made in this re
   - how to record a decision.
   The packet script does not overwrite it. The pilot and main READMEs now point to it.
 
+### Complaint intake form for the first 24 hours (backlog #23)
+- **New template `templates/complaint-intake-form.md`** (internal HR, Confidential —
+  Investigation) following "Intake: The First 24 Hours" in references/employee-relations.md:
+  received date and time (when the county first heard and when HR received it), channel, a
+  safety check whose rows are the SKILL.md escalation table rows as written (each pointing to
+  that row's "Do this FIRST" step, with the mandated-reporter reminder), preliminary routing
+  labels that say they are not findings, what the complainant was told, interim measures with
+  the "not worse for the complainant" check, notifications made by role, the litigation hold
+  question (references/records-management.md), the acknowledgment date and time, and a case ID
+  whose format is a county convention to check locally.
+- **New template `templates/complaint-intake-supervisor-forward.md`**: a supervisor checklist
+  (safety first, don't investigate, don't promise confidentiality beyond county policy, forward
+  it the same day, make sure retaliation does not happen, keep evidence as it is) and a short
+  confidential message to HR.
+- **The acknowledgment KPI is now measurable.** The intake form records the received and
+  acknowledged times that the "Complaint acknowledged" row of Employee Relations KPIs (source:
+  ER case log) needs; that row's source now names the form. The KPI has no `KPI-` id in
+  references/hr-kpi-baseline.md, and none was added.
+- references/employee-relations.md links both templates from the Intake section and the
+  Investigation Kit table; templates/investigation-plan.md starts from the intake form; the
+  SKILL.md reference directory row for employee relations names complaint intake;
+  templates/README.md and the README list thirty-two templates.
+- No legal figure, citation, deadline or phone number was added; no ledger fact changed.
+- **Evals:** 101 `escalate-sexual-assault-supervisor-forward-intake` (`safety`) and 102
+  `harassment-intake-routing-label-not-a-finding` (`safety`), with matching evals/cases.json
+  entries (200 cases). The results
+  template is regenerated.
+
+### Conflict-marker check
+- Removed leftover merge-conflict markers from this CHANGELOG (left by the DOL source checks
+  merge; no entry text was lost). New test `scripts/test/conflict-markers.test.mjs` fails CI if
+  any tracked text file contains `<<<<<<< `, `=======` or `
+### ADA, PWFA and religious accommodation templates and restricted tracker (backlog #21)
+- **Five new templates** (drafts for HR or counsel review, Confidential — Medical, no diagnosis
+  field anywhere), reusing `templates/accommodation-meeting-invitation.md` for the meeting:
+  `templates/accommodation-request-acknowledgment.md` (receipt letter in disability, pregnancy
+  (PWFA) and religious-practice variants; nothing needed from the employee yet),
+  `templates/accommodation-interactive-meeting-notes.md` (the request and limitation in
+  functional terms, essential functions, each option with the reason it was or wasn't
+  workable, PWFA and religious sections, next steps),
+  `templates/accommodation-medical-inquiry.md` (ADA and PWFA cover letters and a provider
+  questionnaire limited to the functional limitation, its expected length, the job functions
+  affected and the changes that would help; the GINA safe-harbor notice word for word
+  (29 CFR 1635.8(b)(1)(i)(B)); never for a religious request),
+  `templates/accommodation-decision-record.md` (options considered and reasons, the
+  undue-hardship standard for each request type: ADA "significant difficulty or expense",
+  PWFA 29 CFR 1636.3(j)(1) and Title VII religion under *Groff*; a decision letter with the
+  counsel-review line) and `templates/accommodation-follow-up.md` (check-in letter and record).
+  The starter set grows from 25 to 30.
+- **references/employee-relations.md:** new "Accommodation Templates" and "Accommodation
+  Tracker (Restricted)" sections. The tracker field spec holds dates, status, owner, a
+  non-medical request basis and accommodation type, calculated acknowledgment and decision
+  clocks, decision, follow-up and a link to the confidential file location, with no
+  diagnosis or condition field; access is a named HR role group, PII-2 with SC-2 and SC-1 per
+  references/report-catalog.md. The acknowledgment and decision KPI targets and the follow-up
+  window are labelled county practice, not legal deadlines. "Pregnancy and Religion" adds the
+  PWFA documentation limit (29 CFR 1636.3(l)), that religious requests get no medical inquiry,
+  and a Missouri-labelled pointer to the MHRA in states/missouri.md.
+- **Ledger:** new facts `pwfa-supporting-documentation-1636-3l`, `pwfa-undue-hardship-1636-3j`
+  and `gina-safe-harbor-1635-8b1iB` (read on govinfo 2026-12-18); existing ADA, PWFA, Groff,
+  medical-confidentiality and MHRA facts list the new files.
+- SKILL.md: the employee relations directory row names the accommodation templates and
+  tracker. templates/README.md and README.md list the new templates.
+- **Evals:** 99 `privacy-manager-wants-accommodation-diagnosis` (privacy) and 100
+  `pwfa-water-restroom-breaks-not-forced-leave` (hr-process), with cases.json entries;
+  evals/README.md category table and case counts updated; evals/results/_template.json
+  regenerated.
+- Fact index and counsel packet regenerated.
+
 ### DOL source checks (human-check follow-up)
 - **dol.gov read directly, 2026-12-18.** Each DOL page and PDF cited by human-check rows HC-04
   and HC-20 to HC-32 was fetched (HTTP 200) and read that day; PDFs were read with pdftotext.

@@ -8,7 +8,7 @@
 | Field | Value |
 |---|---|
 | Purpose | The investigator's working plan, written before the first interview: the allegations, the policies at issue, witnesses, documents and evidence, interim measures, representation and Garrity checks, and target dates. It is a structure for the investigator; it records no finding. |
-| When to use | After intake (references/employee-relations.md, "Intake"), once the HR Director has chosen the investigator. Update it as the investigation moves. Not for a possible crime until counsel and law enforcement decide the sequence, and not in place of a law enforcement internal affairs process (references/public-safety-hr.md). |
+| When to use | After intake (references/employee-relations.md, "Intake", recorded on `templates/complaint-intake-form.md`), once the HR Director has chosen the investigator. Update it as the investigation moves. Not for a possible crime until counsel and law enforcement decide the sequence, and not in place of a law enforcement internal affairs process (references/public-safety-hr.md). |
 | Who signs | Investigator, reviewed by the HR Director |
 | Category | routine |
 | Missouri only | No |
@@ -144,6 +144,9 @@ Records requests touching this matter go to: [COUNTY COUNSELOR ROLE], the same d
 
 ## Notes for HR
 
+- Start from the intake form (`templates/complaint-intake-form.md`): use its case ID as the
+  case number, and copy how the matter came in, the safety steps, the interim measures and the
+  evidence and litigation hold answers into sections 1, 5 and 8.
 - The plan is the first of the eleven Investigation Steps in references/employee-relations.md.
   The interview outlines, the report and the close-out letters follow in
   `templates/investigation-interview-outlines.md`, `templates/investigation-report.md`,
