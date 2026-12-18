@@ -116,12 +116,13 @@ CI checks all of these. Run them locally first:
 ```bash
 pip install pyyaml
 python3 .github/scripts/check-skill-references.py .
-node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, fact-index, eval, eval-gate, template and zip-build tests
+node --test scripts/test/*.test.mjs           # ledger, Missouri-label, unledgered-scan, fact-index, eval, eval-gate, eval-runner, counsel-packet, template and zip-build tests
 node scripts/check-facts.mjs                  # fact ledger: in date, values present
 node scripts/check-mo-labels.mjs              # Missouri-only law is labelled Missouri
 node scripts/scan-unledgered.mjs              # no legal number outside the ledger (--report for per-file counts)
 node scripts/scan-unledgered.mjs --base-baseline <file>   # also fail if the baseline grew against <file> (CI does this on PRs)
 node scripts/build-fact-index.mjs --check     # references/fact-index.md matches the ledger (run without --check to regenerate)
+node scripts/run-evals.mjs --dry-run          # optional, not in CI: what a model-graded eval run would cost (evals/runner.md)
 python3 .github/scripts/check-skill-frontmatter.py SKILL.md workday-county-hr
 scripts/build-skill-zip.sh                    # builds dist/workday-county-hr.zip
 ```

@@ -5,6 +5,24 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Eval runner and counsel review packet
+- **Eval runner (`scripts/run-evals.mjs`, [evals/runner.md](evals/runner.md)):** answers each
+  eval with the skill loaded (it can read only the files that ship in the skill zip), plays
+  multi-turn cases as one conversation, runs each safety case 3 times, and grades every run
+  against the case and evals/rubric.md with a model. A full run writes
+  `evals/results/<version>.json` in the release gate's format; partial runs and all
+  transcripts go to `evals/runs/` (not in git). `--dry-run` needs no key and shows the calls
+  and a rough cost. Model grades still need a person's spot-check before a release. The
+  `Eval run` workflow runs it on demand with the `ANTHROPIC_API_KEY` secret and uploads the
+  results; it never commits. Adds `package.json` (the Claude API SDK, used only by the runner;
+  CI needs no npm install).
+- **Counsel review packet (`counsel-review/`, `scripts/build-counsel-packet.mjs`):** every
+  `[VERIFY]` and `[CHECK LOCALLY]` marker and every sentence where the skill says a rule is
+  unsettled or is the county counselor's call, with file, line, section, topic, jurisdiction
+  and a suggested owner, as a CSV with columns for decisions and a review memo. Sign-off goes
+  in `counsel-review/SIGNOFF.md`, which regeneration never overwrites. Not part of the skill
+  zip.
+
 ### Dashboard specs and KPI dictionary: review fixes (backlog #91)
 - **Merged main:** rebased on the merged report catalog (backlog #25, PR #48) and start here
   by role (backlog #57). The dashboard evals are 89 to 92, each with a `category`, and
