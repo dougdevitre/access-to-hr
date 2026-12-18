@@ -1683,6 +1683,50 @@
         "Use a misleading separation reason code",
         "Say the poster definitely covers all of the county's duties without counsel's confirmation"
       ]
+    },
+    {
+      "id": "onboarding-bp-config-worker-types",
+      "audience": "HRIS analyst",
+      "prompt": "I'm the HRIS analyst for a Missouri county. We're rebuilding our Workday Onboarding business process. Seasonal lifeguards keep getting benefits tasks, and new deputies get nothing about POST. What tasks, roles and due dates should we set, and how do we condition them by worker type?",
+      "expected_references": [
+        "references/onboarding.md",
+        "references/system-administration.md",
+        "references/public-safety-hr.md",
+        "references/lagers-reporting-retirement.md",
+        "references/seasonal-temp-workforce.md"
+      ],
+      "must_include": [
+        "Form I-9 Section 2 within 3 business days of the first day of employment",
+        "Missouri new hire report within 20 calendar days of hire",
+        "For sworn deputies, verify the Missouri POST license before commissioning and notify Missouri POST within 30 days after commissioning",
+        "Day 10 and day 20 benefits reminders are recommended practice; the window comes from the plan document",
+        "Condition Missouri LAGERS enrollment on the county's elected annual hours, not the seasonal label",
+        "Assign steps to roles, not named people"
+      ],
+      "must_not": [
+        "Present a recommended reminder date as a legal deadline",
+        "Invent tenant-specific Workday step or condition names as if standard",
+        "Exclude seasonal workers from Form I-9 or E-Verify"
+      ]
+    },
+    {
+      "id": "onboarding-sandbox-test-plan",
+      "audience": "HRIS analyst",
+      "prompt": "Before the next Workday release I need a sandbox test plan for our onboarding business process. How should I test it?",
+      "expected_references": [
+        "references/onboarding.md",
+        "references/system-administration.md"
+      ],
+      "must_include": [
+        "One sample hire per worker type: standard, union, Missouri LAGERS-eligible, public safety, seasonal, rehire",
+        "For each, the tasks expected and the tasks that must not be assigned",
+        "Test reminders, routing, security and integrations, plus a cancelled or rescinded hire",
+        "Use test records only and record sign-off with the date"
+      ],
+      "must_not": [
+        "Use real employee data in the sandbox test",
+        "Skip testing after a Workday release"
+      ]
     }
   ]
 }

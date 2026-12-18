@@ -66,6 +66,104 @@ Configure the onboarding business process to assign:
 9. Self-identification forms (voluntary): race/ethnicity, disability, veteran status
 
 **Watch out:** the new hire benefits window is short. Send a reminder at day 10 and day 20.
+The full configuration spec, with roles, offsets, conditions and a sandbox test plan, follows.
+
+---
+
+## Onboarding Business Process Configuration Spec
+
+Use this table to set up or audit the Onboarding business process in one pass, so each new hire
+sees only the tasks that apply to them. It is a configuration spec, not legal advice: confirm the
+legal rows with the county counselor and the policy rows with HR leadership.
+
+**How to read it**
+
+- **Day 0** is the first day of work. Offsets are calendar days unless the row says business days.
+- **Type of offset.** *Legal* rows are set by law; the deadline cell quotes the rule and its source.
+  *Practice* rows are recommended practice and configurable: change the offset to fit county
+  policy, the MOU or the plan document.
+- **Roles.** Assign every step to a role (HR Partner, Benefits Partner, Payroll Partner, HRIS,
+  Hiring Manager, Department Onboarding Contact), never a named person, so the process survives
+  turnover (references/system-administration.md, "Business Process Configuration").
+- **Conditions.** Worker-type conditions read fields already on the hire: union or bargaining unit,
+  retirement plan eligibility, job profile (sworn law enforcement), worker type or time type
+  (seasonal, temporary), and the hire reason (rehire).
+- **Tenant variance.** The step names below describe the work. Step types, condition rule names,
+  the eligibility fields they read and the hire reasons available differ by tenant
+  `[CHECK LOCALLY: the step names, condition rules and hire reasons in your tenant's Onboarding and Hire business process definitions]`.
+  Navigation based on standard Workday HCM. Tenant customization varies — verify in your environment.
+
+### Tasks, roles, offsets and reminders
+
+| # | Task | Assigned role | Due (offset from Day 0) | Type | Reminders | Applies to |
+|---|---|---|---|---|---|---|
+| 1 | Personal information and emergency contacts | New hire | Day 0 | Practice | Day 2 if open | All |
+| 2 | Federal W-4 and state withholding form | New hire | Before first payroll | Practice (collect the W-4 and Missouri withholding form before first payroll; other states use their own form) | Day 2 if open; Payroll Partner sees open items before the payroll cutoff | All |
+| 3 | Direct deposit | New hire | Before first payroll | Practice | Day 2 if open | All (paper check if the county allows) |
+| 4 | Form I-9 Section 1 | New hire | No later than the first day of employment | Legal (8 CFR 274a.2) | Sent before Day 0 with the offer; HR Partner alerted on Day 0 if open | All new hires, including seasonal and part-time; rehires see row 17 |
+| 5 | Form I-9 Section 2 (document review) | HR Partner or I-9 designee | Within 3 business days of the first day of employment; first day if the job lasts less than 3 business days | Legal (USCIS M-274; 8 CFR 274a.2) | Day 1 and the morning of the due date to the HR Partner | All new hires |
+| 6 | E-Verify case | HR Partner or E-Verify user | Create the case no later than the third business day after the employee starts work | Legal (E-Verify User Manual; county MOU with DHS). **Missouri:** counties must participate (RSMo 285.530) and the duty has no seasonal exception | With row 5 | All new hires in an enrolled county |
+| 7 | New hire report to the state | Payroll Partner or HRIS (integration) | **Missouri:** Within 20 calendar days of hire (hire date = earlier of W-4 signing or first day of work); electronic filers may use the two-transmission schedule in references/system-administration.md. Other states: the state's own new hire deadline | Legal (RSMo 285.300) | Integration error alert to HRIS the day after each file | All new hires and rehires |
+| 8 | Notices at hire: FMLA general notice (At hire, if not in a handbook) and the **Missouri** domestic and sexual violence leave notice (RSMo 285.665) | HR Partner (sent as a document to acknowledge) | Day 0 | Legal (timing at hire; see "Day 1 to Day 3" above) | Day 3 if not acknowledged | All |
+| 9 | Benefits enrollment (new hire event) | New hire; Benefits Partner reviews | End of the plan's new hire window `[CHECK LOCALLY: window length and the date it counts from in the Section 125 plan document]` | Practice reminder dates; window set by the plan | **Day 10 and Day 20** (recommended; move them earlier if the plan window is shorter), plus Benefits Partner alert before the window closes | Benefits-eligible positions; not seasonal or temporary positions unless eligible (see row 15) |
+| 10 | Retirement enrollment: **Missouri** LAGERS | Benefits Partner | Enroll in ECLIPSE as soon as possible after hire (LAGERS guidance) | Practice offset; membership itself is not optional: Employees cannot individually opt out of LAGERS coverage. | Day 5 if not enrolled | **Missouri:** positions in a covered department that require the county's elected annual hours `[CHECK LOCALLY: hours election in ECLIPSE, Agency Details > Profile]`. Other states: the state or county plan |
+| 11 | Track the LAGERS contribution start date (**Missouri**) | Payroll Partner | Set on Day 0: six full months of service, or immediately if the employee has six or more months with another LAGERS employer | Practice reminder; rule from LAGERS (references/lagers-reporting-retirement.md) | Payroll alert in the month contributions start | Same as row 10 |
+| 12 | Policy acknowledgments: handbook, harassment, computer use, Sunshine Law awareness (**Missouri**), safety | New hire | Day 5 | Practice | Day 3 and Day 5 | All |
+| 13 | Required training assignments (references/learning-development.md) | HR Partner or training coordinator | Day 30 for general courses | Practice | Day 20 if open | All; add role-based courses by job profile |
+| 14 | Self-identification forms (voluntary) | New hire | Day 5 (optional; never required) | Practice | One reminder only | All; the new hire can decline |
+| 15 | ACA hours tracking group | Benefits Partner | Day 0 | Practice (rules in references/seasonal-temp-workforce.md) | None | Seasonal, temporary and variable-hour hires |
+| 16 | Union information: MOU, union contact, and any notice to the union the MOU requires | HR Partner or labor relations | Per the MOU `[CHECK LOCALLY: the MOU's new hire notice, orientation time and dues authorization terms]` | Practice unless the MOU sets a date | Day 5 if open | Positions in a bargaining unit |
+| 17 | Rehire checks: rehire eligibility on the prior termination record; I-9 path | HR Partner | Before Day 0 for eligibility; I-9 deadlines as rows 4–5. Complete a new I-9, or, for a rehire within 3 years of the date the original Form I-9 was completed, use Supplement B of the prior I-9 | Legal for the I-9 path (8 CFR 274a.2(c)(1)) | With rows 4–5 | Hire reason = rehire |
+| 18 | Rehired retiree check (**Missouri** LAGERS) | Benefits Partner | Before the first paycheck: confirm coverage and status with LAGERS (references/lagers-reporting-retirement.md, "Rehire of a retiree") | Practice offset | Day 0 if open | Rehires who draw a LAGERS benefit, from this county or another LAGERS employer |
+| 19 | Peace officer license check (**Missouri** POST) | HR Partner with the sheriff's office | Before commissioning. Missouri: "No person shall hold a commission as a peace officer without a valid peace officer license" (RSMo 590.020.1) | Legal | Day −5 to the HR Partner if not verified | Sworn law enforcement job profiles |
+| 20 | Commissioning notice to Missouri POST | Sheriff (chief executive officer), HR supports | The chief executive officer must notify Missouri POST within 30 days after commissioning any peace officer (RSMo 590.070.1) | Legal | Day 20 to the HR Partner and the sheriff's office | Sworn law enforcement job profiles |
+| 21 | Fingerprints and Rap Back enrollment; public safety certifications (EMS, fire, jail) on file | Sheriff's office or department, HR Partner | Before commissioning or before working in the role | Legal requirement, practice offset (references/public-safety-hr.md) | Day −5 if not on file | Public safety job profiles |
+| 22 | Minor work certificate on file (**Missouri**, ages 14–15) | HR Partner | Before Day 0 | Legal requirement, practice offset (references/seasonal-temp-workforce.md) | Day −3 if not on file | Seasonal or youth hires under 16 |
+| 23 | IT account, equipment, workspace, keys, badge | IT; Department Onboarding Contact | Day −5 (business days) | Practice | Day −7 to IT and the department | All |
+| 24 | Manager check-ins | Hiring Manager | Day 30, Day 60, Day 90 | Practice | On each date | All except seasonal positions shorter than the check-in date |
+
+`[CHECK LOCALLY: union notice terms, benefits window, Missouri LAGERS hours election and any county policy deadlines before you set the offsets in rows 9, 10 and 16]`
+
+### Conditions by worker type
+
+| Worker type | Adds | Removes or changes |
+|---|---|---|
+| Standard full-time, benefits-eligible | Rows 1–14, 23, 24 | — |
+| Union (bargaining unit) | Row 16; check the MOU for probation length and any orientation or dues step | Policy acknowledgments must not conflict with MOU terms |
+| **Missouri** LAGERS-eligible | Rows 10 and 11 (and 18 on rehire) | Not used outside Missouri; other states map to their plan |
+| Public safety (sworn) | Rows 19–21; **Missouri** POST rows apply to sworn job profiles | Probation and training per department rules (references/public-safety-hr.md) |
+| Seasonal or temporary | Rows 1–8, 12, 15, 23; row 22 for minors | Row 9 only if eligible; row 10 only if the position requires the county's elected annual hours; row 24 shortened |
+| Rehire | Row 17; row 18 for retirees | I-9 follows row 17; rehire eligibility checked before the offer |
+
+A worker can match more than one type (for example a seasonal rehire, or a union deputy).
+Conditions should add tasks, not replace whole sub-processes, so every matching row runs.
+
+### Sandbox test plan
+
+Run this in the sandbox before moving a change to production, after each Workday release, and
+after any change to the Onboarding or Hire business process. Use one sample hire per worker type.
+Use test records only (for example "Test Hire A"), never a real person's data.
+
+| Sample hire | Set up | Expect assigned | Expect NOT assigned |
+|---|---|---|---|
+| A. Standard full-time | General department, benefits-eligible, non-union | Rows 1–14, 23, 24 | 15–22 |
+| B. Union | As A, in a bargaining unit | As A, plus 16 | 17–22 |
+| C. **Missouri** LAGERS-eligible | Covered department, position above the hours election | As A, with 10 and 11 | 18 unless a rehire |
+| D. Public safety (sworn deputy) | Sworn law enforcement job profile | As A, plus 19–21 | 22 |
+| E. Seasonal | Seasonal worker type, part-time, under 16 for one variant | 1–8, 12, 15, 23; 22 for the minor variant | 9 and 10 unless eligible |
+| F. Rehire | Prior termination record marked eligible for rehire; one variant a LAGERS retiree (**Missouri**) | As the position requires, plus 17; 18 for the retiree variant | A second new I-9 task when the rehire uses Supplement B |
+
+For each sample hire, check and record pass or fail:
+
+1. **Routing:** each step goes to the role in the table, and a person fills each role for the test organization
+2. **Due dates:** Workday computes each offset from Day 0; legal rows show the deadline quoted above
+3. **Reminders:** the Day 10 and Day 20 benefits reminders, and the other reminders, fire to the right inbox; set the sandbox date forward to test them
+4. **Conditions:** the "Expect NOT assigned" tasks do not appear; a hire that matches two types gets both sets
+5. **Security:** the new hire sees only their own tasks; self-identification and I-9 data are visible only to the groups in references/system-administration.md, "Sensitive Data to Restrict"
+6. **Integrations:** the new hire appears in the state new hire file and, for sample C, in the retirement file test
+7. **Negative tests:** cancel a hire mid-process and rescind a hire; open tasks close and no reminders keep firing
+8. **Sign-off:** HRIS, the HR Partner and Benefits record the results with the date, then keep the test results with the release regression script (references/system-administration.md, "Releases and Sandbox")
+
 
 ---
 
@@ -131,6 +229,9 @@ Checked 2026-12-17.
 - Missouri RSMo 285.625 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.625
 - Missouri RSMo 285.665 (Notice to employees summarizing requirements for leave due to domestic or sexual violence), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.665
 - Missouri RSMo 285.300 (new hire reporting; date of hire), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.300
+- Missouri RSMo 590.020 (peace officer license required for a commission), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=590.020
+- Missouri RSMo 590.070 (notice to the POST director within thirty days after commissioning), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=590.070
+- Missouri LAGERS, Your guide to LAGERS reporting (enrollment, no individual opt-out, contribution start), read 2026-12-18: https://www.molagers.org/employers/quick-guide-to-lagers-reporting/
 - USCIS, Form I-9 instructions: https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf
 - USCIS I-9 Central, Completing Supplement B (reverification and rehires): https://www.uscis.gov/i-9-central/complete-correct-form-i-9/completing-supplement-b-reverification-and-rehires-formerly-section-3
 - E-Verify User Manual 2.2, Create a Case: https://www.e-verify.gov/e-verify-user-manual-20-initial-verification/22-create-a-case

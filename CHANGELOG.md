@@ -5,6 +5,26 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Onboarding business process spec and test plan (backlog #51)
+- **Configuration spec (onboarding.md, new section):** a table for the Onboarding business
+  process with each task, the assigned role, the due-date offset from the first day of work,
+  reminders and the worker types it applies to. Legal rows quote their rule from the fact
+  ledger (Form I-9 Sections 1 and 2, E-Verify, the Missouri new hire report, notices at hire,
+  the Missouri POST license and the notice to Missouri POST within 30 days after commissioning
+  under RSMo 590.070.1). Practice rows, including the day 10 and day 20 benefits reminders, are
+  labelled recommended and configurable. Missouri LAGERS enrollment is conditioned on the
+  county's elected annual hours; union terms, the benefits window and step names are marked
+  check locally because they vary by MOU, plan and tenant.
+- **Conditions by worker type:** union, Missouri LAGERS-eligible, public safety, seasonal
+  (including minors) and rehire (including rehired LAGERS retirees), with the rule that
+  conditions add tasks so a hire that matches two types gets both sets.
+- **Sandbox test plan:** one sample hire per worker type, with tasks expected and not
+  expected, and checks for routing, due dates, reminders, security, integrations, cancelled
+  and rescinded hires, and sign-off.
+- **system-administration.md:** the business process checklist and release regression script
+  now point to the onboarding spec and test plan.
+- **Evals:** two new cases (73, 74) for the configuration spec and the test plan.
+
 ### Missouri answer audit
 22 realistic Missouri county HR questions were answered from the skill's own files, then each
 answer was checked against primary sources (revisor.mo.gov, labor.mo.gov, Missouri DSS, govinfo,
