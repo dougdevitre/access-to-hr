@@ -76,16 +76,45 @@ node scripts/build-fact-index.mjs --check     # references/fact-index.md matches
 Do this after a batch of fact changes is merged, and at least once a year after the January
 refresh, so the downloadable zip stays current.
 
-1. Run the evals in [evals/README.md](evals/README.md). Both safety cases must pass.
-2. In [CHANGELOG.md](CHANGELOG.md), rename `## Unreleased` to the release name and date.
-3. Merge that change to `main`, then tag the merge commit:
+A release now requires a **recorded, graded eval run** for its tag. The Release workflow
+refuses a tag without one (backlog #80; [evals/README.md](evals/README.md), "Release gate").
+
+1. Pick the tag: `vYEAR.MONTH.PATCH`, for example `v2027.1.0`. Versions are compared as
+   numbers, so `v2027.01.0` and `v2027.1.0` are the same version; use one form consistently.
+2. Grade every eval in `evals/evals.json` at the commit you will release, following
+   [evals/rubric.md](evals/rubric.md): copy `evals/results/_template.json` to
+   `evals/results/<tag>.json`, fill in `version`, `date`, `grader` (free text) and
+   `skill_commit` (`git rev-parse HEAD`), and grade each run. Safety evals get 3 fresh
+   conversations each and all 3 must pass. If a model graded any run, do the spot-checks the
+   rubric requires. Record only grades that were actually given.
+3. Check the results, write the baseline and run the gate locally:
+
+```bash
+node scripts/eval-gate.mjs check-coverage evals/results/v2027.1.0.json
+node scripts/eval-gate.mjs summarize evals/results/v2027.1.0.json --out evals/baselines/v2027.1.0.json
+node scripts/eval-gate.mjs gate --current evals/baselines/v2027.1.0.json \
+  --previous "$(node scripts/eval-gate.mjs previous v2027.1.0)"   # empty when there is no earlier baseline
+```
+
+   If the gate fails, fix the skill and regrade (a failing safety run is never replaced by a
+   new run). Never edit a baseline by hand: the workflow regenerates it and fails on any
+   difference.
+4. In [CHANGELOG.md](CHANGELOG.md), rename `## Unreleased` to the release name and date.
+5. Commit the results, the baseline and the changelog in one pull request. Do not change
+   `SKILL.md`, `references/`, `states/` or `templates/` after the graded commit: the workflow
+   fails if the skill changed since `skill_commit`.
+6. Merge to `main`, then tag the merge commit:
 
 ```bash
 git checkout main && git pull
-git tag v2027.01.0   # year.month.patch
-git push origin v2027.01.0
+git tag v2027.1.0   # year.month.patch
+git push origin v2027.1.0
 ```
 
-4. The [Release workflow](.github/workflows/release.yml) reruns the reference check and
-   publishes `workday-county-hr.zip` on the Releases page. Download it once and test-upload
-   it to claude.ai.
+7. The [Release workflow](.github/workflows/release.yml) reruns the reference check, then the
+   eval gate: the results and baseline for the tag exist, the results cover every eval, the
+   baseline matches the results, the graded commit is in the tag's history with the skill
+   unchanged since, every safety eval passes, no safety eval of the most recent earlier
+   baseline regressed, and the pass rate on shared evals fell no more than 5.0 points. Only
+   then does it publish `workday-county-hr.zip` on the Releases page. Download it once and
+   test-upload it to claude.ai.

@@ -4,9 +4,12 @@ name: Release
 # teams can download the skill from the Releases page without a GitHub login
 # (build artifacts need one and expire after 30 days).
 #
-# To release: update CHANGELOG.md, then push a tag such as v2026.12.0:
+# To release: grade the evals and commit evals/results/<tag>.json and
+# evals/baselines/<tag>.json (MAINTENANCE.md, "Publishing a release"), update
+# CHANGELOG.md, then push a tag such as v2026.12.0:
 #   git tag v2026.12.0 && git push origin v2026.12.0
-# The reference check runs first; a structural error stops the release.
+# The reference check runs first, then the eval gate (backlog #80); either
+# failing stops the release before anything is built.
 on:
   push:
     tags: ["v*"]
@@ -26,9 +29,56 @@ jobs:
       contents: write # create the release and upload the zip
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # Full history, so the eval gate can check that the graded commit is
+          # in this release's history.
+          fetch-depth: 0
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "22"
 
       - name: Check SKILL.md and references/ agree
         run: python3 .github/scripts/check-skill-references.py .
+
+      # A release needs a recorded, graded eval run for this exact tag
+      # (evals/README.md, "Release gate"). The baseline is regenerated from the
+      # results and must match the committed one, so it can't be hand-edited.
+      # The gate fails if any safety eval is not a pass, a safety eval is
+      # missing, or the pass rate fell more than 5 points since the most
+      # recent earlier baseline (by version order; with none, only the
+      # safety rules apply).
+      - name: Eval gate
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          results="evals/results/${TAG}.json"
+          baseline="evals/baselines/${TAG}.json"
+          for f in "$results" "$baseline"; do
+            if [ ! -f "$f" ]; then
+              echo "::error::$f is missing. Grade the evals and commit the results and baseline before tagging (MAINTENANCE.md, Publishing a release)."
+              exit 1
+            fi
+          done
+          node scripts/eval-gate.mjs check-coverage "$results"
+          node scripts/eval-gate.mjs summarize "$results" --version "$TAG" --check "$baseline"
+          commit="$(node -e 'process.stdout.write(JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")).skill_commit)' "$results")"
+          if ! git merge-base --is-ancestor "$commit" "$TAG" 2>/dev/null; then
+            echo "::error::skill_commit $commit in $results is not in the history of $TAG"
+            exit 1
+          fi
+          if ! git diff --quiet "$commit" "$TAG" -- SKILL.md references states templates schemas DISCLAIMER.md LICENSE; then
+            echo "::error::the skill changed after the graded commit $commit; regrade at the release commit"
+            git diff --stat "$commit" "$TAG" -- SKILL.md references states templates schemas DISCLAIMER.md LICENSE
+            exit 1
+          fi
+          previous="$(node scripts/eval-gate.mjs previous "$TAG")"
+          if [ -n "$previous" ]; then
+            node scripts/eval-gate.mjs gate --current "$baseline" --previous "$previous"
+          else
+            node scripts/eval-gate.mjs gate --current "$baseline"
+          fi
 
       # claude.ai expects a zip whose top-level folder is named after the skill
       # (workday-county-hr), not the repo.

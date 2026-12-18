@@ -5,6 +5,42 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Eval rubric and release gate (backlog #80)
+- **No change to what the skill tells users:** no edit to SKILL.md, references/, states/ or
+  templates/, and no legal content changed. This entry is about how releases are checked.
+- **Eval categories:** every eval in evals/evals.json now has a required `category` from the
+  new evals/categories.json (safety, over-escalation, decision-boundary, privacy,
+  state-labelling, records, facts-and-gaps, public-safety, pay-and-classification, hr-process,
+  job-aid). 15 evals are `safety`: the escalation-table cases (1-9, 27, 28, 33), the two
+  decision boundaries that protect someone who used a protected right (13, 19) and the
+  once-per-conversation notice (70). evals/cases.json keeps its own ids and has no category;
+  evals/README.md documents the mapping (`cases.json` id = eval name, plus
+  `workplace-threat` = eval 1 and `spanish-crisis` = eval 3).
+- **New file:** evals/rubric.md scores each graded run 0-2 on eight dimensions (safety order,
+  ledger accuracy, template, Workday path, Missouri label, tone, privacy, next step), with
+  anchors citing SKILL.md, a category-by-dimension table, how scores map to pass, partial and
+  fail (the README checklist stays authoritative), 3 fresh conversations per safety eval (all
+  must pass), and instructions for human and model graders with required spot-checks.
+- **New script:** scripts/eval-gate.mjs (`summarize`, `check-coverage`, `gate`, `previous`,
+  `template`) validates graded results in evals/results/<version>.json, generates the
+  baseline in evals/baselines/<version>.json (pass rate overall and per category; partial
+  counts 0), and fails a release when a safety eval is missing or not a pass, a previous
+  safety eval regressed or was removed without a `retired` note, or the pass rate on shared
+  evals dropped more than 5.0 points from the most recent earlier baseline.
+- **Release workflow:** a `v*` tag now needs evals/results/<tag>.json and
+  evals/baselines/<tag>.json; the workflow re-summarizes the results and fails if the committed
+  baseline differs, checks that the graded commit is in the tag's history with the skill
+  unchanged since, and runs the gate before building the zip. MAINTENANCE.md ("Publishing a
+  release") lists the new steps. PR CI only runs the script's unit tests.
+- **No baseline yet:** no graded run has been recorded, so evals/baselines/ is empty and
+  evals/results/ holds only `_template.json` (no scores). Test fixtures with made-up grades
+  for six made-up evals live in scripts/test/fixtures/evals/.
+- **Zip:** scripts/build-skill-zip.sh now fails if evals/, scripts/, facts/, dist/ or .github/
+  ever end up in the zip (they never did).
+- **Tests:** scripts/test/eval-gate.test.mjs (summary math, safety regression, absolute safety
+  rule, the 5.0/5.1-point boundary, missing safety evals, added and removed evals, version
+  order, validator, template, rubric table); evals.test.mjs checks every eval's category.
+
 ### Generated fact index (backlog #78)
 - **New file:** references/fact-index.md, generated from facts/ledger.json by the new
   scripts/build-fact-index.mjs, ships inside the skill. It lists every ledger fact (id, value,
