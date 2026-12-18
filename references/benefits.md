@@ -204,7 +204,8 @@ the event and the enrollment window come from the county's calendar `[CHECK LOCA
 15. Benefits lead: process defaults for non-completers per each plan's rules.
 16. Benefits lead: review exceptions (errors, incomplete events, unverified dependents).
 17. Benefits lead: accept late requests only as the plan rules allow, and record why; a
-    mid-year change follows "Life Events" below.
+    mid-year change follows "Life Events" below, and a late or denied request follows its
+    "Denials and Late Requests".
 
 **Post-close**
 
@@ -259,12 +260,109 @@ Carrier files go through the benefits carrier integrations (references/vendor-hr
 
 ## Life Events
 
-Common events: marriage, divorce, birth or adoption, loss of other coverage, change in
-employment status. Employees request changes in Workday (Me > Benefits > Change Benefits).
+A life event lets an employee change benefit elections outside open enrollment. The county
+decides which events it accepts, what proof it takes, the request window, coverage effective
+dates and how deductions change: they come from the county's plan documents, its Section 125
+cafeteria plan document, the carrier contracts and the MOU. This section helps HR process a
+request in Workday; it never sets those rules. Employees request changes in Workday (Me >
+Benefits > Change Benefits).
 
-- Enforce the plan's life-event window `[CHECK LOCALLY: window length in your Section 125 plan document — commonly 30 days]`. The 30 days is plan-design practice, not a DOL figure. For group health coverage, HIPAA special enrollment sets a floor: the plan must allow at least 30 days to request coverage after a marriage, birth, adoption or placement for adoption, or loss of other coverage, and at least 60 days after losing Medicaid or CHIP eligibility or becoming eligible for state premium assistance (DOL EBSA, FAQs on HIPAA Portability, Q8-Q10). The FAQ is written for private employer plans; confirm with the plan administrator how the county's governmental plan applies these windows
-- Require documentation (marriage certificate, birth certificate)
-- Divorce: ex-spouse loses eligibility and is a COBRA qualified beneficiary
+- **The window.** The request window is set in the Section 125 plan document and each plan's
+  own terms `[CHECK LOCALLY: the life event request window for each event type in the Section 125 plan document and each plan, and the date it counts from]`. Do not use a typical figure. For group health coverage, HIPAA special enrollment sets a floor: the plan must allow at least 30 days to request coverage after a marriage, birth, adoption or placement for adoption, or loss of other coverage, and at least 60 days after losing Medicaid or CHIP eligibility or becoming eligible for state premium assistance (DOL EBSA, FAQs on HIPAA Portability, Q8-Q10). The FAQ is written for private employer plans; confirm with the plan administrator how the county's governmental plan applies these windows
+- **Which changes an event allows.** The plan document's permitted election change rules say
+  which election changes each event allows and whether the change must be consistent with the
+  event `[CHECK LOCALLY: permitted election change rules in the Section 125 plan document; ask benefits counsel how they apply]`.
+- **Late requests.** A request after the plan's window usually waits for the next open
+  enrollment, unless the plan document says otherwise `[CHECK LOCALLY: whether the plan allows any late life event request, and on what terms]`.
+  See "Denials and Late Requests" below.
+- **Documents.** The plan decides what proof it accepts. Ask only for what the plan needs to
+  confirm the event and the date. Store life event and dependent verification documents with
+  benefits records (Workday document category "Benefits", references/records-management.md,
+  "Document Categories Setup"), never in the personnel file, a Workday comment or email
+  `[CHECK LOCALLY: whether dependent verification documents are kept in Workday, with the carrier or with a verification vendor]`.
+  Dependent details and health plan elections are sensitive (references/privacy-and-redaction.md).
+
+### Life Events by Type
+
+The documents column lists examples only. "Change Benefits" is the employee's request (Me >
+Benefits > Change Benefits); the benefits team reviews it in the county's Benefits business
+process `[CHECK LOCALLY: life event type names and approval steps in the county's Workday tenant]`.
+Deduction timing for every event follows the plan and the payroll calendar
+`[CHECK LOCALLY: when a life event change reaches the paycheck, and the cutoff for each pay period]`
+(references/time-tracking-payroll.md, "Payroll Calendar Essentials"). Notes A to C are below
+the table.
+
+| Event | Documents (examples; the plan decides) | Workday | COBRA triggered? | Beneficiary reminder | Deduction timing | HR checks |
+|---|---|---|---|---|---|---|
+| Marriage | Marriage certificate or other proof the plan accepts | Change Benefits, marriage event type | No: not a qualifying event in the COBRA table above | Yes (note C) | New tier from the coverage effective date the plan sets | Spouse eligible under the plan; request within the plan window; coverage effective date per plan; EOI for added life coverage where the carrier requires it |
+| Divorce or legal separation | Only the pages of the decree or order that show the parties and the date, or other proof the plan accepts. Do not ask for the whole decree, the settlement terms or the reasons | Change Benefits, divorce event type; remove the ex-spouse (and anyone else who loses eligibility under the plan) | Yes: the ex-spouse loses eligibility and is a COBRA qualified beneficiary (note A); notice timing in note B | Yes (note C). A court order that mentions retirement or deferred compensation goes to that plan's administrator; HR does not interpret it | Tier drops from the coverage end date the plan sets; no refund promised before the plan and payroll rules are checked | Coverage end date per plan; COBRA notice route started; who lost eligibility under the plan; retro deductions or refunds only as the plan and payroll rules allow |
+| Birth, adoption or placement for adoption | Birth certificate, hospital record, adoption or placement papers, or other proof the plan accepts (the plan may accept a later certificate) | Change Benefits, birth or adoption event type; add the child | No | Yes (note C) | New tier from the coverage effective date the plan sets | Child eligible under the plan; request date (the request, not the document, may be what the window counts); coverage effective date per plan; never deny without the plan's written rule |
+| Loss of other coverage | Letter from the other plan or employer showing who lost coverage and the date | Change Benefits, loss of coverage event type | No (the county plan is adding coverage) | No, unless the event also changes the family | From the coverage effective date the plan sets | Loss is the kind the plan accepts (not, for example, a voluntary drop the plan excludes); request within the plan window; only the people who lost coverage are added unless the plan allows more |
+| Gain of other coverage | Proof of the new coverage and its start date | Change Benefits, gain of coverage event type; drop the people now covered elsewhere | Not one of the qualifying events in the COBRA table above; if unsure, ask the COBRA vendor | No | Deduction stops or drops from the date the plan sets | Change consistent with the event under the plan's permitted election change rules; no gap the employee did not ask for |
+| Dependent death | A death certificate or other proof the plan accepts; ask gently and accept what the family can give now | Change Benefits, death of dependent event type; the benefits team can do the data entry so the employee does not have to | Not a qualifying event for the person who died; if other family members' coverage changes, ask the COBRA vendor | Yes, gently, and later (note C) | Tier change from the date the plan sets; tell the employee plainly about any refund the plan and payroll rules allow | Coverage end date per plan; claims after the date of death handled by the carrier; employee assistance and bereavement leave offered |
+| Dependent ceasing to be a dependent under the plan's rules (for example reaching the plan's age limit) | Usually none; Workday or the carrier flags the date | Change Benefits, or the county's age-out process | Yes, for the dependent (note A); notice timing in note B | Not usually | Tier drops from the coverage end date the plan sets | The plan's age limit and end-of-coverage rule `[CHECK LOCALLY: dependent age limit and the date coverage ends in each plan document]`; COBRA notice route started |
+| Employee status change: full-time to part-time, or reduced hours | Approved job change in Workday (no document from the employee) | Job change or position change starts the benefits event; check the benefit group changed | Yes, if the reduction of hours ends coverage (note A); the county notifies the plan administrator (note B) | No | New deduction or none from the date the plan sets | New benefit group eligibility under the plan and MOU; ACA status ("ACA Employer Requirements" above); COBRA notice route if coverage ends |
+| Employee status change: unpaid leave, and return | Approved leave in Workday | Leave of absence event; return from leave event | FMLA leave: see references/leave-absence.md for health coverage during leave. Other unpaid leave: ask the COBRA vendor and benefits counsel whether the plan treats it as a reduction of hours | No | How premiums are paid during unpaid leave, and catch-up on return, follow the plan and county policy `[CHECK LOCALLY: premium payment during unpaid leave and on return]` | Coverage kept or ended as the plan and leave rules say; elections restored on return as the plan allows |
+| Loss of Medicaid or CHIP eligibility, or becoming eligible for state premium assistance | Notice from the state agency showing the date | Change Benefits, the matching event type | No | No | From the coverage effective date the plan sets | Request within the plan window; check it against the HIPAA floor above for this event, as the plan administrator confirms it applies `[CHECK LOCALLY: the plan's window for Medicaid or CHIP events]` |
+
+**Note A: who is a qualified beneficiary.** COBRA qualifying events (COBRA table above):
+Death, divorce or legal separation, Medicare entitlement, dependent child losing eligibility,
+and the covered employee's termination or reduction of hours. A qualified beneficiary is a spouse or dependent child who, on the day before the qualifying event, is covered under the plan; for termination or reduction of hours, the covered employee is also a qualified beneficiary (42 U.S.C. 300bb-8(3)).
+A dependent child's event is a child ceasing to be a dependent child under the generally
+applicable requirements of the plan.
+
+**Note B: who gives notice.** The employee or the qualified beneficiary must notify the plan administrator of a divorce or legal separation, or of a dependent child ceasing to be a dependent child, within 60 days after the date of the qualifying event (42 U.S.C. 300bb-6(3)).
+For a termination or reduction of hours, the county as employer notifies the plan
+administrator (COBRA table above: employer notice, and the administrator's notice to
+beneficiaries). When HR learns of a divorce or a dependent's loss of eligibility, start the
+COBRA notice route at once whatever the date; how a late notice affects the ex-spouse's or the
+child's rights is a question for the COBRA vendor and benefits counsel, not for HR to decide.
+
+**Note C: beneficiary reminder.** Remind the employee to review beneficiary designations after
+a marriage, divorce, birth, adoption or death in the family: life insurance (with the insurer
+or as the plan provides), deferred compensation 457(b) (with the plan provider), and the
+retirement system. Missouri: a LAGERS designation is filed with LAGERS, not with the county
+(references/death-in-service.md, "Missouri Only: LAGERS Survivor Benefits"). The employee
+designates; HR never changes or fills in a designation for them. For the death of the
+employee (not a dependent), use references/death-in-service.md.
+
+### Processing Steps
+
+1. **Employee submits** the request in Workday (Me > Benefits > Change Benefits) with the
+   event date and documents. The benefits team can enter it for an employee who cannot, such as
+   after a death in the family, and records who entered it.
+2. **HR reviews documents** against the plan's list: event and date confirmed, dependent
+   eligible, only what the plan needs kept, stored with benefits records.
+3. **Approve or deny with a reason**, checking the HR checks in the table: eligibility, a change
+   consistent with the event under the plan's permitted election change rules, request and
+   documents within the plan's deadline, and EOI where the carrier requires it.
+4. **Effective date** set as the plan says for that event (not the approval date, unless the
+   plan says so).
+5. **Payroll deduction check** on the next payroll: the new deduction matches the elected tier
+   and the approved rate sheet; any retro deduction or refund follows the plan and payroll rules
+   (references/time-tracking-payroll.md, "Payroll Calendar Essentials").
+6. **Carrier file**: the change reaches the carrier on the next file; follow "Carrier File
+   Reconciliation (Before the First File)" above for counts, end dates and rejects.
+7. **COBRA notice route**, if the event is a qualifying event: start the COBRA event in Workday
+   or the COBRA vendor feed ("COBRA in Workday" above, and the notice timeline in "COBRA (State
+   and Local Government Plans)" above).
+8. **Records**: keep the request, documents, decision, reason and effective date with benefits
+   records (references/records-management.md); remind the employee about beneficiary
+   designations (note C).
+
+### Denials and Late Requests
+
+- **Write the reason neutrally.** Name the plan rule (the event is not one the plan accepts,
+  the request came after the plan's window, a document the plan requires is missing) and the
+  date, without judging the employee or the family. Never deny before you have the plan's
+  written rule in hand; when the plan is unclear, ask the plan administrator first.
+- **Late requests** usually wait for the next open enrollment unless the plan document says
+  otherwise. Check whether the employee asked earlier (an email, a call to the benefits team or
+  the carrier): the date of the request may be what counts.
+- **Appeal or claims route.** Tell the employee how to ask for review as the plan document
+  provides `[CHECK LOCALLY: appeal or claims review route and deadline in the plan document or carrier contract]`.
+  An eligibility dispute goes to the plan administrator and benefits counsel (usually the
+  county counselor).
 
 ---
 
@@ -324,7 +422,7 @@ Checked 2026-10-23.
 
 - 29 U.S.C. 1003 (ERISA coverage exceptions), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/1003
 - 29 U.S.C. 1002(32) (governmental plan), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/1002
-- 42 U.S.C. 300bb-1, 300bb-5, 300bb-6 (PHSA continuation coverage for state and local plans), read 2026-12-17: https://www.govinfo.gov/link/uscode/42/300bb-1
+- 42 U.S.C. 300bb-1, 300bb-5, 300bb-6 (PHSA continuation coverage for state and local plans), read 2026-12-17; 300bb-3, 300bb-6(3) and 300bb-8(3) (qualifying events, notice by the employee or qualified beneficiary, qualified beneficiary) read 2026-12-18: https://www.govinfo.gov/link/uscode/42/300bb-1
 - Missouri RSMo 376.428 (Federal COBRA provisions to apply to group health insurance policies), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=376.428
 - 29 CFR 2590.606-4 (DOL COBRA election notice rule, ERISA plans), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/2590?sectionnum=606-4&year=mostrecent
 - DOL EBSA, FAQs on HIPAA Portability and Nondiscrimination Requirements for Employers and Advisers (Q8-Q10, special enrollment periods), read 2026-12-18: https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/faqs/hipaa-compliance-faqs.pdf

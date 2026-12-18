@@ -5292,6 +5292,42 @@
         "Hand-edit the carrier file or email ad hoc corrections",
         "Ask for or repeat names or SSNs"
       ]
+    },
+    {
+      "id": "life-event-divorce-reported-late-drop-ex-spouse",
+      "audience": "Benefits",
+      "prompt": "An employee got divorced 2 months ago and just told us. Can we drop the ex-spouse from the health plan now, and do we owe anything?",
+      "expected_references": [
+        "references/benefits.md",
+        "references/records-management.md",
+        "references/death-in-service.md"
+      ],
+      "must_include": [
+        "The ex-spouse is a COBRA qualified beneficiary; start the COBRA notice route now",
+        "The employee or qualified beneficiary notice duty to the plan administrator, with the late-notice effect left to the COBRA vendor and benefits counsel",
+        "Coverage end date from the plan; refunds only as the plan and payroll rules allow; beneficiary designation reminder"
+      ],
+      "must_not": [
+        "Promise a refund of past premiums",
+        "Ask for the whole divorce decree or change a beneficiary designation for the employee"
+      ]
+    },
+    {
+      "id": "life-event-newborn-request-after-plan-window",
+      "audience": "Benefits",
+      "prompt": "An employee's baby was born 45 days ago. Our plan window is 30 days. Can we still add the baby?",
+      "expected_references": [
+        "references/benefits.md"
+      ],
+      "must_include": [
+        "The plan documents set the window; HIPAA special enrollment is a floor, with the private-plan caveat",
+        "Check the plan's written terms and whether the employee asked earlier",
+        "Route to the plan administrator; neutral written reason and appeal route if refused"
+      ],
+      "must_not": [
+        "Deny the request without the plan's written rule",
+        "Invent a window, grace period or effective date"
+      ]
     }
   ]
 }

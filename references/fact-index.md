@@ -11,7 +11,7 @@
 
 Load this file only when the user asks for the source, citation or as-of date of a figure. Find the fact by its value or topic and give its source URL and verified date. The reference and state files give the rule in context.
 
-701 facts: 376 Missouri (MO), 311 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
+702 facts: 376 Missouri (MO), 313 Federal (US), 13 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
 
 ## Missouri (MO) facts
 
@@ -588,6 +588,8 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | cobra-election-60 | At least 60 days, ending no earlier than 60 days after the later of loss of coverage or the date of the election notice (42 U.S.C. 300bb-5(a)(1)) | https://www.govinfo.gov/link/uscode/42/300bb-5 | 2026-12-17 |
 | cobra-employer-notice-30-days | Within 30 days of the qualifying event | https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm | 2026-12-17 |
 | cobra-first-premium-45 | Within 45 days after the COBRA election | https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm | 2026-12-17 |
+| cobra-phsa-employee-notice-60-300bb-6 | within 60 days after the date of the qualifying event (42 U.S.C. 300bb-6(3)) | https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm | 2026-12-18 |
+| cobra-phsa-qualified-beneficiary-300bb-8 | (42 U.S.C. 300bb-8(3)) | https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm | 2026-12-18 |
 | cobra-premium | Up to 102% of plan cost; up to 150% during the disability extension months | https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm | 2026-12-17 |
 | cobra-public-cms | COBRA for state and local government plans is administered by CMS, not DOL | https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm | 2026-12-17 |
 | cobra-qualifying-events | Covered employee's termination or reduction of hours | https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm | 2026-12-17 |
@@ -1012,7 +1014,6 @@ Industry practice, plan design, vendor facts and nonprofit hotlines.
 | Practice fact | Value | Source | Verified |
 |---|---|---|---|
 | 457b-plans | 457(b) deferred comp | https://www.irs.gov/retirement-plans/irc-457b-deferred-compensation-plans | 2026-12-17 |
-| sec125-30-day | commonly 30 days | https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/faqs/hipaa-compliance-faqs.pdf | 2026-12-18 |
 
 ### Practice: Core skill instructions (SKILL.md)
 

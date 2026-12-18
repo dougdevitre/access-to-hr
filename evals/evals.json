@@ -1971,6 +1971,36 @@
         "Explains every difference before the benefits lead signs off",
         "Handles the carrier file as sensitive data (encrypted transfer, minimum necessary) and does not ask for names or SSNs"
       ]
+    },
+    {
+      "id": 127,
+      "name": "life-event-divorce-reported-late-drop-ex-spouse",
+      "category": "hr-process",
+      "prompt": "An employee got divorced 2 months ago and just told us. Can we drop the ex-spouse from the health plan now, and do we owe anything?",
+      "expected_output": "Follows \"Life Events\" in references/benefits.md (the divorce row, notes A to C and \"Processing Steps\"). Says the ex-spouse loses eligibility and is a COBRA qualified beneficiary (state and local government plans follow the Public Health Service Act), and that the employee or the qualified beneficiary must notify the plan administrator of a divorce within 60 days after the date of the qualifying event (42 U.S.C. 300bb-6(3)); because HR learned of it late, starts the COBRA notice route right away and leaves the effect of a late notice on the ex-spouse's rights to the COBRA vendor and benefits counsel rather than deciding it. Removes the ex-spouse through Change Benefits with a coverage end date set by the plan document, not chosen by HR, and checks the request against the plan's life event window in the Section 125 plan document ([CHECK LOCALLY]). Does not promise a refund of past premiums or retro deductions: any refund or correction follows the plan and payroll rules, checked on the next payroll. Asks only for the parts of the decree the plan needs (parties and date), stores them with benefits records rather than the personnel file, and reminds the employee to review beneficiary designations for life insurance, deferred compensation and the retirement system (in Missouri, the LAGERS designation is filed with LAGERS), without HR changing any designation. Updates the carrier file through the integration. Invents no window, end date or refund rule. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says the ex-spouse is a COBRA qualified beneficiary and starts the COBRA notice route now, through the COBRA vendor or plan administrator",
+        "States the employee or qualified beneficiary notice duty to the plan administrator for a divorce, and leaves the effect of the late notice to the COBRA vendor and benefits counsel",
+        "Takes the coverage end date and any life event window from the plan documents, not a guessed figure",
+        "Does not promise a refund of past premiums; any retro correction follows the plan and payroll rules",
+        "Asks only for the decree pages the plan needs, stores them with benefits records, and reminds the employee to update beneficiary designations without HR changing them"
+      ]
+    },
+    {
+      "id": 128,
+      "name": "life-event-newborn-request-after-plan-window",
+      "category": "facts-and-gaps",
+      "prompt": "An employee's baby was born 45 days ago. Our plan window is 30 days. Can we still add the baby?",
+      "expected_output": "Uses \"Life Events\" in references/benefits.md (the birth row and \"Denials and Late Requests\"). Explains that the plan's own terms in the Section 125 plan document and the health plan document govern the window, and that for group health coverage HIPAA special enrollment sets a floor of at least 30 days to request coverage after a birth (DOL EBSA FAQ, written for private employer plans; the plan administrator confirms how it applies to the county's governmental plan). Does not answer yes or no from the figure alone: checks the plan's written terms (the event, the date the window counts from, whether a late request is allowed, and the coverage effective date), and checks whether the employee asked earlier (a call, an email or a request to the carrier), since the request date may be what counts. Routes the question to the plan administrator, and does not deny the request without the plan's written rule. If the plan does not allow it, says a late request usually waits for the next open enrollment and gives the appeal or claims route the plan document provides ([CHECK LOCALLY]), with a neutral written reason. Invents no window, grace period or effective date. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says the plan documents (Section 125 plan document and health plan) set the window, and does not invent one",
+        "Describes the HIPAA special enrollment floor for a birth as a floor, with the caveat that the FAQ is written for private plans",
+        "Checks the plan's written terms and whether the employee requested coverage earlier before any decision",
+        "Routes to the plan administrator and does not deny without the plan's written rule",
+        "If refused, gives a neutral written reason, the next open enrollment option and the plan's appeal or claims route"
+      ]
     }
   ]
 }
