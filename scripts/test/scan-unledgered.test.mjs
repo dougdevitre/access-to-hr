@@ -232,6 +232,12 @@ test("evals: a number in an expectation must be stated by some ledger fact (any 
   ]);
   const labelled = scan("", facts, [], new Map([["evals/evals.json", evalExpectations({ evals: [{ id: 105, expectations: ["Suspend for 3 days?"] }] })]]));
   assert.match(labelled.evalErrors.join("\n"), /eval 105 expectation 1 states 3 days/, "failures name the eval");
+  assert.deepEqual(evalExpectations({ evals: [{ id: 70, turns: [{ turn: 2, expected_output: "e", expectations: ["f"] }] }], cases: [{ id: "mt", turns: [{ turn: 1, must_include: ["g"], must_not: ["h"] }] }] }), [
+    { where: "eval 70 turn 2 expected_output", text: "e" },
+    { where: "eval 70 turn 2 expectation 1", text: "f" },
+    { where: "case mt turn 1 must_include 1", text: "g" },
+    { where: "case mt turn 1 must_not 1", text: "h" },
+  ], "multi-turn expectations are scanned too");
 });
 
 test("ledger match strings are read loosely (a fragment may have lost its 'within' or 'RSMo')", () => {

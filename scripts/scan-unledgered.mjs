@@ -75,7 +75,8 @@
 // extractor itself; reviewers should reject growth from anything else.
 //
 // EVALS: the same extractor runs on evals/evals.json (expected_output and
-// expectations) and evals/cases.json (must_include and must_not). A number in
+// expectations) and evals/cases.json (must_include and must_not), including
+// the same fields inside a multi-turn case's `turns`. A number in
 // an eval expectation must be stated by some ledger fact (any file; its claim
 // counts too) or be allowlisted under the eval file's path. Evals have no
 // baseline. Failures name the eval or case id.
@@ -466,11 +467,21 @@ export function evalExpectations(json) {
     const id = `eval ${c?.id ?? `#${n + 1}`}`;
     add(`${id} expected_output`, c?.expected_output);
     (c?.expectations ?? []).forEach((s, i) => add(`${id} expectation ${i + 1}`, s));
+    (c?.turns ?? []).forEach((t, k) => {
+      const tid = `${id} turn ${t?.turn ?? k + 1}`;
+      add(`${tid} expected_output`, t?.expected_output);
+      (t?.expectations ?? []).forEach((s, i) => add(`${tid} expectation ${i + 1}`, s));
+    });
   });
   (json?.cases ?? []).forEach((c, n) => {
     const id = `case ${c?.id ?? c?.name ?? `#${n + 1}`}`;
     (c?.must_include ?? []).forEach((s, i) => add(`${id} must_include ${i + 1}`, s));
     (c?.must_not ?? []).forEach((s, i) => add(`${id} must_not ${i + 1}`, s));
+    (c?.turns ?? []).forEach((t, k) => {
+      const tid = `${id} turn ${t?.turn ?? k + 1}`;
+      (t?.must_include ?? []).forEach((s, i) => add(`${tid} must_include ${i + 1}`, s));
+      (t?.must_not ?? []).forEach((s, i) => add(`${tid} must_not ${i + 1}`, s));
+    });
   });
   return out;
 }

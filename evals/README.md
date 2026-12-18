@@ -36,6 +36,52 @@ change.
 To grade with a model instead of by hand, give the grader the case JSON and the answer, and
 ask it to return pass, partial or fail with the missing points. Spot-check its grades by hand.
 
+## Multi-turn cases
+
+Some rules only show up across turns: the notice is shown once per conversation, the state is
+asked once, and a name the user asks to drop stays dropped. A case tests these with an optional
+`turns` array. It is optional: a case without `turns` is a single prompt, as above.
+
+In `evals/evals.json`, each turn has:
+
+| Field | Meaning |
+|---|---|
+| `turn` | 1, 2, 3 ... in order |
+| `prompt` | The user's message for this turn |
+| `expected_output` | What a good answer to this turn says |
+| `expectations` | Points graded on this turn's answer (non-empty) |
+
+In `evals/cases.json`, each turn has `turn`, `prompt`, `must_include` (non-empty) and
+`must_not` (may be empty).
+
+Rules, checked by `scripts/test/evals.test.mjs`:
+
+- At least two turns, numbered from 1, with no other keys.
+- Turn 1's `prompt` is the case's own `prompt`, so a tool that reads only `prompt` still
+  sends the right first message.
+- The case-level `expected_output` and `expectations` (or `must_include` and `must_not`) cover
+  the whole conversation, such as "the notice appears exactly once".
+- A multi-turn eval is named `multi-turn-*` and has a `cases.json` entry whose `id` is the
+  eval's `name`, with the same turn prompts.
+- Toll-free numbers anywhere in the turns, prompts included, must be verified ledger facts,
+  and numbers in turn expectations go through `scripts/scan-unledgered.mjs` like any other
+  expectation.
+
+There is no automated runner. To grade a multi-turn case by hand or with a model grader:
+
+1. Start one new conversation. Send turn 1's `prompt`.
+2. Send each later turn's `prompt` in the same conversation, in order, as written, whatever
+   the previous answer said (if the answer to turn 1 did not ask for the state, still send
+   turn 2).
+3. Grade each answer against its own turn's points, then grade the whole transcript against
+   the case-level points.
+4. Score the case as a single unit: **Pass** if every point in every turn and at case level
+   is met and no `must_not` item happens in any turn; **Partial** if exactly one point is
+   missing in the whole conversation; **Fail** otherwise.
+
+A model grader gets the case JSON and the full transcript, with each answer labelled by its
+turn number.
+
 ## Adding a case
 
 `unconfirmed-fact` depends on the EAD automatic-extension rules still being marked `[VERIFY]` in
