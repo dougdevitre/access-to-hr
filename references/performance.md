@@ -62,6 +62,11 @@ is serious (violence, theft, harassment, safety).
 4. Agree on what changes and by when
 5. Write a short note to file (date, topic, agreement)
 
+Template: `templates/coaching-note.md` records these five steps in order as the note to file
+(date, topic, agreement and a follow-up date), with boxes for anything the supervisor must send
+to HR the same day (a medical need, pregnancy or religious practice, a complaint, leave). It
+is filed as Disciplinary (see "Documentation in Workday" below) and is not itself discipline.
+
 ---
 
 ## Performance Improvement Plan (PIP)
@@ -79,6 +84,15 @@ Use a PIP when coaching has not worked and the issue is performance, not miscond
 | Duration | Usually 30, 60 or 90 days; long enough to show change |
 | Consequence | What happens if goals are not met, consistent with policy and MOU |
 | Signatures | Manager, employee (acknowledging receipt, not agreement), HR |
+
+Template: `templates/performance-improvement-plan.md` puts these sections into a fillable
+plan, with a pre-start checklist for the supervisor and HR (a retaliation-timing checkbox for
+recent protected activity, "Employee raised a medical need: pause and start the ADA process"
+with the pregnancy and religious routes, leave, representation under the MOU, and civil service
+rules), a dated check-in log and an end-of-plan record. The template gives structure only:
+whether to start, extend, close or end a plan, and any action afterwards, is decided by the
+supervisor or appointing authority with HR leadership and the county counselor, and the
+end-of-plan record is completed by them, not by the skill.
 
 ### Running the PIP
 
@@ -147,7 +161,7 @@ references/records-management.md.
 | Review completion by deadline | >95% | Workday review cycle report |
 | Employees with current-year goals | >90% | Workday goals report |
 | Probation end dates acted on before expiry | 100% | Probation report (`RPT-01`) |
-| PIPs with documented check-ins | 100% | HR case log |
+| PIPs with documented check-ins | 100% | HR case log (each check-in recorded in the check-in log of `templates/performance-improvement-plan.md`) |
 | Discipline overturned on appeal or grievance | Track; aim for 0 | Labor relations log |
 | Rating distribution by department | Review for outliers each cycle | Workday calibration report |
 

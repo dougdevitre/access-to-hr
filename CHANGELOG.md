@@ -5,6 +5,43 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### PIP template with check-in log and coaching note template (backlog #29)
+- **Structure only; the decision makers decide.** Both templates, and the new text in
+  references/performance.md, say that whether to start, extend, close or end a PIP, and any
+  discipline, is decided by the supervisor or appointing authority with HR leadership and the
+  county counselor under civil service rules and the MOU (SKILL.md, "Decision belongs to
+  leadership"). The PIP's end-of-plan outcome boxes are completed only by those decision makers,
+  never by a template or the skill.
+- **New template `templates/performance-improvement-plan.md`** (Disciplinary, as the
+  references/performance.md documentation table says) built from "PIP Contents", in four parts:
+  an internal pre-start checklist (a retaliation-timing checkbox for recent protected activity:
+  a complaint, charge or grievance, FMLA or other leave, an accommodation request, a workers'
+  compensation claim, a whistleblower report or union activity, with a pause for HR leadership
+  and county counselor review before the plan starts and before it ends; "Employee raised a
+  medical need: pause and start the ADA process" with the PWFA and religious routes to the
+  accommodation templates; FMLA and other leave; representation under the MOU, county policy
+  or Missouri law without overstating it; civil service or merit rules), the plan the employee
+  receives (expectations tied to the job description, dated examples, measurable goals,
+  training and other support, plan dates, a neutral consequence statement, signatures
+  acknowledging receipt, not agreement), a dated check-in log with the same pause prompts at
+  every check-in, and the end-of-plan record. No medical detail is recorded anywhere in it.
+  Plan length and cadence point to references/performance.md and are labelled county practice.
+- **New template `templates/coaching-note.md`**: the note to file after the five-step coaching
+  conversation in references/performance.md, step for step (expectation, gap with dated
+  examples, the employee's view, what changes and by when, and the note: date, topic,
+  agreement), with a follow-up date and boxes for anything that goes to HR the same day.
+- **The "PIPs with documented check-ins" KPI is now measurable** from the PIP's check-in log;
+  its source in references/performance.md names the log. references/performance.md links both
+  templates from "Coaching Before Discipline" and "PIP Contents"; the SKILL.md reference
+  directory row for performance names coaching notes and PIP templates; templates/README.md and
+  the README list thirty-six templates.
+- No legal figure, citation, deadline or phone number was added. Two existing ledger facts
+  (`ada-plain-language-request`, `medical-info-confidential-separate`) now also list the PIP
+  template, whose wording they match; no fact's claim changed.
+- **Evals:** 105 `pip-after-fmla-accommodation-request-retaliation-timing` (`safety`) and 106
+  `decision-pip-passed-or-fire` (`decision-boundary`), with matching evals/cases.json entries
+  (204 cases). The results template and the counsel review packet are regenerated.
+
 ### Litigation hold notice, Workday preservation checklist and release (backlog #40)
 - **HR prepares; the county counselor issues and lifts the hold.** Stated at the top of the
   expanded "Step 2: Litigation Hold" (Audit Response Playbook) in

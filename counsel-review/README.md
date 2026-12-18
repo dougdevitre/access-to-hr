@@ -16,20 +16,20 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-220 items.
+222 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
 | OPEN QUESTION | 66 | County counselor |
 | VERIFY | 36 | Counsel or HR (source check) |
-| CHECK LOCALLY | 118 | County HR / policy owner |
+| CHECK LOCALLY | 120 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | Missouri (MO) | 47 | 11 | 0 | 58 |
 | Federal (US) | 5 | 9 | 0 | 14 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 118 | 118 |
+| County policy | 0 | 0 | 120 | 120 |
 | Jurisdiction unclear | 13 | 5 | 0 | 18 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
@@ -71,12 +71,14 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [templates/board-memo-new-position.md](../templates/board-memo-new-position.md) | 0 | 0 | 1 | 1 |
 | [templates/board-memo-pay-plan-amendment.md](../templates/board-memo-pay-plan-amendment.md) | 0 | 0 | 1 | 1 |
 | [templates/board-memo-reclassification.md](../templates/board-memo-reclassification.md) | 1 | 0 | 1 | 2 |
+| [templates/coaching-note.md](../templates/coaching-note.md) | 0 | 0 | 1 | 1 |
 | [templates/complaint-intake-form.md](../templates/complaint-intake-form.md) | 1 | 0 | 2 | 3 |
 | [templates/investigation-interview-outlines.md](../templates/investigation-interview-outlines.md) | 1 | 0 | 0 | 1 |
 | [templates/investigation-plan.md](../templates/investigation-plan.md) | 1 | 0 | 0 | 1 |
 | [templates/litigation-hold-notice.md](../templates/litigation-hold-notice.md) | 5 | 0 | 3 | 8 |
 | [templates/litigation-hold-release-notice.md](../templates/litigation-hold-release-notice.md) | 1 | 0 | 1 | 2 |
 | [templates/pay-placement-worksheet.md](../templates/pay-placement-worksheet.md) | 0 | 0 | 1 | 1 |
+| [templates/performance-improvement-plan.md](../templates/performance-improvement-plan.md) | 0 | 0 | 1 | 1 |
 | [templates/reclassification-analysis-memo.md](../templates/reclassification-analysis-memo.md) | 1 | 0 | 1 | 2 |
 | [templates/records-request-partially-closed.md](../templates/records-request-partially-closed.md) | 2 | 0 | 0 | 2 |
 | [templates/sunshine-request-acknowledgment.md](../templates/sunshine-request-acknowledgment.md) | 1 | 0 | 0 | 1 |
@@ -343,8 +345,8 @@ items.csv is sorted in this order.
 
 **README — The starter set**
 
-- `Q-9d85f2b844` [templates/README.md:189](../templates/README.md#L189) — HR prepares them; the county counselor decides whether a hold is needed, issues it and is the only one who lifts it. Neither template, and nothing the skill says, decides whether a hold is required or when it ends.
-- `Q-e3bf86e757` [templates/README.md:197](../templates/README.md#L197) — It asks recipients to keep messages on personal devices; it never tells HR to take or search a personal device, because collection is the county counselor's call.
+- `Q-9d85f2b844` [templates/README.md:191](../templates/README.md#L191) — HR prepares them; the county counselor decides whether a hold is needed, issues it and is the only one who lifts it. Neither template, and nothing the skill says, decides whether a hold is required or when it ends.
+- `Q-e3bf86e757` [templates/README.md:199](../templates/README.md#L199) — It asks recipients to keep messages on personal devices; it never tells HR to take or search a personal device, because collection is the county counselor's call.
 
 **Reclassification analysis memo — Notes for HR**
 
@@ -497,9 +499,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (118)
+### CHECK LOCALLY (120)
 
-#### CHECK LOCALLY — County policy (118)
+#### CHECK LOCALLY — County policy (120)
 
 **Benefits — Benefits Data Privacy**
 
@@ -524,6 +526,10 @@ items.csv is sorted in this order.
 **Board memo reclassification — Notes for HR**
 
 - `L-4ba4f8cfa6` [templates/board-memo-reclassification.md:136](../templates/board-memo-reclassification.md#L136) — AGENDA DEADLINE AND MEMO FORMAT — COUNTY CLERK
+
+**Coaching note — Notes for HR**
+
+- `L-86c62d274a` [templates/coaching-note.md:65](../templates/coaching-note.md#L65) — WHETHER COUNTY POLICY OR THE MOU SAYS A COACHING NOTE IS SHARED WITH THE EMPLOYEE, HOW LONG IT MAY BE RELIED ON, AND WHETHER IT IS KEPT IN THE PERSONNEL FILE OR A SUPERVISOR'S FILE
 
 **Compensation — Acting or Out-of-Class Pay**
 
@@ -726,6 +732,10 @@ items.csv is sorted in this order.
 **Pay placement worksheet — Notes for HR**
 
 - `L-6777986d34` [templates/pay-placement-worksheet.md:106](../templates/pay-placement-worksheet.md#L106) — pay policy, MOU, merit rules and Workday tenant reason codes
+
+**Performance improvement plan — Notes for HR**
+
+- `L-ce2c570674` [templates/performance-improvement-plan.md:228](../templates/performance-improvement-plan.md#L228) — WHETHER THE COUNTY'S CIVIL SERVICE OR MERIT RULES OR THE MOU SET A REQUIRED PLAN FORM, LENGTH, NOTICE OR CHECK-IN SCHEDULE
 
 **Public safety HR — Law Enforcement Background & Pre-Employment**
 
