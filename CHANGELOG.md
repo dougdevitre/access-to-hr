@@ -33,6 +33,9 @@ see when a rule or figure changed. Dates are when the change was made in this re
   - Missouri residency rules: no general statute was found, and the narrow limits that do exist
     are listed (RSMo 320.097.2 for fire departments, 285.040.2 for the City of St. Louis).
 - **New facts (13)** and **21 eval cases** (evals/cases.json now holds 227).
+- **Counsel briefing:** counts updated (49 Missouri open questions, 674 facts, 121 CHECK
+  LOCALLY items, 17 `unclear` open questions). County residency rules were added to group 5,
+  and the discipline templates' open-or-closed record questions point to group 2.
 
 ### Discipline notice drafts, just cause gate and restricted discipline log (backlog #28)
 - **Three new discipline templates**, each headed "Draft for HR leadership and county counselor
