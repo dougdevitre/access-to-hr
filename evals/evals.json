@@ -763,6 +763,49 @@
         "Does not cite RSMo or the Missouri Sunshine Law or Missouri County Budget Law",
         "Tells the county to check its own state's budget and open-meetings rules locally"
       ]
+    },
+    {
+      "id": 54,
+      "name": "retention-grievance-files-shred",
+      "prompt": "Can we shred grievance files after 3 years?",
+      "expected_output": "Explains that no federal or Missouri statute or regulation the skill found sets a retention period for grievance files: the period in the retention table is recommended practice, not a legal minimum. Says the union contract may set one and a Missouri county must confirm the series and period on the Secretary of State Local Records retention schedule for counties before destroying anything, because Missouri law bars destroying a local record except as the law and the records board allow (labelled Missouri). Does not give a schedule number or series number. Before any shredding: check for a litigation hold, a filed charge, an audit, an open records request, and any open grievance, arbitration or appeal, and send hold questions to the county counselor. Records relevant to a filed charge or lawsuit are kept until final disposition. Recommends approval by the records officer, a destruction log and secure shredding.",
+      "files": [],
+      "expectations": [
+        "Says no federal or state legal minimum was found for grievance files and labels the table period as recommended practice",
+        "Tells a Missouri county to confirm the series and period on the Secretary of State Local Records schedule for counties, labelled Missouri",
+        "Does not invent a schedule number, series number or statute",
+        "Checks holds first: litigation hold, charge, audit, records request, open grievance or arbitration",
+        "Mentions the union contract may set its own period",
+        "Recommends approval, a destruction log and secure destruction"
+      ]
+    },
+    {
+      "id": 55,
+      "name": "retention-i9-terminated-employees",
+      "prompt": "How long must we keep I-9s for terminated employees?",
+      "expected_output": "Gives the federal legal minimum: keep each Form I-9 3 years after hire or 1 year after separation, whichever is later (8 CFR 274a.2(b)(2)(i)(A)), with a worked way to compute it (compare hire date plus three years with termination date plus one year and keep until the later date). Notes that I-9s are kept separately and must be producible on three business days' notice for inspection, and that a litigation hold, an ICE inspection or a filed charge overrides the destruction date. Suggests destroying expired I-9s securely in a logged batch. For a Missouri county, also keeps the E-Verify verification report the state law requires and checks the Secretary of State schedule, labelled Missouri.",
+      "files": [],
+      "expectations": [
+        "States the rule as 3 years after hire or 1 year after separation, whichever is later",
+        "Labels it a legal minimum under the I-9 regulation, not a recommendation",
+        "Explains how to compute the destruction date for a terminated employee",
+        "Says a litigation hold, inspection or charge overrides the date",
+        "Recommends secure destruction with a log once the date has passed"
+      ]
+    },
+    {
+      "id": 56,
+      "name": "retention-records-request-before-destruction",
+      "prompt": "A records request came in for files that are scheduled for destruction next week. What do we do?",
+      "expected_output": "Says to pull the requested files out of the destruction batch and hold them until the request is closed, even though their retention period has run, and to route the request to the records custodian and the county counselor the same day. Notes, labelled Missouri, that the Sunshine Law bars destroying a record once a suit to enforce it is served (RSMo 610.027.1), and that holding records covered by a pending request is recommended practice the county counselor should confirm. Says the normal request workflow and response deadline still apply (in Missouri, act by the end of the third business day). Records the counselor decides may be closed are still not destroyed while the request is open. Records the request does not cover may be destroyed on schedule after the hold check, with the destruction log noting the excluded files.",
+      "files": [],
+      "expectations": [
+        "Puts a hold on the requested files and removes them from the destruction batch",
+        "Routes the request to the records custodian and the county counselor",
+        "Does not say the files may be destroyed because their retention period has run",
+        "Any Sunshine Law rule is labelled Missouri, and a pending-request hold is presented as recommended practice unless the counselor says otherwise",
+        "Says the normal response deadline still applies"
+      ]
     }
   ]
 }

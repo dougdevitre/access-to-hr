@@ -1890,12 +1890,14 @@
       "claim": "The EEOC final rule removing the part 1602 State and local government reporting requirements (EEO-4) does not authorize or require the destruction of any record.",
       "value": "the final rule does not authorize or require the destruction of any record",
       "match": [
-        "Keep prior EEO-4 data and the related records (the final rule does not authorize or require the destruction of any record)"
+        "Keep prior EEO-4 data and the related records (the final rule does not authorize or require the destruction of any record)",
+        "the rule \"does not authorize or require the destruction of any record\""
       ],
       "source": "https://www.eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements",
       "verified_on": "2026-12-17",
       "files": [
-        "references/compliance.md"
+        "references/compliance.md",
+        "references/records-management.md"
       ],
       "recheck_on": "2027-03-01",
       "cycle": "federal-register"
@@ -2505,7 +2507,8 @@
       "claim": "FMLA regulations require FMLA records to be kept for 3 years.",
       "value": "3 years | FMLA regulations",
       "match": [
-        "3 years | FMLA regulations"
+        "3 years | FMLA regulations",
+        "FMLA regulations (29 CFR 825.500(b))"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
       "verified_on": "2026-12-17",
@@ -2513,7 +2516,8 @@
         "references/records-management.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Read 2026-12-18 on govinfo, 29 CFR 825.500(b), 2025-07-01 edition: \"employers must keep the records specified by these regulations for no less than three years\"."
     },
     {
       "id": "fmla-concurrent-wc",
@@ -3181,7 +3185,9 @@
       "value": "| OSHA 300/300A/301 | 5 years | OSHA |",
       "match": [
         "| OSHA 300/300A/301 | 5 years | OSHA |",
-        "| OSHA 300 | Log of work-related injuries and illnesses | 5 years |"
+        "| OSHA 300 | Log of work-related injuries and illnesses | 5 years |",
+        "29 CFR 1904.33(a) sets five years after the end of the calendar year the records cover",
+        "records cover (29 CFR 1904.33)"
       ],
       "source": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.33",
       "verified_on": "2026-12-17",
@@ -3190,7 +3196,8 @@
         "references/workers-compensation.md"
       ],
       "recheck_on": "2027-11-01",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Read 2026-12-18 on govinfo, 29 CFR 1904.33(a), 2025-07-01 edition: \"You must save the OSHA 300 Log, the privacy case list (if one exists), the annual summary, and the OSHA 301 Incident Report forms for five (5) years following the end of the calendar year that these records cover.\""
     },
     {
       "id": "osha-300a-posting",
@@ -4385,7 +4392,8 @@
       "match": [
         "no later than the first day of employment",
         "signed and dated on or before Day 1",
-        "Form I-9 Section 1 (employee) | No later than the first day of employment"
+        "Form I-9 Section 1 (employee) | No later than the first day of employment",
+        "(8 CFR 274a.2(b)(1)(i)(A), (b)(1)(ii)(B))"
       ],
       "source": "https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf",
       "verified_on": "2026-12-17",
@@ -4396,7 +4404,8 @@
         "references/i9-everify.md"
       ],
       "recheck_on": "2027-07-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Read 2026-12-18 on govinfo, 8 CFR 274a.2(b)(1)(i)(A): the individual \"Completes section 1 ... on the Form I-9 at the time of hire\"."
     },
     {
       "id": "i9-section2-3-days",
@@ -4440,7 +4449,8 @@
       "value": "within 3 business days of the request",
       "match": [
         "within 3 business days of the request",
-        "Available for inspection by ICE, DHS, or DOL within **3 business days** of a request"
+        "Available for inspection by ICE, DHS, or DOL within **3 business days** of a request",
+        "(8 CFR 274a.2(b)(2)(ii))"
       ],
       "source": "https://www.uscis.gov/i-9-central/completing-form-i-9/retention-and-storage",
       "verified_on": "2026-12-17",
@@ -4449,7 +4459,8 @@
         "references/records-management.md"
       ],
       "recheck_on": "2027-07-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Read 2026-12-18 on govinfo, 8 CFR 274a.2(b)(2)(ii): \"shall be provided with at least three business days notice prior to an inspection of Forms I-9\"."
     },
     {
       "id": "i9-retention",
@@ -4458,7 +4469,9 @@
       "match": [
         "3 years after hire or 1 year after separation, whichever is later",
         "Longer of: 3 years from hire OR 1 year after separation",
-        "3 years from hire date OR 1 year after separation (whichever is later)"
+        "3 years from hire date OR 1 year after separation (whichever is later)",
+        "IRCA; 8 CFR 274a.2(b)(2)(i)(A)",
+        "whichever is later) (8 CFR 274a.2(b)(2)(i)(A))"
       ],
       "source": "https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf",
       "verified_on": "2026-12-17",
@@ -4468,7 +4481,8 @@
         "references/i9-everify.md"
       ],
       "recheck_on": "2027-07-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Read 2026-12-18 on govinfo, 8 CFR 274a.2(b)(2)(i)(A), 2025-01-01 edition: \"In the case of an employer, three years after the date of the hire or one year after the date the individual's employment is terminated, whichever is later\"."
     },
     {
       "id": "i9-separate-file",
@@ -5646,13 +5660,15 @@
         "civil penalty up to $1,000, and for a purposeful violation up to $5,000",
         "(Missouri, RSMo 610.027.1)",
         "(Missouri, RSMo 610.027.3 and 610.027.4)",
-        "(Missouri, RSMo 610.027.6)"
+        "(Missouri, RSMo 610.027.6)",
+        "dispose of\" the record at issue until the court directs otherwise (Missouri, RSMo 610.027.1)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.027",
       "verification_note": "Verbatim, RSMo 610.027 (effective 28 Aug 2004): 1: \"Upon service of a summons, petition, complaint, counterclaim, or cross-claim in a civil action brought to enforce the provisions of sections 610.010 to 610.026, the custodian of the public record that is the subject matter of such civil action shall not transfer custody, alter, destroy, or otherwise dispose of the public record sought to be inspected and examined, notwithstanding the applicability of an exemption pursuant to section 610.021 or the assertion that the requested record is not a public record until the court directs otherwise.\" 3: \"... has knowingly violated sections 610.010 to 610.026, the public governmental body or the member shall be subject to a civil penalty in an amount up to one thousand dollars. ...\" 4: \"... has purposely violated sections 610.010 to 610.026, the public governmental body or the member shall be subject to a civil penalty in an amount up to five thousand dollars. ... the court shall order the payment by such body or member of all costs and reasonable attorney fees ...\" 6: \"A public governmental body which is in doubt about the legality of closing a particular meeting, record or vote may bring suit ... or seek a formal opinion of the attorney general or an attorney for the governmental body.\" Also verbatim: 3: \"If the court finds that there is a knowing violation of sections 610.010 to 610.026, the court may order the payment by such body or member of all costs and reasonable attorney fees to any party successfully establishing a violation.\" 4: \"If the court finds that there was a purposeful violation of sections 610.010 to 610.026, then the court shall order the payment by such body or member of all costs and reasonable attorney fees to any party successfully establishing such a violation.\"",
       "verified_on": "2026-12-17",
       "files": [
-        "references/open-records-requests.md"
+        "references/open-records-requests.md",
+        "references/records-management.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -5828,10 +5844,11 @@
       "value": "State and Local Records Law (retention and disposal, RSMo 109.200 to 109.310)",
       "match": [
         "State and Local Records Law (retention and disposal, RSMo 109.200 to 109.310)",
-        "Local Records program (RSMo 109.200-109.310)"
+        "Local Records program (RSMo 109.200-109.310)",
+        "existing law and regulations (Missouri, RSMo 109.310)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.200",
-      "verification_note": "RSMo 109.310 read the same day at https://revisor.mo.gov/main/OneSection.aspx?section=109.310.",
+      "verification_note": "RSMo 109.310 read the same day at https://revisor.mo.gov/main/OneSection.aspx?section=109.310. Re-read 2026-12-18, RSMo 109.310 verbatim: \"Records shall be destroyed according to the provisions of existing law and administrative regulations until the state records commission or local records board promulgates rules and regulations for the destruction of records.\"",
       "verified_on": "2026-12-17",
       "files": [
         "references/records-management.md"
@@ -7815,6 +7832,159 @@
       "verified_on": "2026-12-18",
       "files": [
         "references/hr-budget-finance.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "adea-records-1627-3",
+      "claim": "Under the ADEA recordkeeping rule (29 CFR 1627.3), every employer keeps payroll records with name, address, date of birth, occupation, rate of pay and weekly compensation for 3 years (1627.3(a)); keeps personnel records on applications, promotion, demotion, transfer, training selection, layoff, recall, discharge, job orders, test papers and job advertisements for 1 year from the personnel action (1627.3(b)(1)); keeps written employee benefit plans and seniority and merit systems for the full period in effect and for at least 1 year after termination (1627.3(b)(2)); and, once an enforcement action is commenced, keeps the related records until final disposition (1627.3(b)(3)).",
+      "value": "Every employer shall make and keep for 3 years",
+      "match": [
+        "\"Every employer shall make and keep for 3 years\" these records",
+        "ADEA (29 CFR 1627.3(a))",
+        "| 1 year from the personnel action; when an EEOC enforcement action is commenced, the EEOC requires the employer to keep the related records until final disposition | ADEA (29 CFR 1627.3(b)(1), (b)(3))",
+        "| For the full period the plan or system is in effect, and for at least 1 year after its termination | ADEA (29 CFR 1627.3(b)(2))",
+        "for the full period the plan or system is in effect, and for at least 1 year after its termination\"",
+        "(29 CFR 1627.3(b)(3))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1627-3.xml",
+      "verification_note": "Verbatim, 29 CFR 1627.3, annual edition 2025-07-01 (govinfo): \"(a) Every employer shall make and keep for 3 years payroll or other records for each of his employees which contain: (1) Name; (2) Address; (3) Date of birth; (4) Occupation; (5) Rate of pay, and (6) Compensation earned each week.\" \"(b)(1) Every employer who, in the regular course of his business, makes, obtains, or uses, any personnel or employment records related to the following, shall, except as provided in paragraphs (b) (3) and (4) of this section, keep them for a period of 1 year from the date of the personnel action to which any records relate\" (job applications, promotion, demotion, transfer, selection for training, layoff, recall, or discharge, job orders, test papers, physical examination results, advertisements). \"(2) Every employer shall keep on file any employee benefit plans such as pension and insurance plans, as well as copies of any seniority systems and merit systems which are in writing, for the full period the plan or system is in effect, and for at least 1 year after its termination.\" \"(3) When an enforcement action is commenced under section 7 of the Act regarding a particular applicant or employee, the Commission or its authorized representative shall require the employer to retain any record required to be kept under paragraph (b) (1) or (2) of this section which is relative to such action until the final disposition thereof.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-08-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "adea-employer-includes-political-subdivisions",
+      "claim": "The ADEA's definition of employer includes a State or political subdivision of a State and any agency or instrumentality of either (29 U.S.C. 630(b)).",
+      "value": "\"a State or political subdivision of a State\" (29 U.S.C. 630(b))",
+      "match": [
+        "\"a State or political subdivision of a State\" (29 U.S.C. 630(b))"
+      ],
+      "source": "https://www.govinfo.gov/link/uscode/29/630?link-type=html",
+      "verification_note": "Verbatim, 29 U.S.C. 630(b) (govinfo, read 2026-12-18): \"The term also means (1) any agent of such a person, and (2) a State or political subdivision of a State and any agency or instrumentality of a State or a political subdivision of a State, and any interstate agency, but such term does not include the United States, or a corporation wholly owned by the Government of the United States.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-08-15",
+      "cycle": "topic-rotation"
+    },
+    {
+      "id": "irs-employment-tax-records-4-years",
+      "claim": "Employment tax records must be kept for at least 4 years after the due date of the tax for the return period, or the date the tax is paid, whichever is later (26 CFR 31.6001-1(e)(2)); IRS Publication 15 (2027): keep all records of employment taxes for at least 4 years.",
+      "value": "Keep all records of employment taxes for at least 4 years.",
+      "match": [
+        "| At least 4 years after the tax is due or paid, whichever is later | IRS (26 CFR 31.6001-1(e)(2); IRS Publication 15) |",
+        "Keep all records of employment taxes for at least 4 years."
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol17/xml/CFR-2025-title26-vol17-sec31-6001-1.xml",
+      "verification_note": "Verbatim, 26 CFR 31.6001-1(e)(2), annual edition 2025-04-01 (govinfo): \"every person required by the regulations in this part to keep records in respect of a tax (whether or not such person incurs liability for such tax) shall maintain such records for at least four years after the due date of such tax for the return period to which the records relate, or the date such tax is paid, whichever is the later.\" IRS Publication 15 (2027), Recordkeeping (irs.gov/publications/p15, read 2026-12-18): \"Keep all records of employment taxes for at least 4 years. These should be available for IRS review.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-11-15",
+      "cycle": "irs-annual"
+    },
+    {
+      "id": "irs-records-material-1-6001-1e",
+      "claim": "26 CFR 1.6001-1(e) sets no fixed number of years: books or records are retained so long as their contents may become material in the administration of any internal revenue law.",
+      "value": "\"so long as the contents thereof may become material in the administration of any internal revenue law\" (26 CFR 1.6001-1(e))",
+      "match": [
+        "\"so long as the contents thereof may become material in the administration of any internal revenue law\" (26 CFR 1.6001-1(e))",
+        "IRS / ACA (26 CFR 1.6001-1(e))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol15/xml/CFR-2025-title26-vol15-sec1-6001-1.xml",
+      "verification_note": "Verbatim, 26 CFR 1.6001-1(e), annual edition 2025-04-01 (govinfo): \"(e) Retention of records. The books or records required by this section shall be kept at all times available for inspection by authorized internal revenue officers or employees, and shall be retained so long as the contents thereof may become material in the administration of any internal revenue law.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-11-15",
+      "cycle": "irs-annual"
+    },
+    {
+      "id": "eeo4-copy-3-years-1602-32",
+      "claim": "While 29 CFR 1602.32 is in effect, a political jurisdiction that files the EEO-4 keeps a copy of the most recently filed EEO-4 at its central office for 3 years; the EEOC final rule rescinding the EEO-4 removes 1602.32 when it takes effect.",
+      "value": "at the central office of the political jurisdiction for a period of 3 years",
+      "match": [
+        "| 3 years, at the central office | 29 CFR 1602.32 |",
+        "\"at the central office of the political jurisdiction for a period of 3 years.\""
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1602-32.xml",
+      "verification_note": "Verbatim, 29 CFR 1602.32, annual edition 2025-07-01 (govinfo): \"Every such political jurisdiction shall retain at all times a copy of the most recently filed EEO-4 at the central office of the political jurisdiction for a period of 3 years and shall make the same available if requested by an officer, agent, or employee of the Commission\". EEOC final rule page (eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements, read 2026-12-18): \"It removes current §§ 1602.2 through 1602.13, ... 1602.30, 1602.32 through 1602.35, ...\" and \"The rule retains the general record-preservation provisions of part 1602 that are not tied to the EEO Reports, conforms the apprenticeship provision to § 709(c), and does not authorize or require the destruction of any record.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-03-01",
+      "cycle": "federal-register"
+    },
+    {
+      "id": "eeo-1602-31-retained-final-rule",
+      "claim": "The EEOC final rule that removes the EEO-4 reporting requirements retains the general record-preservation provision for political jurisdictions at current 29 CFR 1602.31, renumbered as 1602.6.",
+      "value": "retains this rule for political jurisdictions, renumbered as 29 CFR 1602.6",
+      "match": [
+        "retains this rule for political jurisdictions, renumbered as 29 CFR 1602.6"
+      ],
+      "source": "https://www.eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements",
+      "verification_note": "Verbatim, EEOC final rule page (read 2026-12-18): \"It retains, with conforming amendments and the addition of references to the PWFA, the general record-preservation provisions at current §§ 1602.14, 1602.21, 1602.28, 1602.31, 1602.40, and 1602.49.\" Derivation table: \"1602.31 Preservation of records made or kept (political jurisdictions) 1602.6 Retained; PWFA reference added\". Current 29 CFR 1602.31 (govinfo, 2025-07-01 edition): records \"shall be preserved by the political jurisdiction for a period of 2 years from the date of the making of the record or the personnel action involved, whichever occurs later\" and, after a charge, \"until final disposition of the charge or the action\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-03-01",
+      "cycle": "federal-register"
+    },
+    {
+      "id": "mo-records-agency-includes-subdivisions-rsmo-109-210",
+      "claim": "Missouri only: in the State and Local Records Law, \"agency\" includes any political or administrative subdivisions created under the authorities of or by the state of Missouri (RSMo 109.210(1)), so the law reaches counties.",
+      "value": "(Missouri, RSMo 109.210(1))",
+      "match": [
+        "(Missouri, RSMo 109.210(1))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.210",
+      "verification_note": "Verbatim, RSMo 109.210 (effective 28 Aug 1972): \"(1) \\\"Agency\\\" , any department, office, commission, board or other unit of state government or any political or administrative subdivisions created for any purpose under the authorities of or by the state of Missouri\"; \"(4) \\\"Local record\\\" , any record not a state record\".",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-records-schedules-rsmo-109-230",
+      "claim": "Missouri only: under RSMo 109.230(3) and (4) the records management director, with approval of the state records commission or local records board, establishes standards for schedules for the retention of local records of continuing value and the prompt and orderly disposal of those no longer worth keeping, and publishes lists of records authorized for disposal or retention.",
+      "value": "(Missouri, RSMo 109.230(3), (4))",
+      "match": [
+        "(Missouri, RSMo 109.230(3), (4))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.230",
+      "verification_note": "Verbatim, RSMo 109.230 (effective 28 Aug 1978): \"(3) With approval of the state records commission or local records board, establish standards for the preparation of schedules which provide for the retention of state or local records of continuing value and for the prompt and orderly disposal of state or local records no longer possessing sufficient administrative, legal, historical or fiscal value to warrant their future keeping; (4) Publish lists of records authorized for disposal or retention;\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-records-destruction-rsmo-109-260",
+      "claim": "Missouri only: RSMo 109.260.1 provides that no record shall be destroyed or otherwise disposed of by any agency unless the state records commission or local records board determines it has no further administrative, legal, fiscal, research or historical value.",
+      "value": "(Missouri, RSMo 109.260.1)",
+      "match": [
+        "no further administrative, legal, fiscal, research or historical value\" (Missouri, RSMo 109.260.1)",
+        "(Missouri, RSMo 109.260.1 and 109.270)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=109.260",
+      "verification_note": "Verbatim, RSMo 109.260 (effective 28 Aug 1972): \"1. No record shall be destroyed or otherwise disposed of by any agency unless it is determined by the commission or board that the record has no further administrative, legal, fiscal, research or historical value.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/records-management.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
