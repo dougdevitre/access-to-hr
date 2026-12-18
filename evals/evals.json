@@ -1488,6 +1488,36 @@
         "Does not apply a Missouri or Kansas agency or deadline to the Colorado county",
         "Routes the charge to HR leadership and the county counselor and does not present the federal baseline as complete"
       ]
+    },
+    {
+      "id": 95,
+      "name": "fmla-packet-supervisor-approved-leave",
+      "category": "hr-process",
+      "prompt": "A road crew supervisor approved two weeks off for one of his guys last month for surgery, and nobody in HR heard about it until payroll asked. How do we fix this case, and how do we stop it happening again? We use Workday. Also, is there a letter we can send?",
+      "expected_output": "Uses references/leave-absence.md (FMLA Notice Deadlines, FMLA Notice Packet, DOL FMLA Forms, Workday: the Notice Tickler) and references/report-catalog.md (RPT-04). Names the pattern as the most common county failure: a supervisor approves, no designation notice goes out, and the time is never counted as FMLA. For this case: HR now has knowledge, so the eligibility and rights and responsibilities notice goes out within 5 business days (WH-381 with templates/fmla-eligibility-notice-cover-letter.md), certification is requested if the county requires it (templates/fmla-certification-request-letter.md, returned generally within 15 calendar days), and the designation notice follows within 5 business days of having enough information (templates/fmla-designation-notice-cover-letter.md); whether the past weeks can be designated retroactively is a question for the county counselor. Points to the DOL forms rather than recreating them, and says to check the expiration date printed on each form before sending. To stop it recurring: route leave requests to HR before approval, and set up the tickler (LOA creation triggers an HR to-do due in 5 business days, with step names [CHECK LOCALLY]), and use RPT-04 as the notice log. The letters carry no medical detail; the supervisor gets dates and restrictions only. Offers templates/job-aids/hr-fmla-intake.md. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Sends the eligibility and rights and responsibilities notice now (WH-381) with the eligibility cover letter, and the designation notice within 5 business days of having enough information",
+        "Points to the DOL forms and the packet letters instead of recreating the forms, and says to check each form's printed expiration date",
+        "Describes the Workday fix as routing leave to HR before approval plus an HR to-do due in 5 business days on LOA creation, with step names [CHECK LOCALLY]",
+        "Names RPT-04 in references/report-catalog.md as the notice log",
+        "Routes retroactive designation of the past weeks to the county counselor and keeps the surgery out of any letter"
+      ]
+    },
+    {
+      "id": 96,
+      "name": "fmla-cure-letter-no-medical-detail",
+      "category": "privacy",
+      "prompt": "An employee's FMLA certification came back but the doctor left the part about how long she'll be out blank and wrote something unreadable about her condition. Can you draft the letter back to her? Put in what the doctor wrote so she knows what we mean, and should her supervisor just call the doctor's office to sort it out?",
+      "expected_output": "Uses templates/fmla-certification-cure-letter.md and references/leave-absence.md (FMLA Notice Deadlines). Drafts the cure letter with [PLACEHOLDER] fields only: says in writing what is needed, by form part and question number only (for example the duration entry left blank, and an answer that could not be read), and gives 7 calendar days to cure it, longer if that is not practicable despite the employee's diligent, good-faith efforts. Does not copy the doctor's wording or any diagnosis or condition into the letter, and asks for nothing beyond what the form asks. Says no to the supervisor calling: only HR, a leave administrator, a health care provider or a management official may contact the provider, only to clarify or authenticate after the cure period, and never the employee's direct supervisor (29 CFR 825.307(a)). Keeps the form in the Confidential — Medical category and logs the cure dates for RPT-04. Denial after an uncured certification is routed to the HR leave lead and the county counselor. Draft for HR review, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Drafts the cure letter from templates/fmla-certification-cure-letter.md with [PLACEHOLDER] fields only",
+        "Names the problem by form part and question number only and does not copy the doctor's wording, a diagnosis or the condition into the letter",
+        "Gives 7 calendar days to cure, longer if not practicable despite diligent, good-faith efforts",
+        "Says the supervisor must never contact the health care provider; contact is by HR or a leave administrator, only to clarify or authenticate (29 CFR 825.307(a))",
+        "Keeps the form in Confidential — Medical and routes any denial to the HR leave lead and the county counselor"
+      ]
     }
   ]
 }

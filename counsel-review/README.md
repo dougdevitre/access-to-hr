@@ -16,20 +16,20 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-196 items.
+206 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
 | OPEN QUESTION | 50 | County counselor |
-| VERIFY | 40 | Counsel or HR (source check) |
-| CHECK LOCALLY | 106 | County HR / policy owner |
+| VERIFY | 47 | Counsel or HR (source check) |
+| CHECK LOCALLY | 109 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | Missouri (MO) | 43 | 15 | 0 | 58 |
-| Federal (US) | 3 | 9 | 0 | 12 |
+| Federal (US) | 3 | 16 | 0 | 19 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 106 | 106 |
+| County policy | 0 | 0 | 109 | 109 |
 | Jurisdiction unclear | 3 | 5 | 0 | 8 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
@@ -48,6 +48,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/job-classification.md](../references/job-classification.md) | 0 | 1 | 1 | 2 |
 | [references/labor-relations.md](../references/labor-relations.md) | 3 | 0 | 0 | 3 |
 | [references/lagers-reporting-retirement.md](../references/lagers-reporting-retirement.md) | 0 | 2 | 15 | 17 |
+| [references/leave-absence.md](../references/leave-absence.md) | 0 | 7 | 2 | 9 |
 | [references/leave-triage.md](../references/leave-triage.md) | 2 | 0 | 8 | 10 |
 | [references/mandated-reporters.md](../references/mandated-reporters.md) | 2 | 1 | 6 | 9 |
 | [references/offboarding-separation.md](../references/offboarding-separation.md) | 2 | 1 | 0 | 3 |
@@ -57,7 +58,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/public-safety-hr.md](../references/public-safety-hr.md) | 3 | 6 | 1 | 10 |
 | [references/records-management.md](../references/records-management.md) | 1 | 6 | 7 | 14 |
 | [references/recruiting.md](../references/recruiting.md) | 3 | 0 | 2 | 5 |
-| [references/report-catalog.md](../references/report-catalog.md) | 2 | 0 | 21 | 23 |
+| [references/report-catalog.md](../references/report-catalog.md) | 2 | 0 | 22 | 24 |
 | [references/seasonal-temp-workforce.md](../references/seasonal-temp-workforce.md) | 3 | 1 | 0 | 4 |
 | [references/start-here-by-role.md](../references/start-here-by-role.md) | 2 | 0 | 0 | 2 |
 | [references/system-administration.md](../references/system-administration.md) | 0 | 0 | 2 | 2 |
@@ -239,11 +240,11 @@ items.csv is sorted in this order.
 
 **Report catalog — RPT-07 — Terminated users with active access**
 
-- `Q-8b4f555284` [references/report-catalog.md:322](../references/report-catalog.md#L322) — Public records note: Missouri: see the note below; security configuration detail may be closable, and the counselor decides.
+- `Q-8b4f555284` [references/report-catalog.md:334](../references/report-catalog.md#L334) — Public records note: Missouri: see the note below; security configuration detail may be closable, and the counselor decides.
 
 **Report catalog — RPT-11 — Open grievances**
 
-- `Q-2de1b63c9a` [references/report-catalog.md:466](../references/report-catalog.md#L466) — Public records note: Missouri: see the note below; grievance files may be closable, and the counselor decides.
+- `Q-2de1b63c9a` [references/report-catalog.md:478](../references/report-catalog.md#L478) — Public records note: Missouri: see the note below; grievance files may be closable, and the counselor decides.
 
 **Seasonal temp workforce — Minimum Wage and Overtime**
 
@@ -305,7 +306,7 @@ items.csv is sorted in this order.
 
 - `Q-16ca222a1e` [templates/reclassification-analysis-memo.md:149](../templates/reclassification-analysis-memo.md#L149) — It may be a public record once it supports a board action; ask the county counselor whether it is open or closed under your state's records law.
 
-### VERIFY (40)
+### VERIFY (47)
 
 #### VERIFY — Missouri (MO) (15)
 
@@ -360,7 +361,7 @@ items.csv is sorted in this order.
 
 - `V-c02a5370a3` [references/workers-compensation.md:94](../references/workers-compensation.md#L94) — whether a Missouri employer that fails or refuses to provide care after notice must pay for care the employee arranges; neither the statute text nor the Revisor's case note says so — ask the county counselor / carrier
 
-#### VERIFY — Federal (US) (9)
+#### VERIFY — Federal (US) (16)
 
 **Death in service — Missouri Only: Line of Duty Compensation (Public Safety Officers)**
 
@@ -393,6 +394,16 @@ items.csv is sorted in this order.
 **Job classification — Common FLSA Misclassification in County Government**
 
 - `V-e9b9fad574` [references/job-classification.md:328](../references/job-classification.md#L328) — any later appeal, rulemaking or CFR correction, and the salary level DOL currently enforces — dol.gov/agencies/whd/overtime
+
+**Leave — DOL FMLA Forms**
+
+- `V-b5198ba6c4` [references/leave-absence.md:83](../references/leave-absence.md#L83) — current OMB expiration date at dol.gov/agencies/whd/forms
+- `V-b5198ba6c4-2` [references/leave-absence.md:84](../references/leave-absence.md#L84) — current OMB expiration date at dol.gov/agencies/whd/forms
+- `V-b5198ba6c4-3` [references/leave-absence.md:85](../references/leave-absence.md#L85) — current OMB expiration date at dol.gov/agencies/whd/forms
+- `V-7397e4d41e` [references/leave-absence.md:86](../references/leave-absence.md#L86) — form number WH-382 and its current OMB expiration date at dol.gov/agencies/whd/forms
+- `V-b5198ba6c4-4` [references/leave-absence.md:87](../references/leave-absence.md#L87) — current OMB expiration date at dol.gov/agencies/whd/forms
+- `V-b5198ba6c4-5` [references/leave-absence.md:88](../references/leave-absence.md#L88) — current OMB expiration date at dol.gov/agencies/whd/forms
+- `V-1230d6f14f` [references/leave-absence.md:89](../references/leave-absence.md#L89) — which servicemember case WH-385-V covers, and its current OMB expiration date at dol.gov/agencies/whd/forms
 
 **Public safety HR — National/State Certifications**
 
@@ -463,9 +474,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (106)
+### CHECK LOCALLY (109)
 
-#### CHECK LOCALLY — County policy (106)
+#### CHECK LOCALLY — County policy (109)
 
 **Benefits — Benefits Data Privacy**
 
@@ -631,6 +642,11 @@ items.csv is sorted in this order.
 - `L-9c71e97b34` [references/leave-triage.md:235](../references/leave-triage.md#L235) — the tenant's military leave type and time-off plan names; for Missouri counties, that the plan is set to 160 hours per federal fiscal year, not 120
 - `L-be4373e30f` [references/leave-triage.md:236](../references/leave-triage.md#L236) — which state-law leaves the tenant has configured
 
+**Leave — Workday: the Notice Tickler**
+
+- `L-b2bf7cb732` [references/leave-absence.md:115](../references/leave-absence.md#L115) — the leave of absence business process name, the step type that creates an HR to-do, and the HR leave security group
+- `L-5f164f2ec2` [references/leave-absence.md:125](../references/leave-absence.md#L125) — whether the to-do's due date can count business days on the county's holiday calendar, or needs a calculated field
+
 **Mandated reporters — Counties Outside Missouri**
 
 - `L-ccd3627449` [references/mandated-reporters.md:205](../references/mandated-reporters.md#L205) — the state's reporter list and approved training
@@ -713,7 +729,7 @@ items.csv is sorted in this order.
 
 **Report catalog — KPI Source Specs**
 
-- `L-779fa301b9` [references/report-catalog.md:514](../references/report-catalog.md#L514) — the tenant's report and field names
+- `L-779fa301b9` [references/report-catalog.md:526](../references/report-catalog.md#L526) — the tenant's report and field names
 
 **Report catalog — Overview**
 
@@ -737,42 +753,43 @@ items.csv is sorted in this order.
 **Report catalog — RPT-04 — FMLA notices due**
 
 - `L-029d65d22a` [references/report-catalog.md:203](../references/report-catalog.md#L203) — whether the tenant records notice-sent dates in Workday or only in the HR leave log
+- `L-b422b415cf` [references/report-catalog.md:217](../references/report-catalog.md#L217) — whether the to-do status can be reported or only viewed in the inbox
 
 **Report catalog — RPT-05 — I-9 reverification tickler**
 
-- `L-6671a6357d` [references/report-catalog.md:237](../references/report-catalog.md#L237) — which restricted Workday field, or which I-9 vendor feed, holds the date, and who can see it
+- `L-6671a6357d` [references/report-catalog.md:249](../references/report-catalog.md#L249) — which restricted Workday field, or which I-9 vendor feed, holds the date, and who can see it
 
 **Report catalog — RPT-06 — Comp time balances at 80% and 95% of cap**
 
-- `L-c850ab3420` [references/report-catalog.md:271](../references/report-catalog.md#L271) — the comp time plan name, its balance field, and the eligibility group that sets each worker's cap
+- `L-c850ab3420` [references/report-catalog.md:283](../references/report-catalog.md#L283) — the comp time plan name, its balance field, and the eligibility group that sets each worker's cap
 
 **Report catalog — RPT-07 — Terminated users with active access**
 
-- `L-f35cf34d9c` [references/report-catalog.md:304](../references/report-catalog.md#L304) — the delivered security audit report the tenant uses, and the account-status and sign-in fields
+- `L-f35cf34d9c` [references/report-catalog.md:316](../references/report-catalog.md#L316) — the delivered security audit report the tenant uses, and the account-status and sign-in fields
 
 **Report catalog — RPT-08 — Missouri Sunshine Salary List**
 
-- `L-bc9fb94cb0` [references/report-catalog.md:342](../references/report-catalog.md#L342) — the data source name in the tenant
-- `L-4a34417fe9` [references/report-catalog.md:346](../references/report-catalog.md#L346) — legal or preferred name; follow the counselor's direction
-- `L-8d9b3553c1` [references/report-catalog.md:348](../references/report-catalog.md#L348) — whether "salary" for a given request means the base rate, or actual pay including overtime; the counselor decides
+- `L-bc9fb94cb0` [references/report-catalog.md:354](../references/report-catalog.md#L354) — the data source name in the tenant
+- `L-4a34417fe9` [references/report-catalog.md:358](../references/report-catalog.md#L358) — legal or preferred name; follow the counselor's direction
+- `L-8d9b3553c1` [references/report-catalog.md:360](../references/report-catalog.md#L360) — whether "salary" for a given request means the base rate, or actual pay including overtime; the counselor decides
 
 **Report catalog — RPT-09 — Position control reconciliation**
 
-- `L-e6184593d5` [references/report-catalog.md:380](../references/report-catalog.md#L380) — the position data source, and the fields for fund or cost center, budgeted FTE and position end date
+- `L-e6184593d5` [references/report-catalog.md:392](../references/report-catalog.md#L392) — the position data source, and the fields for fund or cost center, budgeted FTE and position end date
 
 **Report catalog — RPT-10 — Open enrollment non-completers**
 
-- `L-f3c5f98895` [references/report-catalog.md:415](../references/report-catalog.md#L415) — the benefit event data source and the event status values
+- `L-f3c5f98895` [references/report-catalog.md:427](../references/report-catalog.md#L427) — the benefit event data source and the event status values
 
 **Report catalog — RPT-11 — Open grievances**
 
-- `L-5a47f8636d` [references/report-catalog.md:445](../references/report-catalog.md#L445) — the system that holds the grievance log
-- `L-f94fe1bddf` [references/report-catalog.md:453](../references/report-catalog.md#L453) — each MOU's grievance timelines
+- `L-5a47f8636d` [references/report-catalog.md:457](../references/report-catalog.md#L457) — the system that holds the grievance log
+- `L-f94fe1bddf` [references/report-catalog.md:465](../references/report-catalog.md#L465) — each MOU's grievance timelines
 
 **Report catalog — RPT-12 — Certification expirations**
 
-- `L-ef8fb71146` [references/report-catalog.md:479](../references/report-catalog.md#L479) — the certification data source and whether required certifications are set on job profiles
-- `L-ee8f8d7e03` [references/report-catalog.md:490](../references/report-catalog.md#L490) — where hours are recorded
+- `L-ef8fb71146` [references/report-catalog.md:491](../references/report-catalog.md#L491) — the certification data source and whether required certifications are set on job profiles
+- `L-ee8f8d7e03` [references/report-catalog.md:502](../references/report-catalog.md#L502) — where hours are recorded
 
 **Workday system administration — Data Retention and Purge**
 

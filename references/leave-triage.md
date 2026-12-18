@@ -106,7 +106,7 @@ test still applies to each employee. Check each request; don't assume.
 - **Eligible →** send the notices.
   Eligibility notice within 5 business days of the request, or of learning the leave may be for an FMLA reason, absent extenuating circumstances (29 CFR 825.300(b)).
   Designation notice within 5 business days of having enough information to decide (29 CFR 825.300(d)).
-  Forms, certification and the leave-year method are in references/leave-absence.md.
+  Forms, certification, the notice packet letters and the leave-year method are in references/leave-absence.md.
   Then continue to Q3: FMLA does not replace a PWFA or ADA check.
 - **Not eligible →** FMLA does not protect this leave, but keep going: steps 3 and 4 (PWFA
   and ADA) have no 12-month or hours test, and county policy or the MOU may still give leave.

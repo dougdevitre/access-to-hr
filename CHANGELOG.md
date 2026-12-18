@@ -5,6 +5,41 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### FMLA notice packet, 5-day tickler and DOL forms table (backlog #19)
+- **FMLA notice packet (templates/):** four new drafts for HR review, each a cover letter or
+  request that goes with the DOL form and points to it instead of reproducing it:
+  `fmla-eligibility-notice-cover-letter.md` (eligibility and rights and responsibilities,
+  WH-381), `fmla-certification-request-letter.md`, `fmla-certification-cure-letter.md`
+  (incomplete or insufficient certification, listing only the form's part and question
+  numbers) and `fmla-designation-notice-cover-letter.md`. No medical details or diagnosis
+  fields; placeholders only. Listed in templates/README.md and the README (now twenty drafts).
+- **references/leave-absence.md:** "FMLA Notice Deadlines" adds the certification request
+  timing and consequences (29 CFR 825.305(b), (d)), the 7-calendar-day cure period
+  (29 CFR 825.305(c)) and who may contact the health care provider (never the direct
+  supervisor, 29 CFR 825.307(a)). New sections "FMLA Notice Packet" (steps, letters, job aid
+  and form), "DOL FMLA Forms" (WH-380-E, WH-380-F, WH-381, WH-382, WH-384, WH-385, WH-385-V,
+  with the regulation that names each) and "Workday: the Notice Tickler" (LOA creation
+  triggers an HR to-do due in 5 business days, a second to-do for designation, step names
+  `[CHECK LOCALLY]`). The OMB expiration dates are not confirmed (dol.gov and reginfo.gov were
+  not reachable): each is a `[VERIFY]` marker, and 29 CFR 825.300(d)(4) names a prototype
+  designation notice but not the number WH-382, so that number is marked too.
+- **RPT-04 (references/report-catalog.md)** is now named as the county's FMLA notice log and
+  gains fields for certification and cure dates, the DOL form and the expiration date printed
+  on the copy sent, and the HR to-do status, plus a filter for a form sent after its
+  expiration date.
+- **Ledger:** new facts `fmla-form-wh-381`, `fmla-designation-notice-written`,
+  `fmla-forms-wh-380-e-f`, `fmla-form-wh-384`, `fmla-forms-wh-385`,
+  `fmla-cert-request-timing-5-days`, `fmla-cert-cure-7-days` and
+  `fmla-cert-clarification-no-supervisor`, each quoting 29 CFR 825 (annual edition
+  2025-07-01, read on govinfo 2026-12-18). `fmla-eligibility-notice-5-days`,
+  `fmla-rights-notice`, `fmla-designation-notice-5-days` and `fmla-cert-15-days` now also list
+  the new letters; `fmla-rights-notice` and `fmla-cert-15-days` gain verification notes from
+  the same read.
+- **Links:** templates/job-aids/hr-fmla-intake.md and references/leave-triage.md point to the
+  packet; the SKILL.md templates row mentions it.
+- **Evals:** 95 (`fmla-packet-supervisor-approved-leave`, hr-process) and 96
+  (`fmla-cure-letter-no-medical-detail`, privacy), with cases.json entries.
+
 ### Source checks from govinfo and dps.mo.gov (human-check follow-up)
 - **Kansas sources (states/kansas.md):** the Sources section now lists 29 CFR Part 1952
   (annual edition 2025-07-01, read on govinfo 2026-12-18), which the Kansas OSHA State Plan

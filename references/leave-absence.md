@@ -42,10 +42,54 @@ state leaves), then come back here for the FMLA detail.
 | Rights and responsibilities notice | Each time an eligibility notice is given | DOL Fact Sheet #28D |
 | Designation notice | Within **5 business days** of having enough information to decide, absent extenuating circumstances | DOL Fact Sheet #28D |
 | Medical certification | Employee returns it generally within **15 calendar days** after the employer's request | 29 CFR 825.305(b); later only if not practicable despite the employee's diligent, good-faith efforts, or if the employer allows more time |
+| Certification request | In most cases, ask for it when the employee gives notice of the need for leave or within 5 business days after (unforeseen leave: within 5 business days after the leave starts), and say at the same time what happens if it is not provided | 29 CFR 825.305(b), (d) |
+| Incomplete or insufficient certification | Say in writing what additional information is needed, and allow 7 calendar days to cure it (longer if that is not practicable despite the employee's diligent, good-faith efforts). If it is still not cured, the leave may be denied as FMLA leave | 29 CFR 825.305(c) |
+| Contacting the health care provider | Only to clarify or authenticate the certification, after the employee has had the chance to cure it, through a health care provider, an HR professional, a leave administrator or a management official; never the employee's direct supervisor (29 CFR 825.307(a)) | 29 CFR 825.307(a) |
 
 **Most common county failure:** leave is approved by a supervisor, nobody sends the
 designation notice, and the time is never counted as FMLA. Make the Workday leave request
-route to HR before approval.
+route to HR before approval, and add the 5-day HR to-do below ("Workday: the Notice
+Tickler") so a leave record cannot sit without its notices.
+
+### FMLA Notice Packet
+
+Drafts for HR review. Each cover letter goes with the DOL form (or the county's own notice
+with the same information); it points to the form and never reproduces it. None of them asks
+for or repeats a diagnosis or any other medical detail.
+
+| Step | What goes out | Draft | DOL form (see the table below) |
+|---|---|---|---|
+| 1. Intake | Nothing yet: start the clock and check eligibility | templates/job-aids/hr-fmla-intake.md | — |
+| 2. Eligibility, rights and responsibilities | Cover letter with the eligibility notice and the rights and responsibilities notice | templates/fmla-eligibility-notice-cover-letter.md | WH-381 |
+| 3. Certification (if the county requires it) | Request letter with the certification form that fits the reason | templates/fmla-certification-request-letter.md | WH-380-E, WH-380-F, WH-384, WH-385 or WH-385-V |
+| 4. Incomplete or insufficient certification | Cure letter listing what is missing, by form section only | templates/fmla-certification-cure-letter.md | The same form, returned |
+| 5. Designation | Cover letter with the designation notice | templates/fmla-designation-notice-cover-letter.md | WH-382 |
+
+Log every date (request, notice sent, certification requested and returned, cure letter,
+designation) where `RPT-04` in references/report-catalog.md can read it. Keep the letters
+and forms in the Confidential — Medical document category, never in the general personnel
+file or in Workday comments.
+
+### DOL FMLA Forms
+
+The forms are optional: the regulations let a county use them or its own form with the same
+basic information, and a certification form may not ask for more than the regulation allows.
+Each DOL form carries an OMB control number and an expiration date. Before sending a form,
+download the current version from the DOL forms page and check the date printed on it; a
+saved copy can go out of date. Record the version sent in the notice log (`RPT-04`).
+
+| Form | What it is | Regulation | OMB expiration date |
+|---|---|---|---|
+| WH-380-E | DOL optional medical certification for leave due to the employee's own serious health condition | 29 CFR 825.306(b) | [VERIFY: current OMB expiration date at dol.gov/agencies/whd/forms] |
+| WH-380-F | DOL optional medical certification for leave to care for a family member with a serious health condition | 29 CFR 825.306(b) | [VERIFY: current OMB expiration date at dol.gov/agencies/whd/forms] |
+| WH-381 | DOL optional Notice of Eligibility and Rights and Responsibility (the eligibility notice and the rights and responsibilities notice) | 29 CFR 825.300(b)(2), (c) | [VERIFY: current OMB expiration date at dol.gov/agencies/whd/forms] |
+| WH-382 | Designation notice. 29 CFR 825.300(d)(4) says it must be in writing and points to a DOL prototype designation notice, but does not give a form number | 29 CFR 825.300(d)(4) | [VERIFY: form number WH-382 and its current OMB expiration date at dol.gov/agencies/whd/forms] |
+| WH-384 | DOL optional certification for leave because of a qualifying exigency | 29 CFR 825.309(c) | [VERIFY: current OMB expiration date at dol.gov/agencies/whd/forms] |
+| WH-385 | DOL optional certification for military caregiver leave (to care for a covered servicemember with a serious injury or illness) | 29 CFR 825.310(d) | [VERIFY: current OMB expiration date at dol.gov/agencies/whd/forms] |
+| WH-385-V | DOL optional certification for military caregiver leave; 29 CFR 825.310(d) names it with WH-385 | 29 CFR 825.310(d) | [VERIFY: which servicemember case WH-385-V covers, and its current OMB expiration date at dol.gov/agencies/whd/forms] |
+
+Form numbers and purposes come from the regulation text (29 CFR 825.300, 825.306, 825.309
+and 825.310). The OMB expiration dates are not confirmed here: check them on the DOL forms page.
 
 ---
 
@@ -64,6 +108,35 @@ route to HR before approval.
    certification if policy requires it and the employee was notified in advance
 
 > Navigation based on standard Workday HCM. Tenant customization varies — verify in your environment.
+
+### Workday: the Notice Tickler
+
+A design for the HRIS administrator, in generic business-process terms. Step names, step
+types and security groups differ by tenant `[CHECK LOCALLY: the leave of absence business
+process name, the step type that creates an HR to-do, and the HR leave security group]`.
+
+1. **LOA creation triggers an HR to-do due in 5 business days.** Add a to-do step to the
+   leave of absence business process, assigned to the HR leave security group, that opens
+   when a leave of absence is created or requested. Its text: "Send the FMLA eligibility and
+   rights and responsibilities notice (template: fmla-eligibility-notice-cover-letter), or
+   record why FMLA does not apply." The legal clock starts when the employee asks, or when
+   HR learns the leave may be for an FMLA reason, which can be before anyone enters the leave.
+   When that date is earlier, set the due date from it, not from the leave entry date.
+2. **Business days follow the county's holiday calendar.** `[CHECK LOCALLY: whether the
+   to-do's due date can count business days on the county's holiday calendar, or needs a
+   calculated field]`
+3. **Designation.** When the certification comes back (or HR otherwise has enough
+   information), a second HR to-do due within 5 business days of having enough information
+   to decide designation: "Send the designation notice (template:
+   fmla-designation-notice-cover-letter)."
+4. **Supervisor approval does not close the to-do.** The business process should route the
+   leave to HR before the supervisor's approval completes it, so an approval alone never
+   stands in for the notices.
+5. **The notice log.** The dates each to-do records feed `RPT-04` (FMLA notices due) in
+   references/report-catalog.md, which lists every open notice daily.
+
+Test it in a sandbox first: create a test leave and confirm the to-do appears, lands with the
+right group and shows the right due date.
 
 ### Leave Year Method
 
@@ -145,7 +218,7 @@ Report specs (fields, PII flag, the HR leave/ADA security group as audience): `R
 
 ## Sources
 
-Checked 2026-10-23; entries dated 2026-12-17 were read on that date.
+Checked 2026-10-23; entries dated 2026-12-17 or 2026-12-18 were read on that date.
 
 - DOL, Family and Medical Leave (FMLA): https://www.dol.gov/general/topic/benefits-leave/fmla
 - DOL, Fact Sheet #28 (FMLA): https://www.dol.gov/agencies/whd/fact-sheets/28-fmla
@@ -160,5 +233,11 @@ Checked 2026-10-23; entries dated 2026-12-17 were read on that date.
 - 29 CFR 825.200 (FMLA leave year), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/825?sectionnum=200&year=mostrecent
 - 29 CFR 825.207 (substitution of paid leave), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=207&year=mostrecent
 - 29 CFR 825.300 (employer notice requirements, including designation), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=300&year=mostrecent
+- 29 CFR 825.306 (content of medical certification; Forms WH-380-E and WH-380-F), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=306&year=mostrecent
+- 29 CFR 825.307 (authentication and clarification of certification), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=307&year=mostrecent
+- 29 CFR 825.309 (qualifying exigency certification; Form WH-384), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=309&year=mostrecent
+- 29 CFR 825.310 (military caregiver certification; Forms WH-385 and WH-385-V), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=310&year=mostrecent
+- 29 CFR 825.313 (failure to provide certification), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=313&year=mostrecent
+- 29 CFR 825.305 (certification request timing, cure period, consequences), re-read 2026-12-18: https://www.govinfo.gov/link/cfr/29/825?sectionnum=305&year=mostrecent
 - Missouri RSMo 285.625 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.625
 - Missouri RSMo 285.670 (Federal, state, or local law, effect on), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.670
