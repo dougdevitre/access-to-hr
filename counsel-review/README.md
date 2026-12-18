@@ -16,26 +16,26 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-297 items.
+299 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
 | OPEN QUESTION | 82 | County counselor |
 | VERIFY | 37 | Counsel or HR (source check) |
-| CHECK LOCALLY | 178 | County HR / policy owner |
+| CHECK LOCALLY | 180 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | Missouri (MO) | 54 | 11 | 0 | 65 |
 | Federal (US) | 7 | 10 | 0 | 17 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 178 | 178 |
+| County policy | 0 | 0 | 180 | 180 |
 | Jurisdiction unclear | 20 | 5 | 0 | 25 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | [SKILL.md](../SKILL.md) | 1 | 0 | 0 | 1 |
-| [references/benefits.md](../references/benefits.md) | 0 | 0 | 7 | 7 |
+| [references/benefits.md](../references/benefits.md) | 0 | 0 | 9 | 9 |
 | [references/compensation.md](../references/compensation.md) | 1 | 0 | 20 | 21 |
 | [references/compliance.md](../references/compliance.md) | 1 | 0 | 0 | 1 |
 | [references/death-in-service.md](../references/death-in-service.md) | 0 | 1 | 4 | 5 |
@@ -572,9 +572,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (178)
+### CHECK LOCALLY (180)
 
-#### CHECK LOCALLY — County policy (178)
+#### CHECK LOCALLY — County policy (180)
 
 **Background check individualized assessment — Notes for HR**
 
@@ -586,7 +586,7 @@ items.csv is sorted in this order.
 
 **Benefits — Benefits Data Privacy**
 
-- `L-e9ae8a0dda` [references/benefits.md:297](../references/benefits.md#L297) — county plan's HIPAA status with benefits counsel
+- `L-e9ae8a0dda` [references/benefits.md:298](../references/benefits.md#L298) — county plan's HIPAA status with benefits counsel
 
 **Benefits — Carrier File Reconciliation (Before the First File)**
 
@@ -594,17 +594,19 @@ items.csv is sorted in this order.
 
 **Benefits — Life Events**
 
-- `L-4e75014c19` [references/benefits.md:264](../references/benefits.md#L264) — window length in your Section 125 plan document — commonly 30 days
+- `L-4e75014c19` [references/benefits.md:265](../references/benefits.md#L265) — window length in your Section 125 plan document — commonly 30 days
 
 **Benefits — OE Launch and Close Runbook**
 
 - `L-161fdaf849` [references/benefits.md:165](../references/benefits.md#L165) — who fills each role
-- `L-0115632050` [references/benefits.md:175](../references/benefits.md#L175) — passive or active enrollment, and the default, for each plan
+- `L-71caa91575` [references/benefits.md:166](../references/benefits.md#L166) — OE event dates and enrollment window on the county's calendar
+- `L-0115632050` [references/benefits.md:176](../references/benefits.md#L176) — passive or active enrollment, and the default, for each plan
 
 **Benefits — OE Test Matrix (Sandbox)**
 
 - `L-372aeeeb73` [references/benefits.md:128](../references/benefits.md#L128) — the tiers in the county's plans
 - `L-08f8707339` [references/benefits.md:131](../references/benefits.md#L131) — waiting period in the plan documents
+- `L-cc7156d0d1` [references/benefits.md:136](../references/benefits.md#L136) — whether the county offers a waiver or opt-out cash design
 
 **Board memo new classification — Notes for HR**
 

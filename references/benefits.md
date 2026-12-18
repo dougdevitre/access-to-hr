@@ -133,7 +133,7 @@ combination exists; drop the ones the plan documents rule out and note why.
   leave is right
 - An employee with a mid-year life event pending when OE launches ("Life Events" below)
 - A retiree or COBRA participant, only if the county administers their coverage in Workday
-- An employee in a waiver or opt-out cash design, only if the county offers one `[CHECK LOCALLY]`
+- An employee in a waiver or opt-out cash design, only if the county offers one `[CHECK LOCALLY: whether the county offers a waiver or opt-out cash design]`
 
 **Table template.** Fill one row per test worker. The expected figures come from the approved
 rate sheet and the plan documents, entered before the test is run.
@@ -163,17 +163,17 @@ where the plan rules say; and a dependent added in the test asks for verificatio
 ### OE Launch and Close Runbook
 
 Owners are roles; the county assigns them `[CHECK LOCALLY: who fills each role]`. Dates for
-the event and the enrollment window come from the county's calendar `[CHECK LOCALLY]`.
+the event and the enrollment window come from the county's calendar `[CHECK LOCALLY: OE event dates and enrollment window on the county's calendar]`.
 
 **Pre-launch**
 
-1. Benefits lead: plan year configured in production as tested, and the approved rates loaded
+1. Benefits lead and payroll: test matrix signed ("OE Test Matrix (Sandbox)" above).
+2. Benefits lead: plan year configured in production as tested, and the approved rates loaded
    (same two-person review as the matrix).
-2. HRIS: eligibility rules match the plan documents and the MOU for each group and unit.
-3. HRIS: event dates, enrollment window, coverage begin date and the default rule for each plan
+3. HRIS: eligibility rules match the plan documents and the MOU for each group and unit.
+4. HRIS: event dates, enrollment window, coverage begin date and the default rule for each plan
    set: which plans carry over (passive) and which must be elected again (active), as the plan
    documents say `[CHECK LOCALLY: passive or active enrollment, and the default, for each plan]`.
-4. Benefits lead and payroll: test matrix signed ("OE Test Matrix (Sandbox)" above).
 5. Communications lead: campaign ready (references/hr-communications.md, "Open Enrollment
    Communication Campaign"), including how employees ask for help.
 6. Benefits lead: help desk staffed, with a script for common questions and a way to reach
@@ -233,7 +233,7 @@ Carrier files go through the benefits carrier integrations (references/vendor-hr
 | New dependents | Dependents added at OE | Verification status; unverified dependents handled as the plan rules say |
 | Waived | Workers who waived | Not on the carrier file; no deduction |
 | COBRA population | COBRA participants, if the county or its vendor sends them | On the right file with the right coverage |
-| EOI pending | Elections waiting on evidence of insurability | Not sent as approved; sent at the prior or pending amount as the carrier's rules say |
+| EOI pending | Elections waiting on evidence of insurability | Not sent as approved; sent at the prior or guaranteed amount, or flagged as pending, as the carrier's rules say |
 | Rejects and errors | The carrier's error or reject report | Each reject logged, fixed in Workday, and resent; no hand edits to the file |
 
 **Rules**
@@ -252,7 +252,8 @@ Carrier files go through the benefits carrier integrations (references/vendor-hr
   references/vendor-hr-technology.md says one is needed). Never email a carrier file
   (references/privacy-and-redaction.md, "Sharing Workday Output Safely").
 - **Ongoing.** After the first file, reconcile each file or on a set schedule
-  `[CHECK LOCALLY: reconciliation cadence agreed with each carrier]`.
+  `[CHECK LOCALLY: reconciliation cadence agreed with each carrier]` (typical integration
+  schedule: references/system-administration.md, "Integrations").
 
 ---
 
