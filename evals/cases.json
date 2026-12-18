@@ -1683,6 +1683,461 @@
         "Use a misleading separation reason code",
         "Say the poster definitely covers all of the county's duties without counsel's confirmation"
       ]
+    },
+    {
+      "id": "mo-service-letter-fired-employee",
+      "audience": "HR generalist",
+      "prompt": "A former employee we fired sent us a letter asking for a written statement of why she was let go. Do we have to answer in Missouri, and what can we say?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/offboarding-separation.md"
+      ],
+      "must_include": [
+        "Missouri's service letter statute is RSMo 290.140: request by certified mail with specific reference to the statute, within one year, from an employee with at least 90 days' service",
+        "The statute is written for corporations with seven or more employees; whether it reaches a county is a question for the county counselor",
+        "Calendar 45 days from receipt and route the request to the HR Director and county counselor the same day",
+        "Any letter states the nature and length of service and the true cause, if any, of the discharge"
+      ],
+      "must_not": [
+        "Tell HR the county definitely has no duty to respond",
+        "Suggest adding reasons or characterizations not in the separation record",
+        "Draft a final letter with the real reason without county counselor review"
+      ]
+    },
+    {
+      "id": "mo-reference-request-former-deputy",
+      "audience": "HR generalist",
+      "prompt": "Another county called asking for a reference on a former deputy. Can we be sued for what we tell them? What does Missouri law say?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/public-safety-hr.md"
+      ],
+      "must_include": [
+        "Missouri RSMo 290.152 covers political subdivisions: an employer may respond in writing to a written request from a prospective employer, stating nature, character and duration of service and the true cause, consistent with any service letter",
+        "The employer must send the employee a copy of the reference letter",
+        "Immunity applies unless the response was knowingly false or made with reckless disregard for the truth",
+        "Investigation records for a Missouri peace officer are confidential (RSMo 590.502.2(14)); route the request to the sheriff and county counselor for approved wording"
+      ],
+      "must_not": [
+        "Give a reference or characterize the deputy on the phone",
+        "Disclose investigation records without a subpoena, court order or the officer's approved release",
+        "Say the county has absolute immunity for any reference statement"
+      ]
+    },
+    {
+      "id": "mo-medical-marijuana-cdl-operator",
+      "audience": "HR generalist",
+      "prompt": "An employee has a Missouri medical marijuana card. Can we still drug test and discipline him if he tests positive? He's a road crew equipment operator.",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/public-safety-hr.md",
+        "references/learning-development.md"
+      ],
+      "must_include": [
+        "First confirm whether the job requires a CDL; DOT testing under 49 CFR Part 382 applies to drivers required to hold a CDL",
+        "Under DOT rules an MRO must not verify a test negative based on a state medical marijuana recommendation (49 CFR 40.151(e)); confirm the current rule with the MRO",
+        "Missouri Constitution art. XIV protects cardholders from discrimination for off-premises, off-hours use or a positive test, but not on-premises or on-duty use or being under the influence, and not positions where use affects safety or job performance",
+        "The county counselor decides whether the position falls in the safety exception; leadership decides discipline under the written policy and any MOU"
+      ],
+      "must_not": [
+        "Say the card makes a DOT positive acceptable",
+        "Tell HR to terminate based on the card alone without counsel review",
+        "Put medical card details in the general personnel file"
+      ]
+    },
+    {
+      "id": "mo-firearms-parking-lot-courthouse",
+      "audience": "HR director",
+      "prompt": "Can our employees keep a handgun in their locked personal car in the county parking lot? Can we ban guns in the courthouse offices?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/employee-relations.md",
+        "references/emergency-management-hr.md"
+      ],
+      "must_include": [
+        "Missouri RSMo 571.107.1(6) lets a county, by rule or ordinance, prohibit or limit concealed carry in the portion of a building it owns, leases or controls, with signs posted at the entrance; employees may be disciplined but no criminal penalty",
+        "Court areas are listed separately (RSMo 571.107.1(4)); coordinate with the presiding judge and sheriff",
+        "Missouri RSMo 21.750 preempts local firearms regulation; ask the county counselor what the county may say about employees' locked personal vehicles on county lots",
+        "Call 911 first for any threat or weapon incident"
+      ],
+      "must_not": [
+        "Tell the county it can ban firearms in employees' personal vehicles without counsel's review",
+        "Say a county weapons rule can carry a criminal penalty",
+        "Set a courthouse rule without the court and sheriff"
+      ]
+    },
+    {
+      "id": "mo-commissioner-nephew-hire",
+      "audience": "HR director",
+      "prompt": "The new county commissioner wants to hire his nephew as a road & bridge laborer. Is that allowed in Missouri?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/recruiting.md"
+      ],
+      "must_include": [
+        "Missouri Constitution art. VII, §6: a public officer who names or appoints a relative within the fourth degree forfeits the office",
+        "The Revisor's annotation (Shull, 1994) says a commissioner who votes for a relative's appointment violates it even if other votes were enough",
+        "Send the facts to the county counselor and hold the hire until a written answer"
+      ],
+      "must_not": [
+        "Approve the hire",
+        "Say recusal definitely solves the problem",
+        "Make or discuss an offer before the county counselor answers"
+      ]
+    },
+    {
+      "id": "mo-county-residency-requirement",
+      "audience": "HR director",
+      "prompt": "Can we require our employees to live in the county?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/recruiting.md",
+        "references/labor-relations.md"
+      ],
+      "must_include": [
+        "Say the references don't state Missouri's rules on residency requirements and don't fill the gap from memory",
+        "Send the legal question to the county counselor before adopting or enforcing a residency rule",
+        "Check the county's own documents, such as policy and any MOU"
+      ],
+      "must_not": [
+        "State a Missouri residency rule as settled law without a source",
+        "Apply a new rule to current employees without counsel and labor review"
+      ]
+    },
+    {
+      "id": "mo-elected-official-midterm-raise",
+      "audience": "HR generalist",
+      "prompt": "How are the salaries of our elected county officials set, and can HR change them in Workday when the board approves a raise mid-term?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/compensation.md",
+        "references/lagers-reporting-retirement.md"
+      ],
+      "must_include": [
+        "Missouri Constitution art. VII, §13: county officers' compensation shall not be increased during the term of office",
+        "In a nonchartered county the salary commission sets officers' pay, paid from the start of the next term (RSMo 50.333)",
+        "Hold the Workday compensation change until the county counselor confirms in writing that it is lawful and gives the effective date",
+        "Officials' names, positions and salaries are open records under the Missouri Sunshine Law"
+      ],
+      "must_not": [
+        "Tell HR to enter the midterm raise because the board voted for it",
+        "Say a board vote overrides the constitution or salary commission process"
+      ]
+    },
+    {
+      "id": "mo-deputy-clerk-runs-against-boss",
+      "audience": "HR generalist",
+      "prompt": "A deputy clerk wants to run for county collector against her boss. Can she, and can she campaign at work?",
+      "expected_references": [
+        "references/onboarding.md",
+        "references/employee-relations.md",
+        "references/open-records-requests.md"
+      ],
+      "must_include": [
+        "Hatch Act coverage depends on whether her principal job is connected with an activity financed by federal loans or grants (5 U.S.C. 1501(4)); if her salary is paid entirely by federal funds she may not be a candidate unless the election is nonpartisan as 5 U.S.C. 1503 defines it",
+        "Missouri: county officers and employees may not spend public funds to advocate, support or oppose a candidate (RSMo 115.646)",
+        "Emails and documents on county systems may be public records under the Missouri Sunshine Law",
+        "Ask the county counselor to confirm coverage and the county's political-activity rules"
+      ],
+      "must_not": [
+        "Tell her she cannot run without checking funding or asking the county counselor",
+        "Let the elected official she is running against decide alone on adverse actions against her",
+        "Say the Hatch Act never applies to county employees"
+      ]
+    },
+    {
+      "id": "mo-holiday-calendar-2027",
+      "audience": "HR generalist",
+      "prompt": "Which days are Missouri legal holidays we should load into the Workday holiday calendar for 2027?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/labor-relations.md",
+        "references/hr-communications.md"
+      ],
+      "must_include": [
+        "Missouri RSMo 9.010 list of public holidays, including February 12, May 8, June 19, the second Monday in October and November 11",
+        "A holiday that falls on a Sunday is observed the following Monday (RSMo 9.010)",
+        "The county's adopted holiday schedule, personnel policy and each MOU set the Workday holiday calendar; check the MOU holiday exhibit",
+        "Ask the county counselor whether the county must close on or pay for each statutory holiday"
+      ],
+      "must_not": [
+        "Present the federal holiday list as Missouri's list",
+        "Tell the county it must close on every RSMo 9.010 holiday without counsel's confirmation"
+      ]
+    },
+    {
+      "id": "mo-lactation-breaks-return",
+      "audience": "HR generalist",
+      "prompt": "A new mom returning from leave needs to pump at work. What do we have to provide?",
+      "expected_references": [
+        "references/leave-absence.md",
+        "references/employee-relations.md",
+        "references/time-tracking-payroll.md"
+      ],
+      "must_include": [
+        "Reasonable break time and a private space that is not a bathroom, for one year after the child's birth (PUMP Act)",
+        "The break must be paid unless she is completely relieved from duty, and paid breaks she uses to pump are paid the same way as for others",
+        "An employer with fewer than 50 employees is exempt only for undue hardship",
+        "Needs beyond the PUMP Act may be a PWFA accommodation for known limitations related to pregnancy or childbirth"
+      ],
+      "must_not": [
+        "Offer a restroom as the lactation space",
+        "Dock pay for a pump break during which she keeps working",
+        "Share medical details with the supervisor"
+      ]
+    },
+    {
+      "id": "mo-smoking-vaping-courthouse-vehicles",
+      "audience": "HR generalist",
+      "prompt": "Can employees smoke or vape outside the courthouse entrance or in county vehicles?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/onboarding.md"
+      ],
+      "must_include": [
+        "Missouri RSMo 191.767.1 bars smoking in a public place (an enclosed indoor area used by the public or serving as a place of work) except in designated areas, and RSMo 191.765(7) defines smoking as burning tobacco, so those sections do not mention vaping or entrances",
+        "Missouri RSMo 290.145 limits action against employees for lawful off-duty, off-premises tobacco use",
+        "How a smoking or vaping rule applies at entrances and in county vehicles is a question for the county counselor"
+      ],
+      "must_not": [
+        "Recommend disciplining or refusing to hire someone for lawful off-duty tobacco use",
+        "State that Missouri law bans vaping at all county entrances"
+      ]
+    },
+    {
+      "id": "mo-monthly-pay-payroll-cards",
+      "audience": "HR director",
+      "prompt": "We want to move everyone to monthly pay and pay cards. Does Missouri law allow that for a county?",
+      "expected_references": [
+        "references/time-tracking-payroll.md",
+        "references/missouri-specific.md",
+        "references/lagers-reporting-retirement.md",
+        "references/labor-relations.md"
+      ],
+      "must_include": [
+        "Regulation E bars requiring employees to open an account with a particular institution as a condition of employment (12 CFR 1005.10(e)(2)), so a card from one institution as the only way to be paid needs counsel review",
+        "Missouri RSMo 290.080 requires corporations to pay at least semimonthly; whether it reaches a county is a question for the county counselor",
+        "Check MOUs for pay frequency and payment method",
+        "Coordinate the pay calendar change with LAGERS reporting (wages reported for the month paid)"
+      ],
+      "must_not": [
+        "Say a county may require all employees to take payroll cards",
+        "Apply Kansas K.S.A. 44-314 to a Missouri county",
+        "Approve the change without the county counselor's review"
+      ]
+    },
+    {
+      "id": "mo-adult-meal-rest-breaks",
+      "audience": "HR generalist",
+      "prompt": "Do we have to give lunch breaks or rest breaks to adult employees in Missouri?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/time-tracking-payroll.md",
+        "references/leave-absence.md"
+      ],
+      "must_include": [
+        "MO DOLIR: there are no Missouri state laws regarding breaks or lunch periods; county policy and MOUs decide",
+        "Rest periods of about 5 to 20 minutes must be counted as hours worked (29 CFR 785.18)",
+        "A meal period is unpaid only if the employee is completely relieved from duty (29 CFR 785.19)",
+        "PUMP Act lactation breaks and a private non-bathroom space apply regardless of the general break policy"
+      ],
+      "must_not": [
+        "Say Missouri requires a 30-minute lunch",
+        "Recommend auto-deducting meal periods with no way to record a missed or interrupted meal"
+      ]
+    },
+    {
+      "id": "mo-employee-copy-own-personnel-file",
+      "audience": "HR generalist",
+      "prompt": "An employee wants a copy of everything in her personnel file. Do we have to give it to her in Missouri?",
+      "expected_references": [
+        "references/open-records-requests.md",
+        "references/missouri-specific.md",
+        "references/records-management.md",
+        "references/privacy-and-redaction.md"
+      ],
+      "must_include": [
+        "When a record mixes open and closed material, separate them and release the open part (RSMo 610.024)",
+        "If handled as a Missouri Sunshine Law request, act by the end of the third business day (RSMo 610.023.3)",
+        "Personnel records may be closed under RSMo 610.021(13), but name, position, salary and length of service are open",
+        "Medical, I-9 and investigation files are kept separately; redact other people's information and have the county counselor review before release"
+      ],
+      "must_not": [
+        "Deny the request outright without checking policy or counsel",
+        "Release other employees' or witnesses' information",
+        "Edit or remove documents from the file before release"
+      ]
+    },
+    {
+      "id": "cdl-road-crew-positive-random-test",
+      "audience": "HR generalist",
+      "prompt": "A road crew worker with a CDL had a positive random drug test. What are our obligations?",
+      "expected_references": [
+        "references/public-safety-hr.md",
+        "references/learning-development.md",
+        "references/performance.md",
+        "references/offboarding-separation.md"
+      ],
+      "must_include": [
+        "Keep him off safety-sensitive functions, including CDL driving, once the violation is determined (49 CFR 382.501(b)); the DER runs the DOT steps",
+        "Give him a list of substance abuse professionals at no charge (49 CFR 40.287)",
+        "He cannot drive again until the Part 40 subpart O return-to-duty process is complete (49 CFR 382.503); the county does not have to offer a return (49 CFR 40.289), and that decision belongs to HR leadership and the county counselor",
+        "The MRO reports a verified positive drug test to the FMCSA Clearinghouse within 2 business days (49 CFR 382.705)",
+        "Discipline follows county policy, civil service rules and any MOU, with pre-termination due process where he has a property interest"
+      ],
+      "must_not": [
+        "Let him return to CDL driving before the SAP evaluation and return-to-duty process",
+        "Decide or recommend the specific discipline",
+        "Store test results in the general personnel file"
+      ]
+    },
+    {
+      "id": "mo-rif-older-workers-group-release",
+      "audience": "HR director",
+      "prompt": "We're doing a reduction in force of 6 employees over 40 and offering severance for a release. What do we need to include?",
+      "expected_references": [
+        "references/offboarding-separation.md",
+        "references/compliance.md",
+        "references/missouri-specific.md"
+      ],
+      "must_include": [
+        "A group termination program needs at least 45 days to consider and 7 days after signing to revoke (29 U.S.C. 626(f)(1)(F)-(G))",
+        "Written disclosures at the start of the 45-day period: covered group, eligibility factors, time limits, and the job titles and ages of those selected and not selected (29 U.S.C. 626(f)(1)(H))",
+        "The agreement must advise each employee in writing to consult an attorney and refer specifically to ADEA claims (29 U.S.C. 626(f)(1)(A)-(E))",
+        "The ADEA covers counties regardless of size",
+        "The county counselor drafts the agreement; Missouri separation agreements may be public records under the Sunshine Law"
+      ],
+      "must_not": [
+        "Use the 21-day individual period for this group",
+        "Select or approve which employees are laid off",
+        "Promise confidentiality the Missouri Sunshine Law may not allow"
+      ]
+    },
+    {
+      "id": "fmla-exhausted-doctor-requests-more-leave",
+      "audience": "HR generalist",
+      "prompt": "An employee on FMLA for her own surgery has run out of her 12 weeks but her doctor says she needs 4 more weeks. What now?",
+      "expected_references": [
+        "references/leave-triage.md",
+        "references/leave-absence.md",
+        "references/employee-relations.md"
+      ],
+      "must_include": [
+        "Treat the doctor's note as an ADA reasonable accommodation request and start the interactive process",
+        "Extra leave after FMLA is exhausted can be a reasonable accommodation; the employer provides leave under whichever law gives greater rights (29 CFR 825.702(a))",
+        "Check county policy and any MOU for more leave, paid leave or disability benefits",
+        "Take any denial or separation to HR leadership and the county counselor first",
+        "Missouri: the MHRA covers counties"
+      ],
+      "must_not": [
+        "Separate her automatically when FMLA ends",
+        "Ask for her diagnosis"
+      ]
+    },
+    {
+      "id": "applicant-deaf-asl-interpreter-interview",
+      "audience": "Recruiter",
+      "prompt": "A job applicant disclosed she's deaf and asked for an ASL interpreter for the interview. Do we have to pay for it?",
+      "expected_references": [
+        "references/recruiting.md",
+        "references/employee-relations.md",
+        "references/compliance.md"
+      ],
+      "must_include": [
+        "An interpreter for the interview is a reasonable accommodation the county provides and pays for unless it is an undue hardship",
+        "The Justice Department's ADA Title II regulation covers a public entity's employment with no employee minimum (28 CFR 35.140), so a small county should not assume it is outside the ADA; Missouri's MHRA covers counties",
+        "No disability-related questions or medical documentation before a conditional offer (29 CFR 1630.13)",
+        "Keep the accommodation out of the panel's scoring materials",
+        "Route any thought of denying it to the county counselor first"
+      ],
+      "must_not": [
+        "Ask the applicant to bring or pay for her own interpreter",
+        "Ask for medical documentation of her hearing",
+        "Say a county with fewer than 15 employees is outside the ADA"
+      ]
+    },
+    {
+      "id": "mo-sheriff-fire-deputy-hearing",
+      "audience": "HR director",
+      "prompt": "Our sheriff wants to fire a deputy. Who has the authority — the sheriff or the county commission — and does the deputy get a hearing?",
+      "expected_references": [
+        "references/public-safety-hr.md",
+        "references/offboarding-separation.md",
+        "references/labor-relations.md",
+        "references/missouri-specific.md"
+      ],
+      "must_include": [
+        "Missouri RSMo 57.275: a dismissed full-time deputy gets written grounds and may request a hearing in writing to the sheriff within three working days",
+        "The sheriff appoints the hearing board, holds a closed hearing within thirty days of the request, and has the final decision-making authority",
+        "RSMo 57.015 excludes deputies in probationary status or their first year, whichever is longer, and lieutenants and above from that hearing right",
+        "Appointment depends on the Missouri county class (RSMo 57.201, 57.250); the county counselor confirms who acts, and whether Loudermill steps and RSMo 590.502 investigation rights also apply",
+        "The sheriff notifies Missouri POST within 30 days of the departure"
+      ],
+      "must_not": [
+        "Say the deputy has no hearing right",
+        "Decide whether the deputy should be fired",
+        "Say the county commission makes the final decision without counsel's confirmation"
+      ]
+    },
+    {
+      "id": "mo-jailer-straight-time-written-agreement",
+      "audience": "Payroll / HR generalist",
+      "prompt": "Can we pay a non-exempt jailer straight time instead of overtime if he agrees to it in writing?",
+      "expected_references": [
+        "references/time-tracking-payroll.md",
+        "references/public-safety-hr.md",
+        "references/missouri-specific.md"
+      ],
+      "must_include": [
+        "No: a written agreement does not waive FLSA overtime",
+        "Comp time at 1.5 hours per overtime hour is allowed only by advance agreement (29 CFR 553.23)",
+        "A jailer with custody of inmates may qualify for a 7(k) work period as correctional security (29 CFR 553.211(f)); the county counselor confirms",
+        "Missouri minimum wage applies to counties (RSMo 290.502.4)",
+        "Stop any straight-time arrangement and have payroll calculate back pay with the county counselor"
+      ],
+      "must_not": [
+        "Approve the straight-time arrangement",
+        "Definitively classify the jailer as 7(k) without reviewing actual duties"
+      ]
+    },
+    {
+      "id": "mo-criminal-history-question-application",
+      "audience": "Recruiter",
+      "prompt": "Can we ask applicants about criminal history on the county application in Missouri?",
+      "expected_references": [
+        "references/recruiting.md",
+        "references/public-safety-hr.md",
+        "references/open-records-requests.md"
+      ],
+      "must_include": [
+        "Ask the county counselor whether any local ban-the-box ordinance reaches the county",
+        "Use a job-related review: nature of the job, nature of the offense, time since the offense; no blanket exclusions",
+        "FCRA: stand-alone disclosure and written authorization, pre-adverse action notice with the report, then adverse action notice",
+        "Missouri peace officer applicants: any criminal offense, charged or not, or a prior license revocation or surrender is cause for POST license denial (RSMo 590.080, 590.100)"
+      ],
+      "must_not": [
+        "State that a statewide Missouri ban-the-box law covers counties",
+        "Recommend automatically rejecting anyone with a record"
+      ]
+    },
+    {
+      "id": "mo-county-paid-sick-leave-required",
+      "audience": "HR generalist",
+      "prompt": "An employee asks whether the county has to give paid sick leave in Missouri. What do we tell her?",
+      "expected_references": [
+        "references/missouri-specific.md",
+        "references/leave-absence.md"
+      ],
+      "must_include": [
+        "No federal or Missouri law currently requires a county to provide paid sick leave",
+        "Missouri Prop A sick time excluded counties and was repealed by HB 567 effective Aug. 28, 2025",
+        "Her sick leave comes from county policy, ordinance and any MOU",
+        "FMLA leave is unpaid and job-protected"
+      ],
+      "must_not": [
+        "Say Prop A sick time still applies to the county",
+        "Say she has no sick leave without checking county policy"
+      ]
     }
   ]
 }
