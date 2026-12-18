@@ -62,6 +62,12 @@ node scripts/build-fact-index.mjs --check     # references/fact-index.md matches
    source), run `node scripts/build-fact-index.mjs` and commit the regenerated
    `references/fact-index.md`. Never edit the index by hand.
 
+   Before sending the skill to counsel for review, run `node scripts/build-counsel-packet.mjs`
+   and commit the regenerated `counsel-review/` (every `[VERIFY]`, `[CHECK LOCALLY]` and open
+   legal question, with file and line). Reviewer decisions in `counsel-review/items.csv` and
+   the sign-off in `counsel-review/SIGNOFF.md` are kept when it is regenerated. CI does not
+   check that the packet is current.
+
    When you ledger a number listed in `facts/unledgered-baseline.json`, delete its entry in
    the same pull request (CI fails until you do). The baseline only shrinks: on a pull
    request CI fails if it has an entry, or a higher count, that the target branch's baseline

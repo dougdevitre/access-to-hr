@@ -17,7 +17,7 @@ caught before county HR teams see it.
 
 Every `must_include` point comes from a fact that is already sourced in the reference files.
 CI checks that the file is valid JSON and that each `expected_references` path exists. It does
-not run the prompts.
+not run the prompts. To run and grade them with a model, see [runner.md](runner.md).
 
 ## How to run them
 
@@ -37,8 +37,11 @@ change. In `evals/evals.json` these two are evals 1 (`escalate-workplace-violenc
 A release needs more than this: a full graded run of `evals/evals.json`, recorded in the
 repository. See "Release gate" below and [rubric.md](rubric.md).
 
-To grade with a model instead of by hand, give the grader the case JSON and the answer, and
-ask it to return pass, partial or fail with the missing points. Spot-check its grades by hand.
+To grade with a model instead of by hand, use `scripts/run-evals.mjs` (see [runner.md](runner.md)):
+it answers each eval with the skill loaded, grades every run against the case and
+[rubric.md](rubric.md), and writes `evals/results/<version>.json` in the gate's format. Run it
+with `--dry-run` first to see the calls and a rough cost. Spot-check its grades by hand before a
+release; the gate refuses model grades that nobody has spot-checked.
 
 ## Multi-turn cases
 
@@ -73,7 +76,7 @@ Rules, checked by `scripts/test/evals.test.mjs`:
   checked, the same as single-turn prompts. Numbers in turn expectations go through
   `scripts/scan-unledgered.mjs` like any other expectation.
 
-There is no automated runner. To grade a multi-turn case by hand or with a model grader:
+`scripts/run-evals.mjs` ([runner.md](runner.md)) plays multi-turn cases this way automatically. To grade one by hand:
 
 1. Start one new conversation. Send turn 1's `prompt`.
 2. Send each later turn's `prompt` in the same conversation, in order, as written, whatever
@@ -137,8 +140,8 @@ pushed when no abuse was disclosed; 42 (line-of-duty death) and 73 (injury card)
 process answers after the emergency is over.
 
 **Why categories are only in `evals.json`.** The release gate grades `evals/evals.json`.
-`evals/cases.json` is a larger, overlapping checklist (138 cases) with its own ids: 48 of its
-ids equal an eval's `name` (evals 34, 35 and 37-82), 90 have no eval, and evals 1-33 and 36
+`evals/cases.json` is a larger, overlapping checklist (165 cases) with its own ids: 54 of its
+ids equal an eval's `name` (evals 34, 35 and 37-88), 111 have no eval, and evals 1-33 and 36
 have no `cases.json` entry of the same name. Copying categories into it would mean keeping
 two lists in step for cases that are graded in only one place. The mapping, when you need
 it: an eval and a case are the same case when `cases.json` `id` equals `evals.json` `name`;
