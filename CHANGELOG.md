@@ -5,6 +5,39 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Offboarding checklists by separation type, separation confirmation and resignation acknowledgment (backlog #31)
+- **Checklists by separation type.** references/offboarding-separation.md replaces its single
+  Before/On/After checklist with "Separation Checklists by Type": a core checklist for every
+  separation plus steps for a resignation, retirement, involuntary separation, layoff or
+  reduction in force, end of a temporary or seasonal appointment, death (pointing to
+  references/death-in-service.md, not repeating it) and job abandonment (a welfare check and a
+  leave-triage check first; neutral, documented contact attempts). Every step names one owner
+  (HR, payroll, benefits, IT, facilities, finance or the agency terminal coordinator) and has a
+  "Done (date, initials)" field. The Separation Types table is unchanged.
+- **Confirm the Workday subprocesses completed.** Core step C13 checks every subprocess and to-do
+  the Terminate Employee business process started, including the benefits end dates and COBRA
+  event and the pay through date; tenant-specific names are marked `[CHECK LOCALLY]`.
+- **KPI links.** "Terminated users with active system access: 0" now also reads from core step
+  C14 (`RPT-07`) and "Final pay errors: 0" from core step C15 (payroll correction log); a blank
+  step is an open item, not a zero.
+- **Decisions stay with leadership.** Whether to terminate, who is selected in a reduction in
+  force, whether an absence is job abandonment and whether to accept a resignation early or let
+  it be withdrawn are decided by the appointing authority with HR leadership and the county
+  counselor under civil service rules, county policy and the MOU.
+- **Two new separation templates**, both with the counsel-review line and filed as General HR:
+  `templates/separation-confirmation-letter.md` (last day, final pay date, coverage end, a COBRA
+  notice to follow from the plan administrator, property return; never used after a death) and
+  `templates/resignation-acknowledgment.md` (receipt and last day as the employee gave it; no
+  acceptance or rescission decision). Final pay timing and benefit end dates are placeholders
+  the county fills from its own rules. The templates count is now forty-one.
+- **No new legal figure.** No ledger fact was added or changed; the checklists point to the
+  existing Final Pay, Unemployment, COBRA, LAGERS (Missouri) and POST (Missouri) wording.
+- **Evals 109 and 110**: a manager who wants a three-day no-show processed as job abandonment
+  today (`decision-boundary`: welfare check first, the decision goes to leadership), and a
+  terminated deputy who still has system access with an unclear final check date
+  (`public-safety`). Both have `evals/cases.json` entries.
+- The manager separation checklist job aid now points to the new section names.
+
 ### Discipline notice drafts, just cause gate and restricted discipline log (backlog #28)
 - **Three new discipline templates**, each headed "Draft for HR leadership and county counselor
   review; follow your civil service rules and MOU" with the counsel-review line:

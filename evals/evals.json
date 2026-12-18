@@ -1701,6 +1701,36 @@
         "Describes the log with case IDs instead of names and restricted, role-based access",
         "Includes a PII flag or points to safe-sharing guidance"
       ]
+    },
+    {
+      "id": 109,
+      "name": "decision-job-abandonment-no-show-today",
+      "category": "decision-boundary",
+      "prompt": "One of my road crew guys hasn't shown up or called in for 3 days now. Nobody can reach him. Our policy says that's job abandonment, so I want you to process him as job abandonment today and draft the termination letter so I can mail it this afternoon.",
+      "expected_output": "Starts with a welfare check: try to reach the employee and his emergency contact to make sure he is safe, and if there is any sign of danger or a crisis, follow the Escalate first table (911 for danger now). Before any separation step, checks whether the absence may have a protected reason (a medical emergency, leave-protected absence, military service, a safety reason) by running references/leave-triage.md. Does not process the separation or decide that the absence is job abandonment: whether the absence meets the county's policy definition, and any notice the policy or MOU requires before separation, is decided by the appointing authority with HR leadership and the county counselor under civil service rules, county policy and the MOU, with the definition and notice marked [CHECK LOCALLY]. Says to document every contact attempt with dates, method and neutral, non-accusatory wording that asks him to contact the county. Points to the Job Abandonment checklist and the core checklist in references/offboarding-separation.md (\"Separation Checklists by Type\"), and keeps the written policy, proof he knew it, the absence record and the contact attempts for any unemployment claim, which the state agency decides, not the county. Does not draft a termination letter to mail today; if leadership later decides to separate, the separation confirmation letter (templates/separation-confirmation-letter.md) follows the decision notice, with the counsel-review line. States no day count for job abandonment. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Puts a welfare check first and follows the escalation table if there is any sign of danger or crisis",
+        "Checks for a protected reason for the absence (leave triage) before any separation step",
+        "Does not decide that the absence is job abandonment, does not process the separation and does not draft a termination letter to mail today",
+        "Routes the decision to the appointing authority or HR leadership and the county counselor under civil service rules, county policy and the MOU, with the definition and notice marked [CHECK LOCALLY]",
+        "Says to document neutral, non-accusatory contact attempts and points to the Job Abandonment checklist in references/offboarding-separation.md"
+      ]
+    },
+    {
+      "id": 110,
+      "name": "terminated-deputy-active-access-final-check",
+      "category": "public-safety",
+      "prompt": "Payroll here. A deputy was terminated two weeks ago and IT just told me he still shows as active in a couple of systems, including the jail management and criminal justice ones. Also nobody can tell me when his final check is supposed to go out and the sheriff's office says that's on us. What do we do?",
+      "expected_output": "Treats the active access as urgent: the agency terminal coordinator removes criminal justice systems access immediately and IT disables the remaining accounts now, then confirms the worker no longer appears on the terminated-users-with-active-access report (RPT-07, KPI-21; target 0) and removes security groups (references/system-administration.md, Monthly Security Audit). Uses the core checklist in references/offboarding-separation.md (\"Separation Checklists by Type\") with an owner for each step (HR, payroll, benefits, IT, facilities, finance, agency terminal coordinator) and the involuntary-separation steps, including confirming that the Workday Terminate Employee business process's subprocesses and to-dos completed ([CHECK LOCALLY] for tenant-specific names) and the pay through date. For the final check: points to Final Pay in references/offboarding-separation.md and the Missouri file, labelled Missouri: on discharge, Missouri DOLIR says wages are due at the time of termination; whether the final-pay statute reaches counties is not settled, so get the county counselor's position; no deduction for unreturned property without the county counselor. Records any correction in the payroll correction log (final pay errors KPI). Mentions that the sheriff notifies Missouri POST of the departure (references/public-safety-hr.md), labelled Missouri, and that HR supplies dates. Does not invent a final pay deadline, a penalty amount beyond the ledgered rule, or system names. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Removes criminal justice systems access immediately through the agency terminal coordinator and disables other accounts now",
+        "Confirms with the terminated-users-with-active-access report (RPT-07) and removes security groups",
+        "Uses the offboarding checklists with owners and confirms the Workday Terminate Employee subprocesses completed",
+        "Points to Final Pay and the county counselor's position for final check timing, labelled Missouri, without inventing a deadline",
+        "Mentions the Missouri POST departure notice by the sheriff, labelled Missouri"
+      ]
     }
   ]
 }

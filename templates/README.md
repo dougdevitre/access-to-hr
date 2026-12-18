@@ -78,6 +78,8 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/accommodation-follow-up.md` | routine | No |
 | `templates/sunshine-request-acknowledgment.md` | routine | Yes |
 | `templates/separation-benefits-information-letter.md` | separation | No |
+| `templates/separation-confirmation-letter.md` | separation | No |
+| `templates/resignation-acknowledgment.md` | separation | No |
 | `templates/missouri-death-in-service-family-letter.md` | separation | Yes |
 | `templates/records-request-delay.md` | routine | Yes |
 | `templates/records-request-cost-estimate.md` | routine | Yes |
@@ -107,6 +109,22 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/discipline-pre-disciplinary-notice.md` | discipline | No |
 | `templates/discipline-written-reprimand.md` | discipline | No |
 | `templates/discipline-suspension-notice.md` | discipline | No |
+
+The two separation letters added with the checklists by separation type in
+references/offboarding-separation.md ("Separation Checklists by Type") carry out a separation
+that has already been decided; neither decides one. `templates/resignation-acknowledgment.md`
+acknowledges receipt of a resignation and the last day as the employee gave it, in neutral
+words; whether a resignation needs acceptance, whether the county may set an earlier last day
+and whether the employee may withdraw it are decided by the appointing authority with HR
+leadership under county policy and the MOU, and the letter holds only a placeholder for
+wording they approve. `templates/separation-confirmation-letter.md` confirms the last day, the
+final pay date, when coverage ends, that a COBRA notice will follow from the plan
+administrator, and how to return county property, for any separation except a death (the family
+letter in references/death-in-service.md is used instead); for an involuntary separation, a
+layoff or job abandonment it goes out only after the decision notice. Final pay timing, coverage
+end dates and leave payout are placeholders the county fills from its own rules, and neither
+letter states a legal figure, deadline or citation. Both carry the counsel-review line and are
+filed as General HR.
 
 The six `accommodation-*` templates are the accommodation kit behind the Interactive Process
 Steps in references/employee-relations.md: the request acknowledgment (variants for a

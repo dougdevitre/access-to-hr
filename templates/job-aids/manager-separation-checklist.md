@@ -54,13 +54,13 @@ Job aid, not policy or legal advice. Your county's policy, MOU and Workday tenan
 
 ## Notes for HR
 
-- Steps follow references/offboarding-separation.md ("Separation Checklist", "Workday —
+- Steps follow references/offboarding-separation.md ("Separation Checklists by Type", "Workday —
   Terminate Employee", "Final Pay" and "Security and Access Removal"). The manager's request
   path is not documented in the skill; confirm it in your tenant and replace the line before
   printing.
 - Missouri only: if the person leaving is a licensed peace officer, the sheriff or agency head
   sends the state licensing notice for every departure; see references/offboarding-separation.md,
-  "Separation Checklist" step 7, and references/public-safety-hr.md.
+  "Separation Checklists by Type" core step C19, and references/public-safety-hr.md.
 - Decisions to dismiss, lay off or end probation belong to HR leadership and the county
   counselor (the Decision belongs to leadership shape in references/response-templates.md).
   Separation letters follow templates/separation-benefits-information-letter.md, which carries
