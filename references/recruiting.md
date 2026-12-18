@@ -28,13 +28,83 @@ county hiring error. Reconcile Workday positions to Finance position control at 
 
 Create a position: Staffing > Create Position.
 
+### Request to Fill (Intake)
+
+Departments ask HR to fill a position with `templates/request-to-fill.md`, before anyone opens a
+requisition. The form collects the position ID, title, department, fund and cost center, FTE,
+the vacancy reason (resignation, retirement, new position, reclassification, temporary or
+seasonal, other), the incumbent's last day (no other incumbent details), the board or commission
+approval reference, Finance's budget confirmation (budget officer role, date, fiscal year funded
+through, any hiring freeze or vacancy-savings hold), the job profile with its pay grade and FLSA
+status as the job profile has them, the posting type HR selects under the civil service or merit
+rules, the hiring range, the requested start date, and dated approvals by the department head,
+Finance, HR and the appointing authority. The hiring manager's side of the same steps is
+`templates/job-aids/manager-start-requisition.md`.
+
+The form records decisions; it does not make them. Whether to fund, approve, reclassify or fill
+a position, and the posting type, are decided by the department head or appointing authority,
+the Finance or budget officer, the county commission or board, and HR under the civil service or
+merit rules, the MOU and county policy.
+
+### Per-Requisition Position-Control Checklist
+
+HR completes this for every requisition, on the Request to Fill (section 10), before anyone
+uses `Recruiting > Create Job Requisition` (HR, or the hiring manager with the job aid, as the
+county's process sets it). It is the "Position Control First" table above, applied
+one requisition at a time.
+
+| Check | Evidence on the Request to Fill | Confirmed by |
+|---|---|---|
+| Position exists in Workday and is approved | Position ID (section 1); board or commission approval reference (section 3) | HR |
+| Position is funded this fiscal year | Finance budget confirmation: role, date, fiscal year funded through (section 4) | Finance or budget officer |
+| Position is vacant, or approved to overfill | Vacancy reason and last day (section 2); overfill approval reference (section 3) | HR |
+| Job profile is current (pay grade, FLSA status, EEO-4 category) | Job profile, pay grade and FLSA status as on the job profile; current-profile check by role and date (section 5) | HR (classification) |
+| No hiring freeze or vacancy-savings hold on the position, or its release is recorded `[CHECK LOCALLY: whether the county uses a hiring freeze or vacancy-savings hold, and who may release it]` | Hold and release lines (section 4) | Finance or budget officer |
+| Requisition is linked to the position (after opening) | Workday requisition ID next to the position ID (section 10, after-opening line) | HR |
+
+If any of the first five checks fails, the requisition is not opened: HR returns the form to
+the department with the check that failed. HR then records the link once it is opened. The per-requisition check does not replace the quarterly reconciliation
+(`RPT-09`) in references/hr-budget-finance.md, "Position Control Reconciliation"; that still runs
+at least quarterly and before every budget submission, and catches positions whose funding
+changed after a requisition opened.
+
+### Create Job Requisition Playbook
+
+Which requisition fields come from the position, which from the job profile, and which the
+recruiter enters. Field names are generic: the requisition fields, which of them default from
+the position, and which may be edited differ by tenant (verify in your tenant).
+
+| Requisition field | Comes from | Notes |
+|---|---|---|
+| Position | Recruiter selects the approved position | Position ID from the Request to Fill, section 1. Never open a requisition without a position |
+| Supervisory organization or department | Position | Check it matches the Request to Fill |
+| Job profile | Position | The classification; see references/job-classification.md |
+| Job title or business title | Job profile name; business title may differ | A posting title does not change the classification |
+| Pay grade (compensation grade) and hiring range | Job profile | Not edited on the requisition. Above-minimum hires use templates/pay-placement-worksheet.md |
+| FLSA status | Job profile (FLSA Designation on Job Profile) | Not chosen on the requisition. A different status needs a classification review |
+| EEO-4 category | Job profile (EEO Job Category on Job Profile) | Feeds EEO reporting |
+| Civil service status | Job profile or position (custom field) | Classified or unclassified |
+| Bargaining unit | Position (custom field or position management) | Posting and selection rules may come from the MOU |
+| Worker type, time type, scheduled hours, FTE | Position (verify in your tenant) | Must match Finance's budgeted FTE |
+| Location | Position (verify in your tenant) | |
+| Fund, cost center or grant | Position's funding or costing (verify in your tenant) | Must match Finance's confirmation, section 4 |
+| Requisition reason | Recruiter, from the vacancy reason (section 2) | Tenant reason codes vary |
+| Posting type (open competitive, promotional or internal, transfer, eligibility list) | Recruiter, as HR selected it under the civil service or merit rules (section 6) | `[CHECK LOCALLY: civil service or merit rules]` |
+| Target hire or start date | Recruiter, from the Request to Fill (section 8) | |
+| Hiring manager and recruiter | Recruiter | Roles, as the business process is configured |
+| Posting description and qualifications | Job profile description, plus posting details from the department | Apply the posted minimums the same way to everyone |
+| Attachments | Recruiter | The approved Request to Fill |
+| Approvals | Business process routing | Department head, HR, Finance as configured |
+
+> Navigation based on standard Workday HCM. Tenant customization varies — verify in your environment.
+
 ---
 
 ## Requisition to Offer
 
 | Step | Workday | Notes |
 |---|---|---|
-| 1. Create requisition | Recruiting > Create Job Requisition | Link to the approved position |
+| 1. Create requisition | Recruiting > Create Job Requisition | Link to the approved position, after the Request to Fill and the position-control checklist above; field sources in the Create Job Requisition Playbook |
 | 2. Approvals | Business process routing | Department head, HR, Finance as configured |
 | 3. Posting | Career site, plus required external sites | Posting period per civil service rules |
 | 4. Screen minimum qualifications | Candidate grid | Apply the posted minimums the same way to everyone |
@@ -137,11 +207,19 @@ still a useful internal check. Confirm the current status with counsel.
 | KPI | Target | Source |
 |---|---|---|
 | Time to fill (requisition approved to offer accepted) | Track by job family; set local target | Workday recruiting report |
-| Requisitions linked to funded positions | 100% | Position control reconciliation |
+| Requisitions linked to funded positions | 100% | Position control reconciliation; at intake, the Request to Fill (see below) |
 | Offer acceptance rate | >85% | Workday offer report |
 | Candidates dispositioned with a reason | 100% | Workday candidate report |
 | Applicants per posting | Track by job family | Workday recruiting report |
 | First-year turnover of new hires | Track trend | Workday turnover report |
+
+**Measuring "Requisitions linked to funded positions" at intake.** Count the requisitions opened
+in the period (denominator). The numerator is those whose Request to Fill has the five
+before-opening boxes in section 10 checked and dated on or before the date the requisition was
+opened, a Finance confirmation date (section 4) on or before that date, and the requisition ID
+recorded against the position ID. Any
+requisition missing one of these is a miss, whatever the next quarterly reconciliation finds;
+the reconciliation (`RPT-09`) then confirms the positions still match Finance.
 
 ---
 

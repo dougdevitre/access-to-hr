@@ -23,6 +23,7 @@
 - [ ] The position is funded for this fiscal year (Finance's position control list).
 - [ ] The position is vacant, or approved to overfill.
 - [ ] The job profile is right: title, pay grade, FLSA status.
+- [ ] You sent HR the Request to Fill form, and HR says the checks on it are done.
 
 No position yet? HR creates it first under `Staffing > Create Position`, after approval.
 
@@ -58,4 +59,8 @@ Job aid, not policy or legal advice. Your county's policy, MOU and Workday tenan
 - The approval chain, posting period and eligibility-list rule (rule of three, rule of the
   list, banding) depend on the county's civil service or merit rules; add the county's own
   steps before printing.
+- The checklist is the hiring manager's view of the Request to Fill
+  (templates/request-to-fill.md) and the "Per-Requisition Position-Control Checklist" in
+  references/recruiting.md; HR records the checks on the form before the requisition is opened.
+  The pay grade and FLSA status come from the job profile; the manager does not pick them.
 - Offers follow templates/conditional-offer-letter.md.
