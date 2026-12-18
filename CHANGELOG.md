@@ -5,6 +5,49 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+<<<<<<< HEAD
+### DOL source checks (human-check follow-up)
+- **dol.gov read directly, 2026-12-18.** Each DOL page and PDF cited by human-check rows HC-04
+  and HC-20 to HC-32 was fetched (HTTP 200) and read that day; PDFs were read with pdftotext.
+  Sixteen ledger facts now have `verified_on` 2026-12-18 and a `verification_note` quoting the
+  page: `flsa-salary-level-684`, `flsa-hce-threshold`, `flsa-duties-and-salary-test`,
+  `flsa-7k-fire-no-nonexempt-limit-fs8`, `flsa-covers-public-employees`,
+  `flsa-no-emergency-exception`, `hazard-pay-not-required`, `fed-no-paid-sick-required`,
+  `fed-no-leave-payout`, `pump-act`, `pump-act-pay-and-small-employer`, `dol-fact-sheet-28d`,
+  `dol-military-fmla-guide`, `userra`, `flsa-14c`, `sec125-30-day` and the new
+  `hipaa-special-enrollment-30-60`.
+- **Difference found — HIPAA FAQ and the Section 125 window (HC-32).** The EBSA HIPAA FAQ does
+  not mention Section 125 or cafeteria plans, so it does not support "commonly 30 days". It
+  does set HIPAA special enrollment floors: "at least 30 days" after a marriage, birth, adoption
+  or loss of other coverage (Q8, Q9) and "at least 60 days" for Medicaid/CHIP events (Q10).
+  references/benefits.md now labels the 30 days plan-design practice, adds those floors and
+  tells readers to confirm with the plan administrator how the county's governmental plan
+  applies them. The ledger URL now redirects to
+  `.../EBSA/.../faqs/hipaa-compliance-faqs.pdf`. `sec125-30-day` stays a practice fact
+  ("commonly 30 days", with a note that the FAQ does not mention Section 125), and the new US
+  fact `hipaa-special-enrollment-30-60` carries the 30/60-day floors from Q8-Q10.
+- `flsa-hce-threshold` claim now says "on a salary or fee basis", as the Salary Levels page and
+  Fact Sheet #17A do (it said "on a salary basis").
+- **Difference found — Military Family Leave guide date (HC-29).** The PDF is published at the
+  cited URL but prints no version date; its metadata shows creation on 2025-09-18, and
+  "09/22/25" comes only from the file name. The `dol-military-fmla-guide` claim says so.
+- **Revision dates recorded.** Fact Sheet #73 is now "Revised December 2025" and Fact Sheet
+  #28D is dated March 2025; both are on the leave-absence.md source lines. Fact Sheets #7 and #8
+  (Revised March 2011) and #17A (Revised September 2019) are unchanged.
+- **FLSA salary level (HC-04, narrowed, still open at P0).** DOL's Salary Levels page states
+  "Standard Salary Level $684 per week (equivalent to a $35,568 annual salary)" and HCE
+  "$107,432 per year, including at least $684 per week paid on a salary or fee basis". No figure
+  changed. The page says nothing about later rulemaking, and federalregister.gov is blocked, so
+  the `[VERIFY]` at references/job-classification.md:328 now asks only whether an appeal,
+  rulemaking or CFR correction changed the level; the counsel-review row ID changed with it.
+- **Smaller text changes.** references/emergency-management-hr.md quotes Fact Sheet #72 ("not
+  subject to waiver during natural disasters and recovery efforts") and lists it in Sources;
+  Sources lines in job-classification.md, compensation.md, time-tracking-payroll.md,
+  public-safety-hr.md, seasonal-temp-workforce.md and leave-absence.md carry the 2026-12-18 read
+  date (time-tracking-payroll.md's Fact Sheet #17A link now uses www.dol.gov).
+- **Regenerated:** references/fact-index.md, counsel-review/README.md and items.csv
+  (`--date 2026-12-18`).
+=======
 ### Missouri answer audit, round 5
 - 21 more realistic Missouri county HR questions were answered from the skill alone, graded
   against primary sources and re-checked by a second reviewer. No answer stated wrong law. One
@@ -21,6 +64,7 @@ see when a rule or figure changed. Dates are when the change was made in this re
   553.106); the Missouri workers' compensation recreational-activity rule (RSMo 287.120.7); a
   DOT driver's right to copies of testing records and their retention (49 CFR 382.405, 382.401).
 - 14 new ledger facts and 21 new `evals/cases.json` cases (657 facts and 196 cases after merging main).
+>>>>>>> origin/main
 
 ### Workplace investigation kit (backlog #22)
 - **Five new templates** (drafts for HR or counsel review, Confidential — Investigation,

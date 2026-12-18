@@ -11,7 +11,7 @@
 
 Load this file only when the user asks for the source, citation or as-of date of a figure. Find the fact by its value or topic and give its source URL and verified date. The reference and state files give the rule in context.
 
-657 facts: 356 Missouri (MO), 287 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
+658 facts: 356 Missouri (MO), 288 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
 
 ## Missouri (MO) facts
 
@@ -560,6 +560,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | cobra-qualifying-events | Covered employee's termination or reduction of hours | https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm | 2026-12-17 |
 | erisa-governmental-exempt | 29 U.S.C. 1003(b)(1) | https://www.govinfo.gov/link/uscode/29/1003 | 2026-12-17 |
 | hipaa-self-funded | Self-funded health plans may bring HIPAA privacy obligations for the plan | https://www.govinfo.gov/content/pkg/CFR-2013-title45-vol1/pdf/CFR-2013-title45-vol1-sec160-103.pdf | 2026-12-17 |
+| hipaa-special-enrollment-30-60 | at least 30 days to request coverage | https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/faqs/hipaa-compliance-faqs.pdf | 2026-12-18 |
 | irs-ale-url | https://www.irs.gov/affordable-care-act/employers/aca-information-center-for-applicable-large-employers-ales | https://www.irs.gov/affordable-care-act/employers/aca-information-center-for-applicable-large-employers-ales | 2026-12-17 |
 
 ### Federal (US): Board memo new position (templates/board-memo-new-position.md)
@@ -646,9 +647,9 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | fema-allowable-costs-force-account-206-228 | (44 CFR 206.228(a)(2)(iii)) | https://www.govinfo.gov/content/pkg/CFR-2025-title44-vol1/xml/CFR-2025-title44-vol1-sec206-228.xml | 2026-12-18 |
 | fema-pa-grants | If the county receives FEMA Public Assistance grants after a federally declared disaster | https://www.govinfo.gov/content/pkg/CFR-2025-title44-vol1/xml/CFR-2025-title44-vol1-sec206-222.xml | 2026-12-18 |
 | flsa-hazard-premium-regular-rate-778-207b | include any hazard premium in the regular rate (29 CFR 778.207(b)) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec778-207.xml | 2026-12-18 |
-| flsa-no-emergency-exception | No FLSA exception for emergency conditions | https://www.dol.gov/agencies/whd/fact-sheets/72-flsa-disasters-recovery | 2026-12-17 |
+| flsa-no-emergency-exception | No FLSA exception for emergency conditions | https://www.dol.gov/agencies/whd/fact-sheets/72-flsa-disasters-recovery | 2026-12-18 |
 | flsa-overtime-207a-general | regardless of emergency (29 U.S.C. 207) | https://www.govinfo.gov/link/uscode/29/207?link-type=html | 2026-12-17 |
-| hazard-pay-not-required | Not required by FLSA | https://www.dol.gov/general/topic/wages/hazardpay | 2026-12-17 |
+| hazard-pay-not-required | Not required by FLSA | https://www.dol.gov/general/topic/wages/hazardpay | 2026-12-18 |
 | uniform-guidance-personnel-documentation-200-430g | show total hours worked each day (2 CFR 200.430(g)) | https://www.govinfo.gov/content/pkg/CFR-2026-title2-vol01/xml/CFR-2026-title2-vol01-sec200-430.xml | 2026-12-18 |
 
 ### Federal (US): Employee relations, investigations, ADA (references/employee-relations.md)
@@ -705,7 +706,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | ada-essential-functions-evidence-1630-2n3 | (29 CFR 1630.2(n)(3)) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1630-2.xml | 2026-12-18 |
 | computer-professional-exemption | $27.63 an hour | https://www.govinfo.gov/link/cfr/29/541?sectionnum=400&year=mostrecent | 2026-12-17 |
 | exec-exemption-primary-duty | May be non-exempt if management is not primary duty | https://www.dol.gov/agencies/whd/fact-sheets/17b-overtime-executive | 2026-12-17 |
-| flsa-duties-and-salary-test | the job must meet an executive, administrative or professional duties test | https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime | 2026-12-17 |
+| flsa-duties-and-salary-test | the job must meet an executive, administrative or professional duties test | https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime | 2026-12-18 |
 | flsa-statute-of-limitations | going back 2 years, or 3 years for a willful violation | https://www.govinfo.gov/link/uscode/29/255 | 2026-12-17 |
 | learned-professional-exemption | 29 CFR 541.301(c) | https://www.govinfo.gov/link/cfr/29/541?sectionnum=301&year=mostrecent | 2026-12-17 |
 
@@ -730,7 +731,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 
 | Federal (US) fact | Value | Source | Verified |
 |---|---|---|---|
-| dol-military-fmla-guide | FMLA-Military-092225-public.pdf | https://www.dol.gov/sites/dolgov/files/WHD/flsa/FMLA-Military-092225-public.pdf | 2026-12-17 |
+| dol-military-fmla-guide | FMLA-Military-092225-public.pdf | https://www.dol.gov/sites/dolgov/files/WHD/flsa/FMLA-Military-092225-public.pdf | 2026-12-18 |
 | fmla-12-months | at least 12 months | https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=110&year=mostrecent | 2026-12-18 |
 | fmla-12-weeks | Up to 12 weeks of unpaid, job-protected leave per year | https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=200&year=mostrecent | 2026-12-17 |
 | fmla-1250-hours | at least 1,250 hours in the past 12 months | https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=110&year=mostrecent | 2026-12-18 |
@@ -754,7 +755,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | fmla-military-caregiver-26 | Up to 26 workweeks in a single 12-month period | https://www.govinfo.gov/link/cfr/29/825?link-type=pdf&sectionnum=127&year=mostrecent | 2026-12-17 |
 | fmla-public-agency-coverage | "FMLA applies to all public agencies" — every county, regardless of size | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-18 |
 | fmla-rights-notice | Each time an eligibility notice is given | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml | 2026-12-18 |
-| pump-act | for one year after the child's birth | https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers | 2026-12-17 |
+| pump-act | for one year after the child's birth | https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers | 2026-12-18 |
 | pump-act-pay-and-small-employer | fewer than 50 employees | https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers | 2026-12-18 |
 | pwfa-effective-date | effective June 27, 2023 | https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act | 2026-12-17 |
 | userra | Reemployment rights | https://www.dol.gov/agencies/vets/programs/userra/aboutuserra | 2026-12-18 |
@@ -765,7 +766,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 |---|---|---|---|
 | adea-40-plus | For employees 40 and older | https://www.eeoc.gov/statutes/age-discrimination-employment-act-1967 | 2026-12-17 |
 | comp-time-payout-553-27 | 29 CFR 553.27(b) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec553-27.pdf | 2026-12-17 |
-| fed-no-leave-payout | There is no federal requirement to pay out accrued leave. | https://www.dol.gov/general/topic/benefits-leave/vacation_leave | 2026-12-17 |
+| fed-no-leave-payout | There is no federal requirement to pay out accrued leave. | https://www.dol.gov/general/topic/benefits-leave/vacation_leave | 2026-12-18 |
 | flsa-free-and-clear-531-35 | (29 CFR 531.35) | https://www.govinfo.gov/link/cfr/29/531?sectionnum=35&year=mostrecent | 2026-12-18 |
 | loudermill-citation | 470 U.S. 532 (1985) | https://www.govinfo.gov/content/pkg/USREPORTS-470/pdf/USREPORTS-470-532.pdf | 2026-12-17 |
 | loudermill-pre-termination | Demotion or termination \| Pre-termination notice and opportunity to respond for employees with property interest (*Loudermill*); for suspensions and lesser discipline, process depends on circumstances (*Gilbert v. Homar*, 520 U.S. 924 (1997)) and county merit rules — see references/offboarding-separation.md | https://www.govinfo.gov/content/pkg/USREPORTS-470/pdf/USREPORTS-470-532.pdf | 2026-12-17 |
@@ -777,7 +778,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | Federal (US) fact | Value | Source | Verified |
 |---|---|---|---|
 | ada-post-offer-exam | 29 CFR 1630.14(b) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/pdf/CFR-2025-title29-vol4-sec1630-14.pdf | 2026-12-17 |
-| dol-fact-sheet-28d | DOL Fact Sheet #28D | https://www.dol.gov/agencies/whd/fact-sheets/28d-fmla-employer%20notification | 2026-12-17 |
+| dol-fact-sheet-28d | DOL Fact Sheet #28D | https://www.dol.gov/agencies/whd/fact-sheets/28d-fmla-employer%20notification | 2026-12-18 |
 | everify-case-3-days | no later than the third business day after the employee starts work | https://www.e-verify.gov/e-verify-user-manual-20-initial-verification/22-create-a-case | 2026-12-17 |
 | fcra-pre-adverse-action | Provide pre-adverse action notice if planning to deny based on results | https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm | 2026-12-17 |
 | hatch-act | federally funded positions may be covered by the Hatch Act | https://osc.gov/services/hatch-act/statelocal/ | 2026-12-17 |
@@ -820,7 +821,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | fcra-applies-background-checks | FCRA compliance required | https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm | 2026-12-17 |
 | flsa-7k-civilian-support-excluded-553-211g | (29 CFR 553.211(g)) | https://www.govinfo.gov/link/cfr/29/553?sectionnum=211&year=mostrecent | 2026-12-17 |
 | flsa-7k-correctional-security-553-211f | 29 CFR 553.211(f) | https://www.govinfo.gov/link/cfr/29/553?sectionnum=211&year=mostrecent | 2026-12-17 |
-| flsa-7k-fire-no-nonexempt-limit-fs8 | amount of nonexempt work that an employee employed in fire protection activities may perform | https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters | 2026-12-17 |
+| flsa-7k-fire-no-nonexempt-limit-fs8 | amount of nonexempt work that an employee employed in fire protection activities may perform | https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters | 2026-12-18 |
 | flsa-7k-fire-protection-definition-203y | 29 U.S.C. 203(y); 29 CFR 553.210(a) | https://www.govinfo.gov/link/uscode/29/203?link-type=html | 2026-12-17 |
 | flsa-7k-law-enforcement-20-percent-553-212 | exceeds 20 percent of total hours | https://www.govinfo.gov/link/cfr/29/553?sectionnum=212&year=mostrecent | 2026-12-17 |
 | flsa-7k-law-enforcement-includes-correctional-553-230b | security personnel in correctional institutions (29 CFR 553.230(b)) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec553-230.xml | 2026-12-18 |
@@ -885,7 +886,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | election-worker-fica-exclusion | paid less than the annual indexed threshold ($2,500 for 2026; $2,700 for 2027) | https://www.irs.gov/publications/p15 | 2026-12-17 |
 | election-worker-w2-600 | Report election worker pay on Form W-2, never Form 1099-MISC. A W-2 is required for any amount if FICA or income tax was withheld; if nothing was withheld, once pay reaches the threshold ($2,000 for 2026, $2,100 for 2027; P.L. 119-21, indexed; $600 through 2025) | https://www.irs.gov/publications/p15 | 2026-12-17 |
 | fica-youth | FICA applies (unless a specific exception applies | https://www.irs.gov/pub/irs-pdf/p963.pdf | 2026-12-17 |
-| flsa-14c | FLSA § 14(c) | https://www.dol.gov/agencies/whd/workers-with-disabilities | 2026-12-17 |
+| flsa-14c | FLSA § 14(c) | https://www.dol.gov/agencies/whd/workers-with-disabilities | 2026-12-18 |
 | flsa-covers-seasonal | Seasonal, temp, and intermittent workers are generally covered by FLSA | https://www.govinfo.gov/link/uscode/29/213?link-type=html | 2026-12-17 |
 | flsa-ho2-17-year-old-driving-570-52 | driving within a 30-mile radius of the place of employment | https://www.govinfo.gov/link/cfr/29/570?sectionnum=52&year=mostrecent | 2026-12-18 |
 | flsa-lifeguard-15-year-olds-570-34-l | **Lifeguards (federal):** 15-year-olds (but not 14-year-olds) may perform permitted lifeguard duties at traditional swimming pools and water amusement parks when they have been trained and certified by the American Red Cross, or a similar certifying organization, in aquatics and water safety (29 CFR 570.34(l)(1)) | https://www.govinfo.gov/link/cfr/29/570?sectionnum=34&year=mostrecent | 2026-12-18 |
@@ -904,7 +905,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | dot-mro-no-medical-marijuana-negative-40151e | 49 CFR 40.151(e) | https://www.govinfo.gov/link/cfr/49/40?sectionnum=151&year=mostrecent | 2026-12-18 |
 | everify-supplements-i9 | ## Missouri — E-Verify for Public Employers | https://www.e-verify.gov/faq/does-e-verify-replace-form-i-9-employment-eligibility-verification | 2026-12-17 |
 | fed-new-hire-20-day-floor | 20 days (federal maximum; 42 U.S.C. 653a(b)(2)(A)) | https://www.govinfo.gov/content/pkg/USCODE-2023-title42/html/USCODE-2023-title42-chap7-subchapIV-partD-sec653a.htm | 2026-12-17 |
-| fed-no-paid-sick-required | None required | https://www.dol.gov/general/topic/workhours/sickleave | 2026-12-17 |
+| fed-no-paid-sick-required | None required | https://www.dol.gov/general/topic/workhours/sickleave | 2026-12-18 |
 | flsa-exempt-jury-witness-deduction | 29 CFR 541.602(b)(3) | https://www.govinfo.gov/link/cfr/29/541?sectionnum=602&year=mostrecent | 2026-12-18 |
 
 ### Federal (US): Time tracking, FLSA, payroll (references/time-tracking-payroll.md)
@@ -919,11 +920,11 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | comp-time-caps-240-480 | Up to 240 hours | https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap8-sec207.htm | 2026-12-17 |
 | comp-time-use-request | Use \| Employees must be allowed to use comp time within a reasonable period after requesting it (DOL Fact Sheet #8: on the date requested) unless doing so would unduly disrupt agency operations; mere inconvenience is not enough to deny | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf | 2026-12-17 |
 | flsa-comp-time-transfer-carry-over-553-24b | may carry over to the new position any accrued compensatory time | https://www.govinfo.gov/link/cfr/29/553?sectionnum=24&year=mostrecent | 2026-12-18 |
-| flsa-covers-public-employees | FLSA covers state and local government employees | https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government | 2026-12-17 |
-| flsa-hce-threshold | $107,432 per year, including at least $684 per week | https://www.dol.gov/agencies/whd/overtime/salary-levels | 2026-12-17 |
+| flsa-covers-public-employees | FLSA covers state and local government employees | https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government | 2026-12-18 |
+| flsa-hce-threshold | $107,432 per year, including at least $684 per week | https://www.dol.gov/agencies/whd/overtime/salary-levels | 2026-12-18 |
 | flsa-higher-state-min-wage | Applies with the higher state rate | https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap8-sec218.htm | 2026-12-17 |
 | flsa-rest-meal-785-18-19 | 29 CFR 785.19(a) | https://www.govinfo.gov/link/cfr/29/785?sectionnum=19&year=mostrecent | 2026-12-18 |
-| flsa-salary-level-684 | 2. Confirm each salary is at or above $684/week | https://www.dol.gov/agencies/whd/overtime/salary-levels | 2026-12-17 |
+| flsa-salary-level-684 | 2. Confirm each salary is at or above $684/week | https://www.dol.gov/agencies/whd/overtime/salary-levels | 2026-12-18 |
 | flsa-timecards-2-years | \| Time cards and wage-rate tables retention \| 2 years \| DOL Fact Sheet #21 \| | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec516-6.xml | 2026-12-17 |
 | flsa-volunteer-expenses-nominal-fee-553-106 | A nominal fee is not a substitute for compensation and must not be tied to productivity | https://www.govinfo.gov/link/cfr/29/553?sectionnum=106&year=mostrecent | 2026-12-18 |
 | garnishment-no-discharge-one-debt | No employer may discharge an employee because earnings were garnished for any one indebtedness (15 U.S.C. 1674(a); Missouri RSMo 525.030.5) | https://www.govinfo.gov/link/uscode/15/1674?link-type=html | 2026-12-18 |
@@ -958,7 +959,7 @@ Industry practice, plan design, vendor facts and nonprofit hotlines.
 | Practice fact | Value | Source | Verified |
 |---|---|---|---|
 | 457b-plans | 457(b) deferred comp | https://www.irs.gov/retirement-plans/irc-457b-deferred-compensation-plans | 2026-12-17 |
-| sec125-30-day | commonly 30 days | https://www.dol.gov/sites/dolgov/files/ebsa/about-ebsa/our-activities/resource-center/faqs/hipaa-compliance.pdf | 2026-12-17 |
+| sec125-30-day | commonly 30 days | https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/faqs/hipaa-compliance-faqs.pdf | 2026-12-18 |
 
 ### Practice: Core skill instructions (SKILL.md)
 

@@ -113,7 +113,7 @@ for measurement periods.
 Common events: marriage, divorce, birth or adoption, loss of other coverage, change in
 employment status. Employees request changes in Workday (Me > Benefits > Change Benefits).
 
-- Enforce the plan's life-event window `[CHECK LOCALLY: window length in your Section 125 plan document — commonly 30 days]`
+- Enforce the plan's life-event window `[CHECK LOCALLY: window length in your Section 125 plan document — commonly 30 days]`. The 30 days is plan-design practice, not a DOL figure. For group health coverage, HIPAA special enrollment sets a floor: the plan must allow at least 30 days to request coverage after a marriage, birth, adoption or placement for adoption, or loss of other coverage, and at least 60 days after losing Medicaid or CHIP eligibility or becoming eligible for state premium assistance (DOL EBSA, FAQs on HIPAA Portability, Q8-Q10). The FAQ is written for private employer plans; confirm with the plan administrator how the county's governmental plan applies these windows
 - Require documentation (marriage certificate, birth certificate)
 - Divorce: ex-spouse loses eligibility and is a COBRA qualified beneficiary
 
@@ -178,6 +178,7 @@ Checked 2026-10-23.
 - 42 U.S.C. 300bb-1, 300bb-5, 300bb-6 (PHSA continuation coverage for state and local plans), read 2026-12-17: https://www.govinfo.gov/link/uscode/42/300bb-1
 - Missouri RSMo 376.428 (Federal COBRA provisions to apply to group health insurance policies), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=376.428
 - 29 CFR 2590.606-4 (DOL COBRA election notice rule, ERISA plans), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/2590?sectionnum=606-4&year=mostrecent
+- DOL EBSA, FAQs on HIPAA Portability and Nondiscrimination Requirements for Employers and Advisers (Q8-Q10, special enrollment periods), read 2026-12-18: https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/faqs/hipaa-compliance-faqs.pdf
 - 26 CFR 54.4980H-1 (ACA definitions), annual edition 2025-04-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-1&year=mostrecent
 
 - IRS, Instructions for Forms 1094-C and 1095-C (2026), read 2026-12-17: https://www.irs.gov/instructions/i109495c

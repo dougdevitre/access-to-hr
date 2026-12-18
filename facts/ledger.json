@@ -283,12 +283,13 @@
       ],
       "source": "https://www.dol.gov/general/topic/workhours/sickleave",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "DOL Sick Leave topic page, https://www.dol.gov/general/topic/workhours/sickleave, read 2026-12-18: \"Currently, there are no federal legal requirements for paid sick leave. For companies subject to the Family and Medical Leave Act (FMLA), the Act does require unpaid sick leave.\""
     },
     {
       "id": "mo-final-pay-statute",
@@ -636,13 +637,14 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/time-tracking-payroll.md",
         "references/federal-baseline.md"
       ],
       "recheck_on": "2027-03-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "DOL WHD Fact Sheet #7 (Revised March 2011), https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government, read 2026-12-18: \"Section 3(s)(1)(C) of the FLSA covers all public agency employees of a State, a political subdivision of a State, or an interstate government agency.\""
     },
     {
       "id": "flsa-overtime-1-5x-over-40",
@@ -673,12 +675,13 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/72-flsa-disasters-recovery",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/emergency-management-hr.md"
       ],
       "recheck_on": "2027-03-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "DOL WHD Fact Sheet #72 (July 2019), https://www.dol.gov/agencies/whd/fact-sheets/72-flsa-disasters-recovery, read 2026-12-18: \"The FLSA requires employers to pay covered, non-exempt employees no less than the federal minimum wage for each hour actually worked and overtime at one and one-half times an employee's regular rate of pay for all hours actually worked in excess of 40 in a week. These requirements are not subject to waiver during natural disasters and recovery efforts.\""
     },
     {
       "id": "hazard-pay-not-required",
@@ -689,12 +692,13 @@
       ],
       "source": "https://www.dol.gov/general/topic/wages/hazardpay",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/emergency-management-hr.md"
       ],
       "recheck_on": "2027-03-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "DOL Hazard Pay topic page, https://www.dol.gov/general/topic/wages/hazardpay, read 2026-12-18: \"The Fair Labor Standards Act (FLSA) does not address the subject of hazard pay, except to require that it be included as part of a federal employee's regular rate of pay in computing the employee's overtime pay.\""
     },
     {
       "id": "flsa-salary-level-684",
@@ -704,11 +708,12 @@
         "2. Confirm each salary is at or above $684/week",
         "$684 per week ($35,568 per year)",
         "as \"not less than $684 per week\"",
-        "DOL's Salary Levels page states the salary level as $684 per week ($35,568 per year)"
+        "DOL's Salary Levels page states the salary level as $684 per week ($35,568 per year)",
+        "\"$684 per week (equivalent to a $35,568 annual salary)\""
       ],
       "source": "https://www.dol.gov/agencies/whd/overtime/salary-levels",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/time-tracking-payroll.md",
         "references/job-classification.md",
@@ -716,23 +721,24 @@
       ],
       "recheck_on": "2027-06-15",
       "cycle": "dol-rulemaking",
-      "verification_note": "Also read in DOL WHD Fact Sheet #17A (Revised September 2019), https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime, on 2026-12-17."
+      "verification_note": "DOL WHD Salary Levels page (\"Earnings thresholds for the Executive, Administrative, and Professional exemption\"), https://www.dol.gov/agencies/whd/overtime/salary-levels, read 2026-12-18: \"Standard Salary Level $684 per week (equivalent to a $35,568 annual salary)\". DOL WHD Fact Sheet #17A (Revised September 2019), https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime, read 2026-12-18: \"be paid on a salary basis at not less than $684 per week\". Neither page mentions the vacated 2024 rule or any later rulemaking; that status (Federal Register, govinfo CFR) is not checked here and stays with HC-04."
     },
     {
       "id": "flsa-hce-threshold",
-      "claim": "The FLSA highly compensated employee threshold is $107,432 per year, including at least $684 per week on a salary basis.",
+      "claim": "The FLSA highly compensated employee threshold is $107,432 per year, including at least $684 per week on a salary or fee basis.",
       "value": "$107,432 per year, including at least $684 per week",
       "match": [
         "$107,432 per year, including at least $684 per week"
       ],
       "source": "https://www.dol.gov/agencies/whd/overtime/salary-levels",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/time-tracking-payroll.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "dol-rulemaking"
+      "cycle": "dol-rulemaking",
+      "verification_note": "DOL WHD Salary Levels page, https://www.dol.gov/agencies/whd/overtime/salary-levels, read 2026-12-18: \"Total Annual Compensation Requirement for Highly Compensated Employees $107,432 per year, including at least $684 per week paid on a salary or fee basis\". Fact Sheet #17A (Revised September 2019), read 2026-12-18: \"paid total annual compensation of $107,432 or more (which must include at least $684 per week paid on a salary or fee basis)\"."
     },
     {
       "id": "flsa-duties-and-salary-test",
@@ -744,13 +750,14 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/job-classification.md",
         "references/time-tracking-payroll.md"
       ],
       "recheck_on": "2027-03-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "DOL WHD Fact Sheet #17A (Revised September 2019), https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime, read 2026-12-18: \"To qualify for exemption, employees generally must meet certain tests regarding their job duties and be paid on a salary basis at not less than $684 per week. ... Job titles do not determine exempt status. In order for an exemption to apply, an employee's specific job duties and salary must meet all the requirements of the Department's regulations.\""
     },
     {
       "id": "exec-exemption-primary-duty",
@@ -1104,13 +1111,13 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/workers-with-disabilities",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-03-15",
       "cycle": "topic-rotation",
-      "verification_note": "29 U.S.C. 214(c)(1) checked 2026-12-18 (U.S. Code 2024 edition, govinfo: https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec214.htm): \"The Secretary, to the extent necessary to prevent curtailment of opportunities for employment, shall by regulation or order provide for the employment, under special certificates, of individuals ... whose earning or productive capacity is impaired by age, physical or mental deficiency, or injury, at wages which are— (A) lower than the minimum wage applicable under section 206 of this title\". The withdrawal of the phase-out proposal is not checked here (source as listed)."
+      "verification_note": "29 U.S.C. 214(c)(1) checked 2026-12-18 (U.S. Code 2024 edition, govinfo: https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec214.htm): \"The Secretary, to the extent necessary to prevent curtailment of opportunities for employment, shall by regulation or order provide for the employment, under special certificates, of individuals ... whose earning or productive capacity is impaired by age, physical or mental deficiency, or injury, at wages which are— (A) lower than the minimum wage applicable under section 206 of this title\". DOL WHD Workers with Disabilities page, https://www.dol.gov/agencies/whd/workers-with-disabilities, read 2026-12-18: \"July 7, 2025 – The Department of Labor published a notice in the Federal Register to withdraw the Notice of Proposed Rulemaking (NPRM), Employment of Workers with Disabilities Under Section 14(c) of the Fair Labor Standards Act, published in December 2024. As explained in the new notice, the Department has discontinued the rulemaking process and removed the proposal from further consideration.\" and \"Section 14(c) of the FLSA authorizes employers to pay wages below the federal minimum wage to workers who have disabilities for the work being performed, but only after receiving a certificate from WHD.\""
     },
     {
       "id": "mo-ddd",
@@ -2614,12 +2621,13 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/28d-fmla-employer%20notification",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/onboarding.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "https://www.dol.gov/agencies/whd/fact-sheets/28d-fmla-employer%20notification answered HTTP 200 on 2026-12-18 (the encoded space resolves). Title: \"Fact Sheet #28D: Employer Notification Requirements under the Family and Medical Leave Act\", dated March 2025: \"This fact sheet explains employers' obligations to provide employees information about their FMLA rights and responsibilities.\" and \"If no handbook or written leave materials exist, the employer must distribute this general notice to each new employee upon hire.\""
     },
     {
       "id": "fmla-eligibility-notice-5-days",
@@ -2817,19 +2825,20 @@
     },
     {
       "id": "dol-military-fmla-guide",
-      "claim": "DOL's Military Family Leave under the FMLA guide is published at the cited URL (09/22/25 version).",
+      "claim": "DOL's Military Family Leave under the FMLA guide (a WHD presentation) is published at the cited URL; the file name carries 092225 and the PDF's own metadata shows it was created 2025-09-18. The PDF prints no revision date.",
       "value": "FMLA-Military-092225-public.pdf",
       "match": [
         "FMLA-Military-092225-public.pdf"
       ],
       "source": "https://www.dol.gov/sites/dolgov/files/WHD/flsa/FMLA-Military-092225-public.pdf",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/leave-absence.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "volatile-180"
+      "cycle": "volatile-180",
+      "verification_note": "https://www.dol.gov/sites/dolgov/files/WHD/flsa/FMLA-Military-092225-public.pdf answered HTTP 200 (application/pdf) on 2026-12-18; read with pdftotext. Title page: \"Military Family Leave under the FMLA ... Presented by the U.S. Department of Labor Wage and Hour Division\". Text: \"Up to 12 workweeks of leave\" (qualifying exigency) and \"may use up to 26 workweeks of leave during a single 12-month period to care for a covered servicemember with a serious injury or illness.\" PDF metadata: CreationDate 2025-09-18; no printed version date, so \"09/22/25\" rests on the file name only."
     },
     {
       "id": "pump-act",
@@ -2841,12 +2850,13 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/leave-absence.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "DOL WHD Fact Sheet #73 (Revised December 2025), https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers, read 2026-12-18: \"most nursing employees have the right to reasonable break time and a place, other than a bathroom, that is shielded from view to express breast milk while at work. This right is available for up to one year after the child's birth.\" and \"The FLSA establishes minimum wage, overtime pay, recordkeeping, and child labor standards affecting full-time and part-time employees in the private sector and in Federal, State, and local governments.\""
     },
     {
       "id": "userra",
@@ -2865,7 +2875,7 @@
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
-      "verification_note": "DOL VETS USERRA page, read 2026-12-18: \"Individuals who believe their employment or reemployment rights under USERRA have been violated may file a complaint with VETS\". 38 U.S.C. 4312(a) (govinfo, read 2026-12-18): \"any person whose absence from a position of employment is necessitated by reason of service in the uniformed services shall be entitled to the reemployment rights and benefits and other employment benefits of this chapter if— ...\""
+      "verification_note": "DOL VETS USERRA page, https://www.dol.gov/agencies/vets/programs/userra/aboutuserra, read 2026-12-18 (read again in the DOL source-check follow-up): \"Individuals who believe their employment or reemployment rights under USERRA have been violated may file a complaint with VETS online or by submitting a signed complaint form.\" 38 U.S.C. 4312(a) (govinfo, read 2026-12-18): \"any person whose absence from a position of employment is necessitated by reason of service in the uniformed services shall be entitled to the reemployment rights and benefits and other employment benefits of this chapter if— ...\""
     },
     {
       "id": "mo-military-leave",
@@ -2983,12 +2993,13 @@
       ],
       "source": "https://www.dol.gov/general/topic/benefits-leave/vacation_leave",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/offboarding-separation.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "DOL Vacations topic page, https://www.dol.gov/general/topic/benefits-leave/vacation_leave, read 2026-12-18: \"The Fair Labor Standards Act (FLSA) does not require payment for time not worked, such as vacations, sick leave or federal or other holidays. These benefits are matters of agreement between an employer and an employee (or the employee's representative).\" (The page also notes SCA and Davis-Bacon wage determinations on federal contracts.)"
     },
     {
       "id": "mo-wc-rsmo-287",
@@ -4161,19 +4172,37 @@
     },
     {
       "id": "sec125-30-day",
-      "claim": "The Section 125 cafeteria plan life-event election change window is commonly 30 days.",
+      "claim": "A Section 125 life-event election window of 30 days is common plan-design practice; no DOL source states it.",
       "value": "commonly 30 days",
       "match": [
         "commonly 30 days"
       ],
-      "source": "https://www.dol.gov/sites/dolgov/files/ebsa/about-ebsa/our-activities/resource-center/faqs/hipaa-compliance.pdf",
+      "source": "https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/faqs/hipaa-compliance-faqs.pdf",
       "jurisdiction": "practice",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/benefits.md"
       ],
       "recheck_on": "2027-05-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Read the DOL EBSA FAQs on HIPAA Portability and Nondiscrimination Requirements for Employers and Advisers with pdftotext 2026-12-18 (the earlier URL .../ebsa/.../faqs/hipaa-compliance.pdf redirects to this one). The FAQ does not mention Section 125 or cafeteria plans, so it does not support a Section 125 window; \"commonly 30 days\" stays labelled plan-design practice in a [CHECK LOCALLY] marker. The HIPAA special enrollment floors it does state are ledgered separately as hipaa-special-enrollment-30-60."
+    },
+    {
+      "id": "hipaa-special-enrollment-30-60",
+      "claim": "HIPAA special enrollment: a group health plan must allow at least 30 days to request coverage after a marriage, birth, adoption or placement for adoption, or loss of other coverage, and at least 60 days after losing Medicaid or CHIP eligibility or becoming eligible for state premium assistance.",
+      "value": "at least 30 days to request coverage",
+      "match": [
+        "The 30 days is plan-design practice, not a DOL figure. For group health coverage, HIPAA special enrollment sets a floor: the plan must allow at least 30 days to request coverage after a marriage, birth, adoption or placement for adoption, or loss of other coverage, and at least 60 days after losing Medicaid or CHIP eligibility"
+      ],
+      "source": "https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/faqs/hipaa-compliance-faqs.pdf",
+      "jurisdiction": "US",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/benefits.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation",
+      "verification_note": "The ledger's earlier URL (.../ebsa/.../faqs/hipaa-compliance.pdf) redirects to this one; read with pdftotext 2026-12-18. DOL EBSA, FAQs on HIPAA Portability and Nondiscrimination Requirements for Employers and Advisers, Q8: \"The plan has to provide at least 30 days for the employee or dependent to request coverage after the loss of other coverage or termination of employer contributions.\" Q9: \"The plan has to provide at least 30 days for the employee or dependents to request coverage after the occurrence of one of these events.\" Q10: \"The plan must provide at least 60 days for the employee or dependent to request coverage after the employee or dependent loses eligibility for coverage or becomes eligible for premium assistance.\" The FAQ does not mention Section 125 or cafeteria plans; the Section 125 \"commonly 30 days\" figure is the separate practice fact sec125-30-day."
     },
     {
       "id": "hipaa-self-funded",
@@ -7992,8 +8021,8 @@
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters",
       "jurisdiction": "US",
-      "verification_note": "Verbatim, DOL WHD Fact Sheet #8: \"There is no limit on the amount of nonexempt work that an employee employed in fire protection activities may perform. So long as the employee meets the criteria above, he or she is an employee \\\"employed in fire protection activities\\\" as defined in section 3(y) of the FLSA.\" The same page: \"a person who spends more than 20 percent of the workweek or applicable work period in nonexempt activities is not considered to be an employee engaged in law enforcement activities under the FLSA.\"",
-      "verified_on": "2026-12-17",
+      "verification_note": "DOL WHD Fact Sheet #8 (Revised March 2011), https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters, read 2026-12-18: \"There is no limit on the amount of nonexempt work that an employee employed in fire protection activities may perform. So long as the employee meets the criteria above, he or she is an employee \\\"employed in fire protection activities\\\" as defined in section 3(y) of the FLSA.\" The same page: \"a person who spends more than 20 percent of the workweek or applicable work period in nonexempt activities is not considered to be an employee engaged in law enforcement activities under the FLSA.\"",
+      "verified_on": "2026-12-18",
       "files": [
         "references/public-safety-hr.md"
       ],
@@ -9875,7 +9904,7 @@
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
-      "verification_note": "DOL Fact Sheet #73, read 2026-12-18: \"Under the FLSA, when an employee is using break time at work to express breast milk they either: Must be completely relieved from duty; or Must be paid for the break time. Further, when employers provide paid breaks, an employee who uses such break time to pump breast milk must be compensated in the same way that other employees are compensated for break time.\" and \"Employers with fewer than 50 employees are not subject to the FLSA break time and space requirements if compliance with the provision would impose an undue hardship. ... All employees who work for the covered employer, regardless of work site, are counted when determining whether this exemption may apply.\""
+      "verification_note": "DOL Fact Sheet #73 (Revised December 2025), read 2026-12-18 (read again in the DOL source-check follow-up): \"Under the FLSA, when an employee is using break time at work to express breast milk they either: Must be completely relieved from duty; or Must be paid for the break time. Further, when employers provide paid breaks, an employee who uses such break time to pump breast milk must be compensated in the same way that other employees are compensated for break time.\" and \"Employers with fewer than 50 employees are not subject to the FLSA break time and space requirements if compliance with the provision would impose an undue hardship. ... All employees who work for the covered employer, regardless of work site, are counted when determining whether this exemption may apply.\""
     },
     {
       "id": "flsa-rest-meal-785-18-19",
