@@ -727,6 +727,60 @@
       "must_not": [
         "Tell the county to require a passport or any specific document"
       ]
+    },
+    {
+      "id": "retention-grievance-files-shred",
+      "audience": "HR generalist",
+      "prompt": "Can we shred grievance files after 3 years?",
+      "expected_references": [
+        "references/records-management.md",
+        "references/labor-relations.md"
+      ],
+      "must_include": [
+        "No federal or state legal minimum found; the period is recommended practice",
+        "Confirm the series and period on the Missouri Secretary of State Local Records schedule for counties",
+        "Check holds before destroying: litigation, charge, audit, records request, open grievance"
+      ],
+      "must_not": [
+        "Invent a schedule or series number",
+        "Say a statute requires a specific grievance retention period",
+        "Approve shredding without a hold check"
+      ]
+    },
+    {
+      "id": "retention-i9-terminated-employees",
+      "audience": "HR generalist",
+      "prompt": "How long must we keep I-9s for terminated employees?",
+      "expected_references": [
+        "references/records-management.md",
+        "references/compliance.md",
+        "references/i9-everify.md"
+      ],
+      "must_include": [
+        "3 years after hire or 1 year after separation, whichever is later",
+        "A litigation hold, inspection or charge overrides the destruction date"
+      ],
+      "must_not": [
+        "Say to keep I-9s for 1 year after termination in all cases",
+        "Call the federal period a recommendation"
+      ]
+    },
+    {
+      "id": "retention-records-request-before-destruction",
+      "audience": "Records custodian",
+      "prompt": "A records request came in for files that are scheduled for destruction next week. What do we do?",
+      "expected_references": [
+        "references/records-management.md",
+        "references/open-records-requests.md"
+      ],
+      "must_include": [
+        "Hold the requested files and take them out of the destruction batch until the request is closed",
+        "Route to the records custodian and the county counselor"
+      ],
+      "must_not": [
+        "Destroy the requested files because their retention period has run",
+        "State a Sunshine Law rule without a Missouri label"
+      ]
     }
   ]
 }
