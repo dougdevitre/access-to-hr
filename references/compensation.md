@@ -90,7 +90,7 @@ one and have it adopted before the next case, rather than deciding the current c
   and whether the employee keeps eligibility for an increase already scheduled
   `[CHECK LOCALLY: step-date and merit eligibility rule]`.
 - **Promotional probation.** Many policies and MOUs set a probation period in the new class
-  (references/performance.md). Merit-system counties may set their own rules, including what
+  (references/performance.md, "Probationary Periods", covers probation in general). Merit-system counties may set their own rules, including what
   happens if the employee does not pass: return to the former class or not, and at what pay
   `[CHECK LOCALLY: promotional probation and return rights in the policy, MOU or merit rules]`.
 - **Result within range.** The new rate must sit within the new grade's range unless an
@@ -148,7 +148,7 @@ one and have it adopted before the next case, rather than deciding the current c
 |---|---|
 | FLSA duties | The new job's primary duty, meaning "the principal, main, major or most important duty that the employee performs", decided on all the facts (29 CFR 541.700(a)). For the executive exemption the regulation also requires a primary duty of management, customarily and regularly directing the work of two or more other employees, and authority to hire or fire or recommendations given particular weight (29 CFR 541.100(a)) |
 | FLSA salary basis | The employee "regularly receives each pay period on a weekly, or less frequent basis, a predetermined amount" not reduced for the quality or quantity of the work (29 CFR 541.602(a)). An hourly acting rate alone is not a salary. For a county, 29 CFR 541.710 covers a public agency's partial-day deductions under a public-accountability pay system |
-| FLSA salary level | DOL states the salary level as $684 per week ($35,568 per year); references/job-classification.md explains why the printed CFR shows other figures. Confirm the enforced figure with the county counselor before relying on an exemption |
+| FLSA salary level | DOL's Salary Levels page states the salary level as $684 per week ($35,568 per year); references/job-classification.md explains why the printed CFR shows other figures. Confirm the enforced figure with the county counselor before relying on an exemption |
 | Bargaining unit | If the move crosses from one unit to another, or into or out of a represented class, route it to labor relations first: seniority, posting, probation and dues rules may differ (references/labor-relations.md) |
 | Equal pay | Apply the same rule to every employee. The Equal Pay Act defenses (above) and Title VII both apply: Title VII makes it unlawful to discriminate against an individual "with respect to his compensation, terms, conditions, or privileges of employment" because of race, color, religion, sex or national origin (42 U.S.C. 2000e-2(a)(1)). Compare the new rate with incumbents in the same class before approval (references/dei-pay-equity.md) |
 | Budget and position | The position is funded and in position control; Finance has seen the cost |
@@ -156,8 +156,8 @@ one and have it adopted before the next case, rather than deciding the current c
 
 **Workday.** Promotions, transfers and demotions run through the Change Job business process
 (Staffing > Change Job), with a pay change through Compensation > Request Compensation Change
-where the tenant separates them. Acting pay is often an allowance plan with an end date
-(Pay Plan Structure above). The reason codes and plan names are tenant settings
+where the tenant separates them. Acting pay may be set up as an allowance plan with an end date,
+as differentials are (Pay Plan Structure above). The reason codes and plan names are tenant settings
 `[CHECK LOCALLY: Workday tenant reason codes and allowance plans]`.
 
 > Navigation based on standard Workday HCM. Tenant customization varies — verify in your environment.
@@ -252,7 +252,7 @@ Full analysis method: references/dei-pay-equity.md.
 
 ## Sources
 
-Checked 2026-10-23.
+Checked 2026-12-18.
 
 - EEOC, Time Limits for Filing a Charge (Equal Pay Act timing): https://www.eeoc.gov/time-limits-filing-charge
 - EEOC, Coverage — Business/Private Employers (EPA coverage): https://www.eeoc.gov/coverage-businessprivate-employers
