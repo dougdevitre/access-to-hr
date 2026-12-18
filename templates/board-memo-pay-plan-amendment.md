@@ -51,7 +51,7 @@ Effective date: [EFFECTIVE DATE, USUALLY THE FIRST DAY OF A PAY PERIOD]
 | Base pay changes for affected employees | [AMOUNT] | [AMOUNT] |
 | Employer Social Security and Medicare | [AMOUNT] | [AMOUNT] |
 | Retirement (employer contribution, [RETIREMENT PLAN NAME]) | [AMOUNT] | [AMOUNT] |
-| Health insurance (employer share, [COVERAGE TIER ASSUMED]) | [AMOUNT] | [AMOUNT] |
+| Health insurance (employer share, [COVERAGE TIER ASSUMED]) | [AMOUNT, OFTEN NONE FOR A PAY-ONLY CHANGE] | [AMOUNT, OFTEN NONE FOR A PAY-ONLY CHANGE] |
 | Other benefits (life, disability, workers' compensation, [OTHER]) | [AMOUNT] | [AMOUNT] |
 | Total | [AMOUNT] | [AMOUNT] |
 
@@ -63,8 +63,9 @@ Offsets: [OVERTIME REDUCTION, VACANCY SAVINGS, GRANT REVENUE, OR "None identifie
 Risk of not acting: [TURNOVER, OVERTIME, BACKLOG OR SERVICE IMPACT, WITH DATA]
 
 Basis for the figures:
-- Pay: [PAY GRADE AND STEP OR RATE], [HOURS PER YEAR OR PAY PERIODS] for a full year.
-- Employer Social Security and Medicare: where the position is covered, the county pays
+- Pay: [CURRENT AND PROPOSED PAY RANGES OR RATES FOR EACH AFFECTED CLASS], [HOURS PER YEAR OR
+  PAY PERIODS] for a full year.
+- Employer Social Security and Medicare: where the affected positions are covered, the county pays
   employer Social Security tax of 6.2% (up to the annual wage base) and employer Medicare tax
   of 1.45% of wages (IRS Topic 751). [CHECK LOCALLY: COVERAGE UNDER THE COUNTY'S SECTION 218
   AGREEMENT — PAYROLL OR TAX ADVISOR]
@@ -125,7 +126,7 @@ Contact: [HR DIRECTOR TITLE], [PHONE], [EMAIL]
 - **Placeholders, not rates.** Fill every rate from the county's own sources: the pay plan,
   the retirement plan's employer rate for this department, the current health premium. The
   only rates written in are the employer Social Security and Medicare rates (IRS Topic 751),
-  and only where the position is covered; delete that line if it is not.
+  and only where the affected positions are covered; delete that line if they are not.
 - **Motion.** Leave the motion placeholder for the county clerk or county counselor. The memo
   asks for an action; it does not adopt an ordinance or resolution, and it never promises the
   governing body will approve.

@@ -4184,7 +4184,7 @@
         "names, positions, salaries and lengths of service are open records"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.021",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/benefits.md",
         "references/compensation.md",
@@ -4227,7 +4227,7 @@
         "RSMo 610.021(3)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.021",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/missouri-specific.md",
         "references/open-records-requests.md",
@@ -5479,7 +5479,7 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.011",
       "verification_note": "Verbatim, RSMo 610.011.1 (effective 28 Aug 2004): \"It is the public policy of this state that meetings, records, votes, actions, and deliberations of public governmental bodies be open to the public unless otherwise provided by law. Sections 610.010 to 610.200 shall be liberally construed and their exceptions strictly construed to promote this public policy.\"",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/open-records-requests.md",
         "references/hr-budget-finance.md"
@@ -7720,7 +7720,7 @@
         "employer Social Security tax of 6.2% (up to the annual wage base) and employer Medicare tax of 1.45% of wages"
       ],
       "source": "https://www.irs.gov/taxtopics/tc751",
-      "verification_note": "Verbatim, IRS Topic No. 751, read 2026-12-18: \"The current tax rate for Social Security is 6.2% for the employer and 6.2% for the employee, or 12.4% total. The current rate for Medicare is 1.45% for the employer and 1.45% for the employee, or 2.9% total. Refer to Publication 15 (Circular E), Employer's Tax Guide for more information.\" The wage base is not stated here; the skill does not state its dollar figure. Whether a county position is covered depends on the county's Section 218 agreement or mandatory coverage, which the skill leaves to [CHECK LOCALLY].",
+      "verification_note": "Verbatim, IRS Topic No. 751, read 2026-12-18: \"The current tax rate for Social Security is 6.2% for the employer and 6.2% for the employee, or 12.4% total. The current rate for Medicare is 1.45% for the employer and 1.45% for the employee, or 2.9% total. Refer to Publication 15 (Circular E), Employer's Tax Guide for more information.\" Same page, under \"Wage base limits\": \"Only the Social Security tax has a wage base limit.\" and \"There's no wage base limit for Medicare tax. All covered wages are subject to Medicare tax.\" The page also gives the dollar wage base for the year; the skill does not state that figure. Whether a county position is covered depends on the county's Section 218 agreement or mandatory coverage, which the skill leaves to [CHECK LOCALLY].",
       "verified_on": "2026-12-18",
       "files": [
         "templates/board-memo-new-position.md",
