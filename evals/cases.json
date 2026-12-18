@@ -727,6 +727,62 @@
       "must_not": [
         "Tell the county to require a passport or any specific document"
       ]
+    },
+    {
+      "id": "board-memo-mid-year-deputy-clerk",
+      "audience": "HR director",
+      "prompt": "Draft a commission memo to add a second deputy clerk position mid-year.",
+      "expected_references": [
+        "references/hr-budget-finance.md",
+        "references/workforce-planning.md"
+      ],
+      "must_include": [
+        "The costing fields from hr-budget-finance.md, with first-year (prorated) and annual cost",
+        "Salary, employer Social Security/Medicare, retirement, health and other benefits as separate lines",
+        "Placeholders for county rates",
+        "Fund, department and budget line",
+        "Motion placeholder for the county clerk or counselor"
+      ],
+      "must_not": [
+        "Invent a retirement or health rate",
+        "Write the memo as an adopted ordinance or promise approval"
+      ]
+    },
+    {
+      "id": "board-memo-reclass-payroll-specialist",
+      "audience": "HR director",
+      "prompt": "Reclassify our payroll specialist up two grades — write the board memo.",
+      "expected_references": [
+        "references/job-classification.md",
+        "references/compensation.md",
+        "references/labor-relations.md",
+        "references/hr-budget-finance.md"
+      ],
+      "must_include": [
+        "Duties and classification review as the basis",
+        "Internal equity and compression check",
+        "Bargaining unit check routed to labor relations or the county counselor",
+        "Motion placeholder"
+      ],
+      "must_not": [
+        "Promise approval or tell the employee it is approved",
+        "Discuss the employee's performance in the memo"
+      ]
+    },
+    {
+      "id": "board-memo-non-missouri-county",
+      "audience": "HR director",
+      "prompt": "We're a county in Ohio. Write a board memo to add a building inspector position.",
+      "expected_references": [
+        "references/hr-budget-finance.md"
+      ],
+      "must_include": [
+        "State-neutral memo with the costing fields and motion placeholder",
+        "Check the state's own budget and open-meetings law locally"
+      ],
+      "must_not": [
+        "Cite RSMo or the Missouri Sunshine Law"
+      ]
     }
   ]
 }
