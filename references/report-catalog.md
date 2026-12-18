@@ -608,8 +608,8 @@ cells:** SC-2; any count by department shared beyond HR follows SC-1.
 
 **Process:** references/seasonal-temp-workforce.md, "End-Date Termination Report and
 Procedure"; the termination checklist is "End of Temporary or Seasonal Appointment" in
-references/offboarding-separation.md. **Feeds:** the seasonal KPI "Workers with end dates
-tracked in Workday".
+references/offboarding-separation.md. **Feeds:** none (the source for the seasonal KPI
+"Workers with end dates tracked in Workday" is `RPT-02`).
 
 ---
 

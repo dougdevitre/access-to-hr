@@ -5359,11 +5359,11 @@
       ],
       "must_include": [
         "Rehire business process on the existing worker record, not a reactivation or a duplicate worker",
-        "New I-9 or Supplement B for a rehire within 3 years of the original I-9, with reverification if work authorization expired",
+        "No I-9 skip unless the continuing-employment test for seasonal work is documented (8 CFR 274a.2(b)(1)(viii)); otherwise new I-9 or Supplement B for a rehire within 3 years of the original I-9, with reverification if work authorization expired",
         "Rehire eligibility, the current rate sheet, a new expected end date and the ACA new-or-continuing check ([CHECK LOCALLY])"
       ],
       "must_not": [
-        "Allow a blanket skip of the I-9",
+        "Allow an I-9 skip by default without the continuing-employment test being documented",
         "Carry over last year's pay rate without checking the current rate sheet"
       ]
     }

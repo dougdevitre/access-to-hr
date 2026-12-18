@@ -16,20 +16,20 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-321 items.
+322 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
 | OPEN QUESTION | 83 | County counselor |
 | VERIFY | 37 | Counsel or HR (source check) |
-| CHECK LOCALLY | 201 | County HR / policy owner |
+| CHECK LOCALLY | 202 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | Missouri (MO) | 55 | 11 | 0 | 66 |
 | Federal (US) | 7 | 10 | 0 | 17 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 201 | 201 |
+| County policy | 0 | 0 | 202 | 202 |
 | Jurisdiction unclear | 20 | 5 | 0 | 25 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
@@ -60,7 +60,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/records-management.md](../references/records-management.md) | 3 | 6 | 10 | 19 |
 | [references/recruiting.md](../references/recruiting.md) | 9 | 1 | 16 | 26 |
 | [references/report-catalog.md](../references/report-catalog.md) | 2 | 0 | 28 | 30 |
-| [references/seasonal-temp-workforce.md](../references/seasonal-temp-workforce.md) | 3 | 1 | 8 | 12 |
+| [references/seasonal-temp-workforce.md](../references/seasonal-temp-workforce.md) | 3 | 1 | 9 | 13 |
 | [references/start-here-by-role.md](../references/start-here-by-role.md) | 2 | 0 | 0 | 2 |
 | [references/system-administration.md](../references/system-administration.md) | 0 | 0 | 2 | 2 |
 | [references/time-tracking-payroll.md](../references/time-tracking-payroll.md) | 1 | 0 | 0 | 1 |
@@ -309,12 +309,12 @@ items.csv is sorted in this order.
 
 **Seasonal temp workforce — End-Date Termination Report and Procedure**
 
-- `Q-8a73299c0a` [references/seasonal-temp-workforce.md:177](../references/seasonal-temp-workforce.md#L177) — Final pay. Follow references/offboarding-separation.md, "Final Pay" (Missouri counties: the Missouri section there, and the county counselor's position on whether the final-pay statute reaches counties) and the payroll calendar in references/time-tracking-payroll.md.
+- `Q-8a73299c0a` [references/seasonal-temp-workforce.md:180](../references/seasonal-temp-workforce.md#L180) — Final pay. Follow references/offboarding-separation.md, "Final Pay" (Missouri counties: the Missouri section there, and the county counselor's position on whether the final-pay statute reaches counties) and the payroll calendar in references/time-tracking-payroll.md.
 
 **Seasonal temp workforce — Minimum Wage and Overtime**
 
-- `Q-398817e3ca` [references/seasonal-temp-workforce.md:256](../references/seasonal-temp-workforce.md#L256) — The statute's text does not mention public agencies (its only carve-back is for employees of private contractors in national parks, national forests and wildlife refuges) and does not say whether a particular county parks or pool operation qualifies — ask the county counselor before relying on it.
-- `Q-1e159ec9d9` [references/seasonal-temp-workforce.md:260](../references/seasonal-temp-workforce.md#L260) — Whether RSMo 290.505 reaches a county is a question for the county counselor.
+- `Q-398817e3ca` [references/seasonal-temp-workforce.md:259](../references/seasonal-temp-workforce.md#L259) — The statute's text does not mention public agencies (its only carve-back is for employees of private contractors in national parks, national forests and wildlife refuges) and does not say whether a particular county parks or pool operation qualifies — ask the county counselor before relying on it.
+- `Q-1e159ec9d9` [references/seasonal-temp-workforce.md:263](../references/seasonal-temp-workforce.md#L263) — Whether RSMo 290.505 reaches a county is a question for the county counselor.
 
 **Skill rules — How to Respond**
 
@@ -463,7 +463,7 @@ items.csv is sorted in this order.
 
 **Seasonal temp workforce — Special FICA (Tax) Status**
 
-- `V-9657103729` [references/seasonal-temp-workforce.md:377](../references/seasonal-temp-workforce.md#L377) — SSA "Section 218 Agreements – Election Worker FICA Coverage" page for Missouri
+- `V-9657103729` [references/seasonal-temp-workforce.md:380](../references/seasonal-temp-workforce.md#L380) — SSA "Section 218 Agreements – Election Worker FICA Coverage" page for Missouri
 
 **Workers' compensation — Directing Medical Care**
 
@@ -576,9 +576,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (201)
+### CHECK LOCALLY (202)
 
-#### CHECK LOCALLY — County policy (201)
+#### CHECK LOCALLY — County policy (202)
 
 **Background check individualized assessment — Notes for HR**
 
@@ -1112,21 +1112,22 @@ items.csv is sorted in this order.
 
 - `L-f35c40c641` [references/seasonal-temp-workforce.md:64](../references/seasonal-temp-workforce.md#L64) — the tenant's hire EIB template, its required fields and the security to launch it — HRIS administrator
 - `L-300360586f` [references/seasonal-temp-workforce.md:68](../references/seasonal-temp-workforce.md#L68) — the roster size at which the county uses an EIB instead of individual hires
+- `L-e995acbd0f` [references/seasonal-temp-workforce.md:122](../references/seasonal-temp-workforce.md#L122) — who can view integration event attachments and how long the tenant keeps them — HRIS administrator
 
 **Seasonal temp workforce — Election Worker Decision Guide**
 
-- `L-f51fa68ea3` [references/seasonal-temp-workforce.md:416](../references/seasonal-temp-workforce.md#L416) — the county's Section 218 coverage and any election-worker threshold in Missouri's agreement — payroll and tax advisor
+- `L-f51fa68ea3` [references/seasonal-temp-workforce.md:419](../references/seasonal-temp-workforce.md#L419) — the county's Section 218 coverage and any election-worker threshold in Missouri's agreement — payroll and tax advisor
 
 **Seasonal temp workforce — End-Date Termination Report and Procedure**
 
-- `L-41aa18d8cf` [references/seasonal-temp-workforce.md:161](../references/seasonal-temp-workforce.md#L161) — whether the tenant auto-terminates at the expected end date or only reports it — HRIS administrator
+- `L-41aa18d8cf` [references/seasonal-temp-workforce.md:164](../references/seasonal-temp-workforce.md#L164) — whether the tenant auto-terminates at the expected end date or only reports it — HRIS administrator
 
 **Seasonal temp workforce — Returning Seasonal Rehire Checklist**
 
-- `L-394807dde6` [references/seasonal-temp-workforce.md:135](../references/seasonal-temp-workforce.md#L135) — the tenant's rehire reason and how the rehire business process finds the prior worker record
-- `L-d0518fee5a` [references/seasonal-temp-workforce.md:142](../references/seasonal-temp-workforce.md#L142) — whether the county creates a new E-Verify case for a returning seasonal worker — county counselor
-- `L-958a3fc1aa` [references/seasonal-temp-workforce.md:143](../references/seasonal-temp-workforce.md#L143) — the county's break-in-service rule for rehires in its ACA measurement setup — benefits broker
-- `L-00d21184ef` [references/seasonal-temp-workforce.md:152](../references/seasonal-temp-workforce.md#L152) — whether the tenant's EIB template supports rehires
+- `L-394807dde6` [references/seasonal-temp-workforce.md:138](../references/seasonal-temp-workforce.md#L138) — the tenant's rehire reason and how the rehire business process finds the prior worker record
+- `L-d0518fee5a` [references/seasonal-temp-workforce.md:145](../references/seasonal-temp-workforce.md#L145) — whether the county creates a new E-Verify case for a returning seasonal worker — county counselor
+- `L-958a3fc1aa` [references/seasonal-temp-workforce.md:146](../references/seasonal-temp-workforce.md#L146) — the county's break-in-service rule for rehires in its ACA measurement setup — benefits broker
+- `L-00d21184ef` [references/seasonal-temp-workforce.md:155](../references/seasonal-temp-workforce.md#L155) — whether the tenant's EIB template supports rehires
 
 **Separation confirmation letter — Notes for HR**
 

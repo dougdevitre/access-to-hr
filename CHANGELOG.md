@@ -34,9 +34,19 @@ see when a rule or figure changed. Dates are when the change was made in this re
   question; the ledger FICA threshold ($2,500 for 2026; $2,700 for 2027) and W-2 rule with
   years; Missouri unemployment and withholding items by reference; the Workday option chosen
   only after the answers; bulk load for election workers.
-- **Ledger**: no new facts. `references/seasonal-temp-workforce.md` added to the files of
+- **Ledger**: one new fact, `i9-seasonal-continuing-employment` (8 CFR 274a.2(b)(1)(viii)(A)(8),
+  (B), read on govinfo): a returning seasonal worker needs no new I-9 only if the county can show
+  the worker expected to resume employment at all times and the expectation was reasonable; the
+  rehire checklist routes that call to HR with the county counselor and otherwise keeps the new
+  I-9 or Supplement B path. `references/seasonal-temp-workforce.md` added to the files of
   `i9-all-new-hires`, `i9-section1-first-day`, `i9-section2-3-days`, `i9-short-job-first-day`,
   `i9-rehire` and `section-218`, whose wording the new sections reuse.
+- Review fixes: the EIB delete step and data-security paragraph cover the copy of the load file
+  kept on the integration event (`[CHECK LOCALLY]`); decision row D8 applies the bulk load only
+  when D7 hires election workers in Workday; `RPT-14` no longer claims to feed the end-date KPI
+  (its source is `RPT-02`); rehire row R4 no longer implies the measurement-period section states
+  a rehire rule; eval 130 matches the continuing-employment test and drops the lifeguard
+  certification check.
 - SKILL.md directory row names the new sections.
 - **New evals**: `election-poll-workers-400-bulk-hire-eib` (129, hr-process) and
   `returning-seasonal-lifeguard-rehire-skip-i9` (130, hr-process), with matching
