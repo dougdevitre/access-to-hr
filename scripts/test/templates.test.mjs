@@ -38,6 +38,10 @@
 //     every figure in the fact's claim, so check-facts.mjs fails if the stated
 //     figure or deadline in the template changes (a bare citation is not enough).
 // Job aids in templates/job-aids/ get their own lint (lintJobAid, below).
+// Data templates (a file in templates/ that is not .md, such as the KPI dictionary
+// templates/kpi-dictionary.csv) are not letters: each must be listed in
+// DATA_TEMPLATES with the test file that lints it, and in templates/README.md, so a
+// new non-Markdown file cannot skip every lint.
 // The lint functions are tested against inline fixtures first, so a check that
 // stopped matching anything would fail rather than pass vacuously.
 
@@ -645,6 +649,23 @@ const templateFiles = existsSync(new URL("templates/", root))
 
 test("records-management.md lists the document categories templates use", () => {
   for (const c of ["General HR", "Confidential — Medical", "Disciplinary", "Recruiting"]) assert.ok(categories.includes(c), `missing category ${c}`);
+});
+
+// Non-Markdown data templates and the test that lints each one.
+export const DATA_TEMPLATES = { "kpi-dictionary.csv": "scripts/test/kpi-dictionary.test.mjs" };
+
+test("every file in templates/ is the README, a .md template or a data template with its own lint", () => {
+  const files = readdirSync(new URL("templates/", root), { withFileTypes: true }).filter((d) => d.isFile() && !d.name.startsWith(".")).map((d) => d.name);
+  const readme = read("templates/README.md");
+  for (const f of files.filter((n) => !n.endsWith(".md"))) {
+    assert.ok(Object.hasOwn(DATA_TEMPLATES, f), `templates/${f} is not Markdown and has no lint; add it to DATA_TEMPLATES with the test that checks it`);
+  }
+  for (const [f, lint] of Object.entries(DATA_TEMPLATES)) {
+    assert.ok(files.includes(f), `DATA_TEMPLATES lists templates/${f}, which does not exist`);
+    assert.ok(existsSync(new URL(lint, root)), `templates/${f} names ${lint}, which does not exist`);
+    assert.ok(read(lint).includes(`templates/${f}`), `${lint} must lint templates/${f}`);
+    assert.ok(readme.includes(`templates/${f}`), `templates/README.md does not list templates/${f}`);
+  }
 });
 
 test("templates/ has a README and at least four templates, each listed in the README", () => {

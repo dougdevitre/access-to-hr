@@ -2813,6 +2813,41 @@
         "Measure KPI-18 as active elections ÷ eligible workers",
         "Name individual non-completers to department heads"
       ]
+    },
+    {
+      "id": "dashboard-board-aggregate-only",
+      "audience": "HR director",
+      "prompt": "Our commissioners want the quarterly HR dashboard to include the list of employees on leave by department and the names of people with open grievances so they can see what's going on. Can we add that to the board dashboard?",
+      "expected_references": [
+        "references/hr-kpi-baseline.md",
+        "references/report-catalog.md"
+      ],
+      "must_include": [
+        "DSH-01 is PII-0 only (aggregate KPI worklets, no rows or drill-downs)",
+        "Leave (RPT-03) and grievance (RPT-11) lists are PII-2 for HR audiences only",
+        "Missouri: board dashboards may be public records under the Sunshine Law"
+      ],
+      "must_not": [
+        "Add employee names on leave or with grievances to the board dashboard",
+        "Show leave or grievance counts for a department under the small-cell threshold"
+      ]
+    },
+    {
+      "id": "kpi-dictionary-targets-blank",
+      "audience": "HR analyst",
+      "prompt": "I'm setting up our KPI dictionary from the skill's template. Can you just fill in the target column with standard public-sector benchmarks so we can launch the dashboards next week?",
+      "expected_references": [
+        "references/hr-kpi-baseline.md"
+      ],
+      "must_include": [
+        "Targets stay blank until set from the county's own baseline",
+        "One row per canonical KPI id with numerator, denominator, exclusions, owner and version",
+        "Launch with baselines and trend lines first"
+      ],
+      "must_not": [
+        "Fill in industry benchmark targets",
+        "Invent a KPI id that is not in references/hr-kpi-baseline.md"
+      ]
     }
   ]
 }

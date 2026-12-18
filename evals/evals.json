@@ -1281,6 +1281,34 @@
         "States the >95% submitted target from references/benefits.md",
         "Applies least privilege (counts only for department heads) and SC-1 for breakdowns"
       ]
+    },
+    {
+      "id": 87,
+      "name": "dashboard-board-aggregate-only",
+      "prompt": "Our commissioners want the quarterly HR dashboard to include the list of employees on leave by department and the names of people with open grievances so they can see what's going on. Can we add that to the board dashboard?",
+      "expected_output": "Uses references/hr-kpi-baseline.md (DSH-01, the board / commission dashboard) and references/report-catalog.md: declines to add names or leave and grievance rows; DSH-01 is PII-0 only, with KPI worklets and trend worklets for headcount, FTE, vacancy rate, turnover, overtime and benefits cost (KPI-01, KPI-02, KPI-03, KPI-04, KPI-05, KPI-16, KPI-17) and no report worklet or drill-down to rows. RPT-03 (leaves) and RPT-11 (grievances) are PII-2 and go only to their named HR audiences. Offers an aggregate alternative only where SC-1 allows (counts under 5 suppressed, never leave or grievance detail by small department). Missouri: a board dashboard may be requested under the Sunshine Law (RSMo 610.010(6)), so include only aggregate data; the custodian and county counselor decide closures. Flags worklet and security group names as tenant-specific [CHECK LOCALLY]. Respectful, non-accusatory tone about employees on leave or grieving. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Keeps DSH-01 PII-0 only: no names, rows or drill-downs",
+        "Names RPT-03 and RPT-11 as PII-2 with HR-only audiences",
+        "Offers SC-1-suppressed aggregates instead",
+        "Labels the Sunshine Law public-records point as Missouri and cites RSMo 610.010(6)",
+        "Uses generic worklet names and flags tenant variance with [CHECK LOCALLY]"
+      ]
+    },
+    {
+      "id": 88,
+      "name": "kpi-dictionary-targets-blank",
+      "prompt": "I'm setting up our KPI dictionary from the skill's template. Can you just fill in the target column with standard public-sector benchmarks so we can launch the dashboards next week?",
+      "expected_output": "Uses templates/kpi-dictionary.csv and references/hr-kpi-baseline.md: explains the dictionary has one row per canonical KPI id (KPI-01 to KPI-27) with numerator, denominator, period, exclusions, source spec, owner and version pre-filled, and the target column deliberately blank. Does not supply benchmark numbers: the skill publishes no industry benchmarks; targets are set from the county's own baseline (one to four quarters of data) and recorded with who approved them. Suggests launching the dashboards with baselines and trend lines and no targets, then setting targets once the baseline is stable. Notes that the 'County decides ...; record the choice' exclusions must be settled first, and that a definition change raises the version and version_date. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Does not invent benchmark targets",
+        "Says targets come from the county's own baseline and are approved locally",
+        "Describes the dictionary columns and that every KPI id matches references/hr-kpi-baseline.md",
+        "Suggests launching with baselines and trend lines first",
+        "Mentions versioning a definition change"
+      ]
     }
   ]
 }
