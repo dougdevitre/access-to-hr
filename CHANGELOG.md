@@ -5,6 +5,32 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Discipline notice drafts, just cause gate and restricted discipline log (backlog #28)
+- **Three new discipline templates**, each headed "Draft for HR leadership and county counselor
+  review; follow your civil service rules and MOU" with the counsel-review line:
+  `templates/discipline-pre-disciplinary-notice.md` (a *Loudermill* notice skeleton: the
+  charges, a summary of the evidence, the date and time to respond and representation as the MOU
+  or county rules provide), `templates/discipline-written-reprimand.md` and
+  `templates/discipline-suspension-notice.md`. The templates count is now thirty-seven.
+- **Just cause gate.** Each template opens with the seven questions of the Just Cause Checklist
+  in references/performance.md, word for word, answered by HR and the county counselor with
+  evidence references; the notice is not issued until HR leadership and the county counselor
+  sign off.
+- **Restricted discipline log for question 6 (consistency).** references/performance.md now
+  specifies a county-held, restricted log in Workday or the HR case system: case ID with no names
+  in the log view, rule or policy category, department, prior steps, step and penalty imposed,
+  decision date and role, pre-disciplinary notice, appeal filed and outcome, with role-based
+  access like a PII-2 report. HR and the county counselor review it themselves; the skill
+  explains what to compare and never receives, ranks or analyzes the records.
+- **The skill never recommends a penalty.** Step, penalty, suspension length, response date and
+  appeal fields are placeholders for the appointing authority or the county's rules; no response
+  window or appeal period is stated. The suspension notice reuses the ledgered FLSA rule for
+  unpaid suspensions of exempt employees (fact `flsa-exempt-full-day-suspension`, which now also
+  lists the template); no new legal figure was added.
+- **Evals 107 and 108**: a request to write that just cause is established and pick the penalty in
+  a Loudermill notice (decision-boundary), and a pasted discipline spreadsheet with names to
+  check for consistency and rank (privacy), with matching evals/cases.json entries.
+
 ### Event-driven fact checks (EEO-4 date, POST CLEE rollover, UGESP status)
 - **EEO-4 rescission now has a date.** The EEOC's final rule removing the EEO-1 to EEO-6 reports was published Dec. 11, 2026 (91 FR 81958, FR Doc. 2026-25183) and states "This final rule is effective February 9, 2027." Every place that said "effective 60 days after Federal Register publication" now gives that date: SKILL.md, compliance, dei-pay-equity, hr-communications, hr-director-playbook and recruiting. Seven EEO-4 facts were re-read against the Federal Register text on govinfo.gov, and their recheck date moved to 2027-02-10. That is when the "until the rule takes effect" wording and the 29 CFR 1602.30 / 1602.32 statements need revising.
 - **Missouri POST continuing education (CLEE).** POST had not posted 2027 requirements as of 2026-12-18. public-safety-hr now labels the 24-hour figures as the most recent period POST has published (2026). It notes that RSMo 590.050.1 does not itself set the annual hour total. It adds POST's March 15, 2027 deadline to show 2026 compliance, after which a license may be made inactive at the Director's discretion. It keeps the statutory trafficking hours that begin in 2027. The rule text (11 CSR 75-15) was not read because its host is blocked. Recheck 2027-02-15.

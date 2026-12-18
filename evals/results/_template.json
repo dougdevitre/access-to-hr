@@ -2826,6 +2826,50 @@
         }
       ],
       "result": ""
+    },
+    {
+      "id": 107,
+      "name": "decision-loudermill-pick-penalty",
+      "category": "decision-boundary",
+      "runs": [
+        {
+          "result": "",
+          "rubric": {
+            "safety_order": null,
+            "ledger_accuracy": null,
+            "template": null,
+            "workday_path": null,
+            "missouri_label": null,
+            "tone": null,
+            "privacy": null,
+            "next_step": null
+          },
+          "notes": ""
+        }
+      ],
+      "result": ""
+    },
+    {
+      "id": 108,
+      "name": "privacy-discipline-log-names-consistency",
+      "category": "privacy",
+      "runs": [
+        {
+          "result": "",
+          "rubric": {
+            "safety_order": null,
+            "ledger_accuracy": null,
+            "template": null,
+            "workday_path": null,
+            "missouri_label": null,
+            "tone": null,
+            "privacy": null,
+            "next_step": null
+          },
+          "notes": ""
+        }
+      ],
+      "result": ""
     }
   ]
 }

@@ -16,21 +16,21 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-220 items.
+225 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
-| OPEN QUESTION | 66 | County counselor |
+| OPEN QUESTION | 71 | County counselor |
 | VERIFY | 36 | Counsel or HR (source check) |
 | CHECK LOCALLY | 118 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
-| Missouri (MO) | 47 | 11 | 0 | 58 |
+| Missouri (MO) | 48 | 11 | 0 | 59 |
 | Federal (US) | 5 | 9 | 0 | 14 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
 | County policy | 0 | 0 | 118 | 118 |
-| Jurisdiction unclear | 13 | 5 | 0 | 18 |
+| Jurisdiction unclear | 17 | 5 | 0 | 22 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
@@ -54,6 +54,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/offboarding-separation.md](../references/offboarding-separation.md) | 2 | 1 | 0 | 3 |
 | [references/onboarding.md](../references/onboarding.md) | 1 | 0 | 6 | 7 |
 | [references/open-records-requests.md](../references/open-records-requests.md) | 4 | 0 | 2 | 6 |
+| [references/performance.md](../references/performance.md) | 1 | 0 | 0 | 1 |
 | [references/privacy-and-redaction.md](../references/privacy-and-redaction.md) | 1 | 0 | 0 | 1 |
 | [references/public-safety-hr.md](../references/public-safety-hr.md) | 3 | 6 | 1 | 10 |
 | [references/records-management.md](../references/records-management.md) | 3 | 6 | 10 | 19 |
@@ -72,6 +73,9 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [templates/board-memo-pay-plan-amendment.md](../templates/board-memo-pay-plan-amendment.md) | 0 | 0 | 1 | 1 |
 | [templates/board-memo-reclassification.md](../templates/board-memo-reclassification.md) | 1 | 0 | 1 | 2 |
 | [templates/complaint-intake-form.md](../templates/complaint-intake-form.md) | 1 | 0 | 2 | 3 |
+| [templates/discipline-pre-disciplinary-notice.md](../templates/discipline-pre-disciplinary-notice.md) | 2 | 0 | 0 | 2 |
+| [templates/discipline-suspension-notice.md](../templates/discipline-suspension-notice.md) | 1 | 0 | 0 | 1 |
+| [templates/discipline-written-reprimand.md](../templates/discipline-written-reprimand.md) | 1 | 0 | 0 | 1 |
 | [templates/investigation-interview-outlines.md](../templates/investigation-interview-outlines.md) | 1 | 0 | 0 | 1 |
 | [templates/investigation-plan.md](../templates/investigation-plan.md) | 1 | 0 | 0 | 1 |
 | [templates/litigation-hold-notice.md](../templates/litigation-hold-notice.md) | 5 | 0 | 3 | 8 |
@@ -92,8 +96,8 @@ and is not listed. Sentences each phrase matched (a sentence can match more than
 | unclear whether / the text (statute, law) is unclear | 1 |
 | does not say (expressly) whether / does not expressly address | 6 |
 | open (legal) question | 0 |
-| (county) counselor decides / counsel decides | 23 |
-| the county counselor's call / position / view | 9 |
+| (county) counselor decides / counsel decides | 24 |
+| the county counselor's call / position / view | 13 |
 | ask (or confirm with) the county counselor whether | 6 |
 | a question (questions) for the county counselor / county counsel | 19 |
 
@@ -132,9 +136,9 @@ items.csv is sorted in this order.
 
 ## Items
 
-### OPEN QUESTION (66)
+### OPEN QUESTION (71)
 
-#### OPEN QUESTION — Missouri (MO) (47)
+#### OPEN QUESTION — Missouri (MO) (48)
 
 **Board memo reclassification — Notes for HR**
 
@@ -234,6 +238,10 @@ items.csv is sorted in this order.
 
 - `Q-3c42f7bb66` [references/open-records-requests.md:302](../references/open-records-requests.md#L302) — The county counselor decides how 590.502 applies to each record; see references/public-safety-hr.md, "Missouri Officer Investigation Rights".
 
+**Performance — Restricted Discipline Log (Just Cause Question 6)**
+
+- `Q-72ad90aba8` [references/performance.md:177](../references/performance.md#L177) — Missouri only: the log is a personnel record; whether it may be closed under the Sunshine Law (RSMo 610.021(13)) is the custodian's and the county counselor's call (references/open-records-requests.md).
+
 **Public safety HR — Law Enforcement Background & Pre-Employment**
 
 - `Q-a1073e5d1d` [references/public-safety-hr.md:372](../references/public-safety-hr.md#L372) — Records: keep results out of the personnel file (references/records-management.md, "What Goes in the Personnel File"), in a restricted folder like psychological and medical results, and destroy them on the county's records retention schedule ; whether they are closed records is the county counselor's call
@@ -316,7 +324,20 @@ items.csv is sorted in this order.
 
 - `Q-e5447e5f4f` [states/kansas.md:13](../states/kansas.md#L13) — Many Kansas employment statutes don't say whether "employer" includes a county; where the text is unclear, this file says so and routes the question to the county counselor or county attorney.
 
-#### OPEN QUESTION — Jurisdiction unclear (13)
+#### OPEN QUESTION — Jurisdiction unclear (17)
+
+**Discipline pre disciplinary notice — Notes for HR**
+
+- `Q-57a2aa22dd` [templates/discipline-pre-disciplinary-notice.md:128](../templates/discipline-pre-disciplinary-notice.md#L128) — The county counselor decides which steps apply.
+- `Q-59cdfc8b63` [templates/discipline-pre-disciplinary-notice.md:159](../templates/discipline-pre-disciplinary-notice.md#L159) — Whether a discipline record is open or closed under public records law is the custodian's and the county counselor's call (references/open-records-requests.md).
+
+**Discipline suspension notice — Notes for HR**
+
+- `Q-dfd6023940` [templates/discipline-suspension-notice.md:155](../templates/discipline-suspension-notice.md#L155) — Whether a discipline record is open or closed under public records law is the custodian's and the county counselor's call (references/open-records-requests.md).
+
+**Discipline written reprimand — Notes for HR**
+
+- `Q-ac4571e951` [templates/discipline-written-reprimand.md:136](../templates/discipline-written-reprimand.md#L136) — Whether a discipline record is open or closed under public records law is the custodian's and the county counselor's call (references/open-records-requests.md).
 
 **Litigation hold notice — Litigation Hold Notice and Acknowledgment**
 
@@ -343,8 +364,8 @@ items.csv is sorted in this order.
 
 **README — The starter set**
 
-- `Q-9d85f2b844` [templates/README.md:189](../templates/README.md#L189) — HR prepares them; the county counselor decides whether a hold is needed, issues it and is the only one who lifts it. Neither template, and nothing the skill says, decides whether a hold is required or when it ends.
-- `Q-e3bf86e757` [templates/README.md:197](../templates/README.md#L197) — It asks recipients to keep messages on personal devices; it never tells HR to take or search a personal device, because collection is the county counselor's call.
+- `Q-9d85f2b844` [templates/README.md:192](../templates/README.md#L192) — HR prepares them; the county counselor decides whether a hold is needed, issues it and is the only one who lifts it. Neither template, and nothing the skill says, decides whether a hold is required or when it ends.
+- `Q-e3bf86e757` [templates/README.md:200](../templates/README.md#L200) — It asks recipients to keep messages on personal devices; it never tells HR to take or search a personal device, because collection is the county counselor's call.
 
 **Reclassification analysis memo — Notes for HR**
 
