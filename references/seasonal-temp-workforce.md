@@ -126,9 +126,11 @@ Seasonal, temp, and intermittent workers are generally covered by FLSA:
 - No general seasonal-worker exemption under FLSA (but section 13(a)(3) can exempt staff of seasonal amusement or recreational establishments, such as a county pool or park open 7 months or less a year)
   — 29 U.S.C. 213(a)(3) covers an "amusement or recreational establishment, organized camp, or
   religious or non-profit educational conference center" that operates no more than seven months a
-  year or meets a receipts test. The statute's text does not say whether a particular county parks
-  or pool operation qualifies — ask the county counselor before relying on it.
-  — Missouri: for employees of a business that meets the 213(a)(3) criteria, Missouri RSMo 290.505.2 requires overtime after 52 hours in a week. RSMo 290.502.4 brings public employers under "the provisions of this section" (the Missouri minimum wage section); whether the Missouri overtime section reaches a county is a question for the county counselor.
+  year or meets a receipts test. The statute's text does not mention public agencies (its only carve-back
+  is for employees of private contractors in national parks, national forests and wildlife
+  refuges) and does not say whether a particular county parks or pool operation qualifies — ask
+  the county counselor before relying on it.
+  — Missouri: for employees of an amusement or recreation business that meets the 213(a)(3) criteria, Missouri RSMo 290.505.2 requires overtime after 52 hours in a week. RSMo 290.502.4 brings public employers under "the provisions of this section" (the Missouri minimum wage section). The Missouri overtime section, RSMo 290.505, has no such clause; it is to be "interpreted in accordance with the Fair Labor Standards Act" (RSMo 290.505.4), and the RSMo 290.500(4) and (8) definitions of "employer" and "person" do not name counties. Whether RSMo 290.505 reaches a county is a question for the county counselor.
 
 ### Youth Employment (Under 18)
 
@@ -153,9 +155,11 @@ For summer youth programs and parks/rec:
 - Missouri employer paperwork: before a certificate is issued, the employer signs a statement of intention to employ giving the specific job and the exact hours and days the child will work (Missouri, RSMo 294.051). Keep the certificate on file, post a list of all employed children under 16 in a conspicuous place, and send the certificate back to the issuing officer as soon as the job ends (Missouri, RSMo 294.060). Keep the certificate and a record of each child's name, address, age and daily hours worked on the premises for at least 2 years (Missouri, RSMo 294.090).
 - A child under 16 may not work with power-driven machinery, ladders or scaffolding, or operate a
   motor vehicle, among other listed occupations (Missouri, RSMo 294.040) — relevant to parks and road crews
-- Missouri RSMo 294.040 is phrased as applying to "any person, firm, or corporation"; the sections read here
-  do not say expressly whether Chapter 294 reaches a county as employer. Apply the stricter rule and
-  confirm with the county counselor.
+- Missouri RSMo 294.040 is phrased as applying to "any person, firm, or corporation", and the
+  penalty section to "Any person, firm or corporation violating the provisions of this chapter"
+  (RSMo 294.110). The Missouri definitions section (RSMo 294.011) defines "child" and "employ"
+  but not "employer", and no section read here says whether Chapter 294 reaches a county as
+  employer. Apply the stricter rule and confirm with the county counselor.
 
 ### Subminimum Wage Certificate Programs
 

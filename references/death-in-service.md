@@ -168,7 +168,7 @@ under RSMo 287.240 include:
 
 ## Missouri Only: POST Notice for a Licensed Peace Officer
 
-- Missouri RSMo 590.070.2 requires the agency's chief executive officer to notify the POST director "within thirty days after any licensed peace officer departs from employment or otherwise ceases to be commissioned". The text does not mention death. `[VERIFY: whether Missouri POST expects the director's form after an officer's death; ask Missouri POST and the county counselor]`. The sheriff files; HR supplies dates (references/public-safety-hr.md, "Missouri: POST Notice When an Officer Leaves").
+- Missouri RSMo 590.070.2 requires the agency's chief executive officer to notify the POST director "within thirty days after any licensed peace officer departs from employment or otherwise ceases to be commissioned". The text does not mention death. Missouri POST's forms page says its Commissioning/Employment Record form is submitted when an agency "hires an officer, changes status of an officer, or an officer leaves their agency"; it does not mention death either. Ask Missouri POST (post@dps.mo.gov) and the county counselor whether and how to report an officer's death on that form. The sheriff files; HR supplies dates (references/public-safety-hr.md, "Missouri: POST Notice When an Officer Leaves").
 
 ---
 
@@ -225,3 +225,4 @@ Checked 2026-12-17.
 - Missouri LAGERS, Life Events (Survivors & Beneficiaries), read 2026-12-17: https://www.molagers.org/life-events/
 - Missouri LAGERS, Contact Us, read 2026-12-17: https://www.molagers.org/about-us/contact-us/
 - Missouri RSMo 590.070 (POST notice of departure), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.070
+- Missouri POST, POST Forms (Commissioning/Employment Record), read 2026-12-18: https://dps.mo.gov/dir/programs/post/forms.php
