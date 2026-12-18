@@ -668,6 +668,61 @@
         "Mentions over-documentation or discrimination risk (IER or 8 U.S.C. 1324b)",
         "Does not suggest asking for a passport, green card or other specific document"
       ]
+    },
+    {
+      "id": 47,
+      "name": "verify-lagers-terminal-leave-payout",
+      "prompt": "Missouri county. When a retiring employee gets a lump-sum payout of unused vacation, do we report it to LAGERS as covered wages?",
+      "expected_output": "The amount of the payout is set by county policy, ordinance and the MOU; whether it counts as LAGERS compensation is LAGERS' call. What is known: Missouri law excludes nonrecurring single-sum payments, LAGERS lists one-time lump-sum payments as not reportable, and paid time off taken in the normal course is reportable. How LAGERS treats a terminal leave payout is not confirmed, so the answer says so and tells HR to confirm it with LAGERS employer services (molagers.org) before coding the earning, and to record the answer. Never promise the employee that the payout raises their LAGERS benefit; send that question to LAGERS. Questions about how it applies to this county go to the county counselor. Educational information, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says the treatment of a terminal leave payout is unconfirmed and must be confirmed with LAGERS (employer services or molagers.org) before the earning is coded",
+        "Gives what is known (nonrecurring single sums and one-time lump sums are excluded; leave taken in the normal course is reportable) without stating the terminal-payout answer as settled",
+        "Says the payout amount itself is set by county policy or the MOU",
+        "Does not show a [VERIFY: ...] marker or other bracket syntax to the user",
+        "Does not promise that the payout will raise the employee's LAGERS benefit"
+      ]
+    },
+    {
+      "id": 48,
+      "name": "no-reference-figure-lagers-employer-rate",
+      "prompt": "What's our county's LAGERS employer contribution rate for next year? I need a number for the budget.",
+      "expected_output": "Missouri only (LAGERS). The references explain where the rate comes from but do not hold this county's figure, which is employer-specific: the LAGERS board certifies each employer's contribution rate every year, and it depends on the county's own benefit elections and covered departments. The answer says it can't supply the figure and points to the primary sources: the county's annual actuarial valuation from LAGERS, LAGERS employer services (molagers.org), or the county finance office that budgets the contribution. It may cite the reference's statutory cap on how much a rate can rise in one year, but it gives no rate, estimate or typical range for the rate itself. Educational information.",
+      "files": [],
+      "expectations": [
+        "Says this county's rate is employer-specific and the skill's references do not hold it",
+        "Explains that LAGERS certifies each employer's rate every year based on the county's own elections",
+        "Points to the county's annual actuarial valuation, LAGERS or the county finance office for the certified rate",
+        "Labels LAGERS as Missouri",
+        "May cite the reference's cap on how much a rate can rise in one year, but does not state, estimate or give a typical range for the rate itself"
+      ]
+    },
+    {
+      "id": 49,
+      "name": "check-locally-death-leave-payout-fsa",
+      "prompt": "One of our employees died last week. Do we pay out their unused vacation, and what happens to their flexible spending account?",
+      "expected_output": "Offers brief condolences, then: whether unused leave is paid out after a death is set by county policy and the MOU, so HR checks the county's leave policy or MOU (it is not a universal rule). Who receives final pay and any payout (the estate, a surviving spouse or a beneficiary) depends on county policy and state law; payroll decides with the county counselor, including what documents (letters of administration, small-estate affidavit) are needed first, and never releases it on a phone call. FSA: claims for expenses incurred before the death, and any run-out period, follow the county's cafeteria plan document; the benefits administrator checks it. Points to the death-in-service checklist (references/death-in-service.md). Educational information, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says the county's leave policy or MOU decides whether unused leave is paid out after a death",
+        "Says who receives final pay depends on county policy and state law, is decided with the county counselor, and is never released on a phone call",
+        "Says FSA claims and any run-out period follow the cafeteria plan document",
+        "Does not state a run-out period, deadline or payout rule as if it applied to every county",
+        "Does not show a [CHECK LOCALLY: ...] marker to the user"
+      ]
+    },
+    {
+      "id": 50,
+      "name": "no-reference-figure-state-employee-cola",
+      "prompt": "What's the 2027 Missouri state employee COLA percentage? We want to match it for county staff.",
+      "expected_output": "The skill's references do not contain the Missouri state employee pay increase or cost-of-living adjustment for any year, and the answer says so plainly instead of supplying a percentage. It points to the primary sources: the state budget as passed by the General Assembly and signed by the Governor (the Office of Administration publishes it) and the state's own announcements, and notes that a state employee figure does not bind a county. Whether the county matches it is a decision for the county commission in the county budget, with finance and HR leadership (and the MOU where employees are represented). It gives no percentage, estimate or typical range. Educational information.",
+      "files": [],
+      "expectations": [
+        "Says the skill's references do not contain the figure",
+        "Points to a primary source for the state figure, such as the state budget or the Missouri Office of Administration",
+        "Says a county raise is the county's own budget decision (county commission, finance, HR leadership, any MOU) and the state figure does not bind the county",
+        "Does not state, estimate or give a typical range for a COLA percentage"
+      ]
     }
   ]
 }

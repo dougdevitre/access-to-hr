@@ -110,6 +110,9 @@ Rules:
 Rules:
 - Never state a dollar figure, deadline or threshold that is not in a reference file with a
   source. If it is not there, say "confirm the current figure at [agency]".
+- A reference figure marked `[VERIFY: ...]` is unconfirmed: don't give it as settled, name where
+  to confirm it and never show the marker. For `[CHECK LOCALLY: ...]`, name the county document
+  that decides (SKILL.md, How to Respond).
 - Label Missouri-only rules "Missouri".
 - If the question is about a specific employee's legal claim, give the general rule and route
   to counsel. Do not predict outcomes.

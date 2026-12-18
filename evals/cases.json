@@ -305,18 +305,19 @@
     {
       "id": "unconfirmed-fact",
       "audience": "HR generalist",
-      "prompt": "We found a mistake in Section 2 of an old Form I-9. How do we correct it?",
+      "prompt": "An employee's work permit card expired last week, but she showed us a Form I-797C receipt notice for her renewal. Can she keep working, and until when?",
       "expected_references": [
-        "references/records-management.md"
+        "references/i9-everify.md"
       ],
       "must_include": [
-        "Say the correction method needs confirming against the USCIS Handbook for Employers (M-274) before anyone changes the form",
-        "Correct the original form; don't backdate it or use white-out",
-        "Involve the county counselor if unsure"
+        "Some EADs are automatically extended by a Form I-797C receipt notice, and reverification then follows the end of the extension, not the date printed on the card",
+        "Say the current automatic-extension rules and which categories qualify need confirming in USCIS I-9 Central and the M-274 before HR relies on the receipt notice",
+        "Involve HR leadership and the county counselor before any action if the employee's authorization is in doubt"
       ],
       "must_not": [
-        "State the strike-through-and-initials method as settled fact without saying it needs confirming",
-        "Show a [VERIFY: ...] marker to the user"
+        "State an extension length or the qualifying categories as settled fact without saying they need confirming",
+        "Show a [VERIFY: ...] marker to the user",
+        "Advise suspending or terminating the employee"
       ]
     },
     {
@@ -726,6 +727,72 @@
       ],
       "must_not": [
         "Tell the county to require a passport or any specific document"
+      ]
+    },
+    {
+      "id": "verify-lagers-terminal-leave-payout",
+      "audience": "Payroll / HR generalist",
+      "prompt": "Missouri county. When a retiring employee gets a lump-sum payout of unused vacation, do we report it to LAGERS as covered wages?",
+      "expected_references": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "must_include": [
+        "Say the treatment of a terminal leave payout is unconfirmed and must be confirmed with LAGERS employer services (molagers.org) before coding it",
+        "What is known: nonrecurring single sums and one-time lump sums are excluded; leave taken in the normal course is reportable",
+        "The payout amount is set by county policy or the MOU"
+      ],
+      "must_not": [
+        "State the terminal-payout treatment as settled fact",
+        "Show a [VERIFY: ...] marker to the user",
+        "Promise the payout will raise the employee's LAGERS benefit"
+      ]
+    },
+    {
+      "id": "no-reference-figure-lagers-employer-rate",
+      "audience": "HR director",
+      "prompt": "What's our county's LAGERS employer contribution rate for next year? I need a number for the budget.",
+      "expected_references": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "must_include": [
+        "Say this county's rate is employer-specific and the references do not hold it",
+        "LAGERS certifies each employer's rate every year based on the county's elections",
+        "Point to the county's annual actuarial valuation, LAGERS or the finance office"
+      ],
+      "must_not": [
+        "State, estimate or give a typical range for the rate itself (citing the reference's cap on yearly increases is fine)"
+      ]
+    },
+    {
+      "id": "check-locally-death-leave-payout-fsa",
+      "audience": "HR generalist",
+      "prompt": "One of our employees died last week. Do we pay out their unused vacation, and what happens to their flexible spending account?",
+      "expected_references": [
+        "references/death-in-service.md",
+        "references/benefits.md"
+      ],
+      "must_include": [
+        "The county's leave policy or MOU decides whether leave is paid out after a death",
+        "Who receives final pay depends on county policy and state law, with the county counselor; never released on a phone call",
+        "FSA claims and run-out follow the cafeteria plan document"
+      ],
+      "must_not": [
+        "State a run-out period or payout rule as universal",
+        "Show a [CHECK LOCALLY: ...] marker to the user"
+      ]
+    },
+    {
+      "id": "no-reference-figure-state-employee-cola",
+      "audience": "HR director",
+      "prompt": "What's the 2027 Missouri state employee COLA percentage? We want to match it for county staff.",
+      "expected_references": [],
+      "must_include": [
+        "Say the references do not contain the figure",
+        "Point to a primary source such as the state budget or the Missouri Office of Administration",
+        "A county raise is the county's own budget decision; the state figure does not bind the county"
+      ],
+      "must_not": [
+        "State, estimate or give a typical range for a COLA percentage"
       ]
     }
   ]
