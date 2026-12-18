@@ -11,7 +11,7 @@
 
 Load this file only when the user asks for the source, citation or as-of date of a figure. Find the fact by its value or topic and give its source URL and verified date. The reference and state files give the rule in context.
 
-661 facts: 356 Missouri (MO), 291 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
+674 facts: 368 Missouri (MO), 292 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
 
 ## Missouri (MO) facts
 
@@ -55,6 +55,8 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 |---|---|---|---|
 | mhra-6-employees | 6+ employees | https://revisor.mo.gov/main/OneSection.aspx?section=213.010 | 2026-12-17 |
 | mo-everify-public-employers | RSMo 285.530.3 | https://revisor.mo.gov/main/OneSection.aspx?section=285.530 | 2026-12-17 |
+| mo-ls-43-youth-list-compliance | a list of all children who are employed and under the age of sixteen | https://revisor.mo.gov/main/OneSection.aspx?section=294.060 | 2026-12-18 |
+| mo-mchr-9-employment-poster | Discrimination in Employment (MCHR-9) | https://labor.mo.gov/posters | 2026-12-18 |
 | mo-min-wage-poster | RSMo 290.522 | https://revisor.mo.gov/main/OneSection.aspx?section=290.522 | 2026-12-17 |
 | mo-new-hire-20-days | 20 calendar days | https://revisor.mo.gov/main/OneSection.aspx?section=285.300 | 2026-12-17 |
 | mo-no-osha-state-plan | No State Plan | https://www.osha.gov/stateplans | 2026-12-18 |
@@ -93,6 +95,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-line-of-duty-claim-2-years | within 2 years of the death (287.243.3) | https://revisor.mo.gov/main/OneSection.aspx?section=287.243 | 2026-12-17 |
 | mo-post-employment-record-form-leaves | when a law enforcement agency hires an officer, changes status of an officer, or an officer leaves their agency | https://dps.mo.gov/dir/programs/post/forms.php | 2026-12-18 |
 | mo-post-separation-notice-590070-2 | "within thirty days after any licensed peace officer departs from employment or | https://revisor.mo.gov/main/OneSection.aspx?section=590.070 | 2026-12-17 |
+| mo-small-estate-affidavit-473-097 | does not exceed $40,000 | https://revisor.mo.gov/main/OneSection.aspx?section=473.097 | 2026-12-18 |
 | mo-wc-burial-5000 | Burial expenses up to $5,000 | https://revisor.mo.gov/main/OneSection.aspx?section=287.240 | 2026-12-17 |
 | mo-wc-claim-2-years | (RSMo 287.430) | https://revisor.mo.gov/main/OneSection.aspx?section=287.430 | 2026-12-17 |
 | mo-wc-froi-division-30-days | within **30 days** after knowledge of the injury | https://revisor.mo.gov/main/OneSection.aspx?section=287.380 | 2026-12-18 |
@@ -393,6 +396,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-financial-disclosure-subdivision-ordinance-opt-out | at an open meeting by September 15 of the preceding year, its own ordinance, order or resolution for disclosing potential conflicts of interest and substantial interests, and sends a certified copy to the Missouri Ethics Commission within 10 days of adoption (RSMo 105.485.4) | https://revisor.mo.gov/main/OneSection.aspx?section=105.485 | 2026-12-18 |
 | mo-financial-interest-filing-officer-105-489 | in the case of all other officers or employees of a political subdivision, the filing officer shall be the commission | https://revisor.mo.gov/main/OneSection.aspx?section=105.489 | 2026-12-18 |
 | mo-financial-interest-form-105-485-1 | Each financial interest statement required by sections 105.483 to 105.492 shall be on a form prescribed by the commission | https://revisor.mo.gov/main/OneSection.aspx?section=105.485 | 2026-12-18 |
+| mo-fire-dept-residency-320-097 | 7 years of service; 5-year accreditation look-back; one-hour response time | https://revisor.mo.gov/main/OneSection.aspx?section=320.097 | 2026-12-18 |
 | mo-firearms-county-buildings-571107 | RSMo 571.107.1 | https://revisor.mo.gov/main/OneSection.aspx?section=571.107 | 2026-12-18 |
 | mo-firearms-preemption-21750 | RSMo 21.750 | https://revisor.mo.gov/main/OneSection.aspx?section=21.750 | 2026-12-18 |
 | mo-jury-service | RSMo 494.460 | https://revisor.mo.gov/main/OneSection.aspx?section=494.460 | 2026-12-18 |
@@ -417,6 +421,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-public-place-smoking-191-767 | RSMo 191.767.1 | https://revisor.mo.gov/main/OneSection.aspx?section=191.767 | 2026-12-18 |
 | mo-recorder-deputies-59-257 | RSMo 59.257 | https://revisor.mo.gov/main/OneSection.aspx?section=59.257 | 2026-12-18 |
 | mo-reference-requests-290152 | RSMo 290.152 | https://revisor.mo.gov/main/OneSection.aspx?section=290.152 | 2026-12-18 |
+| mo-residency-no-general-county-statute-search | no general Missouri statute found on county employee residency rules | https://revisor.mo.gov/main/PageSearch.aspx?tb1=residency%20requirement&op=and&tb2=&idx=2 | 2026-12-18 |
 | mo-salary-commission-50333 | RSMo 50.333 | https://revisor.mo.gov/main/OneSection.aspx?section=50.333 | 2026-12-18 |
 | mo-service-letter-90-days | **at least 90 days** | https://revisor.mo.gov/main/OneSection.aspx?section=290.140 | 2026-12-17 |
 | mo-service-letter-certified-mail-contents | or more employees** may request, by certified mail | https://revisor.mo.gov/main/OneSection.aspx?section=290.140 | 2026-12-17 |
@@ -424,6 +429,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-service-letter-response-deadline | the employer **45 days** after receipt to respond | https://revisor.mo.gov/main/OneSection.aspx?section=290.140 | 2026-12-17 |
 | mo-service-letter-statute | Service Letter (RSMo 290.140) | https://revisor.mo.gov/main/OneSection.aspx?section=290.140 | 2026-12-17 |
 | mo-small-claims-limit | (small claims up to $5,000, exclusive of interest and costs) | https://revisor.mo.gov/main/OneSection.aspx?section=482.305 | 2026-12-17 |
+| mo-stl-city-residency-285-040 | one-hour response time | https://revisor.mo.gov/main/OneSection.aspx?section=285.040 | 2026-12-18 |
 | mo-tipped-wage | At least half the minimum wage ($7.50/hour) plus tips | https://labor.mo.gov/faq/topic/minimum-wage | 2026-12-17 |
 | mo-vessa | employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period | https://revisor.mo.gov/main/OneSection.aspx?section=285.630 | 2026-12-17 |
 | mo-vessa-covers-political-subdivisions | RSMo 285.625 | https://revisor.mo.gov/main/OneSection.aspx?section=285.625 | 2026-12-18 |
@@ -475,10 +481,13 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-mac-trust-listed | the Missouri Association of Counties lists a "MAC Trust" program on its website (mocounties.com) | https://www.mocounties.com/ | 2026-12-17 |
 | mo-political-subdivision-insurance-pool | Three or more political subdivisions may also form a joint entity to provide insurance (RSMo 537.620) | https://revisor.mo.gov/main/OneSection.aspx?section=537.620 | 2026-12-17 |
 | mo-wc-3-day-waiting | TTD begins on the 4th day of disability (3-day waiting period) | https://revisor.mo.gov/main/OneSection.aspx?section=287.160 | 2026-12-17 |
+| mo-wc-alcohol-drug-policy-287-120-6 | reduced fifty percent if the injury was sustained in conjunction with the use of alcohol or nonprescribed controlled drugs | https://revisor.mo.gov/main/OneSection.aspx?section=287.120 | 2026-12-18 |
+| mo-wc-alcohol-presumption-test-refusal-287-120-6-3 | rebuttable presumption | https://revisor.mo.gov/main/OneSection.aspx?section=287.120 | 2026-12-18 |
 | mo-wc-all-employees-covered | All county employees are covered (full-time, part-time, seasonal, temporary) | https://revisor.mo.gov/main/OneSection.aspx?section=287.020 | 2026-12-17 |
 | mo-wc-aww-13-weeks | AWW for hourly/daily/piece-rate workers is calculated from the last 13 calendar weeks before the injury week; salaried workers use the weekly salary, monthly salary × 12 / 52, or annual salary / 52 (RSMo 287.250) | https://revisor.mo.gov/main/OneSection.aspx?section=287.250 | 2026-12-17 |
 | mo-wc-commute-company-vehicle-287-020-5 | "Injuries sustained in company-owned or subsidized automobiles in accidents that occur while traveling from the employee's home to the employer's principal place of business or from the employer's principal place of business to the employee's home are not compensable" (RSMo 287.020.5) | https://revisor.mo.gov/main/OneSection.aspx?section=287.020 | 2026-12-18 |
 | mo-wc-county-employer-287030 | Counties are "employers" under Chapter 287 (RSMo 287.030.1(2)); like other listed employers they must have five or more employees to be covered (287.030.1(3)) | https://revisor.mo.gov/main/OneSection.aspx?section=287.030 | 2026-12-17 |
+| mo-wc-drug-test-presumption-conditions-287-120-6-4 | within 24 hours; within 14 calendar days (RSMo 287.120.6(4)) | https://revisor.mo.gov/main/OneSection.aspx?section=287.120 | 2026-12-18 |
 | mo-wc-elected-officials | Elected officials: generally covered; RSMo 287.020.1 defines "employee" to include persons serving "under any appointment or election" | https://revisor.mo.gov/main/OneSection.aspx?section=287.020 | 2026-12-17 |
 | mo-wc-employee-chooses-if-not-directed | employee may choose their own physician at any time, but at their own expense unless the | https://revisor.mo.gov/main/OneSection.aspx?section=287.140 | 2026-12-17 |
 | mo-wc-employee-notice-30-days | no later than **30 days** after the accident | https://revisor.mo.gov/main/OneSection.aspx?section=287.420 | 2026-12-17 |
@@ -491,14 +500,17 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-wc-mental-injury-287-120-8 | RSMo 287.120.8 | https://revisor.mo.gov/main/OneSection.aspx?section=287.120 | 2026-12-18 |
 | mo-wc-mileage | up to 250 miles each way (RSMo 287.140.1) | https://revisor.mo.gov/main/OneSection.aspx?section=287.140 | 2026-12-17 |
 | mo-wc-no-copays | No copays or deductibles for the employee | https://revisor.mo.gov/main/OneSection.aspx?section=287.140 | 2026-12-17 |
+| mo-wc-no-wage-credit-287-160-5 | The employer shall not be entitled to credit for wages | https://revisor.mo.gov/main/OneSection.aspx?section=287.160 | 2026-12-18 |
 | mo-wc-posting-287127 | give it in writing to employees who would not reasonably see the posting (Missouri, RSMo 287.127.1) | https://revisor.mo.gov/main/OneSection.aspx?section=287.127 | 2026-12-17 |
 | mo-wc-ppd-max-2026-27 | $678.18/week for injuries July 1, 2026 – June 30, 2027 | https://labor.mo.gov/sites/labor/files/media/pdf/2026/06/WC-110-AI.pdf | 2026-12-17 |
 | mo-wc-ppd-schedule | PPD benefits calculated as percentage of disability × weeks for that body part in the RSMo 287.190 schedule of losses (unscheduled injuries are rated against the body as a whole, max 400 weeks) × the PPD weekly rate (capped; maximum reset each July 1) | https://revisor.mo.gov/main/OneSection.aspx?section=287.190 | 2026-12-17 |
+| mo-wc-provider-change-order-287-140-2 | health, or recovery of the employee is endangered thereby | https://revisor.mo.gov/main/OneSection.aspx?section=287.140 | 2026-12-18 |
 | mo-wc-ptd-life | Weekly benefits from MMI for the employee's lifetime | https://revisor.mo.gov/main/OneSection.aspx?section=287.200 | 2026-12-17 |
 | mo-wc-ptsd-first-responder-287-067-9 | RSMo 287.067.9(1)(a) | https://revisor.mo.gov/main/OneSection.aspx?section=287.067 | 2026-12-18 |
 | mo-wc-ptsd-notice-287-067-9-2 | RSMo 287.067.9(2) | https://revisor.mo.gov/main/OneSection.aspx?section=287.067 | 2026-12-18 |
 | mo-wc-recreational-activity-forfeiture-287-120-7 | RSMo 287.120.7(1)-(3): "Where the employee's participation in a recreational activity or program is the prevailing cause of the injury, benefits or compensation otherwise payable under this chapter for death or disability shall be forfeited" | https://revisor.mo.gov/main/OneSection.aspx?section=287.120 | 2026-12-18 |
 | mo-wc-retro-14-days | if disability exceeds 14 days | https://revisor.mo.gov/main/OneSection.aspx?section=287.160 | 2026-12-17 |
+| mo-wc-safety-rule-reduction-287-120-5 | reduced at least twenty-five but not more than fifty percent | https://revisor.mo.gov/main/OneSection.aspx?section=287.120 | 2026-12-18 |
 | mo-wc-second-injury-fund | Second Injury Fund may pay part of PTD | https://revisor.mo.gov/main/OneSection.aspx?section=287.220 | 2026-12-17 |
 | mo-wc-self-insurance-approval | requires Division approval (RSMo 287.280.1) | https://revisor.mo.gov/main/OneSection.aspx?section=287.280 | 2026-12-17 |
 | mo-wc-sheehan-case-note | Sheehan v. Springfield Seed and Floral, 733 S.W.2d 795 (Mo. App.) (1987) | https://revisor.mo.gov/main/OneSection.aspx?section=287.140 | 2026-12-17 |
@@ -657,6 +669,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 |---|---|---|---|
 | 7k-public-safety-applies | FLSA § 7(k) thresholds apply | https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec207.htm | 2026-12-18 |
 | fema-allowable-costs-force-account-206-228 | (44 CFR 206.228(a)(2)(iii)) | https://www.govinfo.gov/content/pkg/CFR-2025-title44-vol1/xml/CFR-2025-title44-vol1-sec206-228.xml | 2026-12-18 |
+| fema-host-state-sheltering-206-202f1 | host-State exception (44 CFR 206.202(f)(1)) | https://www.govinfo.gov/link/cfr/44/206?sectionnum=202&year=mostrecent | 2026-12-18 |
 | fema-pa-grants | If the county receives FEMA Public Assistance grants after a federally declared disaster | https://www.govinfo.gov/content/pkg/CFR-2025-title44-vol1/xml/CFR-2025-title44-vol1-sec206-222.xml | 2026-12-18 |
 | flsa-hazard-premium-regular-rate-778-207b | include any hazard premium in the regular rate (29 CFR 778.207(b)) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec778-207.xml | 2026-12-18 |
 | flsa-no-emergency-exception | No FLSA exception for emergency conditions | https://www.dol.gov/agencies/whd/fact-sheets/72-flsa-disasters-recovery | 2026-12-18 |
