@@ -19,7 +19,9 @@ SKILL.md ("State, once") tells Claude to ask once which state the county is in, 
   (for a Kansas county, Missouri rules are labelled "Missouri only");
 - if no file exists, give the federal rule (FLSA, FMLA, ADA, Title VII and so on) and say
   "check your state's equivalent", labelling any Missouri or Kansas rule it mentions with its
-  state. It does not borrow another state's figures.
+  state. It does not borrow another state's figures. references/federal-baseline.md collects
+  the federal rules, each with what to look up in the state's own law; it is the federal floor
+  only, not a complete list.
 
 ## Required headings
 

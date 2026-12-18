@@ -16,7 +16,7 @@
 
 ## What this is
 
-This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 39 reference files and a states module (one file per state) that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
+This repository is a **[Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: a `SKILL.md` file plus 40 reference files and a states module (one file per state) that Claude loads when someone asks a county HR question. There is no app to install or run. The skill gives Claude:
 
 - Step-by-step Workday navigation paths for common HR transactions
 - Government-specific rules: civil service due process, MOUs and CBAs, position control, FLSA § 7(k), EEO-4, Weingarten rights
@@ -50,6 +50,7 @@ It is written for **county and local government** HR. Private employers can use 
 | Separation | `offboarding-separation`, `death-in-service` (checklist and family support when an employee dies in service) |
 | Compliance and records | `compliance`, `i9-everify` (Form I-9, E-Verify and a reverification tickler), `records-management`, `open-records-requests` |
 | State law (in [`states/`](states/)) | `missouri`, `kansas` |
+| Federal floor (any state) | `federal-baseline` (federal-only rules for a county in a state with no `states/` file, each with what to check in the state's own law; not complete) |
 | Public safety | `public-safety-hr`, `emergency-management-hr` |
 | Workday administration | `system-administration`, `implementation-optimization`, `vendor-hr-technology`, `change-management-adoption` |
 | Leadership and planning | `hr-director-playbook`, `workforce-planning`, `hr-kpi-baseline`, `report-catalog` (field specs, PII flags and small-cell rules for every standing report and KPI source), `learning-development`, `hr-communications` |
@@ -58,7 +59,7 @@ It is written for **county and local government** HR. Private employers can use 
 
 [`templates/`](templates/) holds sixteen letter, notice, memo and worksheet drafts (interview invitation, conditional offer, accommodation meeting invitation, separation benefits information, a Missouri family information letter after an employee's death, five Missouri Sunshine Law records-request letters: acknowledgment, further delay, cost estimate, fulfilled and partially closed, four board agenda memos for a new position, a reclassification, a new classification and a pay plan amendment, an internal reclassification analysis memo, and an internal pay placement worksheet). Each is a draft for HR or counsel review, not legal advice; see [`templates/README.md`](templates/README.md). [`templates/kpi-dictionary.csv`](templates/kpi-dictionary.csv) is a KPI dictionary: one row per KPI id (`KPI-01` to `KPI-27`) with numerator, denominator, exclusions, owner and version, and targets left blank for the county to set. [`templates/job-aids/`](templates/job-aids/) holds seven printable one-page job aids: manager time-off and timesheet approval (desktop and mobile), starting a requisition, a new hire's first day, HR FMLA intake, a Missouri supervisor injury quick card and a manager separation checklist.
 
-The reference files are in [`references/`](references/). State law is in [`states/`](states/), one file per state (`states/missouri.md`, `states/kansas.md`), each with the same required headings: minimum wage, final pay, public records clock, retention source, civil-rights agency and deadline, OSHA State Plan status, bargaining law, POST agency and hotlines. Claude asks once which state the county is in and loads that state's file; for a state with no file it gives the federal rule and says to check your state's equivalent. [`states/README.md`](states/README.md) explains how to add a state, starting from [`states/_template.md`](states/_template.md). [`SKILL.md`](SKILL.md) has the full directory and tells Claude when to load each one.
+The reference files are in [`references/`](references/). State law is in [`states/`](states/), one file per state (`states/missouri.md`, `states/kansas.md`), each with the same required headings: minimum wage, final pay, public records clock, retention source, civil-rights agency and deadline, OSHA State Plan status, bargaining law, POST agency and hotlines. Claude asks once which state the county is in and loads that state's file; for a state with no file it gives the federal rule from [`references/federal-baseline.md`](references/federal-baseline.md) and says to check your state's equivalent. [`states/README.md`](states/README.md) explains how to add a state, starting from [`states/_template.md`](states/_template.md). [`SKILL.md`](SKILL.md) has the full directory and tells Claude when to load each one.
 
 ## Example prompts
 
