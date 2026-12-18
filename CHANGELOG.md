@@ -42,6 +42,78 @@ see when a rule or figure changed. Dates are when the change was made in this re
   now point to the onboarding spec and test plan.
 - **Evals:** two new cases (73, 74) for the configuration spec and the test plan.
 
+### Jurisdiction on every fact (backlog #76)
+- Every fact in `facts/ledger.json` now has a `jurisdiction`, right after `source`: `US`, `MO`
+  or `practice`. The allowed values, and the rule for choosing each, are in the ledger's new
+  top-level `jurisdictions` object, next to `cycles`. Backfilled from the source host, then
+  checked claim by claim: 279 `MO`, 262 `US`, 14 `practice` (555 facts, including the 28 from the
+  second Missouri answer audit). 18 facts differ from their host's
+  default (for example `mo-no-osha-state-plan` is sourced on osha.gov but states a Missouri
+  fact, and the 988 Lifeline facts are `US` because federal law sets the number; the county
+  policy on EEO-4 observation, the common 12/90/12 ACA look-back setup and the 6-year COBRA
+  notice retention are `practice` because they are recommendations, not a federal rule).
+- `scripts/check-facts.mjs` fails on a fact with no `jurisdiction` or one the ledger does not
+  define, and on a `jurisdictions` object that is empty, not an object, or has a key without an
+  `about`. Like `cycles`, the rule applies only when the ledger defines `jurisdictions`, so the
+  shared script can be synced into a sibling repo before that repo backfills the field; this
+  repo's tests assert that its ledger defines them. Unit tests cover missing, unknown and
+  valid values and the opt-in.
+- New `scripts/test/mo-fact-labels.test.mjs`: every match string of an `MO` fact must sit on a
+  line that `check-mo-labels.mjs` counts as labelled Missouri (same line or paragraph, table
+  row or header, or a heading above). It reuses the lint's logic through the new
+  `labelledLines` export. Two `MO` facts had match strings that also hit federal text, so
+  they now anchor on Missouri wording: `sunshine-3-business-day-response` drops the generic
+  "within 3 business days" (which also matched Form I-9 deadlines) for the Missouri Sunshine KPI
+  row, and `mhra-180-day-filing` drops the federal EEOC charge row (still anchored by the US fact
+  `eeoc-charge-180-300-days`). The test can list a known exception, with a reason and the
+  source lines it covers, but the list is empty.
+- Two lines now say Missouri: the Sunshine KPI row in compliance.md and the Form I-9 note
+  under Missouri electronic records in records-management.md.
+- CONTRIBUTING.md rule 11 documents the field and the rule for choosing a value.
+
+### Missouri answer audit, round 2
+22 more Missouri county HR questions (Q23–Q44) were run the same way as round 1: answered from
+the skill alone, then each answer was checked against primary sources (revisor.mo.gov, including
+the Missouri Constitution; labor.mo.gov; govinfo; DOL), and the findings were re-checked
+independently. No answer stated wrong law. Six answers missed a rule the user needed, and these
+gaps are now filled:
+- **References (missouri-specific.md):** Missouri RSMo 290.152 reaches political subdivisions.
+  A written reply to a written request from a prospective employer must be copied to the
+  employee, and the employer is immune unless the reply was knowingly false or made with
+  reckless disregard for the truth.
+- **Medical marijuana (missouri-specific.md, public-safety-hr.md):** Missouri Constitution
+  art. XIV, §1.7 employment protections and their limits (on-premises or on-duty use, safety
+  positions, the federal-benefit exception). For CDL drivers, the federal rule that an MRO does
+  not verify a test as negative because of a state medical marijuana recommendation
+  (49 CFR 40.151(e)).
+- **Firearms (missouri-specific.md):** a county may restrict concealed carry in buildings it
+  owns, leases or controls (RSMo 571.107.1(6)), with signs at the entrance and no criminal
+  penalty. Vehicles in county lots are a question for the county counselor.
+- **Holidays (missouri-specific.md):** the RSMo 9.010 list, including the Sunday-to-Monday rule.
+  The county's schedule and MOUs set the Workday calendar.
+- **Payroll cards and pay frequency:** Regulation E bars requiring an account at a particular
+  institution as a condition of employment (12 CFR 1005.10(e)(2)). Missouri RSMo 290.080
+  (semimonthly pay) is named, and whether it reaches a county is a question for counsel.
+- **Deputy dismissal (public-safety-hr.md):** the RSMo 57.275 written-grounds and hearing
+  procedure (request within three working days; the sheriff decides), with the RSMo 57.015
+  definitions.
+
+Smaller additions:
+- nepotism (Mo. Const. art. VII, §6) and elected-officer pay during a term (art. VII, §13;
+  RSMo 50.333)
+- the Hatch Act remedy and exceptions, and the Missouri rule against spending public funds on
+  candidates
+- the pumping-break pay rule and the small-employer limit
+- Missouri tobacco law
+- no state break law, plus the federal hours-worked rules for breaks
+- CDL post-positive steps (49 CFR 382 and Part 40)
+- the ADEA waiver elements
+- ADA Title II employment coverage for counties of any size (28 CFR 35.140)
+
+The audit added 28 new ledger facts (555 pass) and 22 new eval cases.
+
+## 2026-12-18 — Missouri answer audit, round 1 (PR #34)
+
 ### Missouri answer audit
 22 realistic Missouri county HR questions were answered from the skill's own files, then each
 answer was checked against primary sources (revisor.mo.gov, labor.mo.gov, Missouri DSS, govinfo,
@@ -73,7 +145,7 @@ missed a critical rule and about 9 were incomplete; the skill text behind each g
 - 21 new ledger facts (468 pass) and 21 new eval cases in `evals/cases.json`, one for each audited
   question except Q20 (E-Verify), which the existing `e-verify-county` case covers.
 
-## 2026-12-18 — Merged to main: #26–#33 (bargaining range, death-in-service, I-9/E-Verify, [VERIFY] answer guidance, board memos, retention basis, leave triage, federal citations)
+## 2026-12-18 — Merged to main: #26–#33 and #35–#37 (evals, reclassification, pay placement, bargaining range, death-in-service, I-9/E-Verify, [VERIFY] answer guidance, board memos, retention basis, leave triage, federal citations)
 
 ### Non-Missouri and multi-turn evals (backlog #65)
 No reference file or SKILL.md rule changed, and no figure or citation was added: the new evals reuse rules already in SKILL.md and the references, and the unledgered baseline did not grow.
