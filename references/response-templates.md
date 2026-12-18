@@ -149,6 +149,8 @@ Rules:
 - For anything that leaves HR (a board slide, a vendor file), prefer aggregate counts and
   drop ID columns (references/privacy-and-redaction.md).
 - Suggest an existing delivered report before a custom one.
+- If the report is one of the standing reports in references/report-catalog.md (`RPT-xx`) or
+  feeds a KPI (`KPI-xx`), answer from that spec and name the id; don't write a second spec.
 
 ---
 

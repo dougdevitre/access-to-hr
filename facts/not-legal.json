@@ -70,8 +70,8 @@
     {
       "file": "references/hr-director-playbook.md",
       "token": "90 days",
-      "count": 3,
-      "reason": "Planning horizon (a new director's first 90 days; certifications expiring in 90 days report), not a legal deadline."
+      "count": 2,
+      "reason": "Planning horizon (a new director's first 90 days), not a legal deadline."
     },
     {
       "file": "references/hr-director-playbook.md",
@@ -153,12 +153,6 @@
     },
     {
       "file": "references/learning-development.md",
-      "token": "90 days",
-      "count": 1,
-      "reason": "Report window (certifications expiring in the next 90 days), not a legal deadline."
-    },
-    {
-      "file": "references/learning-development.md",
       "token": "6 months",
       "count": 1,
       "reason": "KPI target or report window set by the county, not a legal deadline. (new supervisors finish the core program within 6 months)"
@@ -234,12 +228,6 @@
       "token": "30 days",
       "count": 1,
       "reason": "KPI target: psychological clearance turnaround under 30 days from the conditional offer. Not a legal deadline."
-    },
-    {
-      "file": "references/seasonal-temp-workforce.md",
-      "token": "90 days",
-      "count": 1,
-      "reason": "Report window: a report of workers whose end dates fall in the next 30/60/90 days. Not a legal deadline."
     },
     {
       "file": "references/workers-compensation.md",

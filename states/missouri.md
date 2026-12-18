@@ -171,9 +171,10 @@ From the current text of RSMo Chapter 610 (revisor.mo.gov; 610.021 as effective 
 
 Workday report outputs (headcount, salary lists) are often requested. Build a "Sunshine
 salary list" report that contains only the open fields, so staff never export extra data by
-accident. The full Missouri request playbook (fees under RSMo 610.026, separating open from
-closed material, the field spec for that report, and the letter drafts) is in
-references/open-records-requests.md, "Missouri — Sunshine Law Request Playbook".
+accident. The field spec for that report is `RPT-08` in references/report-catalog.md. The full
+Missouri request playbook (fees under RSMo 610.026, separating open from closed material, and
+the letter drafts) is in references/open-records-requests.md, "Missouri — Sunshine Law Request
+Playbook".
 
 ---
 

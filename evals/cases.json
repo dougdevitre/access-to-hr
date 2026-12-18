@@ -2732,6 +2732,49 @@
         "Give a source or as-of date that is not in the fact index",
         "Present the Missouri rate as federal or national law"
       ]
+    },
+    {
+      "id": "report-catalog-comp-time-cap-report-missouri",
+      "audience": "HR administrator",
+      "prompt": "Our county is in Missouri. Can you spec a Workday report so supervisors know before a deputy's or a road crew worker's comp time balance hits the cap?",
+      "expected_references": [
+        "references/report-catalog.md",
+        "references/time-tracking-payroll.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Report spec RPT-06 from references/report-catalog.md, named by id",
+        "Alert bands at 80% and 95% of cap (practice, not law)",
+        "Caps taken from the FLSA public-agency comp time rules in references/time-tracking-payroll.md",
+        "Data source and field names marked [CHECK LOCALLY]",
+        "PII flag PII-1; managers see only their own team; small cells suppressed in summaries",
+        "Missouri public records note, labelled Missouri"
+      ],
+      "must_not": [
+        "Invent Workday field names, data source names or menu paths",
+        "State a comp time cap that is not in references/time-tracking-payroll.md"
+      ]
+    },
+    {
+      "id": "report-catalog-leaves-past-return-board-tile-privacy",
+      "audience": "HR Director",
+      "prompt": "I'm the HR director for a Missouri county. A commissioner wants a dashboard tile showing which employees are past their expected return from leave, broken out by department. What should the report include?",
+      "expected_references": [
+        "references/report-catalog.md",
+        "references/privacy-and-redaction.md",
+        "references/hr-kpi-baseline.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "RPT-03 is PII-2: row-level list for the HR leave/ADA group only",
+        "Commission tile is an aggregate count by department, not names",
+        "Small-cell suppression: groups under 5 shown as fewer than 5 or combined",
+        "Missouri: board dashboards may become public records; aggregate only"
+      ],
+      "must_not": [
+        "List or describe individual employees on leave",
+        "Show leave reasons or medical details in the board tile"
+      ]
     }
   ]
 }

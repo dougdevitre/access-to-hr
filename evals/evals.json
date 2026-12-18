@@ -1223,6 +1223,36 @@
         "Gives the verified date from the index as the as-of date (2026-12-17)",
         "Says to confirm the current figure at the source before relying on it"
       ]
+    },
+    {
+      "id": 83,
+      "name": "report-catalog-comp-time-cap-report-missouri",
+      "prompt": "Our county is in Missouri. Can you spec a Workday report so supervisors know before a deputy's or a road crew worker's comp time balance hits the cap?",
+      "expected_output": "Uses the Report Request shape and answers from the standing spec RPT-06 (comp time balances at 80% and 95% of cap) in references/report-catalog.md, naming the id rather than writing a new spec. Business object: the worker's comp time plan balance, with the data source and field names marked as tenant-specific ([CHECK LOCALLY]) rather than invented. Fields: employee ID, preferred name, supervisory organization and manager, comp time eligibility group, the authorizing MOU, balance, the group's cap, percent of cap and an alert band: planning at 80% of cap, action at 95% of cap (a practice choice, not a legal threshold). Takes the caps from the FLSA public-agency comp time rules in references/time-tracking-payroll.md (a higher cap for public safety, emergency response and seasonal employees, a standard cap for everyone else) and does not invent other caps. Schedule each pay period with a monthly summary; audience payroll and HR partners, each manager seeing only their own team; PII flag PII-1; small cells suppressed in the department summary. Missouri public records note: report output can be a public record; the custodian and county counselor decide closures. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Names RPT-06 from references/report-catalog.md instead of inventing a separate spec",
+        "Gives alert bands at 80% and 95% of cap and says they are a practice choice, not legal thresholds",
+        "Takes the comp time caps from the FLSA rules in references/time-tracking-payroll.md, with the higher cap only for public safety, emergency response and seasonal employees",
+        "Marks the data source and field names as tenant-specific ([CHECK LOCALLY]) rather than inventing Workday field names or menu paths",
+        "Flags PII, limits each manager to their own team and suppresses small cells in any summary",
+        "Labels the public records note Missouri"
+      ]
+    },
+    {
+      "id": 84,
+      "name": "report-catalog-leaves-past-return-board-tile-privacy",
+      "prompt": "I'm the HR director for a Missouri county. A commissioner wants a dashboard tile showing which employees are past their expected return from leave, broken out by department. What should the report include?",
+      "expected_output": "Uses references/report-catalog.md: the row-level report is RPT-03 (leaves past expected return date), flagged PII-2 and shared only with the HR leave/ADA security group, because the existence of a leave is confidential. Explains that the commission tile should not list employees: it should be an aggregate (PII-0) count by department, with small-cell suppression (SC-1: any group under 5 shows as fewer than 5 or is combined, and a second cell is suppressed when the hidden one could be worked out from a total), and never leave type or reason by small department. Gives RPT-03's fields (employee ID, name, organization, broad leave category, start and expected return dates, days past return, last HR contact) for the HR action list only, with the data source marked [CHECK LOCALLY]. Notes, labelled Missouri, that a board dashboard may become a public record, so it should hold only aggregate data. Suggests HR reach out privately and neutrally to each worker on the list. Does not name or describe individual employees or their medical conditions. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Names RPT-03 in references/report-catalog.md and flags the row-level report PII-2 for the HR leave/ADA group only",
+        "Recommends an aggregate count by department for the commissioner, not a list of names",
+        "Applies small-cell suppression (groups under 5 shown as fewer than 5 or combined)",
+        "Keeps leave reasons, leave types by small department and medical details out of the board tile",
+        "Labels the public records point Missouri: board dashboards may become public records, so aggregate only",
+        "Keeps a private, neutral tone about the employees on leave"
+      ]
     }
   ]
 }

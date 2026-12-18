@@ -34,6 +34,10 @@ budget cycle, because every position change runs through position control.
 | Time to fill by job family | Recruiting report |
 | Internal bench | Employees in feeder jobs with required certifications |
 
+KPI ids for these measures (for example `KPI-01` headcount, `KPI-07` retirement eligibility)
+are in references/hr-kpi-baseline.md; their source specs and small-cell rule are in
+references/report-catalog.md.
+
 **Privacy:** report age and retirement eligibility in aggregate. Never use age or retirement
 eligibility to make an individual employment decision — that creates age discrimination risk
 (ADEA applies to counties regardless of size).

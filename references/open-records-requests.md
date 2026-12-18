@@ -87,7 +87,8 @@ Security numbers, birth dates, home addresses, medical leave reasons, benefit el
 dependents, background checks and performance ratings.
 
 - Don't run a bulk export and then try to redact it. Build a report with only the fields the
-  request covers (references/privacy-and-redaction.md, "Sharing Workday Output Safely").
+  request covers (references/privacy-and-redaction.md, "Sharing Workday Output Safely"). Each
+  standing report's fields and PII flag are in references/report-catalog.md.
 - Ask which records the requester actually wants, and offer the common ones (a salary list,
   headcounts, an organization chart).
 - If a public records law requires a body to give records in a requested format where that
@@ -340,32 +341,18 @@ Log the date the clarification request was sent. The same paragraph can be added
 ### Missouri — "Sunshine Salary List" Workday Report
 
 A standing report with only the four fields RSMo 610.021(13) keeps open, so staff never export
-extra data by accident (Missouri). Build it once; have the county counselor approve the field
-list.
+extra data by accident (Missouri). Report spec: `RPT-08` (Missouri Sunshine Salary List) in
+references/report-catalog.md: data source, the four columns, the never-add list, prompts,
+filters and the custodian-only security group.
 
-| Setting | Specification |
-|---|---|
-| Report name | Sunshine Salary List (Missouri) |
-| Report type | Advanced custom report (Reports > Create Custom Report; standard HCM, your tenant may differ) |
-| Data source | All active workers as of an effective date (for example the delivered "All Active and Terminated Workers" source filtered to active). Former employees only if the counselor says they are in scope |
-| Prompts | As-of date (required); Organization or department (optional) |
-| Filters | Officers and employees, including elected and appointed officials (RSMo 610.021(13) covers "officers and employees"), as the counselor directs; exclude contingent workers unless the counselor says they are covered |
-| Output | Spreadsheet, sorted by department then position |
-| Security | Shared only with the custodian of records security group (and the HRIS administrators who maintain it); not shared with all users; not scheduled to a distribution list |
+Process (Missouri):
 
-Fields, and only these:
-
-| Column | Workday source (typical) | Notes |
-|---|---|---|
-| Name | Worker's legal name (or the name used in county records) | [CHECK LOCALLY: legal or preferred name; follow the counselor's direction] |
-| Position | Business title or position title | Not the position ID or job profile code |
-| Salary | Annual base pay (for hourly staff, the hourly rate and scheduled hours, or an annualized figure, as the counselor directs) | [CHECK LOCALLY: whether "salary" for a given request means the base rate, or actual pay including overtime; the counselor decides] |
-| Length of service | A calculated field: years and months from the continuous service date (or hire date) to the as-of date | Releasing the underlying hire date is a separate counselor decision |
-
-Never add: employee ID, SSN, birth date or age, home address, personal contact details, sex,
-race or ethnicity, leave or medical data, benefit elections, dependents, performance ratings,
-discipline, or bank details. If a request asks for anything beyond the four fields, treat it as
-a separate request and run the full workflow above.
+1. Build `RPT-08` once from the catalog spec; have the county counselor approve the field list.
+2. On a request for salary information, run it for the as-of date the request needs and check
+   the output against the four columns before release.
+3. If a request asks for anything beyond the four fields, treat it as a separate request and
+   run the full workflow above.
+4. Log the run with the request in the production log.
 
 ### Missouri — When a Suit Is Filed
 

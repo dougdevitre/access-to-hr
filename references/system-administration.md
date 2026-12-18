@@ -30,7 +30,7 @@ role-based groups (which follow the organization) over user-based groups (which 
 
 ## Monthly Security Audit
 
-1. **Terminated users with active accounts:** Reports > Security > Security Group Assignments, filtered to terminated workers — target 0
+1. **Terminated users with active accounts:** Reports > Security > Security Group Assignments, filtered to terminated workers — target 0. Report spec: `RPT-07` in references/report-catalog.md
 2. **User-based security groups:** list every member; confirm each still needs access
 3. **Admin-level groups:** list members; confirm with HR Director and IT
 4. **Role assignments for vacant positions:** reassign or remove

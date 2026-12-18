@@ -53,6 +53,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Topic | Reference File |
 |---|---|
 | HR KPIs, metrics, and dashboards | references/hr-kpi-baseline.md |
+| Report catalog: field specs, prompts, schedule, audience, PII flag and small-cell rule for every standing report (`RPT-xx`) and KPI source (`KPI-xx`) | references/report-catalog.md |
 | Onboarding | references/onboarding.md |
 | Recruiting and position management | references/recruiting.md |
 | Job classification and reclassification | references/job-classification.md |
@@ -112,7 +113,8 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
    - Optimization → goal + quick wins + KPIs + bigger moves + next step
    - Compliance → short answer + the rule (educational) + risk + what to do now + source
    - Report request → report + data source + fields + filters + PII flag + public records
-     note (Sunshine Law only if the county is in Missouri) + next step
+     note (Sunshine Law only if the county is in Missouri) + next step; for a standing report
+     or a KPI source, use its spec in references/report-catalog.md and name its id
    - Troubleshooting → likely cause + checks + fix + escalation
    - Draft a letter or notice → about this draft (purpose, who signs, records category) + the
      draft from templates/ with [PLACEHOLDER] fields only and the "Draft for HR or counsel

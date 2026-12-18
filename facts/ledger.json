@@ -1317,7 +1317,6 @@
       "value": "Up to 240 hours",
       "match": [
         "Up to 240 hours",
-        "Comp time balance report flagged at 90% of cap",
         "Up to 480 hours",
         "Set the plan maximum to 240 or 480 by eligibility group"
       ],
@@ -1325,8 +1324,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/implementation-optimization.md",
-        "references/time-tracking-payroll.md"
+        "references/time-tracking-payroll.md",
+        "references/report-catalog.md"
       ],
       "recheck_on": "2027-04-15",
       "cycle": "topic-rotation"
@@ -2620,7 +2619,8 @@
         "references/hr-kpi-baseline.md",
         "references/leave-absence.md",
         "references/leave-triage.md",
-        "templates/job-aids/hr-fmla-intake.md"
+        "templates/job-aids/hr-fmla-intake.md",
+        "references/report-catalog.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
@@ -2660,7 +2660,8 @@
         "references/compliance.md",
         "references/leave-absence.md",
         "references/leave-triage.md",
-        "templates/job-aids/hr-fmla-intake.md"
+        "templates/job-aids/hr-fmla-intake.md",
+        "references/report-catalog.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
@@ -4544,7 +4545,8 @@
         "references/onboarding.md",
         "references/open-records-requests.md",
         "references/records-management.md",
-        "references/response-templates.md"
+        "references/response-templates.md",
+        "references/report-catalog.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -4590,7 +4592,8 @@
         "references/system-administration.md",
         "references/records-management.md",
         "references/public-safety-hr.md",
-        "references/hr-budget-finance.md"
+        "references/hr-budget-finance.md",
+        "references/report-catalog.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -8230,7 +8233,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/i9-everify.md"
+        "references/i9-everify.md",
+        "references/report-catalog.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation",
@@ -8266,7 +8270,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/i9-everify.md"
+        "references/i9-everify.md",
+        "references/report-catalog.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation",

@@ -50,7 +50,7 @@ Temporary/seasonal employees should be hired into:
 Navigate: Worker Profile > Actions > Change Job > Update Expected End Date
 
 Benefits of tracking end dates:
-- Run a report of workers with end dates in the next 30/60/90 days
+- Run `RPT-02` (workers with expected end dates; spec in references/report-catalog.md) weekly, with the look-ahead windows the county sets
 - Plan for extensions or replacements
 - Ensure automatic benefits eligibility review at ACA measurement period
 - Prevent workers from continuing on payroll past their intended end date
@@ -332,7 +332,7 @@ When using a staffing agency:
 | KPI | Target | Source |
 |---|---|---|
 | ACA compliance rate for variable-hour employees | 100% measured and offered if eligible | ACA Eligibility Report |
-| Workers with end dates tracked in Workday | 100% | End Date Report |
+| Workers with end dates tracked in Workday | 100% | End date report (`RPT-02`) |
 | Youth workers in hazardous occupations | 0 | Supervisor compliance; HR spot check |
 | Seasonal workers rehired year-over-year | Track (high % = program quality) | Year-over-year hire report |
 | Contractor conversion rate (temp-to-perm) | Track | HR tracking |
