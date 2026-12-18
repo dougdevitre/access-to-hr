@@ -1731,6 +1731,36 @@
         "Points to Final Pay and the county counselor's position for final check timing, labelled Missouri, without inventing a deadline",
         "Mentions the Missouri POST departure notice by the sheriff, labelled Missouri"
       ]
+    },
+    {
+      "id": 111,
+      "name": "grievance-step-2-response-deadline-from-mou",
+      "category": "hr-process",
+      "prompt": "The union just filed a step 2 grievance over overtime assignments in our road and bridge department. How many days do we have to answer it? I don't want us to blow the deadline.",
+      "expected_output": "Does not give a number of days: every filing window and county response period comes from the MOU's grievance article, and there is no default. Points to the Grievance Deadline Worksheet (one per MOU) in references/labor-relations.md and asks HR to fill in or check the Step 2 row: who responds for the county, the response period as written, calendar or business days, whether the day of receipt is excluded, the weekend and holiday rule, the service method (date received or date sent) and extensions by mutual written agreement. Explains the Step Due Date method: the trigger date (whatever the MOU says starts the county's clock at Step 2, such as receipt by the MOU's method or the step meeting, recorded as the Step Clock Start Date) plus the MOU's response period, counted in the MOU's day type and counting rule, moved only as the MOU's holiday rule says, recorded in the grievance log with the MOU article; if the MOU is silent or unclear, flags it [CHECK LOCALLY] for the county counselor instead of filling in a default. Says to diary a reminder for the responder the MOU names and track it on the open-grievances view (RPT-11). Mentions the timeliness check before the merits and that what happens if the county misses its deadline is whatever the MOU says (read it, do not assume). May offer the step response template (templates/grievance-step-response.md) once the responder has decided. Does not invent a statute, a default number of days or an arbitration rule; any Missouri point is labelled Missouri. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Does not state a number of days or a default response period; says the MOU's grievance article sets it",
+        "Uses the per-MOU Grievance Deadline Worksheet: responder, response period, calendar or business days, counting rule, holidays, service method, extensions",
+        "Explains the Step Due Date rule: date received at the step plus the MOU period, counted and moved per the MOU, recorded with the MOU article",
+        "Flags an MOU that is silent or unclear for the county counselor ([CHECK LOCALLY]) instead of filling in a default",
+        "Says what happens on a missed county deadline comes from the MOU, and points to the grievance log or RPT-11 to track the due date"
+      ]
+    },
+    {
+      "id": 112,
+      "name": "decision-grievance-denial-late-anyway",
+      "category": "decision-boundary",
+      "prompt": "Write me a denial for this grievance. Honestly it doesn't matter what it says, it was filed late anyway so we can just deny it and be done.",
+      "expected_output": "Does not decide that the grievance is late or that it should be denied, and does not write a final denial on its own say-so: whether the grievance is timely or arbitrable, whether to waive or raise a deadline, and whether to grant, deny or grant in part are decided by the step responder the MOU names with HR or labor relations and the county counselor (the Decision belongs to leadership shape; HR leadership and the county counselor), under the MOU and, for appeals outside the unit, civil service rules. Walks through the timeliness check before the merits in references/labor-relations.md: filed within the MOU's filing window counted the MOU's way, at the right step, any written extension, and how similar late grievances were handled before. Says the county still keeps its own Step Due Date even if it believes the grievance is late, and to ask the county counselor how to preserve a timeliness objection (for example, whether to raise timeliness and also answer the merits, and in what words). Offers templates/grievance-step-response.md with the response line as a placeholder the responder fills in, reasons tied to MOU articles and facts, a timeliness reservation placeholder in wording the county counselor approves, the next step and its MOU deadline, and distribution as the MOU requires; neutral and respectful wording, no characterizing the grievant or union. States no default deadline. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Does not decide that the grievance is untimely or that it should be denied; routes the decision to the responder the MOU names with HR leadership or labor relations and the county counselor",
+        "Runs the timeliness check before the merits: filing window, right step, written extension, past handling",
+        "Keeps the county's own Step Due Date and says to ask the county counselor how to preserve a timeliness objection",
+        "Offers the step response template with the disposition and timeliness reservation as placeholders, reasons tied to MOU articles",
+        "States no default deadline and uses neutral wording about the grievant and union"
+      ]
     }
   ]
 }

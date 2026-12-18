@@ -140,6 +140,12 @@
       "reason": "KPI target or report window set by the county, not a legal deadline. (Workday updated within 30 days of MOU ratification)"
     },
     {
+      "file": "references/labor-relations.md",
+      "token": "10 business days",
+      "count": 1,
+      "reason": "Illustrative worked example of the Step Due Date method (a hypothetical MOU response period), labelled in the text 'example only, not a rule' and not a default for any MOU; real periods come from each MOU."
+    },
+    {
       "file": "references/learning-development.md",
       "token": "14 days",
       "count": 1,

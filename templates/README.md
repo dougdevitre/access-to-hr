@@ -109,6 +109,7 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/discipline-pre-disciplinary-notice.md` | discipline | No |
 | `templates/discipline-written-reprimand.md` | discipline | No |
 | `templates/discipline-suspension-notice.md` | discipline | No |
+| `templates/grievance-step-response.md` | routine | No |
 
 The two separation letters added with the checklists by separation type in
 references/offboarding-separation.md ("Separation Checklists by Type") carry out a separation
@@ -273,6 +274,19 @@ repeats the ledgered FLSA rule for unpaid suspensions of exempt employees and se
 check to payroll and the county counselor; the other two state no legal figure or citation
 number; they name *Loudermill* and *Garrity* only by pointing to the reference files.
 All three are filed in the Disciplinary category.
+
+`templates/grievance-step-response.md` is the county's written answer at one step of an MOU
+grievance procedure, behind "Step Response Letter" in references/labor-relations.md. Its
+"Before it is sent" table records the date received at the step, the Step Due Date computed by
+"Computing the Step Due Date", any written extension, the timeliness check ("Timeliness Check
+Before the Merits") and who responds, all from the Grievance Deadline Worksheet for that MOU.
+**The response (granted, denied or granted in part), any remedy and any timeliness or
+arbitrability position are chosen by the responder the MOU names with HR or labor relations
+and the county counselor;** the template never decides them, and the timeliness reservation is
+a placeholder for wording the county counselor approves. It states no day count: every window
+and response period comes from the MOU. It carries the counsel-review line even though it is
+routine and is filed as Confidential — Investigation, the closest restricted category, in the
+grievance file kept apart from the personnel file.
 
 ## KPI dictionary (data template)
 

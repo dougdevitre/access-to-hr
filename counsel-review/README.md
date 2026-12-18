@@ -16,21 +16,21 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-239 items.
+243 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
-| OPEN QUESTION | 74 | County counselor |
+| OPEN QUESTION | 76 | County counselor |
 | VERIFY | 36 | Counsel or HR (source check) |
-| CHECK LOCALLY | 129 | County HR / policy owner |
+| CHECK LOCALLY | 131 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
-| Missouri (MO) | 50 | 11 | 0 | 61 |
+| Missouri (MO) | 51 | 11 | 0 | 62 |
 | Federal (US) | 5 | 9 | 0 | 14 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 129 | 129 |
-| Jurisdiction unclear | 18 | 5 | 0 | 23 |
+| County policy | 0 | 0 | 131 | 131 |
+| Jurisdiction unclear | 19 | 5 | 0 | 24 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
@@ -46,7 +46,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/hr-kpi-baseline.md](../references/hr-kpi-baseline.md) | 0 | 0 | 7 | 7 |
 | [references/i9-everify.md](../references/i9-everify.md) | 1 | 5 | 4 | 10 |
 | [references/job-classification.md](../references/job-classification.md) | 0 | 1 | 1 | 2 |
-| [references/labor-relations.md](../references/labor-relations.md) | 3 | 0 | 0 | 3 |
+| [references/labor-relations.md](../references/labor-relations.md) | 4 | 0 | 2 | 6 |
 | [references/lagers-reporting-retirement.md](../references/lagers-reporting-retirement.md) | 0 | 0 | 15 | 15 |
 | [references/leave-absence.md](../references/leave-absence.md) | 0 | 0 | 2 | 2 |
 | [references/leave-triage.md](../references/leave-triage.md) | 2 | 0 | 8 | 10 |
@@ -77,6 +77,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [templates/discipline-pre-disciplinary-notice.md](../templates/discipline-pre-disciplinary-notice.md) | 2 | 0 | 1 | 3 |
 | [templates/discipline-suspension-notice.md](../templates/discipline-suspension-notice.md) | 1 | 0 | 0 | 1 |
 | [templates/discipline-written-reprimand.md](../templates/discipline-written-reprimand.md) | 1 | 0 | 0 | 1 |
+| [templates/grievance-step-response.md](../templates/grievance-step-response.md) | 1 | 0 | 0 | 1 |
 | [templates/investigation-interview-outlines.md](../templates/investigation-interview-outlines.md) | 1 | 0 | 0 | 1 |
 | [templates/investigation-plan.md](../templates/investigation-plan.md) | 1 | 0 | 0 | 1 |
 | [templates/litigation-hold-notice.md](../templates/litigation-hold-notice.md) | 5 | 0 | 3 | 8 |
@@ -101,8 +102,8 @@ and is not listed. Sentences each phrase matched (a sentence can match more than
 | does not say (expressly) whether / does not expressly address | 6 |
 | open (legal) question | 0 |
 | (county) counselor decides / counsel decides | 24 |
-| the county counselor's call / position / view | 14 |
-| ask (or confirm with) the county counselor whether | 7 |
+| the county counselor's call / position / view | 15 |
+| ask (or confirm with) the county counselor whether | 8 |
 | a question (questions) for the county counselor / county counsel | 20 |
 
 ## Recommended review order
@@ -140,9 +141,9 @@ items.csv is sorted in this order.
 
 ## Items
 
-### OPEN QUESTION (74)
+### OPEN QUESTION (76)
 
-#### OPEN QUESTION — Missouri (MO) (50)
+#### OPEN QUESTION — Missouri (MO) (51)
 
 **Board memo reclassification — Notes for HR**
 
@@ -180,13 +181,17 @@ items.csv is sorted in this order.
 
 - `Q-8c42f7328b` [references/labor-relations.md:39](../references/labor-relations.md#L39) — What, if anything, the 2023 amendment means for the voided 2018 sections is not settled in the sources read here.
 
+**Labor relations — Grievance Deadline Worksheet (One per MOU)**
+
+- `Q-5480f0f12a` [references/labor-relations.md:198](../references/labor-relations.md#L198) — Ask the county counselor whether any other rule applies to a particular unit.
+
 **Labor relations — Topics Commonly Covered in MOUs**
 
 - `Q-6b05e28121` [references/labor-relations.md:57](../references/labor-relations.md#L57) — Which topics the county must discuss is a question for the county counselor; MOUs commonly cover:
 
 **Labor relations — Weingarten Rights — Supervisor Quick Reference Card**
 
-- `Q-6494f55e64` [references/labor-relations.md:258](../references/labor-relations.md#L258) — If a request the MOU, policy or Missouri law grants is denied: expect a grievance or contract claim (not an NLRB unfair labor practice, since counties are outside the NLRA), and ask the county counselor whether the interview results can still be used in discipline.
+- `Q-6494f55e64` [references/labor-relations.md:368](../references/labor-relations.md#L368) — If a request the MOU, policy or Missouri law grants is denied: expect a grievance or contract claim (not an NLRB unfair labor practice, since counties are outside the NLRA), and ask the county counselor whether the interview results can still be used in discipline.
 
 **Leave triage — Missouri Only: Other Statutory Leaves**
 
@@ -333,7 +338,7 @@ items.csv is sorted in this order.
 
 - `Q-e5447e5f4f` [states/kansas.md:13](../states/kansas.md#L13) — Many Kansas employment statutes don't say whether "employer" includes a county; where the text is unclear, this file says so and routes the question to the county counselor or county attorney.
 
-#### OPEN QUESTION — Jurisdiction unclear (18)
+#### OPEN QUESTION — Jurisdiction unclear (19)
 
 **Discipline pre disciplinary notice — Notes for HR**
 
@@ -347,6 +352,10 @@ items.csv is sorted in this order.
 **Discipline written reprimand — Notes for HR**
 
 - `Q-ac4571e951` [templates/discipline-written-reprimand.md:136](../templates/discipline-written-reprimand.md#L136) — Whether a discipline record is open or closed under public records law is the custodian's and the county counselor's call (references/open-records-requests.md).
+
+**Grievance step response — Notes for HR**
+
+- `Q-42621a249c` [templates/grievance-step-response.md:123](../templates/grievance-step-response.md#L123) — Whether a grievance record is open or closed under public records law is the custodian's and the county counselor's call (references/open-records-requests.md).
 
 **Litigation hold notice — Litigation Hold Notice and Acknowledgment**
 
@@ -377,8 +386,8 @@ items.csv is sorted in this order.
 
 **README — The starter set**
 
-- `Q-9d85f2b844` [templates/README.md:212](../templates/README.md#L212) — HR prepares them; the county counselor decides whether a hold is needed, issues it and is the only one who lifts it. Neither template, and nothing the skill says, decides whether a hold is required or when it ends.
-- `Q-e3bf86e757` [templates/README.md:220](../templates/README.md#L220) — It asks recipients to keep messages on personal devices; it never tells HR to take or search a personal device, because collection is the county counselor's call.
+- `Q-9d85f2b844` [templates/README.md:213](../templates/README.md#L213) — HR prepares them; the county counselor decides whether a hold is needed, issues it and is the only one who lifts it. Neither template, and nothing the skill says, decides whether a hold is required or when it ends.
+- `Q-e3bf86e757` [templates/README.md:221](../templates/README.md#L221) — It asks recipients to keep messages on personal devices; it never tells HR to take or search a personal device, because collection is the county counselor's call.
 
 **Reclassification analysis memo — Notes for HR**
 
@@ -531,9 +540,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (129)
+### CHECK LOCALLY (131)
 
-#### CHECK LOCALLY — County policy (129)
+#### CHECK LOCALLY — County policy (131)
 
 **Benefits — Benefits Data Privacy**
 
@@ -691,6 +700,14 @@ items.csv is sorted in this order.
 - `L-aff8166a48` [references/lagers-reporting-retirement.md:30](../references/lagers-reporting-retirement.md#L30) — the county's benefit program elections
 - `L-2ef9fe4dee` [references/lagers-reporting-retirement.md:31](../references/lagers-reporting-retirement.md#L31) — the county's member contribution election
 - `L-fd8cf90e7c` [references/lagers-reporting-retirement.md:32](../references/lagers-reporting-retirement.md#L32) — rates from the county's annual actuarial valuation
+
+**Labor relations — Computing the Step Due Date**
+
+- `L-f08910058f` [references/labor-relations.md:223](../references/labor-relations.md#L223) — ask the county counselor how to count this deadline
+
+**Labor relations — Grievance Deadline Worksheet (One per MOU)**
+
+- `L-68a7d71a10` [references/labor-relations.md:194](../references/labor-relations.md#L194) — the appeal deadlines in the county's civil service or merit rules
 
 **Leave triage — Missouri Only: Other Statutory Leaves**
 

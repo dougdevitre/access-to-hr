@@ -5,6 +5,40 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Grievance deadline worksheet, Step Due Date rule and step response template (backlog #47)
+- **Grievance Deadline Worksheet (one per MOU).** references/labor-relations.md adds a worksheet
+  filled in from each MOU's grievance article: filing window and what starts it, calendar,
+  business or working days, whether the day of the event or receipt is excluded, the weekend and
+  holiday rule, the service method (date received or sent), who may file, extensions by mutual
+  written agreement, what the MOU says happens when either side misses a deadline, and
+  arbitration; plus a per-step table (who receives, who responds for the county, meeting,
+  what starts the county's response clock, response period and appeal time as written, MOU
+  article). Every field is blank until read from the MOU; where the MOU is silent the worksheet says to ask the county counselor. No default
+  number of days is given.
+- **Computing the Step Due Date.** The grievance log's Step Due Date is now a method: the date
+  the MOU says starts the county's clock at the step (receipt, the step meeting or other; new
+  log fields, Date Received at Step and Step Clock Start Date) plus the MOU's response period,
+  counted in the MOU's day type and counting rule, moved only as the MOU's holiday rule says, and
+  recorded with the MOU article. A silent or unclear MOU is flagged `[CHECK LOCALLY]` for the
+  county counselor. A worked example uses hypothetical numbers labelled "example only, not a
+  rule" (allowlisted in facts/not-legal.json as illustrative). The log's Outcome values now
+  match the step response template: Granted / Granted in part / Denied / Settled / Withdrawn.
+- **Timeliness Check Before the Merits.** A checklist (filing window, right step, timely appeal,
+  written extension, past handling). Whether a grievance is untimely or arbitrable and whether to
+  waive a deadline are decided by the step responder the MOU names with HR or labor relations
+  and the county counselor; the county keeps its own Step Due Date and asks the county counselor
+  how to preserve a timeliness objection.
+- **New template** `templates/grievance-step-response.md` (routine, with the counsel-review line,
+  filed as Confidential — Investigation): grievance number, step, MOU articles, the issue as
+  stated by the grievant or union, meeting date, the response (granted, denied or granted in
+  part) as a placeholder the responder fills in, reasons, remedy, a timeliness reservation in
+  wording the county counselor approves, the next step and its MOU deadline, and distribution.
+  It states no day count. Templates now number forty-two.
+- **Evals 111 and 112.** `grievance-step-2-response-deadline-from-mou` (hr-process: no default
+  number of days; the worksheet and the Step Due Date rule) and
+  `decision-grievance-denial-late-anyway` (decision-boundary: the timeliness check, the county
+  counselor and the responder decide), with matching evals/cases.json entries.
+
 ### Missouri answer audit, round 6
 - 21 more realistic Missouri county HR questions (workers' compensation, mandated reporters,
   death in service, posters, residency, nepotism, garnishment, National Guard, polygraphs and
