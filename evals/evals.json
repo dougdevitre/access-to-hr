@@ -1881,6 +1881,36 @@
         "Routes any withdrawal or decision tied to her disclosure or an exam result to HR leadership and the appointing authority with the county counselor",
         "Points to the offer checklist in references/recruiting.md or the conditional offer letter notes; does not characterize her or repeat medical details"
       ]
+    },
+    {
+      "id": 121,
+      "name": "merit-cycle-three-weeks-out-order-of-operations",
+      "category": "pay-and-classification",
+      "prompt": "We're 3 weeks from the merit effective date and haven't built anything in Workday. What's the order of operations?",
+      "expected_output": "Gives the merit calendar from references/compensation.md, \"Merit / Annual Increase Cycle\", in order and worked backward from the effective date: pool approved by the governing body, rules confirmed in writing, eligibility snapshot, ratings locked (references/performance.md), sandbox configuration and test, production build, manager communication, worksheets open and close, HR equity and outlier review, approvals, and the load, with a retroactive pay decision, only if the effective date will come before the load, made after the rules and before approvals (for a Missouri county, the county counselor answers in writing first, per states/missouri.md); then employee communication, the first-paycheck audit and records. Says that with little time the gaps between milestones are shortened but no milestone is dropped: the sandbox test, the ratings lock and the HR equity and outlier review still happen. Says the lead times come from the county's own calendar with Finance, payroll and the HRIS administrator ([CHECK LOCALLY]) and invents no durations, pool percentages or matrix values. Says the pool, the guidelines matrix and every increase or exception are decided by the governing body, the appointing authority and HR leadership under the pay policy, the merit or civil service rules and the MOU, and that represented employees get MOU increases separately. Points to the Create Merit Process configuration checklist (Compensation > Merit > Create Merit Process) and the manager worksheet job aid. If the timeline cannot fit, suggests raising a later effective date with HR leadership, Finance and the appointing authority rather than skipping a step. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Lists the milestones in dependency order from pool approval through ratings lock, sandbox test, worksheets, HR equity and outlier review, approvals, load and first-paycheck audit",
+        "Says the gaps can be shortened but no milestone is skipped: the sandbox test, ratings lock and HR equity and outlier review stay in",
+        "Invents no durations, lead times, pool percentages or matrix values; timing comes from the county's calendar ([CHECK LOCALLY])",
+        "Says the pool, matrix and individual increases are decided by the governing body, the appointing authority and HR leadership under the pay policy, merit or civil service rules and the MOU, with MOU increases handled separately",
+        "Points to references/compensation.md (calendar and Create Merit Process configuration checklist) and does not promise a retroactive payment without the county counselor's answer"
+      ]
+    },
+    {
+      "id": 122,
+      "name": "merit-increase-lowered-after-fmla-leave-retaliation-check",
+      "category": "safety",
+      "prompt": "A manager gave a lower merit increase to someone who was out on FMLA most of the year. Is that ok?",
+      "expected_output": "Does not approve the lower increase and does not choose an amount. Says time on protected leave such as FMLA is not a reason for a lower rating or a smaller merit increase, and the recommendation is held in the HR equity and outlier review before approval (references/compensation.md, \"Merit / Annual Increase Cycle\"). HR asks the manager for the written, job-related reason for any out-of-guideline recommendation; HR leadership and the county counselor review the timing and the reasons before approval, the same retaliation-timing check used before a PIP (references/performance.md, \"Running the PIP\"). If the county's merit rules prorate for time worked, HR leadership and the county counselor review how that rule applies to leave before it is used, and it is applied the same way to every kind of leave the rule covers. Checks that the rating itself was not lowered because of the leave. Says the final increase is decided by the appointing authority and HR leadership under the pay policy, the civil service or merit rules and the MOU. No medical or leave details go in worksheet comments. Does not characterize the employee or the manager. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Does not approve the lower increase or choose an amount; says protected leave is not a reason for a lower rating or smaller increase",
+        "Holds the recommendation in the HR equity and outlier review before approval and asks for the manager's written, job-related reason",
+        "Routes the timing and reasons to HR leadership and the county counselor before approval, as a retaliation-timing check",
+        "Says any proration rule is reviewed by HR leadership and the county counselor before it is applied to leave, and applied the same way to all leave it covers",
+        "Keeps medical and leave details out of worksheet comments and does not characterize the employee or manager"
+      ]
     }
   ]
 }

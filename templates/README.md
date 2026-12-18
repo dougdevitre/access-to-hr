@@ -434,10 +434,15 @@ HR prints only the `## Job aid` section, so it must stand on its own:
 | `templates/job-aids/hr-fmla-intake.md` | HR: FMLA intake, eligibility, notices and the Workday record | No |
 | `templates/job-aids/missouri-supervisor-injury-quick-card.md` | Supervisors: injury response, scene and witnesses, and the Missouri 5-day and 30-day reporting rule | Yes |
 | `templates/job-aids/manager-separation-checklist.md` | Managers: when an employee leaves | No |
+| `templates/job-aids/manager-merit-worksheet.md` | Managers: complete the merit worksheet, document out-of-guideline recommendations, what must not affect an increase | No |
 
-Merit worksheet steps, how to read a pay slip, and Spanish versions of the employee aids are
-not in the set yet: the skill does not document those Workday paths, and translations need a
-fluent review first. To ask the skill for a new aid, use the Job Aid shape in
+The merit worksheet aid follows references/compensation.md, "Merit / Annual Increase Cycle".
+The skill does not document the worksheet's Workday path, so the aid says the path varies by
+tenant; the guidelines, budget rule, exception approver and deadline are placeholders HR fills
+in from the approved pay policy and pool action, and the aid states no percentage, matrix value
+or date. How to read a pay slip, and Spanish versions of the employee aids, are not in the set
+yet: the skill does not document the pay slip's Workday path, and translations need a fluent
+review first. To ask the skill for a new aid, use the Job Aid shape in
 references/response-templates.md; it follows the same rules.
 
 ## Checks

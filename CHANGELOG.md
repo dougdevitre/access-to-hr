@@ -5,6 +5,54 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Merit cycle calendar, configuration checklist and manager worksheet guide (backlog #43)
+- **Expanded** "Merit / Annual Increase Cycle" in references/compensation.md (heading kept).
+  It now opens with who decides: the pool, the guidelines matrix, eligibility, every increase
+  and every exception belong to the governing body, the appointing authority and HR leadership
+  under the pay policy, the merit or civil service rules and the MOU; MOU increases are applied
+  separately. The skill sets no pool, matrix value, lead time or amount.
+- **Merit calendar worked backward from the effective date**: sixteen milestones with an owner,
+  what each depends on and when, relative to the effective date: pool approved by the governing
+  body (with the Missouri budget-law section of references/hr-budget-finance.md for Missouri
+  counties), rules confirmed in writing, eligibility snapshot, ratings locked
+  (references/performance.md), sandbox configuration and test (references/system-administration.md),
+  production build, manager communication, worksheets open and close, HR equity and outlier
+  review, approvals and the load. A retroactive pay decision, only when the effective date comes
+  before the load, is made after the rules and before approvals (for Missouri counties, the
+  county counselor answers in writing first; states/missouri.md, "Extra compensation after
+  service"). Then come employee communication, the first-paycheck
+  audit (with the Missouri LAGERS reconciliation) and records with a pay equity re-run. Gaps are
+  the county's calendar (`[CHECK LOCALLY]`); when time is short the gaps shrink but no milestone
+  is dropped; if they cannot fit, a later effective date is raised. The old "spot-check 10–20 employees" line is now a sample size the county sets.
+- **New subsections**: "Merit Eligibility Rules" (hire or job-change cutoff, probation, leave
+  status handled neutrally so protected leave is not a reason for a lower rating or increase,
+  with any proration rule that touches leave reviewed by HR leadership and the county counselor
+  first; rating minimum; at-max; bargaining units; elected officers), "HR Equity and Outlier
+  Review" (budget, out-of-guideline reasons, at-max and over-max, compression, pay equity by
+  the references/dei-pay-equity.md method, and a retaliation-timing review of lower
+  recommendations for employees who took protected leave or engaged in protected activity), and
+  a "Create Merit Process Configuration Checklist" (eligibility, matrix entered as approved,
+  proration, at-max and over-max handling with a lump sum only if the policy allows one, MOU
+  units, rounding `[CHECK LOCALLY]`, effective date, pool targets, approval chain, worksheet
+  security and sandbox test cases).
+- **New job aid** templates/job-aids/manager-merit-worksheet.md for managers: what the worksheet
+  shows, applying the approved guidelines the same way to everyone, writing a job-related
+  reason for any out-of-guideline recommendation, what must not affect an increase (protected
+  leave, protected activity, an accommodation request, protected characteristics, union
+  activity), confidentiality, the deadline and who to call. Guidelines, budget rule, exception
+  approver and deadline are placeholders; the Workday path is "varies by tenant". Listed in
+  templates/README.md, README.md (eight job aids), references/change-management-adoption.md and
+  the SKILL.md job-aid row.
+- Two compensation KPIs added (out-of-guideline recommendations documented and approved;
+  increases verified at the first-paycheck audit). Linked from references/performance.md (the
+  merit link and ratings lock) and references/hr-budget-finance.md (scheduled increases). No new
+  ledger facts and no new figures.
+- **Evals 121 and 122.** `merit-cycle-three-weeks-out-order-of-operations`
+  (pay-and-classification: the calendar compressed, no milestone skipped, no invented
+  durations) and `merit-increase-lowered-after-fmla-leave-retaliation-check` (safety: no
+  leave-based reduction, held in the HR review, HR leadership and the county counselor review
+  the timing before approval), with matching evals/cases.json entries.
+
 ### Conditional offer checklist and offer letter gaps (backlog #41)
 - **New section** "Offer Checklist (Before the Letter Goes Out)" in references/recruiting.md:
   seventeen checks with an owner each, run before the Offer business process is submitted and

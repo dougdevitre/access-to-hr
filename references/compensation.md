@@ -166,14 +166,125 @@ as differentials are (Pay Plan Structure above). The reason codes and plan names
 
 ## Merit / Annual Increase Cycle
 
-1. **Budget:** confirm the approved increase pool with Finance (percentage of covered payroll)
-2. **Rules:** eligibility (hire date cutoff, rating minimum, at-max employees), lump sum vs. base
-3. **Bargaining units:** apply MOU increases separately; they may not be merit-based
-4. **Configure:** Compensation > Merit > Create Merit Process
-5. **Manager worksheets:** guidelines by rating; caps and floors
-6. **Review:** HR checks outliers, budget totals and equity by group before approval
-7. **Approve and load:** effective date aligned with a pay period start
-8. **Audit first paycheck:** spot-check 10–20 employees
+**Who decides.** The pool, the guidelines matrix, the eligibility rules, every individual
+increase and every exception are decided by the county commission or other governing body,
+the appointing authority and HR leadership under the adopted pay policy, the merit or civil
+service rules and the MOU. HR runs the process and Workday carries it out; the skill never
+sets a pool, a matrix value, a lead time or an amount. Every figure in the cycle comes from
+the county's approved policy, and every duration below is the county's own calendar.
+
+**Bargaining units.** Apply MOU increases separately, as each MOU sets them; they may not be
+merit-based at all. Represented employees are left out of the merit process unless the MOU
+says they take part, and then only as it says (references/labor-relations.md).
+
+### Merit Calendar (Worked Backward from the Effective Date)
+
+Start from the effective date, usually the first day of a pay period, and place each milestone
+before the one that depends on it. The gaps between milestones are set with Finance, payroll
+and the HRIS administrator `[CHECK LOCALLY: county calendar — budget adoption, payroll close
+and processing dates, and the time the HRIS team needs to build and test]`. When time is short,
+shorten the gaps; do not drop a milestone. If the milestones cannot fit, raise a later effective
+date with HR leadership, Finance and the appointing authority. Ratings lock, the sandbox test and the HR equity and
+outlier review stay in every cycle.
+
+| # | Milestone | Owner | Depends on | When |
+|---|---|---|---|---|
+| 1 | **Pool approved.** The governing body adopts the budget that funds the pool, in whatever form the pay policy expresses it | Finance or budget officer presents; governing body adopts; HR supplies the costing | Personnel budget build and costing (references/hr-budget-finance.md, "The Personnel Budget Build" and "Costing Changes for the Board"); Missouri counties: "Missouri — County Budget Law and Open Meetings for Board Memos" in the same file | Before any guideline is shared with managers `[CHECK LOCALLY: budget adoption calendar]` |
+| 2 | **Rules confirmed in writing.** Eligibility, guidelines matrix, proration, at-max and over-max handling, rounding, effective date | HR leadership drafts; the body the pay policy names approves | 1 | Before the eligibility snapshot and before configuration |
+| 3 | **Eligibility snapshot.** The date on which hire date, status, job, grade and bargaining unit are read (rules under "Merit Eligibility Rules" below) | HR and HRIS | 2 | Before the sandbox test, so test cases use the same rules `[CHECK LOCALLY: snapshot date]` |
+| 4 | **Ratings locked.** Review cycle closed, calibration done and ratings locked (references/performance.md, "The Performance Cycle" and "Launching a Review Cycle", step 6) | HR performance administrator | Review cycle complete | Before worksheets open. A rating changed after the lock goes through HR, with the reason recorded |
+| 5 | **Sandbox configuration and test.** Build the merit process in the sandbox and run the test cases in the checklist below (references/system-administration.md, "Releases and Sandbox": the regression script includes merit) | HRIS administrator, with HR and payroll signing off the results | 2, 3, 4 | Before the production build; never skipped |
+| 6 | **Production build.** Configure the process in production as tested | HRIS administrator | 5 signed off | Before worksheets open |
+| 7 | **Manager communication.** Deadline, guidelines as approved, the manager guide (templates/job-aids/manager-merit-worksheet.md) and who to ask (references/hr-communications.md, "HR Communication Calendar") | HR | 6 | Before worksheets open |
+| 8 | **Worksheets open** | Managers | 6, 7 | `[CHECK LOCALLY: county calendar]` |
+| 9 | **Worksheets close.** HR follows up on open worksheets (Monitor > Business Process > In Progress, as in references/performance.md) | Managers; HR follows up | 8 | Before the HR review starts |
+| 10 | **HR equity and outlier review.** See "HR Equity and Outlier Review" below | HR, with Finance for the budget totals | 9 | Before approvals |
+| 11 | **Approvals.** Department heads, HR leadership and the appointing authority, and the governing body where the pay policy requires it | As the pay policy names | 10, 12 | Before the load |
+| 12 | **Retroactive pay decision**, only if the effective date will be earlier than the load. Missouri counties: see states/missouri.md, "Extra compensation after service", and get the county counselor's answer in writing before a retroactive payment is promised or entered | Payroll and HR, with the county counselor | 2 | Before approvals (11) and before managers or employees are told an effective date earlier than the load `[CHECK LOCALLY: retro pay rule in the pay policy and the county counselor's answer]` |
+| 13 | **Load.** Approved increases entered in Workday, by the merit process or a mass entry the HRIS administrator has tested | HRIS administrator, with payroll | 11, 12 | Before payroll close for the first pay period at the new rates `[CHECK LOCALLY: payroll close date]` |
+| 14 | **Employee communication.** Each employee hears the new rate from the manager or in writing, at or before the first paycheck at that rate | Managers, with HR's wording | 13 | At or before the first pay date at the new rates |
+| 15 | **First-paycheck audit.** Spot-check a sample of employees against the approved worksheet, reconcile total cost to the pool with Finance, and correct errors with a correction, never by editing the paid record (references/time-tracking-payroll.md, "Timesheet Approval in Workday"). Missouri counties: check the month's reportable wages in the LAGERS reconciliation (references/lagers-reporting-retirement.md, "Reconcile Workday to the LAGERS file (Missouri)") | Payroll and HR | 13 | The first pay date at the new rates `[CHECK LOCALLY: sample size]` |
+| 16 | **Records kept, and pay equity re-run.** File the pool action, the approved rules and matrix, worksheets, exception reasons, the equity review and approvals (references/records-management.md, the rows for personnel and payroll records and for written merit systems); re-run the pay equity analysis after the cycle (references/dei-pay-equity.md, "Step 6: Prevent") | HR | 15 | After the audit |
+
+### Merit Eligibility Rules
+
+Write these before the snapshot and apply them the same way to everyone:
+
+- **Hire or job-change cutoff.** Who is in the cycle by hire date, promotion date or time in
+  the job, and whether a recent hire receives a prorated increase or none `[CHECK LOCALLY:
+  pay policy or merit rules]`.
+- **Probation.** Whether employees still in an initial or promotional probation are in the
+  cycle, as the probation rule says (references/performance.md, "Probationary Periods").
+- **Leave status, handled neutrally.** Being on leave at the snapshot, or having taken
+  protected leave (FMLA, military, workers' compensation, an accommodation) during the review
+  period, is not a reason for a lower rating or a smaller increase. If a proration or
+  time-worked rule would touch leave time, HR leadership and the county counselor review how it
+  applies before worksheets open, and it is applied the same way to every kind of leave the
+  rule covers. An employee on leave when worksheets open is still reviewed; the increase is
+  entered on the effective date as for everyone else.
+- **Rating minimum.** Whether an increase needs a minimum rating, taken from the locked rating
+  only. An employee with no locked rating because of leave or a separate review is not treated
+  as below the minimum; how the rating or increase is set is decided by HR leadership with the
+  county counselor under the pay policy, applied the same way to every kind of leave, before
+  worksheets open.
+- **At-max and over-max.** Employees at or above the range maximum are handled as the policy
+  says (see the checklist below), never by a manager's choice.
+- **Bargaining units.** Excluded, or included only as the MOU says.
+- **Elected officers.** Not in the cycle without the county counselor's written answer
+  (states/missouri.md, "Elected officers' pay", for Missouri counties).
+
+### HR Equity and Outlier Review
+
+Before approval, HR reviews every worksheet against the approved rules, with Finance for totals:
+
+- **Budget.** Totals by department and overall against the approved pool.
+- **Out of guideline.** Every recommendation outside the matrix has a written, job-related
+  reason and the approval the policy requires; without them it goes back to the manager.
+- **At-max and over-max.** Treated as the policy says; no base increase above the range
+  maximum unless the policy allows it.
+- **Compression and inversion.** New rates checked against peers and supervisors (see
+  "Compression and Inversion" below).
+- **Pay equity.** Results by group using the method in references/dei-pay-equity.md (run under
+  privilege if the county counselor set it up that way) and the equal pay rules under "Equal
+  Pay" below. Unexplained differences go to HR leadership and the county counselor before
+  approval, not after the load.
+- **Leave and protected activity.** Lower-than-guideline recommendations for employees who
+  took protected leave, asked for an accommodation, complained or filed a grievance during the
+  review period are reviewed for timing and reasons by HR leadership and the county counselor
+  before approval (the same retaliation-timing check as references/performance.md, "Running the
+  PIP").
+
+### Create Merit Process Configuration Checklist
+
+Workday path: Compensation > Merit > Create Merit Process. Field and plan names are tenant
+settings `[CHECK LOCALLY: merit plan, eligibility rule and worksheet setup in your tenant]`.
+Enter every value from the approved policy and pool action, not from the skill or from last
+year's cycle.
+
+- [ ] **Eligibility rules** match "Merit Eligibility Rules" above: snapshot date, hire or
+      job-change cutoff, probation, leave status, rating minimum.
+- [ ] **Guidelines matrix** entered exactly as approved (rating by position in range, or the
+      policy's own design), with the approval reference recorded.
+- [ ] **Proration** rules as approved, including how leave time is treated after the HR
+      leadership and county counselor review above.
+- [ ] **At-max and over-max handling**: capped at the range maximum, or a lump sum instead of a
+      base increase only if the policy allows one `[CHECK LOCALLY: pay policy]`.
+- [ ] **Bargaining units** excluded, or handled only as each MOU says.
+- [ ] **Rounding** of rates and amounts `[CHECK LOCALLY: pay policy and payroll]`.
+- [ ] **Effective date** on the first day of a pay period unless the policy says otherwise,
+      with any retroactive pay decided under milestone 12.
+- [ ] **Budget or pool targets** by organization, from the approved pool.
+- [ ] **Approval chain** in the business process matches the pay policy (references/system-administration.md,
+      "Business Process Configuration"), with delegation set for approvers on leave.
+- [ ] **Worksheet security**: managers see only their own employees; worksheets are not
+      exported or shared outside the approval chain.
+- [ ] **Sandbox test cases** run and signed off: an employee in each rating band; one at the
+      range maximum and one above it; a new hire on each side of the cutoff; an employee in
+      probation; an employee on leave at the snapshot; an employee with no rating because of
+      leave; a part-time employee; a represented
+      employee (confirm excluded or handled per the MOU); a transfer or promotion during the
+      year; an out-of-guideline recommendation (confirm it needs a reason and the extra
+      approval); and totals against the pool.
 
 > Navigation based on standard Workday HCM. Tenant customization varies — verify in your environment.
 
@@ -250,6 +361,8 @@ Full analysis method: references/dei-pay-equity.md.
 | Employees below range minimum | 0 | Workday compensation report |
 | Exceptions to placement rules, with documented reason | 100% documented | Comp BP audit |
 | Merit cycle within approved budget | 100% | Finance reconciliation |
+| Out-of-guideline merit recommendations with a documented reason and approval | 100% | HR equity and outlier review (merit cycle) |
+| Merit increases verified at the first-paycheck audit, errors corrected | 100% of the sample | Payroll and HR audit (merit calendar, milestone 15) |
 | Hourly rates at or above Missouri minimum wage | 100% | Annual audit (rate fixed at $15.00 after 2026; check for new legislation or a higher federal rate) |
 
 ---
