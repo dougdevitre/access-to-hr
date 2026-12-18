@@ -12,16 +12,17 @@
 #
 # Usage: scripts/build-skill-zip.sh
 # Exits 1 if the frontmatter fails validation, a required file is missing,
-# or a references/ / templates/ / schemas/ path named in SKILL.md is not in the zip.
+# or a references/ / states/ / templates/ / schemas/ path named in SKILL.md is not in the zip.
 set -euo pipefail
 
 # What goes into the zip (taken from the repo root when present). Folders are
-# copied whole, subfolders included (templates/job-aids/ goes in with templates/).
-INCLUDE=(SKILL.md references templates schemas DISCLAIMER.md LICENSE)
+# copied whole, subfolders included (templates/job-aids/ goes in with templates/;
+# states/ goes in whole: every state file, _template.md and README.md).
+INCLUDE=(SKILL.md references states templates schemas DISCLAIMER.md LICENSE)
 # Files that must be present.
 REQUIRED=(SKILL.md DISCLAIMER.md LICENSE)
 # Folders whose paths, when SKILL.md names them, must be in the zip.
-LINKED_DIRS=(references templates schemas)
+LINKED_DIRS=(references states templates schemas)
 # Fixed timestamp for every entry, so rebuilds are reproducible.
 FIXED_TIME="2026-01-01 00:00:00"
 

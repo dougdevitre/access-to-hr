@@ -84,7 +84,7 @@ The order to check them in, with yes/no branches, is in references/leave-triage.
 | Pregnant Workers Fairness Act (PWFA) | Known limitations related to pregnancy, childbirth or related conditions; employers with 15+ employees, including state and local governments; effective June 27, 2023 | Employer may not require leave if another reasonable accommodation would let the employee keep working |
 | PUMP Act (FLSA) | Nursing employees, for one year after the child's birth | Reasonable break time and a private space that is not a bathroom; covers state and local government employees. The break must be paid unless the employee is completely relieved from duty, and an employee who uses paid break time to pump is paid the same way as other employees. An employer with fewer than 50 employees is exempt only if compliance would impose an undue hardship (all employees at every worksite count) |
 | Workers' compensation | Work-related injury | Run FMLA concurrently if qualifying; see references/workers-compensation.md |
-| USERRA | Military service | Reemployment rights; see Missouri military leave in references/missouri-specific.md |
+| USERRA | Military service | Reemployment rights; see Missouri military leave in states/missouri.md |
 
 ---
 
@@ -121,7 +121,7 @@ mirror all three.
   to vote is RSMo 115.639; crime victim and witness protections are RSMo 595.209; domestic and
   sexual violence leave (VESSA) is RSMo 285.625–285.670. Jury-service protections and remedies,
   voting-leave conditions and the other rules are set out in the Missouri leave table in
-  references/missouri-specific.md; route questions about how they apply to a specific
+  states/missouri.md; route questions about how they apply to a specific
   employee to the county counselor.
 
 ---

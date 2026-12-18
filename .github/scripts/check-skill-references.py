@@ -3,8 +3,10 @@
 current the reference content is.
 
 Errors (exit 1), because the skill breaks without these:
-  - a references/*.md path named in SKILL.md or in a reference file does not exist
+  - a references/*.md or states/*.md path named in SKILL.md, a reference file or a state
+    file does not exist
   - a file in references/ is not listed in SKILL.md, so the skill never loads it
+  - a file in states/ (other than _template.md) is not listed in SKILL.md
   - evals/cases.json (if present) is invalid, or a case points to a missing reference file
 
 Warnings (shown in the job, never fail the run), because they track content work:
@@ -24,7 +26,9 @@ import sys
 from pathlib import Path
 
 MAX_AGE_DAYS = 365
-REF_PATH = re.compile(r"references/[A-Za-z0-9_-]+\.md")
+REF_PATH = re.compile(r"(?:references|states)/[A-Za-z0-9_-]+\.md")
+# states/_template.md is the skeleton for a new state, not a file the skill loads.
+STATE_UNLISTED_OK = {"states/_template.md"}
 CHECKED = re.compile(r"^Checked (\d{4}-\d{2}-\d{2})\.?\s*$", re.M)
 VERIFY = re.compile(r"\[VERIFY:(?!\s*\.\.\.)")
 IN_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
@@ -47,13 +51,15 @@ def main() -> int:
 
     skill_text = skill.read_text(encoding="utf-8")
     ref_files = sorted(p for p in ref_dir.glob("*.md"))
-    on_disk = {f"references/{p.name}" for p in ref_files}
+    state_dir = root / "states"
+    state_files = sorted(state_dir.glob("*.md")) if state_dir.is_dir() else []
+    on_disk = {f"references/{p.name}" for p in ref_files} | {f"states/{p.name}" for p in state_files}
     listed_in_skill = set(REF_PATH.findall(skill_text))
 
     errors = 0
 
     # 1. Every path that is named somewhere must exist.
-    sources = [skill, *ref_files]
+    sources = [skill, *ref_files, *state_files]
     for src in sources:
         rel = src.relative_to(root).as_posix()
         for ref in sorted(set(REF_PATH.findall(src.read_text(encoding="utf-8")))):
@@ -62,7 +68,7 @@ def main() -> int:
                 errors += 1
 
     # 2. Every reference file must be reachable from SKILL.md.
-    for ref in sorted(on_disk - listed_in_skill):
+    for ref in sorted(on_disk - listed_in_skill - STATE_UNLISTED_OK):
         annotate("error", ref, "is not listed in SKILL.md, so the skill never loads it")
         errors += 1
 
@@ -96,8 +102,8 @@ def main() -> int:
     # 3. Freshness and open placeholders (warnings only).
     today = dt.date.today()
     rows = []
-    for p in ref_files:
-        rel = f"references/{p.name}"
+    for p in [*ref_files, *(q for q in state_files if q.name not in ("_template.md", "README.md"))]:
+        rel = p.relative_to(root).as_posix()
         text = p.read_text(encoding="utf-8")
         verify = len(VERIFY.findall(text))
         dates = CHECKED.findall(text)
@@ -127,7 +133,7 @@ def main() -> int:
     summary = [
         "## Skill reference check",
         "",
-        f"- Reference files: **{len(rows)}**",
+        f"- Reference and state files: **{len(rows)}**",
         f"- Structural errors: **{errors}**",
         f"- Files without a Checked date: **{undated}**",
         f"- Open `[VERIFY]` placeholders: **{total_verify}**",

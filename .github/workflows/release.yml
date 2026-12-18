@@ -35,7 +35,7 @@ jobs:
       - name: Build workday-county-hr.zip
         run: |
           mkdir -p dist/workday-county-hr
-          cp -r SKILL.md DISCLAIMER.md LICENSE references dist/workday-county-hr/
+          cp -r SKILL.md DISCLAIMER.md LICENSE references states templates dist/workday-county-hr/
           (cd dist && zip -rq workday-county-hr.zip workday-county-hr)
           unzip -l dist/workday-county-hr.zip
 

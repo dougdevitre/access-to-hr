@@ -99,7 +99,7 @@ Per MO DOLIR:
 - **Resignation:** no specific Missouri deadline; per MO DOLIR, wages not paid "by the next regular pay period" can be collected by legal action.
 - Whether the final-pay statute (RSMo 290.110) reaches counties is not settled by its text, which
   speaks of persons, firms and corporations "doing business" in Missouri. Get the county
-  counselor's position and follow it — see references/missouri-specific.md.
+  counselor's position and follow it — see states/missouri.md.
 - Child-support income withholding: if the employee is under a Family Support Division withholding order, notify the Division within 10 days of the separation, with the last known address and new employer if known (RSMo 454.505.11).
 - Discharge and withholding orders (Missouri): an employer may not discharge, refuse to hire or otherwise discipline an employee because of a withholding order. A discharge within 30 days of the date the order takes effect is presumed to result from the order unless the employer shows otherwise by clear, cogent and convincing evidence; a court may order reinstatement, back wages, costs, attorney's fees and a fine of up to $150 (RSMo 454.505.10). Document the reason for the termination and have the county counselor review it before the effective date.
 - Deductions from final pay: for a discharge, Missouri RSMo 290.110 makes earned wages due "without abatement or deduction". Federal law counts wages as paid only if paid "free and clear"; requiring an employee to bear the cost of tools the job requires violates the FLSA in any workweek where it cuts into the minimum or overtime wages (29 CFR 531.35). Ask the county counselor before deducting the cost of unreturned property, such as uniforms, from a final check.

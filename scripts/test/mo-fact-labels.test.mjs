@@ -14,7 +14,7 @@
 // Facts with jurisdiction "US" or "practice" need no label.
 //
 // Limit: the label is per line, not per table column. In a table under a
-// Missouri heading (e.g. missouri-specific.md "Quick Reference — Missouri vs.
+// Missouri heading (e.g. states/missouri.md "Quick Reference — Missouri vs.
 // Federal") every row counts as labelled, so an MO match string sitting in the
 // Federal column would pass. That is check-mo-labels' own rule.
 

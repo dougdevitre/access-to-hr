@@ -79,7 +79,7 @@ Before a Workday report leaves HR (a board packet, a vendor file, an email to a 
   contract terms that cover use, security, retention and deletion are in place. The county
   counselor and IT security review it first (references/vendor-hr-technology.md).
 - **Public records.** Report output may be requestable as a public record. **Missouri only:**
-  see the Sunshine Law notes in references/missouri-specific.md. Other states: check your
+  see the Sunshine Law notes in states/missouri.md. Other states: check your
   state's public records law.
 
 Use the PII flag in the Report Request template (references/response-templates.md) on every

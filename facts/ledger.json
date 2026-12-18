@@ -64,7 +64,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -80,7 +80,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -105,7 +105,7 @@
       "files": [
         "references/compensation.md",
         "references/compliance.md",
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/time-tracking-payroll.md"
       ],
       "recheck_on": "2027-10-15",
@@ -123,7 +123,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-10-15",
       "cycle": "mo-wage-annual"
@@ -160,7 +160,7 @@
       "files": [
         "references/compensation.md",
         "references/compliance.md",
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/time-tracking-payroll.md"
       ],
       "recheck_on": "2027-10-15",
@@ -178,7 +178,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-10-15",
       "cycle": "mo-wage-annual",
@@ -198,7 +198,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-10-15",
       "cycle": "mo-wage-annual"
@@ -216,7 +216,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-10-15",
       "cycle": "mo-wage-annual"
@@ -248,7 +248,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -269,7 +269,7 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/leave-absence.md",
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -285,7 +285,7 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "topic-rotation"
@@ -303,7 +303,7 @@
       "verified_on": "2026-12-17",
       "files": [
         "SKILL.md",
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -320,7 +320,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/offboarding-separation.md"
       ],
       "recheck_on": "2027-09-15",
@@ -356,7 +356,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/offboarding-separation.md"
       ],
       "recheck_on": "2027-09-15",
@@ -374,7 +374,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/offboarding-separation.md"
       ],
       "recheck_on": "2027-09-15",
@@ -392,7 +392,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/offboarding-separation.md"
       ],
       "recheck_on": "2027-09-15",
@@ -411,7 +411,7 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/offboarding-separation.md",
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -427,7 +427,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -443,7 +443,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -459,7 +459,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -475,7 +475,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -491,7 +491,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -507,7 +507,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -523,7 +523,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -1649,7 +1649,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -1670,7 +1670,7 @@
       "files": [
         "SKILL.md",
         "references/compliance.md",
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -1691,7 +1691,7 @@
       "files": [
         "SKILL.md",
         "references/compliance.md",
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "topic-rotation"
@@ -1703,7 +1703,7 @@
       "match": [
         "6 or more employees for each working day in each of 20 or more calendar weeks",
         "owned or operated by religious or sectarian organizations",
-        "are excluded; see references/missouri-specific.md | RSMo 213.010(8)",
+        "are excluded; see states/missouri.md | RSMo 213.010(8)",
         "owned or operated by religious or sectarian organizations | Verified (RSMo 213.010(8))"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.010",
@@ -1712,7 +1712,7 @@
       "files": [
         "references/compliance.md",
         "references/dei-pay-equity.md",
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -1732,7 +1732,7 @@
       "verified_on": "2026-12-17",
       "files": [
         "SKILL.md",
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -1750,7 +1750,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -2845,7 +2845,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/leave-absence.md",
         "references/leave-triage.md"
       ],
@@ -2867,7 +2867,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/leave-absence.md",
         "references/leave-triage.md"
       ],
@@ -2890,7 +2890,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/leave-absence.md",
         "references/leave-triage.md"
       ],
@@ -2912,7 +2912,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/leave-absence.md",
         "references/leave-triage.md"
       ],
@@ -2932,7 +2932,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation"
@@ -2967,7 +2967,7 @@
       "verified_on": "2026-12-17",
       "files": [
         "SKILL.md",
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/workers-compensation.md"
       ],
       "recheck_on": "2027-09-15",
@@ -3420,7 +3420,7 @@
       "files": [
         "references/compliance.md",
         "references/death-in-service.md",
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/workers-compensation.md"
       ],
       "recheck_on": "2027-11-01",
@@ -3444,7 +3444,7 @@
       "files": [
         "references/compliance.md",
         "references/death-in-service.md",
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/records-management.md",
         "references/workers-compensation.md",
         "references/hr-communications.md"
@@ -4214,7 +4214,7 @@
       "files": [
         "references/benefits.md",
         "references/hr-director-playbook.md",
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/offboarding-separation.md"
       ],
       "recheck_on": "2027-10-01",
@@ -4234,7 +4234,7 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/benefits.md",
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/lagers-reporting-retirement.md"
       ],
       "recheck_on": "2027-10-01",
@@ -4513,7 +4513,7 @@
       "verified_on": "2026-12-17",
       "files": [
         "SKILL.md",
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/open-records-requests.md",
         "templates/records-request-cost-estimate.md",
         "templates/records-request-delay.md",
@@ -4582,7 +4582,7 @@
         "references/compensation.md",
         "references/employee-relations.md",
         "references/implementation-optimization.md",
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/open-records-requests.md",
         "references/performance.md",
         "references/response-templates.md",
@@ -4623,7 +4623,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/open-records-requests.md",
         "references/hr-budget-finance.md"
       ],
@@ -4641,7 +4641,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -4666,7 +4666,7 @@
       "files": [
         "SKILL.md",
         "references/compliance.md",
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/open-records-requests.md",
         "references/records-management.md",
         "references/response-templates.md",
@@ -4705,7 +4705,8 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/records-management.md"
+        "references/records-management.md",
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -4999,7 +5000,7 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/compliance.md",
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/onboarding.md",
         "references/records-management.md",
         "references/i9-everify.md"
@@ -5018,7 +5019,7 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -5061,7 +5062,7 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/compliance.md",
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/onboarding.md",
         "references/system-administration.md",
         "references/time-tracking-payroll.md"
@@ -5080,7 +5081,7 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -5096,7 +5097,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -5112,7 +5113,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -5334,7 +5335,7 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/learning-development.md",
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -5704,7 +5705,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "SKILL.md",
-        "references/mandated-reporters.md"
+        "references/mandated-reporters.md",
+        "states/missouri.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "phone-180"
@@ -5718,7 +5720,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "SKILL.md",
-        "references/mandated-reporters.md"
+        "references/mandated-reporters.md",
+        "states/missouri.md"
       ],
       "match": [
         "1-800-392-0210",
@@ -5958,7 +5961,7 @@
         "references/compensation.md",
         "references/compliance.md",
         "references/employee-relations.md",
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/onboarding.md",
         "references/performance.md",
         "references/system-administration.md"
@@ -6052,7 +6055,7 @@
       "verification_note": "Verbatim, RSMo 610.023.4: \"If a request for access is denied, the custodian shall provide, upon request, a written statement of the grounds for such denial. Such statement shall cite the specific provision of law under which access is denied and shall be furnished to the requester no later than the end of the third business day following the date that the request for the statement is received.\"",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/open-records-requests.md",
         "templates/records-request-partially-closed.md"
       ],
@@ -6093,7 +6096,7 @@
       "verification_note": "Verbatim, RSMo 610.026.1(1) (effective 28 Aug 2025): \"Fees for copying public records, except those records restricted under section 32.091, shall not exceed ten cents per page for a paper copy not larger than nine by fourteen inches, with the hourly fee for duplicating time not to exceed the average hourly rate of pay for clerical staff of the public governmental body. Research time required for fulfilling records requests may be charged at the actual cost of research time. Based on the scope of the request, the public governmental body shall produce the copies using employees of the body that result in the lowest amount of charges for search, research, and duplication time. Prior to producing copies of the requested records, the person requesting the records may request the public governmental body to provide an estimate of the cost to the person requesting the records. Documents may be furnished without charge or at a reduced charge when the public governmental body determines that waiver or reduction of the fee is in the public interest because it is likely to contribute significantly to public understanding of the operations or activities of the public governmental body and is not primarily in the commercial interest of the requester;\" 1(2): \"... shall include only the cost of copies, staff time, which shall not exceed the average hourly rate of pay for staff of the public governmental body required for making copies and programming, if necessary, and the cost of the disk, tape, or other medium used for the duplication. ... If programming is required beyond the customary and usual level to comply with a request for records or information, the fees for compliance may include the actual costs of such programming.\" 2(1): \"Payment of fees may be requested prior to fulfilling the request.\"",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/open-records-requests.md",
         "templates/records-request-cost-estimate.md"
       ],
@@ -6565,7 +6568,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation",
@@ -6585,7 +6588,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation",
@@ -6604,7 +6607,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/i9-everify.md"
       ],
       "recheck_on": "2027-09-15",
@@ -6764,7 +6767,7 @@
       "files": [
         "references/mandated-reporters.md",
         "references/learning-development.md",
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -6859,7 +6862,7 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/mandated-reporters.md",
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/learning-development.md"
       ],
       "recheck_on": "2027-09-15",
@@ -6897,7 +6900,7 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/mandated-reporters.md",
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -6915,7 +6918,7 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/onboarding.md",
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -6932,7 +6935,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/records-management.md",
         "references/i9-everify.md"
       ],
@@ -6953,7 +6956,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/leave-absence.md",
         "references/leave-triage.md"
       ],
@@ -6972,7 +6975,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -6988,7 +6991,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -7004,7 +7007,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -7020,7 +7023,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -7038,7 +7041,7 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/compensation.md",
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -7119,7 +7122,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/kansas-specific.md"
+        "states/kansas.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -7135,7 +7138,8 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/kansas-specific.md"
+        "states/kansas.md",
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -7399,7 +7403,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/seasonal-temp-workforce.md",
         "references/workforce-planning.md"
       ],
@@ -7419,7 +7423,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/workforce-planning.md",
         "references/hr-budget-finance.md"
       ],
@@ -7437,7 +7441,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -8062,7 +8066,8 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-17",
       "files": [
-        "references/records-management.md"
+        "references/records-management.md",
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -8113,7 +8118,7 @@
       "verification_note": "29 U.S.C. 203(e)(4)(A), 2024 edition (read 2026-12-17): \"The term \\\"employee\\\" does not include any individual who volunteers to perform services for a public agency which is a State, a political subdivision of a State, or an interstate governmental agency, if— (i) the individual receives no compensation or is paid expenses, reasonable benefits, or a nominal fee to perform the services for which the individual volunteered; and (ii) such services are not the same type of services which the individual is employed to perform for such public agency.\" RSMo 290.500(3)(b) (https://revisor.mo.gov/main/OneSection.aspx?section=290.500): \"Any individual engaged in the activities of an educational, charitable, religious, or nonprofit organization where the employer-employee relationship does not, in fact, exist or where the services rendered to the organization are on a voluntary basis;\"",
       "verified_on": "2026-12-17",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-04-15",
       "cycle": "topic-rotation"
@@ -9157,7 +9162,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -9317,7 +9322,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-06-16",
       "cycle": "volatile-180"
@@ -9334,7 +9339,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session",
@@ -9351,7 +9356,7 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "topic-rotation",
@@ -9385,7 +9390,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -9401,7 +9406,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -9417,7 +9422,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -9433,7 +9438,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -9449,7 +9454,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -9465,7 +9470,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -9481,7 +9486,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -9502,7 +9507,7 @@
       "verification_note": "Verbatim, RSMo 290.152 (effective 28 Aug 1999): 1(1) \"'Employer', any individual, organization, partnership, political subdivision, corporation or other legal entity ...\"; 2 \"An employer may: (1) Respond in writing to a written request concerning a current or former employee from an entity or person which the employer reasonably believes to be a prospective employer ... The information provided pursuant to this section shall be consistent with the content of any service letter provided pursuant to section 290.140 for the same employee.\" 3 \"The employer shall send a copy of any letter ... to the current employee or former employee at the employee's last known address. The current or former employee may request ... a copy of the letter ... for up to one year following the date of such letter.\" 4 \"... immune from civil liability ... unless such response was false and made with knowledge that it was false or with reckless disregard for whether such response was true or false.\" 5 \"Any employer who violates the provisions of subsection 2 of this section shall be liable for compensatory damages but not punitive damages.\" 6 \"Any letter issued pursuant to this section shall not be admitted as evidence in an unemployment compensation claim.\"",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -9520,7 +9525,7 @@
       "verification_note": "Verbatim, Mo. Const. art. VII §6: \"Any public officer or employee in this state who by virtue of his office or employment names or appoints to public office or employment any relative within the fourth degree, by consanguinity or affinity, shall thereby forfeit his office or employment.\" Revisor annotation: \"(1994) Although other county commissioners cast sufficient number of votes to assure appointment, when presiding commissioner of county participated in appointment process by voting for the appointment of presiding commissioner's sister-in- law as trustee of county board (a nonpaying position), appointment violated an antinepotism provision of constitution. State ex inf. Attorney General v. Shull, 887 S.W.2d 397 (Mo. en banc).\"",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -9538,7 +9543,7 @@
       "verification_note": "Verbatim, Mo. Const. art. VII §13: \"The compensation of state, county and municipal officers shall not be increased during the term of office; nor shall the term of any officer be extended.\" Revisor annotation: \"(2012) Section is not violated by midterm increase in compensation resulting from application of a statutory formula for calculating compensation in place prior to time official was elected or took office. State ex rel. George v. Verkamp, 365 S.W.3d 598 (Mo.banc).\"",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -9555,7 +9560,7 @@
       "verification_note": "Verbatim, RSMo 50.333 (effective 28 Aug 2026): 1 \"There shall be a salary commission in every nonchartered county.\" 9 \"The salary commission shall issue, not later than December fifteenth of any year in which it meets, a report of compensation to be paid to each officer and the compensation so set shall be paid beginning with the start of the subsequent term of office of each officer.\"",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -9574,7 +9579,7 @@
       "verification_note": "Verbatim, Mo. Const. art. XIV §1 (effective 08 Dec 2022), 7(15): \"Unless a failure to do so would cause an employer to lose a monetary or licensing-related benefit under federal law, an employer may not discriminate against a person in hiring, termination or any term or condition of employment or otherwise penalize a person, if the discrimination is based upon either of the following: (a) The person's status as a qualifying patient or primary caregiver who has a valid identification card, including the person's legal use of a lawful marijuana product off the employer's premises during nonworking hours, unless the person was under the influence of medical marijuana on the premises of the place of employment or during the hours of employment; or (b) A positive drug test for marijuana components or metabolites of a person who has a valid qualifying patient identification card, unless the person used, possessed, or was under the influence of medical marijuana on the premises of the place of employment or during the hours of employment. Nothing in this subdivision shall apply to an employee in a position in which legal use of a lawful marijuana product affects in any manner a person's ability to perform job-related employment responsibilities or the safety of others, or conflicts with a bona fide occupational qualification that is reasonably related to the person's employment.\" 7(1): \"Nothing in this section permits a person to: ... (c) Operate, navigate, or be in actual physical control of any dangerous device or motor vehicle, aircraft or motorboat while under the influence of marijuana ... (d) Bring a claim against any employer ... based on the employer ... disciplining the employee or former employee, up to and including termination from employment, for working or attempting to work while under the influence of marijuana.\"",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -9591,7 +9596,7 @@
       "verification_note": "Verbatim, 49 CFR 40.151(e) (10-1-25 edition): \"You must not verify a test negative based on information that a physician recommended that the employee use a drug listed in Schedule I of the Controlled Substances Act. (e.g., under a state law that purports to authorize such recommendations, such as the 'medical marijuana' laws that some states have adopted).\" The most recent 21 CFR 1308.11 annual edition on govinfo (4-1-25) still lists marihuana in Schedule I; later rescheduling action could not be checked from allowed sources.",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-11-01",
       "cycle": "topic-rotation"
@@ -9609,7 +9614,7 @@
       "verification_note": "Verbatim, RSMo 571.107.1(6): \"The general assembly, supreme court, county or municipality may by rule, administrative regulation, or ordinance prohibit or limit the carrying of concealed firearms by permit or endorsement holders in that portion of a building owned, leased or controlled by that unit of government. Any portion of a building in which the carrying of concealed firearms is prohibited or limited shall be clearly identified by signs posted at the entrance to the restricted area. ... The statute, rule or ordinance shall not specify any criminal penalty for its violation but may specify that persons violating the statute, rule or ordinance may be denied entrance to the building, ordered to leave the building and if employees of the unit of government, be subjected to disciplinary measures ...\" 571.107.1(4): \"Any courthouse solely occupied by the circuit, appellate or supreme court, or any courtrooms, administrative offices, libraries or other rooms of any such court ... Possession of a firearm in a vehicle on the premises of any of the areas listed in this subdivision shall not be a criminal offense so long as the firearm is not removed from the vehicle or brandished while the vehicle is on the premises\"",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -9626,7 +9631,7 @@
       "verification_note": "Verbatim, RSMo 21.750.1: \"The general assembly hereby occupies and preempts the entire field of legislation touching in any way firearms, components, ammunition and supplies to the complete exclusion of any order, ordinance or regulation by any political subdivision of this state. Any existing or future orders, ordinances or regulations in this field are hereby and shall be null and void except as provided in subsection 3 of this section.\"",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -9643,7 +9648,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session",
@@ -9660,7 +9665,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session",
@@ -9678,7 +9683,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md",
+        "states/missouri.md",
         "references/time-tracking-payroll.md"
       ],
       "recheck_on": "2027-09-15",
@@ -9696,7 +9701,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session",
@@ -9715,7 +9720,7 @@
       "jurisdiction": "MO",
       "verified_on": "2026-12-18",
       "files": [
-        "references/missouri-specific.md"
+        "states/missouri.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session",

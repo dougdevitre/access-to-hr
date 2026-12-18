@@ -11,7 +11,7 @@ Government Employees Retirement System (LAGERS). It has two parts:
    payment, with an owner for each step and an employee checklist.
 
 Counties outside Missouri: skip this file. Kansas counties use KPERS or KP&F
-(references/kansas-specific.md). Other states: follow your own retirement system's employer
+(states/kansas.md). Other states: follow your own retirement system's employer
 guide `[CHECK LOCALLY: your state or local retirement system's reporting and retirement rules]`.
 
 > ⚠️ LEGAL NOTE: Educational information only, not legal or financial advice. LAGERS' own
@@ -206,7 +206,7 @@ before retiring.
 ### Key LAGERS rules for the timeline (Missouri)
 
 - **Eligibility.** The member must be vested and have reached normal, early or Rule of 80
-  retirement age (references/missouri-specific.md and references/workforce-planning.md).
+  retirement age (states/missouri.md and references/workforce-planning.md).
   LAGERS confirms eligibility, not the county.
 - **Application window.** LAGERS: "You must submit your application for retirement 30-90 days prior to when you want to start receiving your monthly benefit." Missouri law sets the same window: the member files a written application naming a retirement date not less than thirty days nor more than ninety days after filing (RSMo 70.645). The application is on the myLAGERS portal (paper on request), with a copy of the birth certificate.
 - **Options packet.** After the application, LAGERS verifies wage and employment information with the employer, then sends a Retirement Options Packet approximately 2-3 weeks before the member's retirement date. The employee returns the payment option election, tax withholding forms and, optionally, direct deposit.
@@ -284,7 +284,7 @@ Give this to the employee with the notice acknowledgment. It is information, not
 
 LAGERS rules, ECLIPSE, the RSMo citations and the LAGERS phone number above do not apply.
 Kansas counties: KPERS and KP&F, including the working-after-retirement rules
-(references/kansas-specific.md). Other states: the reconciliation steps (member counts,
+(states/kansas.md). Other states: the reconciliation steps (member counts,
 wages by member, earning-code map, error log) work with any retirement system's file, but
 the reportable-pay definition, due dates and retirement application timing come from that
 system `[CHECK LOCALLY: your retirement system's employer reporting guide]`.

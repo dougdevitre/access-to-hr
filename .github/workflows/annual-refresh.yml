@@ -38,9 +38,9 @@ jobs:
           - [ ] 457(b) deferral and catch-up limits for ${year} (IRS) → \`benefits.md\`
           - [ ] ACA affordability percentage for plan years beginning in ${year} (IRS Rev. Proc.) → \`benefits.md\`
           - [ ] Forms 1094-C/1095-C dates for $((year - 1)) forms (IRS instructions) → \`benefits.md\`, \`compliance.md\`, \`time-tracking-payroll.md\`
-          - [ ] Missouri minimum wage for ${year} (MO DOLIR) → \`missouri-specific.md\`, \`compensation.md\`, \`compliance.md\`
+          - [ ] Missouri minimum wage for ${year} (MO DOLIR) → \`states/missouri.md\`, \`compensation.md\`, \`compliance.md\`
           - [ ] IRS Publication 15-B (${year}) educational assistance and fringe rules → \`learning-development.md\`
-          - [ ] Missouri laws effective last August 28 that touch HR (revisor.mo.gov) → \`missouri-specific.md\`
+          - [ ] Missouri laws effective last August 28 that touch HR (revisor.mo.gov) → \`states/missouri.md\`
           - [ ] EEO-4: is ${year} a reporting year? Snapshot date and deadline (EEOC) → \`compliance.md\`, \`dei-pay-equity.md\`
           - [ ] Files the Skill references job summary shows as stale (Checked date over a year old)
           - [ ] Add a CHANGELOG.md entry

@@ -17,8 +17,8 @@ closed. **Closure decisions belong to the custodian of records and the county co
 
 Related files: references/privacy-and-redaction.md (what to redact and how to share Workday
 output safely), references/records-management.md (document categories, litigation holds,
-retention), references/missouri-specific.md (Missouri Sunshine Law summary),
-references/kansas-specific.md (Kansas Open Records Act), and the letter drafts in
+retention), states/missouri.md (Missouri Sunshine Law summary),
+states/kansas.md (Kansas Open Records Act), and the letter drafts in
 `templates/` (see templates/README.md).
 
 ---
@@ -109,7 +109,7 @@ Every state sets its own deadline and its own rule for what counts as a business
   passes.
 
 **Missouri:** see "Missouri — The Response Clock" below.
-**Kansas:** see references/kansas-specific.md (Kansas Open Records Act).
+**Kansas:** see states/kansas.md (Kansas Open Records Act).
 **Other states:** [CHECK LOCALLY: your state's public records law sets the response deadline,
 what counts as a business day and what a delay notice must say; confirm with the county
 counselor.]
@@ -126,7 +126,7 @@ counselor.]
 - Log when the estimate was sent and when it was paid.
 
 **Missouri:** see "Missouri — Fees and Cost Estimates" below.
-**Kansas:** see references/kansas-specific.md (Kansas Open Records Act).
+**Kansas:** see states/kansas.md (Kansas Open Records Act).
 **Other states:** [CHECK LOCALLY: what your state's law and county policy let the county
 charge, whether it may ask for payment first, and what happens if the requester doesn't pay.]
 
@@ -229,7 +229,7 @@ Keep the logs under the county's records retention schedule (references/records-
 ## Missouri — Sunshine Law Request Playbook
 
 Missouri counties only. Counties in other states: skip this section and use your state's law.
-This expands the Sunshine Law summary in references/missouri-specific.md. The text of the
+This expands the Sunshine Law summary in states/missouri.md. The text of the
 Missouri Sunshine Law (RSMo Chapter 610) is at revisor.mo.gov.
 
 ### Missouri — Open by Default
@@ -277,7 +277,7 @@ grounds in RSMo 610.021 that HR records most often raise (Missouri):
 | RSMo 610.021(5) | Nonjudicial mental or physical health proceedings involving identifiable persons, including medical diagnosis or treatment | — |
 | RSMo 610.021(1) | Legal actions, causes of action or litigation involving the county, and privileged communications with its attorneys | Minutes, votes and settlement agreements are made public on final disposition, with exceptions in the statute |
 | RSMo 610.021(14) | Records protected from disclosure by law | — |
-| RSMo 610.021(3) | Meetings, records and votes on hiring, firing, disciplining or promoting particular employees, when personal information about the employee is discussed or recorded | A final vote to hire, fire, promote or discipline is made available, as the statute provides; see references/missouri-specific.md |
+| RSMo 610.021(3) | Meetings, records and votes on hiring, firing, disciplining or promoting particular employees, when personal information about the employee is discussed or recorded | A final vote to hire, fire, promote or discipline is made available, as the statute provides; see states/missouri.md |
 
 When a record holds both open and closed material, separate them and make the open material
 available (Missouri, RSMo 610.024). For a deputy's or other employee's file, that usually

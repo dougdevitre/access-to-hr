@@ -6,7 +6,7 @@
 // working tree's dist/ is never touched. Checks:
 //   - two independent builds are byte-identical (same sha256), as the script promises
 //   - the zip holds exactly one top-level folder, named after the skill
-//   - that folder holds SKILL.md, every file in references/, templates/ and templates/job-aids/, DISCLAIMER.md and LICENSE
+//   - that folder holds SKILL.md, every file in references/, states/, templates/ and templates/job-aids/, DISCLAIMER.md and LICENSE
 //   - no dotfiles (or anything under a dot-directory) are packaged
 // Skipped only when the `zip` program is not installed.
 
@@ -21,7 +21,7 @@ import { createHash } from "node:crypto";
 const root = new URL("../../", import.meta.url).pathname;
 const hasZip = spawnSync("sh", ["-c", "command -v zip"], { encoding: "utf8" }).status === 0;
 // Everything build-skill-zip.sh reads.
-const INPUTS = ["SKILL.md", "references", "templates", "schemas", "DISCLAIMER.md", "LICENSE",
+const INPUTS = ["SKILL.md", "references", "states", "templates", "schemas", "DISCLAIMER.md", "LICENSE",
   "scripts/build-skill-zip.sh", ".github/scripts/check-skill-frontmatter.py"];
 
 const exists = (p) => access(p).then(() => true, () => false);
@@ -57,6 +57,10 @@ test("build-skill-zip.sh is reproducible and packages exactly the skill", { skip
       .filter((d) => d.isFile() && !d.name.startsWith(".") && !/\.pdf$/i.test(d.name))
       .map((d) => `references/${d.name}`);
     assert.ok(refs.length > 0, "references/ should not be empty");
+    const states = (await readdir(join(root, "states"), { withFileTypes: true }))
+      .filter((d) => d.isFile() && !d.name.startsWith(".") && !/\.pdf$/i.test(d.name))
+      .map((d) => `states/${d.name}`);
+    assert.ok(states.includes("states/missouri.md") && states.includes("states/kansas.md"), "states/ should hold the Missouri and Kansas files");
     const tpls = (await readdir(join(root, "templates"), { withFileTypes: true }))
       .filter((d) => d.isFile() && !d.name.startsWith(".") && !/\.pdf$/i.test(d.name))
       .map((d) => `templates/${d.name}`);
@@ -66,10 +70,11 @@ test("build-skill-zip.sh is reproducible and packages exactly the skill", { skip
       .filter((d) => d.isFile() && !d.name.startsWith(".") && !/\.pdf$/i.test(d.name))
       .map((d) => `templates/job-aids/${d.name}`);
     assert.ok(aids.length > 0, "templates/job-aids/ should hold the printable job aids");
-    for (const f of [...expected, ...refs, ...tpls, ...aids]) {
+    for (const f of [...expected, ...refs, ...states, ...tpls, ...aids]) {
       assert.ok(files.includes(`${a.name}/${f}`), `${f} is missing from the zip`);
     }
 
+    assert.ok(!files.includes(`${a.name}/references/missouri-specific.md`), "the old Missouri path must not be packaged");
     const dotted = entries.filter((e) => e.split("/").some((part) => part.startsWith(".")));
     assert.deepEqual(dotted, [], "the zip must not contain dotfiles");
   } finally {

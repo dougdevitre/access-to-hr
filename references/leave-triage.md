@@ -12,7 +12,7 @@ The detail for each branch lives in its own file: references/leave-absence.md (F
 accruals), references/workers-compensation.md, references/employee-relations.md (ADA
 interactive process), references/benefits.md (coverage during leave),
 references/public-safety-hr.md (deputies, jailers, fire) and, for Missouri counties,
-references/missouri-specific.md.
+states/missouri.md.
 
 > ⚠️ LEGAL NOTE: Educational information only, not legal advice. This tree helps HR ask the
   right questions in the right order; it does not decide whether a law applies to a specific
@@ -187,7 +187,7 @@ military leave is in references/lagers-reporting-retirement.md.
 ### Counties Outside Missouri
 
 Apply USERRA and your own state's military leave law. Missouri's RSMo 105.270 does not apply
-to a county in another state. Kansas counties: references/kansas-specific.md.
+to a county in another state. Kansas counties: states/kansas.md.
 
 ---
 
@@ -202,10 +202,10 @@ state, county policy and the MOU may give more.
 
 | Situation | Missouri rule (Missouri only) | Source |
 |---|---|---|
-| Domestic or sexual violence (VESSA) | Covers the state and political subdivisions, so a Missouri county is covered. Unpaid leave to address the violence: 1 workweek at 20–49 employees and 2 workweeks at 50 or more, in any 12-month period; for a county with fewer than 20 employees the statute sets no amount, so ask counsel. Safety comes first (step 0). Detail: references/missouri-specific.md | RSMo 285.625–285.670 |
+| Domestic or sexual violence (VESSA) | Covers the state and political subdivisions, so a Missouri county is covered. Unpaid leave to address the violence: 1 workweek at 20–49 employees and 2 workweeks at 50 or more, in any 12-month period; for a county with fewer than 20 employees the statute sets no amount, so ask counsel. Safety comes first (step 0). Detail: states/missouri.md | RSMo 285.625–285.670 |
 | Jury service | Missouri only: the employer may not take adverse action because an employee received or responded to a jury summons, and may not require or request use of annual, vacation, personal or sick leave for jury time. Pay during jury service follows county policy and the MOU | RSMo 494.460 |
 | Crime victim or witness | Missouri only: an employer may not discharge or discipline a witness, victim or victim's immediate family member for honoring a subpoena to testify in, attending, or helping prepare for a criminal proceeding, or require them to use vacation, personal or sick leave for it. Applies automatically to victims of dangerous felonies, domestic assault and the other crimes the section lists; for victims of other crimes and for witnesses, it applies upon written request. The section does not define "employer"; ask county counsel how it applies to the county | RSMo 595.209.1(14) |
-| Voting | Missouri only: three hours off while the polls are open, requested before election day; the employer may choose which 3 hours. No discharge, penalty or pay deduction for an employee who votes. It does not apply if the employee already has three successive hours off work while the polls are open, which matters for 12-hour shifts. Detail: references/missouri-specific.md | RSMo 115.639 |
+| Voting | Missouri only: three hours off while the polls are open, requested before election day; the employer may choose which 3 hours. No discharge, penalty or pay deduction for an employee who votes. It does not apply if the employee already has three successive hours off work while the polls are open, which matters for 12-hour shifts. Detail: states/missouri.md | RSMo 115.639 |
 | Bone marrow or organ donor | The Missouri statute grants donor leave to employees of the state of Missouri, its departments or agencies; it does not name counties or other political subdivisions. For a county employee, donor leave follows county policy and the MOU `[CHECK LOCALLY: county policy on bone marrow and organ donor leave]` | RSMo 105.266 |
 
 ---
