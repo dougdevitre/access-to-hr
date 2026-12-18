@@ -104,7 +104,7 @@ Claude Code picks up skills in `~/.claude/skills/` (for you) or `.claude/skills/
 - **Check your own state.** The state-law detail is Missouri and Kansas. The skill asks which state you're in, uses that state's file and labels the other state's rules. In any other state, confirm the rule for your state.
 - **Contracts control.** Where an MOU or CBA says something different from policy, the contract usually governs. The skill will remind you of this.
 - **Safety comes first.** If someone may be in danger, call 911. For crisis support, call or text 988.
-- **Start with a pilot.** [pilot/](pilot/README.md) has a plan, usage policy, question log, smoke test, data-handling checklist and training outline for a limited pilot with a person reviewing every answer. Send the county counselor the [counsel review packet](counsel-review/README.md) first.
+- **Start with a pilot.** [pilot/](pilot/README.md) has a plan, usage policy, question log, smoke test, data-handling checklist and training outline for a limited pilot with a person reviewing every answer. Send the county counselor the [counsel review packet](counsel-review/README.md) first, starting with its short [briefing](counsel-review/BRIEFING.md).
 
 ## How current the content is
 

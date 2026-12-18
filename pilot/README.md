@@ -36,7 +36,8 @@ Do not start the pilot until each of these is done and written down.
   breaks the fact checks or the safety tests cannot be merged. The county does not do this
   itself unless it maintains its own copy of the repository.
 - [ ] **Counsel review packet sent.** The county counselor has the packet in
-  [counsel-review/](../counsel-review/README.md): every place where the skill says a rule is
+  [counsel-review/](../counsel-review/README.md), starting with the short
+  [briefing](../counsel-review/BRIEFING.md): every place where the skill says a rule is
   unconfirmed, depends on the county's own documents, or is the counselor's call. Agree with
   the counselor which items must be reviewed before the pilot and which can wait.
 - [ ] **Data-handling sign-off.** IT, the records custodian and the county counselor have

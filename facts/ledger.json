@@ -2007,23 +2007,23 @@
     },
     {
       "id": "eeo4-biennial",
-      "claim": "EEO-4 is a mandatory biennial (odd-year) data collection; the 2025 cycle is current, and counties collect employee self-identification for it. [Corrected 2026-12-17: EEO-4 (historically biennial, odd-year; state/local governments with 100+ employees): EEOC voted Dec 8, 2026 to rescind it, effective 60 days after Federal Register publication; the 2025 cycle was never opened and will not be collected. Confirm status at eeoc.gov before running any self-identification campaign.]",
+      "claim": "EEO-4 is a mandatory biennial (odd-year) data collection; the 2025 cycle is current, and counties collect employee self-identification for it. [Corrected 2026-12-17: EEO-4 (historically biennial, odd-year; state/local governments with 100+ employees): EEOC voted Dec 8, 2026 to rescind it, effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958); the 2025 cycle was never opened and will not be collected. Confirm status at eeoc.gov before running any self-identification campaign.]",
       "value": "collection. Confirm status at eeoc.gov before running any self-identification campaign",
       "match": [
         "collection. Confirm status at eeoc.gov before running any self-identification campaign",
-        "State and local governments with 100+ employees; historically biennial (odd years). The EEOC voted Dec 8, 2026 to rescind it, effective 60 days after Federal Register publication; the EEOC had not opened a 2025 EEO-4 collection. Confirm status at eeoc.gov before any self-identification campaign",
-        "effective 60 days after Federal Register publication; the EEOC had not opened a 2025 EEO-4",
+        "State and local governments with 100+ employees; historically biennial (odd years). The EEOC voted Dec 8, 2026 to rescind it, effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958); the EEOC had not opened a 2025 EEO-4 collection. Confirm status at eeoc.gov before any self-identification campaign",
+        "effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958); the EEOC had not opened a 2025 EEO-4",
         "(odd-year) data collection (EEOC). The EEOC voted Dec 8, 2026 to rescind the EEO-4 report,",
-        "rescission is effective 60 days after Federal Register publication, and the EEOC had not opened a 2025 EEO-4 collection",
-        "the EEOC voted to rescind the EEO-1 through EEO-6 reports and their recordkeeping, effective 60 days after Federal Register publication",
-        "the EEOC voted Dec 8, 2026 to rescind the EEO-4 and its related recordkeeping requirements, effective 60 days after Federal Register publication",
-        "EEOC voted Dec 8, 2026 to rescind EEO-4, effective 60 days after Federal Register publication",
-        "the EEOC voted 2-1 to approve a final rule rescinding the EEO-1 through EEO-6 reports, EEO-4 included, and the recordkeeping tied to them, effective 60 days after Federal Register publication",
-        "the EEOC voted Dec 8, 2026 to rescind it (effective 60 days after Federal Register publication)"
+        "rescission is effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958), and the EEOC had not opened a 2025 EEO-4 collection",
+        "the EEOC voted to rescind the EEO-1 through EEO-6 reports and their recordkeeping, effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958)",
+        "the EEOC voted Dec 8, 2026 to rescind the EEO-4 and its related recordkeeping requirements, effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958)",
+        "EEOC voted Dec 8, 2026 to rescind EEO-4, effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958)",
+        "the EEOC voted 2-1 to approve a final rule rescinding the EEO-1 through EEO-6 reports, EEO-4 included, and the recordkeeping tied to them, effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958)",
+        "the EEOC voted Dec 8, 2026 to rescind it (effective Feb. 9, 2027; final rule published Dec. 11, 2026, 91 FR 81958)"
       ],
-      "source": "https://www.eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements",
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25183.htm",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/compliance.md",
         "references/dei-pay-equity.md",
@@ -2032,43 +2032,46 @@
         "references/hr-communications.md",
         "SKILL.md"
       ],
-      "recheck_on": "2027-03-01",
-      "cycle": "federal-register"
+      "recheck_on": "2027-02-10",
+      "cycle": "federal-register",
+      "verification_note": "Federal Register publication, read 2026-12-18 at https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25183.htm: \"[Federal Register Volume 91, Number 237 (Friday, December 11, 2026)]\" \"[Rules and Regulations]\" \"[Pages 81958-82002]\" \"[FR Doc No: 2026-25183]\"; (line breaks collapsed) \"29 CFR Part 1602 RIN 3046-AB37 Removal of Reporting Requirements AGENCY: Equal Employment Opportunity Commission. ACTION: Final rule.\"; \"DATES: This final rule is effective February 9, 2027.\" The EEOC final-rule page (https://www.eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements, read 2026-12-18) still shows the pre-publication text: \"This final rule is effective [INSERT DATE 60 DAYS AFTER DATE OF PUBLICATION IN THE FEDERAL REGISTER].\" Recheck after Feb. 9, 2027: revise 'Until the rule takes effect' wording once the rule is in effect."
     },
     {
       "id": "eeo4-no-observation",
-      "claim": "County policy: do not assign race or ethnicity based on observation in Workday (the EEO-4 instructions allowed observer identification as a fallback). [Corrected 2026-12-17: the EEOC voted Dec. 8, 2026 to rescind the EEO-4 report and its recordkeeping requirements, effective 60 days after Federal Register publication. Until the rule takes effect the EEO-4 recordkeeping requirement still applies; the earlier statement that self-ID data is 'now voluntary for federal purposes' was premature and has been removed.]",
+      "claim": "County policy: do not assign race or ethnicity based on observation in Workday (the EEO-4 instructions allowed observer identification as a fallback). [Corrected 2026-12-17: the EEOC voted Dec. 8, 2026 to rescind the EEO-4 report and its recordkeeping requirements, effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958). Until the rule takes effect the EEO-4 recordkeeping requirement still applies; the earlier statement that self-ID data is 'now voluntary for federal purposes' was premature and has been removed.]",
       "value": "Do not assign race or ethnicity based on observation in Workday",
       "match": [
         "Do not assign race or ethnicity based on observation in Workday",
-        "the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report and its recordkeeping requirements, effective 60 days after Federal Register publication"
+        "the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report and its recordkeeping requirements, effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958)"
       ],
-      "source": "https://www.eeoc.gov/newsroom/eeoc-rescinds-annual-race-and-sex-reporting-requirements",
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25183.htm",
       "jurisdiction": "practice",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/dei-pay-equity.md"
       ],
-      "recheck_on": "2027-03-01",
-      "cycle": "federal-register"
+      "recheck_on": "2027-02-10",
+      "cycle": "federal-register",
+      "verification_note": "Federal Register publication, read 2026-12-18 at https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25183.htm: \"[Federal Register Volume 91, Number 237 (Friday, December 11, 2026)]\" \"[Rules and Regulations]\" \"[Pages 81958-82002]\" \"[FR Doc No: 2026-25183]\"; (line breaks collapsed) \"29 CFR Part 1602 RIN 3046-AB37 Removal of Reporting Requirements AGENCY: Equal Employment Opportunity Commission. ACTION: Final rule.\"; \"DATES: This final rule is effective February 9, 2027.\" EEOC newsroom (https://www.eeoc.gov/newsroom/eeoc-rescinds-annual-race-and-sex-reporting-requirements, read 2026-12-18): \"Press Release 12-08-2026\" ... \"The final rule will become effective 60 days after publication in the Federal Register.\" Recheck after Feb. 9, 2027: revise 'Until the rule takes effect' wording once the rule is in effect."
     },
     {
       "id": "eeo4-instruction-booklet",
-      "claim": "EEO-4 data elements and snapshot date are set in the EEOC instruction booklet for each cycle. [Corrected 2026-12-17: The EEOC rescinded the EEO-4 report (29 CFR 1602.32) by a final rule adopted Dec. 8, 2026, effective 60 days after Federal Register publication (reported as Feb. 9, 2027). No 2025 EEO-4 cycle was opened, and no new instruction booklet or snapshot date is expected. Keep prior EEO-4 data and check any state, local or grant demographic reporting duties.]",
-      "value": "EEO-4 instruction booklet and snapshot date: the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report (29 CFR 1602.32), effective 60 days after Federal Register publication. The EEOC had not opened a 2025 EEO-4 collection, and no new booklet or snapshot date is expected. Keep prior EEO-4 data and check any state, local or grant demographic reporting duties",
+      "claim": "EEO-4 data elements and snapshot date are set in the EEOC instruction booklet for each cycle. [Corrected 2026-12-17: The EEOC voted Dec. 8, 2026 to rescind the EEO-4 report (29 CFR 1602.32) by a final rule published Dec. 11, 2026 (91 FR 81958) and effective Feb. 9, 2027. No 2025 EEO-4 cycle was opened, and no new instruction booklet or snapshot date is expected. Keep prior EEO-4 data and check any state, local or grant demographic reporting duties.]",
+      "value": "EEO-4 instruction booklet and snapshot date: the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report (29 CFR 1602.32), effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958). The EEOC had not opened a 2025 EEO-4 collection, and no new booklet or snapshot date is expected. Keep prior EEO-4 data and check any state, local or grant demographic reporting duties",
       "match": [
-        "EEO-4 instruction booklet and snapshot date: the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report (29 CFR 1602.32), effective 60 days after Federal Register publication. The EEOC had not opened a 2025 EEO-4 collection, and no new booklet or snapshot date is expected. Keep prior EEO-4 data and check any state, local or grant demographic reporting duties",
-        "No new EEO-4 instruction booklet or snapshot date is expected: the EEOC voted Dec 8, 2026 to rescind the EEO-4 report (29 CFR 1602.32), effective 60 days after Federal Register publication, and had not opened a 2025 collection."
+        "EEO-4 instruction booklet and snapshot date: the EEOC voted on Dec. 8, 2026 to rescind the EEO-4 report (29 CFR 1602.32), effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958). The EEOC had not opened a 2025 EEO-4 collection, and no new booklet or snapshot date is expected. Keep prior EEO-4 data and check any state, local or grant demographic reporting duties",
+        "No new EEO-4 instruction booklet or snapshot date is expected: the EEOC voted Dec 8, 2026 to rescind the EEO-4 report (29 CFR 1602.32), effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958), and had not opened a 2025 collection."
       ],
-      "source": "https://www.eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements",
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25183.htm",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/compliance.md",
         "references/dei-pay-equity.md"
       ],
-      "recheck_on": "2027-03-01",
-      "cycle": "federal-register"
+      "recheck_on": "2027-02-10",
+      "cycle": "federal-register",
+      "verification_note": "Federal Register publication, read 2026-12-18 at https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25183.htm: \"[Federal Register Volume 91, Number 237 (Friday, December 11, 2026)]\" \"[Rules and Regulations]\" \"[Pages 81958-82002]\" \"[FR Doc No: 2026-25183]\"; (line breaks collapsed) \"29 CFR Part 1602 RIN 3046-AB37 Removal of Reporting Requirements AGENCY: Equal Employment Opportunity Commission. ACTION: Final rule.\"; \"DATES: This final rule is effective February 9, 2027.\" Same document: \"It removes current Sec. Sec. 1602.2 through 1602.13, 1602.15 through 1602.19, 1602.22 through 1602.27, 1602.30, 1602.32 through 1602.35,\" Recheck after Feb. 9, 2027: revise 'Until the rule takes effect' wording once the rule is in effect."
     },
     {
       "id": "eeo4-rescission-keeps-records",
@@ -2080,13 +2083,14 @@
       ],
       "source": "https://www.eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/compliance.md",
         "references/records-management.md"
       ],
-      "recheck_on": "2027-03-01",
-      "cycle": "federal-register"
+      "recheck_on": "2027-02-10",
+      "cycle": "federal-register",
+      "verification_note": "Federal Register publication, read 2026-12-18 at https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25183.htm: \"[Federal Register Volume 91, Number 237 (Friday, December 11, 2026)]\" \"[Rules and Regulations]\" \"[Pages 81958-82002]\" \"[FR Doc No: 2026-25183]\"; \"DATES: This final rule is effective February 9, 2027.\" Same document (page 81959): \"The rule retains the general record-preservation provisions of part 1602 that are not tied to the EEO Reports, conforms the apprenticeship provision to Sec. 709(c), and does not authorize or require the destruction of any record.\""
     },
     {
       "id": "eeo-protected-activity",
@@ -6263,10 +6267,14 @@
     },
     {
       "id": "mo-post-clee-2026-hours",
-      "claim": "For the January 1 to December 31, 2026 reporting period, Missouri POST requires peace officers licensed before January 1, 2026 to obtain 24 hours of CLEE, with at least 8 hours from an approved provider, 2 hours each in legal studies, technical studies, interpersonal perspectives and firearms skill development, and 1 hour each of racial profiling, implicit bias and de-escalation within the 24; officers licensed in 2026 start CLEE in 2027.",
+      "claim": "For the January 1 to December 31, 2026 reporting period, the most recent period Missouri POST has published as of 2026-12-18, POST requires peace officers licensed before January 1, 2026 to obtain 24 hours of CLEE, with at least 8 hours from an approved provider, 2 hours each in legal studies, technical studies, interpersonal perspectives and firearms skill development, and 1 hour each of racial profiling, implicit bias and de-escalation within the 24; officers licensed in 2026 start CLEE in 2027; officers not shown compliant with 2026 requirements by March 15, 2027 may, at the discretion of the Director of Public Safety, have their license made inactive. RSMo 590.050.1(1) leaves the continuing-education requirements to the POST commission and does not itself set an annual hour total.",
       "value": "Missouri POST requires 24 hours of Continuing Law Enforcement Education (CLEE)",
       "match": [
-        "Missouri POST requires 24 hours of Continuing Law Enforcement Education (CLEE) for officers licensed before January 1, 2026, including at least 8 hours from an approved provider, 2 hours each in legal studies, technical studies, interpersonal perspectives and firearms skill development, and 1 hour each of racial profiling, implicit bias and de-escalation within the 24"
+        "Missouri POST requires 24 hours of Continuing Law Enforcement Education (CLEE) for officers licensed before January 1, 2026, including at least 8 hours from an approved provider, 2 hours each in legal studies, technical studies, interpersonal perspectives and firearms skill development, and 1 hour each of racial profiling, implicit bias and de-escalation within the 24",
+        "For the most recent period POST has published (January 1 to December 31, 2026)",
+        "officers who have not shown 2026 compliance by March 15, 2027 may, at the discretion of the Director of Public Safety, have their license made inactive",
+        "Before applying these figures to 2027 or later, check the POST CLEE page for the current period.",
+        "Section 590.050.1 does not itself set the annual hour total."
       ],
       "source": "https://dps.mo.gov/dir/programs/post/clee-training.php",
       "jurisdiction": "MO",
@@ -6274,9 +6282,9 @@
       "files": [
         "references/public-safety-hr.md"
       ],
-      "recheck_on": "2027-01-15",
+      "recheck_on": "2027-02-15",
       "cycle": "volatile-180",
-      "verification_note": "Read 2026-12-18 by automated fetch of https://dps.mo.gov/dir/programs/post/clee-training.php: \"Peace officers licensed prior to Jan. 1, 2026 must obtain 24 hours of Continuing Law Enforcement Education (CLEE) by Dec. 31, 2026, with at least 8 of the 24 hours coming from an \"Approved Provider\" of training. Of these 24 hours, officers must obtain a minimum of: 2 hours in Legal Studies; 2 hours in Technical Studies; 2 hours in Interpersonal Perspectives; 2 hours of Skill Development in the area of Firearms; 16 hours of Electives ...; 1 hour of Racial Profiling training; 1 hour of Implicit Bias training; and 1 hour of De-escalation training. Racial Profiling, Implicit Bias, and De-escalation training are part of the required 24 hours, not in addition to it.\" and \"Peace officers licensed in 2026 will not be required to complete CLEE training until calendar year 2027.\""
+      "verification_note": "Read 2026-12-18 by automated fetch of https://dps.mo.gov/dir/programs/post/clee-training.php (no 2027 requirements posted; on-page heading: \"2026 Continuing Law Enforcement Education (CLEE) Training and Reporting Requirements for Missouri Peace Officers\"; the HTML <title> still says \"2025\"): \"The CLEE training requirements for the Jan. 1, 2026 to Dec.  31, 2026 reporting period are outlined below:\" \"Peace officers licensed prior to Jan. 1, 2026 must obtain 24 hours of Continuing Law Enforcement Education (CLEE) by Dec. 31, 2026, with at least 8 of the 24 hours coming from an \"Approved Provider\" of training. Of these 24 hours, officers must obtain a minimum of: 2 hours in Legal Studies; 2 hours in Technical Studies; 2 hours in Interpersonal Perspectives; 2 hours of Skill Development in the area of Firearms; ...; 1 hour of Racial Profiling training; 1 hour of Implicit Bias training; and 1 hour of De-escalation training.\" \"Racial Profiling, Implicit Bias, and De-escalation training are part of the required 24 hours, not in addition to it.\" \"Officers who fail to show they are compliant with their 2026 CLEE training requirements by March 15, 2027, may, at the discretion of the Director of Public Safety, have their peace officer license made inactive, which means they cannot hold a commission until they demonstrate they have completed their CLEE training requirements.\" \"Peace officers licensed in 2026 will not be required to complete CLEE training until calendar year 2027.\" Also read 2026-12-18 https://revisor.mo.gov/main/OneSection.aspx?section=590.050 (effective 28 Aug 2026): \"(1) The POST commission shall establish requirements for the continuing education of all peace officers.\" 11 CSR 75-15 (sos.mo.gov) not read: host blocked. Recheck after POST posts the 2027 period."
     },
     {
       "id": "mo-post-590-050-statutory-ce",
@@ -6833,11 +6841,14 @@
       "claim": "On December 8, 2026 the EEOC voted to approve a final rule rescinding the selection standards of the Uniform Guidelines on Employee Selection Procedures (29 CFR Part 1607), keeping the recordkeeping provisions; the rule takes effect 30 days after Federal Register publication.",
       "value": "effective 30 days after Federal Register publication; it kept the recordkeeping provisions",
       "match": [
-        "on December 8, 2026 the EEOC voted to rescind the selection standards of the Uniform Guidelines (29 CFR Part 1607), including the four-fifths rule, effective 30 days after Federal Register publication; it kept the recordkeeping provisions"
+        "on December 8, 2026 the EEOC voted to rescind the",
+        "selection standards of the Uniform Guidelines (29 CFR Part 1607), including the four-fifths rule,",
+        "effective 30 days after Federal Register publication; it kept the recordkeeping provisions"
       ],
       "source": "https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
+      "verification_note": "EEOC press release (12-08-2026), https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures, read 2026-12-18: \"The Commission will retain the Uniform Guidelines’ recordkeeping provisions and certain related definitions, which it may address in a separate proceeding.\" and \"The final rule will become effective 30 days after publication in the Federal Register.\" Not yet published as of the December 17, 2026 issue: the govinfo Federal Register contents (front matter) for December 8-17, 2026 (Vol. 91, through No. 241), e.g. https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/FR-2026-12-17-FrontMatter.pdf, read 2026-12-18, list no EEOC Uniform Guidelines / Part 1607 document; the December 18 issue was not yet on govinfo, and www.federalregister.gov could not be reached from the session.",
       "files": [
         "references/recruiting.md"
       ],
@@ -8647,7 +8658,7 @@
     },
     {
       "id": "eeo4-copy-3-years-1602-32",
-      "claim": "Political jurisdictions with 100 or more employees, and those with 15 or more that the EEOC asks to file, file the EEO-4 biennially (29 CFR 1602.32). While 29 CFR 1602.32 is in effect, a political jurisdiction that files the EEO-4 keeps a copy of the most recently filed EEO-4 at its central office for 3 years; the EEOC final rule rescinding the EEO-4 removes 1602.32 when it takes effect.",
+      "claim": "Political jurisdictions with 100 or more employees, and those with 15 or more that the EEOC asks to file, file the EEO-4 biennially (29 CFR 1602.32). While 29 CFR 1602.32 is in effect, a political jurisdiction that files the EEO-4 keeps a copy of the most recently filed EEO-4 at its central office for 3 years; the EEOC final rule rescinding the EEO-4 removes 1602.32 when it takes effect (Feb. 9, 2027; 91 FR 81958, Dec. 11, 2026).",
       "value": "at the central office of the political jurisdiction for a period of 3 years",
       "match": [
         "| 3 years, at the central office | 29 CFR 1602.32 |",
@@ -8657,14 +8668,14 @@
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1602-32.xml",
       "jurisdiction": "US",
-      "verification_note": "Verbatim, 29 CFR 1602.32, annual edition 2025-07-01 (govinfo): \"Every such political jurisdiction shall retain at all times a copy of the most recently filed EEO-4 at the central office of the political jurisdiction for a period of 3 years and shall make the same available if requested by an officer, agent, or employee of the Commission\". EEOC final rule page (eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements, read 2026-12-18): \"It removes current §§ 1602.2 through 1602.13, ... 1602.30, 1602.32 through 1602.35, ...\" and \"The rule retains the general record-preservation provisions of part 1602 that are not tied to the EEO Reports, conforms the apprenticeship provision to § 709(c), and does not authorize or require the destruction of any record.\" Filing scope, same govinfo page (https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1602-32.xml), read 2026-12-18 for hr-communications.md and hr-director-playbook.md: \"On or before September 30, 1993, and biennially thereafter, certain political jurisdictions ... shall file ... EEO-4 ... The political jurisdictions covered by this section are (a) those which have 100 or more employees, and (b) those other political jurisdictions which have 15 or more employees from whom the Commission requests the filing of reports.\"",
+      "verification_note": "Verbatim, 29 CFR 1602.32, annual edition 2025-07-01 (govinfo): \"Every such political jurisdiction shall retain at all times a copy of the most recently filed EEO-4 at the central office of the political jurisdiction for a period of 3 years and shall make the same available if requested by an officer, agent, or employee of the Commission\". EEOC final rule page (eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements, read 2026-12-18): \"It removes current §§ 1602.2 through 1602.13, ... 1602.30, 1602.32 through 1602.35, ...\" and \"The rule retains the general record-preservation provisions of part 1602 that are not tied to the EEO Reports, conforms the apprenticeship provision to § 709(c), and does not authorize or require the destruction of any record.\" Filing scope, same govinfo page (https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1602-32.xml), read 2026-12-18 for hr-communications.md and hr-director-playbook.md: \"On or before September 30, 1993, and biennially thereafter, certain political jurisdictions ... shall file ... EEO-4 ... The political jurisdictions covered by this section are (a) those which have 100 or more employees, and (b) those other political jurisdictions which have 15 or more employees from whom the Commission requests the filing of reports.\" Federal Register publication, read 2026-12-18 at https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25183.htm: \"[Federal Register Volume 91, Number 237 (Friday, December 11, 2026)]\" \"[Pages 81958-82002]\" \"[FR Doc No: 2026-25183]\"; \"DATES: This final rule is effective February 9, 2027.\" Same document: \"It removes current Sec. Sec. 1602.2 through 1602.13, 1602.15 through 1602.19, 1602.22 through 1602.27, 1602.30, 1602.32 through 1602.35,\"",
       "verified_on": "2026-12-18",
       "files": [
         "references/records-management.md",
         "references/hr-communications.md",
         "references/hr-director-playbook.md"
       ],
-      "recheck_on": "2027-03-01",
+      "recheck_on": "2027-02-10",
       "cycle": "federal-register"
     },
     {
@@ -8676,12 +8687,12 @@
       ],
       "source": "https://www.eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements",
       "jurisdiction": "US",
-      "verification_note": "Verbatim, EEOC final rule page (read 2026-12-18): \"It retains, with conforming amendments and the addition of references to the PWFA, the general record-preservation provisions at current §§ 1602.14, 1602.21, 1602.28, 1602.31, 1602.40, and 1602.49.\" Derivation table: \"1602.31 Preservation of records made or kept (political jurisdictions) 1602.6 Retained; PWFA reference added\". Current 29 CFR 1602.31 (govinfo, 2025-07-01 edition): records \"shall be preserved by the political jurisdiction for a period of 2 years from the date of the making of the record or the personnel action involved, whichever occurs later\" and, after a charge, \"until final disposition of the charge or the action\".",
+      "verification_note": "Verbatim, EEOC final rule page (read 2026-12-18): \"It retains, with conforming amendments and the addition of references to the PWFA, the general record-preservation provisions at current §§ 1602.14, 1602.21, 1602.28, 1602.31, 1602.40, and 1602.49.\" Derivation table: \"1602.31 Preservation of records made or kept (political jurisdictions) 1602.6 Retained; PWFA reference added\". Current 29 CFR 1602.31 (govinfo, 2025-07-01 edition): records \"shall be preserved by the political jurisdiction for a period of 2 years from the date of the making of the record or the personnel action involved, whichever occurs later\" and, after a charge, \"until final disposition of the charge or the action\". Federal Register publication, read 2026-12-18 at https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25183.htm: \"[Federal Register Volume 91, Number 237 (Friday, December 11, 2026)]\" \"[Pages 81958-82002]\" \"[FR Doc No: 2026-25183]\"; \"DATES: This final rule is effective February 9, 2027.\" Same document: \"It retains, with conforming amendments and the addition of references to the PWFA, the general record-preservation provisions at current Sec. Sec. 1602.14, 1602.21, 1602.28, 1602.31, 1602.40, and 1602.49.\"",
       "verified_on": "2026-12-18",
       "files": [
         "references/records-management.md"
       ],
-      "recheck_on": "2027-03-01",
+      "recheck_on": "2027-02-10",
       "cycle": "federal-register"
     },
     {
@@ -9192,7 +9203,7 @@
     },
     {
       "id": "eeo4-records-15-employees-1602-30",
-      "claim": "Every political jurisdiction with 15 or more employees must make or keep the records needed to complete the EEO-4 report, whether or not it must file the report (29 CFR 1602.30). The EEOC voted Dec. 8, 2026 to rescind the EEO-4 and its recordkeeping (see eeo4-biennial); until that rule takes effect, 1602.30 is in force.",
+      "claim": "Every political jurisdiction with 15 or more employees must make or keep the records needed to complete the EEO-4 report, whether or not it must file the report (29 CFR 1602.30). The EEOC voted Dec. 8, 2026 to rescind the EEO-4 and its recordkeeping (see eeo4-biennial); the final rule was published Dec. 11, 2026 (91 FR 81958) and takes effect Feb. 9, 2027; until then, 1602.30 is in force.",
       "value": "every political jurisdiction with 15 or more employees must keep the records needed for the EEO-4 report (29 CFR 1602.30)",
       "match": [
         "every political jurisdiction with 15 or more employees must keep the records needed for the EEO-4 report (29 CFR 1602.30)"
@@ -9202,9 +9213,9 @@
       "files": [
         "references/hr-communications.md"
       ],
-      "recheck_on": "2027-03-01",
+      "recheck_on": "2027-02-10",
       "cycle": "federal-register",
-      "verification_note": "Verbatim, 29 CFR 1602.30 (revised as of 2025-07-01, govinfo): \"every political jurisdiction with 15 or more employees is required to make or keep records and the information therefrom which are or would be necessary for the completion of report EEO-4 under the circumstances set forth in the instructions thereto, whether or not the political jurisdiction is required to file such report under § 1602.32\". Checked 2026-12-18. Recheck on the federal-register cycle: once the EEO-4 rescission rule is published and effective, this sentence must be revised.",
+      "verification_note": "Verbatim, 29 CFR 1602.30 (revised as of 2025-07-01, govinfo): \"every political jurisdiction with 15 or more employees is required to make or keep records and the information therefrom which are or would be necessary for the completion of report EEO-4 under the circumstances set forth in the instructions thereto, whether or not the political jurisdiction is required to file such report under § 1602.32\". Checked 2026-12-18. Federal Register publication, read 2026-12-18 at https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25183.htm: \"[Federal Register Volume 91, Number 237 (Friday, December 11, 2026)]\" \"[Pages 81958-82002]\" \"[FR Doc No: 2026-25183]\"; \"DATES: This final rule is effective February 9, 2027.\" Same document: \"It removes current Sec. Sec. 1602.2 through 1602.13, 1602.15 through 1602.19, 1602.22 through 1602.27, 1602.30, 1602.32 through 1602.35,\" Recheck on 2027-02-10: once the rule is in effect (Feb. 9, 2027), this sentence must be revised.",
       "verified_on": "2026-12-18"
     },
     {

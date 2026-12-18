@@ -22,7 +22,7 @@ supports each one.
 | By January 31 (next business day if a weekend or holiday; February 1, 2027 for tax-year 2026 forms) | Furnish Forms W-2 to employees and file W-2/W-3 with SSA; a Form 8809 extension to file with SSA is not automatic and does not extend the deadline to furnish employees (that needs Form 15397) | IRS |
 | Early in year | Furnish and file ACA Forms 1095-C / 1094-C | 2026 forms: furnish 1095-C to full-time employees by March 2, 2027 (automatically extended from January 31; no further extension). File with the IRS by March 1, 2027 on paper or March 31, 2027 electronically. Electronic filing is required at 10 or more information returns in total, and Form 8809 gives an automatic 30-day extension of time to file (IRS Instructions for Forms 1094-C and 1095-C (2026)) |
 | Annually | Review required federal and Missouri workplace posters | MO DOLIR posters page via labor.mo.gov/new-employer |
-| Historically biennial (odd years); EEOC voted Dec 8, 2026 to rescind | EEO-4 report — state and local governments with 100+ employees; rescission is effective 60 days after Federal Register publication, and the EEOC had not opened a 2025 EEO-4 collection. Confirm status at eeoc.gov before any self-identification campaign | EEOC |
+| Historically biennial (odd years); EEOC voted Dec 8, 2026 to rescind | EEO-4 report — state and local governments with 100+ employees; rescission is effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958), and the EEOC had not opened a 2025 EEO-4 collection. Confirm status at eeoc.gov before any self-identification campaign | EEOC |
 | Annually | FLSA exempt status audit | references/time-tracking-payroll.md |
 | Annually | Accrual plan audit against MOUs | references/leave-absence.md |
 | Annually | I-9 self-audit | references/records-management.md |
@@ -66,12 +66,12 @@ supports each one.
 
 - Historically required of state and local governments with 100 or more employees as a biennial
   (odd-year) data collection (EEOC). The EEOC voted Dec 8, 2026 to rescind the EEO-4 report,
-  effective 60 days after Federal Register publication; the EEOC had not opened a 2025 EEO-4
+  effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958); the EEOC had not opened a 2025 EEO-4
   collection. Confirm status at eeoc.gov before running any self-identification campaign
 - Data (prior cycles): full-time, part-time and new hires by job category, salary band, sex and
   race/ethnicity (per the last EEO-4 instruction booklet). No new EEO-4 instruction booklet or
   snapshot date is expected: the EEOC voted Dec 8, 2026 to rescind the EEO-4 report (29 CFR
-  1602.32), effective 60 days after Federal Register publication, and had not opened a 2025
+  1602.32), effective Feb. 9, 2027 (final rule published Dec. 11, 2026, 91 FR 81958), and had not opened a 2025
   collection. Keep prior EEO-4 data and the related records (the final rule does not authorize
   or require the destruction of any record), and check any state, local or grant demographic
   reporting duties
