@@ -16,18 +16,18 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-251 items.
+253 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
-| OPEN QUESTION | 76 | County counselor |
+| OPEN QUESTION | 78 | County counselor |
 | VERIFY | 36 | Counsel or HR (source check) |
 | CHECK LOCALLY | 139 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
-| Missouri (MO) | 51 | 11 | 0 | 62 |
-| Federal (US) | 5 | 9 | 0 | 14 |
+| Missouri (MO) | 52 | 11 | 0 | 63 |
+| Federal (US) | 6 | 9 | 0 | 15 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
 | County policy | 0 | 0 | 139 | 139 |
 | Jurisdiction unclear | 19 | 5 | 0 | 24 |
@@ -48,7 +48,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/job-classification.md](../references/job-classification.md) | 0 | 1 | 1 | 2 |
 | [references/labor-relations.md](../references/labor-relations.md) | 4 | 0 | 2 | 6 |
 | [references/lagers-reporting-retirement.md](../references/lagers-reporting-retirement.md) | 0 | 0 | 15 | 15 |
-| [references/leave-absence.md](../references/leave-absence.md) | 0 | 0 | 2 | 2 |
+| [references/leave-absence.md](../references/leave-absence.md) | 1 | 0 | 2 | 3 |
 | [references/leave-triage.md](../references/leave-triage.md) | 2 | 0 | 8 | 10 |
 | [references/mandated-reporters.md](../references/mandated-reporters.md) | 2 | 1 | 6 | 9 |
 | [references/offboarding-separation.md](../references/offboarding-separation.md) | 4 | 1 | 6 | 11 |
@@ -66,7 +66,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/time-tracking-payroll.md](../references/time-tracking-payroll.md) | 1 | 0 | 0 | 1 |
 | [references/workers-compensation.md](../references/workers-compensation.md) | 0 | 1 | 1 | 2 |
 | [states/kansas.md](../states/kansas.md) | 1 | 11 | 0 | 12 |
-| [states/missouri.md](../states/missouri.md) | 10 | 0 | 0 | 10 |
+| [states/missouri.md](../states/missouri.md) | 11 | 0 | 0 | 11 |
 | [templates/README.md](../templates/README.md) | 2 | 0 | 0 | 2 |
 | [templates/board-memo-new-classification.md](../templates/board-memo-new-classification.md) | 0 | 0 | 1 | 1 |
 | [templates/board-memo-new-position.md](../templates/board-memo-new-position.md) | 0 | 0 | 1 | 1 |
@@ -101,12 +101,12 @@ and is not listed. Sentences each phrase matched (a sentence can match more than
 | is not settled / isn't settled / not (yet) settled | 3 |
 | unsettled | 0 |
 | unclear whether / the text (statute, law) is unclear | 1 |
-| does not say (expressly) whether / does not expressly address | 6 |
+| does not say (expressly) whether / does not expressly address | 7 |
 | open (legal) question | 0 |
 | (county) counselor decides / counsel decides | 24 |
 | the county counselor's call / position / view | 15 |
 | ask (or confirm with) the county counselor whether | 8 |
-| a question (questions) for the county counselor / county counsel | 20 |
+| a question (questions) for the county counselor / county counsel | 21 |
 
 ## Recommended review order
 
@@ -143,9 +143,9 @@ items.csv is sorted in this order.
 
 ## Items
 
-### OPEN QUESTION (76)
+### OPEN QUESTION (78)
 
-#### OPEN QUESTION — Missouri (MO) (51)
+#### OPEN QUESTION — Missouri (MO) (52)
 
 **Board memo reclassification — Notes for HR**
 
@@ -197,8 +197,8 @@ items.csv is sorted in this order.
 
 **Leave triage — Missouri Only: Other Statutory Leaves**
 
-- `Q-31257106d9` [references/leave-triage.md:209](../references/leave-triage.md#L209) — See states/missouri.md, Missouri — Leave Laws, for details; the county counselor decides whether a particular absence is covered
-- `Q-ab155ca5a8` [references/leave-triage.md:209](../references/leave-triage.md#L209) — The statute bars termination and does not expressly address lesser discipline; members of Missouri Task Force One also get the employment, reemployment, retention, promotion and discrimination protections of Title 38 of the United States Code (RSMo 320.336.6).
+- `Q-31257106d9` [references/leave-triage.md:212](../references/leave-triage.md#L212) — See states/missouri.md, Missouri — Leave Laws, for details; the county counselor decides whether a particular absence is covered
+- `Q-ab155ca5a8` [references/leave-triage.md:212](../references/leave-triage.md#L212) — The statute bars termination and does not expressly address lesser discipline; members of Missouri Task Force One also get the employment, reemployment, retention, promotion and discrimination protections of Title 38 of the United States Code (RSMo 320.336.6).
 
 **Mandated reporters — Missouri — County Role Map**
 
@@ -206,13 +206,14 @@ items.csv is sorted in this order.
 
 **Missouri (MO) state file — Missouri — Holidays, Breaks, Pay Frequency and Tobacco**
 
-- `Q-d318533166` [states/missouri.md:326](../states/missouri.md#L326) — County action (Missouri): whether RSMo 290.080 (which names corporations and railroad operators) and 290.145 (which does not define "employer" and exempts only religious organizations, church-operated institutions and not-for-profit organizations whose principal business is health care promotion) reach a county, whether the county must close on or pay for each RSMo 9.010 holiday (the section…
+- `Q-d318533166` [states/missouri.md:327](../states/missouri.md#L327) — County action (Missouri): whether RSMo 290.080 (which names corporations and railroad operators) and 290.145 (which does not define "employer" and exempts only religious organizations, church-operated institutions and not-for-profit organizations whose principal business is health care promotion) reach a county, whether the county must close on or pay for each RSMo 9.010 holiday (the section…
 
 **Missouri (MO) state file — Missouri — Leave Laws**
 
-- `Q-c68179040f` [states/missouri.md:218](../states/missouri.md#L218) — Whether the section applies to the county, whether 595.218 reaches a county acting as employer, and what remedy is available, are questions for county counsel.
-- `Q-0d9633964a` [states/missouri.md:219](../states/missouri.md#L219) — Whether a particular absence is covered (for example, a call that comes in after the shift starts) is a question for the county counselor.
-- `Q-39a1a04052` [states/missouri.md:219](../states/missouri.md#L219) — The statute bars termination; it does not expressly address lesser discipline, so hold any attendance point or discipline until the county counselor reviews.
+- `Q-2bbbe5a61f` [states/missouri.md:218](../states/missouri.md#L218) — The statute does not say whether the absence is paid; pay follows county policy/MOU.
+- `Q-c68179040f` [states/missouri.md:219](../states/missouri.md#L219) — Whether the section applies to the county, whether 595.218 reaches a county acting as employer, and what remedy is available, are questions for county counsel.
+- `Q-0d9633964a` [states/missouri.md:220](../states/missouri.md#L220) — Whether a particular absence is covered (for example, a call that comes in after the shift starts) is a question for the county counselor.
+- `Q-39a1a04052` [states/missouri.md:220](../states/missouri.md#L220) — The statute bars termination; it does not expressly address lesser discipline, so hold any attendance point or discipline until the county counselor reviews.
 
 **Missouri (MO) state file — Missouri — Minimum Wage**
 
@@ -313,9 +314,9 @@ items.csv is sorted in this order.
 
 **Time and payroll — Pay Frequency and Payment Method**
 
-- `Q-f21f60d689` [references/time-tracking-payroll.md:107](../references/time-tracking-payroll.md#L107) — Missouri pay frequency for corporations is set by RSMo 290.080, which names "corporations doing business in this state" and railroad operators; its text does not name counties, and whether it reaches a county is a question for the county counselor.
+- `Q-f21f60d689` [references/time-tracking-payroll.md:109](../references/time-tracking-payroll.md#L109) — Missouri pay frequency for corporations is set by RSMo 290.080, which names "corporations doing business in this state" and railroad operators; its text does not name counties, and whether it reaches a county is a question for the county counselor.
 
-#### OPEN QUESTION — Federal (US) (5)
+#### OPEN QUESTION — Federal (US) (6)
 
 **Compliance — EEO Coverage Thresholds**
 
@@ -324,6 +325,10 @@ items.csv is sorted in this order.
 **Investigation interview outlines — Notes for HR**
 
 - `Q-04bbd041e0` [templates/investigation-interview-outlines.md:196](../templates/investigation-interview-outlines.md#L196) — Garrity (a federal constitutional rule; references/employee-relations.md, Investigation Steps): the county counselor decides whether to compel a statement and gives the advisement wording.
+
+**Leave — FMLA — Core Rules**
+
+- `Q-37b68a308b` [references/leave-absence.md:31](../references/leave-absence.md#L31) — Whether the county applies the limit, and how it counts the mother's own leave, is a county policy question for the county counselor
 
 **Privacy and redaction — Overview**
 
@@ -669,17 +674,17 @@ items.csv is sorted in this order.
 
 **LAGERS and retirement — Counties Outside Missouri**
 
-- `L-58d34a52ce` [references/lagers-reporting-retirement.md:323](../references/lagers-reporting-retirement.md#L323) — your retirement system's employer reporting guide
+- `L-58d34a52ce` [references/lagers-reporting-retirement.md:325](../references/lagers-reporting-retirement.md#L325) — your retirement system's employer reporting guide
 
 **LAGERS and retirement — Covered compensation: map every Workday earning code (Missouri)**
 
-- `L-4c0508eec4` [references/lagers-reporting-retirement.md:102](../references/lagers-reporting-retirement.md#L102) — how each county stipend and bonus code is classified, confirmed with LAGERS
-- `L-f4f9532f91` [references/lagers-reporting-retirement.md:106](../references/lagers-reporting-retirement.md#L106) — each allowance code, confirmed with LAGERS
-- `L-b6da37b39f` [references/lagers-reporting-retirement.md:108](../references/lagers-reporting-retirement.md#L108) — how to report paid military leave pay, and the rest of that month's wages, confirmed with LAGERS employer services
+- `L-4c0508eec4` [references/lagers-reporting-retirement.md:103](../references/lagers-reporting-retirement.md#L103) — how each county stipend and bonus code is classified, confirmed with LAGERS
+- `L-f4f9532f91` [references/lagers-reporting-retirement.md:107](../references/lagers-reporting-retirement.md#L107) — each allowance code, confirmed with LAGERS
+- `L-b6da37b39f` [references/lagers-reporting-retirement.md:109](../references/lagers-reporting-retirement.md#L109) — how to report paid military leave pay, and the rest of that month's wages, confirmed with LAGERS employer services
 
 **LAGERS and retirement — Leave payout and the final report (Missouri)**
 
-- `L-f473ec4662` [references/lagers-reporting-retirement.md:243](../references/lagers-reporting-retirement.md#L243) — payout rules and caps for each plan and bargaining unit
+- `L-f473ec4662` [references/lagers-reporting-retirement.md:245](../references/lagers-reporting-retirement.md#L245) — payout rules and caps for each plan and bargaining unit
 
 **LAGERS and retirement — Overview**
 
@@ -687,12 +692,12 @@ items.csv is sorted in this order.
 
 **LAGERS and retirement — Reconcile Workday to the LAGERS file (Missouri)**
 
-- `L-1904aa2173` [references/lagers-reporting-retirement.md:151](../references/lagers-reporting-retirement.md#L151) — the member identifier in the ECLIPSE report
-- `L-8af2f85562` [references/lagers-reporting-retirement.md:169](../references/lagers-reporting-retirement.md#L169) — variance threshold, for example any member-count difference and any wage difference above an amount finance sets
+- `L-1904aa2173` [references/lagers-reporting-retirement.md:152](../references/lagers-reporting-retirement.md#L152) — the member identifier in the ECLIPSE report
+- `L-8af2f85562` [references/lagers-reporting-retirement.md:170](../references/lagers-reporting-retirement.md#L170) — variance threshold, for example any member-count difference and any wage difference above an amount finance sets
 
 **LAGERS and retirement — Timeline and owners (Missouri)**
 
-- `L-9c2944ffa0` [references/lagers-reporting-retirement.md:230](../references/lagers-reporting-retirement.md#L230) — county retiree health policy, ordinance or MOU
+- `L-9c2944ffa0` [references/lagers-reporting-retirement.md:232](../references/lagers-reporting-retirement.md#L232) — county retiree health policy, ordinance or MOU
 
 **LAGERS and retirement — Your county's elections**
 
@@ -713,28 +718,28 @@ items.csv is sorted in this order.
 
 **Leave triage — Missouri Only: Other Statutory Leaves**
 
-- `L-bfcb1555ee` [references/leave-triage.md:210](../references/leave-triage.md#L210) — county policy on bone marrow and organ donor leave
+- `L-bfcb1555ee` [references/leave-triage.md:213](../references/leave-triage.md#L213) — county policy on bone marrow and organ donor leave
 
 **Leave triage — Missouri Only: Public-Employee Military Leave**
 
-- `L-841016ffd6` [references/leave-triage.md:181](../references/leave-triage.md#L181) — how the county's Workday military leave plan counts 7(k) and 12-hour-shift hours against the Missouri balance
+- `L-841016ffd6` [references/leave-triage.md:184](../references/leave-triage.md#L184) — how the county's Workday military leave plan counts 7(k) and 12-hour-shift hours against the Missouri balance
 
 **Leave triage — Step 1 — Work-Related Injury or Illness**
 
-- `L-a7497d6347` [references/leave-triage.md:75](../references/leave-triage.md#L75) — county leave policy and MOU on FMLA designation of WC absences and supplementing WC pay with accrued leave
+- `L-a7497d6347` [references/leave-triage.md:78](../references/leave-triage.md#L78) — county leave policy and MOU on FMLA designation of WC absences and supplementing WC pay with accrued leave
 
 **Leave triage — Workday: Opening the Right Record**
 
-- `L-a0d595eecd` [references/leave-triage.md:232](../references/leave-triage.md#L232) — whether the county runs FMLA concurrently with WC and with paid leave, and how the tenant's absence plans are configured to do it
-- `L-feab7c9ae2` [references/leave-triage.md:233](../references/leave-triage.md#L233) — paid-leave substitution rule in county policy and MOU
-- `L-80c80ac333` [references/leave-triage.md:234](../references/leave-triage.md#L234) — the tenant's leave type for accommodation leave
-- `L-9c71e97b34` [references/leave-triage.md:235](../references/leave-triage.md#L235) — the tenant's military leave type and time-off plan names; for Missouri counties, that the plan is set to 160 hours per federal fiscal year, not 120
-- `L-be4373e30f` [references/leave-triage.md:236](../references/leave-triage.md#L236) — which state-law leaves the tenant has configured
+- `L-a0d595eecd` [references/leave-triage.md:235](../references/leave-triage.md#L235) — whether the county runs FMLA concurrently with WC and with paid leave, and how the tenant's absence plans are configured to do it
+- `L-feab7c9ae2` [references/leave-triage.md:236](../references/leave-triage.md#L236) — paid-leave substitution rule in county policy and MOU
+- `L-80c80ac333` [references/leave-triage.md:237](../references/leave-triage.md#L237) — the tenant's leave type for accommodation leave
+- `L-9c71e97b34` [references/leave-triage.md:238](../references/leave-triage.md#L238) — the tenant's military leave type and time-off plan names; for Missouri counties, that the plan is set to 160 hours per federal fiscal year, not 120
+- `L-be4373e30f` [references/leave-triage.md:239](../references/leave-triage.md#L239) — which state-law leaves the tenant has configured
 
 **Leave — Workday: the Notice Tickler**
 
-- `L-b2bf7cb732` [references/leave-absence.md:116](../references/leave-absence.md#L116) — the leave of absence business process name, the step type that creates an HR to-do, and the HR leave security group
-- `L-5f164f2ec2` [references/leave-absence.md:126](../references/leave-absence.md#L126) — whether the to-do's due date can count business days on the county's holiday calendar, or needs a calculated field
+- `L-b2bf7cb732` [references/leave-absence.md:119](../references/leave-absence.md#L119) — the leave of absence business process name, the step type that creates an HR to-do, and the HR leave security group
+- `L-5f164f2ec2` [references/leave-absence.md:129](../references/leave-absence.md#L129) — whether the to-do's due date can count business days on the county's holiday calendar, or needs a calculated field
 
 **Litigation hold notice — Notes for HR**
 

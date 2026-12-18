@@ -5,6 +5,41 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Missouri answer audit, round 7
+- 21 more questions were answered from the skill alone, graded against primary sources and
+  re-checked by a second reviewer. They covered FMLA and its overlap with other leave,
+  pregnancy and nursing, on-call and travel time, records, LAGERS, election-day leave and
+  holidays. No answer stated wrong law. Eight were correct, one missed something critical and
+  twelve had smaller gaps; all are now filled.
+- **Missing critical, now covered:** Missouri bars terminating, disciplining, threatening or
+  taking adverse action against an employee for election judge service. The employee gives at
+  least seven days' notice, and a discharged employee may sue within 90 days (RSMo 115.102;
+  states/missouri.md). Whether the day is paid is left to county policy and the county counselor.
+- **Gaps filled:**
+  - FMLA (references/leave-absence.md, leave-triage, workers-compensation):
+    - the combined 12-week limit for spouses at the same employer, and what it covers
+      (29 CFR 825.120(a)(3))
+    - the single 12-month period for military caregiver leave (825.127(e))
+    - usual call-in procedures for unforeseeable leave (825.303)
+    - an employee may decline light duty and keep FMLA, but may lose workers' comp
+      payments (825.702(d))
+  - FLSA hours worked (references/time-tracking-payroll.md):
+    - on-call time (29 CFR 785.17, DOL Fact Sheet #22)
+    - travel time, including call-outs and one-day assignments (785.35-785.39, Fact Sheet #22A)
+    - commuting in an employer vehicle (29 U.S.C. 254(a))
+  - Records: separate confidential files for FMLA medical records (29 CFR 825.500(g)) and
+    genetic information (29 CFR 1635.9(a)(1)). The SKILL.md summary of RSMo 610.021(5) now
+    matches the subsection's words.
+  - LAGERS (references/lagers-reporting-retirement.md):
+    - the deferred allowance for a vested member who leaves (RSMo 70.675)
+    - re-employment before drawing it (70.635.3)
+    - the lump-sum option (LAGERS)
+    - restoring refunded service by repaying with interest (70.705.4)
+  - Death in service: when no designated person survives, contributions go to the surviving
+    spouse before the estate (RSMo 70.690.2).
+- **New facts (20)** and **18 eval cases** (evals/cases.json now holds 253 after merging main). Five fact values were
+  replaced with verbatim source text. The counsel briefing counts were updated (52 Missouri open
+  questions, 694 facts), and election judge pay was added to group 5.
 ### Probation tracking: RPT-01 lookahead, reminder step and outcome record (backlog #30)
 - **`RPT-01` extended** in references/report-catalog.md (still the single probation report):
   lookahead buckets (a nearer and a farther window the county sets as practice, for example a
