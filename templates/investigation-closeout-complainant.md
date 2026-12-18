@@ -24,7 +24,7 @@ Have the county counselor review this draft before it is sent. Remove these line
 CONFIDENTIAL
 
 [COMPLAINANT NAME]
-[MAILING ADDRESS OR COUNTY EMAIL]
+[MAILING ADDRESS OR THE DELIVERY METHOD THE COMPLAINANT CHOSE]
 
 Re: Workplace concern you raised on [DATE RECEIVED], case [CASE NUMBER]
 
@@ -47,9 +47,10 @@ reported happens again, please tell [CONTACT ROLE] right away at [PHONE OR EMAIL
 Support is available through the Employee Assistance Program at [EAP CONTACT]. It is
 confidential and free to you [CONFIRM THE EAP TERMS IN THE COUNTY'S PLAN].
 
-Please keep this letter and this matter confidential as county policy asks
-[CONFIRM THE COUNTY'S APPROVED WORDING WITH THE COUNTY COUNSELOR]. If you have questions,
-contact [CONTACT ROLE] at [PHONE OR EMAIL].
+[CONFIDENTIALITY REQUEST, ONLY IF COUNTY POLICY HAS ONE AND THE COUNTY COUNSELOR APPROVES THE
+WORDING, OR "None"]
+
+If you have questions, contact [CONTACT ROLE] at [PHONE OR EMAIL].
 
 Sincerely,
 
@@ -67,6 +68,9 @@ Sincerely,
   policy allows and the counselor approves.
 - Neutral wording: describe what was done, not the people. No blame, no characterizations, and
   nothing that suggests the complainant was at fault for reporting or for any delay.
+- Any confidentiality request goes to both parties alike, and its wording must not discourage
+  the person from reporting retaliation or a repeat of the conduct, using the EAP, talking to a
+  representative, or contacting an outside agency. The county counselor approves the wording.
 - Keep a copy in the restricted Confidential — Investigation category, not the general
   personnel file (references/privacy-and-redaction.md).
 - Review any later schedule change, evaluation or discipline of the complainant with HR before

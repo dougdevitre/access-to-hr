@@ -24,7 +24,7 @@ Have the county counselor review this draft before it is sent. Remove these line
 CONFIDENTIAL
 
 [RESPONDENT NAME]
-[MAILING ADDRESS OR COUNTY EMAIL]
+[MAILING ADDRESS OR THE DELIVERY METHOD THE RESPONDENT CHOSE]
 
 Re: Workplace investigation, case [CASE NUMBER]
 
@@ -46,6 +46,9 @@ matter to [CONTACT ROLE].
 Support is available through the Employee Assistance Program at [EAP CONTACT]. It is
 confidential and free to you [CONFIRM THE EAP TERMS IN THE COUNTY'S PLAN].
 
+[CONFIDENTIALITY REQUEST, ONLY IF COUNTY POLICY HAS ONE AND THE COUNTY COUNSELOR APPROVES THE
+WORDING, OR "None"]
+
 If you have questions, contact [CONTACT ROLE] at [PHONE OR EMAIL]. [IF REPRESENTED: A COPY
 GOES TO THE REPRESENTATIVE AS THE MOU PROVIDES, OR "Not applicable"]
 
@@ -63,6 +66,9 @@ Sincerely,
   civil service rules and the MOU, with any pre-disciplinary steps they require.
 - Do not tell the respondent who said what, and do not identify witnesses.
 - Neutral wording: describe conduct and process, not the person.
+- Any confidentiality request goes to both parties alike, and its wording must not discourage
+  the person from reporting retaliation or a repeat of the conduct, using the EAP, talking to a
+  representative, or contacting an outside agency. The county counselor approves the wording.
 - Keep a copy in the restricted Confidential — Investigation category, not the general
   personnel file (references/privacy-and-redaction.md).
 - What the respondent may see of the investigation file depends on county policy, the MOU and

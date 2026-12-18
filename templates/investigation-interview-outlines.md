@@ -101,7 +101,9 @@ B. OPENING (EXPLAIN THE PROCESS FIRST)
 - My role is to gather facts. You are being interviewed as a witness; you are not accused
   of anything in this interview.
 - Please do not discuss the questions or your answers with others while the matter is open,
-  as county policy allows. [CONFIRM THE COUNTY'S APPROVED WORDING WITH THE COUNTY COUNSELOR]
+  as county policy allows. [CONFIRM THE COUNTY'S APPROVED WORDING WITH THE COUNTY COUNSELOR;
+  IT MUST NOT DISCOURAGE REPORTING RETALIATION, USING THE EAP, TALKING TO A REPRESENTATIVE OR
+  CONTACTING AN OUTSIDE AGENCY]
 - You can take a break at any time.
 - Retaliation against anyone who takes part is prohibited. If it happens, tell
   [CONTACT ROLE] at [PHONE OR EMAIL].
@@ -191,7 +193,8 @@ D. CLOSING
   investigatory interview comes from the MOU, county policy or state law (references/labor-relations.md,
   "Weingarten Rights — Supervisor Quick Reference Card"). Whether a witness, as distinct from a
   respondent, may bring one is a question for the MOU and the county counselor (check the MOU's investigatory-interview article).
-- Garrity: the county counselor decides whether to compel a statement and gives the advisement
+- Garrity (a federal constitutional rule; references/employee-relations.md, Investigation Steps):
+  the county counselor decides whether to compel a statement and gives the advisement
   wording. The skill never drafts that wording on its own.
 - Record questions and answers as close to word for word as practical, with the date, times
   and who was present. Store the notes in the restricted Confidential — Investigation category

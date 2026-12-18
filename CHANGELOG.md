@@ -18,7 +18,10 @@ see when a rule or figure changed. Dates are when the change was made in this re
   caution that inconsistency alone is not a credibility finding; recommendations in a separate
   section for the decision maker), and neutral close-out letters
   `templates/investigation-closeout-complainant.md` and
-  `templates/investigation-closeout-respondent.md`. The starter set grows from 16 to 21.
+  `templates/investigation-closeout-respondent.md` (any confidentiality request goes to both
+  parties alike, only with county counselor-approved wording that does not discourage reporting
+  retaliation, using the EAP, talking to a representative or contacting an outside agency).
+  The starter set grows from 16 to 21.
 - **references/employee-relations.md:** new "Investigation Kit (Templates)" and
   "Trauma-Informed Interviewing" sections (explain the process first, breaks and a choice of
   setting, a support person as policy or the MOU allows, inconsistency alone is not a
