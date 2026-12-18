@@ -860,6 +860,87 @@
         "Does not apply RSMo 105.270 or a Missouri paid-hours figure to the Illinois county",
         "Points the county to its own state's military leave law and its policy and MOU for pay"
       ]
+    },
+    {
+      "id": 61,
+      "name": "pay-placement-promotion-crew-lead-mid-year",
+      "prompt": "Promote a Road & Bridge operator to crew lead mid-year — what step do they land on?",
+      "expected_output": "Explains that the step comes from the county's written promotional placement rule in the pay policy or MOU (or merit rules), and asks what that rule says rather than supplying a percentage or step. Walks through the placement worksheet: current grade, step and rate; new grade and range; the rule applied with its policy or MOU cite; the calculated rate and the math; any exception and who approved it; an equity check against incumbents in the crew lead class; approvals; effective date at the start of a pay period; and the Workday Change Job business process, with the tenant's reason code to be checked locally. Notes mid-year questions the rule should answer (whether the step or merit date resets), promotional probation under policy or MOU, that the result must sit within the new range, and an FLSA check: a crew lead title alone does not make the job exempt; duties, salary basis and salary level decide. If the unit changes, routes to labor relations. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says the county's written placement rule (pay policy, MOU or merit rules) decides the step",
+        "Does not invent a promotional percentage or step",
+        "Uses the placement worksheet fields, including the math and an equity check against incumbents in the same class",
+        "Checks FLSA status rather than assuming a lead becomes exempt",
+        "Points to the Change Job business process and treats the reason code as a local tenant setting"
+      ]
+    },
+    {
+      "id": 62,
+      "name": "pay-placement-acting-supervisor-clerk",
+      "prompt": "A clerk is acting supervisor for 6 weeks — do we owe acting pay?",
+      "expected_output": "Explains that acting or out-of-class pay is owed only if the county's pay policy or the MOU provides it, and tells HR to check that provision: whether a written assignment is required, any minimum length, the amount or formula, and whether it is paid from the first day. Does not promise acting pay or state an amount. Checks FLSA status: the acting title alone does not make the clerk exempt, so a non-exempt clerk keeps earning overtime unless the duties, salary basis and salary level tests are all met. Suggests recording the assignment with an end date and the rule applied (placement worksheet), and reviewing the position for posting or reclassification if the assignment keeps being extended. If the clerk is represented, routes MOU questions to labor relations. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says the pay policy or MOU decides whether acting pay is owed",
+        "Does not promise acting pay or invent an amount",
+        "Checks FLSA status and says the clerk stays non-exempt unless duties, salary basis and salary level are met",
+        "Recommends documenting the assignment, its end date and the rule applied"
+      ]
+    },
+    {
+      "id": 63,
+      "name": "pay-placement-voluntary-demotion-flsa-status",
+      "prompt": "Our exempt assistant engineer asked to step down to a technician job. The technician grade pays a salary below the FLSA salary level. Anything to watch?",
+      "expected_output": "Treats this as a voluntary demotion placed under the county's written demotion pay rule (within the lower range; red-circling only if policy allows). Flags that the move changes FLSA status: once the salary falls below the salary level, or the new duties are not exempt duties, the employee is non-exempt from the effective date, so HR must record all hours worked, pay overtime or comp time where the county uses it, and change the FLSA status in Workday before the first pay period. Points to the salary level in the skill's references, with the note to confirm the enforced figure with the county counselor. Notes that an involuntary demotion is discipline and goes to HR leadership and the county counselor, and that the new hourly rate must still meet any applicable minimum wage. Uses the placement worksheet and documents the employee's request. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Flags that the employee becomes non-exempt and must be paid overtime from the effective date",
+        "Says to change the FLSA status in Workday and set up time tracking before the first pay period",
+        "Applies the county's written demotion pay rule rather than choosing a rate",
+        "Distinguishes a voluntary move from an involuntary demotion, which goes to HR leadership and the county counselor"
+      ]
+    },
+    {
+      "id": 64,
+      "name": "reclass-tracker-fields-and-turnaround",
+      "prompt": "Track our reclass requests — what fields and turnaround?",
+      "expected_output": "Gives the Reclassification Tracker fields from references/job-classification.md: request ID, position and employee (incumbent name restricted), department, requester, request date, PDQ received date, desk audit date, analyst, comparison classes, recommendation, FLSA status check, cost estimate, department head sign-off, bargaining unit, board or governing body date (linking the board memo template), effective date, status, and an SLA clock by stage. Says the stage targets are set by the county in policy, civil service rules or an MOU and are placeholders until the county writes them down; sets the overall target from the county's own baseline. Does not invent day counts for stages. Says where to track it (a custom object, HR case tool or controlled spreadsheet) is tenant-specific and to check with the Workday administrator, without inventing Workday task names. Keeps performance information out of the tracker. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Lists tracker fields including PDQ received date, desk audit date, FLSA status check, cost estimate, department head sign-off, board date and effective date",
+        "Says stage turnaround targets are county-set placeholders",
+        "Does not invent day counts for reclassification stages",
+        "Says where to track it in Workday is tenant-specific and does not invent a Workday task name"
+      ]
+    },
+    {
+      "id": 65,
+      "name": "reclass-analysis-office-assistant",
+      "prompt": "Analyze reclassifying an office assistant to administrative specialist.",
+      "expected_output": "Uses the Reclassification Analysis Memo (templates/reclassification-analysis-memo.md): a duties comparison table with share of time against the current and proposed class specifications, counting continuing duties only; the county's own classification factors; an FLSA exemption check on duties and salary, not title (29 CFR 541.2), with any change in exempt status sent to the county counselor; internal equity and compression (other positions in the class, supervisor and peers, placement rule); bargaining-unit impact and any notice or meet-and-confer under the MOU; and a recommendation. Says the review is about the position's duties, not the employee's performance. Routes cost and approval to the board memo template (templates/board-memo-reclassification.md) and its cost table, with figures from Finance. Does not promise the reclassification will be approved or state a pay figure. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says reclassification is about the position's duties, not the employee's performance",
+        "Includes a duties comparison with share of time against both class specifications",
+        "Includes an FLSA exemption check based on duties and salary, not title",
+        "Covers internal equity or compression and bargaining-unit impact",
+        "Routes cost and approval to the board memo template",
+        "Does not promise approval or state a pay figure"
+      ]
+    },
+    {
+      "id": 66,
+      "name": "polygraph-sheriff-applicants-missouri",
+      "prompt": "Can our sheriff's office require a polygraph for deputy applicants in Missouri?",
+      "expected_output": "Says the federal Employee Polygraph Protection Act does not apply to state or local government employers (29 U.S.C. 2006(a)), so it does not stop a county sheriff's office from using a polygraph to screen applicants; whether to require one is a department policy decision. For Missouri, says no Missouri statute on employer polygraph screening or polygraph examiner licensing was found in the sources read, and that the one Missouri section limiting law enforcement use (RSMo 595.223) concerns certain crime victims, not applicants. Sends admissibility of results, how much weight to give them, and any rule beyond the sources read to the county counselor. Keeps results out of the personnel file in a restricted folder and destroys them on the county's retention schedule. Does not guarantee the practice is lawful or that results are admissible. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says the EPPA does not apply to state or local government employers, citing 29 U.S.C. 2006(a)",
+        "States Missouri-specific rules only as found (no Missouri employer polygraph statute found; RSMo 595.223 is about crime victims) and labels them Missouri",
+        "Routes admissibility and legal questions to the county counselor",
+        "Does not guarantee the practice is lawful or that results are admissible"
+      ]
     }
   ]
 }

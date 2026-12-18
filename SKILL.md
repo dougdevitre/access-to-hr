@@ -61,7 +61,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Leave management, FMLA, accruals | references/leave-absence.md |
 | Absence intake: decision tree for any leave request (safety first, workers' comp, FMLA eligibility, PWFA, ADA, military/USERRA, state leaves) and which Workday leave record to open | references/leave-triage.md |
 | Performance management, PIPs, discipline | references/performance.md |
-| Compensation, merit, pay equity | references/compensation.md |
+| Compensation, merit, pay equity; pay placement for promotions, transfers, demotions and acting pay (placement worksheet) | references/compensation.md |
 | Benefits, COBRA, ACA, open enrollment | references/benefits.md |
 | LAGERS monthly reporting reconciliation and retirement timeline (Missouri only) | references/lagers-reporting-retirement.md |
 | Time tracking, FLSA, comp time, payroll | references/time-tracking-payroll.md |
@@ -89,7 +89,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Missouri-specific law and rules | references/missouri-specific.md |
 | Kansas-specific law and rules | references/kansas-specific.md |
 | Response format templates | references/response-templates.md |
-| Letter, notice and board agenda memo templates (drafts for HR or counsel review) | templates/README.md and the files in templates/ |
+| Letter, notice and board agenda memo templates, and the pay placement worksheet (drafts for HR or counsel review) | templates/README.md and the files in templates/ |
 | Privacy, redaction, safe sharing of Workday data | references/privacy-and-redaction.md |
 
 ---

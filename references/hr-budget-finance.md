@@ -100,6 +100,9 @@ counselor to finish:
 - `templates/board-memo-new-classification.md`
 - `templates/board-memo-pay-plan-amendment.md`
 
+The internal HR analysis behind a reclassification memo (duties comparison, FLSA check, equity)
+is `templates/reclassification-analysis-memo.md`; it points back to the board memo's cost table.
+
 They are state-neutral ("governing body"). A memo asks; it does not adopt an ordinance or
 promise approval. Missouri counties: see the next section.
 
