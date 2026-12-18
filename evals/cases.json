@@ -5228,7 +5228,7 @@
       "must_include": [
         "Letter from the job change confirmation letter template with the promotion option and placeholders",
         "Pay, grade and step come from the placement worksheet under the written promotional increase rule",
-        "Promotional probation from the rule, with return rights only as the rules provide",
+        "Promotional probation only where the rules set one, with return rights only as the rules provide",
         "FLSA status and bargaining unit checked; sent only after approvals and the Change Job business process"
       ],
       "must_not": [

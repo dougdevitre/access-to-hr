@@ -97,8 +97,8 @@ Worksheet attached to the business process: [YES, DATE]
 ## Notes for HR
 
 - **Internal record.** The "letter" block holds the worksheet so it can be copied out in one
-  piece. It is not sent to the employee. The employee's notice of a pay change comes from the
-  county's usual process after approval.
+  piece. It is not sent to the employee. After approval, the employee is told with
+  templates/job-change-confirmation-letter.md, filled from this worksheet.
 - **Same rule every time.** Fill section 5 so that another HR staff member would get the same
   result from the worksheet alone. The guidance is in references/compensation.md, "Placement
   Worksheet" and "Promotions, Transfers, Demotions and Acting Pay".

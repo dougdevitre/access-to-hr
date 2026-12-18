@@ -8,7 +8,7 @@
 | Field | Value |
 |---|---|
 | Purpose | Confirms to an employee, in writing, a job change that has already been approved: a promotion, a lateral transfer, a voluntary demotion made at the employee's own request, or an acting or out-of-class assignment. It records the current and new position, class, grade, step and rate, the effective date, any change in FLSA status or bargaining unit, promotional probation, the end of an acting assignment and who to contact. |
-| When to use | After the placement worksheet (templates/pay-placement-worksheet.md) is complete, every approval it lists is recorded, and the Change Job business process (and any compensation change) is approved in Workday. Never for an involuntary demotion: that is discipline, and it follows the due process in references/performance.md and the discipline notice templates, with HR leadership and the county counselor. Not an offer to an outside candidate (templates/conditional-offer-letter.md), and not a decision tool: the letter records a pay and placement decision already made under the written rule by the approvers the policy names. |
+| When to use | After the placement worksheet (templates/pay-placement-worksheet.md) is complete, every approval it lists is recorded, and the Change Job business process (and any compensation change) is approved in Workday. Never for an involuntary demotion: that is discipline, and it follows the due process in references/performance.md and the discipline notice templates, with HR leadership and the county counselor. A request the employee makes after the county proposed or suggested the demotion, or as an alternative to discipline, a performance improvement plan or separation, is not treated as voluntary here. Not an offer to an outside candidate (templates/conditional-offer-letter.md), and not a decision tool: the letter records a pay and placement decision already made under the written rule by the approvers the policy names. |
 | Who signs | HR Director or Appointing Authority |
 | Category | routine |
 | Missouri only | No |
@@ -42,6 +42,7 @@ Type of change:
 - [ ] Voluntary demotion, at your request
 - [ ] Acting or out-of-class assignment
 
+[FOR AN ACTING ASSIGNMENT, SHOW THE ACTING POSITION AND CLASS IN THE AFTER COLUMN]
                        Before                               After
   Position:            [CURRENT POSITION TITLE AND NUMBER]   [NEW POSITION TITLE AND NUMBER]
   Classification:      [CURRENT CLASSIFICATION]              [NEW CLASSIFICATION]
@@ -61,7 +62,8 @@ Type of change:
 Your new pay rate was set under the county's written placement rule in [PAY POLICY SECTION,
 MOU ARTICLE OR MERIT RULE].
 
-[KEEP FOR A PROMOTION:]
+[KEEP FOR A PROMOTION IF THE POLICY, MERIT RULES OR MOU SET A PROMOTIONAL PROBATION;
+OTHERWISE DELETE THIS PARAGRAPH:]
 Your promotion includes a probationary period in the new classification of
 [PROMOTIONAL PROBATION PERIOD, AS SET BY THE RULE], under [RULE SOURCE]. [RETURN RIGHTS
 SENTENCE APPROVED BY HR LEADERSHIP, STATING ONLY WHAT THE RULE PROVIDES IF THE PROBATION IS NOT
@@ -71,10 +73,15 @@ COMPLETED, OR DELETE THIS SENTENCE IF THE RULE PROVIDES NONE]
 This change was made at your request, as you asked on [DATE OF THE EMPLOYEE'S WRITTEN
 REQUEST].
 
+[KEEP IF THE RATE IS RED-CIRCLED UNDER THE POLICY:]
+Your pay rate is above the maximum of the new grade and is held at [RATE] under
+[RULE SOURCE]. [WHAT HAPPENS TO FUTURE INCREASES, AS THE RULE PROVIDES]
+
 [KEEP FOR AN ACTING OR OUT-OF-CLASS ASSIGNMENT:]
 Your acting assignment starts on [ACTING START DATE] and ends on [ACTING END DATE], or earlier
-as [RULE SOURCE] provides. When it ends, you return to your regular position,
-classification and pay: [REGULAR POSITION TITLE, CLASSIFICATION AND RATE].
+as [RULE SOURCE] provides. When it ends, you return to your regular position and
+classification, [REGULAR POSITION TITLE AND CLASSIFICATION], and to the pay for that position
+as [RULE SOURCE] provides.
 
 [KEEP IF THE FLSA STATUS CHANGES TO NON-EXEMPT:]
 Your new position is non-exempt. Starting [EFFECTIVE DATE], you will record all hours you
@@ -82,8 +89,9 @@ work, and you will be paid overtime (or earn compensatory time, where the county
 overtime hours you work, under county policy. [HOW AND WHERE TO RECORD TIME]
 
 [KEEP IF THE FLSA STATUS CHANGES TO EXEMPT:]
-Your new position is exempt. Starting [EFFECTIVE DATE], you will be paid on a salary basis
-and will not be paid overtime. [HOW TIME OFF IS RECORDED FOR EXEMPT EMPLOYEES]
+Your new position is exempt. Starting [EFFECTIVE DATE], you will not earn overtime pay under
+the FLSA, except as county policy provides. [HOW TIME OFF AND ANY COMP OR ADMINISTRATIVE TIME
+FOR EXEMPT EMPLOYEES IS RECORDED]
 
 [KEEP IF THE BARGAINING UNIT CHANGES:]
 Your new position is in a different bargaining unit, or moves into or out of a represented
@@ -131,7 +139,8 @@ cc: Personnel file
   it to labor relations before the effective date (references/labor-relations.md); keep the
   bargaining-unit paragraph and name the contact role.
 - **Promotional probation and return rights.** Fill the period and the rule source from the
-  policy, merit rules or MOU (references/performance.md, "Promotional Probation"). State return
+  policy, merit rules or MOU (references/performance.md, "Promotional Probation"). Delete the
+  paragraph if the rules set no promotional probation. State return
   rights only as the rules provide them, in wording HR leadership approves; delete the sentence
   when the rules provide none. Never promise a return to the former class the rules do not give.
   [CHECK LOCALLY: PROMOTIONAL PROBATION AND RETURN RIGHTS IN THE POLICY, MOU OR MERIT RULES]
@@ -153,6 +162,13 @@ cc: Personnel file
   It follows the due process in references/performance.md, "Progressive Discipline", the just
   cause checklist and the discipline notice templates, and it goes to HR leadership and the
   county counselor first. An attendance concern may involve protected leave or an accommodation
-  request; HR leadership and the county counselor review that before any action.
+  request; HR leadership and the county counselor review that before any action. A request
+  the employee makes after the county proposed or suggested the demotion, or as an alternative
+  to discipline, a performance improvement plan or separation, is not treated as voluntary
+  here. It goes to HR leadership and the county counselor before any letter, and any
+  agreement is one the counselor drafts.
+- **Red-circling.** Whether a rate above the new maximum is held is a policy decision
+  (references/compensation.md, "Voluntary Demotion"). Keep the red-circle paragraph only when the
+  policy provides it and the approvers applied it. [CHECK LOCALLY: DEMOTION PAY RULE AND RED-CIRCLE POLICY]
 - **Accommodation.** Keep the accommodation sentence. A request goes to the accommodation process
   in references/employee-relations.md, "ADA Reasonable Accommodation".

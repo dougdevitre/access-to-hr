@@ -16,20 +16,20 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-290 items.
+291 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
 | OPEN QUESTION | 82 | County counselor |
 | VERIFY | 37 | Counsel or HR (source check) |
-| CHECK LOCALLY | 171 | County HR / policy owner |
+| CHECK LOCALLY | 172 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | Missouri (MO) | 54 | 11 | 0 | 65 |
 | Federal (US) | 7 | 10 | 0 | 17 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 171 | 171 |
+| County policy | 0 | 0 | 172 | 172 |
 | Jurisdiction unclear | 20 | 5 | 0 | 25 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
@@ -84,7 +84,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [templates/investigation-interview-outlines.md](../templates/investigation-interview-outlines.md) | 1 | 0 | 0 | 1 |
 | [templates/investigation-plan.md](../templates/investigation-plan.md) | 1 | 0 | 0 | 1 |
 | [templates/job-aids/manager-merit-worksheet.md](../templates/job-aids/manager-merit-worksheet.md) | 0 | 0 | 1 | 1 |
-| [templates/job-change-confirmation-letter.md](../templates/job-change-confirmation-letter.md) | 0 | 0 | 4 | 4 |
+| [templates/job-change-confirmation-letter.md](../templates/job-change-confirmation-letter.md) | 0 | 0 | 5 | 5 |
 | [templates/litigation-hold-notice.md](../templates/litigation-hold-notice.md) | 5 | 0 | 3 | 8 |
 | [templates/litigation-hold-release-notice.md](../templates/litigation-hold-release-notice.md) | 1 | 0 | 1 | 2 |
 | [templates/pay-placement-worksheet.md](../templates/pay-placement-worksheet.md) | 0 | 0 | 1 | 1 |
@@ -572,9 +572,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (171)
+### CHECK LOCALLY (172)
 
-#### CHECK LOCALLY — County policy (171)
+#### CHECK LOCALLY — County policy (172)
 
 **Background check individualized assessment — Notes for HR**
 
@@ -727,10 +727,11 @@ items.csv is sorted in this order.
 
 **Job change confirmation letter — Notes for HR**
 
-- `L-8e568fde03` [templates/job-change-confirmation-letter.md:118](../templates/job-change-confirmation-letter.md#L118) — WORKDAY TENANT REASON CODES AND ALLOWANCE PLANS
-- `L-4b04c48dd3` [templates/job-change-confirmation-letter.md:137](../templates/job-change-confirmation-letter.md#L137) — PROMOTIONAL PROBATION AND RETURN RIGHTS IN THE POLICY, MOU OR MERIT RULES
-- `L-27c0dd0246` [templates/job-change-confirmation-letter.md:142](../templates/job-change-confirmation-letter.md#L142) — ACTING OR OUT-OF-CLASS PAY PROVISION IN THE PAY POLICY OR MOU
-- `L-286e55fb64` [templates/job-change-confirmation-letter.md:144](../templates/job-change-confirmation-letter.md#L144) — STEP-DATE AND MERIT ELIGIBILITY RULE
+- `L-8e568fde03` [templates/job-change-confirmation-letter.md:126](../templates/job-change-confirmation-letter.md#L126) — WORKDAY TENANT REASON CODES AND ALLOWANCE PLANS
+- `L-4b04c48dd3` [templates/job-change-confirmation-letter.md:146](../templates/job-change-confirmation-letter.md#L146) — PROMOTIONAL PROBATION AND RETURN RIGHTS IN THE POLICY, MOU OR MERIT RULES
+- `L-27c0dd0246` [templates/job-change-confirmation-letter.md:151](../templates/job-change-confirmation-letter.md#L151) — ACTING OR OUT-OF-CLASS PAY PROVISION IN THE PAY POLICY OR MOU
+- `L-286e55fb64` [templates/job-change-confirmation-letter.md:153](../templates/job-change-confirmation-letter.md#L153) — STEP-DATE AND MERIT ELIGIBILITY RULE
+- `L-74686aa9ee` [templates/job-change-confirmation-letter.md:172](../templates/job-change-confirmation-letter.md#L172) — DEMOTION PAY RULE AND RED-CIRCLE POLICY
 
 **Job classification — Reclassification Tracker**
 
