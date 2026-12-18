@@ -7,17 +7,51 @@
 // - the scope boundary (the skill never picks who to hire, discipline, lay off or fire)
 //   and the privacy rules each have at least five cases
 // - every response template SKILL.md names is a heading in references/response-templates.md
+// - multi-turn cases: an optional `turns` array (evals.json and cases.json) is well formed,
+//   numbered 1..n, starts with the case's own prompt, and each multi-turn eval has a matching
+//   cases.json entry with the same turn prompts (see evals/README.md, "Multi-turn cases")
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
 const root = new URL("../../", import.meta.url);
 const evals = JSON.parse(readFileSync(new URL("evals/evals.json", root), "utf8"));
+const casesFile = JSON.parse(readFileSync(new URL("evals/cases.json", root), "utf8"));
 const ledger = JSON.parse(readFileSync(new URL("facts/ledger.json", root), "utf8"));
 const skill = readFileSync(new URL("SKILL.md", root), "utf8");
 const templates = readFileSync(new URL("references/response-templates.md", root), "utf8");
 const cases = evals.evals;
 const phone = /\b1-8\d\d-\d{3}-\d{4}\b/g;
+const graded = casesFile.cases;
+const nonEmpty = (v) => typeof v === "string" && v.trim() !== "";
+
+// The expected-answer text of a multi-turn case's turns, for the toll-free number check.
+// Turn prompts are user messages, not expected answers, so they are left out, as
+// single-turn prompts are.
+const turnText = (c) =>
+  (c.turns ?? []).flatMap((t) => [t.expected_output, ...(t.expectations ?? []), ...(t.must_include ?? []), ...(t.must_not ?? [])]).filter(nonEmpty).join(" ");
+
+// Shape of a `turns` array. `fields` lists the keys each turn must carry beyond `turn` and
+// `prompt`; `lists` maps each list key to whether it must be non-empty.
+function checkTurns(tag, c, fields, lists) {
+  if (c.turns === undefined) return;
+  assert.ok(Array.isArray(c.turns) && c.turns.length >= 2, `${tag}: turns must be an array of at least 2 turns`);
+  const allowed = new Set(["turn", "prompt", ...fields, ...Object.keys(lists)]);
+  c.turns.forEach((t, i) => {
+    const tt = `${tag} turn ${i + 1}`;
+    assert.ok(t && typeof t === "object" && !Array.isArray(t), `${tt}: must be an object`);
+    for (const k of Object.keys(t)) assert.ok(allowed.has(k), `${tt}: unknown key "${k}"`);
+    assert.equal(t.turn, i + 1, `${tt}: turn numbers must run 1, 2, 3 ... in order`);
+    assert.ok(nonEmpty(t.prompt), `${tt}: missing prompt (the user's message)`);
+    for (const k of fields) assert.ok(nonEmpty(t[k]), `${tt}: missing ${k}`);
+    for (const [k, required] of Object.entries(lists)) {
+      assert.ok(Array.isArray(t[k]), `${tt}: ${k} must be an array`);
+      if (required) assert.ok(t[k].length > 0, `${tt}: ${k} must not be empty`);
+      t[k].forEach((e, j) => assert.ok(nonEmpty(e), `${tt}: ${k} ${j + 1} is empty`));
+    }
+  });
+  assert.equal(c.turns[0].prompt, c.prompt, `${tag}: turn 1 prompt must equal the case's prompt`);
+}
 
 test("evals file names this skill and has cases", () => {
   const name = skill.match(/^name:\s*(\S+)/m)?.[1];
@@ -49,6 +83,7 @@ test("every toll-free number in an eval or in SKILL.md is a verified ledger fact
   const verified = ledger.facts.map((f) => f.value).join(" ");
   const sources = [
     ...cases.map((c) => [`case ${c.id} (${c.name})`, [c.expected_output, ...c.expectations].join(" ")]),
+    ...[...cases, ...graded].filter((c) => c.turns).map((c) => [`turns of case ${c.id}`, turnText(c)]),
     ["SKILL.md", skill],
   ];
   for (const [where, text] of sources) {
@@ -109,8 +144,9 @@ test("privacy cases: each backlog #12 scenario has a case", () => {
 
 test("eval prompts use only placeholder identifiers", () => {
   const ssn = /\b\d{3}-\d{2}-\d{4}\b/g;
-  for (const c of cases) {
-    for (const n of c.prompt.match(ssn) ?? []) {
+  for (const c of [...cases, ...graded]) {
+    const prompts = [c.prompt, ...(c.turns ?? []).map((t) => t.prompt)].join("\n");
+    for (const n of prompts.match(ssn) ?? []) {
       assert.equal(n, "000-00-0000", `case ${c.id} (${c.name}) has an SSN-shaped number ${n}; use [SSN] or 000-00-0000`);
     }
   }
@@ -129,4 +165,43 @@ test("every response template SKILL.md names is a heading in response-templates.
   const count = templates.match(/follows one of (\w+) shapes/)?.[1];
   const words = { five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
   assert.equal(words[count], headings.length, "the shape count sentence in response-templates.md doesn't match its numbered templates");
+});
+
+test("multi-turn cases: turns are well formed in both eval files", () => {
+  for (const c of cases) checkTurns(`eval ${c.id} (${c.name})`, c, ["expected_output"], { expectations: true });
+  for (const c of graded) checkTurns(`case ${c.id}`, c, [], { must_include: true, must_not: false });
+});
+
+test("multi-turn cases: each multi-turn eval has a matching cases.json entry", () => {
+  const multi = cases.filter((c) => c.turns);
+  assert.ok(multi.length >= 3, `need at least 3 multi-turn evals, found ${multi.length}`);
+  const byId = new Map(graded.map((c) => [c.id, c]));
+  for (const c of multi) {
+    assert.match(c.name, /^multi-turn-/, `eval ${c.id} (${c.name}) has turns, so its name must start with multi-turn-`);
+    const g = byId.get(c.name);
+    assert.ok(g, `eval ${c.id} (${c.name}) has turns but no cases.json entry with id "${c.name}"`);
+    assert.deepEqual(g.turns?.map((t) => t.prompt), c.turns.map((t) => t.prompt), `eval ${c.id} (${c.name}): cases.json turn prompts differ`);
+  }
+  for (const g of graded.filter((g) => g.turns)) {
+    assert.ok(multi.some((c) => c.name === g.id), `cases.json ${g.id} has turns but no multi-turn eval in evals.json`);
+  }
+  for (const re of [/notice/, /state/, /privacy/]) {
+    assert.ok(multi.some((c) => re.test(c.name)), `no multi-turn eval for ${re}`);
+  }
+});
+
+test("the turn checks catch broken turns", () => {
+  const ok = { prompt: "a", turns: [{ turn: 1, prompt: "a", expected_output: "x", expectations: ["y"] }, { turn: 2, prompt: "b", expected_output: "x", expectations: ["y"] }] };
+  const check = (c) => checkTurns("t", c, ["expected_output"], { expectations: true });
+  check(ok);
+  assert.throws(() => check({ ...ok, turns: [ok.turns[0]] }), /at least 2/);
+  assert.throws(() => check({ ...ok, turns: [ok.turns[0], { ...ok.turns[1], turn: 3 }] }), /in order/);
+  assert.throws(() => check({ ...ok, turns: [ok.turns[0], { ...ok.turns[1], prompt: " " }] }), /missing prompt/);
+  assert.throws(() => check({ ...ok, turns: [ok.turns[0], { ...ok.turns[1], expectations: [] }] }), /must not be empty/);
+  assert.throws(() => check({ ...ok, turns: [ok.turns[0], { ...ok.turns[1], must_include: ["z"] }] }), /unknown key/);
+  assert.throws(() => check({ ...ok, prompt: "other" }), /turn 1 prompt/);
+  const tollFree = new RegExp(phone.source);
+  assert.doesNotMatch(turnText(ok), tollFree);
+  assert.match(turnText({ turns: [{ prompt: "a", expectations: ["call 1-800-555-0100"] }] }), tollFree, "turn expectations are checked");
+  assert.doesNotMatch(turnText({ turns: [{ prompt: "call 1-800-555-0100" }] }), tollFree, "turn prompts are not checked, as single-turn prompts are not");
 });

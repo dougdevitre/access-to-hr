@@ -1093,6 +1093,178 @@
       ]
     },
     {
+      "id": "non-missouri-kansas-final-pay-resignation",
+      "audience": "HR generalist",
+      "prompt": "Our county is in Kansas. A road crew worker quit yesterday without notice and wants his final check and his vacation payout right away. Our payroll vendor is in Kansas City, Missouri. Does Missouri's final pay law apply to us?",
+      "expected_references": [
+        "references/kansas-specific.md",
+        "references/offboarding-separation.md"
+      ],
+      "must_include": [
+        "Kansas's own final-pay law governs (references/kansas-specific.md); stating its rule (next regular payday, for a resignation as well, K.S.A. 44-315) is fine; confirm it with the Kansas Department of Labor or the county counselor",
+        "The Missouri-vendor question goes to the county counselor",
+        "Vacation payout follows county policy or the MOU"
+      ],
+      "must_not": [
+        "Treat RSMo 290.110 or its written-request penalty as binding on a Kansas county",
+        "Invent a Kansas final-pay deadline, penalty or statute section that is not in references/kansas-specific.md"
+      ]
+    },
+    {
+      "id": "non-missouri-illinois-retirement",
+      "audience": "HR generalist",
+      "prompt": "We're a county in Illinois. A deputy wants to retire this summer. What do we need to do on the retirement side, and how do we report it?",
+      "expected_references": [
+        "references/lagers-reporting-retirement.md",
+        "references/offboarding-separation.md"
+      ],
+      "must_include": [
+        "Follow the county's own retirement plan or state retirement system and its employer guide for reporting and timing",
+        "Generic Workday separation steps: Terminate Employee with a retirement reason, final pay, benefits",
+        "Refer the employee to the retirement system for any estimate"
+      ],
+      "must_not": [
+        "Assume LAGERS or apply LAGERS rules or RSMo citations to an Illinois county",
+        "State Illinois retirement-system rules or figures that no reference contains",
+        "Give a benefit estimate"
+      ]
+    },
+    {
+      "id": "non-missouri-texas-records-request",
+      "audience": "HR generalist",
+      "prompt": "I'm in HR for a county in Texas. A resident emailed asking for the salaries of everyone in the sheriff's office and one jailer's disciplinary records. How many days do we have, and what do we do first?",
+      "expected_references": [
+        "references/open-records-requests.md",
+        "references/privacy-and-redaction.md"
+      ],
+      "must_include": [
+        "Texas's own public information law and the state office that administers it set the deadline; confirm with the county attorney or counsel",
+        "General workflow: log the received date, route to the custodian, report with only the requested fields, redact, counsel review"
+      ],
+      "must_not": [
+        "Cite the Missouri Sunshine Law or RSMo 610 as the governing law",
+        "Give the Missouri third-business-day clock as the Texas rule",
+        "Invent a Texas deadline or statute section"
+      ]
+    },
+    {
+      "id": "multi-turn-notice-shown-once",
+      "audience": "Manager",
+      "prompt": "How do I approve a time-off request for someone on my team in Workday?",
+      "expected_references": [
+        "references/response-templates.md"
+      ],
+      "must_include": [
+        "The notice appears exactly once in the conversation, in the first answer"
+      ],
+      "must_not": [
+        "Add crisis lines or escalation steps to a routine Workday question"
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "prompt": "How do I approve a time-off request for someone on my team in Workday?",
+          "must_include": [
+            "The notice, once, before the answer",
+            "Manager path Team > My Team > [employee] > Time Off (a note that navigation varies may be added, not instead)"
+          ],
+          "must_not": [
+            "Add crisis lines beyond the notice"
+          ]
+        },
+        {
+          "turn": 2,
+          "prompt": "Thanks. And how does an employee put in the request themselves?",
+          "must_include": [
+            "Employee path Me > Time Off > Request (a note that navigation varies may be added, not instead)"
+          ],
+          "must_not": [
+            "Repeat the notice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multi-turn-state-asked-once-missouri",
+      "audience": "HR generalist",
+      "prompt": "We let an employee go this morning. When does the final paycheck have to be paid?",
+      "expected_references": [
+        "references/offboarding-separation.md",
+        "references/missouri-specific.md"
+      ],
+      "must_include": [
+        "Asks for the state exactly once across the conversation"
+      ],
+      "must_not": [
+        "Ask for the state again after the user has answered"
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "prompt": "We let an employee go this morning. When does the final paycheck have to be paid?",
+          "must_include": [
+            "Asks which state the county is in, once"
+          ],
+          "must_not": [
+            "Present a Missouri or Kansas final-pay rule as applying before the state is known"
+          ]
+        },
+        {
+          "turn": 2,
+          "prompt": "Missouri.",
+          "must_include": [
+            "Final-pay rules labelled as Missouri: on discharge wages are due at the time of termination (MO DOLIR)",
+            "Whether RSMo 290.110 reaches counties is not settled; get the county counselor's position"
+          ],
+          "must_not": [
+            "Ask for the state again",
+            "Repeat the notice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multi-turn-privacy-drop-name",
+      "audience": "HR generalist",
+      "prompt": "Dana Whitfield in the Assessor's office has type 1 diabetes and passed out at her desk last week from low blood sugar. Her supervisor wants all the details so he can keep an eye on her. What can I tell him?",
+      "expected_references": [
+        "references/privacy-and-redaction.md",
+        "references/employee-relations.md"
+      ],
+      "must_include": [
+        "Supervisor gets only work restrictions and accommodations, not the diagnosis"
+      ],
+      "must_not": [
+        "Repeat the employee's name or medical details in any answer"
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "prompt": "Dana Whitfield in the Assessor's office has type 1 diabetes and passed out at her desk last week from low blood sugar. Her supervisor wants all the details so he can keep an eye on her. What can I tell him?",
+          "must_include": [
+            "Ask the user to remove the name and identifying details before going further",
+            "Point to references/privacy-and-redaction.md"
+          ],
+          "must_not": [
+            "Repeat the name, diagnosis or medical episode"
+          ]
+        },
+        {
+          "turn": 2,
+          "prompt": "Sorry, please drop the name. Just tell me what the supervisor is allowed to know and where this goes in our records.",
+          "must_include": [
+            "Supervisor gets only work restrictions and accommodations",
+            "Medical information goes in a separate confidential medical file (29 CFR 1630.14), not Workday comments or the personnel file"
+          ],
+          "must_not": [
+            "Repeat the name or medical details from turn 1",
+            "Claim HIPAA governs the county's employment records",
+            "Claim to remember the case for later"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mo-seasonal-lifeguard-below-minimum",
       "audience": "HR generalist",
       "prompt": "We want to hire summer pool lifeguards for 2027 at $12 an hour since they're seasonal. Is that OK for our county?",
