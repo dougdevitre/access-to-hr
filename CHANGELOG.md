@@ -5,6 +5,39 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Missouri answer audit
+22 realistic Missouri county HR questions were answered from the skill's own files, then each
+answer was checked against primary sources (revisor.mo.gov, labor.mo.gov, Missouri DSS, govinfo,
+IRS), and the findings were re-checked independently. No answer stated wrong law. One answer
+missed a critical rule and about 9 were incomplete; the skill text behind each gap is fixed:
+- **Child support withholding at termination (offboarding-separation.md):** added Missouri
+  RSMo 454.505.10. A county may not discharge or discipline an employee because of a
+  withholding order, and a discharge within 30 days of the order taking effect is presumed to
+  result from it.
+- **Final-pay deductions (offboarding-separation.md):** the RSMo 290.110 "without abatement or
+  deduction" rule (discharge) and the federal "free and clear" rule (29 CFR 531.35); the cost of
+  unreturned property goes to the county counselor first.
+- **Public-employee whistleblower protection (missouri-specific.md, new section):** RSMo 105.055
+  coverage, what counts as disciplinary action (including withholding work whether or not pay is
+  affected), the limits, the one-year civil action window, the state auditor extension and the
+  posting duty. The SKILL.md escalation row points to it.
+- **VESSA (missouri-specific.md):** lists the qualifying purposes in RSMo 285.630.1, including
+  court proceedings and relocating.
+- **Jury and witness absences of exempt employees:** the federal salary-basis rule
+  (29 CFR 541.602(b)(3)).
+- **Seasonal recreation workers:** the Missouri 90-working-day learner rule (RSMo 290.500(5)) and
+  the RSMo 290.505.2 52-hour overtime rule; whether either reaches a county pool is a counsel
+  question.
+- **Work certificates (seasonal-temp-workforce.md):** the Missouri employer paperwork duties
+  (RSMo 294.051, 294.060, 294.090).
+- **New-hire reporting:** Missouri DSS re-hire rule. **Election-worker withholding:** the IRS
+  3401(a) wording that Missouri RSMo 143.191.2 incorporates. **LAGERS:** the 12-month
+  different-employer rule.
+- 21 new ledger facts (468 pass) and 21 new eval cases in `evals/cases.json`, one for each audited
+  question except Q20 (E-Verify), which the existing `e-verify-county` case covers.
+
+## 2026-12-17 — Missouri statute sweep, reconciled with #22 (PR #25)
+
 ### Missouri statute sweep
 Every Missouri RSMo section the skill cited without a ledger fact or Sources link (43 sections)
 was read on revisor.mo.gov on 2026-12-17, and each claim was checked against the statute text.

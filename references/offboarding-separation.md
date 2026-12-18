@@ -101,6 +101,8 @@ Per MO DOLIR:
   speaks of persons, firms and corporations "doing business" in Missouri. Get the county
   counselor's position and follow it — see references/missouri-specific.md.
 - Child-support income withholding: if the employee is under a Family Support Division withholding order, notify the Division within 10 days of the separation, with the last known address and new employer if known (RSMo 454.505.11).
+- Discharge and withholding orders (Missouri): an employer may not discharge, refuse to hire or otherwise discipline an employee because of a withholding order. A discharge within 30 days of the date the order takes effect is presumed to result from the order unless the employer shows otherwise by clear, cogent and convincing evidence; a court may order reinstatement, back wages, costs, attorney's fees and a fine of up to $150 (RSMo 454.505.10). Document the reason for the termination and have the county counselor review it before the effective date.
+- Deductions from final pay: for a discharge, Missouri RSMo 290.110 makes earned wages due "without abatement or deduction". Federal law counts wages as paid only if paid "free and clear"; requiring an employee to bear the cost of tools the job requires violates the FLSA in any workweek where it cuts into the minimum or overtime wages (29 CFR 531.35). Ask the county counselor before deducting the cost of unreturned property, such as uniforms, from a final check.
 
 ### Leave Payout
 
@@ -203,3 +205,4 @@ Checked 2026-10-23.
 - Missouri RSMo 454.505 (Garnishment of wages, when, procedure, limitations), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=454.505
 - MO DOLIR, Missouri DES employer guide (MODES-B-2 poster duty; MODES-INF-170-11 pamphlet), read 2026-12-17: https://labor.mo.gov/media/21246/download
 - MO DOLIR, Labor Periodic Rule Review 2022 (Missouri 8 CSR 10 rule titles), read 2026-12-17: https://labor.mo.gov/media/pdf/labor-periodic-rule-review-2022
+- 29 CFR 531.35 ("free and clear" payment; kickbacks), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/531?sectionnum=35&year=mostrecent

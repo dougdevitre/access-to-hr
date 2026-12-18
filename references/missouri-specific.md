@@ -29,7 +29,7 @@ on them.
 
 **What this means for a county:** pay rates for seasonal, part-time, election-worker,
 youth and temporary positions generally must meet $15.00 per hour (limited exceptions: learners under 20,
-volunteers, and other RSMo 290.500(3) exclusions). A learner or apprentice is an individual under 20 who has not completed the required training for a job (RSMo 290.500(5)); a lower rate applies only as DOLIR sets by regulation, and never more than 90 cents below the minimum (RSMo 290.517). The volunteer exclusion in RSMo 290.500(3)(b) is written for educational, charitable, religious or nonprofit organizations; for county volunteers, apply the FLSA public-agency volunteer rule (29 U.S.C. 203(e)(4)). RSMo 290.500(3) excludes some individuals from "employee", including bona fide executive, administrative or professional employees (a) and non-civil-service elected officials, their personal staff, policymaking appointees and immediate advisers as defined in 29 U.S.C. 203(e)(2)(C) (l). Have the county counselor confirm any position treated as excluded. Audit every pay grade step and hourly
+volunteers, and other RSMo 290.500(3) exclusions). A learner or apprentice is an individual under 20 who has not completed the required training for a job (RSMo 290.500(5)); a lower rate applies only as DOLIR sets by regulation, and never more than 90 cents below the minimum (RSMo 290.517). Missouri also lets employees of an amusement or recreation business that meets the 29 U.S.C. 213(a)(3) criteria be deemed learners or apprentices for ninety working days (RSMo 290.500(5)); any learner rate still depends on a DOLIR regulation and the 90-cent floor, and whether a county pool or park qualifies is a question for the county counselor. The volunteer exclusion in RSMo 290.500(3)(b) is written for educational, charitable, religious or nonprofit organizations; for county volunteers, apply the FLSA public-agency volunteer rule (29 U.S.C. 203(e)(4)). RSMo 290.500(3) excludes some individuals from "employee", including bona fide executive, administrative or professional employees (a) and non-civil-service elected officials, their personal staff, policymaking appointees and immediate advisers as defined in 29 U.S.C. 203(e)(2)(C) (l). Have the county counselor confirm any position treated as excluded. Audit every pay grade step and hourly
 rate in Workday (Compensation > Compensation Plans) against the current rate each January.
 
 > Federal minimum wage still applies too. Where Missouri's rate is higher, pay the higher rate.
@@ -103,6 +103,27 @@ cause, if any, of the discharge or resignation. A violation can lead to compensa
 
 ---
 
+## Missouri — Public-Employee Whistleblower Protection (RSMo 105.055)
+
+| Item | Rule (Missouri) | Source |
+|---|---|---|
+| Who is covered | "Public employer" includes any unit or political subdivision of the state, such as a county. "Public employee" includes any employee, volunteer, intern or other individual performing work or services for a public employer | RSMo 105.055.1(2), (3) |
+| What counts as disciplinary action | Any dismissal, demotion, transfer, reassignment, suspension, reprimand, warning of possible dismissal or withholding of work, whether or not the withholding of work affects the employee's pay | RSMo 105.055.1(1) |
+| Protected disclosures | A supervisor or appointing authority may not take any disciplinary action for disclosing information the employee reasonably believes evidences a violation of law, rule or regulation, or (if the disclosure is not specifically prohibited by law) mismanagement, a gross waste of funds, abuse of authority or a substantial and specific danger to public health or safety. A supervisor may not require notice before the disclosure, and may not prohibit employees from discussing the employer's operations with legislators, the state auditor, the attorney general, a prosecutor, law enforcement, the news media or the public | RSMo 105.055.2, 105.055.3 |
+| Limits | The section does not bar discipline if the employee knew the information was false, the information is closed or confidential under the open meetings law or any other law, or the disclosure relates to the employee's own violations or misconduct | RSMo 105.055.4(4) |
+| Civil action | A person alleging a violation may sue the public employer for damages within one year after the alleged violation. The employee must show by clear and convincing evidence that a report was made or about to be made; the employer then has to show the action was not the result of the report | RSMo 105.055.7 |
+| Misconduct involving public funds | The employee may ask the state auditor to investigate. If the auditor does, the time to sue becomes the later of one year from the disciplinary action or 90 days after the auditor's report is released | RSMo 105.055.8 |
+| Posting | Each public employer must post a copy of RSMo 105.055 where employees can reasonably be expected to see it | RSMo 105.055.6 |
+
+The administrative appeal to the Administrative Hearing Commission in RSMo 105.055.5 is available to state employees. Whether a particular disclosure or action is covered, and how the county responds, are questions for the county counselor.
+
+**HR actions (Missouri):**
+- Send any report of retaliation after a disclosure to the HR Director and county counselor the same day.
+- Recommend pausing further adverse action against the employee until the counselor reviews it, and preserve schedule and pay records.
+- Confirm the RSMo 105.055 posting is up at every worksite.
+
+---
+
 ## Missouri — Sunshine Law (RSMo Chapter 610)
 
 From the current text of RSMo Chapter 610 (revisor.mo.gov; 610.021 as effective 8/28/2025):
@@ -134,7 +155,7 @@ references/open-records-requests.md, "Missouri — Sunshine Law Request Playbook
 
 - Report newly hired employees **within 20 calendar days** of the hire date, or, for electronic filers, in two monthly transmissions 12–16 days apart (RSMo 285.300.1; 42 U.S.C. 653a(b)(2); Missouri DSS
   employer site, citing RSMo 285.300–285.308 and 42 U.S.C. 653a). The hire date is the earlier of the date the employee signs the W-4 or the first day the employee reports to work, so make sure the Workday integration uses that date. Intentional failure: an infraction, fine up to $25 for each failure to submit the information; $350 for each failure or false or incomplete report if employer and employee conspired (RSMo 285.302).
-- Every newly hired employee (each must complete a W-4 or equivalent form) must be reported.
+- Every newly hired employee (each must complete a W-4 or equivalent form) must be reported. Missouri DSS: a rehired or recalled employee who is required to submit a W-4 must be reported again as a new hire (Missouri DSS new hire FAQ).
 - Most Workday tenants send this through a payroll or state-reporting integration. Check the
   integration's error log monthly.
 
@@ -151,11 +172,13 @@ county policy can give more, not less.
 | Jury service | An employer may not terminate, discipline, threaten or take adverse action against an employee because the employee received or responded to a jury summons. The employer may not require or request that the employee use annual, vacation, personal or sick leave for time spent responding to the summons, in jury selection or serving on a jury. The statute does not itself require paid jury leave; pay follows county policy/MOU. A discharged employee may sue within 90 days of discharge for lost wages, other damages and reinstatement, with a reasonable attorney's fee if the employee prevails. | RSMo 494.460 |
 | Time off to vote | RSMo 115.639: three hours off while the polls are open on election day. The employee must request the leave before election day; the employer may choose which 3 hours. Not required if the employee has 3 successive hours while the polls are open when not working for the employer. The absence is not a reason for discharge, and an employee who votes may not be disciplined or have pay deducted for it. A violation is a class four election offense. | RSMo 115.639 |
 | Crime victim / witness leave | An employer may not discharge or discipline a witness, victim or victim's immediate family member for honoring a subpoena to testify in, attending, or helping prepare for a criminal proceeding, or require them to use vacation, personal or sick leave for it. Applies automatically to victims of dangerous felonies, first-degree murder, voluntary manslaughter, chapter 566 offenses, attempts at those crimes, and domestic assault; for victims of other crimes and for witnesses, it applies upon written request. The section does not define "employer" and names no exemption for counties; whether it applies to the county, and what remedy is available, are questions for county counsel. Treat these requests as protected and route doubts to county counsel. | RSMo 595.209.1(14) |
-| Domestic and sexual violence leave (VESSA) | Covers the state and political subdivisions. Unpaid leave: employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period (RSMo 285.630). The statute sets no leave amount for an employer with fewer than 20 employees, so a county that small should ask counsel how much leave applies. May be intermittent or on a reduced schedule. 48 hours' notice unless not practicable; for an unscheduled absence, no action may be taken if the employee provides certification within a reasonable time after the employer asks. Employer may require certification: a sworn statement plus professional documentation, a police or court record, or other corroborating evidence. Group health coverage continues during leave (premiums recoverable only if the employee fails to return for a reason other than the violence or circumstances beyond their control, RSMo 285.635). On return, restore the employee to the same or an equivalent position (RSMo 285.630.8). Keep all information strictly confidential unless the employee consents in writing or law requires disclosure. Employers must also make reasonable safety accommodations unless they cause undue hardship (RSMo 285.650). Give every new hire the DOLIR-approved notice summarizing these rights when employment starts (RSMo 285.665). | RSMo 285.625–285.670 |
+| Domestic and sexual violence leave (VESSA) | Covers the state and political subdivisions. Qualifying purposes (Missouri, RSMo 285.630.1), for an employee who is a victim, or whose family or household member is a victim whose interests are not adverse to the employee: seeking medical attention for or recovering from injuries caused by the violence; obtaining services from a victim services organization; obtaining counseling; participating in safety planning, temporarily or permanently relocating, or taking other actions to increase safety; and seeking legal assistance or remedies, including preparing for or participating in any civil or criminal legal proceeding related to or derived from the violence. Unpaid leave: employers with 20–49 employees, 1 workweek of leave; employers with 50 or more employees, 2 workweeks, during any 12-month period (RSMo 285.630). The statute sets no leave amount for an employer with fewer than 20 employees, so a county that small should ask counsel how much leave applies. May be intermittent or on a reduced schedule. 48 hours' notice unless not practicable; for an unscheduled absence, no action may be taken if the employee provides certification within a reasonable time after the employer asks. Employer may require certification: a sworn statement plus professional documentation, a police or court record, or other corroborating evidence. Group health coverage continues during leave (premiums recoverable only if the employee fails to return for a reason other than the violence or circumstances beyond their control, RSMo 285.635). On return, restore the employee to the same or an equivalent position (RSMo 285.630.8). Keep all information strictly confidential unless the employee consents in writing or law requires disclosure. Employers must also make reasonable safety accommodations unless they cause undue hardship (RSMo 285.650). Give every new hire the DOLIR-approved notice summarizing these rights when employment starts (RSMo 285.665). | RSMo 285.625–285.670 |
 
 Until county counsel answers the crime victim / witness question, handle those requests under
 the county's written policy and MOU. Route disputes, or any question about how these interact
 with an MOU, to county counsel.
+
+Federal FLSA note for jury and witness leave: for an FLSA-exempt employee, the county cannot make deductions from salary for absences caused by jury duty or attendance as a witness, but may offset jury or witness fees received for that week against that week's salary (29 CFR 541.602(b)(3)). Check any exempt-employee deduction with payroll and the county counselor.
 
 ---
 
@@ -247,6 +270,7 @@ Missouri statute sections cited in this file were re-read on revisor.mo.gov on 2
 - RSMo 290.502 (minimum wage rate; public employers): https://revisor.mo.gov/main/OneSection.aspx?section=290.502
 - RSMo 290.512 (tipped employees): https://revisor.mo.gov/main/OneSection.aspx?section=290.512
 - RSMo 213.075 (MCHR complaint, 180 days): https://revisor.mo.gov/main/OneSection.aspx?section=213.075
+- RSMo 105.055 (public-employee whistleblower protection), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=105.055
 - RSMo 290.110 (final pay): https://revisor.mo.gov/main/OneSection.aspx?section=290.110
 - RSMo 290.140 (service letter): https://revisor.mo.gov/main/OneSection.aspx?section=290.140
 - RSMo 105.270 (military leave, public employees): https://revisor.mo.gov/main/OneSection.aspx?section=105.270
@@ -261,6 +285,7 @@ Missouri statute sections cited in this file were re-read on revisor.mo.gov on 2
 - RSMo 70.631 (public safety personnel election): https://revisor.mo.gov/main/OneSection.aspx?section=70.631
 - RSMo 285.300 (new hire reporting): https://revisor.mo.gov/main/OneSection.aspx?section=285.300
 - RSMo 285.665 (VESSA employee notice): https://revisor.mo.gov/main/OneSection.aspx?section=285.665
+- 29 CFR 541.602 (salary basis; jury and witness absences of exempt employees), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/541?sectionnum=602&year=mostrecent
 
 - LAGERS, Eligibility, read 2026-12-17: https://www.molagers.org/members/eligibility/
 - RSMo 285.302 (Failure of employer to submit certain information, penalty), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.302
@@ -273,3 +298,4 @@ Missouri statute sections cited in this file were re-read on revisor.mo.gov on 2
 - Missouri RSMo 290.517 (Learners and apprentices, wage rate, determined by director, how), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.517
 - Missouri RSMo 290.642 (Repealed L. 2025 H.B. 567, et al.), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.642
 - Missouri RSMo 70.670 (Early retirement, application — requirements — option — benefits, how computed), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.670
+- Missouri DSS, New Hire Reporting FAQs (who must be reported, including re-hires), read 2026-12-18: https://missouriemployer.dss.mo.gov/Help/FAQs.htm
