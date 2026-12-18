@@ -702,7 +702,8 @@
       "claim": "A working supervisor fails the executive exemption if management is not the primary duty.",
       "value": "May be non-exempt if management is not primary duty",
       "match": [
-        "May be non-exempt if management is not primary duty"
+        "May be non-exempt if management is not primary duty",
+        "a working supervisor whose primary duty is nonexempt work \"does not become exempt merely because\" they sometimes direct others (29 CFR 541.106(c))"
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/17b-overtime-executive",
       "verified_on": "2026-12-17",
@@ -710,7 +711,8 @@
         "references/job-classification.md"
       ],
       "recheck_on": "2027-03-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 541.106(c) checked 2026-12-18 (revised as of 2025-07-01, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec541-106.xml): \"a relief supervisor or working supervisor whose primary duty is performing nonexempt work on the production line in a manufacturing plant does not become exempt merely because the nonexempt production line employee occasionally has some responsibility for directing the work of other nonexempt production line employees\"."
     },
     {
       "id": "computer-professional-exemption",
@@ -734,7 +736,8 @@
       "value": "29 CFR 541.301(c)",
       "match": [
         "Learned professional exemption requires a primary duty of work requiring advanced knowledge in a field of science or learning \"customarily acquired by a prolonged course of specialized intellectual instruction\"",
-        "Engineering is listed as a \"field of science or learning\" (29 CFR 541.301(c))"
+        "Engineering is listed as a \"field of science or learning\" (29 CFR 541.301(c))",
+        "the appropriate academic degree is the \"best prima facie evidence\" (29 CFR 541.301(a), (d))"
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/541?sectionnum=301&year=mostrecent",
       "verified_on": "2026-12-17",
@@ -742,7 +745,8 @@
         "references/job-classification.md"
       ],
       "recheck_on": "2027-03-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Checked 2026-12-18 (revised as of 2025-07-01, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec541-301.xml): (a) \"an employee's primary duty must be the performance of work requiring advanced knowledge in a field of science or learning customarily acquired by a prolonged course of specialized intellectual instruction\"; (d) \"The best prima facie evidence that an employee meets this requirement is possession of the appropriate academic degree.\""
     },
     {
       "id": "flsa-statute-of-limitations",
@@ -873,7 +877,8 @@
         "By January 31",
         "W-2 distribution notice",
         "Form W-2/W-3 to SSA | By January 31 (next business day if a weekend or holiday; February 1, 2027 for tax-year 2026 forms); Form 8809 extension is not automatic | IRS",
-        "Form W-2 to employees | By January 31 (next business day if a weekend or holiday; February 1, 2027 for tax-year 2026 forms); Form 8809 does not extend this (that needs Form 15397) | IRS"
+        "Form W-2 to employees | By January 31 (next business day if a weekend or holiday; February 1, 2027 for tax-year 2026 forms); Form 8809 does not extend this (that needs Form 15397) | IRS",
+        "furnish by January 31 — 26 CFR 31.6051-1(d)(1)"
       ],
       "source": "https://www.irs.gov/instructions/iw2w3",
       "verified_on": "2026-12-17",
@@ -883,7 +888,8 @@
         "references/time-tracking-payroll.md"
       ],
       "recheck_on": "2027-11-15",
-      "cycle": "irs-annual"
+      "cycle": "irs-annual",
+      "verification_note": "hr-communications.md citation checked 2026-12-18 against 26 CFR 31.6051-1(d)(1)(i) (revised as of 2025-04-01, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol17/xml/CFR-2025-title26-vol17-sec31-6051-1.xml): \"Each statement required by this section for a calendar year ... shall be furnished to the employee on or before January 31 of the year succeeding such calendar year.\""
     },
     {
       "id": "pub-15b-educational",
@@ -1241,7 +1247,8 @@
       "claim": "Employees must be permitted to use comp time on the date requested unless doing so would unduly disrupt agency operations. [Corrected 2026-12-17: Employees must be allowed to use comp time within a reasonable period after requesting it (DOL Fact Sheet #8: on the date requested) unless doing so would unduly disrupt agency operations; mere inconvenience is not enough to deny]",
       "value": "Use | Employees must be allowed to use comp time within a reasonable period after requesting it (DOL Fact Sheet #8: on the date requested) unless doing so would unduly disrupt agency operations; mere inconvenience is not enough to deny",
       "match": [
-        "Use | Employees must be allowed to use comp time within a reasonable period after requesting it (DOL Fact Sheet #8: on the date requested) unless doing so would unduly disrupt agency operations; mere inconvenience is not enough to deny"
+        "Use | Employees must be allowed to use comp time within a reasonable period after requesting it (DOL Fact Sheet #8: on the date requested) unless doing so would unduly disrupt agency operations; mere inconvenience is not enough to deny",
+        "(29 U.S.C. 207(o)(5); 29 CFR 553.25(d))"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf",
       "verified_on": "2026-12-17",
@@ -1249,7 +1256,8 @@
         "references/time-tracking-payroll.md"
       ],
       "recheck_on": "2027-04-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Checked 2026-12-18. 29 U.S.C. 207(o)(5) (U.S. Code 2024 edition, govinfo: https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec207.htm): an employee who has requested the use of accrued compensatory time \"shall be permitted by the employee's employer to use such time within a reasonable period after making the request if the use of the compensatory time does not unduly disrupt the operations of the public agency.\" 29 CFR 553.25(d) (revised as of 2025-07-01, https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec553-25.xml): \"Mere inconvenience to the employer is an insufficient basis for denial of a request for compensatory time off.\" The citation was corrected 2026-12-18 to add 553.25(d), the source of the mere-inconvenience rule."
     },
     {
       "id": "comp-time-advance-agreement",
@@ -1347,16 +1355,19 @@
       "match": [
         "**212 hours** (fire protection)",
         "| 28 days | 171 hours | 212 hours |",
-        "below the 212-hour/28-day FLSA threshold"
+        "below the 212-hour/28-day FLSA threshold",
+        "for example, 212 hours for fire and 171 hours for law enforcement in a 28-day period, 29 CFR 553.230"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf",
       "verified_on": "2026-12-17",
       "files": [
         "references/public-safety-hr.md",
-        "references/time-tracking-payroll.md"
+        "references/time-tracking-payroll.md",
+        "references/emergency-management-hr.md"
       ],
       "recheck_on": "2027-04-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "emergency-management-hr.md (added 2026-12-18): 29 CFR 553.230(c) table (revised as of 2025-07-01, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec553-230.xml), row \"28 212 171\" under \"Work period (days) Maximum hours standards Fire protection Law enforcement\"."
     },
     {
       "id": "7k-le-28-day-171",
@@ -1365,16 +1376,19 @@
       "match": [
         "**171 hours** (law enforcement)",
         "| 28 days | 171 hours | 212 hours |",
-        "28-day; OT at 171 hrs"
+        "28-day; OT at 171 hrs",
+        "for example, 212 hours for fire and 171 hours for law enforcement in a 28-day period, 29 CFR 553.230"
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters",
       "verified_on": "2026-12-17",
       "files": [
         "references/public-safety-hr.md",
-        "references/time-tracking-payroll.md"
+        "references/time-tracking-payroll.md",
+        "references/emergency-management-hr.md"
       ],
       "recheck_on": "2027-04-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "emergency-management-hr.md (added 2026-12-18): 29 CFR 553.230(c) table (revised as of 2025-07-01, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec553-230.xml), row \"28 212 171\" under \"Work period (days) Maximum hours standards Fire protection Law enforcement\"."
     },
     {
       "id": "7k-fire-14-day-106",
@@ -1702,7 +1716,10 @@
       "claim": "OWBPA, 29 U.S.C. 626(f), sets consideration (21/45 days) and revocation (7 days) periods for a valid ADEA waiver.",
       "value": "at least 21 days to consider the agreement (45 days for a group exit incentive or termination program) and 7 days after signing to revoke it",
       "match": [
-        "at least 21 days to consider the agreement (45 days for a group exit incentive or termination program) and 7 days after signing to revoke it"
+        "at least 21 days to consider the agreement (45 days for a group exit incentive or termination program) and 7 days after signing to revoke it",
+        "disclosure requirements under the OWBPA (29 U.S.C. 626(f))",
+        "7 days after signing to revoke it (29 U.S.C. 626(f)(1)(F)–(G))",
+        "including the job titles and ages of those eligible or selected and the ages of those in the same job classification or unit who are not (29 U.S.C. 626(f)(1)(H))"
       ],
       "source": "https://www.eeoc.gov/statutes/age-discrimination-employment-act-1967",
       "verified_on": "2026-12-17",
@@ -1710,7 +1727,8 @@
         "references/offboarding-separation.md"
       ],
       "recheck_on": "2027-09-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Checked 2026-12-18 (U.S. Code 2024 edition, govinfo: https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap14-sec626.htm): (f)(1)(F) \"(i) the individual is given a period of at least 21 days within which to consider the agreement; or (ii) if a waiver is requested in connection with an exit incentive or other employment termination program offered to a group or class of employees, the individual is given a period of at least 45 days\"; (G) \"for a period of at least 7 days following the execution of such agreement, the individual may revoke the agreement\"; (H) the employer informs the individual in writing as to \"(ii) the job titles and ages of all individuals eligible or selected for the program, and the ages of all individuals in the same job classification or organizational unit who are not eligible or selected for the program.\""
     },
     {
       "id": "anti-discrimination-laws-apply-counties",
@@ -2429,7 +2447,8 @@
         "Eligibility notice sent within 5 business days",
         "Notices within 5 business days",
         "Within **5 business days** of the initial request for leave",
-        "Eligibility notice within 5 business days of the request, or of learning the leave may be for an FMLA reason, absent extenuating circumstances (29 CFR 825.300(b))"
+        "Eligibility notice within 5 business days of the request, or of learning the leave may be for an FMLA reason, absent extenuating circumstances (29 CFR 825.300(b))",
+        "eligibility and designation notices are due within 5 business days, absent extenuating circumstances; 29 CFR 825.300(b)(1), (d)(1)"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
       "verified_on": "2026-12-18",
@@ -2441,7 +2460,7 @@
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
-      "verification_note": "29 CFR 825.300(b)(1), annual edition 2025-07-01, read 2026-12-18: \"When an employee requests FMLA leave, or when the employer acquires knowledge that an employee's leave may be for an FMLA-qualifying reason, the employer must notify the employee of the employee's eligibility to take FMLA leave within five business days, absent extenuating circumstances.\""
+      "verification_note": "hr-kpi-baseline.md citation checked 2026-12-18 (revised as of 2025-07-01, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec825-300.xml): (b)(1) \"the employer must notify the employee of the employee's eligibility to take FMLA leave within five business days, absent extenuating circumstances\"; (d)(1) \"the employer must notify the employee whether the leave will be designated and will be counted as FMLA leave within five business days absent extenuating circumstances\"."
     },
     {
       "id": "fmla-rights-notice",
@@ -3195,7 +3214,8 @@
         "excludes \"any State or political subdivision of a State\" (29 U.S.C. 652(5))",
         "excludes \"any State or political subdivision of a State,\" 29 U.S.C. 652(5)",
         "State and local government workers are not covered by federal OSHA",
-        "Not covered in non-State-Plan states"
+        "Not covered in non-State-Plan states",
+        "The federal OSH Act's definition of \"employer\" excludes a State or political subdivision of a State (29 U.S.C. 652(5))"
       ],
       "source": "https://www.govinfo.gov/link/uscode/29/652?type=usc&year=mostrecent&link-type=html",
       "verified_on": "2026-12-17",
@@ -3204,10 +3224,12 @@
         "references/death-in-service.md",
         "references/missouri-specific.md",
         "references/records-management.md",
-        "references/workers-compensation.md"
+        "references/workers-compensation.md",
+        "references/hr-communications.md"
       ],
       "recheck_on": "2027-11-01",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Checked 2026-12-18 (U.S. Code 2024 edition, govinfo: https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap15-sec652.htm): \"(5) The term \\\"employer\\\" means a person engaged in a business affecting commerce who has employees, but does not include the United States (not including the United States Postal Service) or any State or political subdivision of a State.\" hr-communications.md added."
     },
     {
       "id": "osha-recordability-criteria",
@@ -4437,15 +4459,18 @@
       "claim": "State and local governments must retain EEO/applicant records for 2 years from creation or the personnel action (29 CFR 1602.31). [Corrected 2026-12-17: 2 years from the date the record was made or the personnel action, whichever is later (state and local governments, 29 CFR 1602.31). For an involuntarily terminated employee, 2 years from the termination date. If a charge or lawsuit is filed, keep all related records until final disposition.]",
       "value": "EEO records / applicant data | 2 years from the date the record was made or the personnel action, whichever is later (state and local governments); 2 years from termination for an involuntarily terminated employee; if a charge or lawsuit is filed, keep all related records until final disposition | Title VII / EEOC (29 CFR 1602.31)",
       "match": [
-        "EEO records / applicant data | 2 years from the date the record was made or the personnel action, whichever is later (state and local governments); 2 years from termination for an involuntarily terminated employee; if a charge or lawsuit is filed, keep all related records until final disposition | Title VII / EEOC (29 CFR 1602.31)"
+        "EEO records / applicant data | 2 years from the date the record was made or the personnel action, whichever is later (state and local governments); 2 years from termination for an involuntarily terminated employee; if a charge or lawsuit is filed, keep all related records until final disposition | Title VII / EEOC (29 CFR 1602.31)",
+        "Federal floor for a political jurisdiction (29 CFR 1602.31): 2 years from the date the record was made or the personnel action, whichever is later; for an involuntarily terminated employee, 2 years from the termination date; if a charge is filed or an action is brought, keep all relevant personnel records until final disposition"
       ],
       "source": "https://www.eeoc.gov/employers/summary-selected-recordkeeping-obligations-29-cfr-part-1602",
       "verified_on": "2026-12-17",
       "files": [
-        "references/records-management.md"
+        "references/records-management.md",
+        "references/recruiting.md"
       ],
       "recheck_on": "2027-09-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Checked 2026-12-18 (revised as of 2025-07-01, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1602-31.xml): \"shall be preserved by the political jurisdiction for a period of 2 years from the date of the making of the record or the personnel action involved, whichever occurs later. In the case of involuntary termination of an employee, the personnel records of the individual terminated shall be kept for a period of 2 years from the date of termination. Where a charge of discrimination has been filed, or an action brought by the Attorney General ..., the respondent political jurisdiction shall preserve all personnel records relevant to the charge or action until final disposition\". recruiting.md added."
     },
     {
       "id": "i9-all-new-hires",
@@ -4795,7 +4820,9 @@
       "claim": "State and local employees in federally funded positions may be covered by the Hatch Act.",
       "value": "federally funded positions may be covered by the Hatch Act",
       "match": [
-        "federally funded positions may be covered by the Hatch Act"
+        "federally funded positions may be covered by the Hatch Act",
+        "It covers county employees whose principal job is connected with an activity financed in whole or part by federal loans or grants (5 U.S.C. 1501(4))",
+        "They keep the right to vote and to express political opinions (5 U.S.C. 1502)"
       ],
       "source": "https://osc.gov/services/hatch-act/statelocal/",
       "verified_on": "2026-12-17",
@@ -4803,7 +4830,8 @@
         "references/onboarding.md"
       ],
       "recheck_on": "2027-07-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Checked 2026-12-18 (U.S. Code 2024 edition, govinfo: https://www.govinfo.gov/content/pkg/USCODE-2024-title5/html/USCODE-2024-title5-partII-chap15-sec1501.htm and ...-sec1502.htm): 1501(4) \"'State or local officer or employee' means an individual employed by a State or local agency whose principal employment is in connection with an activity which is financed in whole or in part by loans or grants made by the United States or a Federal agency\"; 1502(a) \"may not— (1) use his official authority or influence for the purpose of interfering with or affecting the result of an election ...; (2) directly or indirectly coerce ... to pay, lend, or contribute anything of value ... for political purposes; or (3) if the salary of the employee is paid completely ... by loans or grants made by the United States or a Federal agency, be a candidate for elective office\"; (b) \"retains the right to vote as he chooses and to express his opinions on political subjects and candidates.\""
     },
     {
       "id": "mo-veterans-preference",
@@ -6111,7 +6139,8 @@
       "claim": "IIRIRA § 403(a)(3)(A) (note to 8 U.S.C. 1324a) requires an E-Verify participant to make the confirmation inquiry not later than the end of 3 working days (as specified by DHS) after the date of hiring.",
       "value": "not later than the end of 3 working days",
       "match": [
-        "not later than the end of 3 working days (as specified by the Secretary of Homeland Security) after the date of the hiring"
+        "not later than the end of 3 working days (as specified by the Secretary of Homeland Security) after the date of the hiring",
+        "IIRIRA § 403(a)(3)(A), printed as a note to 8 U.S.C. 1324a"
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title8/html/USCODE-2024-title8-chap12-subchapII-partVIII-sec1324a.htm",
       "verified_on": "2026-12-17",
@@ -6119,7 +6148,8 @@
         "references/onboarding.md"
       ],
       "recheck_on": "2027-07-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Checked 2026-12-18: the 8 U.S.C. 1324a page (U.S. Code 2024 edition) prints Pub. L. 104-208, div. C, title IV, subtitle A in its notes, including \"SEC. 403. PROCEDURES FOR PARTICIPANTS IN PILOT PROGRAMS\" and (a)(3)(A) \"by not later than the end of 3 working days (as specified by the Secretary of Homeland Security) after the date of the hiring\"."
     },
     {
       "id": "mo-new-hire-penalty",
@@ -8337,19 +8367,23 @@
     },
     {
       "id": "eeo4-copy-retention-1602-32",
-      "claim": "Political jurisdictions that file the EEO-4 must retain a copy of the most recently filed EEO-4 at their central office for 3 years (29 CFR 1602.32). The EEOC voted Dec. 8, 2026 to rescind the EEO-4 and its recordkeeping (see eeo4-biennial); until that rule takes effect, 1602.32 is in force.",
+      "claim": "Political jurisdictions with 100 or more employees, and those with 15 or more that the EEOC asks, file the EEO-4 biennially and must retain a copy of the most recently filed EEO-4 at their central office for 3 years (29 CFR 1602.32). The EEOC voted Dec. 8, 2026 to rescind the EEO-4 and its recordkeeping (see eeo4-biennial); until that rule takes effect, 1602.32 is in force.",
       "value": "| EEO-4 report (copy of the most recently filed report) | 3 years, at the central office | 29 CFR 1602.32 |",
       "match": [
-        "| EEO-4 report (copy of the most recently filed report) | 3 years, at the central office | 29 CFR 1602.32 |"
+        "| EEO-4 report (copy of the most recently filed report) | 3 years, at the central office | 29 CFR 1602.32 |",
+        "Jurisdictions with 100 or more employees (and those with 15 or more that the EEOC asks) file the EEO-4 every two years (29 CFR 1602.32)",
+        "political jurisdictions with 100 or more employees, and those with 15 or more when the EEOC asks, with a copy of the most recently filed report kept for 3 years — 29 CFR 1602.32"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1602-32.xml",
       "verified_on": "2026-12-18",
       "files": [
-        "references/records-management.md"
+        "references/records-management.md",
+        "references/hr-communications.md",
+        "references/hr-director-playbook.md"
       ],
       "recheck_on": "2027-03-01",
       "cycle": "federal-register",
-      "verification_note": "Verbatim, 29 CFR 1602.32 (2025-07-01 edition, govinfo): \"Every such political jurisdiction shall retain at all times a copy of the most recently filed EEO-4 at the central office of the political jurisdiction for a period of 3 years and shall make the same available if requested by an officer, agent, or employee of the Commission\". Checked 2026-12-18. Recheck on the federal-register cycle: once the EEO-4 rescission rule is published and effective, this row must be revised."
+      "verification_note": "Verbatim, 29 CFR 1602.32 (2025-07-01 edition, govinfo): \"Every such political jurisdiction shall retain at all times a copy of the most recently filed EEO-4 at the central office of the political jurisdiction for a period of 3 years and shall make the same available if requested by an officer, agent, or employee of the Commission\". Checked 2026-12-18. Recheck on the federal-register cycle: once the EEO-4 rescission rule is published and effective, this row must be revised. Added 2026-12-18 for hr-communications.md and hr-director-playbook.md, same source: \"On or before September 30, 1993, and biennially thereafter, certain political jurisdictions ... shall file ... EEO-4 ... The political jurisdictions covered by this section are (a) those which have 100 or more employees, and (b) those other political jurisdictions which have 15 or more employees from whom the Commission requests the filing of reports.\""
     },
     {
       "id": "fmla-records-3-years-825-500",
@@ -8372,16 +8406,20 @@
       "claim": "The employee completes Form I-9 Section 1 at the time of hire, and the employer must examine the documents and complete Section 2 within three business days of the hire (8 CFR 274a.2(b)(1)(i)(A), (b)(1)(ii)).",
       "value": "\"within three business days of the hire\" — within 3 business days after the first day of employment (e.g., Monday start → due Thursday) (8 CFR 274a.2(b)(1)(i)(A), (b)(1)(ii)(B))",
       "match": [
-        "\"within three business days of the hire\" — within 3 business days after the first day of employment (e.g., Monday start → due Thursday) (8 CFR 274a.2(b)(1)(i)(A), (b)(1)(ii)(B))"
+        "\"within three business days of the hire\" — within 3 business days after the first day of employment (e.g., Monday start → due Thursday) (8 CFR 274a.2(b)(1)(i)(A), (b)(1)(ii)(B))",
+        "Employee completes and signs Section 1 no later than the first day of employment (\"at the time of hire,\" 8 CFR 274a.2(b)(1)(i)(A))",
+        "No later than the first day of employment (the rule says \"at the time of hire,\" 8 CFR 274a.2(b)(1)(i)(A))"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xml/CFR-2025-title8-vol1-sec274a-2.xml",
       "verified_on": "2026-12-18",
       "files": [
-        "references/records-management.md"
+        "references/records-management.md",
+        "references/compliance.md",
+        "references/onboarding.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation",
-      "verification_note": "Verbatim, 8 CFR 274a.2 (revised as of 2025-01-01, govinfo): (b)(1)(i)(A) the individual \"Completes section 1—'Employee Information and Verification'—on the Form I-9 at the time of hire\"; (b)(1)(ii) the employer \"must within three business days of the hire: (A) Physically examine ... the documentation ... and (B) Complete section 2—'Employer Review and Verification'—on the Form I-9 within three business days of the hire\". Checked 2026-12-18."
+      "verification_note": "Verbatim, 8 CFR 274a.2 (revised as of 2025-01-01, govinfo): (b)(1)(i)(A) the individual \"Completes section 1—'Employee Information and Verification'—on the Form I-9 at the time of hire\"; (b)(1)(ii) the employer \"must within three business days of the hire: (A) Physically examine ... the documentation ... and (B) Complete section 2—'Employer Review and Verification'—on the Form I-9 within three business days of the hire\". Checked 2026-12-18. compliance.md and onboarding.md (added 2026-12-18) quote the same (b)(1)(i)(A) words \"at the time of hire\"; \"no later than the first day of employment\" is the USCIS Form I-9 instructions' reading, which those rows cite alongside the rule."
     },
     {
       "id": "aca-ale-definition-4980h-1a4",
@@ -8431,6 +8469,104 @@
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation",
       "verification_note": "Verbatim, 26 CFR 54.4980H-1(a)(38) (2025-04-01 edition, govinfo): \"The term seasonal employee means an employee who is hired into a position for which the customary annual employment is six months or less.\" Checked 2026-12-18."
+    },
+    {
+      "id": "epa-statute-factor-other-than-sex-206d1",
+      "claim": "The Equal Pay Act, 29 U.S.C. 206(d)(1), allows a sex-based wage differential only under a seniority system, a merit system, a system measuring earnings by quantity or quality of production, or \"a differential based on any other factor other than sex\".",
+      "value": "\"a differential based on any other factor other than sex\" (29 U.S.C. 206(d)(1))",
+      "match": [
+        "\"a differential based on any other factor other than sex\" (29 U.S.C. 206(d)(1))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec206.htm",
+      "files": [
+        "references/compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 29 U.S.C. 206(d)(1) (U.S. Code 2024 edition, govinfo): \"No employer ... shall discriminate ... between employees on the basis of sex by paying wages to employees in such establishment at a rate less than the rate at which he pays wages to employees of the opposite sex in such establishment for equal work on jobs the performance of which requires equal skill, effort, and responsibility, and which are performed under similar working conditions, except where such payment is made pursuant to (i) a seniority system; (ii) a merit system; (iii) a system which measures earnings by quantity or quality of production; or (iv) a differential based on any other factor other than sex\". Checked 2026-12-18.",
+      "verified_on": "2026-12-18"
+    },
+    {
+      "id": "flsa-hazard-premium-regular-rate-778-207b",
+      "claim": "When hazard pay is paid, a premium for hazardous, arduous or dirty work must be included in the FLSA regular rate used to compute overtime (29 CFR 778.207(b)).",
+      "value": "include any hazard premium in the regular rate (29 CFR 778.207(b))",
+      "match": [
+        "a premium for hazardous, arduous or dirty work must be included in the regular rate used to compute overtime (29 CFR 778.207(b))",
+        "include any hazard premium in the regular rate (29 CFR 778.207(b))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec778-207.xml",
+      "files": [
+        "references/emergency-management-hr.md"
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 29 CFR 778.207(b) (revised as of 2025-07-01, govinfo): \"Nonovertime premiums. The Act requires the inclusion in the regular rate of such extra premiums as nightshift differentials ... and premiums paid for hazardous, arduous or dirty work.\" Checked 2026-12-18.",
+      "verified_on": "2026-12-18"
+    },
+    {
+      "id": "fema-allowable-costs-force-account-206-228",
+      "claim": "FEMA Public Assistance allowable costs follow the cost principles in 2 CFR part 200, subpart E (44 CFR 206.228); the straight- or regular-time salaries and benefits of permanently employed staff are not eligible for emergency protective measures, except costs for host-state evacuation and sheltering (44 CFR 206.228(a)(2)(iii)).",
+      "value": "(44 CFR 206.228(a)(2)(iii))",
+      "match": [
+        "FEMA's allowable-cost rule points to the federal cost principles in 2 CFR part 200, subpart E (44 CFR 206.228)",
+        "the straight-time pay of permanently employed staff is not eligible, except for host-state evacuation and sheltering costs (44 CFR 206.228(a)(2)(iii))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title44-vol1/xml/CFR-2025-title44-vol1-sec206-228.xml",
+      "files": [
+        "references/emergency-management-hr.md"
+      ],
+      "recheck_on": "2027-10-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 44 CFR 206.228 (revised as of 2025-10-01, govinfo): \"General policies for determining allowable costs are established in 2 CFR 200, subpart E.\" (a)(2): \"The straight- or regular-time salaries and benefits of a recipient's or subrecipient's permanently employed personnel are: ... (iii) Not eligible in calculating the cost of other eligible emergency protective measures under sections 403 and 502 of the Stafford Act, except for those costs associated with host state evacuation and sheltering, as established in § 206.202.\" Checked 2026-12-18.",
+      "verified_on": "2026-12-18"
+    },
+    {
+      "id": "uniform-guidance-personnel-documentation-200-430g",
+      "claim": "Under 2 CFR 200.430(g), charges to federal awards for salaries and wages must rest on records that accurately reflect the work performed and support the distribution of pay among activities, and nonexempt employees' charges must also be supported by records of total hours worked each day.",
+      "value": "show total hours worked each day (2 CFR 200.430(g))",
+      "match": [
+        "show total hours worked each day (2 CFR 200.430(g))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xml/CFR-2025-title2-vol1-sec200-430.xml",
+      "files": [
+        "references/emergency-management-hr.md"
+      ],
+      "recheck_on": "2027-02-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 2 CFR 200.430(g) (revised as of 2025-01-01, govinfo): \"(1) Charges to Federal awards for salaries and wages must be based on records that accurately reflect the work performed. These records must: ... (vi) Support the distribution of the employee's salary or wages among specific activities or cost objectives if the employee works on more than one Federal award ...\" and \"charges for the salaries and wages of nonexempt employees, in addition to the supporting documentation described in this section, must also be supported by records indicating the total number of hours worked each day.\" Checked 2026-12-18.",
+      "verified_on": "2026-12-18"
+    },
+    {
+      "id": "eeo4-records-15-employees-1602-30",
+      "claim": "Every political jurisdiction with 15 or more employees must make or keep the records needed to complete the EEO-4 report, whether or not it must file the report (29 CFR 1602.30). The EEOC voted Dec. 8, 2026 to rescind the EEO-4 and its recordkeeping (see eeo4-biennial); until that rule takes effect, 1602.30 is in force.",
+      "value": "every political jurisdiction with 15 or more employees must keep the records needed for the EEO-4 report (29 CFR 1602.30)",
+      "match": [
+        "every political jurisdiction with 15 or more employees must keep the records needed for the EEO-4 report (29 CFR 1602.30)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1602-30.xml",
+      "files": [
+        "references/hr-communications.md"
+      ],
+      "recheck_on": "2027-03-01",
+      "cycle": "federal-register",
+      "verification_note": "Verbatim, 29 CFR 1602.30 (revised as of 2025-07-01, govinfo): \"every political jurisdiction with 15 or more employees is required to make or keep records and the information therefrom which are or would be necessary for the completion of report EEO-4 under the circumstances set forth in the instructions thereto, whether or not the political jurisdiction is required to file such report under § 1602.32\". Checked 2026-12-18. Recheck on the federal-register cycle: once the EEO-4 rescission rule is published and effective, this sentence must be revised.",
+      "verified_on": "2026-12-18"
+    },
+    {
+      "id": "ada-essential-functions-evidence-1630-2n3",
+      "claim": "Under 29 CFR 1630.2(n)(3), evidence of whether a job function is essential includes the employer's judgment, written job descriptions prepared before advertising or interviewing applicants for the job, the time spent performing the function, and other listed factors.",
+      "value": "(29 CFR 1630.2(n)(3))",
+      "match": [
+        "\"written job descriptions prepared before advertising or interviewing applicants for the job\" are evidence of whether a function is essential, alongside the employer's judgment, time spent, and other factors (29 CFR 1630.2(n)(3))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1630-2.xml",
+      "files": [
+        "references/job-classification.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 29 CFR 1630.2(n)(3) (revised as of 2025-07-01, govinfo): \"Evidence of whether a particular function is essential includes, but is not limited to: (i) The employer's judgment as to which functions are essential; (ii) Written job descriptions prepared before advertising or interviewing applicants for the job; (iii) The amount of time spent on the job performing the function; (iv) The consequences of not requiring the incumbent to perform the function; (v) The terms of a collective bargaining agreement; (vi) The work experience of past incumbents in the job; and/or (vii) The current work experience of incumbents in similar jobs.\" Checked 2026-12-18.",
+      "verified_on": "2026-12-18"
     }
   ]
 }
