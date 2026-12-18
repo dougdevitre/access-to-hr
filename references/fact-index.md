@@ -11,7 +11,7 @@
 
 Load this file only when the user asks for the source, citation or as-of date of a figure. Find the fact by its value or topic and give its source URL and verified date. The reference and state files give the rule in context.
 
-607 facts: 322 Missouri (MO), 271 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
+634 facts: 349 Missouri (MO), 271 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
 
 ## Missouri (MO) facts
 
@@ -41,10 +41,12 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-min-wage-employee-exclusions | RSMo 290.500(3) | https://revisor.mo.gov/main/OneSection.aspx?section=290.500 | 2026-12-17 |
 | mo-min-wage-public-employers-covered | Beginning on August 28, 2025 | https://revisor.mo.gov/main/OneSection.aspx?section=290.502 | 2026-12-17 |
 | mo-pay-equity-complaint | Missouri Labor and Industrial Relations Commission | https://revisor.mo.gov/main/OneSection.aspx?section=290.420 | 2026-12-17 |
+| mo-pay-equity-employer-definition | every person, firm, corporation, agent, manager, representative, contractor, subcontractor, principal or other person having control or direction of any woman or man employed at any labor | https://revisor.mo.gov/main/OneSection.aspx?section=290.400 | 2026-12-18 |
 | mo-pay-equity-female-definition | employees aged 18 or over (RSMo 290.400) | https://revisor.mo.gov/main/OneSection.aspx?section=290.400 | 2026-12-17 |
 | mo-pay-equity-remedy | she must prove the difference is based on sex (RSMo 290.440) | https://revisor.mo.gov/main/OneSection.aspx?section=290.440 | 2026-12-17 |
 | mo-pay-equity-statute | **Missouri** has its own pay equity statute, RSMo 290.400–290.450 (1963) | https://revisor.mo.gov/main/OneSection.aspx?section=290.410 | 2026-12-17 |
 | mo-pay-equity-time-limits | within 6 months of the alleged violation | https://revisor.mo.gov/main/OneSection.aspx?section=290.450 | 2026-12-17 |
+| mo-person-bodies-politic-1-020 | The word "person" may extend and be applied to bodies politic and corporate | https://revisor.mo.gov/main/OneSection.aspx?section=1.020 | 2026-12-18 |
 | mo-sunshine-ag-booklet | https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf | https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf | 2026-12-17 |
 
 ### Missouri (MO): Compliance calendar, EEO, I-9, OSHA (references/compliance.md)
@@ -89,6 +91,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | lagers-survivor-benefits-website | is waived if your death was an accident | https://www.molagers.org/life-events/ | 2026-12-17 |
 | mo-line-of-duty-100000 | pays survivors $100,000, subject to appropriation | https://revisor.mo.gov/main/OneSection.aspx?section=287.243 | 2026-12-17 |
 | mo-line-of-duty-claim-2-years | within 2 years of the death (287.243.3) | https://revisor.mo.gov/main/OneSection.aspx?section=287.243 | 2026-12-17 |
+| mo-post-employment-record-form-leaves | when a law enforcement agency hires an officer, changes status of an officer, or an officer leaves their agency | https://dps.mo.gov/dir/programs/post/forms.php | 2026-12-18 |
 | mo-post-separation-notice-590070-2 | "within thirty days after any licensed peace officer departs from employment or | https://revisor.mo.gov/main/OneSection.aspx?section=590.070 | 2026-12-17 |
 | mo-wc-burial-5000 | Burial expenses up to $5,000 | https://revisor.mo.gov/main/OneSection.aspx?section=287.240 | 2026-12-17 |
 | mo-wc-claim-2-years | (RSMo 287.430) | https://revisor.mo.gov/main/OneSection.aspx?section=287.430 | 2026-12-17 |
@@ -99,6 +102,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 
 | Missouri (MO) fact | Value | Source | Verified |
 |---|---|---|---|
+| mo-320-336-disaster-teams-no-termination | No public or private employer shall terminate an employee for joining ... the Missouri-1 Disaster Medical Assistance Team, Missouri Task Force One, or Urban Search and Rescue Team, or being activated to a national disaster response by the Federal Emergency Management Agency (FEMA) | https://revisor.mo.gov/main/OneSection.aspx?section=320.336 | 2026-12-18 |
 | mo-emergency-mgmt-44 | RSMo Chapter 44 | https://revisor.mo.gov/main/OneSection.aspx?section=44.020 | 2026-12-17 |
 | mo-emergency-mgmt-scope-44010 | (RSMo Chapter 44, sections 44.010–44.130) | https://revisor.mo.gov/main/OneSection.aspx?section=44.010 | 2026-12-17 |
 | mo-governor-emergency-powers-44100 | sets the governor's emergency powers (RSMo 44.100) | https://revisor.mo.gov/main/OneSection.aspx?section=44.100 | 2026-12-17 |
@@ -109,6 +113,9 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 
 | Missouri (MO) fact | Value | Source | Verified |
 |---|---|---|---|
+| mo-everify-ag-remedies-285535-4 | monetary damages in the amount equal to ten times the amount of wages paid by the employer to any unauthorized alien workers | https://revisor.mo.gov/main/OneSection.aspx?section=285.535 | 2026-12-18 |
+| mo-everify-court-penalties-285535-5 | If a court determines that an employer has knowingly hired an unauthorized alien, the court shall enter a judgment in favor of the state and award penalties | https://revisor.mo.gov/main/OneSection.aspx?section=285.535 | 2026-12-18 |
+| mo-everify-employer-includes-public-employer | any person or entity employing any person for hire within the state of Missouri, including a public employer | https://revisor.mo.gov/main/OneSection.aspx?section=285.525 | 2026-12-18 |
 | mo-everify-enforcement-ag | (RSMo 285.535.1) | https://revisor.mo.gov/main/OneSection.aspx?section=285.535 | 2026-12-17 |
 | mo-everify-every-new-employee | of every employee in the employer's hire whose employment commences after the employer | https://revisor.mo.gov/main/OneSection.aspx?section=285.530 | 2026-12-17 |
 
@@ -173,6 +180,9 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-child-report-immunity-210135 | RSMo 210.135.1 | https://revisor.mo.gov/main/OneSection.aspx?section=210.135 | 2026-12-17 |
 | mo-child-report-individual-duty-210115-3 | RSMo 210.115.3 | https://revisor.mo.gov/main/OneSection.aspx?section=210.115 | 2026-12-17 |
 | mo-child-report-penalty-210165 | RSMo 210.165.1 | https://revisor.mo.gov/main/OneSection.aspx?section=210.165 | 2026-12-17 |
+| mo-const-art4-sec12-executive-departments | a department of social services, a department of the National Guard, and a department of mental health | https://revisor.mo.gov/main/OneSection.aspx?section=IV++++12&constit=y | 2026-12-18 |
+| mo-county-health-center-205010 | Any county ... may establish, maintain, manage and operate a public health center | https://revisor.mo.gov/main/OneSection.aspx?section=205.010 | 2026-12-18 |
+| mo-dhss-state-department-192005 | There is hereby created and established as a department of state government the "Department of Health and Senior Services" | https://revisor.mo.gov/main/OneSection.aspx?section=192.005 | 2026-12-18 |
 | mo-eligible-adult-definition-192-2400 | RSMo 192.2400(6) | https://revisor.mo.gov/main/OneSection.aspx?section=192.2400 | 2026-12-17 |
 | mo-eligible-adult-reporters-192-2405 | RSMo 192.2405.1 | https://revisor.mo.gov/main/OneSection.aspx?section=192.2405 | 2026-12-17 |
 | mo-facility-resident-reporters-198070 | RSMo 198.070.1 | https://revisor.mo.gov/main/OneSection.aspx?section=198.070 | 2026-12-17 |
@@ -198,6 +208,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 
 | Missouri (MO) fact | Value | Source | Verified |
 |---|---|---|---|
+| mo-child-labor-294-011-no-employer-definition | As used in this chapter, the following terms mean: (1) "Child" , an individual under sixteen years of age | https://revisor.mo.gov/main/OneSection.aspx?section=294.011 | 2026-12-18 |
 | mo-public-funds-candidates-115-646 | RSMo 115.646 | https://revisor.mo.gov/main/OneSection.aspx?section=115.646 | 2026-12-18 |
 | mo-vessa-new-hire-notice | RSMo 285.665 | https://revisor.mo.gov/main/OneSection.aspx?section=285.665 | 2026-12-17 |
 | w4-mo-withholding | W-4 and Missouri withholding form | https://revisor.mo.gov/main/OneSection.aspx?section=285.300 | 2026-12-17 |
@@ -278,9 +289,14 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | Missouri (MO) fact | Value | Source | Verified |
 |---|---|---|---|
 | mo-192-2495-provider-background-edl-check | must request a criminal background check and ask DHSS whether the person is on the employee disqualification list before a new hire has contact with patients or residents (Missouri, RSMo 192.2495.3) | https://revisor.mo.gov/main/OneSection.aspx?section=192.2495 | 2026-12-18 |
+| mo-36-020-14-register-of-eligibles | a list, which may be restricted by locality, of persons who have been found qualified for appointment to a position subject to this chapter pursuant to subsection 1 of section 36.030 | https://revisor.mo.gov/main/OneSection.aspx?section=36.020 | 2026-12-18 |
+| mo-36-030-1-merit-positions | Employees in eleemosynary or penal institutions shall be selected on the basis of merit | https://revisor.mo.gov/main/OneSection.aspx?section=36.030 | 2026-12-18 |
+| mo-36-220-appointment-36-030-1 | "a position subject to this chapter pursuant to subsection 1 of section 36.030" | https://revisor.mo.gov/main/OneSection.aspx?section=36.220 | 2026-12-18 |
 | mo-chapter36-agency-definition | defines an agency as a department, board, commission or office of the state (RSMo 36.020) | https://revisor.mo.gov/main/OneSection.aspx?section=36.020 | 2026-12-17 |
 | mo-fcsr-elder-care-worker-definition | or a person paid with state or federal funds for elder-care services (Missouri, RSMo 210.900) | https://revisor.mo.gov/main/OneSection.aspx?section=210.900 | 2026-12-18 |
 | mo-fcsr-registration-15-days | Each elder-care worker must complete the Family Care Safety Registry registration form within 15 days of starting work (Missouri, RSMo 210.906) | https://revisor.mo.gov/main/OneSection.aspx?section=210.906 | 2026-12-18 |
+| mo-fcsr-voluntary-registration-210906-5 | Any person not required to register ... may also be included in the registry if such person voluntarily applies to the department for registration | https://revisor.mo.gov/main/OneSection.aspx?section=210.906 | 2026-12-18 |
+| mo-provider-dmh-funded-192-2495-1-5 | Is a public or private facility, day program, residential facility or specialized service operated, funded or licensed by the department of mental health | https://revisor.mo.gov/main/OneSection.aspx?section=192.2495 | 2026-12-18 |
 | mo-veterans-preference | RSMo 36.220 | https://revisor.mo.gov/main/OneSection.aspx?section=36.220 | 2026-12-17 |
 
 ### Missouri (MO): Retirement reporting and timeline (references/lagers-reporting-retirement.md)
@@ -302,6 +318,8 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-cerf-contributions-50-1040 | payroll deduction of 2% of compensation (RSMo 50.1040.2) | https://revisor.mo.gov/main/OneSection.aspx?section=50.1040 | 2026-12-18 |
 | mo-cerf-coverage-50-1000 | at least 1,000 hours of duties per year | https://revisor.mo.gov/main/OneSection.aspx?section=50.1000 | 2026-12-18 |
 | mo-cerf-vesting-8-years-50-1140 | less than 8 years of creditable service | https://revisor.mo.gov/main/OneSection.aspx?section=50.1140 | 2026-12-18 |
+| mo-lagers-lump-sum-recurring-wage-report | Report lump sum payments only if they have been paid in the past or will be paid in more than one reporting month | https://www.molagers.org/uncategorized/completing-your-wage-report-what-to-report-and-what-not-to-report-to-lagers/ | 2026-12-18 |
+| mo-lagers-terminal-leave-payout-recurring | lump sum payouts are only reportable to LAGERS if they are recurring | https://www.molagers.org/uncategorized/top-5-employer-reporting-tips/ | 2026-12-18 |
 | mo-pacars-county-payment-56-807-5 | RSMo 56.807.5 | https://revisor.mo.gov/main/OneSection.aspx?section=56.807 | 2026-12-18 |
 | mo-pacars-member-56-805 | RSMo 56.805(8) | https://revisor.mo.gov/main/OneSection.aspx?section=56.805 | 2026-12-18 |
 | mo-pacars-member-contribution-56-807-10 | contribute 4% of gross salary | https://revisor.mo.gov/main/OneSection.aspx?section=56.807 | 2026-12-18 |
@@ -315,12 +333,15 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | lagers-rsmo-70-630-membership-board-decides | RSMo 70.630.2 | https://revisor.mo.gov/main/OneSection.aspx?section=70.630 | 2026-12-17 |
 | lagers-temps-excluded | Retirement (Missouri LAGERS): typically excluded from LAGERS when the position does not meet the employer's elected annual hours threshold (confirm with LAGERS; the 'temporary' label alone does not decide it) | https://revisor.mo.gov/main/OneSection.aspx?section=70.600 | 2026-12-17 |
 | mo-child-labor-294 | RSMo Chapter 294 | https://revisor.mo.gov/main/OneChapter.aspx?chapter=294 | 2026-12-17 |
+| mo-child-labor-294-110-penalty-persons | Any person, firm or corporation violating the provisions of this chapter is guilty of a class C misdemeanor | https://revisor.mo.gov/main/OneSection.aspx?section=294.110 | 2026-12-18 |
 | mo-child-labor-child-under-16 | "child" (under 16, RSMo 294.011) | https://revisor.mo.gov/main/OneSection.aspx?section=294.011 | 2026-12-17 |
 | mo-child-labor-hours-294-030 | no more than 3 hours on a school day, 8 hours on a nonschool day, 6 days or 40 hours a week | https://revisor.mo.gov/main/OneSection.aspx?section=294.030 | 2026-12-17 |
 | mo-child-labor-prohibited-occupations | RSMo 294.040 | https://revisor.mo.gov/main/OneSection.aspx?section=294.040 | 2026-12-17 |
 | mo-child-labor-records-2-years | for at least 2 years (Missouri, RSMo 294.090) | https://revisor.mo.gov/main/OneSection.aspx?section=294.090 | 2026-12-18 |
 | mo-ddd | Missouri Division of Developmental Disabilities | https://revisor.mo.gov/main/OneSection.aspx?section=633.010 | 2026-12-17 |
+| mo-min-wage-290-500-employer-person-definitions | "Person", any individual, partnership, association, corporation, business, business trust, legal representative, or any organized group of persons | https://revisor.mo.gov/main/OneSection.aspx?section=290.500 | 2026-12-18 |
 | mo-min-wage-public-employer-this-section-seasonal | RSMo 290.502.4 brings public employers under "the provisions of this section" | https://revisor.mo.gov/main/OneSection.aspx?section=290.502 | 2026-12-18 |
+| mo-overtime-290-505-no-public-employer-clause | this section shall be interpreted in accordance with the Fair Labor Standards Act | https://revisor.mo.gov/main/OneSection.aspx?section=290.505 | 2026-12-18 |
 | mo-overtime-amusement-recreation-52-hours | Missouri RSMo 290.505.2 requires overtime after 52 hours in a week | https://revisor.mo.gov/main/OneSection.aspx?section=290.505 | 2026-12-18 |
 | mo-ui-government-service-288-034 | RSMo 288.034.7 | https://revisor.mo.gov/main/OneSection.aspx?section=288.034 | 2026-12-18 |
 | mo-wc-minors-are-employees | RSMo 287.020.1 | https://revisor.mo.gov/main/OneSection.aspx?section=287.020 | 2026-12-17 |
@@ -341,6 +362,9 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | lagers-rsmo-70-646-rule-of-80 | RSMo 70.646 | https://revisor.mo.gov/main/OneSection.aspx?section=70.646 | 2026-12-17 |
 | mhra-right-to-sue-timing | Within 90 days of the MCHR right-to-sue letter, and no later than 2 years after the alleged violation (or its reasonable discovery) | https://revisor.mo.gov/main/OneSection.aspx?section=213.111 | 2026-12-17 |
 | mhra-rsmo-213 | Human Rights Act (MHRA, RSMo Chapter 213) | https://revisor.mo.gov/main/OneChapter.aspx?chapter=213 | 2026-12-17 |
+| mo-320-336-6-task-force-one-title-38 | Any member of Missouri Task Force One shall be entitled to the initial employment rights, reemployment rights, retention in employment rights, promotion rights, and discrimination protections provided by Title 38 of the United States Code | https://revisor.mo.gov/main/OneSection.aspx?section=320.336 | 2026-12-18 |
+| mo-595-200-definitions-no-employer | Seven definitions (crime, custodial authority, disposition, family member, restitution, victim, witness); none for "employer" | https://revisor.mo.gov/main/OneSection.aspx?section=595.200 | 2026-12-18 |
+| mo-595-218-no-cause-of-action | Nothing in sections 595.200 to 595.215 shall be construed as creating a cause of action on behalf of any person against any public employee, public agency, the state or any agency | https://revisor.mo.gov/main/OneSection.aspx?section=595.218 | 2026-12-18 |
 | mo-assessor-deputies-137-715 | RSMo 137.715 | https://revisor.mo.gov/main/OneSection.aspx?section=137.715 | 2026-12-18 |
 | mo-conflict-of-interest-105-452 | no official or employee of a political subdivision may act, or refrain from acting, in return for anything of actual pecuniary value, or use or disclose confidential information gained on the job with intent to result in financial gain (RSMo 105.452.1) | https://revisor.mo.gov/main/OneSection.aspx?section=105.452 | 2026-12-18 |
 | mo-conflict-of-interest-105-454-thresholds | for more than $500 per transaction or $5,000 per year from them, their spouse, a dependent child in their custody or a business they are associated with, unless it is awarded on a contract let after public notice and (except for real property) competitive bidding, to the lowest bid received (RSMo 105.454.1(3)) | https://revisor.mo.gov/main/OneSection.aspx?section=105.454 | 2026-12-18 |
@@ -361,6 +385,8 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-financial-disclosure-filing-deadlines | Missouri timing (RSMo 105.487): a person newly appointed or employed into a covered role files within 30 days of the appointment or employment | https://revisor.mo.gov/main/OneSection.aspx?section=105.487 | 2026-12-18 |
 | mo-financial-disclosure-subdivision-filers | in a political subdivision with an annual operating budget over $1 million, each elected official, candidate for elective office, the chief administrative officer, the chief purchasing officer and the general counsel (if employed full time) must file a financial interest statement | https://revisor.mo.gov/main/OneSection.aspx?section=105.483 | 2026-12-18 |
 | mo-financial-disclosure-subdivision-ordinance-opt-out | at an open meeting by September 15 of the preceding year, its own ordinance, order or resolution for disclosing potential conflicts of interest and substantial interests, and sends a certified copy to the Missouri Ethics Commission within 10 days of adoption (RSMo 105.485.4) | https://revisor.mo.gov/main/OneSection.aspx?section=105.485 | 2026-12-18 |
+| mo-financial-interest-filing-officer-105-489 | in the case of all other officers or employees of a political subdivision, the filing officer shall be the commission | https://revisor.mo.gov/main/OneSection.aspx?section=105.489 | 2026-12-18 |
+| mo-financial-interest-form-105-485-1 | Each financial interest statement required by sections 105.483 to 105.492 shall be on a form prescribed by the commission | https://revisor.mo.gov/main/OneSection.aspx?section=105.485 | 2026-12-18 |
 | mo-firearms-county-buildings-571107 | RSMo 571.107.1 | https://revisor.mo.gov/main/OneSection.aspx?section=571.107 | 2026-12-18 |
 | mo-firearms-preemption-21750 | RSMo 21.750 | https://revisor.mo.gov/main/OneSection.aspx?section=21.750 | 2026-12-18 |
 | mo-jury-service | RSMo 494.460 | https://revisor.mo.gov/main/OneSection.aspx?section=494.460 | 2026-12-18 |
@@ -405,6 +431,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-volunteer-firefighter-no-termination | "is absent from or late to his or her employment in order to respond to an emergency before the time the employee is to report to his or her place of employment" (RSMo 320.336.1–.2) | https://revisor.mo.gov/main/OneSection.aspx?section=320.336 | 2026-12-18 |
 | mo-volunteer-firefighter-pay-statement-notice | The employer may charge the lost time against the employee's regular pay (for an FLSA-exempt employee, check the salary-basis rules with payroll first), may ask for a written statement from the fire department's supervisor stating that the employee responded to an emergency and its time and date, and the employee must make a reasonable effort to notify the employer of a possible absence or late arrival (RSMo 320.336.3–.5) | https://revisor.mo.gov/main/OneSection.aspx?section=320.336 | 2026-12-18 |
 | mo-voting-leave | RSMo 115.639: three hours off while the polls are open | https://revisor.mo.gov/main/OneSection.aspx?section=115.639 | 2026-12-18 |
+| mo-whistleblower-105-055-3-disclosure-scope | violation of policy, waste of public resources, alteration of technical findings or communication of scientific opinion, breaches of professional ethical canons | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
 | mo-whistleblower-ahc-appeal-state-employees | RSMo 105.055.5 | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
 | mo-whistleblower-auditor-90-days | RSMo 105.055.8 | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |
 | mo-whistleblower-civil-action-one-year | RSMo 105.055.7 | https://revisor.mo.gov/main/OneSection.aspx?section=105.055 | 2026-12-18 |

@@ -5,6 +5,29 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Missouri counsel-packet items checked against primary sources
+- 26 Missouri items in the counsel review packet were checked against the Revisor of Statutes,
+  the Missouri Constitution, Missouri POST and LAGERS, and each finding was re-checked by a
+  second reviewer. 27 new ledger facts (632 in all).
+- **Resolved:** LAGERS reporting of a leave payout with the final paycheck (reportable only if
+  it recurs, per LAGERS employer guidance), replacing two `[VERIFY]` markers.
+- **Narrowed:** the E-Verify remedies now quote RSMo 285.525(4) ("including a public employer")
+  and 285.535.4-.5; the POST notice after an officer's death quotes RSMo 590.070.2 and the POST
+  forms page; veterans' preference is tied to the RSMo 36.030.1 positions; Family Care Safety
+  Registry coverage adds RSMo 192.2495.1(5); mandated-reporter coverage of county health staff
+  notes that DSS, DMH and DHSS are state departments; disaster-response leave now cites RSMo
+  320.336 (Missouri Task Force One, DMAT, USAR and FEMA activation); crime-victim leave notes
+  RSMo 595.218; financial disclosure gives the form and filing officer (RSMo 105.485.1,
+  105.489(3)); the whistleblower disclosure list is completed from RSMo 105.055.3.
+- **Confirmed open, with the statutory text quoted:** whether RSMo 290.110 (final pay), 290.080
+  (pay frequency), 290.145, 290.400 (pay equity), 290.505 (overtime) and Chapter 294 (child
+  labor) reach a county. The general rule in RSMo 1.020(12) that "person" may include bodies
+  politic does not settle these, so they stay with the county counselor. Lesser discipline
+  under RSMo 320.336 and the 2023 labor-relations amendment also stay open.
+- **Still blocked:** the DSS mandated reporter course page (dss.mo.gov) and the Missouri Ethics
+  Commission site (mec.mo.gov) refused automated access; the `[VERIFY]` stays.
+- Counsel packet regenerated: 192 items after merging main (198 before this change).
+
 ### Source checks from govinfo and dps.mo.gov (human-check follow-up)
 - **Kansas sources (states/kansas.md):** the Sources section now lists 29 CFR Part 1952
   (annual edition 2025-07-01, read on govinfo 2026-12-18), which the Kansas OSHA State Plan

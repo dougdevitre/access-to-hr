@@ -220,8 +220,12 @@ Workday report: compa-ratio and range penetration by job profile and by tenure b
   burden of proof. Suit must be filed within 6 months of the violation, and back pay is
   limited to the 30 days before the employer receives the employee's written notice of claim
   (RSMo 290.450). The statute provides no liquidated damages or attorney's fees. The RSMo
-  290.400 definition of "employer" does not mention counties or political subdivisions; whether
-  it reaches the county is a question for the county counselor. Send any written pay-equity
+  290.400 definition of "employer" ("every person, firm, corporation, agent, manager, ... or
+  other person having control or direction of any woman or man employed at any labor") does not
+  name counties or political subdivisions. Missouri's general rule that "person" "may extend and
+  be applied to bodies politic and corporate" (RSMo 1.020(12)) applies unless "plainly
+  repugnant" to the legislature's intent or the context; whether the statute reaches the county
+  is a question for the county counselor. Send any written pay-equity
   complaint to the county counselor at once. The federal Equal Pay Act (above) applies either way.
 
 Full analysis method: references/dei-pay-equity.md.
