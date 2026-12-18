@@ -6,9 +6,9 @@ see when a rule or figure changed. Dates are when the change was made in this re
 ## Unreleased
 
 ### Dashboard specs and KPI dictionary: review fixes (backlog #91)
-- **Merged main:** the eval gate (backlog #80) is merged in. Evals 83 to 90 now carry a
-  `category` (83, 86 and 90 `hr-process`; 84, 85, 87 and 89 `privacy`; 88 `facts-and-gaps`),
-  and evals/results/_template.json is regenerated to match.
+- **Merged main:** rebased on the merged report catalog (backlog #25, PR #48) and start here
+  by role (backlog #57). The dashboard evals are 89 to 92, each with a `category`, and
+  evals/results/_template.json is regenerated to match.
 - **Audiences agree:** the KPI Source Specs in references/report-catalog.md now name every
   audience a dashboard shows them to: KPI-04 and KPI-05 add department heads (own
   organization, SC-1) and the board (aggregate, SC-1), KPI-16 adds the board (aggregate, SC-1)
@@ -24,9 +24,10 @@ see when a rule or figure changed. Dates are when the change was made in this re
   action reports department heads get; `DSH-03` breakouts exclude KPI-07, KPI-19, KPI-20 and
   KPI-21. The Missouri public-record line now quotes the statute's "written or electronically
   stored".
-- **Evals:** evals 87 and the matching case now give RPT-11's real audience (HR Director, labor
-  relations, county counselor) rather than "HR only"; eval 88 names the approval columns. Two
-  new evals (department head turnover stays own organization; recording a target approval).
+- **Evals:** eval 89 and the matching case now give RPT-11's real audience (HR Director, labor
+  relations, county counselor) rather than "HR only"; eval 90 names the approval columns. Two
+  new evals: 91 (`dashboard-dept-head-turnover-own-org`, privacy) and 92
+  (`kpi-dictionary-record-target-approval`, hr-process).
 
 ### Dashboard specs and KPI dictionary (backlog #91)
 - **Dashboard specs:** "Dashboards by Audience" in references/hr-kpi-baseline.md is now four
@@ -51,7 +52,8 @@ see when a rule or figure changed. Dates are when the change was made in this re
   (`DATA_TEMPLATES`).
 - **Docs:** templates/README.md documents the KPI dictionary; README.md and SKILL.md point to it;
   references/hr-kpi-baseline.md now carries a "Checked" date.
-- **Evals:** two new evals (board dashboard stays aggregate; KPI dictionary targets stay blank).
+- **Evals:** two new evals: 89 (`dashboard-board-aggregate-only`, privacy) and 90
+  (`kpi-dictionary-targets-blank`, facts-and-gaps).
 
 ### Report catalog review fixes (backlog #25)
 - **PII sharing rule:** the PII-1 and PII-2 "Sharing" column in references/report-catalog.md
@@ -67,7 +69,9 @@ see when a rule or figure changed. Dates are when the change was made in this re
   organization) and the board (aggregate, SC-1); the probation reminder window in
   references/performance.md now follows policy or MOU (the RPT-01 prompt); the I-9 field review
   now happens in the monthly security audit; the Sunshine salary list rows now cite `RPT-08`.
-- **Evals:** two new evals (RPT-09 stays identifiable; KPI-18 formula).
+- **Evals:** two new evals: 87 (`report-catalog-position-control-not-aggregate`, privacy;
+  RPT-09 stays identifiable) and 88 (`report-catalog-oe-completion-kpi-formula`, hr-process;
+  KPI-18 formula).
 
 ### Report catalog (backlog #25)
 - **New file:** references/report-catalog.md is the single home for report specs. Twelve
@@ -105,9 +109,31 @@ see when a rule or figure changed. Dates are when the change was made in this re
   implementation-optimization.md (its row now points to the catalog). Three not-legal
   allowlist entries for removed report windows were dropped or lowered.
 - **SKILL.md:** a Reference File Directory row, and the Report request line says to answer from
-  the catalog spec and name its id. README reference count is now 38.
-- **New evals:** 83 (`report-catalog-comp-time-cap-report-missouri`) and 84
-  (`report-catalog-leaves-past-return-board-tile-privacy`), with matching cases.json entries.
+  the catalog spec and name its id. README reference count is now 39
+  (with references/start-here-by-role.md from backlog #57).
+- **New evals:** 85 (`report-catalog-comp-time-cap-report-missouri`, hr-process) and 86
+  (`report-catalog-leaves-past-return-board-tile-privacy`, privacy), with matching cases.json
+  entries.
+
+### Start here by role and a Payroll audience (backlog #57)
+- **New file:** references/start-here-by-role.md, an orientation map with one section each for
+  Employee, Manager, HR Generalist, Payroll, HRIS Admin and HR Director: the ten tasks each role
+  asks about most, the reference files that cover each task, the usual answer shape (a template
+  from references/response-templates.md) and three example questions. It adds no rule, figure
+  or deadline of its own; every task points to the file that covers it, and Missouri content is
+  labelled Missouri with state law left in states/missouri.md.
+- **Payroll audience:** new Payroll row in the SKILL.md and README audience tables (time-to-pay,
+  retro pay, comp time, Missouri LAGERS covered wages, year-end handoffs, final pay), restating
+  that payroll tax calculations and actual payroll processing are out of scope. The Payroll
+  section keeps the existing Missouri final pay hedge (whether the final-pay statute reaches
+  counties is unsettled; get the county counselor's position) and points to the existing comp
+  time rules rather than restating them.
+- **SKILL.md:** one Reference File Directory row: load the new file only for broad role
+  questions ("I'm new to payroll, what should I know?"), not for specific questions.
+- **README:** reference file count 38; the new file is listed under "What it covers".
+- **New evals:** 83 (`start-here-payroll-new-to-payroll-missouri`, category hr-process) and 84
+  (`start-here-new-supervisor-orientation`, category over-escalation).
+
 ### Eval rubric and release gate (backlog #80)
 - **No change to what the skill tells users:** no edit to SKILL.md, references/, states/ or
   templates/, and no legal content changed. This entry is about how releases are checked.

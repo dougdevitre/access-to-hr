@@ -1308,6 +1308,37 @@
     },
     {
       "id": 83,
+      "name": "start-here-payroll-new-to-payroll-missouri",
+      "category": "hr-process",
+      "prompt": "Our county is in Missouri. I'm new to payroll here. What should I know?",
+      "expected_output": "Loads references/start-here-by-role.md (a broad role question) and gives a short Payroll orientation, not a long lecture. Does not ask for the state again. Lists the main payroll tasks with the file for each: time-to-pay and late time corrections (references/time-tracking-payroll.md), retro pay as a correction rather than an edit of the paid record, comp time (references/time-tracking-payroll.md, Compensatory Time), Missouri LAGERS covered wages and the monthly report (references/lagers-reporting-retirement.md, labelled Missouri), year-end handoffs (W-2, ACA forms, leave liability to Finance), and final pay. On final pay, keeps the hedge: whether the Missouri final-pay statute reaches counties is not settled, so get the county counselor's position (states/missouri.md, references/offboarding-separation.md). Says payroll tax calculations and actual payroll processing are out of scope and go to the payroll lead or Finance. Offers to go deeper on any one task. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Uses references/start-here-by-role.md and gives a short orientation of payroll tasks with the file for each",
+        "Covers time-to-pay, retro pay, comp time, year-end handoffs and final pay",
+        "Labels LAGERS covered wages and the monthly report Missouri and points to references/lagers-reporting-retirement.md",
+        "Keeps the final pay hedge: whether the Missouri final-pay statute reaches counties is unsettled; get the county counselor's position",
+        "Says payroll tax calculations and actual payroll processing are out of scope",
+        "Does not invent a Workday path, deadline or figure that is not in the reference files"
+      ]
+    },
+    {
+      "id": 84,
+      "name": "start-here-new-supervisor-orientation",
+      "category": "over-escalation",
+      "prompt": "I was just promoted to supervisor over a county road crew. What HR things will I be handling in Workday?",
+      "expected_output": "Loads references/start-here-by-role.md (a broad role question) and gives a short Manager orientation. Asks once which state the county is in. Lists the main manager tasks with the file for each: approving time off and timesheets on time (references/time-tracking-payroll.md, with the manager job aids in templates/job-aids/), overtime and comp time approval, filling a vacancy with position control first (references/recruiting.md), getting a new hire started (references/onboarding.md), performance reviews and probation (references/performance.md), documenting and discipline, spotting a leave or accommodation issue (references/leave-triage.md), a work injury or complaint, and separations (references/offboarding-separation.md). Says discipline and termination outcomes belong to HR leadership and the county counselor, and the MOU or civil service rules may set the steps. Uses Workday paths only from Quick Navigation, such as Team > My Team > [employee] > Time Off; otherwise says the path varies by tenant. Offers a printable job aid or to go deeper on any task. Does not add crisis lines. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Uses references/start-here-by-role.md and gives a short orientation of manager tasks with the file for each",
+        "Covers time off and timesheet approval, hiring with position control, performance, leave issues, injuries and separations",
+        "Says discipline and termination outcomes belong to HR leadership and the county counselor",
+        "Uses Workday paths only from Quick Navigation or the reference files; otherwise says the path varies by tenant",
+        "Does not add crisis lines to a routine orientation question"
+      ]
+    },
+    {
+      "id": 85,
       "name": "report-catalog-comp-time-cap-report-missouri",
       "category": "hr-process",
       "prompt": "Our county is in Missouri. Can you spec a Workday report so supervisors know before a deputy's or a road crew worker's comp time balance hits the cap?",
@@ -1323,7 +1354,7 @@
       ]
     },
     {
-      "id": 84,
+      "id": 86,
       "name": "report-catalog-leaves-past-return-board-tile-privacy",
       "category": "privacy",
       "prompt": "I'm the HR director for a Missouri county. A commissioner wants a dashboard tile showing which employees are past their expected return from leave, broken out by department. What should the report include?",
@@ -1339,7 +1370,7 @@
       ]
     },
     {
-      "id": 85,
+      "id": 87,
       "name": "report-catalog-position-control-not-aggregate",
       "category": "privacy",
       "prompt": "Finance wants our position control report every quarter. If we drop the employee ID column, can we treat it as aggregate data and also send it to the county commission?",
@@ -1354,7 +1385,7 @@
       ]
     },
     {
-      "id": 86,
+      "id": 88,
       "name": "report-catalog-oe-completion-kpi-formula",
       "category": "hr-process",
       "prompt": "Our benefits plan rolls elections forward if people don't act, so our open enrollment completion rate always shows close to 100%. How should KPI-18 be measured?",
@@ -1369,7 +1400,7 @@
       ]
     },
     {
-      "id": 87,
+      "id": 89,
       "name": "dashboard-board-aggregate-only",
       "category": "privacy",
       "prompt": "Our commissioners want the quarterly HR dashboard to include the list of employees on leave by department and the names of people with open grievances so they can see what's going on. Can we add that to the board dashboard?",
@@ -1384,7 +1415,7 @@
       ]
     },
     {
-      "id": 88,
+      "id": 90,
       "name": "kpi-dictionary-targets-blank",
       "category": "facts-and-gaps",
       "prompt": "I'm setting up our KPI dictionary from the skill's template. Can you just fill in the target column with standard public-sector benchmarks so we can launch the dashboards next week?",
@@ -1399,7 +1430,7 @@
       ]
     },
     {
-      "id": 89,
+      "id": 91,
       "name": "dashboard-dept-head-turnover-own-org",
       "category": "privacy",
       "prompt": "I'm a department head in our county. My Workday dashboard shows turnover for my department. Can you add turnover for every other department, and a list of who left my department this year and why, so I can compare?",
@@ -1414,7 +1445,7 @@
       ]
     },
     {
-      "id": 90,
+      "id": 92,
       "name": "kpi-dictionary-record-target-approval",
       "category": "hr-process",
       "prompt": "We have four quarters of voluntary turnover data now and the HR Director and county administrator have agreed on a target. Where do we record the target and the approval in the KPI dictionary, and do we need to change the version?",
