@@ -145,6 +145,12 @@ ordinance and each MOU. Check:
   7 days after signing to revoke it (29 U.S.C. 626(f)(1)(F)–(G)). A group program also
   requires written disclosures, including the job titles and ages of those eligible or selected
   and the ages of those in the same job classification or unit who are not (29 U.S.C. 626(f)(1)(H)).
+  The group disclosures are given in writing at the start of the 45-day period and also name the
+  class, unit or group covered, the eligibility factors and any time limits (29 U.S.C. 626(f)(1)(H)(i)).
+  Every age waiver must also, at a minimum, be written in a manner calculated to be understood,
+  refer specifically to ADEA rights or claims, not waive claims that arise after signing, be given
+  for consideration beyond anything the employee is already entitled to, and advise the employee
+  in writing to consult an attorney before signing (29 U.S.C. 626(f)(1)(A)–(E)).
 - Board approval may be required for any payment; check county rules.
 - Agreements may be public records under the Missouri Sunshine Law.
 
