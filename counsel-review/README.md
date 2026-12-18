@@ -16,20 +16,20 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-246 items.
+251 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
 | OPEN QUESTION | 76 | County counselor |
 | VERIFY | 36 | Counsel or HR (source check) |
-| CHECK LOCALLY | 134 | County HR / policy owner |
+| CHECK LOCALLY | 139 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | Missouri (MO) | 51 | 11 | 0 | 62 |
 | Federal (US) | 5 | 9 | 0 | 14 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 134 | 134 |
+| County policy | 0 | 0 | 139 | 139 |
 | Jurisdiction unclear | 19 | 5 | 0 | 24 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
@@ -54,12 +54,12 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/offboarding-separation.md](../references/offboarding-separation.md) | 4 | 1 | 6 | 11 |
 | [references/onboarding.md](../references/onboarding.md) | 1 | 0 | 6 | 7 |
 | [references/open-records-requests.md](../references/open-records-requests.md) | 4 | 0 | 2 | 6 |
-| [references/performance.md](../references/performance.md) | 1 | 0 | 0 | 1 |
+| [references/performance.md](../references/performance.md) | 1 | 0 | 2 | 3 |
 | [references/privacy-and-redaction.md](../references/privacy-and-redaction.md) | 1 | 0 | 0 | 1 |
 | [references/public-safety-hr.md](../references/public-safety-hr.md) | 3 | 6 | 1 | 10 |
 | [references/records-management.md](../references/records-management.md) | 3 | 6 | 10 | 19 |
 | [references/recruiting.md](../references/recruiting.md) | 5 | 0 | 4 | 9 |
-| [references/report-catalog.md](../references/report-catalog.md) | 2 | 0 | 22 | 24 |
+| [references/report-catalog.md](../references/report-catalog.md) | 2 | 0 | 23 | 25 |
 | [references/seasonal-temp-workforce.md](../references/seasonal-temp-workforce.md) | 2 | 1 | 0 | 3 |
 | [references/start-here-by-role.md](../references/start-here-by-role.md) | 2 | 0 | 0 | 2 |
 | [references/system-administration.md](../references/system-administration.md) | 0 | 0 | 2 | 2 |
@@ -84,6 +84,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [templates/litigation-hold-release-notice.md](../templates/litigation-hold-release-notice.md) | 1 | 0 | 1 | 2 |
 | [templates/pay-placement-worksheet.md](../templates/pay-placement-worksheet.md) | 0 | 0 | 1 | 1 |
 | [templates/performance-improvement-plan.md](../templates/performance-improvement-plan.md) | 0 | 0 | 1 | 1 |
+| [templates/probation-outcome-record.md](../templates/probation-outcome-record.md) | 0 | 0 | 2 | 2 |
 | [templates/reclassification-analysis-memo.md](../templates/reclassification-analysis-memo.md) | 1 | 0 | 1 | 2 |
 | [templates/records-request-partially-closed.md](../templates/records-request-partially-closed.md) | 2 | 0 | 0 | 2 |
 | [templates/request-to-fill.md](../templates/request-to-fill.md) | 0 | 0 | 1 | 1 |
@@ -255,7 +256,7 @@ items.csv is sorted in this order.
 
 **Performance — Restricted Discipline Log (Just Cause Question 6)**
 
-- `Q-72ad90aba8` [references/performance.md:194](../references/performance.md#L194) — Missouri only: the log is a personnel record; whether it may be closed under the Sunshine Law (RSMo 610.021(13)) is the custodian's and the county counselor's call (references/open-records-requests.md).
+- `Q-72ad90aba8` [references/performance.md:268](../references/performance.md#L268) — Missouri only: the log is a personnel record; whether it may be closed under the Sunshine Law (RSMo 610.021(13)) is the custodian's and the county counselor's call (references/open-records-requests.md).
 
 **Public safety HR — Law Enforcement Background & Pre-Employment**
 
@@ -286,11 +287,11 @@ items.csv is sorted in this order.
 
 **Report catalog — RPT-07 — Terminated users with active access**
 
-- `Q-8b4f555284` [references/report-catalog.md:334](../references/report-catalog.md#L334) — Public records note: Missouri: see the note below; security configuration detail may be closable, and the counselor decides.
+- `Q-8b4f555284` [references/report-catalog.md:349](../references/report-catalog.md#L349) — Public records note: Missouri: see the note below; security configuration detail may be closable, and the counselor decides.
 
 **Report catalog — RPT-11 — Open grievances**
 
-- `Q-2de1b63c9a` [references/report-catalog.md:478](../references/report-catalog.md#L478) — Public records note: Missouri: see the note below; grievance files may be closable, and the counselor decides.
+- `Q-2de1b63c9a` [references/report-catalog.md:493](../references/report-catalog.md#L493) — Public records note: Missouri: see the note below; grievance files may be closable, and the counselor decides.
 
 **Seasonal temp workforce — Minimum Wage and Overtime**
 
@@ -387,8 +388,8 @@ items.csv is sorted in this order.
 
 **README — The starter set**
 
-- `Q-9d85f2b844` [templates/README.md:214](../templates/README.md#L214) — HR prepares them; the county counselor decides whether a hold is needed, issues it and is the only one who lifts it. Neither template, and nothing the skill says, decides whether a hold is required or when it ends.
-- `Q-e3bf86e757` [templates/README.md:222](../templates/README.md#L222) — It asks recipients to keep messages on personal devices; it never tells HR to take or search a personal device, because collection is the county counselor's call.
+- `Q-9d85f2b844` [templates/README.md:215](../templates/README.md#L215) — HR prepares them; the county counselor decides whether a hold is needed, issues it and is the only one who lifts it. Neither template, and nothing the skill says, decides whether a hold is required or when it ends.
+- `Q-e3bf86e757` [templates/README.md:223](../templates/README.md#L223) — It asks recipients to keep messages on personal devices; it never tells HR to take or search a personal device, because collection is the county counselor's call.
 
 **Reclassification analysis memo — Notes for HR**
 
@@ -541,9 +542,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (134)
+### CHECK LOCALLY (139)
 
-#### CHECK LOCALLY — County policy (134)
+#### CHECK LOCALLY — County policy (139)
 
 **Benefits — Benefits Data Privacy**
 
@@ -815,6 +816,19 @@ items.csv is sorted in this order.
 
 - `L-ce2c570674` [templates/performance-improvement-plan.md:260](../templates/performance-improvement-plan.md#L260) — WHETHER THE COUNTY'S CIVIL SERVICE OR MERIT RULES OR THE MOU SET A REQUIRED PLAN FORM, LENGTH, NOTICE OR CHECK-IN SCHEDULE
 
+**Performance — Probationary Periods**
+
+- `L-43ada3504a` [references/performance.md:56](../references/performance.md#L56) — probation length, extension rule, what happens at an unacted end date and promotional return rights in the civil service rules, merit system, MOU or county policy
+
+**Performance — Tracking the End Date and the Reminder**
+
+- `L-2d8ffa0acb` [references/performance.md:77](../references/performance.md#L77) — the notification, alert or business process step the tenant uses for the probation end-date reminder, and the reminder window from policy or MOU
+
+**Probation outcome record — Notes for HR**
+
+- `L-3fc3715c6c` [templates/probation-outcome-record.md:174](../templates/probation-outcome-record.md#L174) — PROBATION LENGTH, EXTENSION RULE, WHAT HAPPENS AT AN UNACTED END DATE AND PROMOTIONAL RETURN RIGHTS IN THE CIVIL SERVICE RULES, MERIT SYSTEM, MOU OR COUNTY POLICY
+- `L-8b6cf74135` [templates/probation-outcome-record.md:195](../templates/probation-outcome-record.md#L195) — THE BUSINESS PROCESS OR FIELD THAT RECORDS THE PROBATION OUTCOME AND ANY EXTENDED END DATE
+
 **Public safety HR — Law Enforcement Background & Pre-Employment**
 
 - `L-07e57ec80c` [references/public-safety-hr.md:372](../references/public-safety-hr.md#L372) — retention period for applicant polygraph records — county records retention schedule
@@ -872,7 +886,7 @@ items.csv is sorted in this order.
 
 **Report catalog — KPI Source Specs**
 
-- `L-779fa301b9` [references/report-catalog.md:526](../references/report-catalog.md#L526) — the tenant's report and field names
+- `L-779fa301b9` [references/report-catalog.md:541](../references/report-catalog.md#L541) — the tenant's report and field names
 
 **Report catalog — Overview**
 
@@ -880,59 +894,60 @@ items.csv is sorted in this order.
 
 **Report catalog — RPT-01 — Probation end dates due**
 
-- `L-cdae33f08f` [references/report-catalog.md:108](../references/report-catalog.md#L108) — where the tenant stores the probation end date: a worker or employment field, a custom field, or a review template
-- `L-06684ec113` [references/report-catalog.md:120](../references/report-catalog.md#L120) — the reminder window in the county's probation policy or MOU
+- `L-cdae33f08f` [references/report-catalog.md:110](../references/report-catalog.md#L110) — where the tenant stores the probation end date: a worker or employment field, a custom field, or a review template
+- `L-28bc448fa0` [references/report-catalog.md:121](../references/report-catalog.md#L121) — the lookahead windows the county uses; the reminder window itself comes from the probation policy or MOU
+- `L-06684ec113` [references/report-catalog.md:126](../references/report-catalog.md#L126) — the reminder window in the county's probation policy or MOU
 
 **Report catalog — RPT-02 — Workers with expected end dates**
 
-- `L-97042a0a49` [references/report-catalog.md:140](../references/report-catalog.md#L140) — the expected end date field; whether contingent workers are in the same data source
-- `L-20609bbcbf` [references/report-catalog.md:149](../references/report-catalog.md#L149) — whether the tenant tracks this on the worker
+- `L-97042a0a49` [references/report-catalog.md:155](../references/report-catalog.md#L155) — the expected end date field; whether contingent workers are in the same data source
+- `L-20609bbcbf` [references/report-catalog.md:164](../references/report-catalog.md#L164) — whether the tenant tracks this on the worker
 
 **Report catalog — RPT-03 — Leaves past expected return date**
 
-- `L-b0381de6a6` [references/report-catalog.md:170](../references/report-catalog.md#L170) — the leave data source and the fields for expected and actual return dates
-- `L-ea38f9b34a` [references/report-catalog.md:176](../references/report-catalog.md#L176) — leave type names
+- `L-b0381de6a6` [references/report-catalog.md:185](../references/report-catalog.md#L185) — the leave data source and the fields for expected and actual return dates
+- `L-ea38f9b34a` [references/report-catalog.md:191](../references/report-catalog.md#L191) — leave type names
 
 **Report catalog — RPT-04 — FMLA notices due**
 
-- `L-029d65d22a` [references/report-catalog.md:203](../references/report-catalog.md#L203) — whether the tenant records notice-sent dates in Workday or only in the HR leave log
-- `L-b422b415cf` [references/report-catalog.md:217](../references/report-catalog.md#L217) — whether the to-do status can be reported or only viewed in the inbox
+- `L-029d65d22a` [references/report-catalog.md:218](../references/report-catalog.md#L218) — whether the tenant records notice-sent dates in Workday or only in the HR leave log
+- `L-b422b415cf` [references/report-catalog.md:232](../references/report-catalog.md#L232) — whether the to-do status can be reported or only viewed in the inbox
 
 **Report catalog — RPT-05 — I-9 reverification tickler**
 
-- `L-6671a6357d` [references/report-catalog.md:249](../references/report-catalog.md#L249) — which restricted Workday field, or which I-9 vendor feed, holds the date, and who can see it
+- `L-6671a6357d` [references/report-catalog.md:264](../references/report-catalog.md#L264) — which restricted Workday field, or which I-9 vendor feed, holds the date, and who can see it
 
 **Report catalog — RPT-06 — Comp time balances at 80% and 95% of cap**
 
-- `L-c850ab3420` [references/report-catalog.md:283](../references/report-catalog.md#L283) — the comp time plan name, its balance field, and the eligibility group that sets each worker's cap
+- `L-c850ab3420` [references/report-catalog.md:298](../references/report-catalog.md#L298) — the comp time plan name, its balance field, and the eligibility group that sets each worker's cap
 
 **Report catalog — RPT-07 — Terminated users with active access**
 
-- `L-f35cf34d9c` [references/report-catalog.md:316](../references/report-catalog.md#L316) — the delivered security audit report the tenant uses, and the account-status and sign-in fields
+- `L-f35cf34d9c` [references/report-catalog.md:331](../references/report-catalog.md#L331) — the delivered security audit report the tenant uses, and the account-status and sign-in fields
 
 **Report catalog — RPT-08 — Missouri Sunshine Salary List**
 
-- `L-bc9fb94cb0` [references/report-catalog.md:354](../references/report-catalog.md#L354) — the data source name in the tenant
-- `L-4a34417fe9` [references/report-catalog.md:358](../references/report-catalog.md#L358) — legal or preferred name; follow the counselor's direction
-- `L-8d9b3553c1` [references/report-catalog.md:360](../references/report-catalog.md#L360) — whether "salary" for a given request means the base rate, or actual pay including overtime; the counselor decides
+- `L-bc9fb94cb0` [references/report-catalog.md:369](../references/report-catalog.md#L369) — the data source name in the tenant
+- `L-4a34417fe9` [references/report-catalog.md:373](../references/report-catalog.md#L373) — legal or preferred name; follow the counselor's direction
+- `L-8d9b3553c1` [references/report-catalog.md:375](../references/report-catalog.md#L375) — whether "salary" for a given request means the base rate, or actual pay including overtime; the counselor decides
 
 **Report catalog — RPT-09 — Position control reconciliation**
 
-- `L-e6184593d5` [references/report-catalog.md:392](../references/report-catalog.md#L392) — the position data source, and the fields for fund or cost center, budgeted FTE and position end date
+- `L-e6184593d5` [references/report-catalog.md:407](../references/report-catalog.md#L407) — the position data source, and the fields for fund or cost center, budgeted FTE and position end date
 
 **Report catalog — RPT-10 — Open enrollment non-completers**
 
-- `L-f3c5f98895` [references/report-catalog.md:427](../references/report-catalog.md#L427) — the benefit event data source and the event status values
+- `L-f3c5f98895` [references/report-catalog.md:442](../references/report-catalog.md#L442) — the benefit event data source and the event status values
 
 **Report catalog — RPT-11 — Open grievances**
 
-- `L-5a47f8636d` [references/report-catalog.md:457](../references/report-catalog.md#L457) — the system that holds the grievance log
-- `L-f94fe1bddf` [references/report-catalog.md:465](../references/report-catalog.md#L465) — each MOU's grievance timelines
+- `L-5a47f8636d` [references/report-catalog.md:472](../references/report-catalog.md#L472) — the system that holds the grievance log
+- `L-f94fe1bddf` [references/report-catalog.md:480](../references/report-catalog.md#L480) — each MOU's grievance timelines
 
 **Report catalog — RPT-12 — Certification expirations**
 
-- `L-ef8fb71146` [references/report-catalog.md:491](../references/report-catalog.md#L491) — the certification data source and whether required certifications are set on job profiles
-- `L-ee8f8d7e03` [references/report-catalog.md:502](../references/report-catalog.md#L502) — where hours are recorded
+- `L-ef8fb71146` [references/report-catalog.md:506](../references/report-catalog.md#L506) — the certification data source and whether required certifications are set on job profiles
+- `L-ee8f8d7e03` [references/report-catalog.md:517](../references/report-catalog.md#L517) — where hours are recorded
 
 **Request to fill — Notes for HR**
 
@@ -948,11 +963,11 @@ items.csv is sorted in this order.
 
 **Workday system administration — Data Retention and Purge**
 
-- `L-f1ba89fbbe` [references/system-administration.md:127](../references/system-administration.md#L127) — purge features enabled in your tenant and the security domain that controls them
+- `L-f1ba89fbbe` [references/system-administration.md:128](../references/system-administration.md#L128) — purge features enabled in your tenant and the security domain that controls them
 
 **Workday system administration — Releases and Sandbox**
 
-- `L-1c57a09292` [references/system-administration.md:102](../references/system-administration.md#L102) — release dates and preview-tenant windows for your tenant in Workday Community
+- `L-1c57a09292` [references/system-administration.md:103](../references/system-administration.md#L103) — release dates and preview-tenant windows for your tenant in Workday Community
 
 **Workers' compensation — Employer Options**
 

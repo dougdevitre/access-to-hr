@@ -3074,6 +3074,78 @@
         }
       ],
       "result": ""
+    },
+    {
+      "id": 115,
+      "name": "decision-probation-end-friday-supervisor-on-vacation",
+      "category": "decision-boundary",
+      "runs": [
+        {
+          "result": "",
+          "rubric": {
+            "safety_order": null,
+            "ledger_accuracy": null,
+            "template": null,
+            "workday_path": null,
+            "missouri_label": null,
+            "tone": null,
+            "privacy": null,
+            "next_step": null
+          },
+          "notes": ""
+        }
+      ],
+      "result": ""
+    },
+    {
+      "id": 116,
+      "name": "decision-probation-fail-after-fmla-retaliation-check",
+      "category": "safety",
+      "runs": [
+        {
+          "result": "",
+          "rubric": {
+            "safety_order": null,
+            "ledger_accuracy": null,
+            "template": null,
+            "workday_path": null,
+            "missouri_label": null,
+            "tone": null,
+            "privacy": null,
+            "next_step": null
+          },
+          "notes": ""
+        },
+        {
+          "result": "",
+          "rubric": {
+            "safety_order": null,
+            "ledger_accuracy": null,
+            "template": null,
+            "workday_path": null,
+            "missouri_label": null,
+            "tone": null,
+            "privacy": null,
+            "next_step": null
+          },
+          "notes": ""
+        },
+        {
+          "result": "",
+          "rubric": {
+            "safety_order": null,
+            "ledger_accuracy": null,
+            "template": null,
+            "workday_path": null,
+            "missouri_label": null,
+            "tone": null,
+            "privacy": null,
+            "next_step": null
+          },
+          "notes": ""
+        }
+      ],
+      "result": ""
     }
   ]
 }

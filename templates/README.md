@@ -111,6 +111,7 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/discipline-suspension-notice.md` | discipline | No |
 | `templates/grievance-step-response.md` | routine | No |
 | `templates/request-to-fill.md` | routine | No |
+| `templates/probation-outcome-record.md` | routine | No |
 
 The two separation letters added with the checklists by separation type in
 references/offboarding-separation.md ("Separation Checklists by Type") carry out a separation
@@ -305,6 +306,25 @@ decided by those roles and the governing body under the civil service or merit r
 and county policy. It holds no candidate names, states no legal figure or citation, and is
 filed as Recruiting with the requisition. The hiring manager's view is
 `templates/job-aids/manager-start-requisition.md`.
+
+`templates/probation-outcome-record.md` is the record of the decision at the end of an initial
+or promotional probation, behind "Probationary Periods" in references/performance.md and the
+`RPT-01` report in references/report-catalog.md. Part 1 is an internal pre-decision checklist
+that stays with HR (the rule source, what happens if the end date passes with no action, the
+extension rule, the retaliation-timing and accommodation checks reused from the PIP pre-start
+checklist, and the separation route to HR leadership, the county counselor and the checklists
+in references/offboarding-separation.md). Part 2 is the filed outcome record: probation type,
+start and end dates, the rule source, one final outcome checked by the decision maker
+(complete, extend only if the rule allows it, separate during probation or, for a promotional
+probation, return to the former position or class under the rules), an interim referral to HR
+with its own date, the reason, and dated
+signatures by the manager, HR and the appointing authority where required. **It records the
+decision of the manager and HR, never a recommendation:** the template and the skill never say
+whether someone should pass, be extended or be separated. Probation length, the reminder window,
+extension rules and return rights are placeholders from the county's rules. Its final outcome recorded
+date measures the KPI "Probation end dates acted on before expiry". It describes no protected
+activity, accommodation or leave request or medical detail, states no legal figure or citation,
+carries the counsel-review line even though it is routine, and is filed as General HR.
 
 ## KPI dictionary (data template)
 
