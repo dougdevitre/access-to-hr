@@ -156,7 +156,7 @@ employment status. Employees request changes in Workday (Me > Benefits > Change 
 
 | KPI | Target | Source |
 |---|---|---|
-| OE completion rate | >95% active elections | OE report (`RPT-10`; `KPI-18`) |
+| OE completion rate | >95% of eligible workers submitted their OE event | OE report (`RPT-10`; `KPI-18`) |
 | Carrier file errors per cycle | 0 unresolved after 5 days | Integration log |
 | COBRA notices issued on time | 100% | COBRA vendor report |
 | New hire benefits enrollment within window | >98% | Workday benefits report |

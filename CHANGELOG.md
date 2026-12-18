@@ -5,6 +5,22 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Report catalog review fixes (backlog #25)
+- **PII sharing rule:** the PII-1 and PII-2 "Sharing" column in references/report-catalog.md
+  now defers to each spec's named Audience (payroll, Finance, IT security, the county counselor
+  or an agency chief where named), and notes that RPT-08 (Missouri) may be released after a
+  request because it holds only open fields.
+- **RPT-09:** position control reconciliation is now PII-1 even without the employee ID column
+  (a filled position identifies its incumbent), with SC-2 for the row list.
+- **KPI-18:** open enrollment completion is now OE events submitted ÷ eligible workers (plan
+  year), matching RPT-10; the benefits target reads ">95% of eligible workers submitted their
+  OE event".
+- **Smaller fixes:** KPI-01 audience narrowed to HR Director, department heads (own
+  organization) and the board (aggregate, SC-1); the probation reminder window in
+  references/performance.md now follows policy or MOU (the RPT-01 prompt); the I-9 field review
+  now happens in the monthly security audit; the Sunshine salary list rows now cite `RPT-08`.
+- **Evals:** two new evals (RPT-09 stays identifiable; KPI-18 formula).
+
 ### Report catalog (backlog #25)
 - **New file:** references/report-catalog.md is the single home for report specs. Twelve
   standing reports, each with a stable id, business object, fields, prompts, schedule,

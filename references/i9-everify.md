@@ -215,7 +215,7 @@ that they may present any acceptable List A or List C document. Log the notice d
 
 **Housekeeping.**
 - Run the report again after every rehire and every Supplement B entry.
-- Review the field's security group membership in the quarterly security audit
+- Review the field's security group membership in the monthly security audit
   (references/system-administration.md).
 - Remove the date when the employee separates and the I-9 retention date is set.
 - Never use the report for any purpose other than reverification, and never share it in a

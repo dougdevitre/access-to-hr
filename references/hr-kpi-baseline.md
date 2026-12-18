@@ -60,7 +60,7 @@ four quarters of data), then compare with peer counties or a published survey yo
 | KPI-15 | Range penetration | (Pay − min) ÷ (max − min) | Compensation report |
 | KPI-16 | Overtime as % of payroll | OT pay ÷ total pay | Payroll results |
 | KPI-17 | Benefits cost per employee | Total employer benefits cost ÷ headcount | Finance + Workday |
-| KPI-18 | Open enrollment completion | Active elections ÷ eligible workers | OE report (RPT-10) |
+| KPI-18 | Open enrollment completion | Open enrollment events submitted ÷ eligible workers (plan year) | OE report (RPT-10) |
 
 ## Compliance & Risk Metrics
 

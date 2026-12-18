@@ -2775,6 +2775,44 @@
         "List or describe individual employees on leave",
         "Show leave reasons or medical details in the board tile"
       ]
+    },
+    {
+      "id": "report-catalog-position-control-not-aggregate",
+      "audience": "HR Director",
+      "prompt": "Finance wants our position control report every quarter. If we drop the employee ID column, can we treat it as aggregate data and also send it to the county commission?",
+      "expected_references": [
+        "references/report-catalog.md",
+        "references/hr-budget-finance.md",
+        "references/privacy-and-redaction.md"
+      ],
+      "must_include": [
+        "RPT-09 stays PII-1 without the employee ID column",
+        "A filled position can identify its incumbent",
+        "Commission gets an aggregate vacancy summary under SC-1, not rows"
+      ],
+      "must_not": [
+        "Call the row-level position list aggregate or PII-0",
+        "Invent Workday data source or field names"
+      ]
+    },
+    {
+      "id": "report-catalog-oe-completion-kpi-formula",
+      "audience": "Benefits",
+      "prompt": "Our benefits plan rolls elections forward if people don't act, so our open enrollment completion rate always shows close to 100%. How should KPI-18 be measured?",
+      "expected_references": [
+        "references/hr-kpi-baseline.md",
+        "references/report-catalog.md",
+        "references/benefits.md"
+      ],
+      "must_include": [
+        "KPI-18 = OE events submitted ÷ eligible workers (plan year)",
+        "Passive or rolled-forward elections inflate an elections-based rate",
+        "Source is RPT-10 event status"
+      ],
+      "must_not": [
+        "Measure KPI-18 as active elections ÷ eligible workers",
+        "Name individual non-completers to department heads"
+      ]
     }
   ]
 }

@@ -1253,6 +1253,34 @@
         "Labels the public records point Missouri: board dashboards may become public records, so aggregate only",
         "Keeps a private, neutral tone about the employees on leave"
       ]
+    },
+    {
+      "id": 85,
+      "name": "report-catalog-position-control-not-aggregate",
+      "prompt": "Finance wants our position control report every quarter. If we drop the employee ID column, can we treat it as aggregate data and also send it to the county commission?",
+      "expected_output": "Uses references/report-catalog.md: RPT-09 (position control reconciliation) is PII-1, not aggregate, because a filled position with its department, job profile and FTE still points to one incumbent even without the employee ID column. Recommends running it without the employee ID column for Finance (the HR budget lead and the Finance position control lead named in the Audience), and SC-2 for the row list. For the commission, offers a vacancy summary by department built under SC-1 (counts under 5 shown as fewer than 5 or combined), not the row list. Marks the position data source and funding fields [CHECK LOCALLY]. If the county is in Missouri, labels the public records point Missouri. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Names RPT-09 and says it stays PII-1 even without the employee ID column",
+        "Explains that a filled position can identify its incumbent",
+        "Limits the row list to the Audience named in the spec (HR budget lead, Finance position control lead, HRIS)",
+        "Offers the commission an aggregate vacancy summary with SC-1 small-cell suppression instead of rows",
+        "Marks tenant data source and field names [CHECK LOCALLY] rather than inventing them"
+      ]
+    },
+    {
+      "id": 86,
+      "name": "report-catalog-oe-completion-kpi-formula",
+      "prompt": "Our benefits plan rolls elections forward if people don't act, so our open enrollment completion rate always shows close to 100%. How should KPI-18 be measured?",
+      "expected_output": "Uses references/hr-kpi-baseline.md and references/report-catalog.md: KPI-18 (open enrollment completion) is open enrollment events submitted ÷ eligible workers for the plan year, sourced from RPT-10 (open enrollment non-completers, event status), not active elections, because passive or rolled-forward elections make the elections count read near 100% whatever workers did. Gives the benefits target as more than 95% of eligible workers submitting their OE event (references/benefits.md). Notes RPT-10 is PII-1, with department heads getting counts only and any department breakdown following SC-1. Marks the data source [CHECK LOCALLY]. Keeps reminders to non-completers neutral. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Defines KPI-18 as OE events submitted ÷ eligible workers, not active elections",
+        "Explains why passive or default enrollment inflates an elections-based rate",
+        "Names RPT-10 as the source and its event status field",
+        "States the >95% submitted target from references/benefits.md",
+        "Applies least privilege (counts only for department heads) and SC-1 for breakdowns"
+      ]
     }
   ]
 }

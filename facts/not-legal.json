@@ -171,12 +171,6 @@
     },
     {
       "file": "references/performance.md",
-      "token": "30 days",
-      "count": 1,
-      "reason": "Practice advice (remind the manager 30 days before a PIP ends; PIPs usually 30, 60 or 90 days), not a legal deadline."
-    },
-    {
-      "file": "references/performance.md",
       "token": "90 days",
       "count": 1,
       "reason": "Practice advice (PIPs usually run 30, 60 or 90 days), not a legal deadline."

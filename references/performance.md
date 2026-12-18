@@ -43,7 +43,7 @@ apply to each employee.
 
 - Most county civil service systems and MOUs set an initial probation period for new hires
   and often for promotions
-- Track the end date in Workday on the worker record and send the manager a reminder 30 days before; report spec: `RPT-01` (probation end dates due) in references/report-catalog.md
+- Track the end date in Workday on the worker record and send the manager a reminder before the end date (window per policy or MOU; `RPT-01` prompt); report spec: `RPT-01` (probation end dates due) in references/report-catalog.md
 - Probationary employees often have fewer appeal rights — but they are still protected from
   discrimination and retaliation
 - Extensions must follow the rule that allows them; document the reason before the end date

@@ -52,8 +52,8 @@ references/privacy-and-redaction.md.
    | Flag | Meaning | Sharing |
    |---|---|---|
    | **PII-0 Aggregate** | Counts or rates only; no row identifies a person | May go to the board or the public after small-cell suppression |
-   | **PII-1 Identifiable, routine** | Rows name a person (employee ID, name, position) but hold no sensitive data | HR and the named manager for their own team only |
-   | **PII-2 Identifiable, sensitive** | Rows tie a person to leave, medical-adjacent status, immigration status, discipline, grievance or account security | HR role group named in the spec only; never to managers, the board or vendors |
+   | **PII-1 Identifiable, routine** | Rows name a person (employee ID, name, position) but hold no sensitive data | Only the security groups named in the spec's Audience (HR, the payroll, Finance or agency partners named there, and each manager for their own team only). Exception: RPT-08 (**Missouri**) holds only fields that are open records under RSMo 610.021(13), so it may be released after a request as the custodian directs |
+   | **PII-2 Identifiable, sensitive** | Rows tie a person to leave, medical-adjacent status, immigration status, discipline, grievance or account security | Only the role-based security groups named in the spec's Audience (HR, and where named, IT security or the county counselor); never to managers, the board or vendors |
 
 4. **Small-cell suppression.** Two rules, used by every spec below:
    - **SC-1 (aggregate output).** Any count or rate built on fewer than 5 people shows as
@@ -85,7 +85,7 @@ references/privacy-and-redaction.md.
 | RPT-06 | Comp time balances at 80% and 95% of cap | Worker with time-off plan balance | PII-1 | Each pay period; monthly summary | references/time-tracking-payroll.md |
 | RPT-07 | Terminated users with active access | Worker (terminated) with security group assignment | PII-2 | Daily; monthly audit | references/system-administration.md, references/offboarding-separation.md |
 | RPT-08 | Missouri Sunshine Salary List | Worker | PII-1 (open fields only) | On request (no standing schedule) | references/open-records-requests.md |
-| RPT-09 | Position control reconciliation | Position | PII-0 to PII-1 | Quarterly and before each budget submission | references/hr-budget-finance.md |
+| RPT-09 | Position control reconciliation | Position | PII-1 | Quarterly and before each budget submission | references/hr-budget-finance.md |
 | RPT-10 | Open enrollment non-completers | Benefit event (open enrollment) | PII-1 | Daily during open enrollment | references/benefits.md |
 | RPT-11 | Open grievances | Grievance log (outside Workday) | PII-2 | Weekly | references/labor-relations.md |
 | RPT-12 | Certification expirations | Worker certification | PII-1 | Monthly | references/learning-development.md, references/public-safety-hr.md |
@@ -394,9 +394,10 @@ funding before every budget submission.
 since the last reconciliation.
 
 **Schedule:** quarterly and before each budget submission. **Audience:** HRIS, the HR budget
-lead and the Finance position control lead. **PII flag:** PII-0 when run without the employee
-ID column (the default for Finance); PII-1 with it. **Small cells:** SC-1 for any summary of
-vacancies by department sent beyond HR and Finance.
+lead and the Finance position control lead. **PII flag:** PII-1 (a filled position identifies its
+incumbent even without the employee ID column; run without that column for Finance). **Small
+cells:** SC-2 for the row list; SC-1 for any vacancy summary by department sent beyond HR and
+Finance.
 
 **Public records note:** Missouri: see the note below; position and budget data are usually
 open. Other states: check your state's law.
@@ -516,7 +517,7 @@ are built from keep their own flags.
 
 | KPI id | KPI | Business object and source | Key fields | Prompts | Schedule | Audience |
 |---|---|---|---|---|---|---|
-| KPI-01 | Headcount | Worker (active) | Worker type, organization, job family | As-of date (period end) | Monthly | All dashboards |
+| KPI-01 | Headcount | Worker (active) | Worker type, organization, job family | As-of date (period end) | Monthly | HR Director, department heads (own organization), board (aggregate, SC-1) |
 | KPI-02 | FTE | Worker (active) | Scheduled FTE, organization | As-of date | Monthly | HR Director, Finance, board |
 | KPI-03 | Vacancy rate | Position, reconciled through RPT-09 | Filled or vacant, funded flag | As-of date | Monthly; quarterly to the board | HR Director, department heads, board |
 | KPI-04 | Turnover rate (annual) | Worker termination events + KPI-01 | Termination date, organization | 12-month period | Monthly (rolling) | HR Director, board |
