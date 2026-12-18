@@ -613,7 +613,7 @@
       ],
       "recheck_on": "2027-03-15",
       "cycle": "topic-rotation",
-      "verification_note": "Checked 2026-12-18 on govinfo (U.S. Code 2024 edition, https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec207.htm): 207(a)(1): \"no employer shall employ any of his employees ... for a workweek longer than forty hours unless such employee receives compensation for his employment in excess of the hours above specified at a rate not less than one and one-half times the regular rate at which he is employed\"; 207(o)(3)(A): \"If the work of an employee for which compensatory time may be provided included work in a public safety activity, an emergency response activity, or a seasonal activity, the employee engaged in such work may accrue not more than 480 hours of compensatory time ... If such work was any other work, the employee engaged in such work may accrue not more than 240 hours\"."
+      "verification_note": "Checked 2026-12-18 on govinfo (U.S. Code 2024 edition, https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec207.htm): 207(a)(1): \"no employer shall employ any of his employees ... for a workweek longer than forty hours unless such employee receives compensation for his employment in excess of the hours above specified at a rate not less than one and one-half times the regular rate at which he is employed\"; 207(o)(3)(A): \"If the work of an employee for which compensatory time may be provided included work in a public safety activity, an emergency response activity, or a seasonal activity, the employee engaged in such work may accrue not more than 480 hours of compensatory time ... If such work was any other work, the employee engaged in such work may accrue not more than 240 hours\". 207(j): \"No employer engaged in the operation of a hospital or an establishment which is an institution primarily engaged in the care of the sick, the aged, or the mentally ill or defective who reside on the premises shall be deemed to have violated subsection (a) if, pursuant to an agreement or understanding arrived at between the employer and the employee before performance of the work, a work period of fourteen consecutive days is accepted in lieu of the workweek of seven consecutive days for purposes of overtime computation and if, for his employment in excess of eight hours in any workday and in excess of eighty hours in such fourteen-day period, the employee receives compensation at a rate not less than one and one-half times the regular rate at which he is employed.\" 207(k) (public agency fire protection and law enforcement work periods) is quoted in the 7(k) facts."
     },
     {
       "id": "flsa-no-emergency-exception",
@@ -2460,7 +2460,7 @@
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
-      "verification_note": "hr-kpi-baseline.md citation checked 2026-12-18 (revised as of 2025-07-01, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec825-300.xml): (b)(1) \"the employer must notify the employee of the employee's eligibility to take FMLA leave within five business days, absent extenuating circumstances\"; (d)(1) \"the employer must notify the employee whether the leave will be designated and will be counted as FMLA leave within five business days absent extenuating circumstances\"."
+      "verification_note": "29 CFR 825.300(b)(1), annual edition 2025-07-01, read 2026-12-18: \"When an employee requests FMLA leave, or when the employer acquires knowledge that an employee's leave may be for an FMLA-qualifying reason, the employer must notify the employee of the employee's eligibility to take FMLA leave within five business days, absent extenuating circumstances.\" hr-kpi-baseline.md citation checked the same day (govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec825-300.xml): (d)(1) \"the employer must notify the employee whether the leave will be designated and will be counted as FMLA leave within five business days absent extenuating circumstances\"."
     },
     {
       "id": "fmla-rights-notice",
@@ -2578,7 +2578,7 @@
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
-      "verification_note": "Read 2026-12-18 on govinfo, 29 CFR 825.500(b), 2025-07-01 edition: \"employers must keep the records specified by these regulations for no less than three years\"."
+      "verification_note": "Read 2026-12-18 on govinfo, 29 CFR 825.500(b), 2025-07-01 edition: \"employers must keep the records specified by these regulations for no less than three years\". URL: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec825-500.xml."
     },
     {
       "id": "fmla-concurrent-wc",
@@ -2587,7 +2587,10 @@
       "match": [
         "Determine whether FMLA runs concurrently",
         "HR initiates FMLA concurrently if injury qualifies",
-        "Designated as FMLA leave, the WC absence counts against the employee's FMLA entitlement (29 CFR 825.207(e))"
+        "Designated as FMLA leave, the WC absence counts against the employee's FMLA entitlement (29 CFR 825.207(e))",
+        "WC absence can count as FMLA leave — 29 CFR 825.207(e)",
+        "Determine whether FMLA runs concurrently (if serious health condition — 29 CFR 825.207(e))",
+        "FMLA rules allow this by agreement where state law permits — 29 CFR 825.207(e)"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
       "verified_on": "2026-12-18",
@@ -4496,7 +4499,9 @@
         "no later than the first day of employment",
         "signed and dated on or before Day 1",
         "Form I-9 Section 1 (employee) | No later than the first day of employment",
-        "(8 CFR 274a.2(b)(1)(i)(A), (b)(1)(ii)(B))"
+        "(8 CFR 274a.2(b)(1)(i)(A), (b)(1)(ii)(B))",
+        "Employee completes and signs Section 1 no later than the first day of employment (\"at the time of hire,\" 8 CFR 274a.2(b)(1)(i)(A))",
+        "No later than the first day of employment (the rule says \"at the time of hire,\" 8 CFR 274a.2(b)(1)(i)(A))"
       ],
       "source": "https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf",
       "verified_on": "2026-12-17",
@@ -4508,7 +4513,7 @@
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation",
-      "verification_note": "Read 2026-12-18 on govinfo, 8 CFR 274a.2(b)(1)(i)(A): the individual \"Completes section 1 ... on the Form I-9 at the time of hire\"."
+      "verification_note": "Read 2026-12-18 on govinfo, 8 CFR 274a.2(b)(1)(i)(A): the individual \"Completes section 1 ... on the Form I-9 at the time of hire\". Same section (8 CFR 274a.2, revised as of 2025-01-01, https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xml/CFR-2025-title8-vol1-sec274a-2.xml), read 2026-12-18: (b)(1)(i)(A) the individual \"Completes section 1—'Employee Information and Verification'—on the Form I-9 at the time of hire\"; (b)(1)(ii) the employer \"must within three business days of the hire: (A) Physically examine ... the documentation ... and (B) Complete section 2—'Employer Review and Verification'—on the Form I-9 within three business days of the hire\". compliance.md and onboarding.md quote the words \"at the time of hire\"; \"no later than the first day of employment\" is the USCIS Form I-9 instructions' reading."
     },
     {
       "id": "i9-section2-3-days",
@@ -4831,7 +4836,7 @@
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation",
-      "verification_note": "Checked 2026-12-18 (U.S. Code 2024 edition, govinfo: https://www.govinfo.gov/content/pkg/USCODE-2024-title5/html/USCODE-2024-title5-partII-chap15-sec1501.htm and ...-sec1502.htm): 1501(4) \"'State or local officer or employee' means an individual employed by a State or local agency whose principal employment is in connection with an activity which is financed in whole or in part by loans or grants made by the United States or a Federal agency\"; 1502(a) \"may not— (1) use his official authority or influence for the purpose of interfering with or affecting the result of an election ...; (2) directly or indirectly coerce ... to pay, lend, or contribute anything of value ... for political purposes; or (3) if the salary of the employee is paid completely ... by loans or grants made by the United States or a Federal agency, be a candidate for elective office\"; (b) \"retains the right to vote as he chooses and to express his opinions on political subjects and candidates.\""
+      "verification_note": "Checked 2026-12-18 (U.S. Code 2024 edition, govinfo: https://www.govinfo.gov/content/pkg/USCODE-2024-title5/html/USCODE-2024-title5-partII-chap15-sec1501.htm and https://www.govinfo.gov/content/pkg/USCODE-2024-title5/html/USCODE-2024-title5-partII-chap15-sec1502.htm): 1501(4) \"'State or local officer or employee' means an individual employed by a State or local agency whose principal employment is in connection with an activity which is financed in whole or in part by loans or grants made by the United States or a Federal agency\"; 1502(a) \"may not— (1) use his official authority or influence for the purpose of interfering with or affecting the result of an election ...; (2) directly or indirectly coerce ... to pay, lend, or contribute anything of value ... for political purposes; or (3) if the salary of the employee is paid completely ... by loans or grants made by the United States or a Federal agency, be a candidate for elective office\"; (b) \"retains the right to vote as he chooses and to express his opinions on political subjects and candidates.\""
     },
     {
       "id": "mo-veterans-preference",
@@ -8010,14 +8015,15 @@
     },
     {
       "id": "irs-records-material-1-6001-1e",
-      "claim": "26 CFR 1.6001-1(e) sets no fixed number of years: books or records are retained so long as their contents may become material in the administration of any internal revenue law.",
+      "claim": "26 CFR 1.6001-1(e) sets no fixed number of years: books or records are retained so long as their contents may become material in the administration of any internal revenue law. The IRS assessment period that bears on how long that is runs from 26 U.S.C. 6501.",
       "value": "\"so long as the contents thereof may become material in the administration of any internal revenue law\" (26 CFR 1.6001-1(e))",
       "match": [
         "\"so long as the contents thereof may become material in the administration of any internal revenue law\" (26 CFR 1.6001-1(e))",
-        "IRS / ACA (26 CFR 1.6001-1(e))"
+        "IRS / ACA (26 CFR 1.6001-1(e))",
+        "taking into account the IRS assessment period (26 U.S.C. 6501)"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol15/xml/CFR-2025-title26-vol15-sec1-6001-1.xml",
-      "verification_note": "Verbatim, 26 CFR 1.6001-1(e), annual edition 2025-04-01 (govinfo): \"(e) Retention of records. The books or records required by this section shall be kept at all times available for inspection by authorized internal revenue officers or employees, and shall be retained so long as the contents thereof may become material in the administration of any internal revenue law.\"",
+      "verification_note": "Verbatim, 26 CFR 1.6001-1(e), annual edition 2025-04-01 (govinfo): \"(e) Retention of records. The books or records required by this section shall be kept at all times available for inspection by authorized internal revenue officers or employees, and shall be retained so long as the contents thereof may become material in the administration of any internal revenue law.\" 26 U.S.C. 6501(a) (U.S. Code 2024 edition, https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleF-chap66-subchapA-sec6501.htm), read 2026-12-18: \"the amount of any tax imposed by this title shall be assessed within 3 years after the return was filed\", subject to the exceptions in the section.",
       "verified_on": "2026-12-18",
       "files": [
         "references/records-management.md"
@@ -8027,17 +8033,21 @@
     },
     {
       "id": "eeo4-copy-3-years-1602-32",
-      "claim": "While 29 CFR 1602.32 is in effect, a political jurisdiction that files the EEO-4 keeps a copy of the most recently filed EEO-4 at its central office for 3 years; the EEOC final rule rescinding the EEO-4 removes 1602.32 when it takes effect.",
+      "claim": "Political jurisdictions with 100 or more employees, and those with 15 or more that the EEOC asks to file, file the EEO-4 biennially (29 CFR 1602.32). While 29 CFR 1602.32 is in effect, a political jurisdiction that files the EEO-4 keeps a copy of the most recently filed EEO-4 at its central office for 3 years; the EEOC final rule rescinding the EEO-4 removes 1602.32 when it takes effect.",
       "value": "at the central office of the political jurisdiction for a period of 3 years",
       "match": [
         "| 3 years, at the central office | 29 CFR 1602.32 |",
-        "\"at the central office of the political jurisdiction for a period of 3 years.\""
+        "\"at the central office of the political jurisdiction for a period of 3 years.\"",
+        "Jurisdictions with 100 or more employees (and those with 15 or more that the EEOC asks) file the EEO-4 every two years (29 CFR 1602.32)",
+        "political jurisdictions with 100 or more employees, and those with 15 or more when the EEOC asks, with a copy of the most recently filed report kept for 3 years — 29 CFR 1602.32"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1602-32.xml",
-      "verification_note": "Verbatim, 29 CFR 1602.32, annual edition 2025-07-01 (govinfo): \"Every such political jurisdiction shall retain at all times a copy of the most recently filed EEO-4 at the central office of the political jurisdiction for a period of 3 years and shall make the same available if requested by an officer, agent, or employee of the Commission\". EEOC final rule page (eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements, read 2026-12-18): \"It removes current §§ 1602.2 through 1602.13, ... 1602.30, 1602.32 through 1602.35, ...\" and \"The rule retains the general record-preservation provisions of part 1602 that are not tied to the EEO Reports, conforms the apprenticeship provision to § 709(c), and does not authorize or require the destruction of any record.\"",
+      "verification_note": "Verbatim, 29 CFR 1602.32, annual edition 2025-07-01 (govinfo): \"Every such political jurisdiction shall retain at all times a copy of the most recently filed EEO-4 at the central office of the political jurisdiction for a period of 3 years and shall make the same available if requested by an officer, agent, or employee of the Commission\". EEOC final rule page (eeoc.gov/regulations/final-rule-29-cfr-part-1602-removal-reporting-requirements, read 2026-12-18): \"It removes current §§ 1602.2 through 1602.13, ... 1602.30, 1602.32 through 1602.35, ...\" and \"The rule retains the general record-preservation provisions of part 1602 that are not tied to the EEO Reports, conforms the apprenticeship provision to § 709(c), and does not authorize or require the destruction of any record.\" Filing scope, same govinfo page (https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1602-32.xml), read 2026-12-18 for hr-communications.md and hr-director-playbook.md: \"On or before September 30, 1993, and biennially thereafter, certain political jurisdictions ... shall file ... EEO-4 ... The political jurisdictions covered by this section are (a) those which have 100 or more employees, and (b) those other political jurisdictions which have 15 or more employees from whom the Commission requests the filing of reports.\"",
       "verified_on": "2026-12-18",
       "files": [
-        "references/records-management.md"
+        "references/records-management.md",
+        "references/hr-communications.md",
+        "references/hr-director-playbook.md"
       ],
       "recheck_on": "2027-03-01",
       "cycle": "federal-register"
@@ -8262,7 +8272,7 @@
     },
     {
       "id": "flsa-7k-law-enforcement-includes-correctional-553-230b",
-      "claim": "The 7(k) law enforcement maximum-hours standard (171 hours per 28 days, prorated) applies to employees engaged in law enforcement activities, including security personnel in correctional institutions (29 CFR 553.230(b)).",
+      "claim": "The 7(k) law enforcement maximum-hours standard applies to employees engaged in law enforcement activities, including security personnel in correctional institutions (29 CFR 553.230(b)).",
       "value": "security personnel in correctional institutions (29 CFR 553.230(b))",
       "match": [
         "The law enforcement column includes security personnel in correctional institutions (29 CFR 553.230(b))"
@@ -8274,12 +8284,7 @@
       ],
       "recheck_on": "2027-04-15",
       "cycle": "topic-rotation",
-      "verification_note": "Verbatim, 29 CFR 553.230(b) (2025-07-01 edition, govinfo): \"For those employees engaged in law enforcement activities (including security personnel in correctional institutions) who have a work period of at least 7 but less than 28 consecutive days, no overtime compensation is required under section 7(k) until the number of hours worked exceeds the number of hours which bears the same relationship to 171 as the number of days in the work period bears to 28.\" Checked 2026-12-18.",
-      "anchor_skip": [
-        "171",
-        "28"
-      ],
-      "anchor_skip_reason": "The claim quotes the regulation's 171-hour/28-day ratio for context; the file line ledgered here states only who falls in the law enforcement column (the figures themselves are ledgered by 7k-work-period-7-28-days)."
+      "verification_note": "Verbatim, 29 CFR 553.230(b) (2025-07-01 edition, govinfo): \"For those employees engaged in law enforcement activities (including security personnel in correctional institutions) who have a work period of at least 7 but less than 28 consecutive days, no overtime compensation is required under section 7(k) until the number of hours worked exceeds the number of hours which bears the same relationship to 171 as the number of days in the work period bears to 28.\" Checked 2026-12-18."
     },
     {
       "id": "flsa-7k-records-work-period-553-51",
@@ -8314,27 +8319,8 @@
       "verification_note": "Verbatim, 49 CFR 382.103 (2025-10-01 edition, govinfo): \"(a) This part applies to service agents and to every person and to all employers of such persons who operate a commercial motor vehicle in commerce in any State and are subject to: (1) The commercial driver's license requirements of part 383 of this subchapter ... (d) Exceptions. This part shall not apply to employers and their drivers: ... (2) Who a State must waive from the requirements of part 383 of this subchapter ... (3) Who a State has, at its discretion, exempted from the requirements of part 383 of this subchapter. These individuals may be: ... (ii) Firefighters or other persons who operate commercial motor vehicles which are necessary for the preservation of life or property or the execution of emergency governmental functions, are equipped with audible and visual signals, and are not subject to normal traffic regulation.\" Corrected 2026-12-18: the file said only 'a State waives'; it now says 'waives or exempts' and names the firefighter/emergency-vehicle exemption in (d)(3)(ii)."
     },
     {
-      "id": "fmla-workers-comp-825-207e",
-      "claim": "A workers' compensation absence for a serious health condition can count against FMLA leave if the employer designates it as FMLA leave; because the absence is not unpaid, neither side can require substitution of paid leave, but employer and employee may agree, where state law permits, to have paid leave supplement workers' compensation benefits (29 CFR 825.207(e)).",
-      "value": "WC absence can count as FMLA leave — 29 CFR 825.207(e)",
-      "match": [
-        "WC absence can count as FMLA leave — 29 CFR 825.207(e)",
-        "Determine whether FMLA runs concurrently (if serious health condition — 29 CFR 825.207(e))",
-        "FMLA rules allow this by agreement where state law permits — 29 CFR 825.207(e)"
-      ],
-      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec825-207.xml",
-      "verified_on": "2026-12-18",
-      "files": [
-        "references/public-safety-hr.md",
-        "references/workers-compensation.md"
-      ],
-      "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation",
-      "verification_note": "Verbatim, 29 CFR 825.207(e) (2025-07-01 edition, govinfo): \"The Act provides that a serious health condition may result from injury to the employee on or off the job. If the employer designates the leave as FMLA leave in accordance with § 825.300(d), the leave counts against the employee's FMLA leave entitlement. Because the workers' compensation absence is not unpaid, the provision for substitution of the employee's accrued paid leave is not applicable, and neither the employee nor the employer may require the substitution of paid leave. However, employers and employees may agree, where state law permits, to have paid leave supplement workers' compensation benefits\". Checked 2026-12-18."
-    },
-    {
       "id": "cobra-phsa-state-local-300bb-1",
-      "claim": "Group health plans maintained by a State or its political subdivisions must offer continuation coverage under the Public Health Service Act (42 U.S.C. 300bb-1), the public-sector counterpart to ERISA COBRA.",
+      "claim": "Group health plans maintained by a State or its political subdivisions must offer continuation coverage under the Public Health Service Act (42 U.S.C. 300bb-1), the public-sector counterpart to ERISA COBRA, except for a year in which all employers maintaining the plan normally employed fewer than 20 employees on a typical business day during the preceding calendar year (300bb-1(b)(1)).",
       "value": "the Public Health Service Act version of COBRA — 42 U.S.C. 300bb-1)",
       "match": [
         "the Public Health Service Act version of COBRA — 42 U.S.C. 300bb-1)"
@@ -8346,80 +8332,11 @@
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation",
-      "verification_note": "Verbatim, 42 U.S.C. 300bb-1(a) (U.S. Code 2024 edition, govinfo): \"each group health plan that is maintained by any State that receives funds under this chapter, by any political subdivision of such a State, or by any agency or instrumentality of such a State or political subdivision, shall provide, in accordance with this subchapter, that each qualified beneficiary who would lose coverage under the plan as a result of a qualifying event is entitled, under the plan, to elect, within the election period, continuation coverage under the plan.\" Checked 2026-12-18."
-    },
-    {
-      "id": "irs-records-retention-6001-6501",
-      "claim": "IRS regulations set no fixed retention period for tax records: they must be retained so long as their contents may become material in the administration of any internal revenue law (26 CFR 1.6001-1(e)); the IRS assessment period is set by 26 U.S.C. 6501.",
-      "value": "records must be kept \"so long as the contents thereof may become material in the administration of any internal revenue law\" (26 CFR 1.6001-1(e))",
-      "match": [
-        "records must be kept \"so long as the contents thereof may become material in the administration of any internal revenue law\" (26 CFR 1.6001-1(e))",
-        "taking into account the IRS assessment period (26 U.S.C. 6501)"
+      "verification_note": "Verbatim, 42 U.S.C. 300bb-1(a) (U.S. Code 2024 edition, govinfo): \"each group health plan that is maintained by any State that receives funds under this chapter, by any political subdivision of such a State, or by any agency or instrumentality of such a State or political subdivision, shall provide, in accordance with this subchapter, that each qualified beneficiary who would lose coverage under the plan as a result of a qualifying event is entitled, under the plan, to elect, within the election period, continuation coverage under the plan.\" Checked 2026-12-18. 300bb-1(b): \"Subsection (a) shall not apply to— (1) any group health plan for any calendar year if all employers maintaining such plan normally employed fewer than 20 employees on a typical business day during the preceding calendar year\".",
+      "anchor_skip": [
+        "20"
       ],
-      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol15/xml/CFR-2025-title26-vol15-sec1-6001-1.xml",
-      "verified_on": "2026-12-18",
-      "files": [
-        "references/records-management.md"
-      ],
-      "recheck_on": "2027-05-15",
-      "cycle": "topic-rotation",
-      "verification_note": "Verbatim, 26 CFR 1.6001-1(e) (2025-04-01 edition, govinfo): \"The books or records required by this section shall be kept at all times available for inspection by authorized internal revenue officers or employees, and shall be retained so long as the contents thereof may become material in the administration of any internal revenue law.\" 26 U.S.C. 6501(a) (U.S. Code 2024 edition, https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleF-chap66-subchapA-sec6501.htm): \"the amount of any tax imposed by this title shall be assessed within 3 years after the return was filed\", subject to the exceptions in the section. Checked 2026-12-18."
-    },
-    {
-      "id": "eeo4-copy-retention-1602-32",
-      "claim": "Political jurisdictions with 100 or more employees, and those with 15 or more that the EEOC asks, file the EEO-4 biennially and must retain a copy of the most recently filed EEO-4 at their central office for 3 years (29 CFR 1602.32). The EEOC voted Dec. 8, 2026 to rescind the EEO-4 and its recordkeeping (see eeo4-biennial); until that rule takes effect, 1602.32 is in force.",
-      "value": "| EEO-4 report (copy of the most recently filed report) | 3 years, at the central office | 29 CFR 1602.32 |",
-      "match": [
-        "| EEO-4 report (copy of the most recently filed report) | 3 years, at the central office | 29 CFR 1602.32 |",
-        "Jurisdictions with 100 or more employees (and those with 15 or more that the EEOC asks) file the EEO-4 every two years (29 CFR 1602.32)",
-        "political jurisdictions with 100 or more employees, and those with 15 or more when the EEOC asks, with a copy of the most recently filed report kept for 3 years — 29 CFR 1602.32"
-      ],
-      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1602-32.xml",
-      "verified_on": "2026-12-18",
-      "files": [
-        "references/records-management.md",
-        "references/hr-communications.md",
-        "references/hr-director-playbook.md"
-      ],
-      "recheck_on": "2027-03-01",
-      "cycle": "federal-register",
-      "verification_note": "Verbatim, 29 CFR 1602.32 (2025-07-01 edition, govinfo): \"Every such political jurisdiction shall retain at all times a copy of the most recently filed EEO-4 at the central office of the political jurisdiction for a period of 3 years and shall make the same available if requested by an officer, agent, or employee of the Commission\". Checked 2026-12-18. Recheck on the federal-register cycle: once the EEO-4 rescission rule is published and effective, this row must be revised. Added 2026-12-18 for hr-communications.md and hr-director-playbook.md, same source: \"On or before September 30, 1993, and biennially thereafter, certain political jurisdictions ... shall file ... EEO-4 ... The political jurisdictions covered by this section are (a) those which have 100 or more employees, and (b) those other political jurisdictions which have 15 or more employees from whom the Commission requests the filing of reports.\""
-    },
-    {
-      "id": "fmla-records-3-years-825-500",
-      "claim": "FMLA records must be kept for no less than 3 years (29 CFR 825.500(b)).",
-      "value": "| FMLA records | No less than 3 years | FMLA regulations (29 CFR 825.500(b)) |",
-      "match": [
-        "| FMLA records | No less than 3 years | FMLA regulations (29 CFR 825.500(b)) |"
-      ],
-      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec825-500.xml",
-      "verified_on": "2026-12-18",
-      "files": [
-        "references/records-management.md"
-      ],
-      "recheck_on": "2027-06-15",
-      "cycle": "topic-rotation",
-      "verification_note": "Verbatim, 29 CFR 825.500(b) (2025-07-01 edition, govinfo): \"employers must keep the records specified by these regulations for no less than three years and make them available for inspection, copying, and transcription by representatives of the Department of Labor upon request.\" Checked 2026-12-18."
-    },
-    {
-      "id": "i9-section1-section2-timing-274a-2b1",
-      "claim": "The employee completes Form I-9 Section 1 at the time of hire, and the employer must examine the documents and complete Section 2 within three business days of the hire (8 CFR 274a.2(b)(1)(i)(A), (b)(1)(ii)).",
-      "value": "\"within three business days of the hire\" — within 3 business days after the first day of employment (e.g., Monday start → due Thursday) (8 CFR 274a.2(b)(1)(i)(A), (b)(1)(ii)(B))",
-      "match": [
-        "\"within three business days of the hire\" — within 3 business days after the first day of employment (e.g., Monday start → due Thursday) (8 CFR 274a.2(b)(1)(i)(A), (b)(1)(ii)(B))",
-        "Employee completes and signs Section 1 no later than the first day of employment (\"at the time of hire,\" 8 CFR 274a.2(b)(1)(i)(A))",
-        "No later than the first day of employment (the rule says \"at the time of hire,\" 8 CFR 274a.2(b)(1)(i)(A))"
-      ],
-      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xml/CFR-2025-title8-vol1-sec274a-2.xml",
-      "verified_on": "2026-12-18",
-      "files": [
-        "references/records-management.md",
-        "references/compliance.md",
-        "references/onboarding.md"
-      ],
-      "recheck_on": "2027-07-15",
-      "cycle": "topic-rotation",
-      "verification_note": "Verbatim, 8 CFR 274a.2 (revised as of 2025-01-01, govinfo): (b)(1)(i)(A) the individual \"Completes section 1—'Employee Information and Verification'—on the Form I-9 at the time of hire\"; (b)(1)(ii) the employer \"must within three business days of the hire: (A) Physically examine ... the documentation ... and (B) Complete section 2—'Employer Review and Verification'—on the Form I-9 within three business days of the hire\". Checked 2026-12-18. compliance.md and onboarding.md (added 2026-12-18) quote the same (b)(1)(i)(A) words \"at the time of hire\"; \"no later than the first day of employment\" is the USCIS Form I-9 instructions' reading, which those rows cite alongside the rule."
+      "anchor_skip_reason": "The under-20-employee exception is stated in the claim for accuracy; the file line ledgered here names only the statute, not the exception."
     },
     {
       "id": "aca-ale-definition-4980h-1a4",
@@ -8522,18 +8439,19 @@
     },
     {
       "id": "uniform-guidance-personnel-documentation-200-430g",
-      "claim": "Under 2 CFR 200.430(g), charges to federal awards for salaries and wages must rest on records that accurately reflect the work performed and support the distribution of pay among activities, and nonexempt employees' charges must also be supported by records of total hours worked each day.",
+      "claim": "Under 2 CFR 200.430(g), charges to federal awards for salaries and wages must rest on records that accurately reflect the work performed and, when the employee's work is split among awards or activities, support the distribution of pay among them; nonexempt employees' charges must also be supported by records of total hours worked each day.",
       "value": "show total hours worked each day (2 CFR 200.430(g))",
       "match": [
-        "show total hours worked each day (2 CFR 200.430(g))"
+        "show total hours worked each day (2 CFR 200.430(g))",
+        "show how pay is split when an employee works on more than one award or activity"
       ],
-      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xml/CFR-2025-title2-vol1-sec200-430.xml",
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2026-title2-vol01/xml/CFR-2026-title2-vol01-sec200-430.xml",
       "files": [
         "references/emergency-management-hr.md"
       ],
       "recheck_on": "2027-02-15",
       "cycle": "topic-rotation",
-      "verification_note": "Verbatim, 2 CFR 200.430(g) (revised as of 2025-01-01, govinfo): \"(1) Charges to Federal awards for salaries and wages must be based on records that accurately reflect the work performed. These records must: ... (vi) Support the distribution of the employee's salary or wages among specific activities or cost objectives if the employee works on more than one Federal award ...\" and \"charges for the salaries and wages of nonexempt employees, in addition to the supporting documentation described in this section, must also be supported by records indicating the total number of hours worked each day.\" Checked 2026-12-18.",
+      "verification_note": "Verbatim, 2 CFR 200.430(g) (annual edition 2026-01-01, govinfo: https://www.govinfo.gov/content/pkg/CFR-2026-title2-vol01/xml/CFR-2026-title2-vol01-sec200-430.xml): \"(1) Charges to Federal awards for salaries and wages must be based on records that accurately reflect the work performed. These records must: ... (vi) Support the distribution of the employee's salary or wages among specific activities or cost objectives if the employee works on more than one Federal award; a Federal award and non-Federal award; an indirect cost activity and a direct cost activity; two or more indirect activities allocated using different allocation bases; or an unallowable activity and a direct or indirect cost activity.\" and \"charges for the salaries and wages of nonexempt employees, in addition to the supporting documentation described in this section, must also be supported by records indicating the total number of hours worked each day.\" Checked 2026-12-18; the 2025-01-01 edition has the same text.",
       "verified_on": "2026-12-18"
     },
     {
