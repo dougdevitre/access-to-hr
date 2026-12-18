@@ -1,10 +1,11 @@
-# Missouri-Specific Law & Rules — Workday County HR Reference
+# Missouri Law & Rules — Workday County HR Reference
 
 ## Overview
 
 This is the Missouri file of the states module (states/README.md). It collects the Missouri
-rules that most often change the answer for a Missouri county. Federal law sets the floor; Missouri law, county ordinance, civil service rules and
-MOUs/CBAs can add to it. When two rules apply, follow the one that gives the employee more.
+rules that most often change the answer for a Missouri county. Federal law sets the floor;
+Missouri law, county ordinance, civil service rules and MOUs/CBAs can add to it. When two
+rules apply, follow the one that gives the employee more.
 
 Everything in this file is labeled **Missouri**. Figures marked `[VERIFY: ...]` could not be
 confirmed against an official source when this file was drafted; confirm them before relying

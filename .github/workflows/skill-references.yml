@@ -46,7 +46,7 @@ jobs:
       - name: Stage the workday-county-hr folder
         run: |
           mkdir -p dist/workday-county-hr
-          cp -r SKILL.md DISCLAIMER.md LICENSE references states dist/workday-county-hr/
+          cp -r SKILL.md DISCLAIMER.md LICENSE references states templates dist/workday-county-hr/
           find dist -type f | sort
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

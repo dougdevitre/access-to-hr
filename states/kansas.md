@@ -1,11 +1,12 @@
-# Kansas-Specific Law & Rules — Workday County HR Reference
+# Kansas Law & Rules — Workday County HR Reference
 
 ## Overview
 
 This is the Kansas file of the states module (states/README.md). It collects the Kansas
 rules that most often change the answer for a Kansas county. Federal law sets the floor;
-Kansas law, county resolutions, personnel policies and memoranda of agreement can add to it. Where a Kansas law and federal law both apply, the county generally
-follows the one that gives the employee more. Some Kansas laws step aside entirely where a
+Kansas law, county resolutions, personnel policies and memoranda of agreement can add to it.
+Where a Kansas law and federal law both apply, the county generally follows the one that
+gives the employee more. Some Kansas laws step aside entirely where a
 federal law applies (the Kansas minimum wage act is one); each section says so.
 
 Everything in this file is labeled **Kansas**. Statute text was read on the Kansas Revisor of
@@ -367,6 +368,9 @@ This file lists no Kansas state hotline numbers. Do not give a Missouri hotline 
 county (those lines are Missouri only), and do not give a number from memory.
 `[VERIFY: Kansas state hotline numbers the county needs, such as abuse or neglect reporting lines — the responsible Kansas agency's official site]`
 The national lines (911, 988 and others) apply in any state: SKILL.md, "Escalate first".
+For an abuse or neglect report, use that section's fallbacks for states other than Missouri:
+your state's CPS line (childwelfare.gov) for a child, and the Eldercare Locator to find Adult
+Protective Services for an older or vulnerable adult.
 
 ---
 

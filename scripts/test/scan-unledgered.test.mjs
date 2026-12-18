@@ -5,7 +5,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
-import { extractTokens, tokensInText, evaluateScan, compareBaseline, baselineGrowth, baselineFrom, validateAllowlist, evalExpectations, formatBaseline, citeCovers } from "../scan-unledgered.mjs";
+import { extractTokens, tokensInText, evaluateScan, compareBaseline, baselineGrowth, checkMoves, baselineFrom, validateAllowlist, evalExpectations, formatBaseline, citeCovers } from "../scan-unledgered.mjs";
 
 const toks = (text) => extractTokens(text).map((t) => t.token);
 const one = (text) => {
@@ -213,6 +213,24 @@ test("ratchet: a moved file keeps its baseline entries, and a move cannot grow t
   assert.match(baselineGrowth(rekeyed, base, { "a.md": "references/old.md", "b.md": "references/old.md" }).join(), /one new path only/);
   const formatted = JSON.parse(formatBaseline({ $comment: "c", moved, entries: rekeyed }));
   assert.deepEqual(formatted.moved, moved, "--write-baseline keeps the mapping");
+});
+
+test("ratchet: a \"moved\" pair must be a real file move", () => {
+  const base = [{ file: "references/compliance.md", token: "$999", count: 3 }];
+  const tree = new Set(["references/compliance.md", "references/benefits.md", "states/new.md"]);
+  const exists = (p) => tree.has(p);
+  const fake = checkMoves({ "references/benefits.md": "references/compliance.md" }, base, exists);
+  assert.match(fake.errors.join(), /not a file move \(references\/compliance\.md still exists\)/, "an old path that still exists is not a move");
+  const ghost = checkMoves({ "states/gone.md": "references/old.md" }, [{ file: "references/old.md", token: "x", count: 1 }], exists);
+  assert.match(ghost.errors.join(), /states\/gone\.md does not exist/);
+  const real = checkMoves({ "states/new.md": "references/old.md" }, [{ file: "references/old.md", token: "30 days", count: 1 }], exists);
+  assert.deepEqual(real, { errors: [], stale: [] });
+  const stale = checkMoves({ "states/new.md": "references/old.md" }, base, exists);
+  assert.deepEqual(stale, { errors: [], stale: ["states/new.md <- references/old.md"] }, "a pair the base has no entries for is stale");
+  const swap = baselineGrowth([], base, { "b.md": "a.md", "a.md": "b.md" });
+  assert.match(swap.join(), /may not chain or swap/);
+  const chain = baselineGrowth([], base, { "c.md": "b.md", "b.md": "a.md" });
+  assert.match(chain.join(), /may not chain or swap/);
 });
 
 test("ratchet: the baseline may not grow against the base branch's baseline", () => {

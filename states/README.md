@@ -1,7 +1,8 @@
 # States module
 
-State law lives here, one file per state: `states/<state>.md`. Everything else in the skill
-(references/, templates/) is federal law, Workday practice, or a pointer to the state file.
+State law lives here, one file per state: `states/<state>.md`. State-specific rules start
+here; some reference files also hold labelled Missouri detail (for example LAGERS, the
+Sunshine playbook, the mandated-reporter map).
 
 | File | What it is |
 |---|---|
