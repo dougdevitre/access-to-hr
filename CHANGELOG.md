@@ -11,7 +11,9 @@ see when a rule or figure changed. Dates are when the change was made in this re
   30-day and a 60-day lookahead, `[CHECK LOCALLY]`; the reminder window itself stays "per
   policy or MOU"), rows grouped by manager, the rule source, the former position or class for
   promotional probation, and an outcome-recorded flag with the outcome and its date. A row stays
-  on the report until an outcome of complete, extend or separate is recorded.
+  on the report until a final outcome of complete, extend, separate or (promotional) return to
+  the former position or class is recorded; a referral to HR is interim and tracked with its own
+  date.
 - **Reminder before the end date** in references/performance.md, "Tracking the End Date and the
   Reminder": a scheduled notification of the manager's `RPT-01` rows, or a business process
   to-do step assigned to the manager role, sent to roles not named people, tested in the sandbox
@@ -20,15 +22,17 @@ see when a rule or figure changed. Dates are when the change was made in this re
 - **New template** `templates/probation-outcome-record.md` (routine, filed as General HR): an
   internal pre-decision checklist (rule source, unacted end date, extension rule, the PIP
   retaliation-timing and accommodation checks, the separation route) and a filed outcome record
-  (initial or promotional; complete, extend only if the rule allows it, refer to HR, or separate
-  during probation; a promotional return section; reason; dated signatures by the manager, HR and
+  (initial or promotional; complete, extend only if the rule allows it, separate during
+  probation or, for a promotional probation, return to the former position or class; an interim
+  referral to HR with its own date; reason; dated signatures by the manager, HR and
   the appointing authority where required). It records the decision of the manager and HR, never
   a recommendation, and states no legal figure or citation. Templates now number forty-four.
 - **No defaults.** Probation length, the reminder window, extension rules, what happens at an
   unacted end date and promotional return rights come from civil service rules, the merit
   system, the MOU or county policy (`[CHECK LOCALLY]`).
 - **KPI measurable.** "Probation end dates acted on before expiry" now counts probations with an
-  outcome of complete, extend or separate recorded on or before the end date in effect.
+  final outcome of complete, extend, separate or (promotional) return to the former position or
+  class recorded on or before the end date in effect.
 - Linked from the onboarding "End of probation" row and the SKILL.md performance row.
 - **Evals 115 and 116.** `decision-probation-end-friday-supervisor-on-vacation`
   (decision-boundary: no lapse-or-extend call; the rules decide; record before the end date) and

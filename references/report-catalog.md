@@ -102,7 +102,8 @@ schedule, audience and small-cell rule.
 
 **Report:** custom report. **Purpose:** the manager, with HR (and the appointing authority
 where the rules require it), decides and documents the end of probation (complete, extend under
-the rule that allows it, refer to HR, or separate) before the end date, not after it. The report
+the rule that allows it, separate or, for a promotional probation, return to the former position
+or class; a referral to HR is an interim step) before the end date, not after it. The report
 is a prompt to act; it never suggests an outcome.
 
 **Data source / business object:** Worker (active employees in a probationary status, initial
@@ -117,15 +118,16 @@ or promotional). `[CHECK LOCALLY: where the tenant stores the probation end date
 | Probation start date and end date | End date set from the civil service rule or MOU |
 | Rule source | The civil service rule, merit rule, MOU article or policy section that sets the probation |
 | Days until end date (calculated) | End date minus today |
-| Lookahead bucket (calculated) | Inside the nearer window, inside the farther window, or past the end date with no outcome recorded. The county sets both windows as practice (for example a 30-day and a 60-day lookahead) `[CHECK LOCALLY: the lookahead windows the county uses; the reminder window itself comes from the probation policy or MOU]` |
+| Lookahead bucket (calculated) | Inside the nearer window, inside the farther window, or past the end date with no final outcome recorded. The county sets both windows as practice (for example a 30-day and a 60-day lookahead) `[CHECK LOCALLY: the lookahead windows the county uses; the reminder window itself comes from the probation policy or MOU]` |
 | Extension recorded (yes or no) and new end date | Extensions follow the rule that allows them |
-| Outcome recorded (yes or no), outcome and outcome recorded date | From `templates/probation-outcome-record.md`: complete, extend, refer to HR (interim) or separate. The category only; the reason stays on the record |
+| Final outcome recorded (yes or no), outcome and final outcome recorded date; referral to HR (yes or no) and date | From `templates/probation-outcome-record.md`: complete, extend, separate or (promotional) return to the former position or class; a referral to HR is interim and does not clear the row. The category only; the reason stays on the record |
 
 **Filters and prompts:** prompt for the look-ahead window in days
-`[CHECK LOCALLY: the reminder window in the county's probation policy or MOU]`; organization
+`[CHECK LOCALLY: the reminder window in the county's probation policy or MOU]` (a separate
+setting from the two lookahead bucket windows above); organization
 (optional). Filter to end dates inside the window or already passed with no decision recorded.
-Group by manager, then sort by end date. A row stays on the report until an outcome of
-complete, extend or separate is recorded; an extension's new end date is tracked again.
+Group by manager, then sort by end date. A row stays on the report until a final outcome of
+complete, extend, separate or (promotional) return to the former position or class is recorded; an extension's new end date is tracked again.
 
 **Schedule:** weekly. **Audience:** HR generalists (all); each manager receives only their own
 team's rows. **PII flag:** PII-1. **Small cells:** SC-2; a board view, if any, is a count by
@@ -140,8 +142,8 @@ personnel record the counselor may close. Other states: check your state's law.
 
 **Process:** references/performance.md, "Probationary Periods"; the outcome record is
 `templates/probation-outcome-record.md`. **Feeds:** the performance KPI "Probation end dates
-acted on before expiry" (references/performance.md): outcome recorded date on or before the end
-date in effect.
+acted on before expiry" (references/performance.md): final outcome recorded date (complete,
+extend, separate or promotional return) on or before the end date in effect.
 
 ### RPT-02 — Workers with expected end dates
 

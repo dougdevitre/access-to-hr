@@ -314,13 +314,14 @@ that stays with HR (the rule source, what happens if the end date passes with no
 extension rule, the retaliation-timing and accommodation checks reused from the PIP pre-start
 checklist, and the separation route to HR leadership, the county counselor and the checklists
 in references/offboarding-separation.md). Part 2 is the filed outcome record: probation type,
-start and end dates, the rule source, one outcome checked by the decision maker (complete,
-extend only if the rule allows it, refer to HR, or separate during probation), a promotional
-section for return to the former position or class under the rules, the reason, and dated
+start and end dates, the rule source, one final outcome checked by the decision maker
+(complete, extend only if the rule allows it, separate during probation or, for a promotional
+probation, return to the former position or class under the rules), an interim referral to HR
+with its own date, the reason, and dated
 signatures by the manager, HR and the appointing authority where required. **It records the
 decision of the manager and HR, never a recommendation:** the template and the skill never say
 whether someone should pass, be extended or be separated. Probation length, the reminder window,
-extension rules and return rights are placeholders from the county's rules. Its outcome recorded
+extension rules and return rights are placeholders from the county's rules. Its final outcome recorded
 date measures the KPI "Probation end dates acted on before expiry". It describes no protected
 activity, accommodation or leave request or medical detail, states no legal figure or citation,
 carries the counsel-review line even though it is routine, and is filed as General HR.

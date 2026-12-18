@@ -71,7 +71,8 @@ system, the MOU or county policy. The skill states no default for any of them.
      example in a process started by the hire or the promotion), due on a date counted back
      from the end date, with the HR Partner role as the next step or reviewer.
    Either way, notifications and steps go to roles, not named people, so the reminder survives
-   turnover (references/system-administration.md, "Business Process Configuration"). Step
+   turnover, with delegation set for approvers on leave (references/system-administration.md,
+   "Business Process Configuration"). Step
    types, alert names and condition rules differ by tenant
    `[CHECK LOCALLY: the notification, alert or business process step the tenant uses for the probation end-date reminder, and the reminder window from policy or MOU]`.
    Test it in the sandbox the way the onboarding reminders are tested: set the sandbox date
@@ -97,6 +98,7 @@ skill: the skill never says whether someone should pass, be extended or be separ
 | Extend | Only if the rule allows it: the rule cited, the new end date, a written reason, who approved it and how the employee was informed as the rule requires |
 | Refer to HR | A concern raised before the end date, with facts and dates; an interim step, so a final outcome is still recorded before the end date |
 | Separate during probation | Routed to HR leadership and the county counselor before any decision, decided by the appointing authority, then carried out with the involuntary separation checklist in references/offboarding-separation.md |
+| Return to former position or class (promotional only) | Only as the rules provide: the rule cited, the former position or class, pay per references/compensation.md, decided by the role the rules name |
 
 Every outcome carries the probation type, start and end dates, the rule source (civil service
 rule, merit rule, MOU article or policy section), the reason written before the end date, and
@@ -112,8 +114,9 @@ when.
 
 A promoted employee serves probation in the new class where the rules provide it. If it is not
 completed, whether the employee returns to the former position or class, and at what pay, is set
-by the rules (references/compensation.md, "Promotional probation"); the outcome record has a
-promotional section for the former position or class and the rule that applies. Sworn staff:
+by the rules (references/compensation.md, "Promotional probation"); the outcome record lists
+return to the former position or class, under the rule that applies, as one of its final
+outcomes. Sworn staff:
 probation and training follow department rules (references/public-safety-hr.md). **Missouri:**
 whether the deputy sheriff dismissal hearing applies to a deputy in probationary status is set
 out in references/public-safety-hr.md, "Missouri Deputy Sheriff Dismissal Hearing"; ask the
@@ -305,7 +308,7 @@ references/records-management.md.
 |---|---|---|
 | Review completion by deadline | >95% | Workday review cycle report |
 | Employees with current-year goals | >90% | Workday goals report |
-| Probation end dates acted on before expiry | 100% | Probation report (`RPT-01`): probations whose end date in effect fell in the period with an outcome of complete, extend or separate recorded (outcome recorded date on the probation outcome record) on or before that end date, divided by all probations whose end date in effect fell in the period. A referral to HR alone does not count; an extension starts a new end date that is measured again |
+| Probation end dates acted on before expiry | 100% | Probation report (`RPT-01`): probations whose end date in effect fell in the period with a final outcome of complete, extend, separate or (promotional) return to the former position or class recorded (final outcome recorded date on the probation outcome record) on or before that end date, divided by all probations whose end date in effect fell in the period. A referral to HR alone does not count; an extension starts a new end date that is measured again |
 | PIPs with documented check-ins | 100% | HR case log (each check-in recorded in the check-in log of `templates/performance-improvement-plan.md`) |
 | Discipline overturned on appeal or grievance | Track; aim for 0 | Labor relations log or the restricted discipline log (above) |
 | Rating distribution by department | Review for outliers each cycle | Workday calibration report |

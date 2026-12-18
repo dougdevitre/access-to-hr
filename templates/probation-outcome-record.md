@@ -7,7 +7,7 @@
 
 | Field | Value |
 |---|---|
-| Purpose | The record of the decision at the end of a probation period, made before the end date: complete (permanent status), extend (only if the rule allows it), refer to HR (a concern raised before the end date) or separate during probation. It has an internal pre-decision checklist that stays with HR and a filed outcome record with the rule source, the reason and dated signatures. A promotional probation section covers return to the former position or class under the rules. Built from "Probationary Periods" in references/performance.md; the prompt to use it comes from `RPT-01` in references/report-catalog.md. |
+| Purpose | The record of the decision at the end of a probation period, made before the end date: complete (permanent status), extend (only if the rule allows it), refer to HR (an interim step for a concern raised before the end date), separate during probation or, for a promotional probation, return to the former position or class under the rules. It has an internal pre-decision checklist that stays with HR and a filed outcome record with the rule source, the reason and dated signatures. Built from "Probationary Periods" in references/performance.md; the prompt to use it comes from `RPT-01` in references/report-catalog.md. |
 | When to use | For every employee on initial or promotional probation, as soon as `RPT-01` or the end-date reminder shows the end date inside the county's reminder window, and in any case before the end date. Not a discipline notice, not a PIP and not a separation letter. The decision is made by the manager with HR (and the appointing authority where the rules require it); this template, and an AI tool, never recommend or decide whether someone passes, is extended or is separated. |
 | Who signs | Manager, HR Partner, and the appointing authority where civil service rules, the merit system, the MOU or county policy require it |
 | Category | routine |
@@ -73,7 +73,9 @@ Date reviewed with HR: [DATE]
         (variant B of the acknowledgment).
   - [ ] A religious belief or practice affects the work: pause and route it as a religious
         accommodation request (variant C; no medical questions).
-  Write no diagnosis, condition or medical detail on any part of this record.
+  An employee may use "plain English" and need not mention the ADA or use the phrase
+  "reasonable accommodation". Write no diagnosis, condition or medical detail on any part
+  of this record.
 
 4. The record so far
   - [ ] Expectations for the probation period were given to the employee: [DATE OR "NOT RECORDED"]
@@ -82,6 +84,10 @@ Date reviewed with HR: [DATE]
         templates/performance-improvement-plan.md)
 
 5. If separation during probation is being considered
+  - [ ] Represented employee: follow the MOU's notice, timeline and grievance steps. If the
+        employee asks for a representative at a meeting, pause and ask HR. Whether one
+        may attend is set by the MOU, county policy or Missouri law, not by this form
+        (references/labor-relations.md, Weingarten card).
   - [ ] Routed to HR leadership and the county counselor before any decision
   - [ ] Civil service rules, the merit system and the MOU checked for any notice, reasons,
         hearing or appeal step that applies during probation
@@ -93,8 +99,8 @@ Decision to be made by: [DECISION MAKER ROLE], with [HR LEADERSHIP ROLE], on or 
 
 ### Part 2 — Probation outcome record (filed)
 
-The decision maker checks one outcome and writes the reason. The skill never checks a box or
-writes the reason. Protected activity, accommodation or leave requests and medical information
+The decision maker checks one final outcome (and, if used, the interim referral to HR) and
+writes the reason. The skill never checks a box or writes the reason. Protected activity, accommodation or leave requests and medical information
 are not described here: if one came up, the one box below records only that HR was told and when.
 
 ```letter
@@ -112,25 +118,28 @@ Probation start date: [START DATE]
 Probation end date: [END DATE]
 Rule source: [CIVIL SERVICE RULE, MERIT RULE, MOU ARTICLE OR POLICY SECTION]
 
-Outcome recorded by the decision maker (check one):
+Final outcome recorded by the decision maker (check one; a referral to HR below may also be
+checked, with its own date):
   - [ ] Probation completed. Permanent status in [POSITION TITLE OR CLASS] effective [DATE].
   - [ ] Probation extended. Allowed by: [RULE OR MOU ARTICLE THAT ALLOWS THE EXTENSION].
         New end date: [NEW END DATE]. Written reason: [REASON].
         Employee informed as the rule requires: [HOW], on [DATE], by [ROLE].
         Approved by: [ROLE OR ROLES THE RULE REQUIRES].
-  - [ ] Referred to HR before the end date. Concern: [WORK-RELATED CONCERN, FACTS AND DATES].
-        Referred on [DATE] to [HR PARTNER ROLE]. A final outcome is still recorded on this
-        form on or before [END DATE].
   - [ ] Separation during probation. Decided by [APPOINTING AUTHORITY ROLE] with
         [HR LEADERSHIP ROLE] after county counselor review on [DATE]. Reason: [REASON].
         Carried out under the separation checklist in references/offboarding-separation.md.
+  - [ ] Promotional probation not completed: return to [FORMER POSITION OR CLASS] under
+        [RULE OR MOU ARTICLE], effective [DATE], at pay set by [PAY RULE]; or, where HR and
+        the county counselor confirm the rule gives no return right, the next step under
+        [RULE OR MOU ARTICLE]. Decided by [DECISION MAKER ROLE].
+
+Interim (not a final outcome):
+  - [ ] Referred to HR before the end date. Concern: [WORK-RELATED CONCERN, FACTS AND DATES].
+        Referred on [DATE] to [HR PARTNER ROLE]. A final outcome is still recorded on this
+        form on or before [END DATE].
 
 Promotional probation only:
   Former position or class: [FORMER POSITION TITLE OR CLASS]
-  - [ ] Not completed: return to [FORMER POSITION OR CLASS] under [RULE OR MOU ARTICLE],
-        effective [DATE], at pay set by [PAY RULE]. Decided by [DECISION MAKER ROLE].
-  - [ ] The rule gives no return right to a former position or class: HR and the county
-        counselor have confirmed the next step under [RULE OR MOU ARTICLE].
 
 Reason
 Write the facts that support the outcome: work results, expectations and dated examples, tied
@@ -148,13 +157,13 @@ Signatures (each dated on or before the probation end date)
 Manager: [SIGNATURE]   Date: [DATE]
 HR Partner: [SIGNATURE]   Date: [DATE]
 Appointing authority, where the rules require: [SIGNATURE]   Date: [DATE]
-Outcome recorded date: [DATE]
+Final outcome recorded date (complete, extend, separate or promotional return): [DATE]
 ```
 
 ## Notes for HR
 
 - **Decision belongs to leadership.** Whether an employee completes probation, is extended,
-  is referred or is separated is decided by the manager with HR, and by the appointing
+  is referred, is separated or returns to a former position or class is decided by the manager with HR, and by the appointing
   authority where civil service rules, the merit system, the MOU or county policy require it,
   with HR leadership and the county counselor for any extension or separation that follows
   protected activity (SKILL.md, "Decision belongs to leadership"). The template gives structure
@@ -163,9 +172,10 @@ Outcome recorded date: [DATE]
   end date passes with no action (for example, whether permanent status follows automatically)
   and promotional return rights come from the county's rules.
   [CHECK LOCALLY: PROBATION LENGTH, EXTENSION RULE, WHAT HAPPENS AT AN UNACTED END DATE AND PROMOTIONAL RETURN RIGHTS IN THE CIVIL SERVICE RULES, MERIT SYSTEM, MOU OR COUNTY POLICY]
-- **Before the end date.** The outcome recorded date is what the performance KPI "Probation end
-  dates acted on before expiry" in references/performance.md measures: an outcome of complete,
-  extend or separate recorded on or before the end date in effect. A referral to HR is an interim
+- **Before the end date.** The final outcome recorded date is what the performance KPI "Probation
+  end dates acted on before expiry" in references/performance.md measures: an outcome of
+  complete, extend, separate or (promotional) return to the former position or class recorded on
+  or before the end date in effect. A referral to HR is an interim
   step; the row stays open on `RPT-01` until a final outcome is recorded. An extension sets a new
   end date that `RPT-01` tracks again.
 - **Promotional probation.** Return rights and pay on return come from the rules
