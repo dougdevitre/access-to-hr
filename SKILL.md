@@ -90,6 +90,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Emergency management and disaster HR | references/emergency-management-hr.md |
 | Vendor management and HR technology | references/vendor-hr-technology.md |
 | State law module: one file per state, required headings, how to add a state, what to do when no file exists | states/README.md |
+| Federal baseline for a county in a state with no states/ file, or a federal-only question: FLSA, FMLA, ADA/PWFA, Title VII/ADEA, COBRA, ACA, I-9, USERRA, EEOC timing (not complete) | references/federal-baseline.md |
 | Missouri law and rules (load for a Missouri county) | states/missouri.md |
 | Kansas law and rules (load for a Kansas county) | states/kansas.md |
 | Response format templates | references/response-templates.md |
@@ -158,8 +159,8 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
   MHRA, Sunshine Law, RSMo) labelled Missouri, and a Kansas county gets states/kansas.md (KPERS,
   KAAD, KORA, K.S.A.) with Missouri rules labelled **"Missouri only"**. If no file exists for
   the county's state, label Missouri and Kansas law and agencies as such and give the federal
-  rule (FLSA, FMLA, ADA, Title VII) plus "check your state's equivalent". Never hold back 911 or
-  988 while waiting for an answer.
+  rule (FLSA, FMLA, ADA, Title VII; references/federal-baseline.md) plus
+  "check your state's equivalent". Never hold back 911 or 988 while waiting for an answer.
 - **Sources and as-of dates:** only when the user asks for a source, citation or as-of date, load references/fact-index.md and give that fact's source URL and verified date ("as of"), with Missouri facts labelled Missouri.
 - **Language:** reply in the language the person writes in. In Spanish, if a crisis comes up,
   give 988 first: *"Llame al 988 y oprima 2, o envíe AYUDA al 988."*

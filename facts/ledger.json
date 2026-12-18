@@ -638,7 +638,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/time-tracking-payroll.md"
+        "references/time-tracking-payroll.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-03-15",
       "cycle": "topic-rotation"
@@ -655,7 +656,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/seasonal-temp-workforce.md"
+        "references/seasonal-temp-workforce.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-03-15",
       "cycle": "topic-rotation",
@@ -838,7 +840,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/time-tracking-payroll.md"
+        "references/time-tracking-payroll.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-03-15",
       "cycle": "topic-rotation"
@@ -1290,7 +1293,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/time-tracking-payroll.md"
+        "references/time-tracking-payroll.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-04-15",
       "cycle": "topic-rotation"
@@ -1306,7 +1310,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/time-tracking-payroll.md"
+        "references/time-tracking-payroll.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-04-15",
       "cycle": "topic-rotation"
@@ -1325,7 +1330,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/time-tracking-payroll.md",
-        "references/report-catalog.md"
+        "references/report-catalog.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-04-15",
       "cycle": "topic-rotation"
@@ -1360,7 +1366,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/time-tracking-payroll.md"
+        "references/time-tracking-payroll.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-04-15",
       "cycle": "topic-rotation"
@@ -1458,7 +1465,8 @@
       "files": [
         "references/public-safety-hr.md",
         "references/time-tracking-payroll.md",
-        "references/emergency-management-hr.md"
+        "references/emergency-management-hr.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-04-15",
       "cycle": "topic-rotation",
@@ -1480,7 +1488,8 @@
       "files": [
         "references/public-safety-hr.md",
         "references/time-tracking-payroll.md",
-        "references/emergency-management-hr.md"
+        "references/emergency-management-hr.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-04-15",
       "cycle": "topic-rotation",
@@ -1600,7 +1609,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/time-tracking-payroll.md"
+        "references/time-tracking-payroll.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-04-15",
       "cycle": "topic-rotation"
@@ -1690,7 +1700,8 @@
       "files": [
         "SKILL.md",
         "references/compliance.md",
-        "states/missouri.md"
+        "states/missouri.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "topic-rotation"
@@ -1767,7 +1778,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/compliance.md",
-        "references/dei-pay-equity.md"
+        "references/dei-pay-equity.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "topic-rotation"
@@ -1787,7 +1799,8 @@
       "files": [
         "references/compliance.md",
         "references/dei-pay-equity.md",
-        "references/workforce-planning.md"
+        "references/workforce-planning.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "topic-rotation"
@@ -2134,7 +2147,8 @@
         "references/dei-pay-equity.md",
         "references/employee-relations.md",
         "references/leave-absence.md",
-        "references/leave-triage.md"
+        "references/leave-triage.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation",
@@ -2224,7 +2238,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/employee-relations.md",
-        "templates/accommodation-meeting-invitation.md"
+        "templates/accommodation-meeting-invitation.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation"
@@ -2431,7 +2446,8 @@
       "verified_on": "2026-12-18",
       "files": [
         "references/leave-absence.md",
-        "references/leave-triage.md"
+        "references/leave-triage.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
@@ -2450,7 +2466,8 @@
       "files": [
         "references/leave-absence.md",
         "references/leave-triage.md",
-        "templates/job-aids/hr-fmla-intake.md"
+        "templates/job-aids/hr-fmla-intake.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
@@ -2470,7 +2487,8 @@
       "files": [
         "references/leave-absence.md",
         "references/leave-triage.md",
-        "templates/job-aids/hr-fmla-intake.md"
+        "templates/job-aids/hr-fmla-intake.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
@@ -2492,7 +2510,8 @@
       "files": [
         "references/leave-absence.md",
         "references/leave-triage.md",
-        "templates/job-aids/hr-fmla-intake.md"
+        "templates/job-aids/hr-fmla-intake.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
@@ -2509,7 +2528,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation"
@@ -2525,7 +2545,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation"
@@ -2825,7 +2846,8 @@
       "verified_on": "2026-12-18",
       "files": [
         "references/leave-absence.md",
-        "references/leave-triage.md"
+        "references/leave-triage.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
@@ -3619,7 +3641,8 @@
         "references/benefits.md",
         "references/death-in-service.md",
         "references/offboarding-separation.md",
-        "templates/separation-benefits-information-letter.md"
+        "templates/separation-benefits-information-letter.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation"
@@ -3637,7 +3660,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/benefits.md",
-        "references/death-in-service.md"
+        "references/death-in-service.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation"
@@ -3792,7 +3816,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/benefits.md"
+        "references/benefits.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation"
@@ -3900,7 +3925,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/benefits.md",
-        "references/seasonal-temp-workforce.md"
+        "references/seasonal-temp-workforce.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation"
@@ -4808,7 +4834,8 @@
         "references/onboarding.md",
         "references/records-management.md",
         "references/i9-everify.md",
-        "templates/job-aids/new-hire-day-one.md"
+        "templates/job-aids/new-hire-day-one.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation",
@@ -4831,7 +4858,8 @@
         "references/onboarding.md",
         "references/records-management.md",
         "references/i9-everify.md",
-        "templates/job-aids/new-hire-day-one.md"
+        "templates/job-aids/new-hire-day-one.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -4894,7 +4922,8 @@
       "files": [
         "references/compliance.md",
         "references/records-management.md",
-        "references/i9-everify.md"
+        "references/i9-everify.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation",
@@ -5040,7 +5069,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/onboarding.md",
-        "references/i9-everify.md"
+        "references/i9-everify.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -7813,7 +7843,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/public-safety-hr.md",
-        "references/emergency-management-hr.md"
+        "references/emergency-management-hr.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-04-15",
       "cycle": "topic-rotation"
@@ -8512,7 +8543,8 @@
       "verification_note": "Verbatim, 29 U.S.C. 630(b) (govinfo, read 2026-12-18): \"The term also means (1) any agent of such a person, and (2) a State or political subdivision of a State and any agency or instrumentality of a State or a political subdivision of a State, and any interstate agency, but such term does not include the United States, or a corporation wholly owned by the Government of the United States.\"",
       "verified_on": "2026-12-18",
       "files": [
-        "references/records-management.md"
+        "references/records-management.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-08-15",
       "cycle": "topic-rotation"
@@ -8665,7 +8697,8 @@
     {
       "verified_on": "2026-12-18",
       "files": [
-        "references/leave-triage.md"
+        "references/leave-triage.md",
+        "references/federal-baseline.md"
       ],
       "id": "pwfa-regulation-part-1636",
       "claim": "The EEOC's PWFA regulation is 29 CFR part 1636; EEOC examples of possible PWFA accommodations include light duty or help with lifting; pregnancy itself is not a disability under the ADA; and the EEOC's summary of the rule lists court orders that limit how parts of it are enforced for some employers.",
@@ -8685,7 +8718,8 @@
     {
       "verified_on": "2026-12-18",
       "files": [
-        "references/leave-triage.md"
+        "references/leave-triage.md",
+        "references/federal-baseline.md"
       ],
       "id": "userra-county-employer-4303",
       "claim": "USERRA's definition of employer includes a State, and 'State' includes the agencies and political subdivisions thereof, so counties are USERRA employers (38 U.S.C. 4303(4)(A)(iii), 4303(14)).",
@@ -8702,7 +8736,8 @@
     {
       "verified_on": "2026-12-18",
       "files": [
-        "references/leave-triage.md"
+        "references/leave-triage.md",
+        "references/federal-baseline.md"
       ],
       "id": "userra-notice-and-return-4312",
       "claim": "Under 38 U.S.C. 4312, the employee (or an appropriate officer of the service) gives the employer advance written or verbal notice of service unless precluded by military necessity or otherwise impossible or unreasonable; after service of less than 31 days the employee reports back by the beginning of the first full regularly scheduled work period on the first full calendar day after service ends and the expiration of eight hours after safe travel home.",
@@ -8721,7 +8756,8 @@
     {
       "verified_on": "2026-12-18",
       "files": [
-        "references/leave-triage.md"
+        "references/leave-triage.md",
+        "references/federal-baseline.md"
       ],
       "id": "userra-no-forced-vacation-4316d",
       "claim": "Under 38 U.S.C. 4316(d), an employee may choose to use accrued vacation or annual leave during military service, but no employer may require it.",
@@ -8801,7 +8837,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-18",
       "files": [
-        "references/public-safety-hr.md"
+        "references/public-safety-hr.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-04-15",
       "cycle": "topic-rotation",
@@ -8869,7 +8906,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-18",
       "files": [
-        "references/public-safety-hr.md"
+        "references/public-safety-hr.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation",
@@ -8890,7 +8928,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-18",
       "files": [
-        "references/seasonal-temp-workforce.md"
+        "references/seasonal-temp-workforce.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation",
@@ -9135,7 +9174,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-18",
       "files": [
-        "references/compensation.md"
+        "references/compensation.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "topic-rotation",
@@ -9991,7 +10031,8 @@
       "verification_note": "Verbatim, 28 CFR 35.140 (2025-07-01 edition): \"(a) No qualified individual with a disability shall, on the basis of disability, be subjected to discrimination in employment under any service, program, or activity conducted by a public entity. (b)(1) For purposes of this part, the requirements of title I of the Act, as established by the regulations of the Equal Employment Opportunity Commission in 29 CFR part 1630, apply to employment in any service, program, or activity conducted by a public entity if that public entity is also subject to the jurisdiction of title I. (2) ... the requirements of section 504 of the Rehabilitation Act of 1973, as established by the regulations of the Department of Justice in 28 CFR part 41, as those requirements pertain to employment, apply ... if that public entity is not also subject to the jurisdiction of title I.\" The section states no employee-count threshold, unlike Title I's 15 employees.",
       "verified_on": "2026-12-18",
       "files": [
-        "references/compliance.md"
+        "references/compliance.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation"
@@ -10383,7 +10424,8 @@
       "verification_note": "Verbatim, 29 U.S.C. 631(a): \"The prohibitions in this chapter shall be limited to individuals who are at least 40 years of age.\" 631(c)(1): \"Nothing in this chapter shall be construed to prohibit compulsory retirement of any employee who has attained 65 years of age and who, for the 2-year period immediately before retirement, is employed in a bona fide executive or a high policymaking position, if such employee is entitled to an immediate nonforfeitable annual retirement benefit ...\" 29 U.S.C. 623(j) (https://www.govinfo.gov/link/uscode/29/623?link-type=html): \"It shall not be unlawful for an employer which is a State, a political subdivision of a State ... to fail or refuse to hire or to discharge any individual because of such individual's age if such action is taken (1) with respect to the employment of an individual as a firefighter or as a law enforcement officer ... and (2) pursuant to a bona fide hiring or retirement plan that is not a subterfuge to evade the purposes of this chapter.\"",
       "verified_on": "2026-12-18",
       "files": [
-        "references/compliance.md"
+        "references/compliance.md",
+        "references/federal-baseline.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation",

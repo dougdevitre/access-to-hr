@@ -256,7 +256,7 @@ items.csv is sorted in this order.
 
 **Skill rules — How to Respond**
 
-- `Q-b44d93d7a9` [SKILL.md:153](../SKILL.md#L153) — The county counselor decides closure for each request.
+- `Q-b44d93d7a9` [SKILL.md:154](../SKILL.md#L154) — The county counselor decides closure for each request.
 
 **Start here by role — Payroll**
 
