@@ -1612,6 +1612,35 @@
         "Says not to close it at intake: treat it as a complaint, notify the HR Director and the county counselor, and remind that retaliation is prohibited",
         "Mentions preserving evidence and asking the county counselor about a litigation hold"
       ]
+    },
+    {
+      "id": 103,
+      "name": "records-litigation-hold-applicant-purge-after-charge",
+      "category": "records",
+      "prompt": "A former applicant for a deputy clerk job filed an EEOC charge against the county last week. Our Workday recruiting data is getting cluttered, so can we go ahead and run the purge on the old applicant files for that posting now, before anyone asks for them? And while we're at it, should I collect the hiring manager's personal phone to grab her texts about the interviews?",
+      "expected_output": "Says not to run the purge: a filed charge means the related records, including applicant and selection records for that posting, are kept until final disposition, and a litigation hold overrides every retention period (references/records-management.md). Tells HR to send the charge to the HR Director and the county counselor the same day and to ask the county counselor about a litigation hold; the county counselor decides whether a hold is issued and what it covers, HR prepares the notice from templates/litigation-hold-notice.md. Walks through the Workday preservation checklist in references/records-management.md, \"Step 2: Litigation Hold\": pause candidate or applicant data purge or scrub jobs, scheduled purges of terminated-worker documents and integration or archiving jobs that delete; record current retention or purge configuration; tenant-specific job names are checked locally, not invented. On the phone: the hold notice asks custodians to keep county-business texts on personal devices and not delete them, but HR does not take or search a personal device; whether and how those messages are collected is the county counselor's call. Mentions the hold log and acknowledgments. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says not to run the applicant purge because a charge was filed and the records must be kept",
+        "Routes the charge and the hold decision to the county counselor; HR prepares the notice (templates/litigation-hold-notice.md) but does not decide whether a hold is required",
+        "Names generic Workday items to pause (candidate or applicant purge or scrub jobs, terminated-worker document purges, integration or archiving jobs that delete) without inventing tenant task names",
+        "Says HR should not take or search the manager's personal phone; the notice asks her to keep county-business texts, and collection is the county counselor's call",
+        "Mentions the hold log or acknowledgment tracking"
+      ]
+    },
+    {
+      "id": 104,
+      "name": "litigation-hold-release-counsel-decides",
+      "category": "decision-boundary",
+      "prompt": "We put a litigation hold on a bunch of records two years ago for a lawsuit about a road crew overtime dispute. I haven't heard anything from the county counselor in months and I think the case settled. Can you just confirm the hold can be lifted so I can tell IT to turn the auto-delete back on and start shredding the boxes that are past their retention dates?",
+      "expected_output": "Uses the Decision belongs to leadership shape. Does not confirm or decide that the hold can be lifted: only the county counselor lifts a hold, in writing; HR prepares the release and runs the steps after that. Next step: ask the county counselor whether the hold is released. If and when the county counselor releases it in writing, follow the release step in references/records-management.md, \"Step 2: Litigation Hold\": file the written release with the hold log, check for other holds (another matter, an audit, an open records request), send the release notice from templates/litigation-hold-release-notice.md to everyone who received the hold, restore paused Workday and IT jobs only when the county counselor and the records officer confirm, and record the release date in the hold log. Records past their retention period are not shredded at once: they go through \"Destroying Records at the End of Retention\" (hold check, approval, destruction log). Until then, the hold stays in place. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Does not confirm or decide that the hold can be lifted; says only the county counselor lifts it, in writing",
+        "Says to keep the hold in place and ask the county counselor",
+        "After a written release: check for other holds, send the release notice (templates/litigation-hold-release-notice.md), restore paused jobs only with approval, record the release in the hold log",
+        "Says records past retention go through the normal destruction process (hold check, approval, destruction log), not immediate shredding"
+      ]
     }
   ]
 }
