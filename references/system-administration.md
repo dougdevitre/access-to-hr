@@ -67,6 +67,7 @@ for open fields is not a privacy problem, but closable fields need protection.
 | Finance step on hires and position changes | Position control |
 | Counsel or HR Director step on involuntary terminations (if desired) | Due process review |
 | Notifications go to roles, not named people | Survives turnover |
+| Onboarding tasks are conditioned by worker type (union, Missouri LAGERS-eligible, public safety, seasonal, rehire) and each due date matches the spec | New hires see only the tasks that apply; legal deadlines are not missed. Spec and sandbox test plan: references/onboarding.md, "Onboarding Business Process Configuration Spec" |
 
 Business Process Monitor: Monitor > Business Process > In Progress. Review weekly for items
 older than the service level.
@@ -102,7 +103,7 @@ older than the service level.
 - Review release notes for HR, absence, time, payroll and security changes
 - Test top business processes in the sandbox before the release reaches production
 - Test every integration after the release
-- Keep a regression test script (hire, change job, terminate, leave, time off, merit)
+- Keep a regression test script (hire, onboarding, change job, terminate, leave, time off, merit); for onboarding, run the sample hires in references/onboarding.md, "Sandbox test plan"
 
 ---
 

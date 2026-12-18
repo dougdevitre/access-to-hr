@@ -5353,9 +5353,10 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.020",
       "jurisdiction": "MO",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
-        "references/public-safety-hr.md"
+        "references/public-safety-hr.md",
+        "references/onboarding.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -5418,13 +5419,15 @@
       "match": [
         "report suspected 590.080 misconduct (RSMo 590.070)",
         "Missouri POST within 30 days of any commissioning and any separation (stating circumstances), and must",
-        "Reporting: the agency's chief executive officer (e.g., sheriff), typically with HR support, must notify"
+        "Reporting: the agency's chief executive officer (e.g., sheriff), typically with HR support, must notify",
+        "The chief executive officer must notify Missouri POST within 30 days after commissioning any peace officer (RSMo 590.070.1)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=590.070",
       "jurisdiction": "MO",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
-        "references/public-safety-hr.md"
+        "references/public-safety-hr.md",
+        "references/onboarding.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -7634,9 +7637,10 @@
       ],
       "source": "https://www.molagers.org/employers/quick-guide-to-lagers-reporting/",
       "jurisdiction": "MO",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
-        "references/lagers-reporting-retirement.md"
+        "references/lagers-reporting-retirement.md",
+        "references/onboarding.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation",

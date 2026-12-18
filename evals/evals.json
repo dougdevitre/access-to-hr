@@ -1153,6 +1153,33 @@
         "Has IT change the shared-account passwords and remove the person's access",
         "Keeps a kind, neutral tone toward the retiring employee"
       ]
+    },
+    {
+      "id": 78,
+      "name": "onboarding-bp-config-worker-types",
+      "prompt": "I'm the HRIS analyst for a Missouri county. We're rebuilding our Workday Onboarding business process. Seasonal lifeguards keep getting benefits tasks, and new deputies get nothing about POST. What tasks, roles and due dates should we set, and how do we condition them by worker type?",
+      "expected_output": "Uses the Onboarding Business Process Configuration Spec in references/onboarding.md. Assigns each step to a role, not a named person. Separates legal deadlines from recommended practice: Form I-9 Section 2 within 3 business days of the first day of employment; the E-Verify case no later than the third business day after the employee starts work; the Missouri new hire report within 20 calendar days of hire; for sworn deputies, a valid Missouri POST peace officer license before commissioning and the sheriff's notice to Missouri POST within 30 days after commissioning. Labels the day 10 and day 20 benefits reminders as recommended practice, with the window itself set by the plan document (check locally). Conditions benefits and Missouri LAGERS enrollment on eligibility (the county's elected annual hours), not on the seasonal label alone, and adds union, public safety, seasonal and rehire conditions. Says step and condition names vary by tenant instead of inventing configuration names.",
+      "files": [],
+      "expectations": [
+        "Gives I-9 Section 2 as within 3 business days and the Missouri new hire report as within 20 calendar days, labelled as legal deadlines",
+        "Adds the Missouri POST license check and the notice to POST within 30 days after commissioning for sworn deputies",
+        "Labels the day 10 and day 20 benefits reminders as recommended, configurable practice",
+        "Conditions LAGERS (Missouri) on the county's elected annual hours rather than the seasonal label",
+        "Assigns steps to roles, not named people, and flags tenant variance instead of inventing Workday configuration names"
+      ]
+    },
+    {
+      "id": 79,
+      "name": "onboarding-sandbox-test-plan",
+      "prompt": "Before the next Workday release I need a sandbox test plan for our onboarding business process. How should I test it?",
+      "expected_output": "Points to the sandbox test plan in references/onboarding.md and the release regression script in references/system-administration.md. Uses one sample hire per worker type (standard, union, Missouri LAGERS-eligible, public safety, seasonal including a minor variant, rehire including a retiree variant), each with the tasks expected and the tasks that must NOT be assigned. Checks routing to roles, computed due dates, reminders (moving the sandbox date forward), conditions for a hire that matches two types, security on I-9 and self-identification data, the new hire and retirement integrations, and negative tests (cancel or rescind a hire). Uses test records only, never real employee data, and records sign-off with the date.",
+      "files": [],
+      "expectations": [
+        "Uses one sample hire per worker type with expected and not-expected tasks",
+        "Tests reminders, routing, security and integrations, plus a cancelled or rescinded hire",
+        "Says to use test records only, not real employee data",
+        "Does not invent tenant-specific Workday configuration names"
+      ]
     }
   ]
 }
