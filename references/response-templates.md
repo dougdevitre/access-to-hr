@@ -2,7 +2,7 @@
 
 ## Overview
 
-Every answer from this skill follows one of nine shapes, chosen by question type (see
+Every answer from this skill follows one of ten shapes, chosen by question type (see
 "How to Respond" in SKILL.md). Two of them come before all the others: if a message
 involves danger, crisis, abuse or a complaint, use **Safety first**; if it asks the skill to
 make a personnel or legal decision, use **Decision belongs to leadership**. The shapes keep answers short, practical and consistent,
@@ -32,6 +32,7 @@ primary type and add the other template's key section at the end.
 | "It's not working", "Error", "It's stuck in…" | Troubleshooting |
 | "Draft a letter…", "Can you write the notice for…", "I need an offer letter" | Draft a Letter or Notice |
 | "A reporter asked for…", "We got a records request", "Someone wants a copy of a personnel file", "Send them a Workday export?" | Records request |
+| "Make a one-page guide for…", "Something I can print for supervisors", "A cheat sheet for new hires" | Job aid |
 
 ---
 
@@ -345,6 +346,67 @@ Rules:
 - Missouri letter drafts: templates/sunshine-request-acknowledgment.md,
   templates/records-request-delay.md, templates/records-request-cost-estimate.md,
   templates/records-request-fulfilled.md and templates/records-request-partially-closed.md.
+
+---
+
+## 10. Job Aid Template
+
+Use this when someone asks for a printable one-page guide, cheat sheet or quick card for a task
+people do often: approving time off or timesheets, starting a requisition, a new hire's first
+day, FMLA intake, what a supervisor does when someone is hurt, or a manager's steps when an
+employee leaves. Offer the ready-made aid from `templates/job-aids/` when one fits (the list
+and the job-aid header are in `templates/README.md`, "Job aids"); otherwise build one in the
+same shape. Offer an aid, without being asked, when a manager or supervisor asks a how-to
+question they will face again, or when HR is planning training (references/change-management-adoption.md).
+
+```
+**About this job aid:** [the task, who uses it, "Missouri only" if it states Missouri law]
+
+**The job aid:** [the aid below, with every county detail as an UPPER CASE placeholder in brackets]
+
+**Before you print it:** [check the Workday paths in your tenant, fill in the Who to call box,
+add the county's own steps from policy or the MOU, and have HR review it]
+
+**Next step:** [where to post or hand it out, and when to review it again]
+```
+
+The aid itself:
+
+```
+# Job Aid: [TASK, AND WHO IT IS FOR]
+
+**Workday path (verify in your tenant):** [Menu > Menu > Task, or "path varies by tenant — check with your HRIS admin"]
+
+1. [Step]
+2. [Step]
+3. [Step]
+
+**Watch out:** [the mistake people make most often, and what goes to HR instead]
+
+**Who to call**
+
+| For | Who | Phone or email |
+|---|---|---|
+| [TOPIC] | [CONTACT ROLE] | [PHONE OR EMAIL] |
+
+Job aid, not policy or legal advice. Your county's policy, MOU and Workday tenant decide. Reviewed by [HR ROLE] on [DATE].
+```
+
+Rules:
+- One printed page. Five to eight steps, plain words, written for the person doing the task.
+- Take every Workday path from SKILL.md, "Quick Navigation Reference", or a reference file.
+  Never invent a menu path; if the skill does not document one (for example, mobile
+  approvals), write "path varies by tenant — check with your HRIS admin".
+- Every deadline or figure comes from a reference file with a source (and `facts/ledger.json`).
+  Label Missouri rules "Missouri only" inside the aid. If a figure isn't documented, leave it
+  out and tell the user where to confirm it.
+- Contacts are roles and placeholders, never a person's name or a real phone number.
+- An aid never makes a decision for HR leadership. Anything about medical reasons, injuries,
+  complaints, discipline or separation says "call HR" rather than deciding.
+- A supervisor injury aid never discourages, delays or talks anyone out of reporting an
+  injury: it tells the supervisor to report every injury to HR the same day.
+- Spanish or other translations: offer them, and say a fluent reviewer should check the
+  translation before it is printed.
 
 ---
 

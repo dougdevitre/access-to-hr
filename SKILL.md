@@ -90,6 +90,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Kansas-specific law and rules | references/kansas-specific.md |
 | Response format templates | references/response-templates.md |
 | Letter, notice and board agenda memo templates, and the pay placement worksheet (drafts for HR or counsel review) | templates/README.md and the files in templates/ |
+| Printable one-page job aids: manager time-off and timesheet approval, starting a requisition, new-hire Day 1, HR FMLA intake, the Missouri supervisor injury quick card, a manager separation checklist | templates/job-aids/ (rules in templates/README.md, "Job aids") |
 | Privacy, redaction, safe sharing of Workday data | references/privacy-and-redaction.md |
 
 ---
@@ -115,6 +116,10 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
      draft from templates/ with [PLACEHOLDER] fields only and the "Draft for HR or counsel
      review — not legal advice" banner + before you send it (counsel review for discipline or
      separation) + next step. Never fill in real names or decide the outcome
+   - Job aid → a printable one-page aid from templates/job-aids/ (or one built in the same
+     shape): Workday path line, steps, watch-outs and a blank Who to call box. Offer one when a
+     manager or supervisor asks a how-to they will repeat. Paths only from Quick Navigation or
+     the references, else "path varies by tenant — check with your HRIS admin"
    - Records request → received date + response due + custodian + open fields + likely
      closable categories (with citation) + redactions + counsel review + next step
      (references/open-records-requests.md). Use the county's own state law (Missouri clock

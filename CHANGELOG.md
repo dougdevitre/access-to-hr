@@ -32,6 +32,116 @@ narrow exceptions (29 U.S.C. 631, 623(j)); Missouri group continuation (RSMo 376
 reaching self-insured county plans; LAGERS treatment of military-leave pay; and the exact
 RSMo 105.270.1 wording. 29 new ledger facts (584 total) and 19 new eval cases.
 
+### Onboarding business process spec: review fixes (backlog #51)
+- **Rehired retiree check (row 18):** now due before the rehire offer, matching
+  references/lagers-reporting-retirement.md, with a reminder before Day 0 if not recorded.
+- **Worker-type conditions and test plan:** the standard hire no longer gets the **Missouri**
+  LAGERS rows 10 and 11 unless the position is covered; seasonal hires keep required training
+  and self-identification (rows 13 and 14); the "Expect NOT assigned" lists are consistent.
+- **Commissioning-based dates (rows 19 and 20):** the **Missouri** POST commissioning notice and
+  license check count from the commissioning date, not Day 0, with a `[CHECK LOCALLY]` for the
+  tenant field; test-plan check 2 says so. Row 7 notes the new hire report clock can start
+  before Day 0.
+- **Hedges and wording:** the **Missouri** minor work certificate row uses the "apply the
+  stricter rule" hedge from references/seasonal-temp-workforce.md; row 21 limits "legal" to
+  fingerprints and Rap Back; row 10 notes the governing-body choice; row 11 quotes the LAGERS
+  contribution-start rule; the IT reminder (row 23) now fires before its due date.
+- **Ledger:** verified_on moved to 2026-12-18 for mo-post-reporting, mo-post-license-required
+  and lagers-enrollment-contribution-start after re-reading the sources.
+
+### Onboarding business process spec and test plan (backlog #51)
+- **Configuration spec (onboarding.md, new section):** a table for the Onboarding business
+  process with each task, the assigned role, the due-date offset from the first day of work,
+  reminders and the worker types it applies to. Legal rows quote their rule from the fact
+  ledger (Form I-9 Sections 1 and 2, E-Verify, the Missouri new hire report, notices at hire,
+  the Missouri POST license and the notice to Missouri POST within 30 days after commissioning
+  under RSMo 590.070.1). Practice rows, including the day 10 and day 20 benefits reminders, are
+  labelled recommended and configurable. Missouri LAGERS enrollment is conditioned on the
+  county's elected annual hours; union terms, the benefits window and step names are marked
+  check locally because they vary by MOU, plan and tenant.
+- **Conditions by worker type:** union, Missouri LAGERS-eligible, public safety, seasonal
+  (including minors) and rehire (including rehired LAGERS retirees), with the rule that
+  conditions add tasks so a hire that matches two types gets both sets.
+- **Sandbox test plan:** one sample hire per worker type, with tasks expected and not
+  expected, and checks for routing, due dates, reminders, security, integrations, cancelled
+  and rescinded hires, and sign-off.
+- **system-administration.md:** the business process checklist and release regression script
+  now point to the onboarding spec and test plan.
+- **Evals:** two new cases (78, 79) for the configuration spec and the test plan.
+
+### Job aids: review fixes (backlog #56)
+- **First day (Form I-9):** the Day 1 aid now says HR examines documents within 3 business
+  days of the first day of employment, or on the first day if the job lasts less than 3
+  business days (one-day election workers, for example), and no longer says "see the
+  originals", which conflicted with the remote alternative procedure.
+- **Separation checklist:** managers hand over open work and files but never collect anyone's
+  passwords; IT changes shared-account passwords, and access ends right away for criminal
+  justice systems. Notes for HR point to the Missouri peace officer departure notice.
+- **Missouri injury card:** a county that self-insures without a TPA files the Division report
+  itself (RSMo 287.380.1, re-read on revisor.mo.gov; both ledger facts now record that date).
+- **FMLA intake:** the 1,250 hours are counted in the 12 months before the leave starts, and
+  the rights and responsibilities notice is shown as part of WH-381.
+- **Checks:** the job-aid path lint matches whole documented paths only (no truncated pieces)
+  and flags menu paths in the printed aid that are not in backticks. Evals 76–77 cover the
+  short-job I-9 rule and shared-account passwords.
+
+### Printable job aids (backlog #56)
+New `templates/job-aids/` folder with seven printable one-page job aids: manager time-off
+approval and timesheet approval (desktop and mobile), starting a job requisition, a new hire's
+first day, an HR FMLA intake checklist, a Missouri supervisor injury quick card and a manager
+separation checklist.
+- **Job-aid header:** templates/README.md, "Job aids", documents a job-aid variant of the
+  standard header (Purpose, Who uses it, Workday path, Missouri only, Ledger facts) and a
+  `## Job aid` section that prints on its own: a "Workday path (verify in your tenant)" line,
+  a blank Who to call box of role placeholders, and a closing note with a review date.
+- **No invented paths:** every Workday path comes from SKILL.md Quick Navigation or a reference
+  file. Where none is documented (mobile approvals, onboarding tasks, the injury report), the
+  aid says "path varies by tenant — check with your HRIS admin".
+- **Supervisor injury card (Missouri):** safety first, same-day report to HR for every injury,
+  scene and witness steps, and a "never discourage reporting" box. The Missouri reporting rule
+  (report to the carrier or TPA within 5 days; the Division report within 30 days after
+  knowledge, RSMo 287.380.1) comes from existing ledger facts, re-read on revisor.mo.gov.
+- **FMLA intake and Day 1 aids** reuse the existing FMLA eligibility, notice and certification
+  facts and the Form I-9 Section 1 and Section 2 facts; each fact now lists the aid.
+- **Job Aid answer shape:** references/response-templates.md adds a tenth shape, and SKILL.md
+  step 3 tells the skill when to offer an aid. references/change-management-adoption.md points
+  to the set.
+- **Checks:** scripts/test/templates.test.mjs lints every job aid (header, path line,
+  documented paths only, Who to call box, markers, ledger figures, Missouri labels, one page)
+  and fails if templates/ gains another subfolder. check-mo-labels.mjs and scan-unledgered.mjs
+  now read templates/job-aids/, and the zip build test checks the aids are packaged.
+- **Evals:** 73–75 (with matching cases.json entries) cover the injury card, the time-off aid
+  with an undocumented mobile path, and the FMLA intake checklist.
+
+### Jurisdiction on every fact (backlog #76)
+- Every fact in `facts/ledger.json` now has a `jurisdiction`, right after `source`: `US`, `MO`
+  or `practice`. The allowed values, and the rule for choosing each, are in the ledger's new
+  top-level `jurisdictions` object, next to `cycles`. Backfilled from the source host, then
+  checked claim by claim: 279 `MO`, 262 `US`, 14 `practice` (555 facts, including the 28 from the
+  second Missouri answer audit). 18 facts differ from their host's
+  default (for example `mo-no-osha-state-plan` is sourced on osha.gov but states a Missouri
+  fact, and the 988 Lifeline facts are `US` because federal law sets the number; the county
+  policy on EEO-4 observation, the common 12/90/12 ACA look-back setup and the 6-year COBRA
+  notice retention are `practice` because they are recommendations, not a federal rule).
+- `scripts/check-facts.mjs` fails on a fact with no `jurisdiction` or one the ledger does not
+  define, and on a `jurisdictions` object that is empty, not an object, or has a key without an
+  `about`. Like `cycles`, the rule applies only when the ledger defines `jurisdictions`, so the
+  shared script can be synced into a sibling repo before that repo backfills the field; this
+  repo's tests assert that its ledger defines them. Unit tests cover missing, unknown and
+  valid values and the opt-in.
+- New `scripts/test/mo-fact-labels.test.mjs`: every match string of an `MO` fact must sit on a
+  line that `check-mo-labels.mjs` counts as labelled Missouri (same line or paragraph, table
+  row or header, or a heading above). It reuses the lint's logic through the new
+  `labelledLines` export. Two `MO` facts had match strings that also hit federal text, so
+  they now anchor on Missouri wording: `sunshine-3-business-day-response` drops the generic
+  "within 3 business days" (which also matched Form I-9 deadlines) for the Missouri Sunshine KPI
+  row, and `mhra-180-day-filing` drops the federal EEOC charge row (still anchored by the US fact
+  `eeoc-charge-180-300-days`). The test can list a known exception, with a reason and the
+  source lines it covers, but the list is empty.
+- Two lines now say Missouri: the Sunshine KPI row in compliance.md and the Form I-9 note
+  under Missouri electronic records in records-management.md.
+- CONTRIBUTING.md rule 11 documents the field and the rule for choosing a value.
+
 ### Missouri answer audit, round 2
 22 more Missouri county HR questions (Q23–Q44) were run the same way as round 1: answered from
 the skill alone, then each answer was checked against primary sources (revisor.mo.gov, including

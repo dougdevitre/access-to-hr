@@ -5,7 +5,7 @@
 // finds the legal-looking numbers the skill states and the ledger does not
 // know about, so a new deadline, dollar figure, citation or phone number
 // cannot slip in unverified. It extracts these tokens from SKILL.md,
-// references/*.md and templates/*.md:
+// references/*.md, templates/*.md and templates/job-aids/*.md:
 //   - dollar amounts: $1,234  $24,500  $7.25  $1.2 million
 //   - deadlines: "N calendar days", "N business days", "N working days",
 //     "N days", and "N hours|weeks|months|years" after "within", "at least",

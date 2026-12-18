@@ -6,7 +6,8 @@
 // law, so CONTRIBUTING.md makes "label Missouri law" a ground rule. This script
 // enforces it (exit 1 on any hit).
 //
-// It flags a line in SKILL.md, references/*.md or templates/*.md that mentions a
+// It flags a line in SKILL.md, references/*.md, templates/*.md or
+// templates/job-aids/*.md that mentions a
 // Missouri-only term:
 //   RSMo, LAGERS, MHRA, MCHR, Sunshine Law, POST (Missouri's Peace Officer
 //   Standards and Training program, upper case only) or a 1-800-392- number
@@ -133,6 +134,15 @@ export function contexts(text) {
   return { lines, out };
 }
 
+// For each line of a file, whether it counts as labelled Missouri under rules
+// 1-3 above (its block, its table row or header, or its heading says Missouri
+// or MO). checkMoLabels uses it, and scripts/test/mo-fact-labels.test.mjs uses
+// it to check that ledger facts with jurisdiction "MO" sit on labelled lines.
+export function labelledLines(text) {
+  const { out } = contexts(text);
+  return out.map((c) => LABEL.test(c.block) || LABEL.test(c.table) || LABEL.test(c.heading));
+}
+
 // files: Map<relativePath, text>; allowlist: [{ file, match, reason }]
 // Returns { hits: [{file, line, term, text}], errors: [string] }.
 export function checkMoLabels(files, allowlist = []) {
@@ -148,12 +158,12 @@ export function checkMoLabels(files, allowlist = []) {
   });
 
   for (const [file, text] of files) {
-    const { lines, out } = contexts(text);
+    const lines = text.split(/\r?\n/);
+    const labelled = labelledLines(text);
     lines.forEach((l, i) => {
       const terms = TERMS.filter((t) => t.re.test(l)).map((t) => t.name);
       if (!terms.length) return;
-      const c = out[i];
-      if (LABEL.test(c.block) || LABEL.test(c.table) || LABEL.test(c.heading)) return;
+      if (labelled[i]) return;
       const allowed = allowlist.findIndex((a) => a && a.file === file && typeof a.match === "string" && a.match && l.includes(a.match));
       if (allowed >= 0) {
         used.add(allowed);
@@ -186,6 +196,13 @@ export async function loadFiles(root) {
     throw e;
   });
   for (const f of tpls) files.set(`templates/${f}`, await readFile(join(tdir, f), "utf8"));
+  // templates/job-aids/ (printable one-page job aids) is optional too.
+  const adir = join(tdir, "job-aids");
+  const aids = await readdir(adir).then((l) => l.filter((f) => f.endsWith(".md")).sort(), (e) => {
+    if (e.code === "ENOENT" || e.code === "ENOTDIR") return [];
+    throw e;
+  });
+  for (const f of aids) files.set(`templates/job-aids/${f}`, await readFile(join(adir, f), "utf8"));
   return files;
 }
 
