@@ -91,6 +91,7 @@ references/privacy-and-redaction.md.
 | RPT-12 | Certification expirations | Worker certification | PII-1 | Monthly | references/learning-development.md, references/public-safety-hr.md |
 | RPT-13 | Benefit elections by plan and tier | Benefit elections (plan year) | PII-2 | After open enrollment closes; before each carrier file | references/benefits.md |
 | RPT-14 | End-date exceptions (temporary and seasonal) | Worker | PII-1 | Weekly | references/seasonal-temp-workforce.md, references/offboarding-separation.md |
+| RPT-15 | Seniority and shift bid list | Worker | PII-1 | Each bid season | references/public-safety-hr.md, references/labor-relations.md |
 
 ---
 
@@ -610,6 +611,46 @@ cells:** SC-2; any count by department shared beyond HR follows SC-1.
 Procedure"; the termination checklist is "End of Temporary or Seasonal Appointment" in
 references/offboarding-separation.md. **Feeds:** none (the source for the seasonal KPI
 "Workers with end dates tracked in Workday" is `RPT-02`).
+
+---
+
+### RPT-15 — Seniority and shift bid list
+
+**Report:** custom report. **Purpose:** the seniority order for a shift bid season: who may bid,
+in what order, and the fields the MOU uses to break ties. HR posts it for review before bidding
+opens and reruns it after corrections. The seniority definition and the tie-break order are the
+MOU's `[CHECK LOCALLY: which seniority date the MOU uses (county service, classification or rank, unit) and its tie-break order]`.
+
+**Data source / business object:** Worker (active, in the bargaining unit or job profile group
+that bids). `[CHECK LOCALLY: the tenant fields that hold each seniority date and the tie-break field]`
+
+| Field | Notes |
+|---|---|
+| Employee ID, preferred name | To act; no SSN, birth date or address |
+| Job profile or rank, bargaining unit | Who bids for which slots |
+| Supervisory organization or unit | Where the slots are |
+| Seniority date or dates the MOU uses | Sort key; show each date the MOU names |
+| Tie-break field the MOU uses | For example a hire-list rank; only if the MOU names one |
+| Seniority order (calculated) | Rank within the bid group |
+| Current work schedule | The schedule before the bid date |
+
+Do not add leave status, accommodation, medical, discipline or grievance fields. An employee on
+leave or with an accommodation is handled by HR outside this list (references/public-safety-hr.md,
+"Shift Bid Season Runbook").
+
+**Filters and prompts:** as-of date (the MOU's cutoff for the list); bargaining unit or job
+profile group; organization (optional). Sort by seniority order.
+
+**Schedule:** each bid season, and again after each correction. **Audience:** HR, labor
+relations and the department's scheduling lead (a role-based security group). The posted copy
+holds only name, rank or job profile, seniority date and order, as the MOU requires
+`[CHECK LOCALLY: what the MOU says the posted seniority list shows]`. **PII flag:** PII-1.
+**Small cells:** SC-2.
+
+**Public records note:** Missouri: see the note below. Other states: check your state's law.
+
+**Process:** references/public-safety-hr.md, "Shift Bid Season Runbook"; MOU administration in
+references/labor-relations.md. **Feeds:** none.
 
 ---
 

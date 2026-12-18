@@ -104,7 +104,7 @@ Every time an MOU is negotiated or renewed, HR must audit Workday to ensure conf
 **Scheduling and Time**
 - [ ] FLSA work period matches MOU
 - [ ] Overtime threshold matches FLSA + MOU
-- [ ] Shift bidding rules accommodated in schedule management
+- [ ] Shift bidding rules accommodated in schedule management (runbook: references/public-safety-hr.md, "Shift Bid Season Runbook"; seniority list `RPT-15`)
 
 **Benefits**
 - [ ] Health insurance contribution split (employer/employee) matches MOU

@@ -110,6 +110,154 @@ Requirements:
   risk) or overpaid (budget impact). Have Payroll and legal review the configuration before
   activating.
 
+### 7(k) Configuration Test Script
+
+Step 5 above ("Test against a sample pay period") in more detail. Run it in a non-production
+(sandbox) tenant before go-live, and again after any change to a work period, a threshold, a
+work schedule or an MOU overtime rule. Payroll runs it; the county counselor reviews the
+7(k) basis and the results before the configuration is activated. This is educational, not
+legal advice.
+
+**What the county decides, not this skill:** whether it adopts 7(k) at all, the work period
+length and its start day and time, the MOU overtime terms (often richer than the FLSA), and the
+call-back, holdover, Kelly day and leave rules
+`[CHECK LOCALLY: the adopted work period, its start day and time, and the MOU overtime, call-back, holdover and Kelly day terms — the written policy or MOU, payroll and the county counselor]`.
+
+**The formula.** For each test worker:
+
+> expected FLSA overtime hours = hours worked in the work period − the threshold for that
+> work period length and group, or zero if the result is below zero
+
+Take the threshold from "Overtime Thresholds by Work Period" above (law enforcement, including
+correctional security, or fire), never from memory. For a length that is not in that table,
+read the figure from 29 CFR 553.230(c). The expected results below are the FLSA floor only;
+MOU overtime is layered on afterwards (step 6).
+
+**Steps**
+
+1. **Write down the inputs.** The adopted work period length and its start day and time, the
+   group (law enforcement or fire) of each job profile with a 7(k) basis, and the threshold
+   from the table above. Use the county's adopted period in every test; the other lengths in
+   the sample table only show how results change.
+2. **Set up test workers in the sandbox,** one per pattern, on the 7(k) time calculation rules
+   and the Workday work schedule for that pattern. Add one civilian dispatcher on the same
+   rotation, on the 40-hour workweek (see "The dispatcher trap" above).
+3. **Enter the sample timecards** below. Each pattern has a base case (scheduled hours only)
+   and a variant (a holdover or an extra shift).
+4. **Compare** Workday's calculated FLSA overtime with the expected column. Any difference
+   stops go-live until payroll finds the cause.
+5. **Run the edge cases** listed after the table.
+6. **Layer the MOU on top.** Re-run the same timecards with the MOU overtime rules switched
+   on, and write the expected result from the MOU text
+   `[CHECK LOCALLY: the MOU overtime trigger (after the scheduled shift, after a daily total, or only after the work period threshold) and its rate]`.
+   Workday must never pay less than the FLSA column. Example of the layering, not a rule: if
+   the MOU pays overtime for every hour past the scheduled shift, test T2's 4-hour holdover is
+   all MOU overtime even though only 1 hour of it is FLSA overtime. How MOU overtime premiums
+   are credited against FLSA overtime is a payroll and county counselor question
+   `[CHECK LOCALLY: crediting of MOU overtime premiums against FLSA overtime — payroll and the county counselor]`.
+7. **Sign off and keep the evidence.** Save the test timecards, the expected and actual
+   results, and the payroll and county counselor sign-off with the configuration change
+   record.
+
+Running the other work period lengths is for comparison only. The county cannot switch work
+periods to avoid overtime: the start and end may be changed only if the change is intended to
+be permanent and is not designed to evade overtime (29 CFR 553.224(a)).
+
+**Sample timecards.** Hours are illustrative shift totals, every hour is treated as hours
+worked, and each period is assumed to start on the first day of the pattern unless the row
+says otherwise. Thresholds are the ones in the table above; the last column is the formula.
+
+| Test | Pattern and group | Work period tested | Hours worked in the period | Threshold | Expected FLSA overtime hours |
+|---|---|---|---|---|---|
+| T1 | 5/8, law enforcement | 7-day | 5 shifts × 8 = 40 | 43 | 0 |
+| T2 | 5/8 plus one 4-hour holdover | 7-day | 40 + 4 = 44 | 43 | 44 − 43 = 1 |
+| T3 | 5/8 for four weeks, with the T2 holdover | 28-day | 160 + 4 = 164 | 171 | 0 |
+| T4 | 4/10, law enforcement | 14-day | 8 shifts × 10 = 80 | 86 | 0 |
+| T5 | 4/10 plus one extra 10-hour shift | 14-day | 80 + 10 = 90 | 86 | 90 − 86 = 4 |
+| T6 | 3/12, law enforcement | 7-day | 3 shifts × 12 = 36 | 43 | 0 |
+| T7 | 3/12 plus a fourth 12-hour shift | 7-day | 36 + 12 = 48 | 43 | 48 − 43 = 5 |
+| T8 | Pitman 2-2-3 on 12-hour shifts, law enforcement | 14-day | 7 shifts × 12 = 84 | 86 | 0 |
+| T9 | Pitman, same cycle, week one starting on the cycle's third day | 7-day, two periods | 3 shifts = 36, then 4 shifts = 48 | 43 each | 0, then 48 − 43 = 5 |
+| T10 | Pitman, law enforcement | 28-day | 14 shifts × 12 = 168 | 171 | 0 |
+| T11 | Pitman plus one 4-hour holdover | 28-day | 168 + 4 = 172 | 171 | 172 − 171 = 1 |
+| T12 | Civilian dispatcher on the Pitman rotation (not 7(k)) | 40-hour workweek | 48 in the heavy week | 40 | 48 − 40 = 8 |
+| T13 | 24/48, fire, period holding 9 shifts, no Kelly day | 28-day | 9 shifts × 24 = 216 | 212 | 216 − 212 = 4 |
+| T14 | 24/48, fire, 9 shifts with one Kelly day off | 28-day | 8 shifts × 24 = 192 | 212 | 0 |
+| T15 | 24/48, fire, period holding 10 shifts with one Kelly day off | 28-day | 9 shifts × 24 = 216 | 212 | 216 − 212 = 4 |
+| T16 | 24/48, fire, period holding 5 shifts with one Kelly day off | 14-day | 4 shifts × 24 = 96 | 106 | 0 |
+| T17 | 24/48, fire, week holding 3 shifts | 7-day | 3 shifts × 24 = 72 | 53 | 72 − 53 = 19 |
+
+What the table shows:
+- **The work period changes the answer.** The same 4-hour holdover is 1 hour of FLSA
+  overtime in a 7-day period (T2) and none in a 28-day period (T3). Under Pitman, a 7-day
+  period produces overtime every other week (T9), a 14-day or 28-day period does not (T8,
+  T10). Where the 7-day period starts matters too: starting on the cycle's first day splits
+  the Pitman weeks into 5 shifts (60 hours, 60 − 43 = 17) and 2 shifts (24 hours, 0). Test
+  with the county's actual start day.
+- **Kelly days do not guarantee zero overtime.** A 24/48 rotation puts 9 or 10 shifts in a
+  28-day period depending on where the period falls; one Kelly day brings a 9-shift period
+  under 212 (T14) but leaves a 10-shift period over it (T15). See "Kelly Days" below.
+- **Civilians on the same rotation are not 7(k).** T12 must calculate on the 40-hour workweek.
+
+**Edge cases to test** (each is a county or MOU rule unless a source is given):
+- **Paid leave, holidays and Kelly days.** Enter one scheduled shift as paid leave and one as a
+  holiday. Confirm Workday counts each toward the FLSA threshold and toward MOU overtime
+  exactly as payroll and the county counselor decided
+  `[CHECK LOCALLY: whether paid leave, holidays and Kelly days count toward the FLSA threshold and toward MOU overtime — payroll, the MOU and the county counselor]`.
+- **Comp time.** If the county gives comp time instead of cash under an agreement made in
+  advance, confirm overtime hours accrue comp time at the rate in references/time-tracking-payroll.md,
+  "Compensatory Time", that accrual stops at the 480-hour cap for public safety employees, and
+  that RPT-06 picks up the balance.
+- **Sleep and meal time on 24-hour shifts.** The sample rows count all 24 hours. If the county
+  excludes sleep or meal time, the hours worked and the expected results change
+  `[CHECK LOCALLY: whether the county excludes sleep or meal time from 24-hour shifts, and the agreement it relies on — the county counselor]`.
+- **Training.** Required training time is generally hours worked for non-exempt employees
+  (references/learning-development.md). Enter a training shift on a scheduled day off and
+  confirm it counts toward the work period.
+- **Call-back and holdover.** Enter one of each (see "Call-Back and Holdover Entry" below) and
+  confirm the hours actually worked land in the right work period.
+- **A shift that crosses the work period start time.** Confirm Workday splits the hours at the
+  start time, as payroll configured `[CHECK LOCALLY: how the tenant splits a shift that crosses the work period boundary]`.
+- **Pay period and work period out of step.** With a 28-day work period and a shorter pay
+  period, confirm in which pay period the FLSA overtime is paid
+  `[CHECK LOCALLY: the pay period in which 7(k) overtime is paid — payroll]`.
+
+### Call-Back and Holdover Entry
+
+A **call-back** is work after the employee has left at the end of a shift and is called back
+in. A **holdover** is work past the end of the scheduled shift (a late call, relief that does
+not arrive, reports, a court appearance that runs over). Both are entered as time actually
+worked.
+
+1. **Enter the actual start and end times** on the date worked, with the tenant's time type
+   for a call-back or a holdover
+   `[CHECK LOCALLY: the tenant's time entry codes or time types for call-back, holdover and any MOU minimum — HRIS administrator and payroll]`.
+   Do not round beyond the county's rounding rule, and do not move the time into another
+   period.
+2. **Hours actually worked count toward the work period.** Time actually spent on a callout is
+   entered as hours worked (references/time-tracking-payroll.md, "Hours Worked — Common County
+   Problem Areas"), so it counts toward the 7(k) threshold for the period it falls in. Travel
+   on a callout follows the county rule set with counsel in that same row.
+3. **Pay any MOU minimum separately.** If the MOU guarantees a minimum payment for a call-back
+   `[CHECK LOCALLY: the MOU call-back minimum and how it is paid]`, enter it (or let the time
+   calculation add it) as its own time type or pay component, so the hours actually worked stay
+   visible. How the guaranteed but unworked part is treated in the FLSA hours count and the
+   regular rate is a payroll and county counselor question
+   `[CHECK LOCALLY: FLSA treatment of the unworked part of a call-back minimum — payroll and the county counselor]`.
+4. **Holdover overtime may start earlier under the MOU.** Many MOUs pay overtime for time past
+   the scheduled shift whether or not the FLSA threshold is reached
+   `[CHECK LOCALLY: the MOU holdover rule]`; see step 6 of the test script.
+5. **The supervisor approves** the entry in the timesheet approval step
+   (references/time-tracking-payroll.md, "Timesheet Approval in Workday"); corrections go
+   through a timesheet correction, never off the clock.
+6. **On-call or standby time** is a different question: see the on-call row in
+   references/time-tracking-payroll.md. The labor relations MOU checklist includes
+   "Standby/callback pay minimums match MOU" (references/labor-relations.md).
+
+Example: a deputy is called back and works 45 minutes overnight. Enter the actual start and
+end times with the call-back time type; the 0.75 hours worked count toward the deputy's 7(k)
+work period. Any MOU minimum is added as its own line, in the amount the MOU sets.
+
 ---
 
 ## POST Certification Management (Missouri)
@@ -257,7 +405,7 @@ Law enforcement runs complex rotating schedules. Common patterns:
 | Southern rotation | 4 on / 2 off / 4 on / 2 off | 28-day; OT at 171 hrs |
 
 Configure each schedule as a separate Workday work schedule and assign to the correct
-officers during shift bidding season.
+officers during shift bidding season (see "Shift Bid Season Runbook" below).
 
 ---
 
@@ -280,7 +428,37 @@ below the 212-hour/28-day FLSA threshold (29 CFR 553.230). Configure Kelly days 
 - Automatically-generated comp time offsets
 
 > Get payroll and legal to verify Kelly day configuration before going live — errors here
-  affect every firefighter's pay every cycle.
+  affect every firefighter's pay every cycle. Use tests T13 to T17 in "7(k) Configuration Test
+  Script" above.
+
+---
+
+## Shift Bid Season Runbook
+
+Shift bidding assigns officers, deputies, detention staff or firefighters to the published
+schedules, usually in seniority order. The bid rules are the MOU's and the department's, not
+this skill's: bid frequency, who may bid, how seniority is counted, how ties are broken, and the
+posting and bid windows
+`[CHECK LOCALLY: the MOU bid article — bid frequency, eligibility, seniority definition, tie-break order, posting and bid windows]`.
+The Workday steps reuse "Patrol Schedule Configurations" above and "Kelly Days" for fire.
+
+| Step | What happens | Owner |
+|---|---|---|
+| 1. Set the calendar | Pick the bid date (the date new schedules take effect) and work back to the posting and bid windows the MOU sets. Ask payroll to place the bid date on the first day of a 7(k) work period, so no work period mixes two schedules | HR with the department and payroll |
+| 2. Publish the schedules | Post the schedule slots: pattern (5/8, 4/10, 3/12, Pitman, 24/48 with Kelly days), unit, shift times, days off and the number of slots by rank. Each pattern must already exist as a Workday work schedule and pass the 7(k) Configuration Test Script above | Department, with HR |
+| 3. Run the seniority report | Report spec: `RPT-15` (Seniority and shift bid list) in references/report-catalog.md. Post the list for review before bidding opens; correct errors only from a documented source (hire or rank date in the record), and rerun | HR, with labor relations |
+| 4. Collect bids | Take bids in the order and method the MOU sets, and record each bid with its date and time. An employee on leave (FMLA, military, workers' compensation) gets the same chance to bid that the MOU gives anyone who is away; ask HR before treating leave as a reason to skip a bidder `[CHECK LOCALLY: how the MOU handles bids by employees on leave — proxy, later bid, or held slot]` | Department scheduling lead |
+| 5. Resolve ties | Apply the MOU tie-break order and write down which rule decided each tie | HR, with labor relations |
+| 6. Handle accommodation and religious requests | An approved accommodation (ADA, PWFA or religious) can limit which schedule an employee works. Run it through the interactive process in references/employee-relations.md; religious accommodation often means schedule swaps. Religious requests are not medical: take the practice and the change needed in the employee's words. Keep medical and accommodation details out of the bid list; the assignment record says only that HR assigned the slot. How an accommodation interacts with seniority under the MOU goes to labor relations and the county counselor | HR (accommodation staff), county counselor |
+| 7. Approve | The department head (sheriff, chief) approves the final assignment list after labor relations checks it against the MOU and minimum staffing by rank | Department head |
+| 8. Assign Workday work schedules | Configure each schedule as a separate Workday work schedule and assign it to each employee effective on the bid date, using the tenant's assignment process `[CHECK LOCALLY: the business process or task the tenant uses to assign a work schedule, and whether it can be loaded in bulk — HRIS administrator]`. Confirm each employee keeps the right 7(k) time calculation rules and pay group (references/time-tracking-payroll.md), and that shift differentials follow the new shift `[CHECK LOCALLY: MOU shift differential rules]` | HRIS, with payroll |
+| 9. Communicate | Tell each employee the assigned schedule and the effective date privately or by the posting the MOU requires, and remind supervisors of time entry for call-back and holdover (above) | Department, HR |
+| 10. Audit the first pay period | After the first pay period (and the first full work period) on the new schedules, compare scheduled with worked hours, check overtime against the expected results in the 7(k) test script, check shift differentials, and list anyone without a schedule. Fix errors through payroll corrections | Payroll, HR |
+
+Keep the posted schedules, the seniority list as run, the bids, the tie-break notes and the
+approvals with the bid season's records; they are the evidence if an assignment is grieved
+(references/labor-relations.md). Keep them for the county's retention period
+`[CHECK LOCALLY: retention period for shift bid records — county records retention schedule]`.
 
 ---
 
