@@ -379,7 +379,7 @@ Checked 2026-12-17.
 - Missouri RSMo 70.600 (LAGERS definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.600
 - Missouri RSMo 70.630 (LAGERS membership; board decides status questions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=70.630
 - Missouri DOLIR, Work Certificates and Work Permits (school-term and non-school-term certificates for ages 14 and 15), read 2026-12-17: https://labor.mo.gov/dls/youth-employment/work-certificates-permits
-- DOL WHD, Employment of Workers with Disabilities (Section 14(c); December 23, 2024 proposed rule, withdrawn by Federal Register notice of July 7, 2025), read 2026-12-17: https://www.dol.gov/agencies/whd/workers-with-disabilities
+- DOL WHD, Employment of Workers with Disabilities (Section 14(c); December 23, 2024 proposed rule, withdrawn by Federal Register notice of July 7, 2025), read 2026-12-18: https://www.dol.gov/agencies/whd/workers-with-disabilities
 - Missouri RSMo 287.020 (workers' compensation definitions; minors), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=287.020
 - Missouri RSMo 288.034 (unemployment law: employment defined; government-service exclusions), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=288.034
 - IRS Publication 15 (2027), election workers and W-2 threshold: https://www.irs.gov/publications/p15

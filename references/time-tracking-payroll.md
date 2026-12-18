@@ -165,10 +165,10 @@ Whether the employee is the head of a family, the order in which two creditor ga
 
 Checked 2026-10-23.
 
-- DOL, Fact Sheet #7, State and Local Governments under the FLSA: https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government
-- DOL, Fact Sheet #8, Law Enforcement and Fire Protection under the FLSA: https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters
-- DOL, Overtime Salary Levels: https://www.dol.gov/agencies/whd/overtime/salary-levels
-- DOL, Fact Sheet #17A, Exemptions for Executive, Administrative and Professional Employees: https://dol.gov/agencies/whd/fact-sheets/17a-overtime
+- DOL, Fact Sheet #7, State and Local Governments under the FLSA (revised March 2011), read 2026-12-18: https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government
+- DOL, Fact Sheet #8, Law Enforcement and Fire Protection under the FLSA (revised March 2011), read 2026-12-18: https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters
+- DOL, Overtime Salary Levels, read 2026-12-18: https://www.dol.gov/agencies/whd/overtime/salary-levels
+- DOL, Fact Sheet #17A, Exemptions for Executive, Administrative and Professional Employees, read 2026-12-18: https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime
 - DOL, Fact Sheet #21, Recordkeeping under the FLSA: https://www.dol.gov/agencies/whd/fact-sheets/21-flsa-recordkeeping?lang=en
 - IRS, January 31 wage statement deadline reminder: https://www.irs.gov/newsroom/january-31-wage-statement-deadline-reminder-for-employers
 - Missouri DSS, New Hire Reporting: https://missouriemployer.dss.mo.gov/NewHireInfo.aspx

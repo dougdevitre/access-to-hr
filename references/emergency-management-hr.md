@@ -121,7 +121,7 @@ During disasters, overtime is frequently unavoidable. Key rules:
 
 - Non-exempt employees: FLSA overtime applies regardless of emergency (29 U.S.C. 207); include any hazard premium in the regular rate (29 CFR 778.207(b))
 - Fire protection / law enforcement employees on an established 7(k) work period: FLSA § 7(k) thresholds apply; other public safety staff (e.g., most dispatchers, EMS not meeting 553.210/553.211 definitions, emergency management) use the 40-hour rule. Under 7(k), overtime starts after the work-period maximum (29 U.S.C. 207(k); for example, 212 hours for fire and 171 hours for law enforcement in a 28-day period, 29 CFR 553.230)
-- No FLSA exception for emergency conditions — overtime must be paid. If anyone suggests a volunteer arrangement or mutual-aid rule changes overtime, get the county counselor's answer in writing first
+- No FLSA exception for emergency conditions — overtime must be paid. DOL Fact Sheet #72 says the minimum wage and overtime requirements "are not subject to waiver during natural disasters and recovery efforts". If anyone suggests a volunteer arrangement or mutual-aid rule changes overtime, get the county counselor's answer in writing first
 
 #### Workday Time Tracking During Emergency
 
@@ -255,7 +255,8 @@ Targets are local choices, not published benchmarks.
 - Missouri RSMo 44.023 (disaster volunteer program), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=44.023
 - Missouri RSMo 44.100 (governor's emergency powers), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=44.100
 - Missouri RSMo 320.336 (Termination from employment prohibited, volunteer firefighters and disaster response teams), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=320.336
-- U.S. Department of Labor, Hazard Pay, read 2026-12-17: https://www.dol.gov/general/topic/wages/hazardpay
+- U.S. Department of Labor, Hazard Pay, read 2026-12-18: https://www.dol.gov/general/topic/wages/hazardpay
+- U.S. Department of Labor, Fact Sheet #72: Employment & Wages Under Federal Law During Natural Disasters & Recovery (July 2019), read 2026-12-18: https://www.dol.gov/agencies/whd/fact-sheets/72-flsa-disasters-recovery
 - 29 CFR 778.207 (premiums in regular rate), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/778?sectionnum=207&year=mostrecent
 - 29 U.S.C. 207 (FLSA overtime, including 7(k)), 2024 edition, read 2026-12-17: https://www.govinfo.gov/link/uscode/29/207?link-type=html
 - 29 CFR 553.230 (7(k) maximum hours), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=230&year=mostrecent

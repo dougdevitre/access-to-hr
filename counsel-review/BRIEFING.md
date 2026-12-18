@@ -19,7 +19,7 @@ county HR can close them without you.
 ## What has already been checked
 
 - Legal numbers, deadlines, citations and phone numbers in the skill are recorded in
-  `facts/ledger.json` (657 facts). Each fact has its primary source, the date it was read and
+  `facts/ledger.json` (658 facts). Each fact has its primary source, the date it was read and
   a recheck date. A small number of figures are not in the ledger: some are marked
   unconfirmed in the text, and some are on a fixed list that can only shrink. CI fails any
   change that adds a new figure without a ledger fact.

@@ -321,12 +321,13 @@ When no existing classification fits a new role:
 | Social worker / case manager | Varies | Learned professional exemption requires a primary duty of work requiring advanced knowledge in a field of science or learning "customarily acquired by a prolonged course of specialized intellectual instruction"; the appropriate academic degree is the "best prima facie evidence" (29 CFR 541.301(a), (d)). Check whether the class spec requires a specialized degree, plus the salary test |
 | Engineer | Exempt | Engineering is listed as a "field of science or learning" (29 CFR 541.301(c)); verify the degree requirement in the class spec and the salary test |
 
-**Salary level — check before relying on any exemption.** As of 2026-12-17 the sources disagree:
+**Salary level — check before relying on any exemption.** As of 2026-12-18 the printed CFR and DOL's own pages disagree:
 - The annual CFR edition (2025-07-01) of 29 CFR 541.600(a) prints $844/week from July 1, 2024 and
   $1,128/week from January 1, 2025 — figures from the 2024 overtime rule. That rule was "SET ASIDE and VACATED" nationwide on
   November 15, 2024 (*State of Texas v. U.S. Department of Labor*, No. 4:24-cv-499-SDJ (E.D. Tex.),
-  Dkt. 76, read on govinfo.gov 2026-12-17) `[VERIFY: any later appeal, rulemaking or CFR correction, and the salary level DOL currently enforces — dol.gov/agencies/whd/overtime]`
-- DOL WHD Fact Sheet #17A (revised September 2019, read 2026-12-17) states the standard salary level
+  Dkt. 76, read on govinfo.gov 2026-12-17) `[VERIFY: any later appeal, rulemaking or CFR correction — Federal Register and govinfo CFR; DOL's Salary Levels page, read 2026-12-18, does not mention one]`
+- DOL's Salary Levels page (read 2026-12-18) lists the "Standard Salary Level" as "$684 per week (equivalent to a $35,568 annual salary)",
+  and DOL WHD Fact Sheet #17A (revised September 2019, read 2026-12-18) states it
   as "not less than $684 per week"
 
 Confirm the current enforced figure with the county counselor before classifying a position as exempt.
@@ -361,4 +362,5 @@ Checked 2026-12-17.
 - 29 CFR 541.106 (concurrent duties), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/541?sectionnum=106&year=mostrecent
 - 29 CFR 1630.2 (ADA definitions; essential functions), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/1630?sectionnum=2&year=mostrecent
 - 29 U.S.C. 255 (FLSA statute of limitations), read 2026-12-17: https://www.govinfo.gov/link/uscode/29/255?link-type=html
-- DOL WHD, Fact Sheet #17A (revised September 2019), read 2026-12-17: https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime
+- DOL WHD, Fact Sheet #17A (revised September 2019), read 2026-12-18: https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime
+- DOL WHD, Earnings thresholds (Salary Levels page), read 2026-12-18: https://www.dol.gov/agencies/whd/overtime/salary-levels
