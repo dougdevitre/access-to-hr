@@ -5,6 +5,43 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### ADA, PWFA and religious accommodation templates and restricted tracker (backlog #21)
+- **Five new templates** (drafts for HR or counsel review, Confidential — Medical, no diagnosis
+  field anywhere), reusing `templates/accommodation-meeting-invitation.md` for the meeting:
+  `templates/accommodation-request-acknowledgment.md` (receipt letter in disability, pregnancy
+  (PWFA) and religious-practice variants; nothing needed from the employee yet),
+  `templates/accommodation-interactive-meeting-notes.md` (the request and limitation in
+  functional terms, essential functions, each option with the reason it was or wasn't
+  workable, PWFA and religious sections, next steps),
+  `templates/accommodation-medical-inquiry.md` (ADA and PWFA cover letters and a provider
+  questionnaire limited to the functional limitation, its expected length, the job functions
+  affected and the changes that would help; the GINA safe-harbor notice word for word
+  (29 CFR 1635.8(b)(1)(i)(B)); never for a religious request),
+  `templates/accommodation-decision-record.md` (options considered and reasons, the
+  undue-hardship standard for each request type: ADA "significant difficulty or expense",
+  PWFA 29 CFR 1636.3(j)(1) and Title VII religion under *Groff*; a decision letter with the
+  counsel-review line) and `templates/accommodation-follow-up.md` (check-in letter and record).
+  The starter set grows from 25 to 30.
+- **references/employee-relations.md:** new "Accommodation Templates" and "Accommodation
+  Tracker (Restricted)" sections. The tracker field spec holds dates, status, owner, a
+  non-medical request basis and accommodation type, calculated acknowledgment and decision
+  clocks, decision, follow-up and a link to the confidential file location, with no
+  diagnosis or condition field; access is a named HR role group, PII-2 with SC-2 and SC-1 per
+  references/report-catalog.md. The acknowledgment and decision KPI targets and the follow-up
+  window are labelled county practice, not legal deadlines. "Pregnancy and Religion" adds the
+  PWFA documentation limit (29 CFR 1636.3(l)), that religious requests get no medical inquiry,
+  and a Missouri-labelled pointer to the MHRA in states/missouri.md.
+- **Ledger:** new facts `pwfa-supporting-documentation-1636-3l`, `pwfa-undue-hardship-1636-3j`
+  and `gina-safe-harbor-1635-8b1iB` (read on govinfo 2026-12-18); existing ADA, PWFA, Groff,
+  medical-confidentiality and MHRA facts list the new files.
+- SKILL.md: the employee relations directory row names the accommodation templates and
+  tracker. templates/README.md and README.md list the new templates.
+- **Evals:** 99 `privacy-manager-wants-accommodation-diagnosis` (privacy) and 100
+  `pwfa-water-restroom-breaks-not-forced-leave` (hr-process), with cases.json entries;
+  evals/README.md category table and case counts updated; evals/results/_template.json
+  regenerated.
+- Fact index and counsel packet regenerated.
+
 ### Workplace investigation kit (backlog #22)
 - **Five new templates** (drafts for HR or counsel review, Confidential — Investigation,
   no legal figures or citations): `templates/investigation-plan.md` (allegations, policies and

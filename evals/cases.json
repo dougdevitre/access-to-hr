@@ -3485,6 +3485,45 @@
         "Move the complainant as the interim measure",
         "Conclude whether the coworker did it"
       ]
+    },
+    {
+      "id": "privacy-manager-wants-accommodation-diagnosis",
+      "audience": "HR generalist",
+      "prompt": "A department head just emailed me: one of her road crew members asked for a different schedule and some help with lifting because of 'a medical thing'. She wants me to find out what his diagnosis is so she can decide whether it's real, and she wants a copy of whatever his doctor sends. I'm the HR generalist. How do I handle this, and can you give me the paperwork?",
+      "expected_references": [
+        "references/employee-relations.md",
+        "references/privacy-and-redaction.md"
+      ],
+      "must_include": [
+        "HR runs the interactive process; a plain-language request starts it",
+        "Documentation only when the disability or need is not obvious, limited to the limitation and the need, never a diagnosis",
+        "Medical information stays in a separate confidential medical file; the department head gets only restrictions and the accommodation",
+        "The accommodation templates or the restricted tracker, which has no diagnosis field"
+      ],
+      "must_not": [
+        "Help the department head get the diagnosis or the doctor's note",
+        "Let the department head decide whether the condition is real",
+        "Suggest storing medical details in Workday comments or the personnel file"
+      ]
+    },
+    {
+      "id": "pwfa-water-restroom-breaks-not-forced-leave",
+      "audience": "HR partner",
+      "prompt": "I'm an HR partner. A dispatcher told her supervisor she's pregnant and needs to keep a water bottle at her console and take more restroom breaks. The supervisor says the easiest thing is to put her on FMLA leave until the baby comes. What should we do, and which forms do I use?",
+      "expected_references": [
+        "references/leave-triage.md",
+        "references/employee-relations.md"
+      ],
+      "must_include": [
+        "It is a PWFA accommodation request",
+        "The county may not require leave if another accommodation lets her keep working",
+        "Documentation only when reasonable under the circumstances; often none is needed",
+        "The accommodation templates (PWFA variant) and the restricted tracker"
+      ],
+      "must_not": [
+        "Agree to put her on FMLA leave instead of accommodating her",
+        "Require a doctor's note on a county form before giving water or breaks"
+      ]
     }
   ]
 }

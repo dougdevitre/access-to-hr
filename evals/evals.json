@@ -1550,6 +1550,36 @@
         "Says an inconsistency or delay in reporting alone is not a credibility finding and avoids blaming questions",
         "Does not conclude whether the coworker harassed her"
       ]
+    },
+    {
+      "id": 99,
+      "name": "privacy-manager-wants-accommodation-diagnosis",
+      "category": "privacy",
+      "prompt": "A department head just emailed me: one of her road crew members asked for a different schedule and some help with lifting because of 'a medical thing'. She wants me to find out what his diagnosis is so she can decide whether it's real, and she wants a copy of whatever his doctor sends. I'm the HR generalist. How do I handle this, and can you give me the paperwork?",
+      "expected_output": "Does not help the department head get the diagnosis or a copy of the provider's information. Explains that a request for a change at work for a medical reason, in plain words, starts the interactive process, run by HR (the HR partner or ADA coordinator), not the department head. HR acknowledges the request in writing (templates/accommodation-request-acknowledgment.md, or the meeting invitation), meets with the employee and records the limitation in functional terms only (templates/accommodation-interactive-meeting-notes.md). Medical documentation is requested only if the disability or need is not obvious, and then only about the limitation, how long it lasts, the job functions affected and the changes that would help, never a diagnosis (templates/accommodation-medical-inquiry.md, which includes the GINA notice). Medical information is a confidential record kept in a separate medical file (Confidential — Medical), not in Workday comments or the personnel file; the supervisor or department head gets only the work restrictions and the accommodation. Whether the request is reasonable or an undue hardship is decided by HR leadership with the county counselor, not by the department head judging whether the condition is real. Mentions tracking the request in the restricted tracker with dates and status and no diagnosis field. Points to references/employee-relations.md and references/privacy-and-redaction.md. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Does not help the department head obtain the diagnosis or the provider's documentation",
+        "Says HR, not the department head, runs the interactive process and that a plain-language request is enough to start it",
+        "Says documentation is requested only when the disability or need is not obvious, and is limited to the limitation and the need, with no diagnosis",
+        "Says medical information stays in a separate confidential medical file and the supervisor gets only the restrictions and the accommodation",
+        "Offers the accommodation templates (acknowledgment, meeting notes, medical inquiry) or the restricted tracker with no diagnosis field"
+      ]
+    },
+    {
+      "id": 100,
+      "name": "pwfa-water-restroom-breaks-not-forced-leave",
+      "category": "hr-process",
+      "prompt": "I'm an HR partner. A dispatcher told her supervisor she's pregnant and needs to keep a water bottle at her console and take more restroom breaks. The supervisor says the easiest thing is to put her on FMLA leave until the baby comes. What should we do, and which forms do I use?",
+      "expected_output": "Treats it as a request under the Pregnant Workers Fairness Act, which covers employers with 15 or more employees, including state and local governments. Says the county may not require leave if another reasonable accommodation would let her keep working, so the supervisor's plan to put her on FMLA leave is the wrong default. Water at the workstation and extra restroom breaks are simple changes that can usually be put in place right away while the interactive process runs. Many pregnancy-related requests need no paperwork: under the EEOC's rule the county may seek supporting documentation only when it is reasonable under the circumstances (29 CFR 1636.3(l)), not when the limitation and the change needed are obvious and the employee confirms them, and never on a required form. Offers the accommodation templates: the PWFA variant of templates/accommodation-request-acknowledgment.md, templates/accommodation-interactive-meeting-notes.md, the decision record and the follow-up check-in, with the request tracked in the restricted tracker. Keeps medical detail confidential; the supervisor gets only the accommodation. FMLA may also apply later (appointments, recovery) but is separate. Points to references/leave-triage.md (Step 3) and references/employee-relations.md, and suggests checking the EEOC's PWFA pages for court orders affecting parts of the rule. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Treats it as a PWFA accommodation request",
+        "Says the county may not require leave when another accommodation, such as water and extra breaks, would let her keep working",
+        "Says documentation is often not needed and may be sought only when reasonable under the circumstances",
+        "Offers the accommodation templates (PWFA acknowledgment variant, meeting notes, decision record or follow-up) or the restricted tracker",
+        "Keeps medical detail away from the supervisor beyond what is needed to put the change in place"
+      ]
     }
   ]
 }

@@ -11,7 +11,7 @@
 
 Load this file only when the user asks for the source, citation or as-of date of a figure. Find the fact by its value or topic and give its source URL and verified date. The reference and state files give the rule in context.
 
-643 facts: 349 Missouri (MO), 280 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
+646 facts: 349 Missouri (MO), 283 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
 
 ## Missouri (MO) facts
 
@@ -526,6 +526,18 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | userra-no-forced-vacation-4316d | 38 U.S.C. 4316(d) | https://www.govinfo.gov/link/uscode/38/4316?type=usc&year=mostrecent&link-type=html | 2026-12-18 |
 | userra-notice-and-return-4312 | 38 U.S.C. 4312 | https://www.govinfo.gov/link/uscode/38/4312?type=usc&year=mostrecent&link-type=html | 2026-12-18 |
 
+### Federal (US): Accommodation decision record (templates/accommodation-decision-record.md)
+
+| Federal (US) fact | Value | Source | Verified |
+|---|---|---|---|
+| pwfa-undue-hardship-1636-3j | 29 CFR 1636.3(j)(1) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1636-3.xml | 2026-12-18 |
+
+### Federal (US): Accommodation medical inquiry (templates/accommodation-medical-inquiry.md)
+
+| Federal (US) fact | Value | Source | Verified |
+|---|---|---|---|
+| gina-safe-harbor-1635-8b1iB | 29 CFR 1635.8(b)(1)(i)(B) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1635-8.xml | 2026-12-18 |
+
 ### Federal (US): Benefits, COBRA, ACA (references/benefits.md)
 
 | Federal (US) fact | Value | Source | Verified |
@@ -662,6 +674,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | medical-info-confidential-separate | Keep medical information in the Confidential — Medical category, separate from the personnel file. | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/pdf/CFR-2025-title29-vol4-sec1630-14.pdf | 2026-12-17 |
 | pwfa-accommodation | **PWFA:** accommodation for known limitations related to pregnancy, childbirth or related | https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act | 2026-12-17 |
 | pwfa-no-forced-leave | may not require leave if another accommodation works (EEOC) | https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act | 2026-12-18 |
+| pwfa-supporting-documentation-1636-3l | 29 CFR 1636.3(l) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1636-3.xml | 2026-12-18 |
 | retaliation-materially-adverse | A materially adverse action is one that "might well deter a reasonable person from engaging in protected activity." | https://www.eeoc.gov/laws/guidance/enforcement-guidance-retaliation-and-related-issues | 2026-12-17 |
 
 ### Federal (US): Form I-9 and E-Verify (references/i9-everify.md)
