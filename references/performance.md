@@ -24,7 +24,7 @@ apply to each employee.
 | Mid-year review | Optional | Performance > Manage Review Cycles |
 | Annual review | End of review year | Performance > Manage Review Cycles |
 | Calibration | Before ratings are final | Calibration (if licensed) |
-| Merit link | After reviews close | references/compensation.md |
+| Merit link | After reviews close | references/compensation.md, "Merit / Annual Increase Cycle" |
 
 > Navigation based on standard Workday HCM. Tenant customization varies — verify in your environment.
 
@@ -35,7 +35,11 @@ apply to each employee.
 3. Start the cycle: Performance > Manage Review Cycles
 4. Communicate deadlines to managers (see references/hr-communications.md)
 5. Monitor completion weekly: Monitor > Business Process > In Progress
-6. Close the cycle and lock ratings before merit processing
+6. Close the cycle and lock ratings before merit processing: ratings lock is a milestone in
+   the merit calendar (references/compensation.md, "Merit / Annual Increase Cycle"), and a
+   rating changed after the lock goes through HR with the reason recorded. A rating, and a merit
+   increase tied to it, must not reflect protected leave or protected activity; the same
+   retaliation-timing review as "Running the PIP" below applies
 
 ---
 

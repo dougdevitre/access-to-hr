@@ -16,27 +16,27 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-274 items.
+286 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
 | OPEN QUESTION | 82 | County counselor |
 | VERIFY | 37 | Counsel or HR (source check) |
-| CHECK LOCALLY | 155 | County HR / policy owner |
+| CHECK LOCALLY | 167 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | Missouri (MO) | 54 | 11 | 0 | 65 |
 | Federal (US) | 7 | 10 | 0 | 17 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 155 | 155 |
+| County policy | 0 | 0 | 167 | 167 |
 | Jurisdiction unclear | 20 | 5 | 0 | 25 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | [SKILL.md](../SKILL.md) | 1 | 0 | 0 | 1 |
 | [references/benefits.md](../references/benefits.md) | 0 | 0 | 2 | 2 |
-| [references/compensation.md](../references/compensation.md) | 1 | 0 | 9 | 10 |
+| [references/compensation.md](../references/compensation.md) | 1 | 0 | 20 | 21 |
 | [references/compliance.md](../references/compliance.md) | 1 | 0 | 0 | 1 |
 | [references/death-in-service.md](../references/death-in-service.md) | 0 | 1 | 4 | 5 |
 | [references/emergency-management-hr.md](../references/emergency-management-hr.md) | 1 | 1 | 0 | 2 |
@@ -83,6 +83,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [templates/grievance-step-response.md](../templates/grievance-step-response.md) | 1 | 0 | 0 | 1 |
 | [templates/investigation-interview-outlines.md](../templates/investigation-interview-outlines.md) | 1 | 0 | 0 | 1 |
 | [templates/investigation-plan.md](../templates/investigation-plan.md) | 1 | 0 | 0 | 1 |
+| [templates/job-aids/manager-merit-worksheet.md](../templates/job-aids/manager-merit-worksheet.md) | 0 | 0 | 1 | 1 |
 | [templates/litigation-hold-notice.md](../templates/litigation-hold-notice.md) | 5 | 0 | 3 | 8 |
 | [templates/litigation-hold-release-notice.md](../templates/litigation-hold-release-notice.md) | 1 | 0 | 1 | 2 |
 | [templates/pay-placement-worksheet.md](../templates/pay-placement-worksheet.md) | 0 | 0 | 1 | 1 |
@@ -156,7 +157,7 @@ items.csv is sorted in this order.
 
 **Compensation — Equal Pay**
 
-- `Q-f4de5d04cd` [references/compensation.md:225](../references/compensation.md#L225) — Missouri's general rule that "person" "may extend and be applied to bodies politic and corporate" (RSMo 1.020(12)) applies unless "plainly repugnant" to the legislature's intent or the context; whether the statute reaches the county is a question for the county counselor.
+- `Q-f4de5d04cd` [references/compensation.md:331](../references/compensation.md#L331) — Missouri's general rule that "person" "may extend and be applied to bodies politic and corporate" (RSMo 1.020(12)) applies unless "plainly repugnant" to the legislature's intent or the context; whether the statute reaches the county is a question for the county counselor.
 
 **Complaint intake form — Notes for HR**
 
@@ -260,7 +261,7 @@ items.csv is sorted in this order.
 
 **Performance — Restricted Discipline Log (Just Cause Question 6)**
 
-- `Q-72ad90aba8` [references/performance.md:268](../references/performance.md#L268) — Missouri only: the log is a personnel record; whether it may be closed under the Sunshine Law (RSMo 610.021(13)) is the custodian's and the county counselor's call (references/open-records-requests.md).
+- `Q-72ad90aba8` [references/performance.md:272](../references/performance.md#L272) — Missouri only: the log is a personnel record; whether it may be closed under the Sunshine Law (RSMo 610.021(13)) is the custodian's and the county counselor's call (references/open-records-requests.md).
 
 **Public safety HR — Law Enforcement Background & Pre-Employment**
 
@@ -570,9 +571,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (155)
+### CHECK LOCALLY (167)
 
-#### CHECK LOCALLY — County policy (155)
+#### CHECK LOCALLY — County policy (167)
 
 **Background check individualized assessment — Notes for HR**
 
@@ -618,9 +619,29 @@ items.csv is sorted in this order.
 
 - `L-56c9fc4e38` [references/compensation.md:161](../references/compensation.md#L161) — Workday tenant reason codes and allowance plans
 
+**Compensation — Create Merit Process Configuration Checklist**
+
+- `L-10fd38450e` [references/compensation.md:256](../references/compensation.md#L256) — merit plan, eligibility rule and worksheet setup in your tenant
+- `L-9c119621f1` [references/compensation.md:267](../references/compensation.md#L267) — pay policy
+- `L-36805b958a` [references/compensation.md:269](../references/compensation.md#L269) — pay policy and payroll
+
 **Compensation — Lateral Transfer**
 
 - `L-8213291c09` [references/compensation.md:125](../references/compensation.md#L125) — lateral transfer pay rule
+
+**Compensation — Merit Calendar (Worked Backward from the Effective Date)**
+
+- `L-8e2c46bd67` [references/compensation.md:184](../references/compensation.md#L184) — county calendar — budget adoption, payroll close and processing dates, and the time the HRIS team needs to build and test
+- `L-23e6b46b06` [references/compensation.md:191](../references/compensation.md#L191) — budget adoption calendar
+- `L-17cb3bfb73` [references/compensation.md:193](../references/compensation.md#L193) — snapshot date
+- `L-877e917b53` [references/compensation.md:198](../references/compensation.md#L198) — county calendar
+- `L-68dbf79e97` [references/compensation.md:202](../references/compensation.md#L202) — retro pay rule in the pay policy and the county counselor's answer
+- `L-9d646326b6` [references/compensation.md:203](../references/compensation.md#L203) — payroll close date
+- `L-c5bec5b218` [references/compensation.md:205](../references/compensation.md#L205) — sample size
+
+**Compensation — Merit Eligibility Rules**
+
+- `L-65796689ab` [references/compensation.md:213](../references/compensation.md#L213) — pay policy or merit rules
 
 **Compensation — Placement Worksheet**
 
@@ -786,6 +807,10 @@ items.csv is sorted in this order.
 
 - `L-723eae7a79` [templates/litigation-hold-release-notice.md:67](../templates/litigation-hold-release-notice.md#L67) — who in IT and HRIS restores each paused job, and who confirms it.
 
+**Manager merit worksheet — Notes for HR**
+
+- `L-7e6d9cab0d` [templates/job-aids/manager-merit-worksheet.md:75](../templates/job-aids/manager-merit-worksheet.md#L75) — APPROVED MERIT GUIDELINES, POOL AND CALENDAR
+
 **Mandated reporters — Counties Outside Missouri**
 
 - `L-ccd3627449` [references/mandated-reporters.md:208](../references/mandated-reporters.md#L208) — the state's reporter list and approved training
@@ -858,11 +883,11 @@ items.csv is sorted in this order.
 
 **Performance — Probationary Periods**
 
-- `L-43ada3504a` [references/performance.md:56](../references/performance.md#L56) — probation length, extension rule, what happens at an unacted end date and promotional return rights in the civil service rules, merit system, MOU or county policy
+- `L-43ada3504a` [references/performance.md:60](../references/performance.md#L60) — probation length, extension rule, what happens at an unacted end date and promotional return rights in the civil service rules, merit system, MOU or county policy
 
 **Performance — Tracking the End Date and the Reminder**
 
-- `L-2d8ffa0acb` [references/performance.md:77](../references/performance.md#L77) — the notification, alert or business process step the tenant uses for the probation end-date reminder, and the reminder window from policy or MOU
+- `L-2d8ffa0acb` [references/performance.md:81](../references/performance.md#L81) — the notification, alert or business process step the tenant uses for the probation end-date reminder, and the reminder window from policy or MOU
 
 **Probation outcome record — Notes for HR**
 

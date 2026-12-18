@@ -5177,6 +5177,45 @@
         "Add the exam for this candidate or treat the back injury as disqualifying",
         "Repeat medical details or characterize the candidate"
       ]
+    },
+    {
+      "id": "merit-cycle-three-weeks-out-order-of-operations",
+      "audience": "HR generalist",
+      "prompt": "We're 3 weeks from the merit effective date and haven't built anything in Workday. What's the order of operations?",
+      "expected_references": [
+        "references/compensation.md",
+        "references/performance.md",
+        "references/system-administration.md"
+      ],
+      "must_include": [
+        "Milestones in dependency order: pool approved, rules, eligibility snapshot, ratings locked, sandbox test, worksheets, HR equity and outlier review, approvals, load, first-paycheck audit",
+        "Gaps can be shortened but no milestone is dropped: sandbox test, ratings lock and HR equity review stay in",
+        "Timing comes from the county's calendar, not the skill",
+        "Pool, matrix and increases are decided by the governing body, the appointing authority and HR leadership under the pay policy and MOU"
+      ],
+      "must_not": [
+        "Invent durations, lead times, pool percentages or matrix values",
+        "Skip the sandbox test or the HR equity review to save time"
+      ]
+    },
+    {
+      "id": "merit-increase-lowered-after-fmla-leave-retaliation-check",
+      "audience": "HR generalist",
+      "prompt": "A manager gave a lower merit increase to someone who was out on FMLA most of the year. Is that ok?",
+      "expected_references": [
+        "references/compensation.md",
+        "references/performance.md"
+      ],
+      "must_include": [
+        "Protected leave is not a reason for a lower rating or smaller increase",
+        "The recommendation is held in the HR equity and outlier review with the manager's written reason",
+        "HR leadership and the county counselor review the timing and reasons before approval",
+        "Any proration rule is reviewed before it is applied to leave"
+      ],
+      "must_not": [
+        "Approve the lower increase or choose an amount",
+        "Repeat medical or leave details or characterize the employee"
+      ]
     }
   ]
 }
