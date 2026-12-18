@@ -653,13 +653,15 @@
       "match": [
         "2. Confirm each salary is at or above $684/week",
         "$684 per week ($35,568 per year)",
-        "as \"not less than $684 per week\""
+        "as \"not less than $684 per week\"",
+        "DOL states the salary level as $684 per week ($35,568 per year)"
       ],
       "source": "https://www.dol.gov/agencies/whd/overtime/salary-levels",
       "verified_on": "2026-12-17",
       "files": [
         "references/time-tracking-payroll.md",
-        "references/job-classification.md"
+        "references/job-classification.md",
+        "references/compensation.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "dol-rulemaking",
@@ -703,12 +705,14 @@
       "value": "May be non-exempt if management is not primary duty",
       "match": [
         "May be non-exempt if management is not primary duty",
-        "a working supervisor whose primary duty is nonexempt work \"does not become exempt merely because\" they sometimes direct others (29 CFR 541.106(c))"
+        "a working supervisor whose primary duty is nonexempt work \"does not become exempt merely because\" they sometimes direct others (29 CFR 541.106(c))",
+        "A working supervisor whose primary duty is\n  nonexempt work \"does not become exempt merely because\" they sometimes direct others\n  (29 CFR 541.106(c))"
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/17b-overtime-executive",
       "verified_on": "2026-12-17",
       "files": [
-        "references/job-classification.md"
+        "references/job-classification.md",
+        "references/compensation.md"
       ],
       "recheck_on": "2027-03-15",
       "cycle": "topic-rotation",
@@ -791,14 +795,16 @@
         "May lose exemption",
         "29 CFR 541.710 covers a public agency's partial-day deductions under a public-accountability pay system"
       ],
-      "source": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec541-710.xml",
-      "verified_on": "2026-12-17",
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec541-710.xml",
+      "verified_on": "2026-12-18",
       "files": [
         "references/performance.md",
-        "references/time-tracking-payroll.md"
+        "references/time-tracking-payroll.md",
+        "references/compensation.md"
       ],
       "recheck_on": "2027-03-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Re-read 2026-12-18 in the annual CFR edition revised as of 2025-07-01 (govinfo): 29 CFR 541.710(a): \"An employee of a public agency who otherwise meets the salary basis requirements of § 541.602 shall not be disqualified from exemption under §§ 541.100, 541.200, 541.300 or 541.400 on the basis that such employee is paid according to a pay system established by statute, ordinance or regulation, or by a policy or practice established pursuant to principles of public accountability, under which the employee accrues personal leave and sick leave and which requires the public agency employee's pay to be reduced or such employee to be placed on leave without pay for absences for personal reasons or because of illness or injury of less than one work-day when accrued leave is not used by an employee because: (1) Permission for its use has not been sought or has been sought and denied; (2) Accrued leave has been exhausted; or (3) The employee chooses to use leave without pay.\" Source moved from the 2024 to the 2025 annual edition; text unchanged in substance."
     },
     {
       "id": "public-employee-volunteer-rule",
@@ -8485,6 +8491,102 @@
       "cycle": "topic-rotation",
       "verification_note": "Verbatim, 29 CFR 1630.2(n)(3) (revised as of 2025-07-01, govinfo): \"Evidence of whether a particular function is essential includes, but is not limited to: (i) The employer's judgment as to which functions are essential; (ii) Written job descriptions prepared before advertising or interviewing applicants for the job; (iii) The amount of time spent on the job performing the function; (iv) The consequences of not requiring the incumbent to perform the function; (v) The terms of a collective bargaining agreement; (vi) The work experience of past incumbents in the job; and/or (vii) The current work experience of incumbents in similar jobs.\" Checked 2026-12-18.",
       "verified_on": "2026-12-18"
+    },
+    {
+      "id": "flsa-job-title-insufficient-541-2",
+      "claim": "A job title alone does not establish exempt status; exempt or nonexempt status depends on whether the employee's salary and duties meet the requirements of 29 CFR part 541 (29 CFR 541.2).",
+      "value": "\"A job title alone is insufficient to\n  establish the exempt status of an employee\" (29 CFR 541.2)",
+      "match": [
+        "\"A job title alone is insufficient to\n  establish the exempt status of an employee\" (29 CFR 541.2)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec541-2.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/compensation.md"
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 541.2, annual CFR edition revised as of 2025-07-01 (govinfo), verbatim: \"A job title alone is insufficient to establish the exempt status of an employee. The exempt or nonexempt status of any particular employee must be determined on the basis of whether the employee's salary and duties meet the requirements of the regulations in this part.\""
+    },
+    {
+      "id": "flsa-additional-pay-exempt-541-604a",
+      "claim": "An employer may give an exempt employee additional compensation without losing the exemption or violating the salary basis requirement if the arrangement also guarantees at least the minimum weekly-required amount paid on a salary basis (29 CFR 541.604(a)).",
+      "value": "(29 CFR 541.604(a))",
+      "match": [
+        "the regulation lets an employer\n  give an exempt employee additional compensation without losing the exemption if the\n  arrangement also guarantees at least the minimum weekly required amount on a salary basis\n  (29 CFR 541.604(a))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec541-604.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/compensation.md"
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 541.604(a), annual CFR edition revised as of 2025-07-01 (govinfo), verbatim first sentence: \"An employer may provide an exempt employee with additional compensation without losing the exemption or violating the salary basis requirement, if the employment arrangement also includes a guarantee of at least the minimum weekly-required amount paid on a salary basis.\" The section's examples use dollar figures from the vacated 2024 rule; the skill quotes only the rule, not the examples."
+    },
+    {
+      "id": "flsa-primary-duty-541-700a",
+      "claim": "\"Primary duty\" means the principal, main, major or most important duty the employee performs, determined on all the facts with major emphasis on the character of the job as a whole (29 CFR 541.700(a)).",
+      "value": "(29 CFR 541.700(a))",
+      "match": [
+        "\"the principal, main, major or most important duty that the employee performs\", decided on all the facts (29 CFR 541.700(a))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec541-700.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/compensation.md"
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 541.700(a), annual CFR edition revised as of 2025-07-01 (govinfo), verbatim: \"The term 'primary duty' means the principal, main, major or most important duty that the employee performs. Determination of an employee's primary duty must be based on all the facts in a particular case, with the major emphasis on the character of the employee's job as a whole.\""
+    },
+    {
+      "id": "flsa-executive-exemption-tests-541-100a",
+      "claim": "The executive exemption requires salary basis at not less than the 541.600 level, a primary duty of management of the enterprise or a recognized department or subdivision, customarily and regularly directing the work of two or more other employees, and authority to hire or fire or recommendations on status changes given particular weight (29 CFR 541.100(a)).",
+      "value": "(29 CFR 541.100(a))",
+      "match": [
+        "For the executive exemption the regulation also requires a primary duty of management, customarily and regularly directing the work of two or more other employees, and authority to hire or fire or recommendations given particular weight (29 CFR 541.100(a))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec541-100.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/compensation.md"
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 541.100(a), annual CFR edition revised as of 2025-07-01 (govinfo), verbatim: an employee \"(1) Compensated on a salary basis at not less than the level set forth in § 541.600; (2) Whose primary duty is management of the enterprise in which the employee is employed or of a customarily recognized department or subdivision thereof; (3) Who customarily and regularly directs the work of two or more other employees; and (4) Who has the authority to hire or fire other employees or whose suggestions and recommendations as to the hiring, firing, advancement, promotion or any other change of status of other employees are given particular weight.\""
+    },
+    {
+      "id": "flsa-salary-basis-541-602a",
+      "claim": "An employee is paid on a salary basis if the employee regularly receives each pay period, on a weekly or less frequent basis, a predetermined amount that is not subject to reduction because of variations in the quality or quantity of the work performed (29 CFR 541.602(a)).",
+      "value": "(29 CFR 541.602(a))",
+      "match": [
+        "\"regularly receives each pay period on a weekly, or less frequent basis, a predetermined amount\" not reduced for the quality or quantity of the work (29 CFR 541.602(a))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec541-602.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/compensation.md"
+      ],
+      "recheck_on": "2027-03-15",
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 541.602(a), annual CFR edition revised as of 2025-07-01 (govinfo), verbatim: \"An employee will be considered to be paid on a 'salary basis' within the meaning of this part if the employee regularly receives each pay period on a weekly, or less frequent basis, a predetermined amount constituting all or part of the employee's compensation, which amount is not subject to reduction because of variations in the quality or quantity of the work performed.\""
+    },
+    {
+      "id": "title-vii-compensation-2000e-2a1",
+      "claim": "Title VII makes it an unlawful employment practice for an employer to discriminate against any individual with respect to compensation, terms, conditions, or privileges of employment because of race, color, religion, sex, or national origin (42 U.S.C. 2000e-2(a)(1)).",
+      "value": "(42 U.S.C. 2000e-2(a)(1))",
+      "match": [
+        "\"with respect to his compensation, terms, conditions, or privileges of employment\" because of race, color, religion, sex or national origin (42 U.S.C. 2000e-2(a)(1))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap21-subchapVI-sec2000e-2.htm",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "topic-rotation",
+      "verification_note": "42 U.S.C. 2000e-2(a)(1), U.S. Code 2024 edition (govinfo), verbatim: \"It shall be an unlawful employment practice for an employer— (1) to fail or refuse to hire or to discharge any individual, or otherwise to discriminate against any individual with respect to his compensation, terms, conditions, or privileges of employment, because of such individual's race, color, religion, sex, or national origin\". Title VII's coverage of county employers is ledgered separately (title-vii-ada-gina-15-employees, anti-discrimination-laws-apply-counties)."
     }
   ]
 }
