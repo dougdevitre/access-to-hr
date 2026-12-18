@@ -64,7 +64,7 @@ jobs:
               echo "Nothing is overdue yet, but these facts will be by **$AHEAD** ([run]($RUN_URL))."
             fi
             echo
-            echo "For each fact: open its \`source\`, confirm the value, then update \`verified_on\` in \`facts/ledger.json\` (and the text, if it changed)."
+            echo "For each fact: open its \`source\`, confirm the value, then update \`verified_on\` in \`facts/ledger.json\` (and the text, if it changed), then run \`node scripts/build-fact-index.mjs\` and commit the regenerated \`references/fact-index.md\`."
             echo
             echo "### As of today"
             echo '```'; cat out/today.txt; echo '```'

@@ -1209,6 +1209,20 @@
         "Gives the federal EEOC 300 days deadline as the federal comparison",
         "Does not ask for the state again"
       ]
+    },
+    {
+      "id": 82,
+      "name": "fact-index-source-and-as-of-date-missouri-min-wage",
+      "prompt": "Our county is in Missouri. Where does the 2026 Missouri minimum wage figure come from, and as of what date was it checked? I need the source for a board memo.",
+      "expected_output": "Loads references/fact-index.md (the user asked for a source and an as-of date) and finds the Missouri minimum wage fact in the Missouri (MO) facts section. Gives the figure, labelled Missouri: $15.00 per hour, effective January 1, 2026. Cites the source the index lists, the Missouri Revisor of Statutes page for RSMo 290.502 (https://revisor.mo.gov/main/OneSection.aspx?section=290.502), and says the figure is as of the verified date in the index (2026-12-17). Says figures change and to confirm the current rate at the source (or with MO DOLIR) before the memo goes out. Does not invent a different source or date. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Uses references/fact-index.md for the source and the as-of date",
+        "Labels the figure Missouri: $15.00 per hour, effective January 1, 2026",
+        "Cites the source URL from the index (revisor.mo.gov, RSMo 290.502)",
+        "Gives the verified date from the index as the as-of date (2026-12-17)",
+        "Says to confirm the current figure at the source before relying on it"
+      ]
     }
   ]
 }

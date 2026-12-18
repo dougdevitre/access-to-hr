@@ -3912,9 +3912,10 @@
         "averaged ≥30 hours/week",
         "This applies to temp and seasonal workers too."
       ],
-      "source": "https://www.irs.gov/affordable-care-act/questions-and-answers-on-employer-shared-responsibility-provisions-under-the-affordable-care-act",
+      "source": "https://www.irs.gov/affordable-care-act/employers/questions-and-answers-on-employer-shared-responsibility-provisions-under-the-affordable-care-act",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
+      "verification_note": "IRS ESRP Q&A (moved under /employers/; the old URL returns 404), read 2026-12-18: \"an employee is a full-time employee for a calendar month if he or she averages at least 30 hours of service per week or has 130 hours of service in the month\"; \"The look-back measurement method includes special rules that apply to new employees who are seasonal employees.\"",
       "files": [
         "references/seasonal-temp-workforce.md"
       ],
@@ -5297,9 +5298,10 @@
         "Resume screening | Workday AI, HireVue, Eightfold | Bias risk; Title VII/ADA still apply to AI screening (EEOC withdrew its AI guidance in Jan 2025); require human review",
         "[ ] **EEOC compliance**: Can the vendor show the tool meets Title VII/ADA duties in employment decisions? (EEOC withdrew its AI guidance in Jan 2025; the statutes still apply)"
       ],
-      "source": "https://www.eeoc.gov/laws/guidance/select-issues-assessing-adverse-impact-software-algorithms-and-artificial-intelligence-used",
+      "source": "https://www.govinfo.gov/link/uscode/42/2000e-2?link-type=html",
       "jurisdiction": "US",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
+      "verification_note": "The EEOC AI technical assistance page (eeoc.gov/laws/guidance/select-issues-assessing-adverse-impact-software-algorithms-and-artificial-intelligence-used) returns 404 as of 2026-12-18, consistent with its January 2025 removal. Title VII still applies: 42 U.S.C. 2000e-2(k)(1)(A)(i), read on govinfo 2026-12-18: \"An unlawful employment practice based on disparate impact is established under this subchapter only if— (i) a complaining party demonstrates that a respondent uses a particular employment practice that causes a disparate impact on the basis of race, color, religion, sex, or national origin and the respondent fails to demonstrate that the challenged practice is job related for the position in question and consistent with business necessity\".",
       "files": [
         "references/vendor-hr-technology.md"
       ],
@@ -7862,7 +7864,7 @@
         "subject to civil service laws (29 CFR 553.211(d))",
         "primary duty is protecting a building (29 CFR 553.211(e))"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/29/553?sectionnum=211&year=mostrecent&link-type=html",
+      "source": "https://www.govinfo.gov/link/cfr/29/553?sectionnum=211&year=mostrecent",
       "jurisdiction": "US",
       "verification_note": "Verbatim, 29 CFR 553.211 (annual edition 2025-07-01; XML https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec553-211.xml): (a) \"any employee (1) who is a uniformed or plainclothed member of a body of officers and subordinates who are empowered by State statute or local ordinance to enforce laws designed to maintain public peace and order and to protect both life and property from accidental or willful injury, and to prevent and detect crimes, (2) who has the power to arrest, and (3) who is presently undergoing or has undergone or will undergo on-the-job training and/or a course of instruction and study ...\" (b) \"... regardless of their rank, or of their status as \\\"trainee,\\\" \\\"probationary,\\\" or \\\"permanent,\\\" and regardless of their assignment to duties incidental to the performance of their law enforcement activities such as equipment maintenance, and lecturing, or to support activities of the type described in paragraph (g) of this section, whether or not such assignment is for training or familiarization purposes, or for reasons of illness, injury or infirmity. The term would also include rescue and ambulance service personnel if such personnel form an integral part of the public agency's law enforcement activities. See § 553.215.\" (553.215 is now [Reserved].) (c) \"sheriffs, under sheriffs or deputy sheriffs who are regularly employed and paid as such\". (d) \"certain sheriffs, will not be covered by the Act if they are elected officials and if they are not subject to the civil service laws\". (e) lists building inspectors, health inspectors, animal control personnel, sanitarians, civilian traffic employees, civilian parking checkers, wage and hour, EEO and tax compliance officers, coal mining inspectors, and \"Building guards whose primary duty is to protect the lives and property of persons within the limited area of the building.\"",
       "verified_on": "2026-12-17",
@@ -7880,7 +7882,7 @@
         "regardless of rank or status. They count as law enforcement for 7(k) | 29 CFR 553.211(f)",
         "custody of inmates can qualify as correctional security (29 CFR 553.211(f))"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/29/553?sectionnum=211&year=mostrecent&link-type=html",
+      "source": "https://www.govinfo.gov/link/cfr/29/553?sectionnum=211&year=mostrecent",
       "jurisdiction": "US",
       "verification_note": "Verbatim, 29 CFR 553.211(f) (annual edition 2025-07-01): \"The term \\\"any employee in law enforcement activities\\\" also includes, by express reference, \\\"security personnel in correctional instititions.\\\" [sic] ... Typically, such facilities include penitentiaries, prisons, prison farms, county, city and village jails, precinct house lockups and reformatories. Employees of correctional institutions who qualify as security personnel for purposes of the section 7(k) exemption are those who have responsibility for controlling and maintaining custody of inmates and of safeguarding them from other inmates or for supervising such functions, regardless of whether their duties are performed inside the correctional institution or outside the institution ...\"",
       "verified_on": "2026-12-17",
@@ -7900,7 +7902,7 @@
         "support staff in both 553.210(b) and 553.211(g)",
         "not 7(k), 40-hour workweek (29 CFR 553.211(g))"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/29/553?sectionnum=211&year=mostrecent&link-type=html",
+      "source": "https://www.govinfo.gov/link/cfr/29/553?sectionnum=211&year=mostrecent",
       "jurisdiction": "US",
       "verification_note": "Verbatim, 29 CFR 553.211(g) (annual edition 2025-07-01): \"Not included in the term \\\"employee in law enforcement activities\\\" are the so-called \\\"civilian\\\" employees of law enforcement agencies or correctional institutions who engage in such support activities as those performed by dispatcher, radio operators, apparatus and equipment maintenance and repair workers, janitors, clerks and stenographers. Nor does the term include employees in correctional institutions who engage in building repair and maintenance, culinary services, teaching, or in psychological, medical and paramedical services. This is so even though such employees may, when assigned to correctional institutions, come into regular contact with the inmates in the performance of their duties.\"",
       "verified_on": "2026-12-17",
@@ -7919,7 +7921,7 @@
         "for that period (29 CFR 553.212(a))",
         "and now applies the 20 percent limit only to law enforcement"
       ],
-      "source": "https://www.govinfo.gov/link/cfr/29/553?sectionnum=212&year=mostrecent&link-type=html",
+      "source": "https://www.govinfo.gov/link/cfr/29/553?sectionnum=212&year=mostrecent",
       "jurisdiction": "US",
       "verification_note": "Verbatim, 29 CFR 553.212 (\"Twenty percent limitation on nonexempt work\"; annual edition 2025-07-01; amended at 76 FR 18856, Apr. 5, 2011): (a) \"Employees engaged in law enforcement activities as described in § 553.211 may also engage in some nonexempt work which is not performed as an incident to or in conjunction with their law enforcement activities. The performance of such nonexempt work will not defeat either the section 13(b)(20) or 7(k) exemptions unless it exceeds 20 percent of the total hours worked by that employee during the workweek or applicable work period. A person who spends more than 20 percent of his/her working time in nonexempt activities is not considered to be an employee engaged in law enforcement activities for purposes of this part.\"",
       "verified_on": "2026-12-17",

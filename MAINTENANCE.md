@@ -55,7 +55,12 @@ node --test scripts/test/*.test.mjs
 node scripts/check-facts.mjs
 node scripts/check-mo-labels.mjs
 node scripts/scan-unledgered.mjs              # no legal number outside the ledger
+node scripts/build-fact-index.mjs --check     # references/fact-index.md matches the ledger
 ```
+
+   After any edit to `facts/ledger.json` (a new fact, a re-verified date, a changed value or
+   source), run `node scripts/build-fact-index.mjs` and commit the regenerated
+   `references/fact-index.md`. Never edit the index by hand.
 
    When you ledger a number listed in `facts/unledgered-baseline.json`, delete its entry in
    the same pull request (CI fails until you do). The baseline only shrinks: on a pull

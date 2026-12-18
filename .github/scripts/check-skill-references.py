@@ -29,6 +29,12 @@ MAX_AGE_DAYS = 365
 REF_PATH = re.compile(r"(?:references|states)/[A-Za-z0-9_-]+\.md")
 # states/_template.md is the skeleton for a new state, not a file the skill loads.
 STATE_UNLISTED_OK = {"states/_template.md"}
+# references/fact-index.md is generated from facts/ledger.json by
+# scripts/build-fact-index.mjs: it carries each fact's own verified date and has
+# no "Checked" line, and its freshness is the ledger's (check-facts.mjs), so the
+# freshness report skips it. It must still be listed in SKILL.md like any other
+# reference file.
+GENERATED = {"references/fact-index.md"}
 CHECKED = re.compile(r"^Checked (\d{4}-\d{2}-\d{2})\.?\s*$", re.M)
 VERIFY = re.compile(r"\[VERIFY:(?!\s*\.\.\.)")
 IN_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
@@ -104,6 +110,8 @@ def main() -> int:
     rows = []
     for p in [*ref_files, *(q for q in state_files if q.name not in ("_template.md", "README.md"))]:
         rel = p.relative_to(root).as_posix()
+        if rel in GENERATED:
+            continue
         text = p.read_text(encoding="utf-8")
         verify = len(VERIFY.findall(text))
         dates = CHECKED.findall(text)

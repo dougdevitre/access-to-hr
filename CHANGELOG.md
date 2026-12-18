@@ -5,6 +5,42 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Generated fact index (backlog #78)
+- **New file:** references/fact-index.md, generated from facts/ledger.json by the new
+  scripts/build-fact-index.mjs, ships inside the skill. It lists every ledger fact (id, value,
+  source URL, verified date), grouped by jurisdiction and then by the file each fact was
+  recorded for, with Missouri facts in their own "Missouri (MO) facts" section (every heading
+  and table header labelled Missouri). No claim, value or source changed: the index only
+  restates the ledger.
+- **SKILL.md:** a Reference File Directory row and one How to Respond line: load the index only
+  when the user asks for a source, citation or as-of date, and give the fact's source URL and
+  verified date, with Missouri facts labelled Missouri.
+- **Checks:** CI runs `node scripts/build-fact-index.mjs --check` and fails when the index is
+  missing or differs from the ledger; the pull request template, CONTRIBUTING.md and
+  MAINTENANCE.md say to regenerate it after any ledger edit. scan-unledgered.mjs skips the
+  index (it is derived from the ledger, so every number in it is ledgered by construction),
+  and check-skill-references.py leaves it out of the Checked-date report (each row carries its
+  own verified date). New tests: scripts/test/fact-index.test.mjs.
+- **New eval:** 82 (`fact-index-source-and-as-of-date-missouri-min-wage`) asks for the source
+  and as-of date of the 2026 Missouri minimum wage; the answer cites the index's source URL and
+  verified date, labelled Missouri. A test in fact-index.test.mjs fails when the eval's quoted
+  source or verified date no longer matches the ledger fact `mo-min-wage-15-2026`, so a
+  re-verification cannot leave the eval rewarding a stale as-of date.
+- **Docs:** the weekly fact-freshness issue now says to regenerate the index after updating
+  `verified_on`; CONTRIBUTING.md notes the link-check effect of index rows; the generator's
+  header records the size trade-off (no `claim` column, load only for source questions).
+- **Cleanup:** removed the one-time `"moved"` map (`states/kansas.md` <- `references/kansas-specific.md`)
+  from facts/unledgered-baseline.json; main already has the moved entries, so the pair was
+  stale. The generic move support in scan-unledgered.mjs stays. No baseline entry changed.
+- **Broken source links found by the index's link check (fixed):** four 7(k) facts
+  (`flsa-7k-law-enforcement-tests-553-211`, `flsa-7k-correctional-security-553-211f`,
+  `flsa-7k-civilian-support-excluded-553-211g`, `flsa-7k-law-enforcement-20-percent-553-212`)
+  used a govinfo CFR link with `&link-type=html`, which govinfo rejects; the plain link resolves
+  to the 2025 edition. `aca-temps-seasonal-covered` now cites the IRS ESRP Q&A at its new
+  `/employers/` address, re-read 2026-12-18. `eeoc-ai-guidance` pointed to the EEOC AI page that
+  was removed in January 2025 (it now returns 404); its source is now Title VII's disparate
+  impact rule (42 U.S.C. 2000e-2(k)), re-read on govinfo 2026-12-18, with a note recording the
+  removal. No claims or values changed.
 ### Missouri answer audit, round 3
 22 more Missouri county HR questions (Q45–Q66), run the same way: answered from the skill alone,
 checked against primary sources (revisor.mo.gov including the Missouri Constitution, govinfo),
