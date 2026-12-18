@@ -94,7 +94,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Missouri law and rules (load for a Missouri county) | states/missouri.md |
 | Kansas law and rules (load for a Kansas county) | states/kansas.md |
 | Response format templates | references/response-templates.md |
-| Letter, notice and board agenda memo templates (including the FMLA notice packet), and the pay placement worksheet (drafts for HR or counsel review) | templates/README.md and the files in templates/ |
+| Letter, notice and board agenda memo templates (including the FMLA notice packet), the pay placement worksheet and job change confirmation letter (drafts for HR or counsel review) | templates/README.md and the files in templates/ |
 | Printable one-page job aids: manager time-off and timesheet approval, starting a requisition, new-hire Day 1, HR FMLA intake, the Missouri supervisor injury quick card, a manager separation checklist, a manager merit worksheet guide | templates/job-aids/ (rules in templates/README.md, "Job aids") |
 | Privacy, redaction, safe sharing of Workday data | references/privacy-and-redaction.md |
 | Source URL and verified (as-of) date of every ledgered figure, deadline, citation and phone number; load only when the user asks for a source, citation or as-of date | references/fact-index.md |

@@ -90,6 +90,7 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/board-memo-new-classification.md` | routine | No |
 | `templates/board-memo-pay-plan-amendment.md` | routine | No |
 | `templates/pay-placement-worksheet.md` | routine | No |
+| `templates/job-change-confirmation-letter.md` | routine | No |
 | `templates/reclassification-analysis-memo.md` | routine | No |
 | `templates/fmla-eligibility-notice-cover-letter.md` | routine | No |
 | `templates/fmla-certification-request-letter.md` | routine | No |
@@ -168,6 +169,19 @@ transfer, move to a lower grade, acting assignment, reclassification or above-mi
 and is attached to the Workday business process. It uses the same header and banner so the
 same checks apply; the `letter` block holds the worksheet. The guidance behind it is in
 references/compensation.md, "Placement Worksheet".
+
+`templates/job-change-confirmation-letter.md` is the letter to the employee that confirms an
+approved promotion, lateral transfer, voluntary demotion made at the employee's own request, or
+acting or out-of-class assignment. One letter covers all four: HR checks the kind of change and
+keeps the paragraphs marked for it (promotional probation with return rights only as the rules
+provide, the confirmation that a voluntary demotion was the employee's request, the acting
+assignment's start and end dates, a plain-language paragraph when FLSA status changes, and a
+contact for union questions when the bargaining unit changes). Every rate, class, date and
+status comes from the completed pay placement worksheet and the approved Change Job business
+process, and the letter is sent only after those approvals. It never confirms a demotion the
+county imposes: that is discipline, under references/performance.md and the discipline notice
+templates, with HR leadership and the county counselor. It states no legal figure or citation
+and is filed as General HR.
 
 `templates/reclassification-analysis-memo.md` is HR's internal memo behind a reclassification
 board memo: the duties comparison with share of time, the county's classification factors, the

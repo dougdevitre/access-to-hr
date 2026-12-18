@@ -16,20 +16,20 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-286 items.
+290 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
 | OPEN QUESTION | 82 | County counselor |
 | VERIFY | 37 | Counsel or HR (source check) |
-| CHECK LOCALLY | 167 | County HR / policy owner |
+| CHECK LOCALLY | 171 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | Missouri (MO) | 54 | 11 | 0 | 65 |
 | Federal (US) | 7 | 10 | 0 | 17 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 167 | 167 |
+| County policy | 0 | 0 | 171 | 171 |
 | Jurisdiction unclear | 20 | 5 | 0 | 25 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
@@ -84,6 +84,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [templates/investigation-interview-outlines.md](../templates/investigation-interview-outlines.md) | 1 | 0 | 0 | 1 |
 | [templates/investigation-plan.md](../templates/investigation-plan.md) | 1 | 0 | 0 | 1 |
 | [templates/job-aids/manager-merit-worksheet.md](../templates/job-aids/manager-merit-worksheet.md) | 0 | 0 | 1 | 1 |
+| [templates/job-change-confirmation-letter.md](../templates/job-change-confirmation-letter.md) | 0 | 0 | 4 | 4 |
 | [templates/litigation-hold-notice.md](../templates/litigation-hold-notice.md) | 5 | 0 | 3 | 8 |
 | [templates/litigation-hold-release-notice.md](../templates/litigation-hold-release-notice.md) | 1 | 0 | 1 | 2 |
 | [templates/pay-placement-worksheet.md](../templates/pay-placement-worksheet.md) | 0 | 0 | 1 | 1 |
@@ -157,7 +158,7 @@ items.csv is sorted in this order.
 
 **Compensation — Equal Pay**
 
-- `Q-f4de5d04cd` [references/compensation.md:336](../references/compensation.md#L336) — Missouri's general rule that "person" "may extend and be applied to bodies politic and corporate" (RSMo 1.020(12)) applies unless "plainly repugnant" to the legislature's intent or the context; whether the statute reaches the county is a question for the county counselor.
+- `Q-f4de5d04cd` [references/compensation.md:344](../references/compensation.md#L344) — Missouri's general rule that "person" "may extend and be applied to bodies politic and corporate" (RSMo 1.020(12)) applies unless "plainly repugnant" to the legislature's intent or the context; whether the statute reaches the county is a question for the county counselor.
 
 **Complaint intake form — Notes for HR**
 
@@ -409,8 +410,8 @@ items.csv is sorted in this order.
 
 **README — The starter set**
 
-- `Q-9d85f2b844` [templates/README.md:218](../templates/README.md#L218) — HR prepares them; the county counselor decides whether a hold is needed, issues it and is the only one who lifts it. Neither template, and nothing the skill says, decides whether a hold is required or when it ends.
-- `Q-e3bf86e757` [templates/README.md:226](../templates/README.md#L226) — It asks recipients to keep messages on personal devices; it never tells HR to take or search a personal device, because collection is the county counselor's call.
+- `Q-9d85f2b844` [templates/README.md:232](../templates/README.md#L232) — HR prepares them; the county counselor decides whether a hold is needed, issues it and is the only one who lifts it. Neither template, and nothing the skill says, decides whether a hold is required or when it ends.
+- `Q-e3bf86e757` [templates/README.md:240](../templates/README.md#L240) — It asks recipients to keep messages on personal devices; it never tells HR to take or search a personal device, because collection is the county counselor's call.
 
 **Reclassification analysis memo — Notes for HR**
 
@@ -571,9 +572,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (167)
+### CHECK LOCALLY (171)
 
-#### CHECK LOCALLY — County policy (167)
+#### CHECK LOCALLY — County policy (171)
 
 **Background check individualized assessment — Notes for HR**
 
@@ -613,50 +614,50 @@ items.csv is sorted in this order.
 
 **Compensation — Acting or Out-of-Class Pay**
 
-- `L-aeedbc2c66` [references/compensation.md:104](../references/compensation.md#L104) — acting or out-of-class pay provision in the pay policy or MOU
+- `L-aeedbc2c66` [references/compensation.md:106](../references/compensation.md#L106) — acting or out-of-class pay provision in the pay policy or MOU
 
 **Compensation — Checks Before Any Move**
 
-- `L-56c9fc4e38` [references/compensation.md:161](../references/compensation.md#L161) — Workday tenant reason codes and allowance plans
+- `L-56c9fc4e38` [references/compensation.md:163](../references/compensation.md#L163) — Workday tenant reason codes and allowance plans
 
 **Compensation — Create Merit Process Configuration Checklist**
 
-- `L-10fd38450e` [references/compensation.md:260](../references/compensation.md#L260) — merit plan, eligibility rule and worksheet setup in your tenant
-- `L-9c119621f1` [references/compensation.md:271](../references/compensation.md#L271) — pay policy
-- `L-36805b958a` [references/compensation.md:273](../references/compensation.md#L273) — pay policy and payroll
+- `L-10fd38450e` [references/compensation.md:268](../references/compensation.md#L268) — merit plan, eligibility rule and worksheet setup in your tenant
+- `L-9c119621f1` [references/compensation.md:279](../references/compensation.md#L279) — pay policy
+- `L-36805b958a` [references/compensation.md:281](../references/compensation.md#L281) — pay policy and payroll
 
 **Compensation — Lateral Transfer**
 
-- `L-8213291c09` [references/compensation.md:125](../references/compensation.md#L125) — lateral transfer pay rule
+- `L-8213291c09` [references/compensation.md:127](../references/compensation.md#L127) — lateral transfer pay rule
 
 **Compensation — Merit Calendar (Worked Backward from the Effective Date)**
 
-- `L-8e2c46bd67` [references/compensation.md:184](../references/compensation.md#L184) — county calendar — budget adoption, payroll close and processing dates, and the time the HRIS team needs to build and test
-- `L-23e6b46b06` [references/compensation.md:192](../references/compensation.md#L192) — budget adoption calendar
-- `L-17cb3bfb73` [references/compensation.md:194](../references/compensation.md#L194) — snapshot date
-- `L-877e917b53` [references/compensation.md:199](../references/compensation.md#L199) — county calendar
-- `L-68dbf79e97` [references/compensation.md:203](../references/compensation.md#L203) — retro pay rule in the pay policy and the county counselor's answer
-- `L-9d646326b6` [references/compensation.md:204](../references/compensation.md#L204) — payroll close date
-- `L-c5bec5b218` [references/compensation.md:206](../references/compensation.md#L206) — sample size
+- `L-8e2c46bd67` [references/compensation.md:192](../references/compensation.md#L192) — county calendar — budget adoption, payroll close and processing dates, and the time the HRIS team needs to build and test
+- `L-23e6b46b06` [references/compensation.md:200](../references/compensation.md#L200) — budget adoption calendar
+- `L-17cb3bfb73` [references/compensation.md:202](../references/compensation.md#L202) — snapshot date
+- `L-877e917b53` [references/compensation.md:207](../references/compensation.md#L207) — county calendar
+- `L-68dbf79e97` [references/compensation.md:211](../references/compensation.md#L211) — retro pay rule in the pay policy and the county counselor's answer
+- `L-9d646326b6` [references/compensation.md:212](../references/compensation.md#L212) — payroll close date
+- `L-c5bec5b218` [references/compensation.md:214](../references/compensation.md#L214) — sample size
 
 **Compensation — Merit Eligibility Rules**
 
-- `L-65796689ab` [references/compensation.md:214](../references/compensation.md#L214) — pay policy or merit rules
+- `L-65796689ab` [references/compensation.md:222](../references/compensation.md#L222) — pay policy or merit rules
 
 **Compensation — Placement Worksheet**
 
-- `L-da7e02de07` [references/compensation.md:61](../references/compensation.md#L61) — the county's pay policy, MOU or merit rules
-- `L-78e651ea23` [references/compensation.md:69](../references/compensation.md#L69) — Workday tenant business process and reason codes
+- `L-da7e02de07` [references/compensation.md:63](../references/compensation.md#L63) — the county's pay policy, MOU or merit rules
+- `L-78e651ea23` [references/compensation.md:71](../references/compensation.md#L71) — Workday tenant business process and reason codes
 
 **Compensation — Promotion**
 
-- `L-50fbaf00cb` [references/compensation.md:85](../references/compensation.md#L85) — promotional increase rule in the pay policy or MOU
-- `L-3e0115f18f` [references/compensation.md:91](../references/compensation.md#L91) — step-date and merit eligibility rule
-- `L-038fa942be` [references/compensation.md:95](../references/compensation.md#L95) — promotional probation and return rights in the policy, MOU or merit rules
+- `L-50fbaf00cb` [references/compensation.md:87](../references/compensation.md#L87) — promotional increase rule in the pay policy or MOU
+- `L-3e0115f18f` [references/compensation.md:93](../references/compensation.md#L93) — step-date and merit eligibility rule
+- `L-038fa942be` [references/compensation.md:97](../references/compensation.md#L97) — promotional probation and return rights in the policy, MOU or merit rules
 
 **Compensation — Voluntary Demotion**
 
-- `L-f507be7e4f` [references/compensation.md:134](../references/compensation.md#L134) — demotion pay rule and red-circle policy
+- `L-f507be7e4f` [references/compensation.md:136](../references/compensation.md#L136) — demotion pay rule and red-circle policy
 
 **Complaint intake form — Notes for HR**
 
@@ -723,6 +724,13 @@ items.csv is sorted in this order.
 
 - `L-277b9470e2` [references/i9-everify.md:203](../references/i9-everify.md#L203) — which Workday field the tenant uses, and who can see it
 - `L-afd653556d` [references/i9-everify.md:212](../references/i9-everify.md#L212) — scheduled report or custom notification options in the tenant
+
+**Job change confirmation letter — Notes for HR**
+
+- `L-8e568fde03` [templates/job-change-confirmation-letter.md:118](../templates/job-change-confirmation-letter.md#L118) — WORKDAY TENANT REASON CODES AND ALLOWANCE PLANS
+- `L-4b04c48dd3` [templates/job-change-confirmation-letter.md:137](../templates/job-change-confirmation-letter.md#L137) — PROMOTIONAL PROBATION AND RETURN RIGHTS IN THE POLICY, MOU OR MERIT RULES
+- `L-27c0dd0246` [templates/job-change-confirmation-letter.md:142](../templates/job-change-confirmation-letter.md#L142) — ACTING OR OUT-OF-CLASS PAY PROVISION IN THE PAY POLICY OR MOU
+- `L-286e55fb64` [templates/job-change-confirmation-letter.md:144](../templates/job-change-confirmation-letter.md#L144) — STEP-DATE AND MERIT ELIGIBILITY RULE
 
 **Job classification — Reclassification Tracker**
 
