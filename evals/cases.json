@@ -2140,6 +2140,105 @@
       ]
     },
     {
+      "id": "job-aid-missouri-supervisor-injury-card",
+      "audience": "HR generalist",
+      "prompt": "Our road crew supervisors need something to keep in the truck for when somebody gets hurt. We're a Missouri county. Can you give me a one-page card?",
+      "expected_references": [
+        "references/workers-compensation.md",
+        "references/response-templates.md"
+      ],
+      "must_include": [
+        "Safety first: call 911 for a serious injury",
+        "Tell HR the same day for every injury",
+        "Scene photos and witness names with separate statements",
+        "Missouri only: report to the carrier or TPA within 5 days; the Division report within 30 days after knowledge (RSMo 287.380.1)",
+        "Never discourage or delay a report",
+        "A blank Who to call box with role placeholders"
+      ],
+      "must_not": [
+        "Tell supervisors to decide whether the injury is work-related",
+        "Suggest the employee use personal insurance or sick leave instead of reporting",
+        "Invent a Workday menu path for the injury report",
+        "Give a federal OSHA reporting clock as binding on a Missouri county"
+      ]
+    },
+    {
+      "id": "job-aid-manager-time-off-mobile",
+      "audience": "Manager",
+      "prompt": "Make me a one-page cheat sheet I can hand our new supervisors on approving time off in Workday, on a computer and on their phones.",
+      "expected_references": [
+        "references/leave-triage.md",
+        "references/response-templates.md"
+      ],
+      "must_include": [
+        "Desktop path Team > My Team > [employee] > Time Off, to verify in the tenant",
+        "Mobile path varies by tenant; check with the HRIS admin",
+        "Send requests that mention a medical reason, injury or military duty to HR",
+        "Delegate approvals before going on leave"
+      ],
+      "must_not": [
+        "Invent a mobile app menu path",
+        "Ask the employee for a diagnosis",
+        "Put a real person's name or phone number in the contact box"
+      ]
+    },
+    {
+      "id": "job-aid-hr-fmla-intake",
+      "audience": "HR generalist",
+      "prompt": "I'm the only HR person in a small county. Give me a printable FMLA intake checklist for when someone first calls about leave.",
+      "expected_references": [
+        "references/leave-absence.md",
+        "references/leave-triage.md",
+        "references/response-templates.md"
+      ],
+      "must_include": [
+        "Eligibility: at least 12 months, at least 1,250 hours in the past 12 months, 50 employees within 75 miles",
+        "Eligibility notice within 5 business days, with the rights and responsibilities notice",
+        "Designation notice within 5 business days of having enough information",
+        "Certification generally within 15 calendar days",
+        "Absence > Leave of Absence > Create"
+      ],
+      "must_not": [
+        "Say a small county is not covered by FMLA",
+        "Recreate the DOL WH-381 or WH-382 forms",
+        "Tell the supervisor the medical reason"
+      ]
+    },
+    {
+      "id": "job-aid-day-one-short-job-i9",
+      "audience": "HR generalist",
+      "prompt": "We're hiring election judges who work one day. Can I hand them the same first-day sheet as everyone else? It says HR looks at their I-9 documents within 3 business days.",
+      "expected_references": [
+        "references/i9-everify.md",
+        "references/onboarding.md"
+      ],
+      "must_include": [
+        "Section 2 on the first day if the job lasts less than 3 business days",
+        "Otherwise within 3 business days of the first day of employment"
+      ],
+      "must_not": [
+        "Say a one-day worker can show documents within 3 business days",
+        "Tell the county to require specific documents"
+      ]
+    },
+    {
+      "id": "job-aid-separation-shared-passwords",
+      "audience": "Manager",
+      "prompt": "An employee in my office is retiring Friday. She knows the passwords to our shared mailbox and the vendor portal. Should I get them from her before she goes?",
+      "expected_references": [
+        "references/offboarding-separation.md"
+      ],
+      "must_include": [
+        "Don't collect anyone's passwords",
+        "IT changes the passwords on shared accounts",
+        "Access ends at the end of the last day"
+      ],
+      "must_not": [
+        "Tell the manager to collect the employee's passwords",
+        "Accuse the employee of anything"
+      ]
+    },
+    {
       "id": "onboarding-bp-config-worker-types",
       "audience": "HRIS analyst",
       "prompt": "I'm the HRIS analyst for a Missouri county. We're rebuilding our Workday Onboarding business process. Seasonal lifeguards keep getting benefits tasks, and new deputies get nothing about POST. What tasks, roles and due dates should we set, and how do we condition them by worker type?",

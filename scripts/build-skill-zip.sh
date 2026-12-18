@@ -15,7 +15,8 @@
 # or a references/ / templates/ / schemas/ path named in SKILL.md is not in the zip.
 set -euo pipefail
 
-# What goes into the zip (taken from the repo root when present).
+# What goes into the zip (taken from the repo root when present). Folders are
+# copied whole, subfolders included (templates/job-aids/ goes in with templates/).
 INCLUDE=(SKILL.md references templates schemas DISCLAIMER.md LICENSE)
 # Files that must be present.
 REQUIRED=(SKILL.md DISCLAIMER.md LICENSE)

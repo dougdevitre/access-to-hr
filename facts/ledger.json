@@ -2450,7 +2450,8 @@
       "verified_on": "2026-12-18",
       "files": [
         "references/leave-absence.md",
-        "references/leave-triage.md"
+        "references/leave-triage.md",
+        "templates/job-aids/hr-fmla-intake.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
@@ -2469,7 +2470,8 @@
       "verified_on": "2026-12-18",
       "files": [
         "references/leave-absence.md",
-        "references/leave-triage.md"
+        "references/leave-triage.md",
+        "templates/job-aids/hr-fmla-intake.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
@@ -2490,7 +2492,8 @@
       "verified_on": "2026-12-18",
       "files": [
         "references/leave-absence.md",
-        "references/leave-triage.md"
+        "references/leave-triage.md",
+        "templates/job-aids/hr-fmla-intake.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
@@ -2606,7 +2609,8 @@
         "Notices within 5 business days",
         "Within **5 business days** of the initial request for leave",
         "Eligibility notice within 5 business days of the request, or of learning the leave may be for an FMLA reason, absent extenuating circumstances (29 CFR 825.300(b))",
-        "eligibility and designation notices are due within 5 business days, absent extenuating circumstances; 29 CFR 825.300(b)(1), (d)(1)"
+        "eligibility and designation notices are due within 5 business days, absent extenuating circumstances; 29 CFR 825.300(b)(1), (d)(1)",
+        "Within 5 business days of the request, or of learning the leave may be for an FMLA reason, absent extenuating circumstances"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
       "jurisdiction": "US",
@@ -2615,7 +2619,8 @@
         "references/compliance.md",
         "references/hr-kpi-baseline.md",
         "references/leave-absence.md",
-        "references/leave-triage.md"
+        "references/leave-triage.md",
+        "templates/job-aids/hr-fmla-intake.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
@@ -2632,7 +2637,8 @@
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "templates/job-aids/hr-fmla-intake.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation"
@@ -2653,7 +2659,8 @@
       "files": [
         "references/compliance.md",
         "references/leave-absence.md",
-        "references/leave-triage.md"
+        "references/leave-triage.md",
+        "templates/job-aids/hr-fmla-intake.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
@@ -2664,13 +2671,15 @@
       "claim": "Employees must generally return FMLA medical certification within 15 calendar days after the employer's request.",
       "value": "Employee returns it generally within **15 calendar days** after the employer's request | 29 CFR 825.305(b)",
       "match": [
-        "Employee returns it generally within **15 calendar days** after the employer's request | 29 CFR 825.305(b)"
+        "Employee returns it generally within **15 calendar days** after the employer's request | 29 CFR 825.305(b)",
+        "the employee returns it generally within 15 calendar days after the request"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part825.xml",
       "jurisdiction": "US",
       "verified_on": "2026-12-17",
       "files": [
-        "references/leave-absence.md"
+        "references/leave-absence.md",
+        "templates/job-aids/hr-fmla-intake.md"
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation"
@@ -3124,16 +3133,19 @@
       "match": [
         "report the injury to your carrier/TPA within 5 days",
         "Injury reported to carrier/TPA within 5 days (Missouri, RSMo 287.380.1; carrier/TPA then files the FROI with DWC within 30 days)",
-        "Employers must report every injury to their WC carrier or third-party administrator within **5 days** of the"
+        "Employers must report every injury to their WC carrier or third-party administrator within **5 days** of the",
+        "the county reports every injury to its carrier or TPA within 5 days of the injury or of the employee's report, whichever is later, and the carrier or TPA (or the county itself, if it self-insures without a TPA) files the report with the Missouri Division of Workers' Compensation within 30 days after knowledge of the injury (RSMo 287.380.1)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.380",
       "jurisdiction": "MO",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
-        "references/workers-compensation.md"
+        "references/workers-compensation.md",
+        "templates/job-aids/missouri-supervisor-injury-quick-card.md"
       ],
       "recheck_on": "2027-09-15",
-      "cycle": "mo-session"
+      "cycle": "mo-session",
+      "verification_note": "RSMo 287.380.1, revisor.mo.gov, read 2026-12-18: \"Every employer or his insurer ... shall within thirty days after knowledge of the injury, file with the division ... a full and complete report of every injury or death ... Employers shall report all injuries to their insurance carrier, or third-party administrators, if applicable, within five days of the date of the injury or within five days of the date on which the injury was reported to the employer by the employee, whichever is later. Where an employer reports injuries ... to his insurer or third-party administrator, the insurer or third-party administrator shall be responsible for filing the report\""
     },
     {
       "id": "mo-wc-froi-division-30-days",
@@ -3142,17 +3154,20 @@
       "match": [
         "must file a report with the Division of Workers' Compensation within **30 days** after knowledge of the injury",
         "usually by your carrier/pool/TPA within 30 days of knowledge, RSMo 287.380); report the injury to your carrier/TPA within 5 days",
-        "files a report of \"every injury or death\" with the Division of Workers' Compensation within 30 days after knowledge of the injury, and the employer reports injuries to its carrier or TPA within 5 days"
+        "files a report of \"every injury or death\" with the Division of Workers' Compensation within 30 days after knowledge of the injury, and the employer reports injuries to its carrier or TPA within 5 days",
+        "the county reports every injury to its carrier or TPA within 5 days of the injury or of the employee's report, whichever is later, and the carrier or TPA (or the county itself, if it self-insures without a TPA) files the report with the Missouri Division of Workers' Compensation within 30 days after knowledge of the injury (RSMo 287.380.1)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.380",
       "jurisdiction": "MO",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/death-in-service.md",
-        "references/workers-compensation.md"
+        "references/workers-compensation.md",
+        "templates/job-aids/missouri-supervisor-injury-quick-card.md"
       ],
       "recheck_on": "2027-09-15",
-      "cycle": "mo-session"
+      "cycle": "mo-session",
+      "verification_note": "RSMo 287.380.1, revisor.mo.gov, read 2026-12-18: \"Every employer or his insurer ... shall within thirty days after knowledge of the injury, file with the division ... a full and complete report of every injury or death ... Employers shall report all injuries to their insurance carrier, or third-party administrators, if applicable, within five days of the date of the injury or within five days of the date on which the injury was reported to the employer by the employee, whichever is later. Where an employer reports injuries ... to his insurer or third-party administrator, the insurer or third-party administrator shall be responsible for filing the report\""
     },
     {
       "id": "mo-wc-employer-directs-care",
@@ -4787,7 +4802,8 @@
         "references/compliance.md",
         "references/onboarding.md",
         "references/records-management.md",
-        "references/i9-everify.md"
+        "references/i9-everify.md",
+        "templates/job-aids/new-hire-day-one.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation",
@@ -4809,7 +4825,8 @@
         "references/compliance.md",
         "references/onboarding.md",
         "references/records-management.md",
-        "references/i9-everify.md"
+        "references/i9-everify.md",
+        "templates/job-aids/new-hire-day-one.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"
@@ -4826,7 +4843,8 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/onboarding.md",
-        "references/i9-everify.md"
+        "references/i9-everify.md",
+        "templates/job-aids/new-hire-day-one.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation"

@@ -59,6 +59,10 @@ work of helping people move from the old way to the new one and making the new w
 
 Use Workday Learning to assign and track — see references/learning-development.md.
 
+Ready-made one-page job aids (time-off and timesheet approval, starting a requisition, a new
+hire's first day, HR FMLA intake, a Missouri supervisor injury quick card, and a manager
+separation checklist) are in templates/job-aids/; see templates/README.md, "Job aids".
+
 ---
 
 ## Adoption Metrics

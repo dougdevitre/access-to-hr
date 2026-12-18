@@ -8,6 +8,8 @@ HR staff write the same letters many times a month. A shared format keeps them c
 privacy-safe and auditable. Use a template here when someone asks for a letter or notice
 (the **Draft a Letter or Notice** shape in `references/response-templates.md`). If no template
 fits, follow the same header and rules when drafting one.
+For a printable one-page job aid (a step sheet for managers, supervisors, new hires or HR),
+see "Job aids" below.
 
 ## What a template is not
 
@@ -113,6 +115,75 @@ recommendation. It points to the board memo's cost table instead of costing the 
 and it describes the position's duties, not the incumbent's performance (see "Reclassification
 Analysis Memo" in references/job-classification.md).
 
+## Job aids
+
+`templates/job-aids/` holds printable one-page job aids: short, step-by-step sheets HR hands to
+managers, supervisors, new hires and its own staff for tasks they do often. They answer the
+"one-page guides and job aids" call in references/change-management-adoption.md, "Training by
+Role". A job aid is not a letter: nobody signs it or sends it to one person, so it uses a
+job-aid variant of the standard header and a `## Job aid` section instead of a `letter` block.
+
+```
+# Job Aid: [TASK, AND WHO IT IS FOR]
+
+> **Draft for HR or counsel review — not legal advice.** [ONE LINE ON WHAT TO CHECK BEFORE PRINTING]
+
+| Field | Value |
+|---|---|
+| Purpose | [WHAT THE AID HELPS SOMEONE DO] |
+| Who uses it | [ROLES, NEVER NAMES] |
+| Workday path | [A DOCUMENTED PATH IN BACKTICKS, OR "path varies by tenant — check with your HRIS admin"] |
+| Missouri only | [Yes or No] |
+| Ledger facts | [FACT IDS FROM facts/ledger.json, OR none] |
+
+## Job aid
+
+**Workday path (verify in your tenant):** [THE SAME PATH OR THE "VARIES" WORDING]
+
+[FIVE TO EIGHT STEPS, CHECKLISTS, WATCH-OUTS]
+
+**Who to call**
+
+| For | Who | Phone or email |
+|---|---|---|
+| [TOPIC] | [CONTACT ROLE] | [PHONE OR EMAIL] |
+
+Job aid, not policy or legal advice. Your county's policy, MOU and Workday tenant decide. Reviewed by [HR ROLE] on [DATE].
+
+## Notes for HR
+
+[WHERE EACH STEP COMES FROM, WHAT TO FILL IN BEFORE PRINTING]
+```
+
+HR prints only the `## Job aid` section, so it must stand on its own:
+
+| Rule | Detail |
+|---|---|
+| Title | Starts with "Job Aid:". A Missouri-only aid says Missouri in its title and inside the `## Job aid` section. |
+| Banner | The banner sits at the top of the file, above the header, for HR. It is not printed. |
+| Workday path | The `## Job aid` section carries the line "**Workday path (verify in your tenant):**". Every path is written in backticks and must already appear in SKILL.md, "Quick Navigation Reference", or a `references/` file. Never invent a menu path: if the skill does not document one (mobile approvals, onboarding tasks, an injury report), write "path varies by tenant — check with your HRIS admin". |
+| Who to call | A "**Who to call**" box near the end: a table of contact roles with [PHONE OR EMAIL] placeholders, filled in by the county before printing. Never a person's name. |
+| Closing note | The line "Job aid, not policy or legal advice. Your county's policy, MOU and Workday tenant decide." and a "Reviewed by [HR ROLE] on [DATE]." placeholder. |
+| Markers | No `[VERIFY` anywhere, and no `[CHECK LOCALLY` inside the `## Job aid` section (it may appear in Notes for HR). Use a [PLACEHOLDER] for the county's own detail. |
+| Figures | Same rule as letters: every deadline, figure and citation is a ledger fact named in the header, matched through the aid's own sentence, and each fact lists the aid in its `files`. Missouri rules carry a Missouri label inside the aid. |
+| Length | One printed page: at most 60 non-blank lines in the `## Job aid` section. |
+| Tone | Calm, plain and practical. An injury aid never discourages, delays or talks anyone out of reporting. |
+
+| Job aid | For | Missouri only |
+|---|---|---|
+| `templates/job-aids/manager-approve-time-off.md` | Managers: approve time off on desktop or mobile, and what goes to HR instead | No |
+| `templates/job-aids/manager-approve-timesheets.md` | Managers: approve timesheets on desktop or mobile, and corrections | No |
+| `templates/job-aids/manager-start-requisition.md` | Hiring managers: position checks and starting a requisition | No |
+| `templates/job-aids/new-hire-day-one.md` | New employees and their managers: Day 1 | No |
+| `templates/job-aids/hr-fmla-intake.md` | HR: FMLA intake, eligibility, notices and the Workday record | No |
+| `templates/job-aids/missouri-supervisor-injury-quick-card.md` | Supervisors: injury response, scene and witnesses, and the Missouri 5-day and 30-day reporting rule | Yes |
+| `templates/job-aids/manager-separation-checklist.md` | Managers: when an employee leaves | No |
+
+Merit worksheet steps, how to read a pay slip, and Spanish versions of the employee aids are
+not in the set yet: the skill does not document those Workday paths, and translations need a
+fluent review first. To ask the skill for a new aid, use the Job Aid shape in
+references/response-templates.md; it follows the same rules.
+
 Discipline templates (warnings, suspensions, pre-disciplinary notices) are not in the starter
 set. They depend heavily on civil service rules and MOUs and need counsel review before they
 are added.
@@ -128,3 +199,10 @@ email addresses, realistic names or unverified phone numbers; no `[VERIFY` marke
 counsel-review line on discipline and separation templates; and that every figure and
 citation comes from a ledger fact the header lists, and that each of those facts lists the
 template in its `files`.
+
+The same test lints every `templates/job-aids/*.md` file against the job-aid rules above
+(header, the Workday path line, documented paths only, the Who to call box, the closing note,
+markers, ledger figures and Missouri labels), and fails if `templates/` gains any other
+subfolder, so a new folder cannot skip the checks. `scripts/check-mo-labels.mjs` and
+`scripts/scan-unledgered.mjs` read the job aids too, and `scripts/build-skill-zip.sh` packages
+them with the rest of `templates/`.
