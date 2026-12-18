@@ -54,10 +54,10 @@ measured from.
 
 | Owner | Covers |
 |---|---|
-| HR | HR Partner or HR Director; HRIS for Workday steps |
+| HR | HR Partner or HR Director; HRIS for Workday steps and the Workday account |
 | Payroll | Final time, final pay, leave payout, deductions, retirement wage reporting |
 | Benefits | Benefits end dates, COBRA event, life insurance, retirement and deferred compensation notices |
-| IT | Email, network and county systems; HRIS for the Workday account |
+| IT | Email, network and county systems |
 | Facilities | Building badges, keys, county property collection with the department |
 | Finance | Purchasing cards, fuel cards, county accounts, unemployment billing |
 | Agency terminal coordinator | Criminal justice systems access (law enforcement agencies only) |
@@ -72,13 +72,17 @@ measured from.
 | C3 | Final time entered and approved; final pay date and any leave payout confirmed against "Final Pay" and "Leave Payout" below, county policy and the MOU | Payroll | |
 | C4 | Benefits end dates confirmed; COBRA qualifying event reported to the plan administrator; life insurance, retirement plan and deferred compensation notified as each plan requires | Benefits | |
 | C5 | County property listed (keys, badge, laptop, phone, vehicle, uniforms, weapons) and return arranged with the department | Facilities | |
-| C6 | Access removal scheduled for the end of the last shift: network, email, county systems and the Workday account | IT | |
+| C6 | Access removal scheduled for the end of the last shift: network, email and county systems (the Workday account ends with the Terminate Employee business process, C2 and C10b) | IT | |
 | C7 | Purchasing and fuel cards scheduled for cancellation on the last day | Finance | |
 | C8 | Law enforcement only: criminal justice systems access scheduled for removal immediately at separation | Agency terminal coordinator | |
 | **On the last day** | | | |
 | C9 | Property collected; what was returned and what was not is documented | Facilities | |
-| C10 | Network, email, building and Workday access disabled; criminal justice systems access removed (law enforcement) | IT; Agency terminal coordinator | |
-| C11 | Final pay delivered, or the date it will be paid given in writing; separation letter given (see "Letters" below) | Payroll; HR | |
+| C10a | Network, email and county systems access disabled | IT | |
+| C10b | Workday account inactive at the termination effective date | HR | |
+| C10c | Building badges and keys deactivated or collected | Facilities | |
+| C10d | Law enforcement only: criminal justice systems access removed | Agency terminal coordinator | |
+| C11a | Final pay delivered, or the date it will be paid given to HR in writing for the separation letter | Payroll | |
+| C11b | Separation letter given (see "Letters" below) | HR | |
 | C12 | Exit interview offered (voluntary separations; see "Exit Interviews" below) | HR | |
 | **After the last day** | | | |
 | C13 | Confirm the Workday subprocesses completed: open the Terminate Employee business process and check that every subprocess and to-do it started is complete, including the benefits end dates and COBRA event the termination often triggers automatically, and that the pay through date matches what payroll confirmed. Subprocess and to-do names vary by tenant `[CHECK LOCALLY: the subprocesses and to-dos in your tenant's Terminate Employee business process]` | HR | |
@@ -94,10 +98,10 @@ measured from.
 
 | # | Step | Owner | Done (date, initials) |
 |---|---|---|---|
-| R1 | Written resignation received and attached in Workday; receipt and last day acknowledged in writing (templates/resignation-acknowledgment.md) | HR | |
+| R1 | Written resignation received and attached in Workday; receipt and last day acknowledged in writing (templates/resignation-acknowledgment.md). A resignation tied to an investigation, discipline or a complaint goes to HR leadership and the county counselor first; see R6 | HR | |
 | R2 | If the employee asks to leave earlier than the notice date, or to withdraw the resignation, route it to the appointing authority and HR leadership; the decision follows county policy and the MOU `[CHECK LOCALLY: resignation acceptance and rescission rules in county policy and each MOU]` | HR | |
 | R3 | Rehire eligibility set per policy, with the reason documented when "No" | HR | |
-| R4 | Final pay timing for a resignation checked ("Final Pay" below; Missouri: no specific Missouri deadline, so follow the county counselor's position) | Payroll | |
+| R4 | Final pay timing for a resignation checked ("Final Pay" below; Missouri: no specific Missouri deadline for a resignation; whether the final-pay statute reaches counties is the county counselor's position) | Payroll | |
 | R5 | Separation benefits information letter or separation confirmation letter sent (see "Letters" below) | HR | |
 | R6 | Law enforcement: a resignation does not end the Missouri POST notice duty or decide whether an open investigation continues; the sheriff decides with the county counselor (references/public-safety-hr.md) | HR | |
 
@@ -119,7 +123,10 @@ measured from.
 | I1 | Decision record on file: the appointing authority decided with HR leadership and the county counselor, and every civil service and MOU step is documented | HR | |
 | I2 | Pre-termination notice and opportunity to respond given where required (see "Government note" above; templates/discipline-pre-disciplinary-notice.md) | HR | |
 | I3 | County counselor reviewed the separation before the effective date, including any withholding order ("Final Pay" below) and any separation agreement ("Separation and Release Agreements" below) | HR | |
-| I4 | Access removal timed to the moment the employee is told, not the end of the shift | IT; Agency terminal coordinator | |
+| I4a | Network, email and county systems access removal timed to the moment the employee is told, not the end of the shift | IT | |
+| I4b | Workday account removal timed the same way | HR | |
+| I4c | Building badges and keys deactivated at the same moment | Facilities | |
+| I4d | Law enforcement only: criminal justice systems access removed at the same moment | Agency terminal coordinator | |
 | I5 | Final pay timing for a discharge checked ("Final Pay" below); no deduction for unreturned property without the county counselor | Payroll | |
 | I6 | Appeal or grievance rights stated as civil service rules and the MOU provide `[CHECK LOCALLY: appeal and grievance steps in civil service rules and each MOU]` | HR | |
 | I7 | Reason code accurate and defensible; documents kept for a possible unemployment claim ("Unemployment" below) | HR | |
@@ -128,7 +135,7 @@ measured from.
 
 | # | Step | Owner | Done (date, initials) |
 |---|---|---|---|
-| L1 | Board action or other authorization on file; the selection was made by the appointing authority, HR leadership and the board under civil service rules and the MOU (seniority, bumping) | HR | |
+| L1 | Board action or other authorization on file; the selection was made by the appointing authority and the board, with HR leadership and the county counselor, under civil service rules and the MOU (seniority, bumping) | HR | |
 | L2 | Recall list rights and any notice the MOU or civil service rules require documented `[CHECK LOCALLY: layoff notice, bumping and recall rules in civil service rules and each MOU]`; ask the county counselor whether any other advance-notice law applies | HR | |
 | L3 | Any separation agreement or group exit program drafted with the county counselor, including the group disclosures ("Separation and Release Agreements" below) | HR | |
 | L4 | Position closed only if the board eliminated it ("Close position" in "Workday — Terminate Employee") | HR | |
@@ -151,12 +158,16 @@ own owner-per-step checklist, the family liaison role and the family letter
 (templates/missouri-death-in-service-family-letter.md for Missouri counties). Never send the
 separation confirmation letter or any other standard separation letter to the family.
 
+For the Offboarding KPIs, record C9, C14 and C15 from the matching death-in-service.md steps
+(county property; Remove system access; final pay), and mark the other core steps n/a with the
+reason "death; see death-in-service.md".
+
 | # | Step | Owner | Done (date, initials) |
 |---|---|---|---|
-| D1 | Family liaison named; the family is contacted only by the liaison, in person or by phone, never first by letter or Workday notification | HR | |
+| D1 | Family liaison named; the family is contacted only by the liaison, in person or by phone, never by email, letter or a Workday notification | HR | |
 | D2 | Workday termination with the death reason; check the subprocesses so no automated notice reaches the family before the liaison has spoken with them (references/death-in-service.md, "Step 2 — Workday and Payroll") | HR | |
 | D3 | Final pay recipient confirmed with the county counselor before release | Payroll | |
-| D4 | County property asked for gently, later, and never made a condition of anything | Facilities | |
+| D4 | County property asked for gently, later, and never made a condition of anything | HR (family liaison, with the department) | |
 
 ### Job Abandonment
 

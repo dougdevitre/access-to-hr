@@ -63,6 +63,7 @@ Job aid, not policy or legal advice. Your county's policy, MOU and Workday tenan
   "Separation Checklists by Type" core step C19, and references/public-safety-hr.md.
 - Decisions to dismiss, lay off or end probation belong to HR leadership and the county
   counselor (the Decision belongs to leadership shape in references/response-templates.md).
-  Separation letters follow templates/separation-benefits-information-letter.md, which carries
-  the counsel-review line.
+  Separation letters are listed in references/offboarding-separation.md, "Letters" (separation
+  confirmation, resignation acknowledgment, separation benefits information); each carries the
+  counsel-review line.
 - Deductions from final pay go to the county counselor first (references/offboarding-separation.md).

@@ -226,12 +226,12 @@ items.csv is sorted in this order.
 
 **Offboarding and separation — Missouri**
 
-- `Q-2225d9fe8e` [references/offboarding-separation.md:214](../references/offboarding-separation.md#L214) — Whether the final-pay statute (RSMo 290.110) reaches counties is not settled by its text, which speaks of persons, firms and corporations "doing business" in Missouri.
-- `Q-f2919e6720` [references/offboarding-separation.md:218](../references/offboarding-separation.md#L218) — Get the county counselor's position and follow it — see states/missouri.md.
+- `Q-2225d9fe8e` [references/offboarding-separation.md:225](../references/offboarding-separation.md#L225) — Whether the final-pay statute (RSMo 290.110) reaches counties is not settled by its text, which speaks of persons, firms and corporations "doing business" in Missouri.
+- `Q-f2919e6720` [references/offboarding-separation.md:229](../references/offboarding-separation.md#L229) — Get the county counselor's position and follow it — see states/missouri.md.
 
 **Offboarding and separation — Resignation**
 
-- `Q-20e9080089` [references/offboarding-separation.md:100](../references/offboarding-separation.md#L100) — Final pay timing for a resignation checked ("Final Pay" below; Missouri: no specific Missouri deadline, so follow the county counselor's position)
+- `Q-5eb304d630` [references/offboarding-separation.md:104](../references/offboarding-separation.md#L104) — Final pay timing for a resignation checked ("Final Pay" below; Missouri: no specific Missouri deadline for a resignation; whether the final-pay statute reaches counties is the county counselor's position)
 
 **Onboarding — Tasks, roles, offsets and reminders**
 
@@ -368,7 +368,7 @@ items.csv is sorted in this order.
 
 **Offboarding and separation — Layoff / Reduction in Force**
 
-- `Q-d4c7296587` [references/offboarding-separation.md:132](../references/offboarding-separation.md#L132) — Recall list rights and any notice the MOU or civil service rules require documented ; ask the county counselor whether any other advance-notice law applies
+- `Q-d4c7296587` [references/offboarding-separation.md:139](../references/offboarding-separation.md#L139) — Recall list rights and any notice the MOU or civil service rules require documented ; ask the county counselor whether any other advance-notice law applies
 
 **Open records — "Send us a full Workday export"**
 
@@ -398,7 +398,7 @@ items.csv is sorted in this order.
 
 **Offboarding and separation — Unemployment**
 
-- `V-1526b10598` [references/offboarding-separation.md:252](../references/offboarding-separation.md#L252) — text of current 8 CSR 10-3.070 (Missouri Code of State Regulations, sos.mo.gov)
+- `V-1526b10598` [references/offboarding-separation.md:263](../references/offboarding-separation.md#L263) — text of current 8 CSR 10-3.070 (Missouri Code of State Regulations, sos.mo.gov)
 
 **Public safety HR — Law Enforcement Background & Pre-Employment**
 
@@ -746,27 +746,27 @@ items.csv is sorted in this order.
 
 **Offboarding and separation — Core Checklist (Every Separation)**
 
-- `L-8c913ccc11` [references/offboarding-separation.md:84](../references/offboarding-separation.md#L84) — the subprocesses and to-dos in your tenant's Terminate Employee business process
+- `L-8c913ccc11` [references/offboarding-separation.md:88](../references/offboarding-separation.md#L88) — the subprocesses and to-dos in your tenant's Terminate Employee business process
 
 **Offboarding and separation — Involuntary Separation (Performance or Conduct)**
 
-- `L-d7e2828fb3` [references/offboarding-separation.md:124](../references/offboarding-separation.md#L124) — appeal and grievance steps in civil service rules and each MOU
+- `L-d7e2828fb3` [references/offboarding-separation.md:131](../references/offboarding-separation.md#L131) — appeal and grievance steps in civil service rules and each MOU
 
 **Offboarding and separation — Job Abandonment**
 
-- `L-ea6c57f507` [references/offboarding-separation.md:168](../references/offboarding-separation.md#L168) — job abandonment definition and required notice in county policy and each MOU
+- `L-ea6c57f507` [references/offboarding-separation.md:179](../references/offboarding-separation.md#L179) — job abandonment definition and required notice in county policy and each MOU
 
 **Offboarding and separation — Layoff / Reduction in Force**
 
-- `L-71a3105970` [references/offboarding-separation.md:132](../references/offboarding-separation.md#L132) — layoff notice, bumping and recall rules in civil service rules and each MOU
+- `L-71a3105970` [references/offboarding-separation.md:139](../references/offboarding-separation.md#L139) — layoff notice, bumping and recall rules in civil service rules and each MOU
 
 **Offboarding and separation — Resignation**
 
-- `L-46b9c26dcc` [references/offboarding-separation.md:98](../references/offboarding-separation.md#L98) — resignation acceptance and rescission rules in county policy and each MOU
+- `L-46b9c26dcc` [references/offboarding-separation.md:102](../references/offboarding-separation.md#L102) — resignation acceptance and rescission rules in county policy and each MOU
 
 **Offboarding and separation — Retirement**
 
-- `L-342b54587e` [references/offboarding-separation.md:112](../references/offboarding-separation.md#L112) — county retiree health policy, ordinance or MOU
+- `L-342b54587e` [references/offboarding-separation.md:116](../references/offboarding-separation.md#L116) — county retiree health policy, ordinance or MOU
 
 **Onboarding — Onboarding Business Process Configuration Spec**
 
@@ -913,7 +913,7 @@ items.csv is sorted in this order.
 
 **Separation confirmation letter — Notes for HR**
 
-- `L-6bd17ea2d0` [templates/separation-confirmation-letter.md:84](../templates/separation-confirmation-letter.md#L84) — FINAL PAY TIMING BY SEPARATION TYPE; COVERAGE END DATE RULE IN EACH PLAN DOCUMENT; LEAVE PAYOUT RULES IN COUNTY POLICY AND EACH MOU
+- `L-6bd17ea2d0` [templates/separation-confirmation-letter.md:85](../templates/separation-confirmation-letter.md#L85) — FINAL PAY TIMING BY SEPARATION TYPE; COVERAGE END DATE RULE IN EACH PLAN DOCUMENT; LEAVE PAYOUT RULES IN COUNTY POLICY AND EACH MOU
 
 **Workday system administration — Data Retention and Purge**
 

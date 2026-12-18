@@ -40,6 +40,7 @@ Final pay
   [PAYOUT OF ACCRUED LEAVE, IF ANY, AS SET BY COUNTY POLICY OR THE MOU, OR "None"]
 
 Health and other benefits
+  [DELETE THIS SECTION IF THE EMPLOYEE HAD NO COUNTY BENEFITS]
   Your county health coverage ends on [COVERAGE END DATE].
   [OTHER BENEFITS AND THEIR END DATES, FOR EXAMPLE DENTAL, VISION, LIFE INSURANCE, OR "None"]
   A separate notice about continuing your health coverage (COBRA) will be sent to you by

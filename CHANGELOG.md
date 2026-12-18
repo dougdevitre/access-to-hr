@@ -19,7 +19,8 @@ see when a rule or figure changed. Dates are when the change was made in this re
   event and the pay through date; tenant-specific names are marked `[CHECK LOCALLY]`.
 - **KPI links.** "Terminated users with active system access: 0" now also reads from core step
   C14 (`RPT-07`) and "Final pay errors: 0" from core step C15 (payroll correction log); a blank
-  step is an open item, not a zero.
+  step is an open item, not a zero. For a death, C9, C14 and C15 are recorded from the matching
+  references/death-in-service.md steps and the other core steps are marked n/a.
 - **Decisions stay with leadership.** Whether to terminate, who is selected in a reduction in
   force, whether an absence is job abandonment and whether to accept a resignation early or let
   it be withdrawn are decided by the appointing authority with HR leadership and the county
