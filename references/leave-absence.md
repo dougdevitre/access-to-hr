@@ -223,11 +223,11 @@ Checked 2026-10-23; entries dated 2026-12-17 or 2026-12-18 were read on that dat
 
 - DOL, Family and Medical Leave (FMLA): https://www.dol.gov/general/topic/benefits-leave/fmla
 - DOL, Fact Sheet #28 (FMLA): https://www.dol.gov/agencies/whd/fact-sheets/28-fmla
-- DOL, Fact Sheet #28D, Employer Notification Requirements: https://www.dol.gov/agencies/whd/fact-sheets/28d-fmla-employer%20notification
+- DOL, Fact Sheet #28D, Employer Notification Requirements (March 2025), read 2026-12-18: https://www.dol.gov/agencies/whd/fact-sheets/28d-fmla-employer%20notification
 - DOL WHD forms page (FMLA forms WH-380-E, WH-380-F, WH-381, WH-382, WH-384, WH-385, WH-385-V), read 2026-12-18: https://www.dol.gov/agencies/whd/forms
-- DOL, Military Family Leave under the FMLA: https://www.dol.gov/sites/dolgov/files/WHD/flsa/FMLA-Military-092225-public.pdf
+- DOL, Military Family Leave under the FMLA (WHD presentation), read 2026-12-18: https://www.dol.gov/sites/dolgov/files/WHD/flsa/FMLA-Military-092225-public.pdf
 - EEOC, What You Should Know About the Pregnant Workers Fairness Act: https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act
-- DOL, Fact Sheet #73, FLSA Protections to Pump at Work: https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers
+- DOL, Fact Sheet #73, FLSA Protections to Pump at Work (revised December 2025), read 2026-12-18: https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers
 - MO DOLIR, Wages, Hours & Dismissal Rights FAQ: https://labor.mo.gov/faq/topic/wages-hours-dismissal-rights
 - Missouri RSMo 105.270 (military leave, public employees), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=105.270
 - Missouri RSMo 285.630 (VESSA leave), re-read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.630

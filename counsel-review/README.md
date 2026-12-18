@@ -16,18 +16,18 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-198 items.
+200 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
-| OPEN QUESTION | 53 | County counselor |
+| OPEN QUESTION | 55 | County counselor |
 | VERIFY | 36 | Counsel or HR (source check) |
 | CHECK LOCALLY | 109 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
-| Missouri (MO) | 45 | 11 | 0 | 56 |
-| Federal (US) | 4 | 9 | 0 | 13 |
+| Missouri (MO) | 46 | 11 | 0 | 57 |
+| Federal (US) | 5 | 9 | 0 | 14 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
 | County policy | 0 | 0 | 109 | 109 |
 | Jurisdiction unclear | 3 | 5 | 0 | 8 |
@@ -57,7 +57,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/privacy-and-redaction.md](../references/privacy-and-redaction.md) | 1 | 0 | 0 | 1 |
 | [references/public-safety-hr.md](../references/public-safety-hr.md) | 3 | 6 | 1 | 10 |
 | [references/records-management.md](../references/records-management.md) | 1 | 6 | 7 | 14 |
-| [references/recruiting.md](../references/recruiting.md) | 3 | 0 | 2 | 5 |
+| [references/recruiting.md](../references/recruiting.md) | 5 | 0 | 2 | 7 |
 | [references/report-catalog.md](../references/report-catalog.md) | 2 | 0 | 22 | 24 |
 | [references/seasonal-temp-workforce.md](../references/seasonal-temp-workforce.md) | 2 | 1 | 0 | 3 |
 | [references/start-here-by-role.md](../references/start-here-by-role.md) | 2 | 0 | 0 | 2 |
@@ -91,7 +91,7 @@ and is not listed. Sentences each phrase matched (a sentence can match more than
 | (county) counselor decides / counsel decides | 18 |
 | the county counselor's call / position / view | 5 |
 | ask (or confirm with) the county counselor whether | 4 |
-| a question (questions) for the county counselor / county counsel | 17 |
+| a question (questions) for the county counselor / county counsel | 19 |
 
 ## Recommended review order
 
@@ -128,9 +128,9 @@ items.csv is sorted in this order.
 
 ## Items
 
-### OPEN QUESTION (53)
+### OPEN QUESTION (55)
 
-#### OPEN QUESTION — Missouri (MO) (45)
+#### OPEN QUESTION — Missouri (MO) (46)
 
 **Board memo reclassification — Notes for HR**
 
@@ -224,12 +224,12 @@ items.csv is sorted in this order.
 
 **Open records — Missouri — Law Enforcement Officer Investigation Records**
 
-- `Q-3c42f7bb66` [references/open-records-requests.md:298](../references/open-records-requests.md#L298) — The county counselor decides how 590.502 applies to each record; see references/public-safety-hr.md, "Missouri Officer Investigation Rights".
+- `Q-3c42f7bb66` [references/open-records-requests.md:302](../references/open-records-requests.md#L302) — The county counselor decides how 590.502 applies to each record; see references/public-safety-hr.md, "Missouri Officer Investigation Rights".
 
 **Public safety HR — Law Enforcement Background & Pre-Employment**
 
-- `Q-a1073e5d1d` [references/public-safety-hr.md:368](../references/public-safety-hr.md#L368) — Records: keep results out of the personnel file (references/records-management.md, "What Goes in the Personnel File"), in a restricted folder like psychological and medical results, and destroy them on the county's records retention schedule ; whether they are closed records is the county counselor's call
-- `Q-dedb61d51d` [references/public-safety-hr.md:368](../references/public-safety-hr.md#L368) — Whether results may be used in court or in an appeal, how much weight to give them in a hiring decision, and any state or local rule beyond the sources read are questions for the county counselor.
+- `Q-a1073e5d1d` [references/public-safety-hr.md:372](../references/public-safety-hr.md#L372) — Records: keep results out of the personnel file (references/records-management.md, "What Goes in the Personnel File"), in a restricted folder like psychological and medical results, and destroy them on the county's records retention schedule ; whether they are closed records is the county counselor's call
+- `Q-dedb61d51d` [references/public-safety-hr.md:372](../references/public-safety-hr.md#L372) — Whether results may be used in court or in an appeal, how much weight to give them in a hiring decision, and any state or local rule beyond the sources read are questions for the county counselor.
 
 **Public safety HR — Missouri Deputy Sheriff Dismissal Hearing (RSMo 57.275)**
 
@@ -247,6 +247,7 @@ items.csv is sorted in this order.
 **Recruiting — Background Checks**
 
 - `Q-b505fcc4af` [references/recruiting.md:103](../references/recruiting.md#L103) — Whether a county senior center or program is covered is a question for the county counselor.
+- `Q-84f9ea2540` [references/recruiting.md:108](../references/recruiting.md#L108) — Whether a jail position is law enforcement agency or criminal justice employment under these sections, and which check the county runs, is a question for the county counselor and the Highway Patrol
 
 **Recruiting — Veterans' Preference**
 
@@ -280,9 +281,9 @@ items.csv is sorted in this order.
 
 **Time and payroll — Pay Frequency and Payment Method**
 
-- `Q-f21f60d689` [references/time-tracking-payroll.md:105](../references/time-tracking-payroll.md#L105) — Missouri pay frequency for corporations is set by RSMo 290.080, which names "corporations doing business in this state" and railroad operators; its text does not name counties, and whether it reaches a county is a question for the county counselor.
+- `Q-f21f60d689` [references/time-tracking-payroll.md:107](../references/time-tracking-payroll.md#L107) — Missouri pay frequency for corporations is set by RSMo 290.080, which names "corporations doing business in this state" and railroad operators; its text does not name counties, and whether it reaches a county is a question for the county counselor.
 
-#### OPEN QUESTION — Federal (US) (4)
+#### OPEN QUESTION — Federal (US) (5)
 
 **Compliance — EEO Coverage Thresholds**
 
@@ -299,6 +300,7 @@ items.csv is sorted in this order.
 **Recruiting — Background Checks**
 
 - `Q-41e9b3fe2b` [references/recruiting.md:105](../references/recruiting.md#L105) — Whether and how these standards bind a county or court juvenile facility is a question for the county counselor
+- `Q-0d4aabd4e7` [references/recruiting.md:106](../references/recruiting.md#L106) — Whether and how these standards bind a county jail is a question for the county counselor
 
 #### OPEN QUESTION — Kansas (KS) (1)
 
@@ -330,11 +332,11 @@ items.csv is sorted in this order.
 
 **Offboarding and separation — Unemployment**
 
-- `V-1526b10598` [references/offboarding-separation.md:137](../references/offboarding-separation.md#L137) — text of current 8 CSR 10-3.070 (Missouri Code of State Regulations, sos.mo.gov)
+- `V-1526b10598` [references/offboarding-separation.md:138](../references/offboarding-separation.md#L138) — text of current 8 CSR 10-3.070 (Missouri Code of State Regulations, sos.mo.gov)
 
 **Public safety HR — Law Enforcement Background & Pre-Employment**
 
-- `V-e06b68fa12` [references/public-safety-hr.md:367](../references/public-safety-hr.md#L367) — whether the Missouri POST rules in 11 CSR 75 require a psychological evaluation; the rule text was not read
+- `V-e06b68fa12` [references/public-safety-hr.md:371](../references/public-safety-hr.md#L371) — whether the Missouri POST rules in 11 CSR 75 require a psychological evaluation; the rule text was not read
 
 **Records management — Missouri-Specific Retention**
 
@@ -353,11 +355,11 @@ items.csv is sorted in this order.
 
 **Seasonal temp workforce — Special FICA (Tax) Status**
 
-- `V-9657103729` [references/seasonal-temp-workforce.md:248](../references/seasonal-temp-workforce.md#L248) — SSA "Section 218 Agreements – Election Worker FICA Coverage" page for Missouri
+- `V-9657103729` [references/seasonal-temp-workforce.md:250](../references/seasonal-temp-workforce.md#L250) — SSA "Section 218 Agreements – Election Worker FICA Coverage" page for Missouri
 
 **Workers' compensation — Directing Medical Care**
 
-- `V-c02a5370a3` [references/workers-compensation.md:94](../references/workers-compensation.md#L94) — whether a Missouri employer that fails or refuses to provide care after notice must pay for care the employee arranges; neither the statute text nor the Revisor's case note says so — ask the county counselor / carrier
+- `V-c02a5370a3` [references/workers-compensation.md:100](../references/workers-compensation.md#L100) — whether a Missouri employer that fails or refuses to provide care after notice must pay for care the employee arranges; neither the statute text nor the Revisor's case note says so — ask the county counselor / carrier
 
 #### VERIFY — Federal (US) (9)
 
@@ -391,7 +393,7 @@ items.csv is sorted in this order.
 
 **Job classification — Common FLSA Misclassification in County Government**
 
-- `V-e9b9fad574` [references/job-classification.md:328](../references/job-classification.md#L328) — any later appeal, rulemaking or CFR correction, and the salary level DOL currently enforces — dol.gov/agencies/whd/overtime
+- `V-84856b5ad2` [references/job-classification.md:328](../references/job-classification.md#L328) — any later appeal, rulemaking or CFR correction — Federal Register and govinfo CFR; DOL's Salary Levels page, read 2026-12-18, does not mention one
 
 **Public safety HR — National/State Certifications**
 
@@ -455,7 +457,7 @@ items.csv is sorted in this order.
 
 **Public safety HR — Law Enforcement Background & Pre-Employment**
 
-- `V-1112c02ad8` [references/public-safety-hr.md:370](../references/public-safety-hr.md#L370) — NFPA
+- `V-1112c02ad8` [references/public-safety-hr.md:374](../references/public-safety-hr.md#L374) — NFPA
 
 **Public safety HR — National/State Certifications**
 
@@ -679,7 +681,7 @@ items.csv is sorted in this order.
 
 **Public safety HR — Law Enforcement Background & Pre-Employment**
 
-- `L-07e57ec80c` [references/public-safety-hr.md:368](../references/public-safety-hr.md#L368) — retention period for applicant polygraph records — county records retention schedule
+- `L-07e57ec80c` [references/public-safety-hr.md:372](../references/public-safety-hr.md#L372) — retention period for applicant polygraph records — county records retention schedule
 
 **Reclassification analysis memo — Notes for HR**
 
@@ -713,7 +715,7 @@ items.csv is sorted in this order.
 **Recruiting — Background Checks**
 
 - `L-f2b053d297` [references/recruiting.md:103](../references/recruiting.md#L103) — whether the program is an elder-care provider or 192.2495 provider, and any funding or contract screening terms
-- `L-2751debcf0` [references/recruiting.md:107](../references/recruiting.md#L107) — applicable local ordinances for your county and its cities
+- `L-2751debcf0` [references/recruiting.md:110](../references/recruiting.md#L110) — applicable local ordinances for your county and its cities
 
 **Report catalog — KPI Source Specs**
 
@@ -789,4 +791,4 @@ items.csv is sorted in this order.
 
 **Workers' compensation — Employer Options**
 
-- `L-b199e6304c` [references/workers-compensation.md:39](../references/workers-compensation.md#L39) — whether the county belongs to the MAC Trust or another pool, and what it covers
+- `L-b199e6304c` [references/workers-compensation.md:45](../references/workers-compensation.md#L45) — whether the county belongs to the MAC Trust or another pool, and what it covers

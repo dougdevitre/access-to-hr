@@ -283,4 +283,4 @@ Checked 2026-12-18.
 - 29 CFR 541.700 (primary duty), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec541-700.xml
 - 29 CFR 541.710 (employees of public agencies), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec541-710.xml
 - 42 U.S.C. 2000e-2 (Title VII unlawful employment practices), U.S. Code 2024 edition, read 2026-12-18: https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap21-subchapVI-sec2000e-2.htm
-- DOL WHD, Salary Levels page (salary level), as recorded in the fact ledger 2026-12-17: https://www.dol.gov/agencies/whd/overtime/salary-levels
+- DOL WHD, Salary Levels page (salary level), read 2026-12-18: https://www.dol.gov/agencies/whd/overtime/salary-levels

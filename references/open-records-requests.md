@@ -285,6 +285,10 @@ available (Missouri, RSMo 610.024). For a deputy's or other employee's file, tha
 means the name, position, salary and length of service are released even when the county
 closes the rest; the county counselor decides.
 
+### Missouri — Arrest and Incident Reports About an Employee
+
+Missouri: when a county employee is arrested, the arrest report is a record of the law enforcement agency that made the arrest, not an HR record, and that agency's custodian answers for it. Under RSMo 610.100.2(1), "All incident reports and arrest reports shall be open records." If the person is arrested and not charged within thirty days, the arrest report becomes a closed record, except that the disposition portion may be accessed (Missouri, RSMo 610.100.2(3)). Investigative reports are closed until the investigation becomes inactive (Missouri, RSMo 610.100.2(2)). HR doesn't pull or release an arrest report through a personnel records request; if the county's own sheriff's office made the arrest, its custodian and the county counselor decide what is released.
+
 ### Missouri — Law Enforcement Officer Investigation Records
 
 For deputies and other commissioned peace officers (not the agency's highest-ranking officer),
@@ -386,3 +390,4 @@ Checked 2026-12-17.
 - Missouri RSMo 610.026 (fees; as effective 8/28/2025), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.026
 - Missouri RSMo 610.027 (remedies and penalties), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=610.027
 - Missouri RSMo 590.502 (law enforcement officer investigations; confidentiality of investigation and hearing records), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=590.502
+- Missouri RSMo 610.100 (arrest, incident and investigative reports), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=610.100

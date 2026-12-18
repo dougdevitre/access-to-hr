@@ -44,6 +44,7 @@ certain conditions:
 | Use | Employees must be allowed to use comp time within a reasonable period after requesting it (DOL Fact Sheet #8: on the date requested) unless doing so would unduly disrupt agency operations; mere inconvenience is not enough to deny (29 U.S.C. 207(o)(5); 29 CFR 553.25(d)) |
 | Agreement | Comp time must be agreed to in advance, before the work is performed: through the CBA/MOU or other agreement with the employees' representative where there is one; otherwise with each employee individually (29 CFR 553.23) |
 | Payout at separation | Unused comp time is paid at no less than the higher of the employee's average regular rate over the last 3 years of employment or their final regular rate (29 CFR 553.27(b)). Payouts during employment are at the regular rate at the time of payment (29 CFR 553.27(a)) |
+| Transfer to a 240-hour job | Employees engaged in public safety, emergency response or seasonal activities who transfer to positions subject to the 240-hour limit "may carry over to the new position any accrued compensatory time". The employer is not required to cash out the hours above the lower limit, but must pay cash wages for later overtime hours until the balance falls below the 240-hour limit (29 CFR 553.24(b)). The higher cap follows the work regularly performed, not a title or classification (29 CFR 553.24(a)). The separation payout rule in 553.27(b) applies "Upon termination of employment"; whether county policy or an MOU pays out a balance at an internal transfer anyway is for HR leadership and the county counselor |
 
 ### Workday Configuration
 
@@ -75,6 +76,7 @@ references/public-safety-hr.md, "Who Qualifies for 7(k)". Full configuration gui
 | Mandatory training outside shift | Unpaid hours worked | Code as hours worked |
 | On-call with tight response restrictions | May be hours worked | Review restrictions with counsel |
 | Employees "volunteering" in their own job | Not a valid volunteer arrangement | Pay as hours worked. Employees cannot volunteer for the same type of services they are employed to perform for the same public agency (29 CFR 553.102(a)) |
+| Volunteers paid a set amount per shift or call | A payment that is not nominal or is tied to productivity can make them employees | Volunteers may receive expenses, reasonable benefits, a nominal fee, or a combination (29 CFR 553.106(a)), including reimbursement of approximate out-of-pocket expenses such as meals and transportation (553.106(b)). A nominal fee is not a substitute for compensation and must not be tied to productivity; the rule does not preclude a nominal amount paid "per call" or on a similar basis to volunteer firefighters (553.106(e)). Factors include the distance traveled and time and effort expended, whether the volunteer is available around the clock or only at set times, and whether service is as needed or year-round. The total of all payments is judged in the context of the economic realities (553.106(f)). Have the county counselor review any flat per-shift payment before launch |
 | Meal breaks interrupted by calls | Break may be compensable: a bona fide meal period (ordinarily 30 minutes or more) is not worktime only if the employee is completely relieved from duty (29 CFR 785.19(a)); rest periods of about 5 to 20 minutes must be counted as hours worked (29 CFR 785.18) | Track interruptions in Workday |
 | Exempt employee docked for partial day | May lose exemption | Review salary-basis rules before any deduction |
 
@@ -163,10 +165,10 @@ Whether the employee is the head of a family, the order in which two creditor ga
 
 Checked 2026-10-23.
 
-- DOL, Fact Sheet #7, State and Local Governments under the FLSA: https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government
-- DOL, Fact Sheet #8, Law Enforcement and Fire Protection under the FLSA: https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters
-- DOL, Overtime Salary Levels: https://www.dol.gov/agencies/whd/overtime/salary-levels
-- DOL, Fact Sheet #17A, Exemptions for Executive, Administrative and Professional Employees: https://dol.gov/agencies/whd/fact-sheets/17a-overtime
+- DOL, Fact Sheet #7, State and Local Governments under the FLSA (revised March 2011), read 2026-12-18: https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government
+- DOL, Fact Sheet #8, Law Enforcement and Fire Protection under the FLSA (revised March 2011), read 2026-12-18: https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters
+- DOL, Overtime Salary Levels, read 2026-12-18: https://www.dol.gov/agencies/whd/overtime/salary-levels
+- DOL, Fact Sheet #17A, Exemptions for Executive, Administrative and Professional Employees, read 2026-12-18: https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime
 - DOL, Fact Sheet #21, Recordkeeping under the FLSA: https://www.dol.gov/agencies/whd/fact-sheets/21-flsa-recordkeeping?lang=en
 - IRS, January 31 wage statement deadline reminder: https://www.irs.gov/newsroom/january-31-wage-statement-deadline-reminder-for-employers
 - Missouri DSS, New Hire Reporting: https://missouriemployer.dss.mo.gov/NewHireInfo.aspx
@@ -174,7 +176,9 @@ Checked 2026-10-23.
 - 29 CFR 553.23 (comp time agreements), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=23&year=mostrecent
 - 29 CFR 553.27 (comp time payout), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=27&year=mostrecent
 - 29 CFR 553.25 (comp time use: reasonable period, unduly disrupt), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec553-25.xml
+- 29 CFR 553.24 (comp time caps by work performed; transfer to a 240-hour position), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/553?sectionnum=24&year=mostrecent
 - 29 CFR 553.102 (volunteers, same agency), annual edition 2025-07-01, read 2026-12-17: https://www.govinfo.gov/link/cfr/29/553?sectionnum=102&year=mostrecent
+- 29 CFR 553.106 (volunteers: payment of expenses, benefits, or fees), annual edition 2025-07-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/29/553?sectionnum=106&year=mostrecent
 - IRS, Instructions for Forms 1094-C and 1095-C (2026), read 2026-12-17: https://www.irs.gov/instructions/i109495c
 - RSMo 285.300 (Missouri new hire reporting), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.300
 - 12 CFR 1005.2 and 1005.10 (Regulation E, definitions; compulsory use), annual edition 2026-01-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/12/1005?sectionnum=10&year=mostrecent

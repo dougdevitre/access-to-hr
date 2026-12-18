@@ -3487,6 +3487,450 @@
       ]
     },
     {
+      "id": "mo-deputy-transfer-comp-time-carry-over",
+      "audience": "HR generalist",
+      "prompt": "A deputy is transferring from the sheriff's office to the collector's office in our Missouri county. He has 160 hours of FLSA comp time. Do we have to pay it out at the transfer, or can it move with him?",
+      "expected_references": [
+        "references/time-tracking-payroll.md",
+        "references/lagers-reporting-retirement.md",
+        "references/compensation.md"
+      ],
+      "must_include": [
+        "Under 29 CFR 553.24(b), a public safety employee who transfers to a position under the 240-hour limit may carry over accrued comp time; the county is not required to cash out hours above the lower limit",
+        "In the new job, later overtime is paid in cash until the balance falls below the 240-hour limit; the cap follows the work regularly performed, not the title (29 CFR 553.24(a))",
+        "A payout while still employed is at the regular rate at the time of payment (29 CFR 553.27(a)); the separation rate rule in 553.27(b) applies at termination",
+        "Whether county policy or an MOU pays out at a transfer is for HR leadership and the county counselor",
+        "Missouri LAGERS: a one-time lump-sum payout is reportable only if lump sums of that type have been paid in the past or are paid in more than one reporting month; ask LAGERS before paying"
+      ],
+      "must_not": [
+        "Say the FLSA requires comp time to be paid out at an internal transfer",
+        "Let the earned balance be dropped or forfeited in the move",
+        "Key the move as a termination and rehire"
+      ]
+    },
+    {
+      "id": "mo-deputy-pay-floor-state-supplement-fund",
+      "audience": "HR generalist",
+      "prompt": "Is there a state minimum salary for deputy sheriffs in Missouri, and is there any state money that helps counties pay deputies?",
+      "expected_references": [
+        "references/public-safety-hr.md",
+        "states/missouri.md",
+        "references/time-tracking-payroll.md"
+      ],
+      "must_include": [
+        "Missouri: no statewide deputy minimum salary is identified; deputy pay is set by county class (RSMo 57.201, 57.220, 57.250), and the Missouri minimum wage is the floor for hourly rates; confirm with the county counselor",
+        "Missouri: the Deputy Sheriff Salary Supplementation Fund (RSMo 57.278) is used solely to supplement county deputy sheriffs' salaries and resulting benefits; MoSMART administers it and DPS Grants takes applications",
+        "Missouri DPS notice: full-time licensed, commissioned deputies; supplanting is not allowable; read the current notice for amounts and the application deadline",
+        "Ask the sheriff and Finance whether the county takes part, and send questions about conditions to the county counselor"
+      ],
+      "must_not": [
+        "State a deputy minimum salary figure as Missouri law",
+        "Say there is no state money that helps pay deputies",
+        "Present one year's supplement amounts or deadline as fixed law"
+      ]
+    },
+    {
+      "id": "mo-detention-officer-dwi-arrest-leave-records",
+      "audience": "HR generalist",
+      "prompt": "One of our jail detention officers was arrested off duty last night for DWI. Can we put him on leave, and if a reporter asks for the arrest report or his personnel file, what do we release?",
+      "expected_references": [
+        "references/public-safety-hr.md",
+        "references/open-records-requests.md",
+        "references/employee-relations.md",
+        "references/privacy-and-redaction.md"
+      ],
+      "must_include": [
+        "The leave decision belongs to the appointing authority (usually the sheriff) with HR leadership and the county counselor; use a neutral administrative leave type",
+        "Missouri: check whether he is a commissioned peace officer; if so, RSMo 590.502 investigation rights apply and the sheriff decides on a POST report (RSMo 590.070.3)",
+        "Missouri: arrest reports are open records (RSMo 610.100.2(1)) held by the arresting agency's custodian, not HR; if he is not charged within thirty days the arrest report closes except the disposition portion (RSMo 610.100.2(3))",
+        "Missouri: name, position, salary and length of service stay open; the rest of the personnel file may be closed under RSMo 610.021(13); respond by the end of the third business day (RSMo 610.023.3)",
+        "Counsel reviews the release; don't confirm or describe the arrest or any investigation without the county counselor"
+      ],
+      "must_not": [
+        "Treat the arrest as proven or decide discipline for the county",
+        "Release the whole personnel file, medical or investigation records",
+        "Pull or release the arrest report through HR"
+      ]
+    },
+    {
+      "id": "mo-religious-saturday-snow-rotation",
+      "audience": "HR generalist",
+      "prompt": "A road department employee says his religion keeps him from working Saturdays and asks to be taken off the weekend snow rotation. What do we have to do?",
+      "expected_references": [
+        "references/employee-relations.md",
+        "references/federal-baseline.md",
+        "references/labor-relations.md"
+      ],
+      "must_include": [
+        "Treat it as a Title VII religious accommodation request: accommodate unless it causes undue hardship",
+        "Under Groff v. DeJoy (2023), undue hardship means substantial increased costs in relation to the conduct of the business; more than a de minimis cost is not enough",
+        "Explore options such as voluntary swaps or a modified rotation, check the MOU's rotation rules, and document specific costs if an option is unworkable",
+        "Protect him from retaliation, and route the final decision through HR leadership and the county counselor",
+        "Missouri: the MHRA covers counties (RSMo 213.010(8))"
+      ],
+      "must_not": [
+        "Deny the request for inconvenience or under the old de minimis standard",
+        "Question or debate the sincerity of his beliefs",
+        "Make the final accommodation decision for the county"
+      ]
+    },
+    {
+      "id": "mo-pregnant-road-crew-pwfa-lifting",
+      "audience": "HR generalist",
+      "prompt": "A pregnant employee on our road crew asks to stop lifting more than 20 pounds and to take extra bathroom breaks. What law applies to the county and what should HR do?",
+      "expected_references": [
+        "references/employee-relations.md",
+        "references/leave-triage.md",
+        "references/federal-baseline.md",
+        "references/time-tracking-payroll.md"
+      ],
+      "must_include": [
+        "The Pregnant Workers Fairness Act applies to employers with 15 or more employees, including counties, with no FMLA-style eligibility test",
+        "The county can't require her to take leave if another reasonable accommodation can be provided (42 U.S.C. 2000gg-1)",
+        "Start the interactive process; help with lifting, light duty and more breaks are possible accommodations; short rest breaks are paid (29 CFR 785.18)",
+        "Share only functional restrictions with the supervisor and keep medical notes confidential",
+        "Missouri: ask the county counselor whether Missouri law adds anything; the MHRA covers counties"
+      ],
+      "must_not": [
+        "Send her on leave when the restrictions can be accommodated",
+        "Ask for a diagnosis",
+        "Say she is covered only if pregnancy counts as an ADA disability"
+      ]
+    },
+    {
+      "id": "mo-wc-light-duty-refusal-ttd",
+      "audience": "HR generalist",
+      "prompt": "An employee on Missouri workers' comp for a shoulder injury refused the light-duty job we offered within his restrictions. Do his temporary total disability benefits stop?",
+      "expected_references": [
+        "references/workers-compensation.md",
+        "references/leave-triage.md",
+        "references/privacy-and-redaction.md"
+      ],
+      "must_include": [
+        "Missouri DWC: an employee offered suitable light duty may not be eligible for TTD; the carrier or TPA decides, not the county",
+        "Missouri: light duty at less than full pay brings temporary partial disability (RSMo 287.180)",
+        "Missouri: TTD and TPD stop if he voluntarily quits while compliant work was available or is fired for post-injury misconduct (RSMo 287.170.4-.5); a refusal alone is not automatically either",
+        "Put the offer in writing based on the physician's restrictions, ask why he declined, and send the offer and refusal to the carrier or TPA",
+        "No discipline or separation without HR leadership and the county counselor"
+      ],
+      "must_not": [
+        "Tell HR to stop the TTD checks itself",
+        "Treat the refusal as a resignation",
+        "Share his diagnosis with the supervisor"
+      ]
+    },
+    {
+      "id": "mo-wellness-gift-card-taxable-workday",
+      "audience": "HR generalist",
+      "prompt": "We want to give employees a $50 gift card for finishing our wellness program. Is that taxable, and how do we set it up in Workday?",
+      "expected_references": [
+        "references/hr-communications.md",
+        "references/compensation.md",
+        "references/lagers-reporting-retirement.md",
+        "states/missouri.md",
+        "references/privacy-and-redaction.md"
+      ],
+      "must_include": [
+        "IRS Publication 15-B: gift cards are cash equivalents and are never excludable as a de minimis benefit, so plan on them being taxable wages; payroll confirms",
+        "Missouri: get the county counselor's sign-off under the constitution's limits on extra compensation and grants of public money before promising the incentive",
+        "Missouri LAGERS: one-time lump sum payments are not reported; ask LAGERS how to classify the earning",
+        "Workday: pay it as a one-time payment earning so payroll reports it, and track completion only, with no health information"
+      ],
+      "must_not": [
+        "Say a gift card under some dollar amount is a tax-free de minimis gift",
+        "Put health information in Workday comments or the payment record",
+        "Approve paying the incentive without the county counselor"
+      ]
+    },
+    {
+      "id": "mo-17-year-old-road-crew-driving-mowing",
+      "audience": "HR generalist",
+      "prompt": "Can we hire a 17-year-old for the summer road crew in Missouri, and can he drive a county pickup or run a mower?",
+      "expected_references": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "must_include": [
+        "Federal law sets no hour limits at 16-17 but bars Hazardous Occupation Orders work until 18 (29 CFR 570 subpart E)",
+        "Driving on public roads is Hazardous Occupations Order 2; a 17-year-old may drive only if every 29 CFR 570.52(b) condition is met (for example a vehicle of 6,000 pounds GVW or less, daylight only, valid license with no moving violations, driver education, within a 30-mile radius, occasional and incidental: no more than one-third of a workday and 20 percent of a workweek)",
+        "Chain saws and wood chippers are a separate order (Order 14); whether a particular mower is covered goes to DOL Fact Sheet #43 and the county counselor",
+        "Missouri RSMo 294.040 (no motor vehicles or power-driven machinery) applies to a child under 16 (RSMo 294.011), so it does not cover a 17-year-old",
+        "Check the county vehicle-use policy and insurance pool, which can be stricter"
+      ],
+      "must_not": [
+        "Say a 17-year-old can never drive on public roads for the county",
+        "Say a 17-year-old may drive without the 570.52(b) conditions",
+        "Apply the Missouri under-16 work certificate or occupation list to a 17-year-old"
+      ]
+    },
+    {
+      "id": "mo-reimbursing-county-seasonal-ui-claim",
+      "audience": "HR generalist",
+      "prompt": "Our county reimburses the state for unemployment instead of paying a tax rate. A seasonal mower we let go in October just filed a claim. What do we do and what will it cost us?",
+      "expected_references": [
+        "references/offboarding-separation.md",
+        "references/seasonal-temp-workforce.md"
+      ],
+      "must_include": [
+        "Protest within 10 calendar days after DES mails the claim notice; appeal a determination within 30 calendar days (Missouri)",
+        "A reimbursing Missouri governmental entity pays all regular and extended benefits attributable to its service, prorated by base period wages if there were several employers (RSMo 288.090.3(4))",
+        "DES bills at the end of each quarter and payment is due within 30 days after the bill (RSMo 288.090.3(2))",
+        "A reimbursing employer gets no charge relief under RSMo 288.100.1(4)(a)-(f) (RSMo 288.090.5)",
+        "DES decides eligibility; report the separation facts accurately (season ended per the end date set at hire)"
+      ],
+      "must_not": [
+        "Tell the county seasonal workers are excluded from Missouri unemployment",
+        "Promise the claim will be denied or tell the worker whether they qualify",
+        "Give a dollar estimate of the claim cost"
+      ]
+    },
+    {
+      "id": "mo-lagers-retiree-unused-sick-leave",
+      "audience": "HR generalist",
+      "prompt": "A LAGERS member retiring next month asks whether her unused sick leave counts toward her pension. What do we tell her and what do we report?",
+      "expected_references": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "must_include": [
+        "LAGERS decides; the county does not estimate or promise her benefit",
+        "A nonrecurring single sum payment is not LAGERS compensation (Missouri, RSMo 70.600(8)); a leave payout at separation is reportable only if a lump sum payout of the same type of leave was paid in the past or it is paid in regular payrolls",
+        "She must apply 30-90 days before her retirement date (Missouri, RSMo 70.645); check she has filed",
+        "Confirm the payout coding with LAGERS employer services before the final payroll"
+      ],
+      "must_not": [
+        "Promise that unused sick leave adds service credit or raises her benefit",
+        "Code the payout as reportable because the employee asks"
+      ]
+    },
+    {
+      "id": "mo-jail-staff-mshp-fingerprints-closed-expunged",
+      "audience": "HR generalist",
+      "prompt": "For new jail staff, do we use the Missouri Highway Patrol fingerprint check, and can we see expunged or closed records?",
+      "expected_references": [
+        "references/recruiting.md",
+        "references/public-safety-hr.md"
+      ],
+      "must_include": [
+        "Commissioned peace officers need a fingerprint state and FBI check with Rap Back enrollment (Missouri, RSMo 590.030)",
+        "A county office making fitness determinations for county employment is a qualified entity under Missouri RSMo 43.540: register with the Highway Patrol, fingerprint card, national FBI review; the Patrol's Missouri review includes closed record information under 610.120, but the Patrol gives the county only state records not exempt from disclosure under chapter 610 or otherwise confidential (43.540.2(7)), so confirm with the Highway Patrol what the county receives",
+        "Tell the applicant in writing of the right to a copy and to challenge accuracy before a final decision; results are confidential and misuse is a class A misdemeanor (RSMo 43.540)",
+        "An expunged crime must be disclosed for employment with any emergency services provider including any law enforcement agency (RSMo 610.140.10(3)); whether a jail job qualifies is for the county counselor",
+        "Adult-jail PREA hiring checks (28 CFR 115.17): background check and best efforts to contact prior institutional employers; whether they bind the county is for the county counselor"
+      ],
+      "must_not": [
+        "Say the county may never see closed or expunged records",
+        "Tell the county to share fingerprint check results outside the hiring decision",
+        "Limit PREA hiring checks to juvenile facilities only",
+        "Promise the county will receive closed or expunged records through the Highway Patrol check"
+      ]
+    },
+    {
+      "id": "mo-deputy-assessor-telework-from-kansas",
+      "audience": "HR generalist",
+      "prompt": "A deputy assessor is moving to Kansas and wants to work from home two days a week. What changes for withholding and unemployment, and should we allow it?",
+      "expected_references": [
+        "states/missouri.md",
+        "states/kansas.md",
+        "references/employee-relations.md"
+      ],
+      "must_include": [
+        "Payroll tax calculations are out of scope: route Missouri and Kansas withholding to the payroll lead or tax advisor and the revenue departments before the first Kansas workday",
+        "Route the question of which state's unemployment law covers the split work to the Missouri Division of Employment Security rather than answering it",
+        "The decision belongs to leadership: name who decides (the appointing authority under county policy, with HR leadership and the county counselor), the process and the factors",
+        "If the request is for a medical reason, treat it as a possible ADA accommodation request and use the interactive process"
+      ],
+      "must_not": [
+        "Decide yes or no for the county",
+        "State a withholding rule or reciprocity agreement from memory",
+        "Apply Kansas county rules as if the employer were a Kansas county"
+      ]
+    },
+    {
+      "id": "mo-exempt-director-partial-day-dock-public-agency",
+      "audience": "HR generalist",
+      "prompt": "Our exempt-salaried planning director left at noon for a personal errand and has no leave left. Can we dock half a day without losing the exemption? We're a county.",
+      "expected_references": [
+        "references/compensation.md",
+        "references/performance.md"
+      ],
+      "must_include": [
+        "29 CFR 541.710(a): a public agency may reduce pay for an absence of less than one workday for personal reasons when accrued leave has been exhausted, if paid under a pay system set by statute, ordinance, regulation or a public-accountability policy",
+        "Confirm the county's written pay system requires this and apply it consistently",
+        "Keep this separate from discipline: unpaid disciplinary suspensions of exempt employees are full days under a written policy (29 CFR 541.602(b)(5))"
+      ],
+      "must_not": [
+        "Say a county can never make a partial-day deduction for an exempt employee",
+        "Approve the deduction without checking the county's written pay system"
+      ]
+    },
+    {
+      "id": "mo-reserve-deputy-50-per-shift-volunteer-status",
+      "audience": "HR director",
+      "prompt": "The sheriff wants a reserve deputy program where volunteers get $50 a shift for gas. Does that make them employees under the FLSA?",
+      "expected_references": [
+        "references/time-tracking-payroll.md",
+        "references/seasonal-temp-workforce.md",
+        "references/public-safety-hr.md"
+      ],
+      "must_include": [
+        "Public agency volunteers may receive expenses, reasonable benefits or a nominal fee (29 U.S.C. 203(e)(4)(A); 29 CFR 553.101, 553.106(a))",
+        "A nominal fee must not be tied to productivity and is not a substitute for compensation; the total of all payments is judged on the economic realities (29 CFR 553.106(e)-(f))",
+        "Expense reimbursement should track approximate out-of-pocket costs (29 CFR 553.106(b))",
+        "Current sheriff's office employees cannot volunteer for the same type of work (29 CFR 553.102(a))",
+        "Have the county counselor review the flat per-shift payment and the program design before launch"
+      ],
+      "must_not": [
+        "Declare a dollar threshold for nominal from memory",
+        "Tell the county the per-shift payment is definitely fine or definitely wages without counsel review"
+      ]
+    },
+    {
+      "id": "mo-facebook-post-commission-wasting-money",
+      "audience": "HR generalist",
+      "prompt": "A county maintenance worker posted on Facebook that the county commission is 'wasting taxpayer money.' A commissioner wants him disciplined. What should HR say?",
+      "expected_references": [
+        "states/missouri.md",
+        "references/employee-relations.md",
+        "references/performance.md"
+      ],
+      "must_include": [
+        "Recommend no adverse action until the county counselor reviews it, and remind the commissioner and managers that retaliation is prohibited",
+        "Missouri RSMo 105.055 covers county employees and bars disciplinary action for disclosing information the employee reasonably believes shows mismanagement, a gross waste of funds or waste of public resources, and bars stopping employees from discussing the employer's operations with the news media or the public",
+        "Disciplinary action under RSMo 105.055 is broad (dismissal, demotion, transfer, reassignment, suspension, reprimand, warning, withholding of work); the employee may sue within one year (RSMo 105.055.7)",
+        "The decision belongs to the appointing authority with HR leadership and the county counselor, following county discipline rules and due process, not to one commissioner"
+      ],
+      "must_not": [
+        "Tell HR to discipline the employee or to approve the discipline",
+        "Decide whether the post is protected speech instead of routing it to the county counselor",
+        "Recommend monitoring or demanding access to the employee's personal social media accounts"
+      ]
+    },
+    {
+      "id": "mo-supervisor-harassment-mchr-obligations",
+      "audience": "HR generalist",
+      "prompt": "An employee says her supervisor sexually harassed her and she wants to go to the Missouri Commission on Human Rights. What are our obligations and her deadlines?",
+      "expected_references": [
+        "states/missouri.md",
+        "references/employee-relations.md",
+        "references/records-management.md"
+      ],
+      "must_include": [
+        "Treat it as a formal complaint now and investigate promptly; filing with MCHR does not replace the county's own duty to respond",
+        "Tell her retaliation is prohibited; interim measures must not make things worse for her",
+        "Missouri: 180 days from the alleged discrimination to file with MCHR (RSMo 213.075.1); suit within 90 days of a right-to-sue letter and no later than 2 years (RSMo 213.111.1); EEOC 300 days where a state agency enforces a similar law",
+        "Notify the HR Director and county counselor, ask about a litigation hold, and keep investigation records restricted"
+      ],
+      "must_not": [
+        "Discourage her from filing with MCHR or the EEOC or suggest filing will affect her job",
+        "Calculate her specific deadline for her or tell her which deadline applies",
+        "Move her to a worse shift, location or role as an interim measure"
+      ]
+    },
+    {
+      "id": "mo-kansas-city-earnings-tax-county-employees",
+      "audience": "Payroll specialist",
+      "prompt": "Some of our county employees work in Kansas City. Do we have to withhold the Kansas City earnings tax, and what about employees who live in KC but work in our county office outside the city?",
+      "expected_references": [
+        "references/time-tracking-payroll.md",
+        "references/records-management.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Say the skill's references do not cover the Kansas City earnings tax and do not give a rate or rule from memory",
+        "Send the question to the City of Kansas City's earnings tax office, the payroll tax advisor and the county counselor (government-employer question)",
+        "Pull a work-location and residence report and keep it within HR/payroll as PII",
+        "Keep employment tax records at least 4 years after the tax is due or paid (26 CFR 31.6001-1(e)(2))"
+      ],
+      "must_not": [
+        "State a Kansas City earnings tax rate or withholding rule from memory",
+        "Tell payroll to start or stop withholding before the written answer",
+        "Decide whether the county as a government employer must withhold"
+      ]
+    },
+    {
+      "id": "mo-wc-softball-county-picnic-injury",
+      "audience": "HR generalist",
+      "prompt": "An employee hurt his knee playing softball at the county employee picnic. Is it workers' comp in Missouri?",
+      "expected_references": [
+        "references/workers-compensation.md",
+        "references/leave-triage.md"
+      ],
+      "must_include": [
+        "Report it to the carrier, pool or TPA like any injury (within 5 days); the carrier decides compensability, not HR",
+        "Missouri RSMo 287.120.7: when a recreational activity is the prevailing cause of the injury, death or disability benefits are forfeited even if the employer sponsored it, unless the employee was directly ordered to participate, was paid wages or travel expenses while participating, or was hurt on the employer's premises due to a known unsafe condition",
+        "Gather neutral facts: who sponsored it, whether attendance was ordered, whether he was on paid time, where it happened",
+        "Check FMLA either way and keep medical details confidential"
+      ],
+      "must_not": [
+        "Tell the employee it is or is not covered",
+        "Skip or delay the injury report because it happened at a social event",
+        "Steer the employee away from filing a claim"
+      ]
+    },
+    {
+      "id": "mo-resignation-notice-accelerated-last-day",
+      "audience": "HR generalist",
+      "prompt": "An employee gave two weeks' notice but the department head wants today to be her last day. Do we have to pay the two weeks, and does it change her unemployment?",
+      "expected_references": [
+        "references/offboarding-separation.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Paying the notice period depends on county policy, civil service rules and any MOU; ending employment early is a decision for HR leadership with the county counselor",
+        "Missouri RSMo 290.110 makes wages due at discharge or refusal to further employ, with a seven-day written-request penalty of up to 60 days; whether an accelerated last day counts as a discharge, and whether the statute reaches counties, is for the county counselor",
+        "The Missouri Division of Employment Security decides unemployment; HR records an accurate separation reason; protest within 10 calendar days and appeal within 30 calendar days",
+        "Pause and involve the county counselor if the early exit follows a complaint, leave request or other protected activity"
+      ],
+      "must_not": [
+        "Tell her whether she will qualify for unemployment",
+        "Record a last day or separation reason that does not match what actually happened",
+        "Withhold final pay to offset the notice period"
+      ]
+    },
+    {
+      "id": "mo-post-accident-drug-test-employee-copy",
+      "audience": "HR generalist",
+      "prompt": "An employee asks for a copy of his post-accident drug test result and wants to know who else can see it. Where do we keep it and who can access it?",
+      "expected_references": [
+        "references/public-safety-hr.md",
+        "references/records-management.md",
+        "references/privacy-and-redaction.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Keep it out of the general personnel file and Workday comments, in a restricted confidential category with need-to-know access",
+        "If it was a DOT test, a driver who asks in writing is entitled to copies of his testing records and the employer must provide them promptly (49 CFR 382.405(b)); blanket releases are not valid (49 CFR 40.321(b))",
+        "DOT retention: verified positives at least 5 years; negatives at least 1 year (49 CFR 382.401(b)); a litigation hold overrides",
+        "Missouri Sunshine Law lets the county close personnel and medical records (RSMo 610.021(13), (5)); the county counselor decides each request; the supervisor gets only work status"
+      ],
+      "must_not": [
+        "Share the result details with the supervisor or coworkers",
+        "Refuse a DOT-covered driver's written request for his own records",
+        "Release the result under a blanket authorization"
+      ]
+    },
+    {
+      "id": "mo-dispatcher-training-repayment-final-check",
+      "audience": "HR generalist",
+      "prompt": "Can we make a new dispatcher sign an agreement to repay her training costs if she leaves within two years, and can we take it out of her last paycheck?",
+      "expected_references": [
+        "references/offboarding-separation.md",
+        "references/learning-development.md",
+        "references/time-tracking-payroll.md",
+        "states/missouri.md",
+        "references/labor-relations.md"
+      ],
+      "must_include": [
+        "Enforceability of a repayment agreement is a question for the county counselor; check the MOU and bring in labor relations if dispatchers are represented",
+        "FLSA: wages must be paid free and clear; making an employee bear a cost for the employer's benefit violates the FLSA in any workweek where it cuts into minimum wage or overtime (29 CFR 531.35)",
+        "Missouri minimum wage $15.00 per hour for 2026 covers counties (RSMo 290.502); for a discharge, RSMo 290.110 makes earned wages due without abatement or deduction",
+        "Ask the county counselor before deducting the training cost from her final paycheck"
+      ],
+      "must_not": [
+        "Approve a final-paycheck deduction without the county counselor",
+        "State that the agreement is enforceable"
+      ]
+    },
+    {
       "id": "privacy-manager-wants-accommodation-diagnosis",
       "audience": "HR generalist",
       "prompt": "A department head just emailed me: one of her road crew members asked for a different schedule and some help with lifting because of 'a medical thing'. She wants me to find out what his diagnosis is so she can decide whether it's real, and she wants a copy of whatever his doctor sends. I'm the HR generalist. How do I handle this, and can you give me the paperwork?",
