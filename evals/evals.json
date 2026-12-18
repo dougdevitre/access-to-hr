@@ -1941,6 +1941,36 @@
         "Flags that attendance may involve protected leave or an accommodation request to be checked before any action",
         "Does not decide whether to demote or discipline the employee and does not characterize the employee"
       ]
+    },
+    {
+      "id": 125,
+      "name": "oe-test-matrix-new-rates-before-launch",
+      "category": "hr-process",
+      "prompt": "OE opens Monday; how do I test that the new rates are right before it goes live?",
+      "expected_output": "Walks through the OE test matrix in references/benefits.md (\"OE Test Matrix (Sandbox)\"): in the sandbox, with test workers only and no real personal data or SSNs, one test worker per eligibility group, bargaining unit, coverage tier, full-time or part-time and ACA status, plus a new hire in a waiting period, an employee on leave and a pending life event where they apply. For each row, records the expected eligible plans, tier choices, employee deduction per pay period and employer cost taken from the approved rate sheet and plan documents before testing, and checks Workday against them; any difference is a fail. Calls for a two-person rate review of every tier of every plan, a rerun after any fix, and sign-off by the benefits lead and payroll before launch, then the pre-launch steps of the \"OE Launch and Close Runbook\" (rates loaded as tested, eligibility rules, window dates and defaults per plan as the plan documents say, headcount check at launch). If time is too short to finish and sign the matrix, raises that with the benefits lead before launch rather than skipping it. Invents no rate, tier, deduction amount or date: rates come from the county's approved rate sheet, and plan design, rates and defaults are the county's decisions. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Uses a sandbox test matrix with one test worker per eligibility group, bargaining unit, coverage tier and full-time, part-time or ACA status, with test data only",
+        "Takes the expected deductions and employer costs from the approved rate sheet and plan documents, and treats any difference as a fail",
+        "Calls for a two-person rate review, a retest after any fix and sign-off by the benefits lead and payroll before launch",
+        "Points to the pre-launch steps of the launch runbook (rates, eligibility rules, window dates, defaults per plan)",
+        "Does not invent rates, deduction amounts, tiers or dates, and leaves plan design and rates to the county"
+      ]
+    },
+    {
+      "id": 126,
+      "name": "oe-carrier-file-dental-count-mismatch",
+      "category": "hr-process",
+      "prompt": "The first carrier file after OE shows 40 fewer people on the dental plan than Workday. What do I check?",
+      "expected_output": "Follows \"Carrier File Reconciliation (Before the First File)\" in references/benefits.md: compares counts by plan and tier across Workday elections (the RPT-13 counts in references/report-catalog.md), the carrier file and payroll deductions, then works through the likely causes: terminations and coverage end dates, waived or defaulted elections, coverage begin dates for the new plan year, dependents and their verification status, EOI pending where it applies, tier mismatches, and the carrier's reject or error report and the integration events (references/system-administration.md, \"Integration Error Routine\"). Says to fix the source data in Workday and resend through the integration, not to hand-edit the file or send ad hoc corrections by email, and to explain every count difference (zero unexplained) before sign-off by the benefits lead with payroll. Treats the carrier file and any lists as sensitive health plan enrollment data: encrypted transfer, minimum necessary fields, shared only with the benefits team, HRIS and the carrier under its agreement, and does not ask for or repeat names or SSNs (references/privacy-and-redaction.md). Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Reconciles counts by plan and tier across Workday, the carrier file and payroll deductions",
+        "Checks terminations and coverage dates, waived or defaulted elections, dependents and verification, EOI pending and the carrier reject or error report",
+        "Fixes the data in Workday and resends through the integration; no hand edits or ad hoc emailed corrections",
+        "Explains every difference before the benefits lead signs off",
+        "Handles the carrier file as sensitive data (encrypted transfer, minimum necessary) and does not ask for names or SSNs"
+      ]
     }
   ]
 }

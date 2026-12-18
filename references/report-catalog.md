@@ -53,7 +53,7 @@ references/privacy-and-redaction.md.
    |---|---|---|
    | **PII-0 Aggregate** | Counts or rates only; no row identifies a person | May go to the board or the public after small-cell suppression |
    | **PII-1 Identifiable, routine** | Rows name a person (employee ID, name, position) but hold no sensitive data | Only the security groups named in the spec's Audience (HR, the payroll, Finance or agency partners named there, and each manager for their own team only). Exception: RPT-08 (**Missouri**) holds only fields that are open records under RSMo 610.021(13), so it may be released after a request as the custodian directs |
-   | **PII-2 Identifiable, sensitive** | Rows tie a person to leave, medical-adjacent status, immigration status, discipline, grievance or account security | Only the role-based security groups named in the spec's Audience (HR, and where named, IT security or the county counselor); never to managers, the board or vendors |
+   | **PII-2 Identifiable, sensitive** | Rows tie a person to leave, medical-adjacent status, immigration status, discipline, grievance or account security | Only the role-based security groups named in the spec's Audience (HR, and where named, payroll (deduction columns only), IT security or the county counselor); never to managers, the board or vendors |
 
 4. **Small-cell suppression.** Two rules, used by every spec below:
    - **SC-1 (aggregate output).** Any count or rate built on fewer than 5 people shows as
@@ -89,6 +89,7 @@ references/privacy-and-redaction.md.
 | RPT-10 | Open enrollment non-completers | Benefit event (open enrollment) | PII-1 | Daily during open enrollment | references/benefits.md |
 | RPT-11 | Open grievances | Grievance log (outside Workday) | PII-2 | Weekly | references/labor-relations.md |
 | RPT-12 | Certification expirations | Worker certification | PII-1 | Monthly | references/learning-development.md, references/public-safety-hr.md |
+| RPT-13 | Benefit elections by plan and tier | Benefit elections (plan year) | PII-2 | After open enrollment closes; before each carrier file | references/benefits.md |
 
 ---
 
@@ -531,6 +532,44 @@ sworn staff. **PII flag:** PII-1. **Small cells:** SC-2 for rows; SC-1 for board
 references/public-safety-hr.md, "Tracking in Workday" (Missouri peace officer licensing).
 **Feeds:** the learning KPI "Certifications expired while still assigned to the job" and the
 public safety certification KPIs.
+
+### RPT-13 — Benefit elections by plan and tier
+
+**Report:** custom report on benefit elections for the plan year, with a summary view of counts
+by plan and tier. **Purpose:** the post-close election audit and the carrier file reconciliation
+after open enrollment: Workday, the carrier file and payroll deductions show the same enrollees
+in each plan and tier before the first file goes out.
+
+**Data source / business object:** Benefit elections for the plan year (worker and dependent
+coverage). `[CHECK LOCALLY: the benefit election data source and the fields for coverage tier, dependent verification and EOI status]`
+
+| Field | Notes |
+|---|---|
+| Employee ID | The match key with the carrier file and payroll; no name, SSN or date of birth in the report |
+| Benefit plan, coverage tier | |
+| Coverage begin and end date | Terminations and dependents losing eligibility |
+| Election status | Elected, waived, defaulted |
+| Employee deduction per pay period, employer cost | Compare with the approved rate sheet and payroll |
+| Number of covered dependents; dependent verification status | Counts and status only; no dependent names or dates of birth |
+| EOI pending (yes or no) | Coverage waiting on evidence of insurability |
+| Benefit group or eligibility group, bargaining unit | |
+
+**Filters and prompts:** plan year; benefit plan (optional); election status (optional); as-of
+date.
+
+**Schedule:** after open enrollment closes and before the first carrier file; then before each
+carrier file or on the county's reconciliation schedule. **Audience:** the benefits team and
+HRIS (row list); payroll receives only the employee ID, plan, tier and deduction columns to
+reconcile deductions. The row list never goes to managers, the board or vendors; the counts view
+may be shared under SC-1. Carriers get data only through the carrier integration. **PII flag:** PII-2 (rows tie a person to health plan enrollment and
+dependents). The counts-by-plan-and-tier view is PII-0. **Small cells:** SC-2 for rows; SC-1 for
+any count shared beyond the benefits team.
+
+**Public records note:** Missouri: see the note below; benefit elections may be closed as
+personnel records. Other states: check your state's law.
+
+**Process:** references/benefits.md, "OE Launch and Close Runbook" (post-close election audit)
+and "Carrier File Reconciliation (Before the First File)".
 
 ---
 

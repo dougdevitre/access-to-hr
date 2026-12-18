@@ -16,26 +16,26 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-291 items.
+299 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
 | OPEN QUESTION | 82 | County counselor |
 | VERIFY | 37 | Counsel or HR (source check) |
-| CHECK LOCALLY | 172 | County HR / policy owner |
+| CHECK LOCALLY | 180 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | Missouri (MO) | 54 | 11 | 0 | 65 |
 | Federal (US) | 7 | 10 | 0 | 17 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 172 | 172 |
+| County policy | 0 | 0 | 180 | 180 |
 | Jurisdiction unclear | 20 | 5 | 0 | 25 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
 | [SKILL.md](../SKILL.md) | 1 | 0 | 0 | 1 |
-| [references/benefits.md](../references/benefits.md) | 0 | 0 | 2 | 2 |
+| [references/benefits.md](../references/benefits.md) | 0 | 0 | 9 | 9 |
 | [references/compensation.md](../references/compensation.md) | 1 | 0 | 20 | 21 |
 | [references/compliance.md](../references/compliance.md) | 1 | 0 | 0 | 1 |
 | [references/death-in-service.md](../references/death-in-service.md) | 0 | 1 | 4 | 5 |
@@ -59,7 +59,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/public-safety-hr.md](../references/public-safety-hr.md) | 3 | 6 | 2 | 11 |
 | [references/records-management.md](../references/records-management.md) | 3 | 6 | 10 | 19 |
 | [references/recruiting.md](../references/recruiting.md) | 9 | 1 | 16 | 26 |
-| [references/report-catalog.md](../references/report-catalog.md) | 2 | 0 | 23 | 25 |
+| [references/report-catalog.md](../references/report-catalog.md) | 2 | 0 | 24 | 26 |
 | [references/seasonal-temp-workforce.md](../references/seasonal-temp-workforce.md) | 2 | 1 | 0 | 3 |
 | [references/start-here-by-role.md](../references/start-here-by-role.md) | 2 | 0 | 0 | 2 |
 | [references/system-administration.md](../references/system-administration.md) | 0 | 0 | 2 | 2 |
@@ -301,11 +301,11 @@ items.csv is sorted in this order.
 
 **Report catalog — RPT-07 — Terminated users with active access**
 
-- `Q-8b4f555284` [references/report-catalog.md:349](../references/report-catalog.md#L349) — Public records note: Missouri: see the note below; security configuration detail may be closable, and the counselor decides.
+- `Q-8b4f555284` [references/report-catalog.md:350](../references/report-catalog.md#L350) — Public records note: Missouri: see the note below; security configuration detail may be closable, and the counselor decides.
 
 **Report catalog — RPT-11 — Open grievances**
 
-- `Q-2de1b63c9a` [references/report-catalog.md:493](../references/report-catalog.md#L493) — Public records note: Missouri: see the note below; grievance files may be closable, and the counselor decides.
+- `Q-2de1b63c9a` [references/report-catalog.md:494](../references/report-catalog.md#L494) — Public records note: Missouri: see the note below; grievance files may be closable, and the counselor decides.
 
 **Seasonal temp workforce — Minimum Wage and Overtime**
 
@@ -572,9 +572,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (172)
+### CHECK LOCALLY (180)
 
-#### CHECK LOCALLY — County policy (172)
+#### CHECK LOCALLY — County policy (180)
 
 **Background check individualized assessment — Notes for HR**
 
@@ -586,11 +586,27 @@ items.csv is sorted in this order.
 
 **Benefits — Benefits Data Privacy**
 
-- `L-e9ae8a0dda` [references/benefits.md:149](../references/benefits.md#L149) — county plan's HIPAA status with benefits counsel
+- `L-e9ae8a0dda` [references/benefits.md:298](../references/benefits.md#L298) — county plan's HIPAA status with benefits counsel
+
+**Benefits — Carrier File Reconciliation (Before the First File)**
+
+- `L-1b1f5007ac` [references/benefits.md:255](../references/benefits.md#L255) — reconciliation cadence agreed with each carrier
 
 **Benefits — Life Events**
 
-- `L-4e75014c19` [references/benefits.md:116](../references/benefits.md#L116) — window length in your Section 125 plan document — commonly 30 days
+- `L-4e75014c19` [references/benefits.md:265](../references/benefits.md#L265) — window length in your Section 125 plan document — commonly 30 days
+
+**Benefits — OE Launch and Close Runbook**
+
+- `L-161fdaf849` [references/benefits.md:165](../references/benefits.md#L165) — who fills each role
+- `L-71caa91575` [references/benefits.md:166](../references/benefits.md#L166) — OE event dates and enrollment window on the county's calendar
+- `L-0115632050` [references/benefits.md:176](../references/benefits.md#L176) — passive or active enrollment, and the default, for each plan
+
+**Benefits — OE Test Matrix (Sandbox)**
+
+- `L-372aeeeb73` [references/benefits.md:128](../references/benefits.md#L128) — the tiers in the county's plans
+- `L-08f8707339` [references/benefits.md:131](../references/benefits.md#L131) — waiting period in the plan documents
+- `L-cc7156d0d1` [references/benefits.md:136](../references/benefits.md#L136) — whether the county offers a waiver or opt-out cash design
 
 **Board memo new classification — Notes for HR**
 
@@ -991,7 +1007,7 @@ items.csv is sorted in this order.
 
 **Report catalog — KPI Source Specs**
 
-- `L-779fa301b9` [references/report-catalog.md:541](../references/report-catalog.md#L541) — the tenant's report and field names
+- `L-779fa301b9` [references/report-catalog.md:580](../references/report-catalog.md#L580) — the tenant's report and field names
 
 **Report catalog — Overview**
 
@@ -999,60 +1015,64 @@ items.csv is sorted in this order.
 
 **Report catalog — RPT-01 — Probation end dates due**
 
-- `L-cdae33f08f` [references/report-catalog.md:110](../references/report-catalog.md#L110) — where the tenant stores the probation end date: a worker or employment field, a custom field, or a review template
-- `L-28bc448fa0` [references/report-catalog.md:121](../references/report-catalog.md#L121) — the lookahead windows the county uses; the reminder window itself comes from the probation policy or MOU
-- `L-06684ec113` [references/report-catalog.md:126](../references/report-catalog.md#L126) — the reminder window in the county's probation policy or MOU
+- `L-cdae33f08f` [references/report-catalog.md:111](../references/report-catalog.md#L111) — where the tenant stores the probation end date: a worker or employment field, a custom field, or a review template
+- `L-28bc448fa0` [references/report-catalog.md:122](../references/report-catalog.md#L122) — the lookahead windows the county uses; the reminder window itself comes from the probation policy or MOU
+- `L-06684ec113` [references/report-catalog.md:127](../references/report-catalog.md#L127) — the reminder window in the county's probation policy or MOU
 
 **Report catalog — RPT-02 — Workers with expected end dates**
 
-- `L-97042a0a49` [references/report-catalog.md:155](../references/report-catalog.md#L155) — the expected end date field; whether contingent workers are in the same data source
-- `L-20609bbcbf` [references/report-catalog.md:164](../references/report-catalog.md#L164) — whether the tenant tracks this on the worker
+- `L-97042a0a49` [references/report-catalog.md:156](../references/report-catalog.md#L156) — the expected end date field; whether contingent workers are in the same data source
+- `L-20609bbcbf` [references/report-catalog.md:165](../references/report-catalog.md#L165) — whether the tenant tracks this on the worker
 
 **Report catalog — RPT-03 — Leaves past expected return date**
 
-- `L-b0381de6a6` [references/report-catalog.md:185](../references/report-catalog.md#L185) — the leave data source and the fields for expected and actual return dates
-- `L-ea38f9b34a` [references/report-catalog.md:191](../references/report-catalog.md#L191) — leave type names
+- `L-b0381de6a6` [references/report-catalog.md:186](../references/report-catalog.md#L186) — the leave data source and the fields for expected and actual return dates
+- `L-ea38f9b34a` [references/report-catalog.md:192](../references/report-catalog.md#L192) — leave type names
 
 **Report catalog — RPT-04 — FMLA notices due**
 
-- `L-029d65d22a` [references/report-catalog.md:218](../references/report-catalog.md#L218) — whether the tenant records notice-sent dates in Workday or only in the HR leave log
-- `L-b422b415cf` [references/report-catalog.md:232](../references/report-catalog.md#L232) — whether the to-do status can be reported or only viewed in the inbox
+- `L-029d65d22a` [references/report-catalog.md:219](../references/report-catalog.md#L219) — whether the tenant records notice-sent dates in Workday or only in the HR leave log
+- `L-b422b415cf` [references/report-catalog.md:233](../references/report-catalog.md#L233) — whether the to-do status can be reported or only viewed in the inbox
 
 **Report catalog — RPT-05 — I-9 reverification tickler**
 
-- `L-6671a6357d` [references/report-catalog.md:264](../references/report-catalog.md#L264) — which restricted Workday field, or which I-9 vendor feed, holds the date, and who can see it
+- `L-6671a6357d` [references/report-catalog.md:265](../references/report-catalog.md#L265) — which restricted Workday field, or which I-9 vendor feed, holds the date, and who can see it
 
 **Report catalog — RPT-06 — Comp time balances at 80% and 95% of cap**
 
-- `L-c850ab3420` [references/report-catalog.md:298](../references/report-catalog.md#L298) — the comp time plan name, its balance field, and the eligibility group that sets each worker's cap
+- `L-c850ab3420` [references/report-catalog.md:299](../references/report-catalog.md#L299) — the comp time plan name, its balance field, and the eligibility group that sets each worker's cap
 
 **Report catalog — RPT-07 — Terminated users with active access**
 
-- `L-f35cf34d9c` [references/report-catalog.md:331](../references/report-catalog.md#L331) — the delivered security audit report the tenant uses, and the account-status and sign-in fields
+- `L-f35cf34d9c` [references/report-catalog.md:332](../references/report-catalog.md#L332) — the delivered security audit report the tenant uses, and the account-status and sign-in fields
 
 **Report catalog — RPT-08 — Missouri Sunshine Salary List**
 
-- `L-bc9fb94cb0` [references/report-catalog.md:369](../references/report-catalog.md#L369) — the data source name in the tenant
-- `L-4a34417fe9` [references/report-catalog.md:373](../references/report-catalog.md#L373) — legal or preferred name; follow the counselor's direction
-- `L-8d9b3553c1` [references/report-catalog.md:375](../references/report-catalog.md#L375) — whether "salary" for a given request means the base rate, or actual pay including overtime; the counselor decides
+- `L-bc9fb94cb0` [references/report-catalog.md:370](../references/report-catalog.md#L370) — the data source name in the tenant
+- `L-4a34417fe9` [references/report-catalog.md:374](../references/report-catalog.md#L374) — legal or preferred name; follow the counselor's direction
+- `L-8d9b3553c1` [references/report-catalog.md:376](../references/report-catalog.md#L376) — whether "salary" for a given request means the base rate, or actual pay including overtime; the counselor decides
 
 **Report catalog — RPT-09 — Position control reconciliation**
 
-- `L-e6184593d5` [references/report-catalog.md:407](../references/report-catalog.md#L407) — the position data source, and the fields for fund or cost center, budgeted FTE and position end date
+- `L-e6184593d5` [references/report-catalog.md:408](../references/report-catalog.md#L408) — the position data source, and the fields for fund or cost center, budgeted FTE and position end date
 
 **Report catalog — RPT-10 — Open enrollment non-completers**
 
-- `L-f3c5f98895` [references/report-catalog.md:442](../references/report-catalog.md#L442) — the benefit event data source and the event status values
+- `L-f3c5f98895` [references/report-catalog.md:443](../references/report-catalog.md#L443) — the benefit event data source and the event status values
 
 **Report catalog — RPT-11 — Open grievances**
 
-- `L-5a47f8636d` [references/report-catalog.md:472](../references/report-catalog.md#L472) — the system that holds the grievance log
-- `L-f94fe1bddf` [references/report-catalog.md:480](../references/report-catalog.md#L480) — each MOU's grievance timelines
+- `L-5a47f8636d` [references/report-catalog.md:473](../references/report-catalog.md#L473) — the system that holds the grievance log
+- `L-f94fe1bddf` [references/report-catalog.md:481](../references/report-catalog.md#L481) — each MOU's grievance timelines
 
 **Report catalog — RPT-12 — Certification expirations**
 
-- `L-ef8fb71146` [references/report-catalog.md:506](../references/report-catalog.md#L506) — the certification data source and whether required certifications are set on job profiles
-- `L-ee8f8d7e03` [references/report-catalog.md:517](../references/report-catalog.md#L517) — where hours are recorded
+- `L-ef8fb71146` [references/report-catalog.md:507](../references/report-catalog.md#L507) — the certification data source and whether required certifications are set on job profiles
+- `L-ee8f8d7e03` [references/report-catalog.md:518](../references/report-catalog.md#L518) — where hours are recorded
+
+**Report catalog — RPT-13 — Benefit elections by plan and tier**
+
+- `L-bd74ef3157` [references/report-catalog.md:544](../references/report-catalog.md#L544) — the benefit election data source and the fields for coverage tier, dependent verification and EOI status
 
 **Request to fill — Notes for HR**
 

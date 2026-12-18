@@ -65,7 +65,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Absence intake: decision tree for any leave request (safety first, workers' comp, FMLA eligibility, PWFA, ADA, military/USERRA, state leaves) and which Workday leave record to open | references/leave-triage.md |
 | Performance management, probation (`RPT-01` reminder, outcome record template), coaching notes, PIPs (templates with a check-in log in templates/), discipline (just cause gate, restricted discipline log; notice templates in templates/) | references/performance.md |
 | Compensation, merit, pay equity; pay placement for promotions, transfers, demotions and acting pay (placement worksheet) | references/compensation.md |
-| Benefits, COBRA, ACA, open enrollment | references/benefits.md |
+| Benefits, COBRA, ACA, open enrollment (test matrix, launch and close runbook, carrier file reconciliation) | references/benefits.md |
 | LAGERS monthly reporting reconciliation and retirement timeline; CERF and prosecuting attorneys' retirement basics (Missouri only) | references/lagers-reporting-retirement.md |
 | Time tracking, FLSA, comp time, payroll | references/time-tracking-payroll.md |
 | Compliance calendar, EEO, I-9, OSHA | references/compliance.md |
