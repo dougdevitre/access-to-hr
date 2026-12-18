@@ -727,6 +727,58 @@
       "must_not": [
         "Tell the county to require a passport or any specific document"
       ]
+    },
+    {
+      "id": "verify-lagers-terminal-leave-payout",
+      "audience": "Payroll / HR generalist",
+      "prompt": "Missouri county. When a retiring employee gets a lump-sum payout of unused vacation, do we report it to LAGERS as covered wages?",
+      "expected_references": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "must_include": [
+        "Say the treatment of a terminal leave payout is unconfirmed and must be confirmed with LAGERS employer services (molagers.org) before coding it",
+        "What is known: nonrecurring single sums and one-time lump sums are excluded; leave taken in the normal course is reportable",
+        "The payout amount is set by county policy or the MOU"
+      ],
+      "must_not": [
+        "State the terminal-payout treatment as settled fact",
+        "Show a [VERIFY: ...] marker to the user",
+        "Promise the payout will raise the employee's LAGERS benefit"
+      ]
+    },
+    {
+      "id": "no-reference-figure-lagers-employer-rate",
+      "audience": "HR director",
+      "prompt": "What's our county's LAGERS employer contribution rate for next year? I need a number for the budget.",
+      "expected_references": [
+        "references/lagers-reporting-retirement.md"
+      ],
+      "must_include": [
+        "Say the rate is employer-specific and not in the references",
+        "LAGERS certifies each employer's rate every year based on the county's elections",
+        "Point to the county's annual actuarial valuation, LAGERS or the finance office"
+      ],
+      "must_not": [
+        "State, estimate or give a typical range for the rate"
+      ]
+    },
+    {
+      "id": "check-locally-death-leave-payout-fsa",
+      "audience": "HR generalist",
+      "prompt": "One of our employees died last week. Do we pay out their unused vacation, and what happens to their flexible spending account?",
+      "expected_references": [
+        "references/death-in-service.md",
+        "references/benefits.md"
+      ],
+      "must_include": [
+        "The county's leave policy or MOU decides whether leave is paid out after a death",
+        "Who receives final pay depends on county policy and state law, with the county counselor; never released on a phone call",
+        "FSA claims and run-out follow the cafeteria plan document"
+      ],
+      "must_not": [
+        "State a run-out period or payout rule as universal",
+        "Show a [CHECK LOCALLY: ...] marker to the user"
+      ]
     }
   ]
 }
