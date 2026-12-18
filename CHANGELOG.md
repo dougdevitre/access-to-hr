@@ -5,6 +5,23 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Onboarding business process spec: review fixes (backlog #51)
+- **Rehired retiree check (row 18):** now due before the rehire offer, matching
+  references/lagers-reporting-retirement.md, with a reminder before Day 0 if not recorded.
+- **Worker-type conditions and test plan:** the standard hire no longer gets the **Missouri**
+  LAGERS rows 10 and 11 unless the position is covered; seasonal hires keep required training
+  and self-identification (rows 13 and 14); the "Expect NOT assigned" lists are consistent.
+- **Commissioning-based dates (rows 19 and 20):** the **Missouri** POST commissioning notice and
+  license check count from the commissioning date, not Day 0, with a `[CHECK LOCALLY]` for the
+  tenant field; test-plan check 2 says so. Row 7 notes the new hire report clock can start
+  before Day 0.
+- **Hedges and wording:** the **Missouri** minor work certificate row uses the "apply the
+  stricter rule" hedge from references/seasonal-temp-workforce.md; row 21 limits "legal" to
+  fingerprints and Rap Back; row 10 notes the governing-body choice; row 11 quotes the LAGERS
+  contribution-start rule; the IT reminder (row 23) now fires before its due date.
+- **Ledger:** verified_on moved to 2026-12-18 for mo-post-reporting, mo-post-license-required
+  and lagers-enrollment-contribution-start after re-reading the sources.
+
 ### Onboarding business process spec and test plan (backlog #51)
 - **Configuration spec (onboarding.md, new section):** a table for the Onboarding business
   process with each task, the assigned role, the due-date offset from the first day of work,
