@@ -16,17 +16,17 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-228 items.
+229 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
-| OPEN QUESTION | 71 | County counselor |
+| OPEN QUESTION | 72 | County counselor |
 | VERIFY | 36 | Counsel or HR (source check) |
 | CHECK LOCALLY | 121 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
-| Missouri (MO) | 48 | 11 | 0 | 59 |
+| Missouri (MO) | 49 | 11 | 0 | 60 |
 | Federal (US) | 5 | 9 | 0 | 14 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
 | County policy | 0 | 0 | 121 | 121 |
@@ -66,7 +66,7 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/time-tracking-payroll.md](../references/time-tracking-payroll.md) | 1 | 0 | 0 | 1 |
 | [references/workers-compensation.md](../references/workers-compensation.md) | 0 | 1 | 1 | 2 |
 | [states/kansas.md](../states/kansas.md) | 1 | 11 | 0 | 12 |
-| [states/missouri.md](../states/missouri.md) | 9 | 0 | 0 | 9 |
+| [states/missouri.md](../states/missouri.md) | 10 | 0 | 0 | 10 |
 | [templates/README.md](../templates/README.md) | 2 | 0 | 0 | 2 |
 | [templates/board-memo-new-classification.md](../templates/board-memo-new-classification.md) | 0 | 0 | 1 | 1 |
 | [templates/board-memo-new-position.md](../templates/board-memo-new-position.md) | 0 | 0 | 1 | 1 |
@@ -101,7 +101,7 @@ and is not listed. Sentences each phrase matched (a sentence can match more than
 | (county) counselor decides / counsel decides | 24 |
 | the county counselor's call / position / view | 13 |
 | ask (or confirm with) the county counselor whether | 6 |
-| a question (questions) for the county counselor / county counsel | 19 |
+| a question (questions) for the county counselor / county counsel | 20 |
 
 ## Recommended review order
 
@@ -138,9 +138,9 @@ items.csv is sorted in this order.
 
 ## Items
 
-### OPEN QUESTION (71)
+### OPEN QUESTION (72)
 
-#### OPEN QUESTION — Missouri (MO) (48)
+#### OPEN QUESTION — Missouri (MO) (49)
 
 **Board memo reclassification — Notes for HR**
 
@@ -193,17 +193,17 @@ items.csv is sorted in this order.
 
 **Mandated reporters — Missouri — County Role Map**
 
-- `Q-436cccc221` [references/mandated-reporters.md:124](../references/mandated-reporters.md#L124) — The list does not name county health departments, so whether a county health department employee is covered, or fits another listed category such as "other health practitioner", is a question for the county counselor
+- `Q-436cccc221` [references/mandated-reporters.md:127](../references/mandated-reporters.md#L127) — The list does not name county health departments, so whether a county health department employee is covered, or fits another listed category such as "other health practitioner", is a question for the county counselor
 
 **Missouri (MO) state file — Missouri — Holidays, Breaks, Pay Frequency and Tobacco**
 
-- `Q-d318533166` [states/missouri.md:325](../states/missouri.md#L325) — County action (Missouri): whether RSMo 290.080 (which names corporations and railroad operators) and 290.145 (which does not define "employer" and exempts only religious organizations, church-operated institutions and not-for-profit organizations whose principal business is health care promotion) reach a county, whether the county must close on or pay for each RSMo 9.010 holiday (the section…
+- `Q-d318533166` [states/missouri.md:326](../states/missouri.md#L326) — County action (Missouri): whether RSMo 290.080 (which names corporations and railroad operators) and 290.145 (which does not define "employer" and exempts only religious organizations, church-operated institutions and not-for-profit organizations whose principal business is health care promotion) reach a county, whether the county must close on or pay for each RSMo 9.010 holiday (the section…
 
 **Missouri (MO) state file — Missouri — Leave Laws**
 
-- `Q-c68179040f` [states/missouri.md:217](../states/missouri.md#L217) — Whether the section applies to the county, whether 595.218 reaches a county acting as employer, and what remedy is available, are questions for county counsel.
-- `Q-0d9633964a` [states/missouri.md:218](../states/missouri.md#L218) — Whether a particular absence is covered (for example, a call that comes in after the shift starts) is a question for the county counselor.
-- `Q-39a1a04052` [states/missouri.md:218](../states/missouri.md#L218) — The statute bars termination; it does not expressly address lesser discipline, so hold any attendance point or discipline until the county counselor reviews.
+- `Q-c68179040f` [states/missouri.md:218](../states/missouri.md#L218) — Whether the section applies to the county, whether 595.218 reaches a county acting as employer, and what remedy is available, are questions for county counsel.
+- `Q-0d9633964a` [states/missouri.md:219](../states/missouri.md#L219) — Whether a particular absence is covered (for example, a call that comes in after the shift starts) is a question for the county counselor.
+- `Q-39a1a04052` [states/missouri.md:219](../states/missouri.md#L219) — The statute bars termination; it does not expressly address lesser discipline, so hold any attendance point or discipline until the county counselor reviews.
 
 **Missouri (MO) state file — Missouri — Minimum Wage**
 
@@ -213,10 +213,11 @@ items.csv is sorted in this order.
 
 - `Q-6abf06ea90` [states/missouri.md:108](../states/missouri.md#L108) — Ask the county counselor whether the county's budget brings it under 105.483(11), whether a county disclosure ordinance is in force and which positions it names, and confirm the current form and filing method with the Missouri Ethics Commission.
 - `Q-f3f4da82b9` [states/missouri.md:109](../states/missouri.md#L109) — The county counselor decides how they apply; while the counselor reviews, leadership can ask the employee to step back from that procurement as a neutral, non-disciplinary step.
+- `Q-95ac0afc34` [states/missouri.md:112](../states/missouri.md#L112) — Whether a proposed rule fits these sections, the charter, a merit system or an MOU, and which positions it may cover, is a question for the county counselor; the county commission or other governing body decides whether to adopt one.
 
 **Missouri (MO) state file — Missouri — Public-Employee Whistleblower Protection (RSMo 105.055)**
 
-- `Q-cb93f6e2e1` [states/missouri.md:148](../states/missouri.md#L148) — Whether a particular disclosure or action is covered, and how the county responds, are questions for the county counselor.
+- `Q-cb93f6e2e1` [states/missouri.md:149](../states/missouri.md#L149) — Whether a particular disclosure or action is covered, and how the county responds, are questions for the county counselor.
 
 **Missouri (MO) state file — Missouri — Service Letter (RSMo 290.140)**
 
@@ -358,7 +359,7 @@ items.csv is sorted in this order.
 
 **Mandated reporters — The field**
 
-- `Q-0f402328c8` [references/mandated-reporters.md:160](../references/mandated-reporters.md#L160) — Treat "Review" like "Yes" for training until the counselor decides
+- `Q-0f402328c8` [references/mandated-reporters.md:163](../references/mandated-reporters.md#L163) — Treat "Review" like "Yes" for training until the counselor decides
 
 **Open records — "Send us a full Workday export"**
 
@@ -384,7 +385,7 @@ items.csv is sorted in this order.
 
 **Mandated reporters — The training campaign**
 
-- `V-82d525aa7b` [references/mandated-reporters.md:168](../references/mandated-reporters.md#L168) — current course name and URL on dss.mo.gov; the site could not be reached when this file was drafted
+- `V-82d525aa7b` [references/mandated-reporters.md:171](../references/mandated-reporters.md#L171) — current course name and URL on dss.mo.gov; the site could not be reached when this file was drafted
 
 **Offboarding and separation — Unemployment**
 
@@ -415,7 +416,7 @@ items.csv is sorted in this order.
 
 **Workers' compensation — Directing Medical Care**
 
-- `V-c02a5370a3` [references/workers-compensation.md:100](../references/workers-compensation.md#L100) — whether a Missouri employer that fails or refuses to provide care after notice must pay for care the employee arranges; neither the statute text nor the Revisor's case note says so — ask the county counselor / carrier
+- `V-c02a5370a3` [references/workers-compensation.md:115](../references/workers-compensation.md#L115) — whether a Missouri employer that fails or refuses to provide care after notice must pay for care the employee arranges; neither the statute text nor the Revisor's case note says so — ask the county counselor / carrier
 
 #### VERIFY — Federal (US) (9)
 
@@ -718,21 +719,21 @@ items.csv is sorted in this order.
 
 **Mandated reporters — Counties Outside Missouri**
 
-- `L-ccd3627449` [references/mandated-reporters.md:205](../references/mandated-reporters.md#L205) — the state's reporter list and approved training
+- `L-ccd3627449` [references/mandated-reporters.md:208](../references/mandated-reporters.md#L208) — the state's reporter list and approved training
 
 **Mandated reporters — Missouri — County Role Map**
 
-- `L-bafdc5a67a` [references/mandated-reporters.md:143](../references/mandated-reporters.md#L143) — how the county tracks volunteers
+- `L-bafdc5a67a` [references/mandated-reporters.md:146](../references/mandated-reporters.md#L146) — how the county tracks volunteers
 
 **Mandated reporters — The field**
 
-- `L-e9e1c432ea` [references/mandated-reporters.md:157](../references/mandated-reporters.md#L157) — whether the tenant uses job profile or position custom fields; see references/job-classification.md
+- `L-e9e1c432ea` [references/mandated-reporters.md:160](../references/mandated-reporters.md#L160) — whether the tenant uses job profile or position custom fields; see references/job-classification.md
 
 **Mandated reporters — The training campaign**
 
-- `L-45b25d28c6` [references/mandated-reporters.md:172](../references/mandated-reporters.md#L172) — whether your tenant's campaign audience can read a job profile custom field; if not, use a custom report on the field as the audience
-- `L-54091dab53` [references/mandated-reporters.md:176](../references/mandated-reporters.md#L176) — the county's policy due date; the statute sets none for training
-- `L-d67b01f686` [references/mandated-reporters.md:180](../references/mandated-reporters.md#L180) — whether the county uses a learning attestation, a document acknowledgment or a policy form
+- `L-45b25d28c6` [references/mandated-reporters.md:175](../references/mandated-reporters.md#L175) — whether your tenant's campaign audience can read a job profile custom field; if not, use a custom report on the field as the audience
+- `L-54091dab53` [references/mandated-reporters.md:179](../references/mandated-reporters.md#L179) — the county's policy due date; the statute sets none for training
+- `L-d67b01f686` [references/mandated-reporters.md:183](../references/mandated-reporters.md#L183) — whether the county uses a learning attestation, a document acknowledgment or a policy form
 
 **Onboarding — Onboarding Business Process Configuration Spec**
 
@@ -883,4 +884,4 @@ items.csv is sorted in this order.
 
 **Workers' compensation — Employer Options**
 
-- `L-b199e6304c` [references/workers-compensation.md:45](../references/workers-compensation.md#L45) — whether the county belongs to the MAC Trust or another pool, and what it covers
+- `L-b199e6304c` [references/workers-compensation.md:53](../references/workers-compensation.md#L53) — whether the county belongs to the MAC Trust or another pool, and what it covers

@@ -146,7 +146,7 @@ total hours worked each day (2 CFR 200.430(g)).
 
 **Force account labor:** for emergency protective measures, the straight-time pay of
 permanently employed staff is not eligible, except for host-state evacuation and sheltering
-costs (44 CFR 206.228(a)(2)(iii)), so for that work the overtime records carry the claim. Get the current FEMA Public Assistance program guide from
+costs (44 CFR 206.228(a)(2)(iii)). That exception is for a host state sheltering or evacuating people from an impact state at that state's request (44 CFR 206.202(f)(1)); it is not a general exception for a county sheltering its own residents, so for that work the overtime records carry the claim. The FEMA PA coordinator confirms how a given shelter's costs are treated. Get the current FEMA Public Assistance program guide from
 your FEMA PA coordinator or SEMA before the disaster.
 
 ### Records to Keep

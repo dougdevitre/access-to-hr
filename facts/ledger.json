@@ -11996,6 +11996,234 @@
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation"
+    },
+    {
+      "id": "mo-wc-safety-rule-reduction-287-120-5",
+      "claim": "Missouri WC: where the injury is caused by the employee's failure to use employer-provided safety devices or to obey a reasonable employer safety rule, compensation is reduced at least twenty-five but not more than fifty percent, provided the employee had actual knowledge of the rule and the employer had made a reasonable effort before the injury to get employees to use the devices and follow the rule (RSMo 287.120.5).",
+      "value": "reduced at least twenty-five but not more than fifty percent",
+      "match": [
+        "compensation is \"reduced at least twenty-five but not more than fifty percent\", but only if the employee had actual knowledge of the rule",
+        "RSMo 287.120.5"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.120",
+      "jurisdiction": "MO",
+      "verification_note": "RSMo 287.120.5, revisor.mo.gov, read 2026-12-18: \"Where the injury is caused by the failure of the employee to use safety devices where provided by the employer, or from the employee's failure to obey any reasonable rule adopted by the employer for the safety of employees, the compensation and death benefit provided for herein shall be reduced at least twenty-five but not more than fifty percent; provided, that it is shown that the employee had actual knowledge of the rule so adopted by the employer; and provided, further, that the employer had, prior to the injury, made a reasonable effort to cause his or her employees to use the safety device or devices and to obey or follow the rule so adopted for the safety of the employees.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-alcohol-drug-policy-287-120-6",
+      "claim": "Missouri WC: where the employee fails to obey an employer rule or policy on a drug-free workplace or alcohol or nonprescribed controlled drugs, compensation is reduced fifty percent if the injury was sustained in conjunction with that use; if the use in violation of the rule or policy is the proximate cause of the injury, death or disability benefits are forfeited (RSMo 287.120.6(1)-(2)).",
+      "value": "reduced fifty percent if the injury was sustained in conjunction with the use of alcohol or nonprescribed controlled drugs",
+      "match": [
+        "compensation is \"reduced fifty percent if the injury was sustained in conjunction with the use of alcohol or nonprescribed controlled drugs\"",
+        "if that use in violation of the rule or policy \"is the proximate cause of the injury\", benefits for death or disability are forfeited (RSMo 287.120.6(1)-(2))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.120",
+      "jurisdiction": "MO",
+      "verification_note": "RSMo 287.120.6(1)-(2), revisor.mo.gov, read 2026-12-18: \"(1) Where the employee fails to obey any rule or policy adopted by the employer relating to a drug-free workplace or the use of alcohol or nonprescribed controlled drugs in the workplace, the compensation and death benefit provided for herein shall be reduced fifty percent if the injury was sustained in conjunction with the use of alcohol or nonprescribed controlled drugs. (2) If, however, the use of alcohol or nonprescribed controlled drugs in violation of the employer's rule or policy is the proximate cause of the injury, then the benefits or compensation otherwise payable under this chapter for death or disability shall be forfeited.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-alcohol-presumption-test-refusal-287-120-6-3",
+      "claim": "Missouri WC: blood alcohol at the level of legal intoxication under Missouri law creates a rebuttable presumption (rebuttable by a preponderance of the evidence) that the alcohol use was the proximate cause of the injury; refusing an employer-requested alcohol or drug test forfeits benefits if the employer had sufficient cause to suspect use or its policy clearly authorizes post-injury testing (RSMo 287.120.6(3)).",
+      "value": "rebuttable presumption",
+      "match": [
+        "creates a rebuttable presumption that the alcohol was the proximate cause of the injury, which can be rebutted by a preponderance of the evidence",
+        "Refusing an alcohol or drug test at the employer's request forfeits benefits if the employer had sufficient cause to suspect use or its policy clearly authorizes post-injury testing (RSMo 287.120.6(3))"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.120",
+      "jurisdiction": "MO",
+      "verification_note": "RSMo 287.120.6(3), revisor.mo.gov, read 2026-12-18: \"The voluntary use of alcohol to the percentage of blood alcohol sufficient under Missouri law to constitute legal intoxication shall give rise to a rebuttable presumption that the voluntary use of alcohol under such circumstances was the proximate cause of the injury. A preponderance of the evidence standard shall apply to rebut such presumption. An employee's refusal to take a test for alcohol or a nonprescribed controlled substance, as defined by section 195.010, at the request of the employer shall result in the forfeiture of benefits under this chapter if the employer had sufficient cause to suspect use of alcohol or a nonprescribed controlled substance by the claimant or if the employer's policy clearly authorizes post-injury testing.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-drug-test-presumption-conditions-287-120-6-4",
+      "claim": "Missouri WC: a positive test for a nonprescribed controlled drug creates a rebuttable presumption that the drug was in the employee's system at the time of the accident or injury and that the injury was sustained in conjunction with its use, only if the initial test was within 24 hours of the accident or injury, notice of results was given within 14 calendar days of the insurer or group self-insurer receiving actual notice of the confirmatory results, the employee could have a second test on the original sample, and the result was confirmed by mass spectrometry (RSMo 287.120.6(4)).",
+      "value": "within 24 hours; within 14 calendar days (RSMo 287.120.6(4))",
+      "match": [
+        "the injury was sustained in conjunction with its use only if the initial test was given within 24 hours of the accident or injury, the employee got notice of the results within 14 calendar days of the insurer or group self-insurer receiving actual notice of the confirmatory test results"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.120",
+      "jurisdiction": "MO",
+      "verification_note": "RSMo 287.120.6(4), revisor.mo.gov, read 2026-12-18: \"Any positive test result for a nonprescribed controlled drug or the metabolites of such drug from an employee shall give rise to a rebuttable presumption, which may be rebutted by a preponderance of evidence, that the tested nonprescribed controlled drug was in the employee's system at the time of the accident or injury and that the injury was sustained in conjunction with the use of the tested nonprescribed controlled drug if: (a) The initial testing was administered within twenty-four hours of the accident or injury; (b) Notice was given to the employee of the test results within fourteen calendar days of the insurer or group self-insurer receiving actual notice of the confirmatory test results; (c) The employee was given an opportunity to perform a second test upon the original sample; and (d) The initial or any subsequent testing that forms the basis of the presumption was confirmed by mass spectrometry using generally accepted medical or forensic testing procedures.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-provider-change-order-287-140-2",
+      "claim": "Missouri WC: if it is shown to the Division or the Commission that medical care is being furnished so that there is reasonable ground for believing the employee's life, health or recovery is endangered, the Division or the Commission may order a change in the physician, surgeon, hospital or other requirement (RSMo 287.140.2).",
+      "value": "health, or recovery of the employee is endangered thereby",
+      "match": [
+        "requirement\" (Missouri, RSMo 287.140.2). In practice, an employee who wants a different authorized",
+        "RSMo 287.140.2"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.140",
+      "jurisdiction": "MO",
+      "verification_note": "RSMo 287.140.2, revisor.mo.gov, read 2026-12-18: \"If it be shown to the division or the commission that the requirements are being furnished in such manner that there is reasonable ground for believing that the life, health, or recovery of the employee is endangered thereby, the division or the commission may order a change in the physician, surgeon, hospital or other requirement.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-wc-no-wage-credit-287-160-5",
+      "claim": "Missouri WC: the employer is not entitled to credit for wages or pay benefits paid to the employee or dependents on account of the injury or death, except as provided in RSMo 287.270 (RSMo 287.160.5).",
+      "value": "The employer shall not be entitled to credit for wages",
+      "match": [
+        "- No credit for wages (Missouri): \"The employer shall not be entitled to credit for wages or such pay benefits paid to the employee or his dependents on account of the injury or death except as provided in section 287.270\" (RSMo 287.160.5)."
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=287.160",
+      "jurisdiction": "MO",
+      "verification_note": "RSMo 287.160.5, revisor.mo.gov, read 2026-12-18: \"The employer shall not be entitled to credit for wages or such pay benefits paid to the employee or his dependents on account of the injury or death except as provided in section 287.270.\" RSMo 287.270 (read 2026-12-18): \"No savings or insurance of the injured employee, nor any benefits derived from any other source than the employer or the employer's insurer for liability under this chapter, shall be considered in determining the compensation due hereunder; except as provided in subsection 3 of section 287.170, and employers of professional athletes under contract shall be entitled to full credit for wages or benefits paid to the employee after the injury ...\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-mchr-9-employment-poster",
+      "claim": "MO DOLIR lists \"Discrimination in Employment (MCHR-9)\" among the posters required by the State of Missouri and says every employer covered by Chapter 213, RSMo must post the Commission's equal employment poster in a place where other employee notices are posted or in a conspicuous place where employees will have access to it.",
+      "value": "Discrimination in Employment (MCHR-9)",
+      "match": [
+        "Missouri equal employment poster: MO DOLIR lists \"Discrimination in Employment (MCHR-9)\"",
+        "every employer covered by Chapter 213, RSMo must post it"
+      ],
+      "source": "https://labor.mo.gov/posters",
+      "jurisdiction": "MO",
+      "verification_note": "Verbatim, MO DOLIR Mandatory Posters/Notices page, under 'Posters/Notices Required by the State of Missouri': \"Discrimination in Employment (MCHR-9) ... Every employer, labor organization, employment agency, or other business or establishment covered by Chapter 213, RSMo shall post the Commission's equal employment poster in a place where other employee notices are posted or in a conspicuous place where employees will have access to it. Required by Missouri Revised Statutes, Section 213.020.2 and Code of State Regulations 8 CSR 60-3.010.\" Counties are Chapter 213 employers: RSMo 213.010 \"Employer\" ... \"shall include the state, or any political or civil subdivision thereof\". 213.020.2 and 8 CSR 60-3.010 not read (8 CSR is on sos.mo.gov, blocked) and not cited in the skill.",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/compliance.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "volatile-180"
+    },
+    {
+      "id": "mo-ls-43-youth-list-compliance",
+      "claim": "Missouri RSMo 294.060.1: the employer keeps a child's work certificate or permit on file and shall post in a conspicuous place in the place of business a list of all children who are employed and under the age of sixteen; MO DOLIR's posters page names this list form LS-43.",
+      "value": "a list of all children who are employed and under the age of sixteen",
+      "match": [
+        "the employer posts \"a list of all children who are employed and under the age of sixteen\" in a conspicuous place (RSMo 294.060.1"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=294.060",
+      "jurisdiction": "MO",
+      "verification_note": "Verbatim, RSMo 294.060.1: \"The employer shall keep the work certificate or work permit on file and shall post in a conspicuous place in the employer's place of business a list of all children who are employed and under the age of sixteen.\" MO DOLIR posters page: \"Missouri Revised Statutes Section 294.060.1 requires employers who employ youth under the age of 16 to post LS-43 Youth Employment List.\" Companion to existing fact mo-work-certificate-file-post-return (seasonal-temp-workforce.md).",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/compliance.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-small-estate-affidavit-473-097",
+      "claim": "Missouri RSMo 473.097.1: distributees may take a small estate without awaiting letters testamentary or of administration when, among other conditions, the value of the entire estate, less liens, debt and encumbrances, does not exceed $40,000; 30 days have elapsed since the death with no application for letters pending or granted; a bond is filed (unless the court dispenses with it); and a fee is paid.",
+      "value": "does not exceed $40,000",
+      "match": [
+        "does not exceed $40,000 and 30 days have passed since the death with no application for letters pending or granted",
+        "Missouri small-estate affidavit (RSMo 473.097.1)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=473.097",
+      "jurisdiction": "MO",
+      "verification_note": "Verbatim, RSMo 473.097.1 (eff. 28 Aug 2002): \"(1) The value of the entire estate, less liens, debt, and encumbrances, does not exceed forty thousand dollars; (2) Thirty days have elapsed since the death of the decedent and no application for letters or for administration or for refusal of letters under section 473.090 is pending or has been granted ... (3) A bond ... approved by the judge or clerk of the probate division is filed ... except that, the court may dispense with the filing of a bond if it finds that the same is not necessary; (4) A fee ...\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/death-in-service.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-fire-dept-residency-320-097",
+      "claim": "Missouri RSMo 320.097.2: no employee of a fire department who has worked for it for 7 years may, as a condition of employment, be required to reside within the department's fixed geographical area if the only public school district available there is or has been unaccredited or provisionally accredited in the last 5 years of the employee's employment; such employees who choose to live outside must reside within a one-hour response time.",
+      "value": "7 years of service; 5-year accreditation look-back; one-hour response time",
+      "match": [
+        "require an employee who has worked for it for 7 years to reside within its area if the only public school district available there is or has been unaccredited or provisionally accredited in the last 5 years of the employee's employment",
+        "(Missouri RSMo 320.097.2)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=320.097",
+      "jurisdiction": "MO",
+      "verification_note": "Verbatim, RSMo 320.097.2: \"No employee of a fire department who has worked for seven years for such department shall, as a condition of employment, be required to reside within a fixed and legally recorded geographical area of the fire department if the only public school district available to the employee within such fire department's geographical area is a public school district that is or has been unaccredited or provisionally accredited in the last five years of such employee's employment. Employees who have satisfied the seven-year requirement in this subsection and who choose to reside outside the geographical boundaries of the department shall reside within a one-hour response time. No charter school shall be deemed a public school for purposes of this section.\" Subsection 1 defines fire department as any agency or organization that provides fire suppression and related activities to a population within a fixed and legally recorded geographical area.",
+      "verified_on": "2026-12-18",
+      "files": [
+        "states/missouri.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-stl-city-residency-285-040",
+      "claim": "Missouri RSMo 285.040.2: no public safety employee or any other employee of a city not within a county (the City of St. Louis, per the section heading) may be subject to a requirement to keep a primary residence in that city, but may be required to maintain a primary residence within a one-hour response time.",
+      "value": "one-hour response time",
+      "match": [
+        "No public safety employee or other employee of a city not within a county (the City of St. Louis, per the section heading) may be required to keep a primary residence in that city, but may be required to live within a one-hour response time (Missouri RSMo 285.040.2)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=285.040",
+      "jurisdiction": "MO",
+      "verification_note": "Verbatim, RSMo 285.040 (heading: \"Public safety employees — residency requirements (City of St. Louis)\"), subsection 2: \"No public safety employee or any other employee of a city not within a county shall be subject to a residency requirement of retaining a primary residence in a city not within a county but may be required to maintain a primary residence located within a one-hour response time.\" History line: L. 2020 1st Ex. Sess. H.B. 46, A.L. 2023 H.B. 402 merged with S.B. 24 merged with S.B. 186; effective 28 Aug 2023.",
+      "verified_on": "2026-12-18",
+      "files": [
+        "states/missouri.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-residency-no-general-county-statute-search",
+      "claim": "Missouri: full-text searches of the Revised Statutes of Missouri (revisor.mo.gov, 2026-12-18) for \"residency requirement\", for \"residency\" with \"county\", and for \"residency\" with \"employee\" found no section that generally allows or bars a county rule requiring its own employees to live in the county; the employment residency sections found are narrow (RSMo 320.097 fire departments; RSMo 285.040 City of St. Louis; RSMo 84.575 the board of police commissioners established by RSMo 84.350).",
+      "value": "no general Missouri statute found on county employee residency rules",
+      "match": [
+        "found no section that generally allows or bars a county rule requiring its own employees to live in the county"
+      ],
+      "source": "https://revisor.mo.gov/main/PageSearch.aspx?tb1=residency%20requirement&op=and&tb2=&idx=2",
+      "jurisdiction": "MO",
+      "verification_note": "Revisor full-text search \"residency requirement\": 7 sections matched (135.010, 173.2660, 189.050, 191.325, 285.040, 302.181, 478.320). \"residency\" AND \"county\": 27 sections matched; the employment-related ones are 71.283 (village officers) and 285.040. \"residency\" AND \"employee\" (https://revisor.mo.gov/main/PageSearch.aspx?tb1=residency&op=and&tb2=employee&idx=2): 9 sections matched; the employment residency ones are 84.575, 285.040 and 320.097. \"residency\" alone: 74 sections. None sets a general rule for county employees. A search result is not a legal conclusion; the skill routes the question to the county counselor.",
+      "verified_on": "2026-12-18",
+      "files": [
+        "states/missouri.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "fema-host-state-sheltering-206-202f1",
+      "claim": "44 CFR 206.228(a)(2)(iii): straight-time salaries and benefits of permanently employed personnel are not eligible for emergency protective measures, except for costs associated with host state evacuation and sheltering as established in 44 CFR 206.202; 44 CFR 206.202(f)(1) describes a grant to a host-State for sheltering and/or evacuation support when an impact-State requests direct Federal assistance for that support.",
+      "value": "host-State exception (44 CFR 206.202(f)(1))",
+      "match": [
+        "That exception is for a host state sheltering or evacuating people from an impact state at that state's request (44 CFR 206.202(f)(1))"
+      ],
+      "source": "https://www.govinfo.gov/link/cfr/44/206?sectionnum=202&year=mostrecent",
+      "jurisdiction": "US",
+      "verification_note": "44 CFR 206.228(a)(2)(iii) (annual edition 2025-10-01): \"Not eligible in calculating the cost of other eligible emergency protective measures under sections 403 and 502 of the Stafford Act, except for those costs associated with host state evacuation and sheltering, as established in § 206.202.\" 44 CFR 206.202(f)(1)(i): \"A grant to a host-State for sheltering and/or evacuation support is available under this section when an impact-State requests direct Federal assistance for sheltering and/or evacuation support pursuant to § 206.208.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/emergency-management-hr.md"
+      ],
+      "recheck_on": "2027-06-16",
+      "cycle": "topic-rotation"
     }
   ]
 }

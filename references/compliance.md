@@ -121,6 +121,9 @@ Full self-audit steps: references/records-management.md. Reverification, documen
 - Post where employees actually see them, and electronically for remote staff
 - FMLA general notice must be posted and given to new hires if there is no handbook (DOL)
 - Missouri minimum wage summary posting is required (RSMo 290.522, per MO DOLIR)
+- Missouri equal employment poster: MO DOLIR lists "Discrimination in Employment (MCHR-9)" and says every employer covered by Chapter 213, RSMo must post it "in a place where other employee notices are posted or in a conspicuous place where employees will have access to it." Missouri counties are MHRA employers (RSMo 213.010)
+- Missouri also requires the unemployment notice MODES-B-2 (references/offboarding-separation.md), the workers' compensation notice (references/workers-compensation.md), and a posted copy of the Missouri public-employee whistleblower law (states/missouri.md, "Posting"). The Missouri LS-112 domestic and sexual violence leave notice is handed to each new hire, not posted (references/onboarding.md)
+- Missouri youth employment list (LS-43), only if the county employs children under 16 on work certificates or permits: the employer posts "a list of all children who are employed and under the age of sixteen" in a conspicuous place (RSMo 294.060.1; see references/seasonal-temp-workforce.md). Ask the county counselor how this applies to county youth or summer programs
 
 ---
 
@@ -171,3 +174,6 @@ Checked 2026-10-23.
 - Missouri RSMo 285.525 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=285.525
 - Missouri RSMo 290.502 (Minimum wage rate), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.502
 - Missouri RSMo 290.522 (Summary of law and wage rate, employer to post, how), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=290.522
+- MO DOLIR, Mandatory Posters/Notices (MCHR-9, LS-43), read 2026-12-18: https://labor.mo.gov/posters
+- Missouri RSMo 213.010 (Definitions, "employer" includes political subdivisions), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=213.010
+- Missouri RSMo 294.060 (Work certificates or work permits transmitted to employer, record), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=294.060
