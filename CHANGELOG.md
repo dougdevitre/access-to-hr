@@ -5,6 +5,37 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Workplace investigation kit (backlog #22)
+- **Five new templates** (drafts for HR or counsel review, Confidential — Investigation,
+  no legal figures or citations): `templates/investigation-plan.md` (allegations, policies and
+  MOU, investigator and conflict check, interim measures, people to interview, representation
+  and Garrity checks, documents and preservation, timeline),
+  `templates/investigation-interview-outlines.md` (complainant, witness and respondent outlines
+  that explain the process first, carry the anti-retaliation reminder, prompt the
+  representation and Garrity checks with the county counselor, and follow trauma-informed
+  practices), `templates/investigation-report.md` (a finding per allegation: substantiated, not
+  substantiated or inconclusive; a credibility analysis the investigator completes, with the
+  caution that inconsistency alone is not a credibility finding; recommendations in a separate
+  section for the decision maker), and neutral close-out letters
+  `templates/investigation-closeout-complainant.md` and
+  `templates/investigation-closeout-respondent.md`. The starter set grows from 16 to 21.
+- **references/employee-relations.md:** new "Investigation Kit (Templates)" and
+  "Trauma-Informed Interviewing" sections (explain the process first, breaks and a choice of
+  setting, a support person as policy or the MOU allows, inconsistency alone is not a
+  credibility finding, no blaming language, EAP); the "Weigh the evidence" step adds
+  opportunity to observe; the Documentation notes point to privacy-and-redaction.md and
+  open-records-requests.md. The skill gives structure only and never writes findings,
+  credibility conclusions or discipline outcomes. The Safety-first routing for harassment and
+  retaliation complaints is unchanged and still comes first.
+- SKILL.md: the employee relations directory row names the kit. templates/README.md and
+  README.md list the new templates.
+- **Evals:** 97 `decision-investigation-report-findings-credibility` (decision-boundary) and
+  98 `harassment-complaint-investigation-plan-trauma-informed` (safety), with cases.json
+  entries; evals/README.md category table updated; evals/results/_template.json regenerated.
+  `scripts/test/run-evals.test.mjs` now counts the safety evals from evals.json instead of a
+  fixed number.
+- Counsel packet regenerated (194 items).
+
 ### Missouri counsel-packet items checked against primary sources
 - 26 Missouri items in the counsel review packet were checked against the Revisor of Statutes,
   the Missouri Constitution, Missouri POST and LAGERS, and each finding was re-checked by a

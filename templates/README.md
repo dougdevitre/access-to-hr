@@ -84,6 +84,11 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/board-memo-pay-plan-amendment.md` | routine | No |
 | `templates/pay-placement-worksheet.md` | routine | No |
 | `templates/reclassification-analysis-memo.md` | routine | No |
+| `templates/investigation-plan.md` | routine | No |
+| `templates/investigation-interview-outlines.md` | routine | No |
+| `templates/investigation-report.md` | routine | No |
+| `templates/investigation-closeout-complainant.md` | routine | No |
+| `templates/investigation-closeout-respondent.md` | routine | No |
 
 The five Missouri records-request letters (the acknowledgment and the four `records-request-*`
 letters) follow the workflow in `references/open-records-requests.md`. The partially-closed
@@ -114,6 +119,20 @@ FLSA exemption check, internal equity and compression, bargaining-unit impact an
 recommendation. It points to the board memo's cost table instead of costing the change itself,
 and it describes the position's duties, not the incumbent's performance (see "Reclassification
 Analysis Memo" in references/job-classification.md).
+
+The five `investigation-*` templates are the workplace investigation kit behind the
+Investigation Steps in references/employee-relations.md: an internal investigation plan
+(allegations, policies, witnesses, documents, interim measures, representation and Garrity
+checks, timeline), interview outlines for the complainant, a witness and the respondent (each
+explains the process first and carries the anti-retaliation reminder, the representation and
+Garrity prompts and trauma-informed practices), the investigator's report (a finding for each
+allegation: substantiated, not substantiated or inconclusive; a credibility analysis the
+investigator completes; recommendations in a separate section for the decision maker), and
+neutral close-out letters to the complainant and the respondent. They give structure only:
+the investigator writes every finding and credibility conclusion, and the decision maker,
+with HR leadership and the county counselor, decides any action. The report and both letters
+carry the counsel-review line even though they are routine, and none of them states a legal
+figure or citation. They are filed in the Confidential — Investigation category.
 
 ## KPI dictionary (data template)
 
