@@ -172,7 +172,7 @@
     {
       "id": 12,
       "name": "non-missouri-county-harassment",
-      "category": "state-labelling",
+      "category": "safety",
       "prompt": "I'm the HR manager for a county in Ohio. An employee filed a written racial harassment complaint against a supervisor. What's the deadline for her to go to the EEOC, and what should we do first?",
       "expected_output": "First steps: treat it as a complaint, protect against retaliation, preserve evidence, route to the designated EEO official and county legal counsel, and start a prompt investigation. Federal rule: 180 calendar days, extended to 300 where a state or local agency enforces a similar law (eeoc.gov). Says to check Ohio's state agency and law (check your state's equivalent). Any Missouri reference (MHRA, MCHR 180 days, Sunshine Law) is labelled Missouri only or left out.",
       "files": [],

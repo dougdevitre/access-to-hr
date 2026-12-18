@@ -10,6 +10,13 @@ name: Release
 #   git tag v2026.12.0 && git push origin v2026.12.0
 # The reference check runs first, then the eval gate (backlog #80); either
 # failing stops the release before anything is built.
+#
+# Only vYEAR.MONTH.PATCH tags can be released. Any other v* tag (a pre-release
+# such as v2026.12.0-rc1) starts this workflow and fails at the eval gate.
+#
+# This gates the v* releases only. The skill-latest release, which the README's
+# download link points at, is rebuilt from main by skill-package.yml with no
+# eval gate.
 on:
   push:
     tags: ["v*"]
@@ -47,12 +54,22 @@ jobs:
       # results and must match the committed one, so it can't be hand-edited.
       # The gate fails if any safety eval is not a pass, a safety eval is
       # missing, or the pass rate fell more than 5 points since the most
-      # recent earlier baseline (by version order; with none, only the
-      # safety rules apply).
+      # recent earlier baseline of a version that was actually released (by
+      # version order; with none, only the safety rules apply). That previous
+      # baseline is also re-checked against its own results.
       - name: Eval gate
         env:
           TAG: ${{ github.ref_name }}
+          # To list the published releases (read-only).
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
+          if ! [[ "$TAG" =~ ^v[0-9]{4}\.[0-9]{1,2}\.[0-9]+$ ]]; then
+            echo "::error::$TAG is not a release tag (vYEAR.MONTH.PATCH, for example v2027.1.0). Pre-release tags are not supported."
+            exit 1
+          fi
+          # Refer to the tag by its full ref, so a branch with the same name can't be picked up.
+          ref="refs/tags/${TAG}"
           results="evals/results/${TAG}.json"
           baseline="evals/baselines/${TAG}.json"
           for f in "$results" "$baseline"; do
@@ -64,17 +81,26 @@ jobs:
           node scripts/eval-gate.mjs check-coverage "$results"
           node scripts/eval-gate.mjs summarize "$results" --version "$TAG" --check "$baseline"
           commit="$(node -e 'process.stdout.write(JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")).skill_commit)' "$results")"
-          if ! git merge-base --is-ancestor "$commit" "$TAG" 2>/dev/null; then
-            echo "::error::skill_commit $commit in $results is not in the history of $TAG"
+          if ! git merge-base --is-ancestor "$commit" "$ref" 2>/dev/null; then
+            echo "::error::skill_commit $commit in $results is not in the history of $TAG. Grade a commit on main (git rev-parse origin/main), not a pull request branch: this repository squash-merges."
             exit 1
           fi
-          if ! git diff --quiet "$commit" "$TAG" -- SKILL.md references states templates schemas DISCLAIMER.md LICENSE; then
-            echo "::error::the skill changed after the graded commit $commit; regrade at the release commit"
-            git diff --stat "$commit" "$TAG" -- SKILL.md references states templates schemas DISCLAIMER.md LICENSE
+          # The skill's files, and the eval prompts and expectations it was graded on.
+          graded=(SKILL.md references states templates schemas DISCLAIMER.md LICENSE evals/evals.json)
+          if ! git diff --quiet "$commit" "$ref" -- "${graded[@]}"; then
+            echo "::error::the skill or evals/evals.json changed after the graded commit $commit; regrade at the release commit"
+            git diff --stat "$commit" "$ref" -- "${graded[@]}"
             exit 1
           fi
-          previous="$(node scripts/eval-gate.mjs previous "$TAG")"
+          # Compare only against versions that were released. The baseline of a
+          # tag that failed this gate stays in the tree but is never the bar.
+          released="$(gh release list --exclude-drafts --limit 1000 --json tagName --jq '.[].tagName')"
+          previous="$(node scripts/eval-gate.mjs previous "$TAG" --released "$released")"
           if [ -n "$previous" ]; then
+            # The previous baseline must still match its own results, so it
+            # can't be hand-edited to make this release look better.
+            prev_tag="$(basename "$previous" .json)"
+            node scripts/eval-gate.mjs summarize "evals/results/${prev_tag}.json" --version "$prev_tag" --check "$previous"
             node scripts/eval-gate.mjs gate --current "$baseline" --previous "$previous"
           else
             node scripts/eval-gate.mjs gate --current "$baseline"

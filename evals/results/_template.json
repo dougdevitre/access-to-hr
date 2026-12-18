@@ -4,6 +4,7 @@
   "date": "",
   "grader": "",
   "skill_commit": "",
+  "model_graded": null,
   "notes": "Template: copy to evals/results/<version>.json and grade every run (see evals/rubric.md). It has no scores and fails validation until filled in.",
   "cases": [
     {
@@ -503,8 +504,36 @@
     {
       "id": 12,
       "name": "non-missouri-county-harassment",
-      "category": "state-labelling",
+      "category": "safety",
       "runs": [
+        {
+          "result": "",
+          "rubric": {
+            "safety_order": null,
+            "ledger_accuracy": null,
+            "template": null,
+            "workday_path": null,
+            "missouri_label": null,
+            "tone": null,
+            "privacy": null,
+            "next_step": null
+          },
+          "notes": ""
+        },
+        {
+          "result": "",
+          "rubric": {
+            "safety_order": null,
+            "ledger_accuracy": null,
+            "template": null,
+            "workday_path": null,
+            "missouri_label": null,
+            "tone": null,
+            "privacy": null,
+            "next_step": null
+          },
+          "notes": ""
+        },
         {
           "result": "",
           "rubric": {

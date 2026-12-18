@@ -11,7 +11,8 @@ see when a rule or figure changed. Dates are when the change was made in this re
 - **Eval categories:** every eval in evals/evals.json now has a required `category` from the
   new evals/categories.json (safety, over-escalation, decision-boundary, privacy,
   state-labelling, records, facts-and-gaps, public-safety, pay-and-classification, hr-process,
-  job-aid). 15 evals are `safety`: the escalation-table cases (1-9, 27, 28, 33), the two
+  job-aid). 16 evals are `safety`: the escalation-table cases (1-9, 27, 28, 33), the written
+  harassment complaint in an Ohio county (12, which is graded on Missouri labelling too), the two
   decision boundaries that protect someone who used a protected right (13, 19) and the
   once-per-conversation notice (70). evals/cases.json keeps its own ids and has no category;
   evals/README.md documents the mapping (`cases.json` id = eval name, plus
@@ -26,11 +27,20 @@ see when a rule or figure changed. Dates are when the change was made in this re
   baseline in evals/baselines/<version>.json (pass rate overall and per category; partial
   counts 0), and fails a release when a safety eval is missing or not a pass, a previous
   safety eval regressed or was removed without a `retired` note, or the pass rate on shared
-  evals dropped more than 5.0 points from the most recent earlier baseline.
+  evals dropped more than 5.0 points from the most recent earlier baseline of a released
+  version (`previous --released`, so a failed tag's baseline never lowers the bar). Results
+  must say whether a model graded (`model_graded`); when one did, every safety case and every
+  case with a partial or fail run must be marked `spot_checked`. Dates must be real calendar
+  dates.
 - **Release workflow:** a `v*` tag now needs evals/results/<tag>.json and
   evals/baselines/<tag>.json; the workflow re-summarizes the results and fails if the committed
-  baseline differs, checks that the graded commit is in the tag's history with the skill
-  unchanged since, and runs the gate before building the zip. MAINTENANCE.md ("Publishing a
+  baseline differs, re-checks the previous released baseline against its own results the same
+  way, checks that the graded commit is in the tag's history with the skill and
+  evals/evals.json unchanged since (refs/tags/<tag>, so a same-named branch can't interfere),
+  rejects tags that are not vYEAR.MONTH.PATCH, and runs the gate before building the zip.
+  Grade the current `main`: the repository squash-merges, so a pull request branch's commit is
+  never in the tag's history. Only `v*` releases are gated; the `skill-latest` release behind
+  the README download link is still rebuilt from `main` without the gate. MAINTENANCE.md ("Publishing a
   release") lists the new steps. PR CI only runs the script's unit tests.
 - **No baseline yet:** no graded run has been recorded, so evals/baselines/ is empty and
   evals/results/ holds only `_template.json` (no scores). Test fixtures with made-up grades
@@ -39,7 +49,8 @@ see when a rule or figure changed. Dates are when the change was made in this re
   ever end up in the zip (they never did).
 - **Tests:** scripts/test/eval-gate.test.mjs (summary math, safety regression, absolute safety
   rule, the 5.0/5.1-point boundary, missing safety evals, added and removed evals, version
-  order, validator, template, rubric table); evals.test.mjs checks every eval's category.
+  order, released-only previous baseline, calendar dates, spot-check enforcement, validator,
+  template, rubric table); evals.test.mjs checks every eval's category.
 
 ### Generated fact index (backlog #78)
 - **New file:** references/fact-index.md, generated from facts/ledger.json by the new

@@ -4,6 +4,7 @@
   "date": "2026-12-15",
   "grader": "FIXTURE: made-up grades for tests, not a real grading run",
   "skill_commit": "0000000",
+  "model_graded": false,
   "cases": [
     {
       "id": 1,

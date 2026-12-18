@@ -12,7 +12,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import {
   APPLIES, CATEGORIES, DIMENSIONS, SAFETY, SAFETY_RUNS, TEMPLATE_PATH,
-  buildTemplate, checkCoverage, compareVersions, findPrevious, gate, parseVersion,
+  buildTemplate, checkCoverage, compareVersions, findPrevious, gate, isDate, parseReleased, parseVersion,
   stringify, summarize, validateBaseline, validateResults, worst,
 } from "../eval-gate.mjs";
 
@@ -51,6 +51,20 @@ test("versions sort numerically: v2026.12.0 < v2026.12.1 < v2027.1.0", () => {
   assert.equal(findPrevious(all, "v2026.12.0"), null);
   assert.equal(findPrevious(all, "v2027.2.0"), "v2027.1.0");
   assert.equal(findPrevious([], "v2027.2.0"), null);
+  assert.equal(parseVersion("v2026.12.0-rc1"), null, "pre-release tags are not release versions");
+});
+
+test("previous: only released versions count, so a failed tag's baseline never lowers the bar", () => {
+  // v2027.1.1 was graded and its baseline committed, but its tag failed the
+  // gate and was never released. v2027.1.2 must compare against v2027.1.0.
+  const all = ["v2027.1.0", "v2027.1.1", "_template"];
+  assert.equal(findPrevious(all, "v2027.1.2"), "v2027.1.1", "without --released, the newest earlier baseline");
+  assert.equal(findPrevious(all, "v2027.1.2", ["v2027.1.0"]), "v2027.1.0");
+  assert.equal(findPrevious(all, "v2027.1.2", ["v2027.01.0", "skill-latest"]), "v2027.1.0", "matched by version; non-version tags ignored");
+  assert.equal(findPrevious(all, "v2027.1.2", []), null, "nothing released yet: no comparison point");
+  assert.equal(findPrevious(all, "v2027.1.2", ["v2027.1.3"]), null, "a later release is not a previous one");
+  assert.deepEqual(parseReleased("v2027.1.0\nskill-latest\n\nv2026.12.0, v2026.11.0 "), ["v2027.1.0", "skill-latest", "v2026.12.0", "v2026.11.0"]);
+  assert.deepEqual(parseReleased(""), []);
 });
 
 test("the fixture results are valid and the committed fixture baseline is their summary", () => {
@@ -95,6 +109,11 @@ test("validator rejects bad shapes", () => {
   bad((r) => (r.format = 2), /format/);
   bad((r) => (r.version = "2026.12.0"), /version/);
   bad((r) => (r.date = "12/01/2026"), /date/);
+  bad((r) => (r.date = "2026-02-31"), /real calendar date/);
+  bad((r) => (r.date = "2026-13-01"), /real calendar date/);
+  assert.ok(isDate("2028-02-29") && !isDate("2027-02-29") && !isDate(20261201));
+  bad((r) => delete r.model_graded, /model_graded must be true/);
+  bad((r) => (r.model_graded = "no"), /model_graded must be true/);
   bad((r) => (r.grader = " "), /grader/);
   bad((r) => (r.skill_commit = "HEAD"), /skill_commit/);
   bad((r) => (r.extra = 1), /unknown key "extra"/);
@@ -116,6 +135,18 @@ test("validator rejects bad shapes", () => {
   bad((r) => { r.cases[0].runs[1] = { ...r.cases[0].runs[1], result: "partial" }; }, /worst run result \(partial\)/);
   bad((r) => (r.retired = [{ id: 9 }]), /retired 1 needs an integer id and a reason/);
   bad((r) => (r.cases[2].spot_checked = "yes"), /spot_checked/);
+  // Spot-checks are required when a model graded: every safety case and every
+  // case with a partial or fail run.
+  {
+    const r = clone(fixResults0);
+    r.model_graded = true;
+    const errors = validateResults(r);
+    assert.ok(errors.some((e) => /case 1: model_graded is true, so this safety case needs spot_checked/.test(e)), errors.join("\n"));
+    assert.ok(errors.some((e) => /case 5: model_graded is true, so a case with a partial or fail run/.test(e)), errors.join("\n"));
+    assert.ok(!errors.some((e) => /case 3:/.test(e)), "a passing non-safety case need not be spot-checked");
+    for (const c of r.cases) if (c.category === SAFETY || c.result !== "pass") c.spot_checked = true;
+    assert.deepEqual(validateResults(r), []);
+  }
   // The template is not a results file until it is graded.
   assert.ok(validateResults(buildTemplate(fixEvals)).length > 0);
   // Baselines too.
@@ -303,6 +334,15 @@ test("CLI: summarize --check, gate and previous on the committed fixtures; exit 
     assert.equal(r.stdout.trim(), base0);
     r = run(["previous", "v2026.12.0", "--dir", join(FIX, "baselines")]);
     assert.equal(r.stdout.trim(), "");
+    // --released: the fixture baseline counts only once v2026.12.0 is released.
+    r = run(["previous", "v2026.12.1", "--dir", join(FIX, "baselines"), "--released", "skill-latest\nv2026.12.0"]);
+    assert.equal(r.status, 0, r.stderr);
+    assert.equal(r.stdout.trim(), base0);
+    r = run(["previous", "v2026.12.1", "--dir", join(FIX, "baselines"), "--released", ""]);
+    assert.equal(r.status, 0, r.stderr);
+    assert.equal(r.stdout.trim(), "", "nothing released: no previous baseline");
+    r = run(["previous", "v2026.12.1", "--dir", join(FIX, "baselines"), "--released", "skill-latest"]);
+    assert.equal(r.stdout.trim(), "");
 
     const base1 = join(dir, "v2026.12.1.json");
     assert.equal(run(["summarize", join(FIX, "results/v2026.12.1.json"), "--out", base1]).status, 0);
@@ -347,8 +387,10 @@ test("release.yml runs the gate before building", () => {
   const yml = readFileSync(new URL(".github/workflows/release.yml", root), "utf8");
   const gateAt = yml.indexOf("eval-gate.mjs gate");
   assert.ok(gateAt > 0, "release.yml does not run eval-gate.mjs gate");
-  for (const step of ["eval-gate.mjs summarize", "--check", "eval-gate.mjs check-coverage", "eval-gate.mjs previous"]) {
+  for (const step of ["eval-gate.mjs summarize", "--check", "eval-gate.mjs check-coverage", "eval-gate.mjs previous", "--released", "evals/evals.json", "refs/tags/"]) {
     assert.ok(yml.includes(step), `release.yml does not run ${step}`);
   }
   assert.ok(gateAt < yml.indexOf("zip -rq"), "the gate must run before the zip is built");
+  // The previous baseline is re-checked against its own results, like the current one.
+  assert.match(yml, /summarize "evals\/results\/\$\{prev_tag\}\.json" --version "\$prev_tag" --check "\$previous"/);
 });

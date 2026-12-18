@@ -30,9 +30,14 @@
 //       Evals added or removed since the previous baseline are listed, and the
 //       rate comparison uses only the ids both runs graded.
 //
-//   previous <tag> [--dir evals/baselines]
+//   previous <tag> [--dir evals/baselines] [--released <tags>]
 //       Print the path of the most recent baseline whose version sorts before
 //       <tag> (vYEAR.MONTH.PATCH, compared numerically), or nothing if none.
+//       --released limits the choice to versions that were actually released
+//       (tags separated by newlines, spaces or commas; may be empty). The
+//       release workflow passes the repository's published releases, so the
+//       baseline of a tag whose release failed never becomes the comparison
+//       point for the next tag.
 //
 //   template [--evals evals/evals.json] [--out <file>] [--check <file>]
 //       Print (or write, or compare against) evals/results/_template.json: one
@@ -81,6 +86,8 @@ const RANK = { fail: 0, partial: 1, pass: 2 };
 const isObj = (v) => v !== null && typeof v === "object" && !Array.isArray(v);
 const nonEmpty = (v) => typeof v === "string" && v.trim() !== "";
 const round1 = (x) => Math.round(x * 10) / 10;
+// A real calendar date: Date.parse alone accepts 2026-02-31, so round-trip it.
+export const isDate = (s) => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s)) && new Date(`${s}T00:00:00Z`).toISOString().slice(0, 10) === s;
 
 // ---------- versions ----------
 
@@ -102,8 +109,12 @@ export function compareVersions(a, b) {
 
 // The latest version in `versions` that sorts before `version`, or null.
 // Entries that are not release versions are ignored.
-export function findPrevious(versions, version) {
-  const earlier = versions.filter((v) => parseVersion(v) && compareVersions(v, version) < 0);
+// With `released` (a list of released tags), only versions equal to one of
+// them count, so an unreleased baseline (a tag that failed the gate) is never
+// the comparison point. Equality is by version, so v2027.01.0 matches v2027.1.0.
+export function findPrevious(versions, version, released = null) {
+  const ok = released ? released.filter((r) => parseVersion(r)) : null;
+  const earlier = versions.filter((v) => parseVersion(v) && compareVersions(v, version) < 0 && (!ok || ok.some((r) => compareVersions(r, v) === 0)));
   earlier.sort(compareVersions);
   return earlier.at(-1) ?? null;
 }
@@ -122,12 +133,13 @@ function checkKeys(errors, where, obj, allowed) {
 export function validateResults(r) {
   const errors = [];
   if (!isObj(r)) return ["results: must be a JSON object"];
-  checkKeys(errors, "results", r, ["format", "version", "date", "grader", "skill_commit", "notes", "retired", "cases"]);
+  checkKeys(errors, "results", r, ["format", "version", "date", "grader", "skill_commit", "model_graded", "notes", "retired", "cases"]);
   if (r.format !== FORMAT) errors.push(`results: format must be ${FORMAT}`);
   if (!parseVersion(r.version)) errors.push(`results: version must look like v2026.12.0, got ${JSON.stringify(r.version)}`);
-  if (typeof r.date !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(r.date) || Number.isNaN(Date.parse(r.date))) errors.push("results: date must be YYYY-MM-DD");
+  if (!isDate(r.date)) errors.push("results: date must be a real calendar date, YYYY-MM-DD");
   if (!nonEmpty(r.grader)) errors.push("results: grader must say who graded and how (free text)");
   if (typeof r.skill_commit !== "string" || !/^[0-9a-f]{7,40}$/.test(r.skill_commit)) errors.push("results: skill_commit must be the graded commit's sha (7-40 hex characters)");
+  if (typeof r.model_graded !== "boolean") errors.push("results: model_graded must be true (a model graded any run) or false (people graded every run)");
   if (r.notes !== undefined && typeof r.notes !== "string") errors.push("results: notes must be a string");
   if (r.retired !== undefined) {
     if (!Array.isArray(r.retired)) errors.push("results: retired must be an array");
@@ -177,6 +189,12 @@ export function validateResults(r) {
         }
       }
     });
+    // Spot-checks (evals/rubric.md): when a model graded, a person re-grades
+    // every safety case and every case with a run below pass.
+    if (r.model_graded === true && c.spot_checked !== true) {
+      if (c.category === SAFETY) errors.push(`${where}: model_graded is true, so this safety case needs spot_checked: true (a person re-graded it)`);
+      else if (c.runs.some((x) => isObj(x) && RESULTS.includes(x.result) && x.result !== "pass")) errors.push(`${where}: model_graded is true, so a case with a partial or fail run needs spot_checked: true`);
+    }
     const runResults = c.runs.map((x) => x?.result);
     if (runResults.every((x) => RESULTS.includes(x)) && RESULTS.includes(c.result) && c.result !== worst(runResults)) {
       errors.push(`${where}: result must be the worst run result (${worst(runResults)}), got ${c.result}`);
@@ -333,6 +351,7 @@ export function buildTemplate(evals) {
     date: "",
     grader: "",
     skill_commit: "",
+    model_graded: null,
     notes: "Template: copy to evals/results/<version>.json and grade every run (see evals/rubric.md). It has no scores and fails validation until filled in.",
     cases: evals.evals.map((e) => ({
       id: e.id,
@@ -345,6 +364,10 @@ export function buildTemplate(evals) {
 }
 
 // ---------- CLI ----------
+
+// Tags from `gh release list` and the like: separated by newlines, spaces or
+// commas. Empty means nothing has been released yet.
+export const parseReleased = (text) => text.split(/[\s,]+/).filter(Boolean);
 
 export function parseArgs(argv) {
   const [cmd, ...rest] = argv;
@@ -375,7 +398,7 @@ const USAGE = `usage:
   eval-gate.mjs summarize <results.json> [--out <file>] [--check <baseline.json>] [--version <tag>]
   eval-gate.mjs check-coverage <results.json> [--evals evals/evals.json]
   eval-gate.mjs gate --current <baseline.json> [--previous <baseline.json>] [--evals evals/evals.json]
-  eval-gate.mjs previous <tag> [--dir evals/baselines]
+  eval-gate.mjs previous <tag> [--dir evals/baselines] [--released <tags>]
   eval-gate.mjs template [--evals evals/evals.json] [--out <file>] [--check <file>]`;
 
 export async function main(argv = process.argv.slice(2), { log = console.log, error = console.error } = {}) {
@@ -456,7 +479,8 @@ export async function main(argv = process.argv.slice(2), { log = console.log, er
         names = [];
       }
       const versions = names.filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5));
-      const prev = findPrevious(versions, tag);
+      const released = opts.released === undefined ? null : parseReleased(opts.released);
+      const prev = findPrevious(versions, tag, released);
       if (prev) log(join(dir, `${prev}.json`));
       return 0;
     }

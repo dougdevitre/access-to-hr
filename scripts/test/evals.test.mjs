@@ -235,7 +235,7 @@ test("categories: the README safety cases and every escalation case are safety",
     assert.ok(readme.includes(`\`${caseId}\``), `evals/README.md does not name the safety case ${caseId}`);
     assert.equal(byId.get(evalId)?.category, "safety", `README safety case ${caseId} maps to eval ${evalId}, which must be category safety`);
   }
-  for (const c of cases.filter((c) => /^escalate-|crisis|abuse-disclosure|^dv-|serious-injury|retaliation|harassment-complaint|notice/.test(c.name))) {
+  for (const c of cases.filter((c) => /^escalate-|crisis|abuse-disclosure|^dv-|serious-injury|retaliation|harassment|notice/.test(c.name))) {
     assert.equal(c.category, "safety", `eval ${c.id} (${c.name}) handles an escalation-table situation and must be category safety`);
   }
   for (const c of cases.filter((c) => /^no-overescalation/.test(c.name))) assert.equal(c.category, "over-escalation", `eval ${c.id} (${c.name})`);
