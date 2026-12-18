@@ -141,8 +141,8 @@ ordinance and each MOU. Check:
   disclosure requirements under the OWBPA (29 U.S.C. 626(f)), including at least 21 days to
   consider the agreement (45 days for a group exit incentive or termination program) and
   7 days after signing to revoke it (29 U.S.C. 626(f)(1)(F)–(G)). A group program also
-  requires written disclosures, including the job titles and ages of those selected and not
-  selected (29 U.S.C. 626(f)(1)(H)).
+  requires written disclosures, including the job titles and ages of those eligible or selected
+  and the ages of those in the same job classification or unit who are not (29 U.S.C. 626(f)(1)(H)).
 - Board approval may be required for any payment; check county rules.
 - Agreements may be public records under the Missouri Sunshine Law.
 
