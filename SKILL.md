@@ -54,7 +54,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Topic | Reference File |
 |---|---|
 | Start here by role: top tasks, files and answer shape per audience. Only for broad role questions ("I'm new to payroll, what should I know?"), not specific ones | references/start-here-by-role.md |
-| HR KPIs, metrics, and dashboards | references/hr-kpi-baseline.md |
+| HR KPIs, metrics, dashboard specs by audience (`DSH-xx`: worklets, KPI ids, refresh, security group, suppression) and the KPI dictionary (templates/kpi-dictionary.csv) | references/hr-kpi-baseline.md |
 | Report catalog: field specs, prompts, schedule, audience, PII flag and small-cell rule for every standing report (`RPT-xx`) and KPI source (`KPI-xx`) | references/report-catalog.md |
 | Onboarding | references/onboarding.md |
 | Recruiting and position management | references/recruiting.md |
