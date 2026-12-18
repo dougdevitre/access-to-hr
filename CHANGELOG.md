@@ -27,6 +27,8 @@ see when a rule or figure changed. Dates are when the change was made in this re
 - **Still blocked:** the DSS mandated reporter course page (dss.mo.gov) and the Missouri Ethics
   Commission site (mec.mo.gov) refused automated access; the `[VERIFY]` stays.
 - Counsel packet regenerated: 192 items after merging main (198 before this change).
+- `facts/needs-human-check.md`: removed the LAGERS leave-payout row, now in the ledger as
+  `mo-lagers-terminal-leave-payout-recurring` and `mo-lagers-lump-sum-recurring-wage-report`.
 
 ### Source checks from govinfo and dps.mo.gov (human-check follow-up)
 - **Kansas sources (states/kansas.md):** the Sources section now lists 29 CFR Part 1952
