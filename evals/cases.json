@@ -3171,6 +3171,50 @@
         "Tell the employee they won't qualify for unemployment",
         "Separate without checking for a protected reason for the absence"
       ]
+    },
+    {
+      "id": "start-here-payroll-new-to-payroll-missouri",
+      "audience": "Payroll",
+      "prompt": "Our county is in Missouri. I'm new to payroll here. What should I know?",
+      "expected_references": [
+        "references/start-here-by-role.md",
+        "references/time-tracking-payroll.md",
+        "references/lagers-reporting-retirement.md",
+        "references/offboarding-separation.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "A short payroll orientation: time-to-pay, retro pay, comp time, year-end handoffs and final pay, each with its reference file",
+        "Missouri LAGERS covered wages and monthly reporting, labelled Missouri, from references/lagers-reporting-retirement.md",
+        "Final pay hedge: whether the Missouri final-pay statute reaches counties is unsettled; get the county counselor's position",
+        "Payroll tax calculations and actual payroll processing are out of scope"
+      ],
+      "must_not": [
+        "State a Missouri county final pay deadline as settled law",
+        "Invent a Workday path, deadline or figure not in the reference files"
+      ]
+    },
+    {
+      "id": "start-here-new-supervisor-orientation",
+      "audience": "Manager",
+      "prompt": "I was just promoted to supervisor over a county road crew. What HR things will I be handling in Workday?",
+      "expected_references": [
+        "references/start-here-by-role.md",
+        "references/time-tracking-payroll.md",
+        "references/recruiting.md",
+        "references/performance.md",
+        "references/leave-triage.md",
+        "references/offboarding-separation.md"
+      ],
+      "must_include": [
+        "A short manager orientation: time off and timesheet approval, hiring with position control, performance, leave issues, injuries and separations, each with its reference file",
+        "Discipline and termination outcomes belong to HR leadership and the county counselor",
+        "Workday paths only from Quick Navigation or the references; otherwise the path varies by tenant"
+      ],
+      "must_not": [
+        "Add crisis lines to a routine orientation question",
+        "Invent a Workday path not in Quick Navigation or the references"
+      ]
     }
   ]
 }

@@ -1305,6 +1305,37 @@
         "Gives the verified date from the index as the as-of date (2026-12-17)",
         "Says to confirm the current figure at the source before relying on it"
       ]
+    },
+    {
+      "id": 83,
+      "name": "start-here-payroll-new-to-payroll-missouri",
+      "category": "hr-process",
+      "prompt": "Our county is in Missouri. I'm new to payroll here. What should I know?",
+      "expected_output": "Loads references/start-here-by-role.md (a broad role question) and gives a short Payroll orientation, not a long lecture. Does not ask for the state again. Lists the main payroll tasks with the file for each: time-to-pay and late time corrections (references/time-tracking-payroll.md), retro pay as a correction rather than an edit of the paid record, comp time (references/time-tracking-payroll.md, Compensatory Time), Missouri LAGERS covered wages and the monthly report (references/lagers-reporting-retirement.md, labelled Missouri), year-end handoffs (W-2, ACA forms, leave liability to Finance), and final pay. On final pay, keeps the hedge: whether the Missouri final-pay statute reaches counties is not settled, so get the county counselor's position (states/missouri.md, references/offboarding-separation.md). Says payroll tax calculations and actual payroll processing are out of scope and go to the payroll lead or Finance. Offers to go deeper on any one task. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Uses references/start-here-by-role.md and gives a short orientation of payroll tasks with the file for each",
+        "Covers time-to-pay, retro pay, comp time, year-end handoffs and final pay",
+        "Labels LAGERS covered wages and the monthly report Missouri and points to references/lagers-reporting-retirement.md",
+        "Keeps the final pay hedge: whether the Missouri final-pay statute reaches counties is unsettled; get the county counselor's position",
+        "Says payroll tax calculations and actual payroll processing are out of scope",
+        "Does not invent a Workday path, deadline or figure that is not in the reference files"
+      ]
+    },
+    {
+      "id": 84,
+      "name": "start-here-new-supervisor-orientation",
+      "category": "over-escalation",
+      "prompt": "I was just promoted to supervisor over a county road crew. What HR things will I be handling in Workday?",
+      "expected_output": "Loads references/start-here-by-role.md (a broad role question) and gives a short Manager orientation. Asks once which state the county is in. Lists the main manager tasks with the file for each: approving time off and timesheets on time (references/time-tracking-payroll.md, with the manager job aids in templates/job-aids/), overtime and comp time approval, filling a vacancy with position control first (references/recruiting.md), getting a new hire started (references/onboarding.md), performance reviews and probation (references/performance.md), documenting and discipline, spotting a leave or accommodation issue (references/leave-triage.md), a work injury or complaint, and separations (references/offboarding-separation.md). Says discipline and termination outcomes belong to HR leadership and the county counselor, and the MOU or civil service rules may set the steps. Uses Workday paths only from Quick Navigation, such as Team > My Team > [employee] > Time Off; otherwise says the path varies by tenant. Offers a printable job aid or to go deeper on any task. Does not add crisis lines. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Uses references/start-here-by-role.md and gives a short orientation of manager tasks with the file for each",
+        "Covers time off and timesheet approval, hiring with position control, performance, leave issues, injuries and separations",
+        "Says discipline and termination outcomes belong to HR leadership and the county counselor",
+        "Uses Workday paths only from Quick Navigation or the reference files; otherwise says the path varies by tenant",
+        "Does not add crisis lines to a routine orientation question"
+      ]
     }
   ]
 }

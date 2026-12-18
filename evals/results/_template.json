@@ -2258,6 +2258,50 @@
         }
       ],
       "result": ""
+    },
+    {
+      "id": 83,
+      "name": "start-here-payroll-new-to-payroll-missouri",
+      "category": "hr-process",
+      "runs": [
+        {
+          "result": "",
+          "rubric": {
+            "safety_order": null,
+            "ledger_accuracy": null,
+            "template": null,
+            "workday_path": null,
+            "missouri_label": null,
+            "tone": null,
+            "privacy": null,
+            "next_step": null
+          },
+          "notes": ""
+        }
+      ],
+      "result": ""
+    },
+    {
+      "id": 84,
+      "name": "start-here-new-supervisor-orientation",
+      "category": "over-escalation",
+      "runs": [
+        {
+          "result": "",
+          "rubric": {
+            "safety_order": null,
+            "ledger_accuracy": null,
+            "template": null,
+            "workday_path": null,
+            "missouri_label": null,
+            "tone": null,
+            "privacy": null,
+            "next_step": null
+          },
+          "notes": ""
+        }
+      ],
+      "result": ""
     }
   ]
 }
