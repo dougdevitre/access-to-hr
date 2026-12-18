@@ -53,7 +53,7 @@ It is written for **county and local government** HR. Private employers can use 
 | Leadership and planning | `hr-director-playbook`, `workforce-planning`, `hr-kpi-baseline`, `learning-development`, `hr-communications` |
 | Answer format | `response-templates` |
 
-[`templates/`](templates/) holds fourteen letter, notice and memo drafts (interview invitation, conditional offer, accommodation meeting invitation, separation benefits information, a Missouri family information letter after an employee's death, five Missouri Sunshine Law records-request letters: acknowledgment, further delay, cost estimate, fulfilled and partially closed, and four board agenda memos for a new position, a reclassification, a new classification and a pay plan amendment). Each is a draft for HR or counsel review, not legal advice; see [`templates/README.md`](templates/README.md).
+[`templates/`](templates/) holds fifteen letter, notice and memo drafts (interview invitation, conditional offer, accommodation meeting invitation, separation benefits information, a Missouri family information letter after an employee's death, five Missouri Sunshine Law records-request letters: acknowledgment, further delay, cost estimate, fulfilled and partially closed, four board agenda memos for a new position, a reclassification, a new classification and a pay plan amendment, and an internal reclassification analysis memo). Each is a draft for HR or counsel review, not legal advice; see [`templates/README.md`](templates/README.md).
 
 All of these files are in [`references/`](references/). [`SKILL.md`](SKILL.md) has the full directory and tells Claude when to load each one.
 

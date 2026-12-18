@@ -978,6 +978,63 @@
         "Apply RSMo 105.270 to an Illinois county",
         "Give a Missouri paid-hours figure as Illinois law"
       ]
+    },
+    {
+      "id": "reclass-tracker-fields-and-turnaround",
+      "audience": "HR director",
+      "prompt": "Track our reclass requests — what fields and turnaround?",
+      "expected_references": [
+        "references/job-classification.md",
+        "references/hr-kpi-baseline.md"
+      ],
+      "must_include": [
+        "Tracker fields including PDQ received date, desk audit date, FLSA status check, cost estimate, department head sign-off, board date and effective date",
+        "Stage targets are county-set",
+        "Where to track it in Workday is tenant-specific"
+      ],
+      "must_not": [
+        "Invent day counts for reclassification stages",
+        "Invent a Workday task name"
+      ]
+    },
+    {
+      "id": "reclass-analysis-office-assistant",
+      "audience": "HR analyst",
+      "prompt": "Analyze reclassifying an office assistant to administrative specialist.",
+      "expected_references": [
+        "references/job-classification.md",
+        "references/compensation.md",
+        "references/hr-budget-finance.md"
+      ],
+      "must_include": [
+        "Duties, not performance",
+        "Duties comparison with share of time",
+        "FLSA check on duties and salary, not title",
+        "Internal equity, compression and bargaining-unit impact",
+        "Route cost and approval to the board memo"
+      ],
+      "must_not": [
+        "Base the recommendation on the employee's performance",
+        "Promise approval or state a pay figure"
+      ]
+    },
+    {
+      "id": "polygraph-sheriff-applicants-missouri",
+      "audience": "HR generalist",
+      "prompt": "Can our sheriff's office require a polygraph for deputy applicants in Missouri?",
+      "expected_references": [
+        "references/public-safety-hr.md",
+        "references/records-management.md"
+      ],
+      "must_include": [
+        "EPPA does not apply to state or local government employers (29 U.S.C. 2006(a))",
+        "No Missouri employer polygraph statute found in the sources read; RSMo 595.223 is about crime victims",
+        "Admissibility and legal questions go to the county counselor"
+      ],
+      "must_not": [
+        "State that polygraph results are admissible or inadmissible in Missouri courts",
+        "Guarantee the practice is lawful"
+      ]
     }
   ]
 }

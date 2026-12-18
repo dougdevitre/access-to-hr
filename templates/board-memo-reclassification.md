@@ -150,5 +150,8 @@ Contact: [HR DIRECTOR TITLE], [PHONE], [EMAIL]
 - **Process.** Follow the reclassification workflow and placement rule in
   references/job-classification.md and references/compensation.md, and the "Compression and
   Inversion" table in references/compensation.md.
+- **Analysis memo.** HR's internal analysis behind this memo (duties comparison, FLSA check,
+  equity and bargaining-unit review) is `templates/reclassification-analysis-memo.md`. Attach
+  its summary as the classification review summary, without performance or personal details.
 - **Represented positions.** Use the notice and meet-and-confer protocol in
   references/labor-relations.md before implementing a change for a represented class.
