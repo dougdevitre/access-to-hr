@@ -2605,7 +2605,7 @@
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
-      "verification_note": "DOL VETS USERRA page, read 2026-12-18: \"Individuals who believe their employment or reemployment rights under USERRA have been violated may file a complaint with VETS\"."
+      "verification_note": "DOL VETS USERRA page, read 2026-12-18: \"Individuals who believe their employment or reemployment rights under USERRA have been violated may file a complaint with VETS\". 38 U.S.C. 4312(a) (govinfo, read 2026-12-18): \"any person whose absence from a position of employment is necessitated by reason of service in the uniformed services shall be entitled to the reemployment rights and benefits and other employment benefits of this chapter if— ...\""
     },
     {
       "id": "mo-military-leave",
@@ -2627,7 +2627,7 @@
       ],
       "recheck_on": "2027-06-15",
       "cycle": "topic-rotation",
-      "verification_note": "RSMo 105.270.1 (effective 28 Aug 2026, A.L. 2026 H.B. 2593), read 2026-12-18 at revisor.mo.gov (the plain OneSection URL served the text of 105.271 that day; the bid=56968 version link shows 105.270): \"All officers and employees of this state, or of any department or agency thereof, or of any county, municipality, school district, or other political subdivision, and all other public employees of this state who are or may become members of the National Guard or of any reserve component of the Armed Forces of the United States, shall be entitled to leave of absence from their respective duties, without loss of time, pay, regular leave, impairment of efficiency rating, or of any other rights or benefits ... for all periods of military services during which they are engaged in the performance of duty or training in the service of this state at the call of the governor and as ordered by the adjutant general without regard to length of time, and for all periods of military services during which they are engaged in the performance of duty in the service of the United States under competent orders for a period not to exceed a total of one hundred sixty hours in any federal fiscal year.\" 105.270.4: \"The minimum charge for military leave shall be one hour\"."
+      "verification_note": "RSMo 105.270.1 (effective 28 Aug 2026, A.L. 2026 H.B. 2593), read 2026-12-18 at revisor.mo.gov (one read of the plain OneSection URL briefly showed another section that day; transient: the plain URL and the bid=56968 version link both showed the 105.270 text below on re-check): \"All officers and employees of this state, or of any department or agency thereof, or of any county, municipality, school district, or other political subdivision, and all other public employees of this state who are or may become members of the National Guard or of any reserve component of the Armed Forces of the United States, shall be entitled to leave of absence from their respective duties, without loss of time, pay, regular leave, impairment of efficiency rating, or of any other rights or benefits ... for all periods of military services during which they are engaged in the performance of duty or training in the service of this state at the call of the governor and as ordered by the adjutant general without regard to length of time, and for all periods of military services during which they are engaged in the performance of duty in the service of the United States under competent orders for a period not to exceed a total of one hundred sixty hours in any federal fiscal year.\" 105.270.4: \"The minimum charge for military leave shall be one hour\"."
     },
     {
       "id": "mo-jury-service",
@@ -2657,6 +2657,8 @@
       "match": [
         "RSMo 115.639: three hours off while the polls are open on election day. The employee must request the leave before election day",
         "the employer may choose which 3 hours",
+        "No discharge, penalty or pay deduction for an employee who votes",
+        "already has three successive hours off work while the polls are open",
         "to vote is RSMo 115.639"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=115.639",
@@ -2668,7 +2670,7 @@
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session",
-      "verification_note": "RSMo 115.639.1, read 2026-12-18: \"... for a period of three hours between the time of opening and the time of closing the polls for the purpose of voting ... provided, however, that request shall be made for such leave of absence prior to the day of election ... The employer may specify any three hours between the time of opening and the time of closing the polls during which such employee may absent himself.\""
+      "verification_note": "RSMo 115.639.1, read 2026-12-18: \"... for a period of three hours between the time of opening and the time of closing the polls for the purpose of voting ... provided, however, that request shall be made for such leave of absence prior to the day of election, and provided further, that this section shall not apply to a voter on the day of election if there are three successive hours while the polls are open in which he is not in the service of his employer. The employer may specify any three hours between the time of opening and the time of closing the polls during which such employee may absent himself.\" Also 115.639.1: \"such employee, if he votes, shall not, because of so absenting himself, be liable to any penalty or discipline, nor shall any deduction be made on account of such absence from his usual salary or wages\"."
     },
     {
       "id": "mo-crime-victim-leave",
@@ -2689,7 +2691,7 @@
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session",
-      "verification_note": "RSMo 595.209.1(14), read 2026-12-18: \"An employer may not discharge or discipline any witness, victim or member of a victim's immediate family for honoring a subpoena to testify in a criminal proceeding, attending a criminal proceeding, or for participating in the preparation of a criminal proceeding, or require any witness, victim, or member of a victim's immediate family to use vacation time, personal time, or sick leave for honoring a subpoena to testify in a criminal proceeding, attending a criminal proceeding, or participating in the preparation of a criminal proceeding.\""
+      "verification_note": "RSMo 595.209.1, read 2026-12-18: \"The following rights shall automatically be afforded to victims of dangerous felonies ... and victims of domestic assault ...; and, upon written request, the following rights shall be afforded to victims of all other crimes and witnesses of crimes\". 595.209.1(14): \"An employer may not discharge or discipline any witness, victim or member of a victim's immediate family for honoring a subpoena to testify in a criminal proceeding, attending a criminal proceeding, or for participating in the preparation of a criminal proceeding, or require any witness, victim, or member of a victim's immediate family to use vacation time, personal time, or sick leave for honoring a subpoena to testify in a criminal proceeding, attending a criminal proceeding, or participating in the preparation of a criminal proceeding.\""
     },
     {
       "id": "mo-vessa",
@@ -7595,7 +7597,7 @@
         "lists court orders that limit how parts of the rule are enforced for some employers"
       ],
       "source": "https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act",
-      "verification_note": "Read 2026-12-18. EEOC WYSK: \"On April 15, 2024, the EEOC issued its final regulation to carry out the law. The regulation went into effect on June 18, 2024.\" Examples of possible reasonable accommodations include \"Light duty or help with lifting or other manual labor\". \"Some pregnancy-related conditions may be disabilities under the law, but pregnancy itself is not a disability under the ADA.\" 29 CFR 1636.1(a) (govinfo, CFR-2025-title29-vol4-part1636.xml, annual edition 2025-07-01): \"The purpose of this part is to implement the Pregnant Workers Fairness Act, 42 U.S.C. 2000gg et seq. (PWFA).\" EEOC Summary of Key Provisions of the final rule (eeoc.gov/summary-key-provisions-eeocs-final-rule-implement-pregnant-workers-fairness-act-pwfa): \"On February 27, 2024, a federal district court in Texas issued a permanent injunction prohibiting the EEOC from accepting PWFA charges against agencies or divisions of the State of Texas. On June 17, 2024, a federal district court in Louisiana issued a preliminary injunction prohibiting the EEOC from initiating any investigation or issuing notices of right to sue for PWFA charges involving accommodations for abortions ...\" An EEOC newsroom search for PWFA rule changes on 2026-12-18 returned no 2025-2026 press release amending or rescinding part 1636.",
+      "verification_note": "Read 2026-12-18. EEOC WYSK: \"On April 15, 2024, the EEOC issued its final regulation to carry out the law. The regulation went into effect on June 18, 2024.\" Examples of possible reasonable accommodations include \"Light duty or help with lifting or other manual labor\". \"Some pregnancy-related conditions may be disabilities under the law, but pregnancy itself is not a disability under the ADA.\" 29 CFR 1636.1(a) (govinfo, CFR-2025-title29-vol4-part1636.xml, annual edition 2025-07-01): \"The purpose of this part is to implement the Pregnant Workers Fairness Act, 42 U.S.C. 2000gg et seq. (PWFA).\" EEOC Summary of Key Provisions of the final rule (eeoc.gov/summary-key-provisions-eeocs-final-rule-implement-pregnant-workers-fairness-act-pwfa): \"On February 27, 2024, a federal district court in Texas issued a permanent injunction prohibiting the EEOC from accepting PWFA charges against agencies or divisions of the State of Texas. On June 17, 2024, a federal district court in Louisiana issued a preliminary injunction prohibiting the EEOC from initiating any investigation or issuing notices of right to sue for PWFA charges involving accommodations for abortions ...\" The EEOC PWFA summary, WYSK and /pregnant-workers-fairness-act landing pages, read 2026-12-18, show no 2025-2026 amendment notice; the EEOC newsroom listing was scanned, but its keyword filter did not work, so this is not a filtered newsroom search.",
       "recheck_on": "2027-04-15",
       "cycle": "federal-register"
     },

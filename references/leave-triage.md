@@ -62,8 +62,9 @@ assault, suicidal thoughts, or a threat at work.
 
 **Q1. Did the injury or illness happen at work, or because of work?**
 
-- **Yes →** start workers' compensation first: same-day notice to the carrier, pool or
-  third-party administrator, the injury report, and directed medical care as your state's law
+- **Yes →** start workers' compensation first: prompt notice to the carrier, pool or
+  third-party administrator (the county's internal standard and the Missouri deadline are in
+  references/workers-compensation.md), the injury report, and directed medical care as your state's law
   allows (references/workers-compensation.md; Missouri reporting rules are there). Then go to
   Q2: if the injury is also a serious health condition and the employee is FMLA-eligible, the
   county can designate the WC absence as FMLA leave so the two run concurrently.
@@ -106,6 +107,7 @@ test still applies to each employee. Check each request; don't assume.
   Eligibility notice within 5 business days of the request, or of learning the leave may be for an FMLA reason, absent extenuating circumstances (29 CFR 825.300(b)).
   Designation notice within 5 business days of having enough information to decide (29 CFR 825.300(d)).
   Forms, certification and the leave-year method are in references/leave-absence.md.
+  Then continue to Q3: FMLA does not replace a PWFA or ADA check.
 - **Not eligible →** FMLA does not protect this leave, but keep going: steps 3 and 4 (PWFA
   and ADA) have no 12-month or hours test, and county policy or the MOU may still give leave.
 
@@ -127,7 +129,7 @@ appointments, recovery after childbirth.
   send a pregnant employee home on FMLA when a lifting restriction could be accommodated.
   Leave can itself be an accommodation (appointments, recovery), and FMLA may run alongside.
   The EEOC's regulation is 29 CFR part 1636. Pregnancy itself is not a disability under the
-  ADA, so the PWFA, not only the ADA, is the rule to check.
+  ADA, so the PWFA, not only the ADA, is the rule to check. Then continue to Q4.
 - **No →** go to Q4.
 
 The EEOC's summary of its PWFA rule lists court orders that limit how parts of the rule are
@@ -202,8 +204,8 @@ state, county policy and the MOU may give more.
 |---|---|---|
 | Domestic or sexual violence (VESSA) | Covers the state and political subdivisions, so a Missouri county is covered. Unpaid leave to address the violence: 1 workweek at 20–49 employees and 2 workweeks at 50 or more, in any 12-month period; for a county with fewer than 20 employees the statute sets no amount, so ask counsel. Safety comes first (step 0). Detail: references/missouri-specific.md | RSMo 285.625–285.670 |
 | Jury service | Missouri only: the employer may not take adverse action because an employee received or responded to a jury summons, and may not require or request use of annual, vacation, personal or sick leave for jury time. Pay during jury service follows county policy and the MOU | RSMo 494.460 |
-| Crime victim or witness | Yes, this reaches employment in Missouri: an employer may not discharge or discipline a witness, victim or victim's immediate family member for honoring a subpoena to testify in, attending, or helping prepare for a criminal proceeding, or require them to use vacation, personal or sick leave for it. The section does not define "employer"; ask county counsel how it applies to the county | RSMo 595.209.1(14) |
-| Voting | Missouri only: three hours off while the polls are open, requested before election day; the employer may choose which 3 hours | RSMo 115.639 |
+| Crime victim or witness | Missouri only: an employer may not discharge or discipline a witness, victim or victim's immediate family member for honoring a subpoena to testify in, attending, or helping prepare for a criminal proceeding, or require them to use vacation, personal or sick leave for it. Applies automatically to victims of dangerous felonies, domestic assault and the other crimes the section lists; for victims of other crimes and for witnesses, it applies upon written request. The section does not define "employer"; ask county counsel how it applies to the county | RSMo 595.209.1(14) |
+| Voting | Missouri only: three hours off while the polls are open, requested before election day; the employer may choose which 3 hours. No discharge, penalty or pay deduction for an employee who votes. It does not apply if the employee already has three successive hours off work while the polls are open, which matters for 12-hour shifts. Detail: references/missouri-specific.md | RSMo 115.639 |
 | Bone marrow or organ donor | The Missouri statute grants donor leave to employees of the state of Missouri, its departments or agencies; it does not name counties or other political subdivisions. For a county employee, donor leave follows county policy and the MOU `[CHECK LOCALLY: county policy on bone marrow and organ donor leave]` | RSMo 105.266 |
 
 ---
@@ -256,7 +258,7 @@ Checked 2026-12-18.
 - 38 U.S.C. 4312 (USERRA reemployment rights), 2024 edition: https://www.govinfo.gov/link/uscode/38/4312?type=usc&year=mostrecent&link-type=html
 - 38 U.S.C. 4316 (USERRA leave during service), 2024 edition: https://www.govinfo.gov/link/uscode/38/4316?type=usc&year=mostrecent&link-type=html
 - DOL VETS, About USERRA: https://www.dol.gov/agencies/vets/programs/userra/aboutuserra
-- Missouri RSMo 105.270 (military leave, public employees), 2026 text: https://revisor.mo.gov/main/OneSection.aspx?section=105.270&bid=56968
+- Missouri RSMo 105.270 (military leave, public employees), 2026 text: https://revisor.mo.gov/main/OneSection.aspx?section=105.270
 - Missouri RSMo 105.266 (bone marrow and organ donor leave, state employees): https://revisor.mo.gov/main/OneSection.aspx?section=105.266
 - Missouri RSMo 285.625 and 285.630 (VESSA): https://revisor.mo.gov/main/OneSection.aspx?section=285.625 and https://revisor.mo.gov/main/OneSection.aspx?section=285.630
 - Missouri RSMo 494.460 (jury service): https://revisor.mo.gov/main/OneSection.aspx?section=494.460
