@@ -89,10 +89,15 @@ employer" or to employer contributions to an employee benefit plan (RSMo 70.600(
 
 Codes to look at closely:
 
-- **Leave payout at separation.** Paid time off taken as time off is reportable salary. A
-  one-time lump-sum payout of unused leave at separation may be a nonrecurring single sum.
-  `[VERIFY: whether a terminal vacation, sick or comp time payout is reportable — LAGERS employer services or the LAGERS Administrative Handbook, molagers.org]`
-  Code the payout earning the way LAGERS confirms, and record the answer.
+- **Leave payout at separation.** Paid time off taken as time off is reportable salary. LAGERS
+  says "lump sum payouts are only reportable to LAGERS if they are recurring". A payout of unused
+  vacation, sick or comp time with the final paycheck "is only reportable if a lump sum payout of
+  the same type of leave has been paid in the past" or if the balance is paid out in regular
+  payrolls to extend the employee's termination date (LAGERS, Top 5 Employer Reporting Tips,
+  2017). LAGERS' 2026 wage report guidance agrees: "Report lump sum payments only if they have
+  been paid in the past or will be paid in more than one reporting month". Ask LAGERS employer
+  services how the county's payout fits that test, code the payout earning the way LAGERS
+  confirms, and record the answer.
 - **One-time bonuses, retention or signing payments, stipends.** Recurring (paid in more than
   one reporting month) or one-time? `[CHECK LOCALLY: how each county stipend and bonus code is classified, confirmed with LAGERS]`
 - **Deferred compensation.** Employee 457(b) deferrals stay in reportable wages (LAGERS lists
@@ -239,7 +244,10 @@ before retiring.
 - Whether the payout counts as LAGERS compensation is LAGERS' call. Missouri law excludes
   "any nonrecurring single sum payment" (RSMo 70.600(8)) and LAGERS lists "one-time lump sum
   payments" as not reportable, while paid time off taken in the normal course is reportable.
-  `[VERIFY: LAGERS' treatment of a terminal leave payout — LAGERS employer services, molagers.org]`
+  LAGERS' employer guidance treats a leave payout with the final paycheck as reportable only if
+  it is recurring: a payout of the same type of leave has been paid in the past, or the balance
+  is paid out in regular payrolls (see "Covered compensation" above). Confirm the county's case
+  with LAGERS employer services.
 - Never promise an employee that a payout will raise their LAGERS benefit. Send the question to
   LAGERS.
 
@@ -321,6 +329,8 @@ system `[CHECK LOCALLY: your retirement system's employer reporting guide]`.
 Checked 2026-12-17.
 
 - Missouri LAGERS, Your guide to LAGERS reporting, read 2026-12-17: https://www.molagers.org/employers/quick-guide-to-lagers-reporting/
+- Missouri LAGERS, Top 5 Employer Reporting Tips (lump sum payouts; posted June 6, 2017), read 2026-12-18: https://www.molagers.org/uncategorized/top-5-employer-reporting-tips/
+- Missouri LAGERS, Completing Your Wage Report (posted March 10, 2026), read 2026-12-18: https://www.molagers.org/uncategorized/completing-your-wage-report-what-to-report-and-what-not-to-report-to-lagers/
 - Missouri LAGERS, Employer Rates, read 2026-12-17: https://www.molagers.org/employers/employer-rates/
 - Missouri LAGERS, Employee Contributions, read 2026-12-17: https://www.molagers.org/members/employee-employer-contributions/
 - Missouri LAGERS, Eligibility, read 2026-12-17: https://www.molagers.org/members/eligibility/

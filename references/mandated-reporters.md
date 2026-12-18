@@ -121,7 +121,7 @@ responder".
 | Health department physician | "physician" | "physician" |
 | Health department or human services social worker | "social worker" | "social worker" |
 | County clinic staff (exam, care or treatment) | "hospital or clinic personnel that are engaged in the examination, care, treatment or research of persons" | "hospital and clinic personnel engaged in the care or treatment of others" |
-| Other health department staff (clerical, environmental health) | Not a listed category unless the work fits "any other health practitioner"; check with the county counselor; may still report voluntarily | The statute lists "employee of the departments of social services, mental health, or health and senior services"; whether that reaches a county (not state) health department employee is a question for the county counselor |
+| Other health department staff (clerical, environmental health) | Not a listed category unless the work fits "any other health practitioner"; check with the county counselor; may still report voluntarily | The statute lists "employee of the departments of social services, mental health, or health and senior services". Those are Missouri state departments (Missouri Constitution art. IV, §12 names the departments of social services and mental health; RSMo 192.005.1 creates DHSS "as a department of state government"), and RSMo 205.010 separately lets a county establish its own public health center. The list does not name county health departments, so whether a county health department employee is covered, or fits another listed category such as "other health practitioner", is a question for the county counselor |
 | Juvenile office / juvenile officer | "juvenile officer" | Not a listed category; check with the county counselor; may still report voluntarily |
 | Sheriff's deputy, other peace officer | "peace officer or law enforcement official" | "law enforcement officer", "peace officer" |
 | Jail or detention staff | "jail or detention center personnel" | Not a listed category unless the person is a "peace officer" or "law enforcement officer"; check with the county counselor |
@@ -217,6 +217,9 @@ Checked 2026-12-17.
 - Missouri RSMo 192.2405 (mandatory reporters, eligible adults), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=192.2405
 - Missouri RSMo 565.188 (failure to report elder abuse or neglect), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=565.188
 - Missouri RSMo 198.070 (abuse or neglect of facility residents), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=198.070
+- Missouri RSMo 192.005 (DHSS created as a department of state government), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=192.005
+- Missouri RSMo 205.010 (county public health center), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=205.010
+- Missouri Constitution art. IV, §12 (executive departments), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=IV++++12&constit=y
 - Missouri DSS, Children's Division, Child Abuse and Neglect hotline (fact verified in facts/ledger.json): https://dss.mo.gov/cd/can.htm
 - Missouri DHSS, Adult Abuse and Neglect reporting (fact verified in facts/ledger.json): https://health.mo.gov/abuse
 - Child Welfare Information Gateway, state reporting numbers: https://www.childwelfare.gov

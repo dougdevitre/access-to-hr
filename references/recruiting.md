@@ -79,13 +79,17 @@ Some counties apply veterans' preference by ordinance or civil service rule.
 Missouri's statutory preference, RSMo 36.220, gives veterans, disabled veterans, surviving
 spouses and spouses of disabled veterans preference in competitive examinations, and preference
 in appointment over other eligibles when all other relevant job-related factors are equal. It
-applies to positions "subject to this chapter", the **state** merit system in RSMo Chapter 36,
-which defines an agency as a department, board, commission or office of the state (RSMo
-36.020). Whether any county position falls under it, and whether any other Missouri statute,
-the county's charter, merit or personnel ordinances, or grant-funded program rules require a
-preference in your situation, are questions for the county counselor. Where the county's
-ordinance or civil service rules adopt a preference, apply it exactly as written and document
-how it was applied on each list.
+applies to "a position subject to this chapter pursuant to subsection 1 of section 36.030",
+part of the **state** merit system in RSMo Chapter 36 (a register of eligibles is defined by
+the same positions, RSMo 36.020(14)). Apart from the positions excepted in RSMo 36.030.2, those
+are positions in state eleemosynary or penal institutions, and in any part of a state agency
+that federal law or regulations for grant-in-aid programs require to keep merit-based personnel
+standards (RSMo 36.030.1). Chapter 36 defines an agency as a department, board, commission or
+office of the state (RSMo 36.020). Whether any county position falls under it, and whether any
+other Missouri statute, the county's charter, merit or personnel ordinances, or grant-funded
+program rules require a preference in your situation, are questions for the county counselor.
+Where the county's ordinance or civil service rules adopt a preference, apply it exactly as
+written and document how it was applied on each list.
 
 ---
 
@@ -96,7 +100,7 @@ how it was applied on each list.
 - **Missouri elder-care hiring (Family Care Safety Registry):** an "elder-care worker" is a person employed by an elder-care provider (an operator licensed under chapter 198, a person who provides in-home services under contract with the Department of Social Services, an employer of nurses or nursing assistants of a licensed home health agency, nursing assistants employed by a hospice, or the part of a hospital described in RSMo 198.012), or a person paid with state or federal funds for elder-care services (Missouri, RSMo 210.900).
   Each elder-care worker must complete the Family Care Safety Registry registration form within 15 days of starting work (Missouri, RSMo 210.906).
   Separately, a provider under Missouri RSMo 192.2495 (including a chapter 198 licensed operator, a licensed adult day care provider, or an in-home services provider under contract with the Department of Social Services) must request a criminal background check and ask DHSS whether the person is on the employee disqualification list before a new hire has contact with patients or residents (Missouri, RSMo 192.2495.3).
-  Whether a county senior center or program is covered is a question for the county counselor; confirm the current registry process and any fee with DHSS `[CHECK LOCALLY: whether the program is an elder-care provider or 192.2495 provider, and any funding or contract screening terms]`
+  Whether a county senior center or program is covered is a question for the county counselor. Under the Missouri statutes the questions are whether the program is an "elder-care provider" or the worker is paid with state or federal funds for elder-care services (RSMo 210.900), and whether the program is a 192.2495 provider; that list also includes a "public or private facility, day program, residential facility or specialized service operated, funded or licensed by the department of mental health" (RSMo 192.2495.1(5)). A person not required to register may apply to DHSS to be included in the registry voluntarily (Missouri, RSMo 210.906.5). Confirm the current registry process and any fee with DHSS `[CHECK LOCALLY: whether the program is an elder-care provider or 192.2495 provider, and any funding or contract screening terms]`
 - **Juvenile facilities (federal PREA standards):** before hiring anyone who may have contact with residents, the agency performs a criminal background records check, consults any child abuse registry kept by the state or locality, and makes its best efforts to contact all prior institutional employers about substantiated allegations of sexual abuse or any resignation during a pending investigation of one (28 CFR 115.317(c)).
   It may not hire anyone who has engaged in sexual abuse in a prison, jail, juvenile facility or other institution (28 CFR 115.317(a)), and it rechecks current employees at least every 5 years or has another system for capturing that information (28 CFR 115.317(e)). Whether and how these standards bind a county or court juvenile facility is a question for the county counselor
 - Consider job-relatedness, time since the offense, and the nature of the job for criminal history
@@ -153,6 +157,7 @@ Checked 2026-10-23; entries dated 2026-12-17 were read on that date.
 - EEOC newsroom, rescission of EEO-1 through EEO-6 reports (vote Dec 8, 2026), read 2026-12-17: https://www.eeoc.gov/newsroom/eeoc-rescinds-annual-race-and-sex-reporting-requirements
 - EEOC newsroom, rescission of Uniform Guidelines selection standards (vote Dec 8, 2026), read 2026-12-17: https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures
 - Missouri RSMo 36.020 (Definitions), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=36.020
+- Missouri RSMo 36.030 (Eleemosynary and penal institution personnel, merit system), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=36.030
 - Missouri RSMo 210.900 (Family Care Safety Act definitions), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=210.900
 - Missouri RSMo 210.906 (Family Care Safety Registry registration form), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=210.906
 - Missouri RSMo 192.2495 (criminal background checks of employees, providers), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=192.2495

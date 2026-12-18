@@ -102,7 +102,7 @@ references/public-safety-hr.md, "Who Qualifies for 7(k)". Full configuration gui
 | Item | Rule | Source |
 |---|---|---|
 | Payroll cards (federal) | Regulation E: no financial institution "or other person may require a consumer to establish an account for receipt of electronic fund transfers with a particular institution as a condition of employment" (12 CFR 1005.10(e)(2)); "person" includes a government agency (12 CFR 1005.2(j)). Making a card from one institution the only way to be paid raises a problem under this rule; have the county counselor review any card program, its fees and the other payment options offered before launch | 12 CFR 1005.10(e)(2) |
-| Pay frequency (Missouri) | Missouri pay frequency for corporations is set by RSMo 290.080; whether it reaches a county is a question for the county counselor. MOUs often set pay frequency and payment method too. See states/missouri.md | RSMo 290.080 |
+| Pay frequency (Missouri) | Missouri pay frequency for corporations is set by RSMo 290.080, which names "corporations doing business in this state" and railroad operators; its text does not name counties, and whether it reaches a county is a question for the county counselor. MOUs often set pay frequency and payment method too. See states/missouri.md | RSMo 290.080 |
 
 ---
 
