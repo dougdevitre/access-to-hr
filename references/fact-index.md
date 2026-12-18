@@ -11,7 +11,7 @@
 
 Load this file only when the user asks for the source, citation or as-of date of a figure. Find the fact by its value or topic and give its source URL and verified date. The reference and state files give the rule in context.
 
-643 facts: 349 Missouri (MO), 281 Federal (US), 13 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
+644 facts: 349 Missouri (MO), 281 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
 
 ## Missouri (MO) facts
 
@@ -553,8 +553,8 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | cobra-qualifying-events | Covered employee's termination or reduction of hours | https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX.htm | 2026-12-17 |
 | erisa-governmental-exempt | 29 U.S.C. 1003(b)(1) | https://www.govinfo.gov/link/uscode/29/1003 | 2026-12-17 |
 | hipaa-self-funded | Self-funded health plans may bring HIPAA privacy obligations for the plan | https://www.govinfo.gov/content/pkg/CFR-2013-title45-vol1/pdf/CFR-2013-title45-vol1-sec160-103.pdf | 2026-12-17 |
+| hipaa-special-enrollment-30-60 | at least 30 days to request coverage | https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/faqs/hipaa-compliance-faqs.pdf | 2026-12-18 |
 | irs-ale-url | https://www.irs.gov/affordable-care-act/employers/aca-information-center-for-applicable-large-employers-ales | https://www.irs.gov/affordable-care-act/employers/aca-information-center-for-applicable-large-employers-ales | 2026-12-17 |
-| sec125-30-day | at least 30 days to request coverage | https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/faqs/hipaa-compliance-faqs.pdf | 2026-12-18 |
 
 ### Federal (US): Board memo new position (templates/board-memo-new-position.md)
 
@@ -945,6 +945,7 @@ Industry practice, plan design, vendor facts and nonprofit hotlines.
 | Practice fact | Value | Source | Verified |
 |---|---|---|---|
 | 457b-plans | 457(b) deferred comp | https://www.irs.gov/retirement-plans/irc-457b-deferred-compensation-plans | 2026-12-17 |
+| sec125-30-day | commonly 30 days | https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/faqs/hipaa-compliance-faqs.pdf | 2026-12-18 |
 
 ### Practice: Core skill instructions (SKILL.md)
 

@@ -725,7 +725,7 @@
     },
     {
       "id": "flsa-hce-threshold",
-      "claim": "The FLSA highly compensated employee threshold is $107,432 per year, including at least $684 per week on a salary basis.",
+      "claim": "The FLSA highly compensated employee threshold is $107,432 per year, including at least $684 per week on a salary or fee basis.",
       "value": "$107,432 per year, including at least $684 per week",
       "match": [
         "$107,432 per year, including at least $684 per week"
@@ -4172,10 +4172,26 @@
     },
     {
       "id": "sec125-30-day",
-      "claim": "HIPAA special enrollment: a group health plan must allow at least 30 days to request coverage after a marriage, birth, adoption or placement for adoption, or loss of other coverage, and at least 60 days after losing Medicaid or CHIP eligibility or becoming eligible for state premium assistance. [Corrected 2026-12-18: the DOL FAQ does not state a Section 125 life-event window; \"commonly 30 days\" in benefits.md is labelled plan-design practice, and the floors are at least 30 days and at least 60 days]",
+      "claim": "A Section 125 life-event election window of 30 days is common plan-design practice; no DOL source states it.",
+      "value": "commonly 30 days",
+      "match": [
+        "commonly 30 days"
+      ],
+      "source": "https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/faqs/hipaa-compliance-faqs.pdf",
+      "jurisdiction": "practice",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/benefits.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Read the DOL EBSA FAQs on HIPAA Portability and Nondiscrimination Requirements for Employers and Advisers with pdftotext 2026-12-18 (the earlier URL .../ebsa/.../faqs/hipaa-compliance.pdf redirects to this one). The FAQ does not mention Section 125 or cafeteria plans, so it does not support a Section 125 window; \"commonly 30 days\" stays labelled plan-design practice in a [CHECK LOCALLY] marker. The HIPAA special enrollment floors it does state are ledgered separately as hipaa-special-enrollment-30-60."
+    },
+    {
+      "id": "hipaa-special-enrollment-30-60",
+      "claim": "HIPAA special enrollment: a group health plan must allow at least 30 days to request coverage after a marriage, birth, adoption or placement for adoption, or loss of other coverage, and at least 60 days after losing Medicaid or CHIP eligibility or becoming eligible for state premium assistance.",
       "value": "at least 30 days to request coverage",
       "match": [
-        "commonly 30 days",
         "The 30 days is plan-design practice, not a DOL figure. For group health coverage, HIPAA special enrollment sets a floor: the plan must allow at least 30 days to request coverage after a marriage, birth, adoption or placement for adoption, or loss of other coverage, and at least 60 days after losing Medicaid or CHIP eligibility"
       ],
       "source": "https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/faqs/hipaa-compliance-faqs.pdf",
@@ -4186,7 +4202,7 @@
       ],
       "recheck_on": "2027-05-15",
       "cycle": "topic-rotation",
-      "verification_note": "The ledger's earlier URL (.../ebsa/.../faqs/hipaa-compliance.pdf) redirects to this one; read with pdftotext 2026-12-18. DOL EBSA, FAQs on HIPAA Portability and Nondiscrimination Requirements for Employers and Advisers, Q8: \"The plan has to provide at least 30 days for the employee or dependent to request coverage after the loss of other coverage or termination of employer contributions.\" Q9: \"The plan has to provide at least 30 days for the employee or dependents to request coverage after the occurrence of one of these events.\" Q10: \"The plan must provide at least 60 days for the employee or dependent to request coverage after the employee or dependent loses eligibility for coverage or becomes eligible for premium assistance.\" The FAQ does not mention Section 125 or cafeteria plans, so it does not support \"commonly 30 days\" as a Section 125 window; benefits.md now labels that figure plan-design practice."
+      "verification_note": "The ledger's earlier URL (.../ebsa/.../faqs/hipaa-compliance.pdf) redirects to this one; read with pdftotext 2026-12-18. DOL EBSA, FAQs on HIPAA Portability and Nondiscrimination Requirements for Employers and Advisers, Q8: \"The plan has to provide at least 30 days for the employee or dependent to request coverage after the loss of other coverage or termination of employer contributions.\" Q9: \"The plan has to provide at least 30 days for the employee or dependents to request coverage after the occurrence of one of these events.\" Q10: \"The plan must provide at least 60 days for the employee or dependent to request coverage after the employee or dependent loses eligibility for coverage or becomes eligible for premium assistance.\" The FAQ does not mention Section 125 or cafeteria plans; the Section 125 \"commonly 30 days\" figure is the separate practice fact sec125-30-day."
     },
     {
       "id": "hipaa-self-funded",

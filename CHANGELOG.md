@@ -13,15 +13,20 @@ see when a rule or figure changed. Dates are when the change was made in this re
   `flsa-7k-fire-no-nonexempt-limit-fs8`, `flsa-covers-public-employees`,
   `flsa-no-emergency-exception`, `hazard-pay-not-required`, `fed-no-paid-sick-required`,
   `fed-no-leave-payout`, `pump-act`, `pump-act-pay-and-small-employer`, `dol-fact-sheet-28d`,
-  `dol-military-fmla-guide`, `userra`, `flsa-14c` and `sec125-30-day`.
+  `dol-military-fmla-guide`, `userra`, `flsa-14c`, `sec125-30-day` and the new
+  `hipaa-special-enrollment-30-60`.
 - **Difference found — HIPAA FAQ and the Section 125 window (HC-32).** The EBSA HIPAA FAQ does
   not mention Section 125 or cafeteria plans, so it does not support "commonly 30 days". It
   does set HIPAA special enrollment floors: "at least 30 days" after a marriage, birth, adoption
   or loss of other coverage (Q8, Q9) and "at least 60 days" for Medicaid/CHIP events (Q10).
   references/benefits.md now labels the 30 days plan-design practice, adds those floors and
   tells readers to confirm with the plan administrator how the county's governmental plan
-  applies them. The ledger URL now redirects; `sec125-30-day` uses the new
-  `.../EBSA/.../faqs/hipaa-compliance-faqs.pdf` address and jurisdiction US.
+  applies them. The ledger URL now redirects to
+  `.../EBSA/.../faqs/hipaa-compliance-faqs.pdf`. `sec125-30-day` stays a practice fact
+  ("commonly 30 days", with a note that the FAQ does not mention Section 125), and the new US
+  fact `hipaa-special-enrollment-30-60` carries the 30/60-day floors from Q8-Q10.
+- `flsa-hce-threshold` claim now says "on a salary or fee basis", as the Salary Levels page and
+  Fact Sheet #17A do (it said "on a salary basis").
 - **Difference found — Military Family Leave guide date (HC-29).** The PDF is published at the
   cited URL but prints no version date; its metadata shows creation on 2025-09-18, and
   "09/22/25" comes only from the file name. The `dol-military-fmla-guide` claim says so.
