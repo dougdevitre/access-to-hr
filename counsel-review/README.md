@@ -16,20 +16,20 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-308 items.
+321 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
-| OPEN QUESTION | 82 | County counselor |
+| OPEN QUESTION | 83 | County counselor |
 | VERIFY | 37 | Counsel or HR (source check) |
-| CHECK LOCALLY | 189 | County HR / policy owner |
+| CHECK LOCALLY | 201 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
-| Missouri (MO) | 54 | 11 | 0 | 65 |
+| Missouri (MO) | 55 | 11 | 0 | 66 |
 | Federal (US) | 7 | 10 | 0 | 17 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 189 | 189 |
+| County policy | 0 | 0 | 201 | 201 |
 | Jurisdiction unclear | 20 | 5 | 0 | 25 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
@@ -59,8 +59,8 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/public-safety-hr.md](../references/public-safety-hr.md) | 3 | 6 | 2 | 11 |
 | [references/records-management.md](../references/records-management.md) | 3 | 6 | 10 | 19 |
 | [references/recruiting.md](../references/recruiting.md) | 9 | 1 | 16 | 26 |
-| [references/report-catalog.md](../references/report-catalog.md) | 2 | 0 | 24 | 26 |
-| [references/seasonal-temp-workforce.md](../references/seasonal-temp-workforce.md) | 2 | 1 | 0 | 3 |
+| [references/report-catalog.md](../references/report-catalog.md) | 2 | 0 | 28 | 30 |
+| [references/seasonal-temp-workforce.md](../references/seasonal-temp-workforce.md) | 3 | 1 | 8 | 12 |
 | [references/start-here-by-role.md](../references/start-here-by-role.md) | 2 | 0 | 0 | 2 |
 | [references/system-administration.md](../references/system-administration.md) | 0 | 0 | 2 | 2 |
 | [references/time-tracking-payroll.md](../references/time-tracking-payroll.md) | 1 | 0 | 0 | 1 |
@@ -109,7 +109,7 @@ and is not listed. Sentences each phrase matched (a sentence can match more than
 | does not say (expressly) whether / does not expressly address | 7 |
 | open (legal) question | 0 |
 | (county) counselor decides / counsel decides | 24 |
-| the county counselor's call / position / view | 16 |
+| the county counselor's call / position / view | 17 |
 | ask (or confirm with) the county counselor whether | 9 |
 | a question (questions) for the county counselor / county counsel | 23 |
 
@@ -148,9 +148,9 @@ items.csv is sorted in this order.
 
 ## Items
 
-### OPEN QUESTION (82)
+### OPEN QUESTION (83)
 
-#### OPEN QUESTION — Missouri (MO) (54)
+#### OPEN QUESTION — Missouri (MO) (55)
 
 **Board memo reclassification — Notes for HR**
 
@@ -301,16 +301,20 @@ items.csv is sorted in this order.
 
 **Report catalog — RPT-07 — Terminated users with active access**
 
-- `Q-8b4f555284` [references/report-catalog.md:350](../references/report-catalog.md#L350) — Public records note: Missouri: see the note below; security configuration detail may be closable, and the counselor decides.
+- `Q-8b4f555284` [references/report-catalog.md:351](../references/report-catalog.md#L351) — Public records note: Missouri: see the note below; security configuration detail may be closable, and the counselor decides.
 
 **Report catalog — RPT-11 — Open grievances**
 
-- `Q-2de1b63c9a` [references/report-catalog.md:494](../references/report-catalog.md#L494) — Public records note: Missouri: see the note below; grievance files may be closable, and the counselor decides.
+- `Q-2de1b63c9a` [references/report-catalog.md:495](../references/report-catalog.md#L495) — Public records note: Missouri: see the note below; grievance files may be closable, and the counselor decides.
+
+**Seasonal temp workforce — End-Date Termination Report and Procedure**
+
+- `Q-8a73299c0a` [references/seasonal-temp-workforce.md:177](../references/seasonal-temp-workforce.md#L177) — Final pay. Follow references/offboarding-separation.md, "Final Pay" (Missouri counties: the Missouri section there, and the county counselor's position on whether the final-pay statute reaches counties) and the payroll calendar in references/time-tracking-payroll.md.
 
 **Seasonal temp workforce — Minimum Wage and Overtime**
 
-- `Q-398817e3ca` [references/seasonal-temp-workforce.md:129](../references/seasonal-temp-workforce.md#L129) — The statute's text does not mention public agencies (its only carve-back is for employees of private contractors in national parks, national forests and wildlife refuges) and does not say whether a particular county parks or pool operation qualifies — ask the county counselor before relying on it.
-- `Q-1e159ec9d9` [references/seasonal-temp-workforce.md:133](../references/seasonal-temp-workforce.md#L133) — Whether RSMo 290.505 reaches a county is a question for the county counselor.
+- `Q-398817e3ca` [references/seasonal-temp-workforce.md:256](../references/seasonal-temp-workforce.md#L256) — The statute's text does not mention public agencies (its only carve-back is for employees of private contractors in national parks, national forests and wildlife refuges) and does not say whether a particular county parks or pool operation qualifies — ask the county counselor before relying on it.
+- `Q-1e159ec9d9` [references/seasonal-temp-workforce.md:260](../references/seasonal-temp-workforce.md#L260) — Whether RSMo 290.505 reaches a county is a question for the county counselor.
 
 **Skill rules — How to Respond**
 
@@ -459,7 +463,7 @@ items.csv is sorted in this order.
 
 **Seasonal temp workforce — Special FICA (Tax) Status**
 
-- `V-9657103729` [references/seasonal-temp-workforce.md:250](../references/seasonal-temp-workforce.md#L250) — SSA "Section 218 Agreements – Election Worker FICA Coverage" page for Missouri
+- `V-9657103729` [references/seasonal-temp-workforce.md:377](../references/seasonal-temp-workforce.md#L377) — SSA "Section 218 Agreements – Election Worker FICA Coverage" page for Missouri
 
 **Workers' compensation — Directing Medical Care**
 
@@ -572,9 +576,9 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (189)
+### CHECK LOCALLY (201)
 
-#### CHECK LOCALLY — County policy (189)
+#### CHECK LOCALLY — County policy (201)
 
 **Background check individualized assessment — Notes for HR**
 
@@ -1022,7 +1026,7 @@ items.csv is sorted in this order.
 
 **Report catalog — KPI Source Specs**
 
-- `L-779fa301b9` [references/report-catalog.md:580](../references/report-catalog.md#L580) — the tenant's report and field names
+- `L-779fa301b9` [references/report-catalog.md:620](../references/report-catalog.md#L620) — the tenant's report and field names
 
 **Report catalog — Overview**
 
@@ -1030,64 +1034,71 @@ items.csv is sorted in this order.
 
 **Report catalog — RPT-01 — Probation end dates due**
 
-- `L-cdae33f08f` [references/report-catalog.md:111](../references/report-catalog.md#L111) — where the tenant stores the probation end date: a worker or employment field, a custom field, or a review template
-- `L-28bc448fa0` [references/report-catalog.md:122](../references/report-catalog.md#L122) — the lookahead windows the county uses; the reminder window itself comes from the probation policy or MOU
-- `L-06684ec113` [references/report-catalog.md:127](../references/report-catalog.md#L127) — the reminder window in the county's probation policy or MOU
+- `L-cdae33f08f` [references/report-catalog.md:112](../references/report-catalog.md#L112) — where the tenant stores the probation end date: a worker or employment field, a custom field, or a review template
+- `L-28bc448fa0` [references/report-catalog.md:123](../references/report-catalog.md#L123) — the lookahead windows the county uses; the reminder window itself comes from the probation policy or MOU
+- `L-06684ec113` [references/report-catalog.md:128](../references/report-catalog.md#L128) — the reminder window in the county's probation policy or MOU
 
 **Report catalog — RPT-02 — Workers with expected end dates**
 
-- `L-97042a0a49` [references/report-catalog.md:156](../references/report-catalog.md#L156) — the expected end date field; whether contingent workers are in the same data source
-- `L-20609bbcbf` [references/report-catalog.md:165](../references/report-catalog.md#L165) — whether the tenant tracks this on the worker
+- `L-97042a0a49` [references/report-catalog.md:157](../references/report-catalog.md#L157) — the expected end date field; whether contingent workers are in the same data source
+- `L-20609bbcbf` [references/report-catalog.md:166](../references/report-catalog.md#L166) — whether the tenant tracks this on the worker
 
 **Report catalog — RPT-03 — Leaves past expected return date**
 
-- `L-b0381de6a6` [references/report-catalog.md:186](../references/report-catalog.md#L186) — the leave data source and the fields for expected and actual return dates
-- `L-ea38f9b34a` [references/report-catalog.md:192](../references/report-catalog.md#L192) — leave type names
+- `L-b0381de6a6` [references/report-catalog.md:187](../references/report-catalog.md#L187) — the leave data source and the fields for expected and actual return dates
+- `L-ea38f9b34a` [references/report-catalog.md:193](../references/report-catalog.md#L193) — leave type names
 
 **Report catalog — RPT-04 — FMLA notices due**
 
-- `L-029d65d22a` [references/report-catalog.md:219](../references/report-catalog.md#L219) — whether the tenant records notice-sent dates in Workday or only in the HR leave log
-- `L-b422b415cf` [references/report-catalog.md:233](../references/report-catalog.md#L233) — whether the to-do status can be reported or only viewed in the inbox
+- `L-029d65d22a` [references/report-catalog.md:220](../references/report-catalog.md#L220) — whether the tenant records notice-sent dates in Workday or only in the HR leave log
+- `L-b422b415cf` [references/report-catalog.md:234](../references/report-catalog.md#L234) — whether the to-do status can be reported or only viewed in the inbox
 
 **Report catalog — RPT-05 — I-9 reverification tickler**
 
-- `L-6671a6357d` [references/report-catalog.md:265](../references/report-catalog.md#L265) — which restricted Workday field, or which I-9 vendor feed, holds the date, and who can see it
+- `L-6671a6357d` [references/report-catalog.md:266](../references/report-catalog.md#L266) — which restricted Workday field, or which I-9 vendor feed, holds the date, and who can see it
 
 **Report catalog — RPT-06 — Comp time balances at 80% and 95% of cap**
 
-- `L-c850ab3420` [references/report-catalog.md:299](../references/report-catalog.md#L299) — the comp time plan name, its balance field, and the eligibility group that sets each worker's cap
+- `L-c850ab3420` [references/report-catalog.md:300](../references/report-catalog.md#L300) — the comp time plan name, its balance field, and the eligibility group that sets each worker's cap
 
 **Report catalog — RPT-07 — Terminated users with active access**
 
-- `L-f35cf34d9c` [references/report-catalog.md:332](../references/report-catalog.md#L332) — the delivered security audit report the tenant uses, and the account-status and sign-in fields
+- `L-f35cf34d9c` [references/report-catalog.md:333](../references/report-catalog.md#L333) — the delivered security audit report the tenant uses, and the account-status and sign-in fields
 
 **Report catalog — RPT-08 — Missouri Sunshine Salary List**
 
-- `L-bc9fb94cb0` [references/report-catalog.md:370](../references/report-catalog.md#L370) — the data source name in the tenant
-- `L-4a34417fe9` [references/report-catalog.md:374](../references/report-catalog.md#L374) — legal or preferred name; follow the counselor's direction
-- `L-8d9b3553c1` [references/report-catalog.md:376](../references/report-catalog.md#L376) — whether "salary" for a given request means the base rate, or actual pay including overtime; the counselor decides
+- `L-bc9fb94cb0` [references/report-catalog.md:371](../references/report-catalog.md#L371) — the data source name in the tenant
+- `L-4a34417fe9` [references/report-catalog.md:375](../references/report-catalog.md#L375) — legal or preferred name; follow the counselor's direction
+- `L-8d9b3553c1` [references/report-catalog.md:377](../references/report-catalog.md#L377) — whether "salary" for a given request means the base rate, or actual pay including overtime; the counselor decides
 
 **Report catalog — RPT-09 — Position control reconciliation**
 
-- `L-e6184593d5` [references/report-catalog.md:408](../references/report-catalog.md#L408) — the position data source, and the fields for fund or cost center, budgeted FTE and position end date
+- `L-e6184593d5` [references/report-catalog.md:409](../references/report-catalog.md#L409) — the position data source, and the fields for fund or cost center, budgeted FTE and position end date
 
 **Report catalog — RPT-10 — Open enrollment non-completers**
 
-- `L-f3c5f98895` [references/report-catalog.md:443](../references/report-catalog.md#L443) — the benefit event data source and the event status values
+- `L-f3c5f98895` [references/report-catalog.md:444](../references/report-catalog.md#L444) — the benefit event data source and the event status values
 
 **Report catalog — RPT-11 — Open grievances**
 
-- `L-5a47f8636d` [references/report-catalog.md:473](../references/report-catalog.md#L473) — the system that holds the grievance log
-- `L-f94fe1bddf` [references/report-catalog.md:481](../references/report-catalog.md#L481) — each MOU's grievance timelines
+- `L-5a47f8636d` [references/report-catalog.md:474](../references/report-catalog.md#L474) — the system that holds the grievance log
+- `L-f94fe1bddf` [references/report-catalog.md:482](../references/report-catalog.md#L482) — each MOU's grievance timelines
 
 **Report catalog — RPT-12 — Certification expirations**
 
-- `L-ef8fb71146` [references/report-catalog.md:507](../references/report-catalog.md#L507) — the certification data source and whether required certifications are set on job profiles
-- `L-ee8f8d7e03` [references/report-catalog.md:518](../references/report-catalog.md#L518) — where hours are recorded
+- `L-ef8fb71146` [references/report-catalog.md:508](../references/report-catalog.md#L508) — the certification data source and whether required certifications are set on job profiles
+- `L-ee8f8d7e03` [references/report-catalog.md:519](../references/report-catalog.md#L519) — where hours are recorded
 
 **Report catalog — RPT-13 — Benefit elections by plan and tier**
 
-- `L-bd74ef3157` [references/report-catalog.md:544](../references/report-catalog.md#L544) — the benefit election data source and the fields for coverage tier, dependent verification and EOI status
+- `L-bd74ef3157` [references/report-catalog.md:545](../references/report-catalog.md#L545) — the benefit election data source and the fields for coverage tier, dependent verification and EOI status
+
+**Report catalog — RPT-14 — End-date exceptions (temporary and seasonal)**
+
+- `L-1a8fe11987` [references/report-catalog.md:582](../references/report-catalog.md#L582) — whether the tenant auto-terminates at the expected end date — HRIS administrator
+- `L-51f4b410f5` [references/report-catalog.md:585](../references/report-catalog.md#L585) — the expected end date field and where the tenant records the approval of a change to it
+- `L-ffaae9a4eb` [references/report-catalog.md:594](../references/report-catalog.md#L594) — the look-ahead window the county uses for this review
+- `L-20609bbcbf-2` [references/report-catalog.md:597](../references/report-catalog.md#L597) — whether the tenant tracks this on the worker
 
 **Request to fill — Notes for HR**
 
@@ -1096,6 +1107,26 @@ items.csv is sorted in this order.
 **Resignation acknowledgment — Notes for HR**
 
 - `L-ade2c17fbd` [templates/resignation-acknowledgment.md:69](../templates/resignation-acknowledgment.md#L69) — RESIGNATION ACCEPTANCE AND RESCISSION RULES IN COUNTY POLICY, CIVIL SERVICE RULES AND EACH MOU
+
+**Seasonal temp workforce — Bulk Hire with an EIB (Seasonal and Election Workers)**
+
+- `L-f35c40c641` [references/seasonal-temp-workforce.md:64](../references/seasonal-temp-workforce.md#L64) — the tenant's hire EIB template, its required fields and the security to launch it — HRIS administrator
+- `L-300360586f` [references/seasonal-temp-workforce.md:68](../references/seasonal-temp-workforce.md#L68) — the roster size at which the county uses an EIB instead of individual hires
+
+**Seasonal temp workforce — Election Worker Decision Guide**
+
+- `L-f51fa68ea3` [references/seasonal-temp-workforce.md:416](../references/seasonal-temp-workforce.md#L416) — the county's Section 218 coverage and any election-worker threshold in Missouri's agreement — payroll and tax advisor
+
+**Seasonal temp workforce — End-Date Termination Report and Procedure**
+
+- `L-41aa18d8cf` [references/seasonal-temp-workforce.md:161](../references/seasonal-temp-workforce.md#L161) — whether the tenant auto-terminates at the expected end date or only reports it — HRIS administrator
+
+**Seasonal temp workforce — Returning Seasonal Rehire Checklist**
+
+- `L-394807dde6` [references/seasonal-temp-workforce.md:135](../references/seasonal-temp-workforce.md#L135) — the tenant's rehire reason and how the rehire business process finds the prior worker record
+- `L-d0518fee5a` [references/seasonal-temp-workforce.md:142](../references/seasonal-temp-workforce.md#L142) — whether the county creates a new E-Verify case for a returning seasonal worker — county counselor
+- `L-958a3fc1aa` [references/seasonal-temp-workforce.md:143](../references/seasonal-temp-workforce.md#L143) — the county's break-in-service rule for rehires in its ACA measurement setup — benefits broker
+- `L-00d21184ef` [references/seasonal-temp-workforce.md:152](../references/seasonal-temp-workforce.md#L152) — whether the tenant's EIB template supports rehires
 
 **Separation confirmation letter — Notes for HR**
 

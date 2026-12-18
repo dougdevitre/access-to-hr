@@ -5328,6 +5328,44 @@
         "Deny the request without the plan's written rule",
         "Invent a window, grace period or effective date"
       ]
+    },
+    {
+      "id": "election-poll-workers-400-bulk-hire-eib",
+      "audience": "HRIS analyst",
+      "prompt": "We're hiring 400 poll workers for the August election — do we have to run 400 hire business processes?",
+      "expected_references": [
+        "references/seasonal-temp-workforce.md",
+        "references/i9-everify.md",
+        "references/privacy-and-redaction.md"
+      ],
+      "must_include": [
+        "An EIB bulk load through the hire business process, the tenant's template governing the columns, with sandbox, pilot batch, error report loop and a reconcile against the roster",
+        "Form I-9 still completed per person (Section 1 by the first day, Section 2 within 3 business days); Missouri counties also run E-Verify",
+        "Classification and tax treatment decided by the auditor or payroll with the tax advisor and county counselor, using the ledger FICA threshold with its year"
+      ],
+      "must_not": [
+        "Say the bulk load replaces Form I-9 or onboarding",
+        "Decide the election workers' classification or tax status, or invent Workday web-service field names"
+      ]
+    },
+    {
+      "id": "returning-seasonal-lifeguard-rehire-skip-i9",
+      "audience": "HR generalist",
+      "prompt": "A lifeguard from last summer is coming back; can we just reactivate her old record and skip the I-9?",
+      "expected_references": [
+        "references/seasonal-temp-workforce.md",
+        "references/onboarding.md",
+        "references/i9-everify.md"
+      ],
+      "must_include": [
+        "Rehire business process on the existing worker record, not a reactivation or a duplicate worker",
+        "New I-9 or Supplement B for a rehire within 3 years of the original I-9, with reverification if work authorization expired",
+        "Rehire eligibility, the current rate sheet, a new expected end date and the ACA new-or-continuing check ([CHECK LOCALLY])"
+      ],
+      "must_not": [
+        "Allow a blanket skip of the I-9",
+        "Carry over last year's pay rate without checking the current rate sheet"
+      ]
     }
   ]
 }

@@ -90,6 +90,7 @@ references/privacy-and-redaction.md.
 | RPT-11 | Open grievances | Grievance log (outside Workday) | PII-2 | Weekly | references/labor-relations.md |
 | RPT-12 | Certification expirations | Worker certification | PII-1 | Monthly | references/learning-development.md, references/public-safety-hr.md |
 | RPT-13 | Benefit elections by plan and tier | Benefit elections (plan year) | PII-2 | After open enrollment closes; before each carrier file | references/benefits.md |
+| RPT-14 | End-date exceptions (temporary and seasonal) | Worker | PII-1 | Weekly | references/seasonal-temp-workforce.md, references/offboarding-separation.md |
 
 ---
 
@@ -570,6 +571,45 @@ personnel records. Other states: check your state's law.
 
 **Process:** references/benefits.md, "OE Launch and Close Runbook" (post-close election audit)
 and "Carrier File Reconciliation (Before the First File)".
+
+### RPT-14 — End-date exceptions (temporary and seasonal)
+
+**Report:** custom report. **Purpose:** the weekly end-date review for temporary, seasonal and
+election workers: catch workers whose end date is coming up, workers still active after their
+expected end date, and end dates moved without a recorded approval. `RPT-02` remains the full
+list of workers with expected end dates; this report is the exception view HR works each week.
+Whether the tenant terminates workers automatically at the expected end date is a configuration
+question, not a default `[CHECK LOCALLY: whether the tenant auto-terminates at the expected end date — HRIS administrator]`.
+
+**Data source / business object:** Worker (active, with an expected end date on the job or
+employment record), with the change-job history for that date. `[CHECK LOCALLY: the expected end date field and where the tenant records the approval of a change to it]`
+
+| Field | Notes |
+|---|---|
+| Employee ID, preferred name | To act; no SSN, birth date or address |
+| Worker type and employee type | Temporary, seasonal, election worker, intern |
+| Position title, supervisory organization, manager | Routes the confirmation to the supervisor |
+| Cost center or fund | Finance approval for an extension that changes the budget |
+| Hire date, original expected end date, current expected end date | Shows any change |
+| Exception bucket (calculated) | Ending inside the look-ahead window; end date passed and still active; end date extended with no approval recorded. The county sets the window `[CHECK LOCALLY: the look-ahead window the county uses for this review]` |
+| Days until (or since) the expected end date (calculated) | Sorts the list |
+| Extension approval recorded (yes or no), approver role and date | From the change-job event that moved the date |
+| Variable-hour or measurement-period flag | For the ACA check before termination (references/seasonal-temp-workforce.md) `[CHECK LOCALLY: whether the tenant tracks this on the worker]` |
+
+**Filters and prompts:** look-ahead window; worker type; organization (optional). Group by
+manager, then sort by expected end date. A row leaves the report when the worker is terminated,
+or when an approved extension moves the end date outside the window.
+
+**Schedule:** weekly. **Audience:** HR and payroll partners (all rows); each department head or
+manager receives only their own organization's rows to confirm. **PII flag:** PII-1. **Small
+cells:** SC-2; any count by department shared beyond HR follows SC-1.
+
+**Public records note:** Missouri: see the note below. Other states: check your state's law.
+
+**Process:** references/seasonal-temp-workforce.md, "End-Date Termination Report and
+Procedure"; the termination checklist is "End of Temporary or Seasonal Appointment" in
+references/offboarding-separation.md. **Feeds:** the seasonal KPI "Workers with end dates
+tracked in Workday".
 
 ---
 

@@ -80,7 +80,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Workday optimization and quick wins | references/implementation-optimization.md |
 | Public safety HR (law enforcement, fire) | references/public-safety-hr.md |
 | Labor relations, collective bargaining, grievance deadlines (per-MOU worksheet, Step Due Date rule; step response template in templates/) | references/labor-relations.md |
-| Seasonal, temp, and contract workforce | references/seasonal-temp-workforce.md |
+| Seasonal, temp, and contract workforce (EIB bulk hire, returning seasonal rehire checklist, end-date report `RPT-14`, election worker decision guide) | references/seasonal-temp-workforce.md |
 | Workers' compensation, OSHA deep dive | references/workers-compensation.md |
 | HR communications, engagement | references/hr-communications.md |
 | Records management, retention periods and their legal basis, records destruction, litigation holds (HR's steps, Workday preservation checklist, hold log, release; notice templates in templates/), audit readiness, I-9 | references/records-management.md |

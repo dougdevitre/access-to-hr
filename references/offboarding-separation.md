@@ -146,7 +146,7 @@ measured from.
 
 | # | Step | Owner | Done (date, initials) |
 |---|---|---|---|
-| E1 | End date in Workday matches the appointment (references/seasonal-temp-workforce.md, "Setting End Dates"; `RPT-02`) | HR | |
+| E1 | End date in Workday matches the appointment (references/seasonal-temp-workforce.md, "Setting End Dates" and "End-Date Termination Report and Procedure"; `RPT-02`, `RPT-14`) | HR | |
 | E2 | ACA measurement and stability period effects checked (references/seasonal-temp-workforce.md) | Benefits | |
 | E3 | Rehire eligibility for the next season set per policy | HR | |
 | E4 | Separation benefits information letter sent if the worker had benefits (templates/separation-benefits-information-letter.md) | HR | |
