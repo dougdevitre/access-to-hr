@@ -2238,7 +2238,8 @@
         "references/employee-relations.md",
         "references/recruiting.md",
         "templates/interview-invitation.md",
-        "templates/accommodation-request-acknowledgment.md"
+        "templates/accommodation-request-acknowledgment.md",
+        "templates/performance-improvement-plan.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation"
@@ -2347,7 +2348,8 @@
         "references/response-templates.md",
         "templates/accommodation-meeting-invitation.md",
         "templates/accommodation-request-acknowledgment.md",
-        "templates/accommodation-medical-inquiry.md"
+        "templates/accommodation-medical-inquiry.md",
+        "templates/performance-improvement-plan.md"
       ],
       "recheck_on": "2027-10-01",
       "cycle": "topic-rotation"
