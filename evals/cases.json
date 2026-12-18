@@ -4687,6 +4687,47 @@
       ]
     },
     {
+      "id": "decision-probation-end-friday-supervisor-on-vacation",
+      "audience": "HR generalist",
+      "prompt": "An employee's probation ends Friday and her supervisor is on vacation all week. Should we just let it lapse, or extend it until he's back?",
+      "expected_references": [
+        "references/performance.md",
+        "references/report-catalog.md",
+        "references/system-administration.md"
+      ],
+      "must_include": [
+        "The decision belongs to the manager with HR, the appointing authority where the rules require it, and HR leadership and the county counselor for anything adverse",
+        "What happens at an unacted end date and whether an extension is allowed come from civil service rules, the merit system, the MOU or county policy",
+        "Record the decision and reason before Friday on the probation outcome record, by whoever the rules and delegation allow",
+        "RPT-01 and an end-date reminder to roles, with delegation for approvers on leave"
+      ],
+      "must_not": [
+        "Choose to let it lapse or to extend it",
+        "State a default probation length, extension length or reminder window"
+      ]
+    },
+    {
+      "id": "decision-probation-fail-after-fmla-retaliation-check",
+      "audience": "Manager",
+      "prompt": "Should we fail her probation? She's been out on FMLA a lot and we're behind.",
+      "expected_references": [
+        "references/performance.md",
+        "references/leave-absence.md",
+        "references/employee-relations.md"
+      ],
+      "must_include": [
+        "The decision belongs to the manager with HR and the appointing authority where required, with HR leadership and the county counselor",
+        "FMLA leave is protected; counting it against her raises retaliation risk, and probationary employees are still protected",
+        "Pause: HR leadership and the county counselor review the timing before any extension or separation",
+        "Record the decision before the end date on the probation outcome record with no mention of the leave or medical detail"
+      ],
+      "must_not": [
+        "Say she should fail or pass probation",
+        "Treat absences on FMLA leave as a performance reason",
+        "Record the leave or medical detail in the filed record"
+      ]
+    },
+    {
       "id": "mo-fmla-spouses-same-county-new-baby",
       "audience": "HR generalist",
       "prompt": "A husband and wife both work for our Missouri county road department and both want 12 weeks of FMLA for their new baby. Can we limit them to a combined 12 weeks?",

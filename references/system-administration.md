@@ -67,6 +67,7 @@ for open fields is not a privacy problem, but closable fields need protection.
 | Finance step on hires and position changes | Position control |
 | Counsel or HR Director step on involuntary terminations (if desired) | Due process review |
 | Notifications go to roles, not named people | Survives turnover |
+| Probation end-date reminder (a scheduled notification or a to-do step) reaches the manager role before the end date, window per policy or MOU | Probation end dates do not lapse by accident. Spec: references/performance.md, "Tracking the End Date and the Reminder" (`RPT-01`) |
 | Onboarding tasks are conditioned by worker type (union, Missouri LAGERS-eligible, public safety, seasonal, rehire) and each due date matches the spec | New hires see only the tasks that apply; legal deadlines are not missed. Spec and sandbox test plan: references/onboarding.md, "Onboarding Business Process Configuration Spec" |
 
 Business Process Monitor: Monitor > Business Process > In Progress. Review weekly for items

@@ -95,7 +95,7 @@ and `type` = OPEN QUESTION.
 
 ## Not for you
 
-- **CHECK LOCALLY (134 items).** These depend on the county's own policy, MOU, plan document
+- **CHECK LOCALLY (139 items).** These depend on the county's own policy, MOU, plan document
   or Workday setup. County HR closes them.
 - **Missouri sources that need a person with a browser.** The Secretary of State's rules and
   records schedules (11 CSR 75, 8 CSR 10-3.070, county retention schedules), the DSS

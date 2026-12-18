@@ -175,7 +175,7 @@ For each sample hire, check and record pass or fail:
 | Day 30 | Manager check-in: what's working, what's unclear |
 | Day 60 | Manager check-in; training progress |
 | Day 90 | Structured check-in; early performance feedback; HR pulse survey |
-| End of probation | Decision documented before the end date — see references/performance.md |
+| End of probation | Decision recorded before the end date by the manager with HR (and the appointing authority where the rules require it) on templates/probation-outcome-record.md; the end-date reminder and `RPT-01` are in references/performance.md, "Probationary Periods" |
 
 ---
 
