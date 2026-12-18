@@ -16,20 +16,20 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-253 items.
+266 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
-| OPEN QUESTION | 78 | County counselor |
-| VERIFY | 36 | Counsel or HR (source check) |
-| CHECK LOCALLY | 139 | County HR / policy owner |
+| OPEN QUESTION | 81 | County counselor |
+| VERIFY | 37 | Counsel or HR (source check) |
+| CHECK LOCALLY | 148 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
-| Missouri (MO) | 52 | 11 | 0 | 63 |
-| Federal (US) | 6 | 9 | 0 | 15 |
+| Missouri (MO) | 54 | 11 | 0 | 65 |
+| Federal (US) | 7 | 10 | 0 | 17 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
-| County policy | 0 | 0 | 139 | 139 |
+| County policy | 0 | 0 | 148 | 148 |
 | Jurisdiction unclear | 19 | 5 | 0 | 24 |
 
 | File | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
@@ -56,9 +56,9 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [references/open-records-requests.md](../references/open-records-requests.md) | 4 | 0 | 2 | 6 |
 | [references/performance.md](../references/performance.md) | 1 | 0 | 2 | 3 |
 | [references/privacy-and-redaction.md](../references/privacy-and-redaction.md) | 1 | 0 | 0 | 1 |
-| [references/public-safety-hr.md](../references/public-safety-hr.md) | 3 | 6 | 1 | 10 |
+| [references/public-safety-hr.md](../references/public-safety-hr.md) | 3 | 6 | 2 | 11 |
 | [references/records-management.md](../references/records-management.md) | 3 | 6 | 10 | 19 |
-| [references/recruiting.md](../references/recruiting.md) | 5 | 0 | 4 | 9 |
+| [references/recruiting.md](../references/recruiting.md) | 8 | 1 | 10 | 19 |
 | [references/report-catalog.md](../references/report-catalog.md) | 2 | 0 | 23 | 25 |
 | [references/seasonal-temp-workforce.md](../references/seasonal-temp-workforce.md) | 2 | 1 | 0 | 3 |
 | [references/start-here-by-role.md](../references/start-here-by-role.md) | 2 | 0 | 0 | 2 |
@@ -68,6 +68,8 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [states/kansas.md](../states/kansas.md) | 1 | 11 | 0 | 12 |
 | [states/missouri.md](../states/missouri.md) | 11 | 0 | 0 | 11 |
 | [templates/README.md](../templates/README.md) | 2 | 0 | 0 | 2 |
+| [templates/background-check-individualized-assessment.md](../templates/background-check-individualized-assessment.md) | 0 | 0 | 1 | 1 |
+| [templates/background-check-pre-adverse-notice.md](../templates/background-check-pre-adverse-notice.md) | 0 | 0 | 1 | 1 |
 | [templates/board-memo-new-classification.md](../templates/board-memo-new-classification.md) | 0 | 0 | 1 | 1 |
 | [templates/board-memo-new-position.md](../templates/board-memo-new-position.md) | 0 | 0 | 1 | 1 |
 | [templates/board-memo-pay-plan-amendment.md](../templates/board-memo-pay-plan-amendment.md) | 0 | 0 | 1 | 1 |
@@ -104,9 +106,9 @@ and is not listed. Sentences each phrase matched (a sentence can match more than
 | does not say (expressly) whether / does not expressly address | 7 |
 | open (legal) question | 0 |
 | (county) counselor decides / counsel decides | 24 |
-| the county counselor's call / position / view | 15 |
-| ask (or confirm with) the county counselor whether | 8 |
-| a question (questions) for the county counselor / county counsel | 21 |
+| the county counselor's call / position / view | 16 |
+| ask (or confirm with) the county counselor whether | 9 |
+| a question (questions) for the county counselor / county counsel | 22 |
 
 ## Recommended review order
 
@@ -143,9 +145,9 @@ items.csv is sorted in this order.
 
 ## Items
 
-### OPEN QUESTION (78)
+### OPEN QUESTION (81)
 
-#### OPEN QUESTION — Missouri (MO) (52)
+#### OPEN QUESTION — Missouri (MO) (54)
 
 **Board memo reclassification — Notes for HR**
 
@@ -277,6 +279,10 @@ items.csv is sorted in this order.
 - `Q-0276cdb24e` [templates/records-request-partially-closed.md:69](../templates/records-request-partially-closed.md#L69) — For other records, a general description of what was withheld is good practice; the counselor decides.
 - `Q-3b7d3ed445` [templates/records-request-partially-closed.md:79](../templates/records-request-partially-closed.md#L79) — The counselor decides how this applies; see `references/open-records-requests.md`.
 
+**Recruiting — Background Check Adverse-Action Workflow (FCRA)**
+
+- `Q-0f6f4bfc5e` [references/recruiting.md:198](../references/recruiting.md#L198) — Whether it does, and which notice steps apply instead, is a question for the county counselor .
+
 **Recruiting — Background Checks**
 
 - `Q-b505fcc4af` [references/recruiting.md:173](../references/recruiting.md#L173) — Whether a county senior center or program is covered is a question for the county counselor.
@@ -285,6 +291,10 @@ items.csv is sorted in this order.
 **Recruiting — Veterans' Preference**
 
 - `Q-1f654b8c14` [references/recruiting.md:158](../references/recruiting.md#L158) — Whether any county position falls under it, and whether any other Missouri statute, the county's charter, merit or personnel ordinances, or grant-funded program rules require a preference in your situation, are questions for the county counselor.
+
+**Recruiting — Weighing Criminal History**
+
+- `Q-a0936002f9` [references/recruiting.md:251](../references/recruiting.md#L251) — Where a federal or state rule bars a record for a particular job (the PREA, Missouri elder-care and Missouri closed and expunged record bullets above, and Missouri POST licensing for sworn officers in references/public-safety-hr.md), note the rule on the worksheet; whether it applies, and whether any local fair-chance or "ban the box" rule applies, is the county counselor's call .
 
 **Report catalog — RPT-07 — Terminated users with active access**
 
@@ -316,7 +326,7 @@ items.csv is sorted in this order.
 
 - `Q-f21f60d689` [references/time-tracking-payroll.md:109](../references/time-tracking-payroll.md#L109) — Missouri pay frequency for corporations is set by RSMo 290.080, which names "corporations doing business in this state" and railroad operators; its text does not name counties, and whether it reaches a county is a question for the county counselor.
 
-#### OPEN QUESTION — Federal (US) (6)
+#### OPEN QUESTION — Federal (US) (7)
 
 **Compliance — EEO Coverage Thresholds**
 
@@ -338,6 +348,10 @@ items.csv is sorted in this order.
 
 - `Q-41e9b3fe2b` [references/recruiting.md:175](../references/recruiting.md#L175) — Whether and how these standards bind a county or court juvenile facility is a question for the county counselor
 - `Q-0d4aabd4e7` [references/recruiting.md:176](../references/recruiting.md#L176) — Whether and how these standards bind a county jail is a question for the county counselor
+
+**Recruiting — Timeline**
+
+- `Q-b6cc71c07a` [references/recruiting.md:220](../references/recruiting.md#L220) — A narrower rule replaces the pre-adverse and adverse action notices for some transportation-safety positions when the applicant has dealt with the county only by mail, telephone or computer (15 U.S.C. 1681b(b)(3)(B)); ask the county counselor whether it could apply before relying on it.
 
 #### OPEN QUESTION — Kansas (KS) (1)
 
@@ -393,8 +407,8 @@ items.csv is sorted in this order.
 
 **README — The starter set**
 
-- `Q-9d85f2b844` [templates/README.md:215](../templates/README.md#L215) — HR prepares them; the county counselor decides whether a hold is needed, issues it and is the only one who lifts it. Neither template, and nothing the skill says, decides whether a hold is required or when it ends.
-- `Q-e3bf86e757` [templates/README.md:223](../templates/README.md#L223) — It asks recipients to keep messages on personal devices; it never tells HR to take or search a personal device, because collection is the county counselor's call.
+- `Q-9d85f2b844` [templates/README.md:218](../templates/README.md#L218) — HR prepares them; the county counselor decides whether a hold is needed, issues it and is the only one who lifts it. Neither template, and nothing the skill says, decides whether a hold is required or when it ends.
+- `Q-e3bf86e757` [templates/README.md:226](../templates/README.md#L226) — It asks recipients to keep messages on personal devices; it never tells HR to take or search a personal device, because collection is the county counselor's call.
 
 **Reclassification analysis memo — Notes for HR**
 
@@ -405,7 +419,7 @@ items.csv is sorted in this order.
 - `Q-f8a614cd1a` [references/records-management.md:455](../references/records-management.md#L455) — New custodians. When someone new is identified, or a new person takes over a recipient's position, ask the county counselor whether to send the notice, and log it.
 - `Q-c083695f46` [references/records-management.md:462](../references/records-management.md#L462) — HR does not take, search or copy anyone's personal device or account; whether and how those messages are collected is the county counselor's call.
 
-### VERIFY (36)
+### VERIFY (37)
 
 #### VERIFY — Missouri (MO) (11)
 
@@ -444,7 +458,7 @@ items.csv is sorted in this order.
 
 - `V-c02a5370a3` [references/workers-compensation.md:115](../references/workers-compensation.md#L115) — whether a Missouri employer that fails or refuses to provide care after notice must pay for care the employee arranges; neither the statute text nor the Revisor's case note says so — ask the county counselor / carrier
 
-#### VERIFY — Federal (US) (9)
+#### VERIFY — Federal (US) (10)
 
 **Death in service — Missouri Only: Line of Duty Compensation (Public Safety Officers)**
 
@@ -481,6 +495,10 @@ items.csv is sorted in this order.
 **Public safety HR — National/State Certifications**
 
 - `V-117e362b4f` [references/public-safety-hr.md:223](../references/public-safety-hr.md#L223) — expiration policy — FEMA
+
+**Recruiting — Weighing Criminal History**
+
+- `V-33e1411da8` [references/recruiting.md:244](../references/recruiting.md#L244) — the EEOC's 2012 Enforcement Guidance page itself did not open on 2026-12-18; confirm its current status at eeoc.gov
 
 #### VERIFY — Kansas (KS) (11)
 
@@ -547,9 +565,17 @@ items.csv is sorted in this order.
 - `V-b78751cc89` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA frequency
 - `V-f8b2cf80cc` [references/public-safety-hr.md:222](../references/public-safety-hr.md#L222) — NFPA 1580 consolidation and edition — NFPA
 
-### CHECK LOCALLY (139)
+### CHECK LOCALLY (148)
 
-#### CHECK LOCALLY — County policy (139)
+#### CHECK LOCALLY — County policy (148)
+
+**Background check individualized assessment — Notes for HR**
+
+- `L-9006eaeb25` [templates/background-check-individualized-assessment.md:88](../templates/background-check-individualized-assessment.md#L88) — RESTRICTED WORKDAY DOCUMENT CATEGORY OR FILE LOCATION FOR BACKGROUND REPORTS
+
+**Background check pre adverse notice — Notes for HR**
+
+- `L-6cd1749b1a` [templates/background-check-pre-adverse-notice.md:77](../templates/background-check-pre-adverse-notice.md#L77) — COUNTY WAITING PERIOD AFTER A PRE-ADVERSE NOTICE
 
 **Benefits — Benefits Data Privacy**
 
@@ -838,6 +864,10 @@ items.csv is sorted in this order.
 
 - `L-07e57ec80c` [references/public-safety-hr.md:372](../references/public-safety-hr.md#L372) — retention period for applicant polygraph records — county records retention schedule
 
+**Public safety HR — Workday Process**
+
+- `L-2e8533c751` [references/public-safety-hr.md:385](../references/public-safety-hr.md#L385) — ask the county counselor which notice steps apply
+
 **Reclassification analysis memo — Notes for HR**
 
 - `L-8f8fe94a25` [templates/reclassification-analysis-memo.md:134](../templates/reclassification-analysis-memo.md#L134) — CLASSIFICATION PLAN FACTORS AND POINT VALUES — HR OR CIVIL SERVICE COMMISSION
@@ -876,6 +906,10 @@ items.csv is sorted in this order.
 - `L-9e6bc7bd1e` [references/records-management.md:191](../references/records-management.md#L191) — which data purge features are enabled in your tenant, which security domain controls them, and what Workday's documentation for your release says they remove
 - `L-303c6c0de6` [references/records-management.md:212](../references/records-management.md#L212) — document deletion behaviour and who may delete
 
+**Recruiting — Background Check Adverse-Action Workflow (FCRA)**
+
+- `L-ed3db1e6ff` [references/recruiting.md:199](../references/recruiting.md#L199) — whether each kind of check the county runs is a consumer report under the FCRA
+
 **Recruiting — Background Checks**
 
 - `L-f2b053d297` [references/recruiting.md:173](../references/recruiting.md#L173) — whether the program is an elder-care provider or 192.2495 provider, and any funding or contract screening terms
@@ -888,6 +922,20 @@ items.csv is sorted in this order.
 **Recruiting — Per-Requisition Position-Control Checklist**
 
 - `L-979b217619` [references/recruiting.md:62](../references/recruiting.md#L62) — whether the county uses a hiring freeze or vacancy-savings hold, and who may release it
+
+**Recruiting — Timeline**
+
+- `L-9a6a0cd678` [references/recruiting.md:207](../references/recruiting.md#L207) — county policy, and any state or local rule on when criminal history may be asked about or checked
+- `L-5bed4761ec` [references/recruiting.md:210](../references/recruiting.md#L210) — the restricted Workday document category or file location for full reports
+- `L-f981f0b529` [references/recruiting.md:214](../references/recruiting.md#L214) — the county's waiting period after a pre-adverse notice
+
+**Recruiting — Weighing Criminal History**
+
+- `L-4ea73cbdc4` [references/recruiting.md:255](../references/recruiting.md#L255) — state and local rules on criminal history in hiring for this position
+
+**Recruiting — When the Applicant Disputes the Report**
+
+- `L-9018c20bf9` [references/recruiting.md:263](../references/recruiting.md#L263) — whether county policy holds the decision, and the position, until the vendor finishes its reinvestigation
 
 **Report catalog — KPI Source Specs**
 

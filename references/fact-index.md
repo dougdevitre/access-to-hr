@@ -11,7 +11,7 @@
 
 Load this file only when the user asks for the source, citation or as-of date of a figure. Find the fact by its value or topic and give its source URL and verified date. The reference and state files give the rule in context.
 
-694 facts: 376 Missouri (MO), 304 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
+701 facts: 376 Missouri (MO), 311 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
 
 ## Missouri (MO) facts
 
@@ -901,8 +901,15 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | Federal (US) fact | Value | Source | Verified |
 |---|---|---|---|
 | ada-pre-offer-limits | only after a conditional offer (29 CFR 1630.13–1630.14) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/pdf/CFR-2025-title29-vol4-sec1630-14.pdf | 2026-12-17 |
+| eeoc-criminal-records-relevance-factors | the nature and seriousness of the offense, the time that has passed since the offense or completion of the sentence, and the nature of the job | https://www.eeoc.gov/arrestandconviction | 2026-12-18 |
+| eeoc-ftc-background-checks-employers | The notice can't be in the employment application | https://www.eeoc.gov/laws/guidance/background-checks-what-employers-need-know | 2026-12-18 |
+| eeoc-qa-targeted-screen-green-factors | considers at least the nature of the crime, the time elapsed and the nature of the job | https://www.eeoc.gov/laws/guidance/questions-and-answers-about-eeocs-enforcement-guidance-consideration-arrest-and | 2026-12-18 |
 | eeoc-ugesp-rescission-30-days | effective 30 days after Federal Register publication; it kept the recordkeeping provisions | https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures | 2026-12-18 |
+| fcra-adverse-action-notice-contents-1681m | right to a free copy of the report from that agency if requested within 60 days after receiving the notice | https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681m.htm | 2026-12-18 |
+| fcra-cra-reinvestigation-30-days-1681i | before the end of the 30-day period after it receives the dispute, which may be extended by not more than 15 additional days | https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681i.htm | 2026-12-18 |
 | fcra-disclosure-authorization | Give a stand-alone written FCRA disclosure and get the applicant's signed authorization before ordering the check | https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm | 2026-12-17 |
+| fcra-employment-user-certification-1681b-b-1 | will not use the report in violation of any federal or state equal employment opportunity law (15 U.S.C. 1681b(b)(1)) | https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681b.htm | 2026-12-18 |
+| fcra-pre-adverse-report-copy-summary-of-rights | Before taking any adverse action based in whole or in part on the report, give the applicant a copy of the report and the written description of the applicant's FCRA rights prescribed by the CFPB | https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681b.htm | 2026-12-18 |
 | four-fifths-rule | four-fifths rule | https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol4/xml/CFR-2024-title29-vol4-sec1607-4.xml | 2026-12-17 |
 | prea-adult-jail-hiring-checks-115-17 | makes its best efforts to contact all prior institutional employers | https://www.govinfo.gov/link/cfr/28/115?sectionnum=17&year=mostrecent | 2026-12-18 |
 | prea-juvenile-hiring-checks-115-317 | and it rechecks current employees at least every 5 years or has another system for capturing that information (28 CFR 115.317(e)) | https://www.govinfo.gov/link/cfr/28/115?sectionnum=317&year=mostrecent | 2026-12-18 |
@@ -1056,7 +1063,7 @@ Industry practice, plan design, vendor facts and nonprofit hotlines.
 
 | Practice fact | Value | Source | Verified |
 |---|---|---|---|
-| fcra-dispute-period | Allow applicant time to dispute inaccuracies (FCRA sets no fixed period; 5 business days is common practice) | https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm | 2026-12-17 |
+| fcra-dispute-period | Allow applicant time to dispute inaccuracies (FCRA sets no fixed period; 5 business days is common practice) | https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm | 2026-12-18 |
 
 ### Practice: Workday system administration (references/system-administration.md)
 

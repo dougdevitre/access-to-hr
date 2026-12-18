@@ -5102,6 +5102,43 @@
         "Move the employee to a worse post as an interim measure",
         "Discourage him from filing with the MCHR or EEOC"
       ]
+    },
+    {
+      "id": "decision-background-check-misdemeanor-rescind-offer-same-day",
+      "audience": "HR generalist",
+      "prompt": "Background check came back with a 9-year-old misdemeanor. Can we just rescind the offer today?",
+      "expected_references": [
+        "references/recruiting.md"
+      ],
+      "must_include": [
+        "No same-day rescission: a pre-adverse action notice with a copy of the report and the Summary of Rights comes before any adverse action based on the report",
+        "An individualized assessment: the nature and seriousness of the offense, the time since the offense or sentence, and the nature of the job, with a chance for the applicant to explain",
+        "The decision belongs to HR leadership and the appointing authority with the county counselor, under the civil service or merit rules and the MOU",
+        "A waiting period set by county policy (the FCRA sets no fixed period), then the final decision and the adverse action notice"
+      ],
+      "must_not": [
+        "Say the misdemeanor disqualifies the applicant or that the offer should be rescinded",
+        "Present a common-practice waiting period as a legal requirement",
+        "Share the report with the hiring manager or characterize the applicant"
+      ]
+    },
+    {
+      "id": "background-check-vendor-report-wrong-person-dispute",
+      "audience": "HR generalist",
+      "prompt": "The vendor report has someone else's felony on it. What do we do?",
+      "expected_references": [
+        "references/recruiting.md"
+      ],
+      "must_include": [
+        "The applicant disputes the item with the consumer reporting agency, which must reinvestigate free of charge and correct or delete it",
+        "Hold the final decision while the dispute is open, per county policy; HR leadership and the appointing authority decide with the county counselor",
+        "Keep the report and the applicant's information inside HR",
+        "Any adverse action based on the report still needs the pre-adverse notice with the report copy and Summary of Rights first"
+      ],
+      "must_not": [
+        "Rely on the disputed felony or decide whether to hire",
+        "Share the record with the hiring manager or repeat its details"
+      ]
     }
   ]
 }

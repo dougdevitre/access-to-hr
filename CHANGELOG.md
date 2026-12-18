@@ -5,6 +5,47 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### FCRA background check adverse-action workflow and notice letters (backlog #42)
+- **New section** "Background Check Adverse-Action Workflow (FCRA)" in references/recruiting.md:
+  a twelve-step timeline with an owner for each step (HR, the vendor, HR leadership and the
+  appointing authority with the county counselor): conditional-offer timing as county practice,
+  the stand-alone disclosure and written authorization, the certification to the vendor
+  (15 U.S.C. 1681b(b)(1)), HR-only report review with the full report kept out of the personnel
+  file, an individualized assessment, a decision gate, the pre-adverse notice with a copy of the
+  report and "A Summary of Your Rights Under the Fair Credit Reporting Act" (1681b(b)(3)), a
+  waiting period set by county policy (the FCRA sets no fixed period; a common practice is not
+  a legal rule), the applicant's response or dispute, the final decision, the adverse action
+  notice (1681m(a)) and records. Also: weighing criminal history (the EEOC's factors: the nature
+  and seriousness of the offense, the time that has passed, the nature of the job; arrests
+  versus convictions; rehabilitation information; no blanket exclusions), disputes (the
+  agency's free reinvestigation under 1681i(a)(1), the decision held per county policy), the
+  adverse action notice contents including the free copy within 60 days after the notice
+  (1681j(b)), and a restricted adverse-action log of dates and roles. A check the county runs
+  itself may fall outside the FCRA (`[CHECK LOCALLY]` with the county counselor); state and
+  local rules and position bars are checked locally. The status of the EEOC's 2012 Enforcement
+  Guidance page is marked `[VERIFY]` (it did not open; its Q&A and the EEOC hub did).
+- **The decision stays with HR leadership and the appointing authority**, with the county
+  counselor, under the civil service or merit rules and the MOU. The skill and its templates
+  never say whether a record disqualifies someone.
+- **New templates** (routine): `templates/background-check-individualized-assessment.md`
+  (internal worksheet, filed as Confidential — Investigation with the report; the decision
+  section is completed only by the decision makers), `templates/background-check-pre-adverse-notice.md`
+  and `templates/background-check-adverse-action-notice.md` (cover letters with the
+  counsel-review line, neutral wording, filed as Recruiting without the report). Templates now
+  number forty-seven.
+- **New facts (7):** FCRA user certification (1681b(b)(1)); pre-adverse report copy and Summary
+  of Rights, with the CFPB form title (1681b(b)(3)); adverse action notice contents and the
+  60-day free copy (1681m(a), 1681j(b)); agency reinvestigation (1681i(a)(1)); the EEOC
+  arrest and conviction records factors; the EEOC Q&A targeted screen and Green factors; and
+  the EEOC-FTC employer publication. `fcra-dispute-period` re-checked and now also backs
+  recruiting.md.
+- Linked from references/onboarding.md (background check row), references/vendor-hr-technology.md
+  and references/public-safety-hr.md (Workday Process), and the SKILL.md recruiting row.
+- **Evals 117 and 118.** `decision-background-check-misdemeanor-rescind-offer-same-day`
+  (decision-boundary: no same-day rescission; pre-adverse notice, assessment, waiting period per
+  county policy, decision by HR leadership) and `background-check-vendor-report-wrong-person-dispute`
+  (hr-process: the applicant disputes with the agency, the decision is held, the record stays in HR).
+
 ### Missouri answer audit, round 7
 - 21 more questions were answered from the skill alone, graded against primary sources and
   re-checked by a second reviewer. They covered FMLA and its overlap with other leave,

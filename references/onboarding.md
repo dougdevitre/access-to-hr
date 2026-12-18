@@ -20,7 +20,7 @@ employee is productive and knows their rights and obligations.
 |---|---|---|
 | Confirm position is approved and funded | HR + Finance | Position control — never hire into an unfunded position |
 | Offer letter issued and accepted | HR | Contingencies stated (background check, license, drug test if required for the job) |
-| Background check | HR | Use a consumer reporting agency. Before ordering: a stand-alone written disclosure and the applicant's written authorization (15 U.S.C. 1681b(b)(2)). Before denying based on the report, provide a pre-adverse action notice with a copy of the report and the Summary of Rights (15 U.S.C. 1681b(b)(3)); after deciding, provide an adverse action notice (15 U.S.C. 1681m(a); see references/vendor-hr-technology.md) |
+| Background check | HR | Use a consumer reporting agency. Before ordering: a stand-alone written disclosure and the applicant's written authorization (15 U.S.C. 1681b(b)(2)). Before denying based on the report, provide a pre-adverse action notice with a copy of the report and the Summary of Rights (15 U.S.C. 1681b(b)(3)); after deciding, provide an adverse action notice (15 U.S.C. 1681m(a); see references/vendor-hr-technology.md). Step-by-step timeline, owners and the two notice letters: references/recruiting.md, "Background Check Adverse-Action Workflow (FCRA)" |
 | Medical exam (if job requires) | HR | Only after a conditional offer, and only if required of everyone in the job category (all entering employees in that category); keep results in a separate confidential medical file (29 CFR 1630.14(b)) |
 | Hire business process | HR | Staffing > Hire > Select Position > Hire |
 | Onboarding tasks assigned | Workday | Personal data, tax forms, direct deposit, policy acknowledgments |

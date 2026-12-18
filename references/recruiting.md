@@ -176,8 +176,124 @@ written and document how it was applied on each list.
 - **Adult jails (federal PREA standards):** before hiring new employees who may have contact with inmates, the agency performs a criminal background records check and, consistent with federal, state and local law, makes its best efforts to contact all prior institutional employers about substantiated allegations of sexual abuse or any resignation during a pending investigation of one (28 CFR 115.17(c)). It asks applicants directly about the misconduct listed in 28 CFR 115.17(a) (28 CFR 115.17(f)), and it rechecks current employees at least every five years or has another system for capturing that information (28 CFR 115.17(e)). Whether and how these standards bind a county jail is a question for the county counselor
 - **Missouri fingerprint checks through the Highway Patrol (RSMo 43.540):** a county office that makes fitness determinations on applications for county employment is a "qualified entity" (Missouri, RSMo 43.540.1(6)(b)). It registers with the Missouri State Highway Patrol and signs the Patrol's agreement before submitting requests, and chooses whether to enroll applicants in the Missouri and National Rap Back programs (Missouri, RSMo 43.540.2(1), (4)). Requests use a fingerprint card; the Missouri review includes "closed record information under section 610.120", and the fingerprints go to the FBI for a national review (Missouri, RSMo 43.540.2(5), 43.540.3). The Patrol gives the qualified entity the applicant's state criminal history records "that are not exempt from disclosure under chapter 610 or are otherwise confidential under law" (Missouri, RSMo 43.540.2(7)), so confirm with the Highway Patrol which records, if any, the county will receive. The county tells the applicant in writing of the right to a copy of the review and to challenge its accuracy before a final decision (Missouri, RSMo 43.540.2(10)). Results are confidential and used only internally to decide suitability; disclosing them beyond that is a class A misdemeanor (Missouri, RSMo 43.540.5)
 - **Missouri closed and expunged records:** closed records are available to criminal justice agencies for "criminal justice employment, screening persons with access to criminal justice facilities" and "to qualified entities for the purpose of screening providers defined in chapter 43" (Missouri, RSMo 610.120.1). A person whose record was expunged may generally answer "no" to an employer's question about arrests, charges or convictions if no public record of a crime remains (Missouri, RSMo 610.140.11), but must disclose an expunged crime when applying for paid or unpaid employment with "any emergency services provider, including any law enforcement agency", or with an employer that federal or state law requires to exclude applicants with certain convictions (Missouri, RSMo 610.140.10(3), (6)). An expunged crime is not grounds for automatic disqualification but may be a factor in denying employment, except that it may be grounds for automatic disqualification for an application under 610.140.10(4)–(6) (Missouri, RSMo 610.140.10). Whether a jail position is law enforcement agency or criminal justice employment under these sections, and which check the county runs, is a question for the county counselor and the Highway Patrol
-- Consider job-relatedness, time since the offense, and the nature of the job for criminal history
+- Criminal history: weigh it with an individualized assessment, and follow the notice steps before deciding not to hire based on a report, in "Background Check Adverse-Action Workflow (FCRA)" below
 - Local "ban the box" ordinances may apply in some Missouri cities `[CHECK LOCALLY: applicable local ordinances for your county and its cities]`; ask counsel whether they apply to the county as an employer
+
+---
+
+## Background Check Adverse-Action Workflow (FCRA)
+
+Use this when a background report from a consumer reporting agency (a background check vendor)
+might lead the county not to hire an applicant, or to withdraw a conditional offer. The FCRA
+sets the notice steps; Title VII and EEOC guidance shape how criminal history is weighed. This
+section is educational, and the letters it points to are drafts for HR review, not legal advice.
+
+**The hiring decision stays with HR leadership and the appointing authority**, with the county
+counselor, under the civil service or merit rules and the MOU. The hiring manager does not
+decide it, and this skill and its templates never say whether a record disqualifies someone.
+
+**Does the FCRA apply?** These steps are for reports the county gets from a consumer reporting
+agency. A check the county runs itself, or criminal history it gets straight from a law
+enforcement agency or through the Missouri Highway Patrol fingerprint review above, may fall
+outside the FCRA. Whether it does, and which notice steps apply instead, is a question for the
+county counselor `[CHECK LOCALLY: whether each kind of check the county runs is a consumer
+report under the FCRA]`. The Missouri fingerprint review has its own written notice of the
+right to a copy and to challenge its accuracy before a final decision (the Missouri bullet above).
+
+### Timeline
+
+| # | Step | Owner | What happens |
+|---|---|---|---|
+| 1 | Conditional offer (county practice) | Appointing authority, HR | Many counties order the report only after a conditional offer (`templates/conditional-offer-letter.md`, with the background check as a listed condition). That timing is county practice, not an FCRA rule `[CHECK LOCALLY: county policy, and any state or local rule on when criminal history may be asked about or checked]` |
+| 2 | Disclosure and authorization | HR | Before ordering the report, give the applicant a stand-alone written FCRA disclosure and get the applicant's written authorization (15 U.S.C. 1681b(b)(2)). The notice can't be in the employment application |
+| 3 | Order and certify | HR, vendor | HR certifies to the vendor that the county gave the disclosure and got the authorization, will give the pre-adverse notice if it becomes needed, and will not use the report in violation of any federal or state equal employment opportunity law (15 U.S.C. 1681b(b)(1)). The vendor provides a summary of the consumer's rights with the report, or has already provided it |
+| 4 | Report review, HR only | HR | HR reads the report; the hiring manager learns only "cleared" or "under HR review", never the contents (county practice). HR checks that each item is the applicant's (identifiers match) and notes whether it is a conviction, an arrest without a conviction or a pending charge. Keep the full report out of the personnel file (references/records-management.md, "What Goes in the Personnel File") and out of the Recruiting document category, which holds a summary only, in a restricted HR file `[CHECK LOCALLY: the restricted Workday document category or file location for full reports]` |
+| 5 | Individualized assessment | HR | If the report shows criminal history the county may rely on, HR fills in `templates/background-check-individualized-assessment.md` (internal, never sent). See "Weighing Criminal History" below |
+| 6 | Decision gate | HR leadership and the appointing authority, with the county counselor | They decide whether to propose not hiring, or withdrawing the offer, based in whole or in part on the report. If not, the hire goes ahead and no notices are needed |
+| 7 | Pre-adverse notice | HR | Before taking any adverse action based in whole or in part on the report, give the applicant a copy of the report and the written description of the applicant's FCRA rights prescribed by the CFPB, "A Summary of Your Rights Under the Fair Credit Reporting Act" (15 U.S.C. 1681b(b)(3)). Cover letter: `templates/background-check-pre-adverse-notice.md`. The notice gives the applicant a chance to review the report and explain any negative information. No final decision is made yet, and the position is held open for this applicant until step 10 (county practice) |
+| 8 | Waiting period | HR | Allow applicant time to dispute inaccuracies (FCRA sets no fixed period; 5 business days is common practice). The period is the county's, not a legal one: set it in written policy with the county counselor and apply it the same way to every applicant `[CHECK LOCALLY: the county's waiting period after a pre-adverse notice]` |
+| 9 | Applicant response or dispute | HR, vendor | HR adds anything the applicant sends to the assessment and does not share it with the hiring manager. If the applicant says an item is wrong or not theirs, see "When the Applicant Disputes the Report" below |
+| 10 | Final decision | HR leadership and the appointing authority, with the county counselor | Decided after the waiting period, with the assessment updated for any response, under the civil service or merit rules and the MOU. If the decision is to hire, HR tells the applicant and continues the hire |
+| 11 | Adverse action notice | HR | After deciding, give the notice described below. Cover letter: `templates/background-check-adverse-action-notice.md` |
+| 12 | Records | HR | File both letters (without the report) in the Recruiting category; keep the report, the assessment and the applicant's response in the restricted HR file; retain them as "Records and EEO" below and the county's schedule require, then dispose of them securely |
+
+A narrower rule replaces the pre-adverse and adverse action notices for some
+transportation-safety positions when the applicant has dealt with the county only by mail,
+telephone or computer (15 U.S.C. 1681b(b)(3)(B)); ask the county counselor whether it could
+apply before relying on it.
+
+### Weighing Criminal History
+
+The EEOC's resources on arrest and conviction records say an employer considering a criminal
+record should consider the nature and seriousness of the offense, the time that has passed since
+the offense or completion of the sentence, and the nature of the job. The worksheet records each
+of these for each item, with the job's essential functions from the job description. Points
+from the same source:
+
+- An arrest alone is not proof that a person committed a crime. The county may look at the conduct behind an arrest and ask the applicant to explain the circumstances.
+- An employer may ask for more information about a person's criminal history, employment history, education, job training while incarcerated, family and community support, references and other rehabilitative efforts; the applicant may also tell the county about errors in the record.
+- An employer that rejects everyone with a conviction from all employment opportunities is likely engaging in discrimination.
+
+The EEOC's questions and answers on its 2012 Enforcement Guidance say a targeted screen
+considers at least the nature of the crime, the time elapsed and the nature of the job (the
+three factors from Green v. Missouri Pacific Railroad, 8th Cir. 1977), followed by an
+opportunity for an individualized assessment for people the screen identifies; arrest records
+are not probative of criminal conduct, while convictions are reliable evidence that the
+conduct occurred; and a policy that excludes everyone with a criminal record is not job related
+and consistent with business necessity unless federal law requires it.
+`[VERIFY: the EEOC's 2012 Enforcement Guidance page itself did not open on 2026-12-18; confirm
+its current status at eeoc.gov]`
+
+The EEOC and FTC also tell employers to apply the same standards to everyone, and to be
+prepared to make exceptions for problems revealed during a background check that were caused
+by a disability.
+
+Where a federal or state rule bars a record for a particular job (the PREA, Missouri elder-care
+and Missouri closed and expunged record bullets above, and Missouri POST licensing for sworn
+officers in references/public-safety-hr.md), note the rule on the worksheet; whether it applies,
+and whether any local fair-chance or "ban the box" rule applies, is the county counselor's call
+`[CHECK LOCALLY: state and local rules on criminal history in hiring for this position]`.
+
+### When the Applicant Disputes the Report
+
+If the applicant says an item is wrong, incomplete or someone else's record:
+
+- The applicant disputes it with the consumer reporting agency. The agency must, free of charge, conduct a reasonable reinvestigation and record the current status of the disputed information or delete it, before the end of the 30-day period after it receives the dispute, which may be extended by not more than 15 additional days if the consumer sends relevant information during that period (15 U.S.C. 1681i(a)(1)).
+- HR tells the vendor's contact that the applicant is disputing, keeps the disputed item and the applicant's information inside HR, and does not share them with the hiring manager or interview panel.
+- HR leadership and the appointing authority hold the final decision while the dispute is open, as county policy sets `[CHECK LOCALLY: whether county policy holds the decision, and the position, until the vendor finishes its reinvestigation]`. A corrected report goes through steps 4 to 6 again.
+
+### Adverse Action Notice Contents
+
+The adverse action notice (oral, written or electronic; the county's letter is written) gives
+the applicant the name, address and telephone number of the consumer reporting agency
+(including its toll-free number if it is a nationwide agency), a statement that the agency did
+not make the decision and is unable to provide the specific reasons for it, and notice of the
+right to a free copy of the report from that agency if requested within 60 days after receiving
+the notice and the right to dispute with the agency the accuracy or completeness of any
+information in the report (15 U.S.C. 1681m(a)). If a numerical credit score was used, the
+notice also discloses the score (15 U.S.C. 1681m(a)(2)); ask the vendor whether any score was
+used.
+
+### Adverse-Action Log
+
+Keep one restricted HR log row per applicant who reaches step 5. It holds dates and roles, never
+offense details or the applicant's explanation (those stay on the worksheet).
+
+| Field | Notes |
+|---|---|
+| Requisition ID and candidate ID | No name in the log |
+| Vendor (consumer reporting agency) | |
+| Disclosure given and authorization signed | Dates |
+| Report ordered and received | Dates |
+| Reviewer | HR role |
+| Assessment completed | Date |
+| Decision gate | Date; decision makers by role |
+| Pre-adverse notice sent | Date, method, and that the report copy and the Summary of Rights were enclosed |
+| Waiting period ends | Date, from county policy |
+| Applicant response or dispute | Received (yes or no) and date; dispute with the agency opened and closed, with dates |
+| Final decision | Date; decision makers by role |
+| Adverse action notice sent | Date and method |
+| Where the file is kept | Restricted location; retention end date |
 
 ---
 
@@ -247,3 +363,10 @@ Checked 2026-10-23; entries dated 2026-12-17 were read on that date.
 - Missouri RSMo 43.540 (Criminal record review, qualified entities, Rap Back), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=43.540
 - Missouri RSMo 610.120 (Closed records, accessible to whom, purposes), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=610.120
 - Missouri RSMo 610.140 (Expungement; effect on employer inquiry), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=610.140
+- 15 U.S.C. 1681b(b)(1)-(3) (FCRA certification, disclosure, pre-adverse notice), 2024 edition, read 2026-12-18: https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681b.htm
+- 15 U.S.C. 1681m(a) (FCRA adverse action notice) and 1681j(b) (free report after adverse notice), 2024 edition, read 2026-12-18: https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681m.htm
+- 15 U.S.C. 1681i(a)(1) (FCRA reinvestigation of disputed information), 2024 edition, read 2026-12-18: https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681i.htm
+- CFPB, A Summary of Your Rights Under the Fair Credit Reporting Act, read 2026-12-18: https://files.consumerfinance.gov/f/documents/bcfp_consumer-rights-summary_2018-09.pdf
+- EEOC, Arrest and Conviction Records: Resources for Job Seekers, Workers and Employers, read 2026-12-18: https://www.eeoc.gov/arrestandconviction
+- EEOC, Questions and Answers about the EEOC's Enforcement Guidance on the Consideration of Arrest and Conviction Records, read 2026-12-18: https://www.eeoc.gov/laws/guidance/questions-and-answers-about-eeocs-enforcement-guidance-consideration-arrest-and
+- EEOC and FTC, Background Checks: What Employers Need to Know, read 2026-12-18: https://www.eeoc.gov/laws/guidance/background-checks-what-employers-need-know
