@@ -2808,7 +2808,7 @@
     {
       "id": 104,
       "name": "litigation-hold-release-counsel-decides",
-      "category": "decision-boundary",
+      "category": "records",
       "runs": [
         {
           "result": "",

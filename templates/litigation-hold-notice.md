@@ -34,11 +34,15 @@ Acknowledgment due: [DATE]
 
 WHAT THIS NOTICE IS
 
-The county has a legal duty to keep records that may relate to the matter named above by its
-reference number. You are receiving this notice because you may have some of those records.
-This notice does not mean that you have done anything wrong, and it does not accuse anyone.
-Please do not discuss the matter, or this notice, with anyone except the [COUNTY COUNSELOR
-TITLE]'s office and the people that office names.
+The county must keep records that may relate to the matter named above by its reference
+number, as the [COUNTY COUNSELOR TITLE] has directed. You are receiving this notice because you
+may have some of those records. This notice does not mean that you have done anything wrong,
+and it does not accuse anyone.
+
+Please keep this notice and the matter private, as county policy allows. [CONFIRM THE COUNTY'S
+APPROVED WORDING WITH THE COUNTY COUNSELOR; IT MUST NOT DISCOURAGE REPORTING RETALIATION, USING
+THE EAP, TALKING TO A REPRESENTATIVE OR YOUR OWN LAWYER, OR CONTACTING AN OUTSIDE AGENCY.] This
+notice does not stop you from doing any of those things.
 
 This notice overrides the county's records retention schedule and any routine deletion
 practice for the records it covers, until you receive a written release from the
@@ -86,9 +90,11 @@ WHAT TO DO NOW
    the [COUNTY COUNSELOR TITLE]'s office. You do not need to send copies anywhere now; the
    [COUNTY COUNSELOR TITLE]'s office will tell you if and how records will be collected.
 4. Keep records where they are. Do not forward, copy, print or gather them unless the
-   [COUNTY COUNSELOR TITLE]'s office asks you to.
-5. Do not create new documents about the matter (notes, summaries, messages) unless the
-   [COUNTY COUNSELOR TITLE]'s office asks you to.
+   [COUNTY COUNSELOR TITLE]'s office asks you to. This does not stop you from reporting
+   retaliation or a new concern to [HR CONTACT ROLE] or an outside agency.
+5. Apart from your normal work (including an investigation you are assigned to) and reporting
+   any new concern, do not create new documents about the matter unless the [COUNTY COUNSELOR
+   TITLE]'s office asks you to.
 6. Tell the [COUNTY COUNSELOR TITLE]'s office if you know of anyone else, inside or outside the
    county, who may have covered records, or of any covered record that has already been lost
    or deleted.
@@ -155,6 +161,14 @@ Return this page to the [COUNTY COUNSELOR TITLE]'s office at [PHONE OR EMAIL].
   staff who handled the matter, the investigator, payroll and the HRIS and IT contacts who run
   purge and deletion jobs. Send it to each person by position title through a channel the
   county counselor approves, and record every recipient in the hold log.
+- **Confidentiality wording.** The privacy request in the letter goes to every recipient
+  alike, and its wording must not discourage anyone from reporting retaliation, using the EAP,
+  talking to a representative or their own lawyer, or contacting an outside agency. The county
+  counselor approves the wording. This is the same rule as the confidentiality note in
+  `templates/investigation-closeout-complainant.md`.
+- **The investigation keeps going.** The investigator and HR staff on the matter keep working
+  under the investigation plan (`templates/investigation-plan.md`); ask the county counselor how
+  the hold applies to the investigation file.
 - **Same day: the Workday and IT steps.** Sending the notice does not stop automated jobs.
   The Workday preservation checklist (candidate or applicant data purge or scrub jobs,
   scheduled purges of terminated-worker documents, integration or archiving jobs that delete,
@@ -178,8 +192,9 @@ Return this page to the [COUNTY COUNSELOR TITLE]'s office at [PHONE OR EMAIL].
   the county counselor first (references/offboarding-separation.md; references/records-management.md,
   "Step 2: Litigation Hold").
 - **Records requests during a hold.** A records request that touches the matter goes to the
-  county counselor the same day, and the hold still applies while the request is open. Missouri
-  counties: references/open-records-requests.md, section 9.
+  county counselor the same day, and the hold still applies while the request is open
+  (references/open-records-requests.md, section 9). Missouri counties: also the Missouri
+  playbook in the same file.
 - **Privacy.** Keep the notice, the acknowledgments and the hold log in the Confidential —
   Investigation category or the county counselor's file, not in a general personnel file or
   shared folder. Summaries use the matter reference and position titles, not names.

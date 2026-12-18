@@ -324,10 +324,10 @@ items.csv is sorted in this order.
 
 **Litigation hold notice — Notes for HR**
 
-- `Q-d96a860f02` [templates/litigation-hold-notice.md:143](../templates/litigation-hold-notice.md#L143) — Who decides. The county counselor decides whether a hold is needed, what it covers, who receives it and when it ends.
-- `Q-c5d6e38571` [templates/litigation-hold-notice.md:152](../templates/litigation-hold-notice.md#L152) — The "Subjects" line describes topics, positions, processes and dates, not people; the county counselor decides how specific it needs to be.
-- `Q-2e663cbe73` [templates/litigation-hold-notice.md:167](../templates/litigation-hold-notice.md#L167) — Whether and how those messages are collected is the county counselor's decision.
-- `Q-9cb95d5114` [templates/litigation-hold-notice.md:174](../templates/litigation-hold-notice.md#L174) — New and departing custodians. When someone new is identified, or a new person takes over a recipient's position, ask the county counselor whether to send the notice and log it.
+- `Q-d96a860f02` [templates/litigation-hold-notice.md:149](../templates/litigation-hold-notice.md#L149) — Who decides. The county counselor decides whether a hold is needed, what it covers, who receives it and when it ends.
+- `Q-c5d6e38571` [templates/litigation-hold-notice.md:158](../templates/litigation-hold-notice.md#L158) — The "Subjects" line describes topics, positions, processes and dates, not people; the county counselor decides how specific it needs to be.
+- `Q-2e663cbe73` [templates/litigation-hold-notice.md:181](../templates/litigation-hold-notice.md#L181) — Whether and how those messages are collected is the county counselor's decision.
+- `Q-9cb95d5114` [templates/litigation-hold-notice.md:188](../templates/litigation-hold-notice.md#L188) — New and departing custodians. When someone new is identified, or a new person takes over a recipient's position, ask the county counselor whether to send the notice and log it.
 
 **Litigation hold release notice — Notes for HR**
 
@@ -677,9 +677,9 @@ items.csv is sorted in this order.
 
 **Litigation hold notice — Notes for HR**
 
-- `L-9520add434` [templates/litigation-hold-notice.md:151](../templates/litigation-hold-notice.md#L151) — the county counselor's matter-numbering convention, if any, and who assigns it.
-- `L-6be23b3020` [templates/litigation-hold-notice.md:163](../templates/litigation-hold-notice.md#L163) — the purge, scrub, archiving and integration jobs in your tenant, and who can pause them.
-- `L-c946bb0646` [templates/litigation-hold-notice.md:172](../templates/litigation-hold-notice.md#L172) — the reminder schedule the county counselor wants, and who sends the reminders.
+- `L-9520add434` [templates/litigation-hold-notice.md:157](../templates/litigation-hold-notice.md#L157) — the county counselor's matter-numbering convention, if any, and who assigns it.
+- `L-6be23b3020` [templates/litigation-hold-notice.md:177](../templates/litigation-hold-notice.md#L177) — the purge, scrub, archiving and integration jobs in your tenant, and who can pause them.
+- `L-c946bb0646` [templates/litigation-hold-notice.md:186](../templates/litigation-hold-notice.md#L186) — the reminder schedule the county counselor wants, and who sends the reminders.
 
 **Litigation hold release notice — Notes for HR**
 

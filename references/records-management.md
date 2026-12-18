@@ -457,7 +457,7 @@ counselor's file. Use the matter reference and position titles, not names, in an
 - **Departing custodians.** Before a recipient leaves, moves to another position or goes on
   extended leave, tell the county counselor and preserve their mailbox, drives, county phone and
   Workday documents before any account is disabled or deleted (references/offboarding-separation.md,
-  the access removal steps). Departing custodians are the most common way held records are lost.
+  the access removal steps).
 - **Personal devices.** The notice asks recipients to keep county-business texts and messages on
   personal phones and accounts and not to delete them. HR does not take, search or copy anyone's
   personal device or account; whether and how those messages are collected is the county
@@ -536,7 +536,7 @@ Workday maintains a complete transaction history that is valuable in audits and 
 | Documents uploaded with correct security category | 100% (spot check quarterly) | Workday document audit |
 | Records retention schedule reviewed | Annually | HR admin log |
 | Response to EEOC charge within deadline | 100% | HR/Legal log |
-| Litigation hold compliance: acknowledgments received ÷ recipients for each open hold, with reminders and any release date recorded | 100% when issued | Legal hold log ("Hold log" in the Audit Response Playbook, Step 2) |
+| Litigation hold compliance: acknowledgments received ÷ recipients for each open hold, with reminders and any release date recorded | 100% by the acknowledgment due date | Legal hold log ("Hold log" in the Audit Response Playbook, Step 2) |
 | Personnel file completeness (required documents present) | >98% | Annual file audit |
 
 ---

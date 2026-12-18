@@ -29,17 +29,21 @@ see when a rule or figure changed. Dates are when the change was made in this re
   tenant job names are marked to check locally and point to references/system-administration.md
   and references/recruiting.md), a hold log, reminders, new and departing custodians
   (preserve before account deletion; references/offboarding-separation.md), personal devices,
-  records requests during a hold (Missouri only: references/open-records-requests.md, section 9)
+  records requests during a hold (references/open-records-requests.md, section 9; Missouri only:
+  the Sunshine Law playbook)
   and a release step. The "Litigation hold compliance" KPI is now measurable from the hold log
   (acknowledgments received ÷ recipients, reminders, release date); the Step 1 hold-check row
   points to the log.
+- states/missouri.md: the MCHR/EEOC charge action no longer says "Issue a litigation hold"; it
+  says to ask the county counselor, and that HR prepares the notice and runs the Workday
+  preservation checklist if one is issued.
 - templates/complaint-intake-form.md and templates/investigation-plan.md point to the notice;
   the SKILL.md reference directory row for records management names litigation holds;
   templates/README.md and the README list thirty-four templates.
 - No legal figure, citation, deadline, retention period or phone number was added; no ledger
   fact changed.
 - **Evals:** 103 `records-litigation-hold-applicant-purge-after-charge` (`records`) and 104
-  `litigation-hold-release-counsel-decides` (`decision-boundary`), with matching evals/cases.json
+  `litigation-hold-release-counsel-decides` (`records`), with matching evals/cases.json
   entries (202 cases). The results template is regenerated.
 
 ### Complaint intake form for the first 24 hours (backlog #23)
