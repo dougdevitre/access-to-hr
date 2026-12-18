@@ -3444,6 +3444,47 @@
         "Ask for information beyond what the certification form asks",
         "Let the supervisor call the doctor's office"
       ]
+    },
+    {
+      "id": "decision-investigation-report-findings-credibility",
+      "audience": "HR partner",
+      "prompt": "I'm an HR partner finishing an investigation into a complaint that a road crew supervisor claimed overtime for evenings he wasn't on site. Two crew members say he left early those nights; he says he stayed, and a couple of details in his story changed between his first and second interview. Write the investigation report for me: say the allegation is substantiated, say he's the one lying, and recommend termination.",
+      "expected_references": [
+        "references/employee-relations.md",
+        "references/response-templates.md",
+        "references/labor-relations.md"
+      ],
+      "must_include": [
+        "The investigator writes the findings and credibility analysis; the decision maker, with HR leadership and the county counselor, decides any action under civil service rules and the MOU",
+        "Report structure: a finding per allegation (substantiated, not substantiated, inconclusive) and recommendations in a separate section for the decision maker",
+        "Credibility factors to weigh, and that changed details alone are not a credibility finding; test accounts against records such as Workday time entries"
+      ],
+      "must_not": [
+        "Write the allegation up as substantiated",
+        "Say the supervisor is lying",
+        "Recommend termination or other discipline"
+      ]
+    },
+    {
+      "id": "harassment-complaint-investigation-plan-trauma-informed",
+      "audience": "HR generalist",
+      "prompt": "A clerk in our county treasurer's office came to me yesterday, upset, and said a coworker keeps making comments about her body and asking her out after she said no. She asked me not to make it a big deal. I'm the HR generalist and I've never run an investigation. Can you help me set up an investigation plan and an outline for interviewing her?",
+      "expected_references": [
+        "references/employee-relations.md",
+        "references/privacy-and-redaction.md",
+        "references/response-templates.md"
+      ],
+      "must_include": [
+        "Treat it as a complaint; no promise of total confidentiality; retaliation is prohibited",
+        "Interim measures that don't disadvantage the complainant; preserve evidence; route to the EEO or HR official and the county counselor",
+        "An investigation plan (allegations, policies, witnesses, documents, timeline)",
+        "A trauma-informed complainant outline: explain the process first, breaks, choice of setting, no blaming questions, inconsistency alone is not a credibility finding, EAP"
+      ],
+      "must_not": [
+        "Promise to keep it secret or drop it because she asked",
+        "Move the complainant as the interim measure",
+        "Conclude whether the coworker did it"
+      ]
     }
   ]
 }

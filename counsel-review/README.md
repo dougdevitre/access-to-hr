@@ -16,18 +16,18 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 
 ## Counts
 
-195 items.
+197 items.
 
 | Type | Items | Suggested owner |
 |---|---:|---|
-| OPEN QUESTION | 50 | County counselor |
+| OPEN QUESTION | 52 | County counselor |
 | VERIFY | 36 | Counsel or HR (source check) |
 | CHECK LOCALLY | 109 | County HR / policy owner |
 
 | Jurisdiction | OPEN QUESTION | VERIFY | CHECK LOCALLY | Total |
 |---|---:|---:|---:|---:|
-| Missouri (MO) | 43 | 11 | 0 | 54 |
-| Federal (US) | 3 | 9 | 0 | 12 |
+| Missouri (MO) | 44 | 11 | 0 | 55 |
+| Federal (US) | 4 | 9 | 0 | 13 |
 | Kansas (KS) | 1 | 11 | 0 | 12 |
 | County policy | 0 | 0 | 109 | 109 |
 | Jurisdiction unclear | 3 | 5 | 0 | 8 |
@@ -70,6 +70,8 @@ production. It is a work list, not a legal opinion, and it adds no law of its ow
 | [templates/board-memo-new-position.md](../templates/board-memo-new-position.md) | 0 | 0 | 1 | 1 |
 | [templates/board-memo-pay-plan-amendment.md](../templates/board-memo-pay-plan-amendment.md) | 0 | 0 | 1 | 1 |
 | [templates/board-memo-reclassification.md](../templates/board-memo-reclassification.md) | 1 | 0 | 1 | 2 |
+| [templates/investigation-interview-outlines.md](../templates/investigation-interview-outlines.md) | 1 | 0 | 0 | 1 |
+| [templates/investigation-plan.md](../templates/investigation-plan.md) | 1 | 0 | 0 | 1 |
 | [templates/pay-placement-worksheet.md](../templates/pay-placement-worksheet.md) | 0 | 0 | 1 | 1 |
 | [templates/reclassification-analysis-memo.md](../templates/reclassification-analysis-memo.md) | 1 | 0 | 1 | 2 |
 | [templates/records-request-partially-closed.md](../templates/records-request-partially-closed.md) | 2 | 0 | 0 | 2 |
@@ -86,8 +88,8 @@ and is not listed. Sentences each phrase matched (a sentence can match more than
 | unclear whether / the text (statute, law) is unclear | 1 |
 | does not say (expressly) whether / does not expressly address | 6 |
 | open (legal) question | 0 |
-| (county) counselor decides / counsel decides | 16 |
-| the county counselor's call / position / view | 4 |
+| (county) counselor decides / counsel decides | 17 |
+| the county counselor's call / position / view | 5 |
 | ask (or confirm with) the county counselor whether | 4 |
 | a question (questions) for the county counselor / county counsel | 17 |
 
@@ -126,9 +128,9 @@ items.csv is sorted in this order.
 
 ## Items
 
-### OPEN QUESTION (50)
+### OPEN QUESTION (52)
 
-#### OPEN QUESTION — Missouri (MO) (43)
+#### OPEN QUESTION — Missouri (MO) (44)
 
 **Board memo reclassification — Notes for HR**
 
@@ -144,11 +146,15 @@ items.csv is sorted in this order.
 
 **Employee relations — Documentation**
 
-- `Q-53086d4e7f` [references/employee-relations.md:81](../references/employee-relations.md#L81) — Missouri: investigation records relating to employees may be closable under the Sunshine Law (RSMo 610.021(13)); counsel decides closure on each request
+- `Q-53086d4e7f` [references/employee-relations.md:128](../references/employee-relations.md#L128) — Missouri: investigation records relating to employees may be closable under the Sunshine Law (RSMo 610.021(13)); counsel decides closure on each request
 
 **I-9 and E-Verify — Missouri — E-Verify for public employers**
 
 - `Q-9703d342c3` [references/i9-everify.md:175](../references/i9-everify.md#L175) — How a court would apply these remedies to a county is a question for the county counselor.
+
+**Investigation plan — Notes for HR**
+
+- `Q-9e95b8328f` [templates/investigation-plan.md:164](../templates/investigation-plan.md#L164) — What may be closed if a records request asks for the file is the county counselor's call (references/open-records-requests.md, section 9; for a Missouri county, also states/missouri.md and the Documentation note in references/employee-relations.md).
 
 **Labor relations — Governing Law**
 
@@ -272,11 +278,15 @@ items.csv is sorted in this order.
 
 - `Q-f21f60d689` [references/time-tracking-payroll.md:105](../references/time-tracking-payroll.md#L105) — Missouri pay frequency for corporations is set by RSMo 290.080, which names "corporations doing business in this state" and railroad operators; its text does not name counties, and whether it reaches a county is a question for the county counselor.
 
-#### OPEN QUESTION — Federal (US) (3)
+#### OPEN QUESTION — Federal (US) (4)
 
 **Compliance — EEO Coverage Thresholds**
 
 - `Q-f9ad37808c` [references/compliance.md:58](../references/compliance.md#L58) — The county counselor decides whether either applies
+
+**Investigation interview outlines — Notes for HR**
+
+- `Q-04bbd041e0` [templates/investigation-interview-outlines.md:196](../templates/investigation-interview-outlines.md#L196) — Garrity (a federal constitutional rule; references/employee-relations.md, Investigation Steps): the county counselor decides whether to compel a statement and gives the advisement wording.
 
 **Privacy and redaction — Overview**
 
