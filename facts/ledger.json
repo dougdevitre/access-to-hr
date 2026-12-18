@@ -4184,7 +4184,7 @@
         "names, positions, salaries and lengths of service are open records"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.021",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/benefits.md",
         "references/compensation.md",
@@ -4196,7 +4196,8 @@
         "references/response-templates.md",
         "references/system-administration.md",
         "references/records-management.md",
-        "references/public-safety-hr.md"
+        "references/public-safety-hr.md",
+        "references/hr-budget-finance.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -4226,10 +4227,11 @@
         "RSMo 610.021(3)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.021",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
         "references/missouri-specific.md",
-        "references/open-records-requests.md"
+        "references/open-records-requests.md",
+        "references/hr-budget-finance.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -5477,9 +5479,10 @@
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.011",
       "verification_note": "Verbatim, RSMo 610.011.1 (effective 28 Aug 2004): \"It is the public policy of this state that meetings, records, votes, actions, and deliberations of public governmental bodies be open to the public unless otherwise provided by law. Sections 610.010 to 610.200 shall be liberally construed and their exceptions strictly construed to promote this public policy.\"",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "files": [
-        "references/open-records-requests.md"
+        "references/open-records-requests.md",
+        "references/hr-budget-finance.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
@@ -7705,6 +7708,113 @@
       "verified_on": "2026-12-17",
       "files": [
         "references/i9-everify.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "fica-employer-social-security-medicare",
+      "claim": "The employer share of FICA is Social Security tax of 6.2% of wages (up to the annual Social Security wage base) and Medicare tax of 1.45% of wages, for employment covered by Social Security and Medicare.",
+      "value": "employer Social Security tax of 6.2% (up to the annual wage base) and employer Medicare tax of 1.45% of wages",
+      "match": [
+        "employer Social Security tax of 6.2% (up to the annual wage base) and employer Medicare tax of 1.45% of wages"
+      ],
+      "source": "https://www.irs.gov/taxtopics/tc751",
+      "verification_note": "Verbatim, IRS Topic No. 751, read 2026-12-18: \"The current tax rate for Social Security is 6.2% for the employer and 6.2% for the employee, or 12.4% total. The current rate for Medicare is 1.45% for the employer and 1.45% for the employee, or 2.9% total. Refer to Publication 15 (Circular E), Employer's Tax Guide for more information.\" Same page, under \"Wage base limits\": \"Only the Social Security tax has a wage base limit.\" and \"There's no wage base limit for Medicare tax. All covered wages are subject to Medicare tax.\" The page also gives the dollar wage base for the year; the skill does not state that figure. Whether a county position is covered depends on the county's Section 218 agreement or mandatory coverage, which the skill leaves to [CHECK LOCALLY].",
+      "verified_on": "2026-12-18",
+      "files": [
+        "templates/board-memo-new-position.md",
+        "templates/board-memo-reclassification.md",
+        "templates/board-memo-new-classification.md",
+        "templates/board-memo-pay-plan-amendment.md",
+        "references/hr-budget-finance.md"
+      ],
+      "recheck_on": "2027-11-15",
+      "cycle": "irs-annual"
+    },
+    {
+      "id": "mo-county-budget-revise-50-610",
+      "claim": "Missouri: after the budget hearings the county commission may revise, alter, increase or decrease budget items, eliminate items or add new items; if it raises a fund's total proposed expenditures above estimated income it must provide the additional income so the budget as adopted provides revenue at least equal to expenditures for each fund (RSMo 50.610).",
+      "value": "RSMo 50.610",
+      "match": [
+        "RSMo 50.610",
+        "\"revenue at least equal to expenditures for each fund\""
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=50.610",
+      "verification_note": "Verbatim, RSMo 50.610 (effective 28 Aug 1965), read 2026-12-18: \"After the budget hearings, the county commission may revise, alter, increase or decrease the items contained in the budget and may eliminate any item or add new items. If it increases the total proposed expenditures from any fund so that the total proposed expenditures exceed the total estimated income, it shall also make provision for the necessary additional income so that the budget as adopted shall provide revenue at least equal to expenditures for each fund.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/hr-budget-finance.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-county-budget-amend-50-622",
+      "claim": "Missouri: any county may amend its annual budget during a fiscal year in which it receives additional funds whose amount or source (including federal or state grants or private donations) could not be estimated when the budget was adopted, following the same procedures as for adopting the annual budget under RSMo 50.525 to 50.745 (RSMo 50.622.1); no charter county is restricted from amending its budget under its charter (RSMo 50.622.6).",
+      "value": "RSMo 50.622.1",
+      "match": [
+        "RSMo 50.622.1",
+        "\"Any county may amend the annual budget during any fiscal year in which the county receives additional funds, and such amount or source, including, but not limited to, federal or state grants or private donations, could not be estimated when the budget was adopted\"",
+        "RSMo 50.525 to 50.745, \"The County Budget Law\"",
+        "a charter county may amend its budget under its charter (RSMo 50.622.6)"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=50.622",
+      "verification_note": "Verbatim, RSMo 50.622 (effective 28 Aug 2017), read 2026-12-18: \"1. Any county may amend the annual budget during any fiscal year in which the county receives additional funds, and such amount or source, including, but not limited to, federal or state grants or private donations, could not be estimated when the budget was adopted. The county shall follow the same procedures as required in sections 50.525 to 50.745 for adoption of the annual budget to amend its budget during a fiscal year.\" and \"6. Notwithstanding the provisions of this section, no charter county shall be restricted from amending its budget under and pursuant to the terms of its charter.\" Subsections 2, 3 and 4 (budget decreases) expire July 1, 2027 and are not cited. RSMo 50.525: \"Sections 50.525 to 50.745 may be cited as 'The County Budget Law'.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/hr-budget-finance.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-county-budget-hearing-50-600",
+      "claim": "Missouri: the county commission holds at least one public hearing on the proposed budget before final action; at least five days' notice of the hearing must be given, and the hearing may not be held within ten days after the budget document is made available to the public (RSMo 50.600).",
+      "value": "RSMo 50.600",
+      "match": [
+        "RSMo 50.600",
+        "\"At least five days' notice of the hearing shall be given and the hearing shall not be held within ten days after the budget document is made available to the public\""
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=50.600",
+      "verification_note": "Verbatim, RSMo 50.600 (effective 28 Aug 1959), read 2026-12-18: \"The budget document shall be presented to the county commission in typewritten or in printed form. Copies shall be available for public distribution. The county commission shall hold at least one public hearing on the proposed budget before final action is taken. At least five days' notice of the hearing shall be given and the hearing shall not be held within ten days after the budget document is made available to the public.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/hr-budget-finance.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "mo-county-budget-transfer-50-630",
+      "claim": "Missouri: the county commission may transfer an unencumbered appropriation balance within the same fund from one spending agency to another only on the budget officer's recommendation and only during the last two months of the fiscal year, except that transfers from the emergency fund may be made at any time (RSMo 50.630).",
+      "value": "RSMo 50.630",
+      "match": [
+        "RSMo 50.630",
+        "\"only on the recommendation of the budget officer and only during the last two months of the fiscal year\""
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=50.630",
+      "verification_note": "Verbatim, RSMo 50.630 (effective 28 Aug 1959), read 2026-12-18: \"The county commission may authorize the transfer within the same fund of any unencumbered appropriation balance or any portion thereof from one spending agency under its jurisdiction to another; but this action shall be taken only on the recommendation of the budget officer and only during the last two months of the fiscal year, except that transfers from the emergency fund may be made at any time in the manner herein provided.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/hr-budget-finance.md"
+      ],
+      "recheck_on": "2027-09-15",
+      "cycle": "mo-session"
+    },
+    {
+      "id": "sunshine-610-020-meeting-notice-24-hours",
+      "claim": "Missouri: a public governmental body gives notice of the time, date and place of each meeting and its tentative agenda at least 24 hours, exclusive of weekends and holidays when the facility is closed, before the meeting, unless for good cause such notice is impossible or impractical (RSMo 610.020.1 and .2).",
+      "value": "RSMo 610.020",
+      "match": [
+        "RSMo 610.020",
+        "given at least 24 hours, exclusive of weekends and holidays when the facility is closed, before the meeting"
+      ],
+      "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.020",
+      "verification_note": "Verbatim, RSMo 610.020 (effective 28 Aug 2004), read 2026-12-18: \"1. All public governmental bodies shall give notice of the time, date, and place of each meeting, and its tentative agenda, in a manner reasonably calculated to advise the public of the matters to be considered ...\" and \"2. Notice conforming with all of the requirements of subsection 1 of this section shall be given at least twenty-four hours, exclusive of weekends and holidays when the facility is closed, prior to the commencement of any meeting of a governmental body unless for good cause such notice is impossible or impractical, in which case as much notice as is reasonably possible shall be given.\"",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/hr-budget-finance.md"
       ],
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"

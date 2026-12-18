@@ -76,12 +76,26 @@ Then a `## Letter` section holding the letter in a fenced block whose info strin
 | `templates/records-request-cost-estimate.md` | routine | Yes |
 | `templates/records-request-fulfilled.md` | routine | Yes |
 | `templates/records-request-partially-closed.md` | routine | Yes |
+| `templates/board-memo-new-position.md` | routine | No |
+| `templates/board-memo-reclassification.md` | routine | No |
+| `templates/board-memo-new-classification.md` | routine | No |
+| `templates/board-memo-pay-plan-amendment.md` | routine | No |
 
 The five Missouri records-request letters (the acknowledgment and the four `records-request-*`
 letters) follow the workflow in `references/open-records-requests.md`. The partially-closed
 letter carries the counsel-review line even though it is routine: it reports a closure that only
 the custodian of records and the county counselor may decide, and it cites the provision they
 selected as a placeholder.
+
+The four `board-memo-*` templates are agenda memos to the governing body for position and pay
+actions: a new position, a reclassification, a new classification and a pay plan amendment.
+They use the same header and banner; the `letter` block holds the memo. Each memo's cost table
+uses the fields in references/hr-budget-finance.md, "Costing Changes for the Board", with
+first-year (prorated) and annual cost by line, and every rate is a placeholder except the
+employer Social Security and Medicare rates, which are ledgered. Each ends with the placeholder
+"[MOTION LANGUAGE — CONFIRM FORMAT WITH THE COUNTY CLERK/COUNSELOR]": a memo asks for an
+action, never adopts an ordinance and never promises approval. They are state-neutral; Missouri
+budget-law and open-meeting notes are in the Missouri section of references/hr-budget-finance.md.
 
 Discipline templates (warnings, suspensions, pre-disciplinary notices) are not in the starter
 set. They depend heavily on civil service rules and MOUs and need counsel review before they

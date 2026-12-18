@@ -71,7 +71,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Employee relations, investigations, ADA | references/employee-relations.md |
 | DEI, pay equity analysis, EEO-4 | references/dei-pay-equity.md |
 | Change management and Workday adoption | references/change-management-adoption.md |
-| HR budget, turnover cost, Finance | references/hr-budget-finance.md |
+| HR budget, turnover cost, Finance, board memo costing | references/hr-budget-finance.md |
 | Workday system administration, security | references/system-administration.md |
 | Workday optimization and quick wins | references/implementation-optimization.md |
 | Public safety HR (law enforcement, fire) | references/public-safety-hr.md |
@@ -88,7 +88,7 @@ Load the relevant file(s) before responding. Multiple files may apply to complex
 | Missouri-specific law and rules | references/missouri-specific.md |
 | Kansas-specific law and rules | references/kansas-specific.md |
 | Response format templates | references/response-templates.md |
-| Letter and notice templates (drafts for HR or counsel review) | templates/README.md and the files in templates/ |
+| Letter, notice and board agenda memo templates (drafts for HR or counsel review) | templates/README.md and the files in templates/ |
 | Privacy, redaction, safe sharing of Workday data | references/privacy-and-redaction.md |
 
 ---
