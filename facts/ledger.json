@@ -603,7 +603,8 @@
       "claim": "Non-exempt employees must be paid overtime at 1.5 times the regular rate for hours over 40 in a workweek, unless a 7(k) work period applies. [Corrected 2026-12-17: 1.5× regular rate (cash, or comp time at 1.5 hours per overtime hour under FLSA 7(o) for public employers; caps of 240 hours, or 480 for public safety, emergency response and seasonal employees) for hours over 40 in a workweek, unless a 7(k) (fire/law enforcement) or 7(j) (hospital/residential care 8-and-80) work period applies]",
       "value": "Overtime for non-exempt workers: 1.5× regular rate for hours over 40 in a workweek (cash, or comp time at 1.5 hours per overtime hour under FLSA 7(o) for public employers; caps of 240 hours, or 480 for public safety, emergency response and seasonal employees), unless a 7(k) (fire/law enforcement) or 7(j) (hospital/residential care 8-and-80) work period applies",
       "match": [
-        "Overtime for non-exempt workers: 1.5× regular rate for hours over 40 in a workweek (cash, or comp time at 1.5 hours per overtime hour under FLSA 7(o) for public employers; caps of 240 hours, or 480 for public safety, emergency response and seasonal employees), unless a 7(k) (fire/law enforcement) or 7(j) (hospital/residential care 8-and-80) work period applies"
+        "Overtime for non-exempt workers: 1.5× regular rate for hours over 40 in a workweek (cash, or comp time at 1.5 hours per overtime hour under FLSA 7(o) for public employers; caps of 240 hours, or 480 for public safety, emergency response and seasonal employees), unless a 7(k) (fire/law enforcement) or 7(j) (hospital/residential care 8-and-80) work period applies",
+        "work period applies (29 U.S.C. 207(a)(1), (j), (k), (o))"
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government",
       "verified_on": "2026-12-17",
@@ -611,7 +612,8 @@
         "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-03-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Checked 2026-12-18 on govinfo (U.S. Code 2024 edition, https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec207.htm): 207(a)(1): \"no employer shall employ any of his employees ... for a workweek longer than forty hours unless such employee receives compensation for his employment in excess of the hours above specified at a rate not less than one and one-half times the regular rate at which he is employed\"; 207(o)(3)(A): \"If the work of an employee for which compensatory time may be provided included work in a public safety activity, an emergency response activity, or a seasonal activity, the employee engaged in such work may accrue not more than 480 hours of compensatory time ... If such work was any other work, the employee engaged in such work may accrue not more than 240 hours\"."
     },
     {
       "id": "flsa-no-emergency-exception",
@@ -904,7 +906,8 @@
       "value": "Seasonal, temp, and intermittent workers are generally covered by FLSA",
       "match": [
         "Seasonal, temp, and intermittent workers are generally covered by FLSA",
-        "No general seasonal-worker exemption under FLSA (but section 13(a)(3) can exempt staff of seasonal amusement or recreational establishments, such as a county pool or park open 7 months or less a year)"
+        "No general seasonal-worker exemption under FLSA (but section 13(a)(3) can exempt staff of seasonal amusement or recreational establishments, such as a county pool or park open 7 months or less a year)",
+        "— 29 U.S.C. 213(a)(3) covers an \"amusement or recreational establishment, organized camp, or\n  religious or non-profit educational conference center\" that operates no more than seven months a\n  year or meets a receipts test"
       ],
       "source": "https://www.govinfo.gov/link/uscode/29/213?link-type=html",
       "verified_on": "2026-12-17",
@@ -912,14 +915,16 @@
         "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-03-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 U.S.C. 213(a)(3) checked 2026-12-18 (U.S. Code 2024 edition, govinfo: https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec213.htm): \"any employee employed by an establishment which is an amusement or recreational establishment, organized camp, or religious or non-profit educational conference center, if (A) it does not operate for more than seven months in any calendar year, or (B) during the preceding calendar year, its average receipts for any six months of such year were not more than 33 1/3 per centum of its average receipts for the other six months of such year\"."
     },
     {
       "id": "child-labor-14-15-hours",
-      "claim": "Under FLSA child labor rules, 14-15 year olds may work at most 8 hours/day and 40 hours/week when school is not in session.",
+      "claim": "Under FLSA child labor rules, 14-15 year olds may work at most 8 hours/day and 40 hours/week when school is not in session. When school is in session the limits are 3 hours a day and 18 hours a week, work must be outside school hours and between 7 a.m. and 7 p.m. (9 p.m. from June 1 through Labor Day) (29 CFR 570.35(a)).",
       "value": "Max 8 hrs/day; 40 hrs/week when school not in session",
       "match": [
-        "Max 8 hrs/day; 40 hrs/week when school not in session"
+        "Max 8 hrs/day; 40 hrs/week when school not in session",
+        "max 3 hrs/day and 18 hrs/week when school is in session; between 7 a.m. and 7 p.m. (9 p.m. from June 1 through Labor Day) (29 CFR 570.35(a))"
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture",
       "verified_on": "2026-12-17",
@@ -931,7 +936,8 @@
       "anchor_skip": [
         "15"
       ],
-      "anchor_skip_reason": "Age band (14–15), not the rule's figure; the hour limits are anchored."
+      "anchor_skip_reason": "Age band (14–15), not the rule's figure; the hour limits are anchored.",
+      "verification_note": "29 CFR 570.35(a) checked 2026-12-18 (2025-07-01 edition, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec570-35.xml): \"(1) Outside of school hours; (2) Not more than 40 hours in any 1 week when school is not in session; (3) Not more than 18 hours in any 1 week when school is in session; (4) Not more than 8 hours in any 1 day when school is not in session; (5) Not more than 3 hours in any 1 day when school is in session, including Fridays; (6) Between 7 a.m. and 7 p.m. in any 1 day, except during the summer (June 1 through Labor Day) when the evening hour will be 9 p.m.\""
     },
     {
       "id": "child-labor-16-17-hazardous",
@@ -939,7 +945,8 @@
       "value": "No hazardous occupations (FLSA Hazardous Occupation Orders, 29 CFR 570 subpart E)",
       "match": [
         "| 16–17 | No hour restrictions under federal law (the 570.35 limits apply to ages 14–15)",
-        "No hazardous occupations (FLSA Hazardous Occupation Orders, 29 CFR 570 subpart E) — 18 is the minimum age for those"
+        "No hazardous occupations (FLSA Hazardous Occupation Orders, 29 CFR 570 subpart E) — 18 is the minimum age for those",
+        "— 18 is the minimum age for those (29 CFR 570.2(a)(1)(ii))"
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture",
       "verified_on": "2026-12-17",
@@ -951,14 +958,16 @@
       "anchor_skip": [
         "17"
       ],
-      "anchor_skip_reason": "Age band (16–17), not the rule's figure; the row text is anchored literally."
+      "anchor_skip_reason": "Age band (16–17), not the rule's figure; the row text is anchored literally.",
+      "verification_note": "29 CFR 570.2(a)(1)(ii) checked 2026-12-18 (2025-07-01 edition, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec570-2.xml): \"The Act sets an 18-year minimum age with respect to employment in any occupation found and declared by the Secretary of Labor to be particularly hazardous for the employment of minors of such age or detrimental to their health or well-being (see subpart E of this part).\""
     },
     {
       "id": "child-labor-under-14",
-      "claim": "Under federal law, children under 14 may generally only be employed under agricultural (and limited other) exceptions. [Corrected 2026-12-17: Generally prohibited (limited agricultural and statutory exemptions such as newspaper delivery, performing, and parental employment; RSMo 294.021)]",
+      "claim": "Under federal law, children under 14 may generally only be employed under agricultural (and limited other) exceptions. [Corrected 2026-12-17: Generally prohibited (limited agricultural and statutory exemptions such as newspaper delivery, performing, and parental employment; RSMo 294.021)] The FLSA's general minimum age outside agriculture is sixteen, with employment of fourteen- and fifteen-year-olds allowed under subpart C (29 CFR 570.2(a)(1)).",
       "value": "Generally prohibited (limited agricultural and statutory exemptions such as newspaper delivery, performing, and parental employment; Missouri, RSMo 294.021)",
       "match": [
-        "Generally prohibited (limited agricultural and statutory exemptions such as newspaper delivery, performing, and parental employment; Missouri, RSMo 294.021)"
+        "Generally prohibited (limited agricultural and statutory exemptions such as newspaper delivery, performing, and parental employment; Missouri, RSMo 294.021)",
+        "(16 is the general FLSA minimum, with 14–15 allowed under subpart C; 29 CFR 570.2)"
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture",
       "verified_on": "2026-12-17",
@@ -966,7 +975,8 @@
         "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-03-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 570.2(a)(1) checked 2026-12-18 (2025-07-01 edition, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec570-2.xml): \"The Act, in section 3(1), sets a general 16-year minimum age which applies to all employment subject to its child labor provisions in any occupation other than in agriculture, with the following exceptions: (i) ... the employment of employees between the ages of 14 and 16 years in occupations other than manufacturing and mining shall not be deemed to constitute oppressive child labor, if and to the extent that the Secretary of Labor determines that such employment is confined to periods which will not interfere with their schooling ... (see subpart C of this part)\"."
     },
     {
       "id": "mo-child-labor-294",
@@ -1005,7 +1015,8 @@
       "match": [
         "FLSA § 14(c)",
         "subminimum wage certificates.",
-        "under FLSA § 14(c) (requires a WHD certificate; the Dec 2024 phase-out proposal was withdrawn July 2025)"
+        "under FLSA § 14(c) (requires a WHD certificate; the Dec 2024 phase-out proposal was withdrawn July 2025)",
+        "(29 U.S.C. 214(c)) under FLSA § 14(c)"
       ],
       "source": "https://www.dol.gov/agencies/whd/workers-with-disabilities",
       "verified_on": "2026-12-17",
@@ -1013,7 +1024,8 @@
         "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-03-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 U.S.C. 214(c)(1) checked 2026-12-18 (U.S. Code 2024 edition, govinfo: https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec214.htm): \"The Secretary, to the extent necessary to prevent curtailment of opportunities for employment, shall by regulation or order provide for the employment, under special certificates, of individuals ... whose earning or productive capacity is impaired by age, physical or mental deficiency, or injury, at wages which are— (A) lower than the minimum wage applicable under section 206 of this title\". The withdrawal of the phase-out proposal is not checked here (source as listed)."
     },
     {
       "id": "mo-ddd",
@@ -1035,7 +1047,8 @@
       "claim": "Summer youth employment programs typically serve ages 14-21 (WIOA youth eligibility is in-school 14-21, out-of-school 16-24). [Corrected 2026-12-17: (typically ages 14–24 if WIOA-funded: in-school 14–21, out-of-school 16–24)]",
       "value": "youth (typically ages 14–24 if WIOA-funded: in-school 14–21, out-of-school 16–24), often",
       "match": [
-        "youth (typically ages 14–24 if WIOA-funded: in-school 14–21, out-of-school 16–24), often"
+        "youth (typically ages 14–24 if WIOA-funded: in-school 14–21, out-of-school 16–24), often",
+        "students with disabilities, and each group has further eligibility criteria (29 U.S.C. 3164(a)(1))"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title20-vol4/pdf/CFR-2025-title20-vol4-sec681-210.pdf",
       "verified_on": "2026-12-17",
@@ -1043,7 +1056,8 @@
         "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-03-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 U.S.C. 3164(a)(1) checked 2026-12-18 (U.S. Code 2024 edition, govinfo: https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap32-subchapI-partB-subpart2-sec3164.htm): out-of-school youth is an individual \"not younger than age 16 or older than age 24\" who meets further criteria; in-school youth is an individual \"not younger than age 14 or (unless an individual with a disability who is attending school under State law) older than age 21\", low-income, and meeting further criteria."
     },
     {
       "id": "wioa-youth-funds",
@@ -1081,7 +1095,8 @@
       "claim": "Public agency internships can be unpaid if the intern receives academic credit and the arrangement primarily benefits the intern. [Corrected 2026-12-17: Public agency internships can generally be unpaid if the intern volunteers without expectation of compensation and is not already employed by the agency to do the same type of work (FLSA public-agency volunteer rule, 29 U.S.C. 203(e)(4); DOL Fact Sheet #71, fn. 1). Academic credit helps but is not required.]",
       "value": "Public agency internships can generally be unpaid if the intern volunteers without expectation of compensation and is not already employed by the agency to do the same type of work (FLSA public-agency volunteer rule, 29 U.S.C. 203(e)(4); DOL Fact Sheet #71, fn. 1). Academic credit helps but is not required.",
       "match": [
-        "Public agency internships can generally be unpaid if the intern volunteers without expectation of compensation and is not already employed by the agency to do the same type of work (FLSA public-agency volunteer rule, 29 U.S.C. 203(e)(4); DOL Fact Sheet #71, fn. 1). Academic credit helps but is not required."
+        "Public agency internships can generally be unpaid if the intern volunteers without expectation of compensation and is not already employed by the agency to do the same type of work (FLSA public-agency volunteer rule, 29 U.S.C. 203(e)(4); DOL Fact Sheet #71, fn. 1). Academic credit helps but is not required.",
+        "reasonable benefits, or a nominal fee) (29 U.S.C. 203(e)(4)(A); 29 CFR 553.101)"
       ],
       "source": "https://www.dol.gov/agencies/whd/fact-sheets/71-flsa-internships",
       "verified_on": "2026-12-17",
@@ -1089,7 +1104,8 @@
         "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-03-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 553.101(a) checked 2026-12-18 (2025-07-01 edition, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec553-101.xml): \"An individual who performs hours of service for a public agency for civic, charitable, or humanitarian reasons, without promise, expectation or receipt of compensation for services rendered, is considered to be a volunteer during such hours\"; (d): \"An individual shall not be considered a volunteer if the individual is otherwise employed by the same public agency to perform the same type of services as those for which the individual proposes to volunteer.\""
     },
     {
       "id": "election-worker-fica-exclusion",
@@ -1159,7 +1175,8 @@
       "value": "\"economic reality\" test",
       "match": [
         "The DOL uses an \"economic reality\" test focused on whether the worker is economically dependent on",
-        "the county for work or in business for themself (29 CFR 795.105(b))"
+        "the county for work or in business for themself (29 CFR 795.105(b))",
+        "the work is integral to the employer's business, and skill and initiative (29 CFR 795.110)"
       ],
       "source": "https://www.govinfo.gov/link/cfr/29/795?sectionnum=105&year=mostrecent",
       "verified_on": "2026-12-17",
@@ -1167,7 +1184,8 @@
         "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-06-15",
-      "cycle": "volatile-180"
+      "cycle": "volatile-180",
+      "verification_note": "29 CFR 795.110 checked 2026-12-18 (2025-07-01 edition, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec795-110.xml): \"(2) The six factors described in paragraphs (b)(1) through (6) of this section should guide an assessment of the economic realities of the working relationship ... Moreover, these six factors are not exhaustive.\" (factors: opportunity for profit or loss; investments by the worker and the potential employer; degree of permanence; nature and degree of control; integral part of the potential employer's business; skill and initiative)."
     },
     {
       "id": "comp-time-allowed-public",
@@ -3147,13 +3165,15 @@
     },
     {
       "id": "mo-no-osha-state-plan",
-      "claim": "Missouri has no OSHA-approved State Plan.",
+      "claim": "Missouri has no OSHA-approved State Plan. Missouri is not listed among the approved State Plans in 29 CFR Part 1952 (private-sector or State-and-local-government subparts), so the federal recordkeeping rules in 29 CFR Part 1904 are a voluntary model for Missouri counties.",
       "value": "No State Plan",
       "match": [
         "No State Plan",
         "no OSHA-approved State Plan",
         "has no State Plan",
-        "Missouri has no"
+        "Missouri has no",
+        "it is not listed among the approved plans in 29 CFR Part 1952 (2025-07-01 edition)",
+        "The rules below (29 CFR Part 1904) describe the federal model if you follow it voluntarily"
       ],
       "source": "https://www.osha.gov/stateplans",
       "verified_on": "2026-12-17",
@@ -3164,7 +3184,8 @@
         "references/workers-compensation.md"
       ],
       "recheck_on": "2027-11-01",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR Part 1952 checked 2026-12-18 (2025-07-01 edition, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/xml/CFR-2025-title29-vol8-part1952.xml): Subpart A lists approved State Plans for private and public sector employees and Subpart B (\"List of Approved State Plans for State and Local Government Employees\") lists §§ 1952.1-1952.29 (South Carolina, Oregon, Utah, Washington, North Carolina, Iowa, California, Minnesota, Maryland, Tennessee, Kentucky, Alaska, Michigan, Vermont, Nevada, Hawaii, Indiana, Wyoming, Arizona, New Mexico, Virginia, Puerto Rico, Connecticut, New York, New Jersey, Illinois, Maine, Massachusetts); Missouri does not appear anywhere in the part."
     },
     {
       "id": "osha-no-coverage-public-employees",
@@ -3196,7 +3217,8 @@
         "Days away from work",
         "Loss of consciousness",
         "Restricted work or job transfer",
-        "Medical treatment beyond first aid"
+        "Medical treatment beyond first aid",
+        "A work-related injury or illness is OSHA recordable if it results in (29 CFR 1904.7(a))"
       ],
       "source": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.7",
       "verified_on": "2026-12-17",
@@ -3204,7 +3226,8 @@
         "references/workers-compensation.md"
       ],
       "recheck_on": "2027-11-01",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 1904.7(a) checked 2026-12-18 (2025-07-01 edition, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/xml/CFR-2025-title29-vol5-sec1904-7.xml): \"You must consider an injury or illness to meet the general recording criteria, and therefore to be recordable, if it results in any of the following: death, days away from work, restricted work or transfer to another job, medical treatment beyond first aid, or loss of consciousness. You must also consider a case to meet the general recording criteria if it involves a significant injury or illness diagnosed by a physician or other licensed health care professional\"."
     },
     {
       "id": "osha-significant-diagnosis",
@@ -3229,7 +3252,8 @@
         "| OSHA 300/300A/301 | 5 years | OSHA |",
         "| OSHA 300 | Log of work-related injuries and illnesses | 5 years |",
         "29 CFR 1904.33(a) sets five years after the end of the calendar year the records cover",
-        "records cover (29 CFR 1904.33)"
+        "records cover (29 CFR 1904.33)",
+        "Retention is five years following the end of the calendar year the records cover (29 CFR 1904.33)"
       ],
       "source": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.33",
       "verified_on": "2026-12-17",
@@ -3239,7 +3263,7 @@
       ],
       "recheck_on": "2027-11-01",
       "cycle": "topic-rotation",
-      "verification_note": "Read 2026-12-18 on govinfo, 29 CFR 1904.33(a), 2025-07-01 edition: \"You must save the OSHA 300 Log, the privacy case list (if one exists), the annual summary, and the OSHA 301 Incident Report forms for five (5) years following the end of the calendar year that these records cover.\""
+      "verification_note": "29 CFR 1904.33(a) checked 2026-12-18 (2025-07-01 edition, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/xml/CFR-2025-title29-vol5-sec1904-33.xml): \"You must save the OSHA 300 Log, the privacy case list (if one exists), the annual summary, and the OSHA 301 Incident Report forms for five (5) years following the end of the calendar year that these records cover.\""
     },
     {
       "id": "osha-300a-posting",
@@ -3247,7 +3271,8 @@
       "value": "Feb 1 – Apr 30",
       "match": [
         "Feb 1 – Apr 30",
-        "OSHA 300A posting reminder"
+        "OSHA 300A posting reminder",
+        "Summary posted Feb 1 – Apr 30 annually (29 CFR 1904.32)"
       ],
       "source": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.32",
       "verified_on": "2026-12-17",
@@ -3256,7 +3281,8 @@
         "references/workers-compensation.md"
       ],
       "recheck_on": "2027-12-01",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 CFR 1904.32(b)(6) checked 2026-12-18 (2025-07-01 edition, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/xml/CFR-2025-title29-vol5-sec1904-32.xml): \"You must post the summary no later than February 1 of the year following the year covered by the records and keep the posting in place until April 30.\""
     },
     {
       "id": "osha-fatality-8-hours",
@@ -3541,10 +3567,11 @@
     },
     {
       "id": "erisa-governmental-exempt",
-      "claim": "Governmental plans are generally exempt from ERISA under 29 U.S.C. 1003(b)(1).",
+      "claim": "Governmental plans are generally exempt from ERISA under 29 U.S.C. 1003(b)(1). A \"governmental plan\" is defined at 29 U.S.C. 1002(32) to include a plan established or maintained for its employees by the government of any State or political subdivision thereof.",
       "value": "29 U.S.C. 1003(b)(1)",
       "match": [
-        "Governmental plans are generally exempt (29 U.S.C. 1003(b)(1))"
+        "Governmental plans are generally exempt (29 U.S.C. 1003(b)(1))",
+        "(\"governmental plan\" defined at 29 U.S.C. 1002(32))"
       ],
       "source": "https://www.govinfo.gov/link/uscode/29/1003",
       "verified_on": "2026-12-17",
@@ -3552,7 +3579,8 @@
         "references/benefits.md"
       ],
       "recheck_on": "2027-05-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "29 U.S.C. 1002(32) checked 2026-12-18 (U.S. Code 2024 edition, govinfo: https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap18-subchapI-subtitleA-sec1002.htm): \"The term 'governmental plan' means a plan established or maintained for its employees by the Government of the United States, by the government of any State or political subdivision thereof, or by any agency or instrumentality of any of the foregoing.\""
     },
     {
       "id": "erisa-plan-docs-6-years",
@@ -3628,7 +3656,8 @@
       "claim": "The ACA look-back standard measurement period must be at least 3 but not more than 12 consecutive months (26 CFR 54.4980H-1(a)(46)).",
       "value": "not more than 12 consecutive months",
       "match": [
-        "At least 3 but not more than 12 consecutive months to measure average hours"
+        "At least 3 but not more than 12 consecutive months to measure average hours",
+        "At least 3 but not more than 12 consecutive months to measure average hours (26 CFR 54.4980H-1(a)(46))"
       ],
       "source": "https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-1&year=mostrecent",
       "verified_on": "2026-12-17",
@@ -3636,7 +3665,8 @@
         "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-05-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "26 CFR 54.4980H-1(a)(46) checked 2026-12-18 (2025-04-01 edition, govinfo): \"The term standard measurement period means a period of at least three but not more than 12 consecutive months that is used by an applicable large employer member as part of the look-back measurement method in § 54.4980H-3(d).\""
     },
     {
       "id": "aca-admin-period",
@@ -3644,7 +3674,8 @@
       "value": "no longer than 90 days after the measurement period",
       "match": [
         "no longer than 90 days after the measurement period",
-        "90-day administrative period"
+        "90-day administrative period",
+        "no longer than 90 days after the measurement period; determine eligibility; enroll (26 CFR 54.4980H-1(a)(1); 54.4980H-3(d))"
       ],
       "source": "https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-3&year=mostrecent",
       "verified_on": "2026-12-17",
@@ -3652,14 +3683,16 @@
         "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-05-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "26 CFR 54.4980H-1(a)(1) checked 2026-12-18 (2025-04-01 edition, govinfo): \"The term administrative period means an optional period, selected by an applicable large employer member, of no longer than 90 days beginning immediately following the end of a measurement period and ending immediately before the start of the associated stability period.\""
     },
     {
       "id": "aca-stability-period",
       "claim": "Under the ACA look-back measurement method, an employee's full-time (or not) status determined in the standard measurement period holds for the following stability period regardless of hours worked in it; for full-time employees the stability period must be at least six consecutive calendar months and no shorter than the standard measurement period (26 CFR 54.4980H-3(d)).",
       "value": "must be at least 6 consecutive calendar months and no shorter than the standard measurement period",
       "match": [
-        "holds regardless of hours worked in it; must be at least 6 consecutive calendar months and no shorter than the standard measurement period"
+        "holds regardless of hours worked in it; must be at least 6 consecutive calendar months and no shorter than the standard measurement period",
+        "holds regardless of hours worked in it; must be at least 6 consecutive calendar months and no shorter than the standard measurement period (26 CFR 54.4980H-3(d))"
       ],
       "source": "https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-3&year=mostrecent",
       "verified_on": "2026-12-17",
@@ -3667,7 +3700,8 @@
         "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-05-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "Citation in the match string checked 2026-12-18 against 26 CFR 54.4980H-3(d) (2025-04-01 edition, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol19/xml/CFR-2025-title26-vol19-sec54-4980H-3.xml)."
     },
     {
       "id": "aca-common-config",
@@ -3689,7 +3723,8 @@
       "claim": "ACA seasonal worker exception: if full-time employees plus FTEs exceeded 50 for 120 days or less in the preceding calendar year and the employees over 50 in that period were seasonal workers, the employer is not an applicable large employer for the current year (26 CFR 54.4980H-2(b)(2)).",
       "value": "120 days or less",
       "match": [
-        "full-time employees plus FTEs exceeded 50 for 120 days or less during the preceding calendar year, and the employees in excess of 50 during that period were seasonal workers"
+        "full-time employees plus FTEs exceeded 50 for 120 days or less during the preceding calendar year, and the employees in excess of 50 during that period were seasonal workers",
+        "county is not an applicable large employer for the current year (26 CFR 54.4980H-2(b)(2))"
       ],
       "source": "https://www.govinfo.gov/link/cfr/26/54?sectionnum=4980H-2&year=mostrecent",
       "verified_on": "2026-12-17",
@@ -3697,7 +3732,8 @@
         "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-05-15",
-      "cycle": "topic-rotation"
+      "cycle": "topic-rotation",
+      "verification_note": "26 CFR 54.4980H-2(b)(2) checked 2026-12-18 (2025-04-01 edition, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol19/xml/CFR-2025-title26-vol19-sec54-4980H-2.xml): \"If the sum of an employer's full-time employees and FTEs exceeds 50 for 120 days or less during the preceding calendar year, and the employees in excess of 50 who were employed during that period of no more than 120 days are seasonal workers, the employer is not considered to employ more than 50 full-time employees (including FTEs) and the employer is not an applicable large employer for the current calendar year.\""
     },
     {
       "id": "aca-1094-1095-reporting",
@@ -4492,7 +4528,8 @@
       "match": [
         "within 3 business days of the request",
         "Available for inspection by ICE, DHS, or DOL within **3 business days** of a request",
-        "(8 CFR 274a.2(b)(2)(ii))"
+        "(8 CFR 274a.2(b)(2)(ii))",
+        "the employer gets \"at least three business\n  days notice\" before an inspection (8 CFR 274a.2(b)(2)(ii))"
       ],
       "source": "https://www.uscis.gov/i-9-central/completing-form-i-9/retention-and-storage",
       "verified_on": "2026-12-17",
@@ -4502,7 +4539,7 @@
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation",
-      "verification_note": "Read 2026-12-18 on govinfo, 8 CFR 274a.2(b)(2)(ii): \"shall be provided with at least three business days notice prior to an inspection of Forms I-9\"."
+      "verification_note": "8 CFR 274a.2(b)(2)(ii) checked 2026-12-18 (revised as of 2025-01-01, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xml/CFR-2025-title8-vol1-sec274a-2.xml): \"Any person or entity required to retain Forms I-9 in accordance with this section shall be provided with at least three business days notice prior to an inspection of Forms I-9 by officers of an authorized agency of the United States.\""
     },
     {
       "id": "i9-retention",
@@ -4513,7 +4550,9 @@
         "Longer of: 3 years from hire OR 1 year after separation",
         "3 years from hire date OR 1 year after separation (whichever is later)",
         "IRCA; 8 CFR 274a.2(b)(2)(i)(A)",
-        "whichever is later) (8 CFR 274a.2(b)(2)(i)(A))"
+        "whichever is later) (8 CFR 274a.2(b)(2)(i)(A))",
+        "3 years from hire date OR 1 year after separation (whichever is later) (8 CFR 274a.2(b)(2)(i)(A))",
+        "| I-9 forms | Longer of: 3 years from hire OR 1 year after separation | IRCA; 8 CFR 274a.2(b)(2)(i)(A) |"
       ],
       "source": "https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf",
       "verified_on": "2026-12-17",
@@ -4524,7 +4563,7 @@
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation",
-      "verification_note": "Read 2026-12-18 on govinfo, 8 CFR 274a.2(b)(2)(i)(A), 2025-01-01 edition: \"In the case of an employer, three years after the date of the hire or one year after the date the individual's employment is terminated, whichever is later\"."
+      "verification_note": "8 CFR 274a.2(b)(2)(i)(A) checked 2026-12-18 (revised as of 2025-01-01, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xml/CFR-2025-title8-vol1-sec274a-2.xml): Form I-9 must be retained \"In the case of an employer, three years after the date of the hire or one year after the date the individual's employment is terminated, whichever is later\"."
     },
     {
       "id": "i9-separate-file",
@@ -4822,18 +4861,20 @@
         "Give a stand-alone written FCRA disclosure and get the applicant's signed authorization before ordering the check",
         "give the applicant a stand-alone written FCRA disclosure and get the applicant's written authorization",
         "a stand-alone written disclosure and the applicant's written authorization (15 U.S.C. 1681b(b)(2))",
-        "give the applicant a stand-alone written FCRA disclosure and get the applicant's written authorization (15 U.S.C. 1681b(b)(2))"
+        "give the applicant a stand-alone written FCRA disclosure and get the applicant's written authorization (15 U.S.C. 1681b(b)(2))",
+        "written stand-alone disclosure and written authorization before obtaining the report (15 U.S.C. 1681b(b)(2))"
       ],
       "source": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm",
       "verified_on": "2026-12-17",
       "files": [
         "references/recruiting.md",
         "references/vendor-hr-technology.md",
-        "references/onboarding.md"
+        "references/onboarding.md",
+        "references/public-safety-hr.md"
       ],
       "recheck_on": "2027-07-15",
       "cycle": "topic-rotation",
-      "verification_note": "Citations in the match strings confirmed 2026-12-17 against the govinfo United States Code 2024 edition: https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681b.htm"
+      "verification_note": "Citations in the match strings confirmed 2026-12-17 against the govinfo United States Code 2024 edition: https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681b.htm public-safety-hr.md citation checked 2026-12-18 against 15 U.S.C. 1681b(b)(2)(A) (2024 edition): \"(i) a clear and conspicuous disclosure has been made in writing to the consumer at any time before the report is procured or caused to be procured, in a document that consists solely of the disclosure, that a consumer report may be obtained for employment purposes; and (ii) the consumer has authorized in writing ... the procurement of the report by that person.\""
     },
     {
       "id": "fcra-pre-adverse-action",
@@ -5999,10 +6040,11 @@
     },
     {
       "id": "election-worker-fica-base-2000",
-      "claim": "The IRS states the election-worker FICA threshold (26 U.S.C. 3121(b)(7)(F)(iv)) as $2,000 from January 1, 2021, adjusted for inflation; once pay reaches the threshold, FICA applies from the first dollar.",
+      "claim": "The IRS states the election-worker FICA threshold (26 U.S.C. 3121(b)(7)(F)(iv)) as $2,000 from January 1, 2021, adjusted for inflation; once pay reaches the threshold, FICA applies from the first dollar. The statutory exclusions are 26 U.S.C. 3121(b)(7)(F)(iv) (Social Security, for workers not in a retirement system) and 3121(u)(2)(B)(ii)(V) (Medicare).",
       "value": "$2,000 from January 1, 2021, to present, adjusted for inflation",
       "match": [
-        "The IRS states the threshold as \"$2,000 from January 1, 2021, to present, adjusted for inflation\""
+        "The IRS states the threshold as \"$2,000 from January 1, 2021, to present, adjusted for inflation\"",
+        "mandatory Social Security and Medicare (26 U.S.C. 3121(b)(7)(F)(iv) for Social Security;\n  3121(u)(2)(B)(ii)(V) for Medicare)"
       ],
       "source": "https://www.irs.gov/government-entities/federal-state-local-governments/election-workers-reporting-and-withholding",
       "verified_on": "2026-12-17",
@@ -6010,7 +6052,8 @@
         "references/seasonal-temp-workforce.md"
       ],
       "recheck_on": "2027-11-15",
-      "cycle": "irs-annual"
+      "cycle": "irs-annual",
+      "verification_note": "Checked 2026-12-18 on govinfo (U.S. Code 2024 edition, https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleC-chap21-subchapC-sec3121.htm): 3121(b)(7)(F)(iv) excludes service \"by an election official or election worker if the remuneration paid in a calendar year for such service is less than $1,000 ... and the adjusted amount determined under section 218(c)(8)(B) of the Social Security Act for any calendar year commencing on or after January 1, 2000\"; 3121(u)(2)(B)(ii)(V) gives the same exclusion for the Medicare (hospital insurance) tax. Corrected 2026-12-18: the file cited only (b)(7)(F)(iv) for both Social Security and Medicare; it now adds 3121(u)(2)(B)(ii)(V) for Medicare."
     },
     {
       "id": "mo-child-labor-hours-294-030",
@@ -6047,10 +6090,12 @@
     },
     {
       "id": "far-everify-clause-threshold",
-      "claim": "The FAR E-Verify clause (48 CFR 52.222-54) goes in federal solicitations and contracts that exceed $150,000, except those only for work performed outside the United States, those with a period of performance of less than 120 days, and those only for commercially available off-the-shelf items (48 CFR 22.1803).",
+      "claim": "The FAR E-Verify clause (48 CFR 52.222-54) goes in federal solicitations and contracts that exceed $150,000, except those only for work performed outside the United States, those with a period of performance of less than 120 days, and those only for commercially available off-the-shelf items (48 CFR 22.1803). Under the clause, a State or local government contractor may choose to verify only employees assigned to the contract (48 CFR 52.222-54(b)(3)).",
       "value": "48 CFR 22.1803",
       "match": [
-        "goes in federal contracts over $150,000, with exceptions such as work only outside the U.S., performance under 120 days, or only commercially available off-the-shelf items (48 CFR 22.1803)"
+        "goes in federal contracts over $150,000, with exceptions such as work only outside the U.S., performance under 120 days, or only commercially available off-the-shelf items (48 CFR 22.1803)",
+        "the FAR E-Verify clause (48 CFR 52.222-54) goes in federal contracts over $150,000",
+        "A state or local government contractor may choose to verify only employees assigned to the contract (48 CFR 52.222-54)"
       ],
       "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol1/xml/CFR-2025-title48-vol1-sec22-1803.xml",
       "verified_on": "2026-12-17",
@@ -6059,7 +6104,7 @@
       ],
       "recheck_on": "2027-06-15",
       "cycle": "volatile-180",
-      "verification_note": "48 CFR revised as of 2025-10-01 (govinfo annual edition). ecfr.gov and acquisition.gov FAR-overhaul deviation text not checked."
+      "verification_note": "48 CFR revised as of 2025-10-01 (govinfo annual edition). ecfr.gov and acquisition.gov FAR-overhaul deviation text not checked. 48 CFR 52.222-54(b)(3) checked 2026-12-18 (2025-10-01 edition, govinfo: https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol2/xml/CFR-2025-title48-vol2-sec52-222-54.xml): \"If the Contractor is an institution of higher education ...; a State or local government or the government of a Federally recognized Indian tribe; or a surety performing under a takeover agreement ..., the Contractor may choose to verify only employees assigned to the contract, whether existing employees or new hires.\""
     },
     {
       "id": "iirira-403-everify-3-working-days",
@@ -8132,6 +8177,260 @@
       "verification_note": "RSMo 105.266 (effective 28 Aug 2001), read 2026-12-18: \"1. Any employee of the state of Missouri, its departments or agencies shall be granted a leave of absence for the time specified for the following purposes: (1) Five workdays to serve as a bone marrow donor if the employee provides his or her employer with written verification that he or she is to serve as a bone marrow donor; (2) Thirty workdays to serve as a human organ donor ... 2. An employee who is granted a leave of absence pursuant to this section shall receive his or her base state pay without interruption during the leave of absence.\"",
       "recheck_on": "2027-09-15",
       "cycle": "mo-session"
+    },
+    {
+      "id": "ada-medical-confidentiality-1630-14",
+      "claim": "Employee medical information obtained by the employer is kept on separate forms in separate medical files and treated as a confidential medical record under the ADA (29 CFR 1630.14); supervisors and managers may be told only of necessary work restrictions and accommodations.",
+      "value": "Employee medical information is a confidential record under the ADA (29 CFR 1630.14), kept in a separate medical file; supervisors get only work restrictions and accommodations",
+      "match": [
+        "Employee medical information is a confidential record under the ADA (29 CFR 1630.14), kept in a separate medical file; supervisors get only work restrictions and accommodations",
+        "restrictions and how long they last (ADA medical confidentiality, 29 CFR 1630.14)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1630-14.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "SKILL.md",
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-10-01",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 29 CFR 1630.14(c)(1) (2025-07-01 edition, govinfo; (b)(1) is the same for entrance exams): \"Information obtained under paragraph (c) of this section regarding the medical condition or history of any employee shall be collected and maintained on separate forms and in separate medical files and be treated as a confidential medical record, except that: (i) Supervisors and managers may be informed regarding necessary restrictions on the work or duties of the employee and necessary accommodations; (ii) First aid and safety personnel may be informed, when appropriate, if the disability might require emergency treatment; and (iii) Government officials investigating compliance with this part shall be provided relevant information on request.\" Checked 2026-12-18."
+    },
+    {
+      "id": "hipaa-employment-records-excluded-160-103",
+      "claim": "HIPAA's definition of protected health information excludes individually identifiable health information in employment records held by a covered entity in its role as employer (45 CFR 160.103), so HIPAA generally does not cover records the county holds as an employer.",
+      "value": "HIPAA generally does not cover records the county holds *as an employer* (45 CFR 160.103)",
+      "match": [
+        "HIPAA generally does not cover records the county holds *as an employer* (45 CFR 160.103)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xml/CFR-2025-title45-vol2-sec160-103.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "SKILL.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 45 CFR 160.103, definition of protected health information (2025-10-01 edition, govinfo): \"(2) Protected health information excludes individually identifiable health information: ... (iii) In employment records held by a covered entity in its role as employer\". Checked 2026-12-18."
+    },
+    {
+      "id": "flsa-7k-work-period-defined-553-224",
+      "claim": "A 7(k) \"work period\" is an established and regularly recurring period of work of not less than 7 nor more than 28 consecutive days; once set it stays fixed, and its start and end may be changed only if the change is intended to be permanent and is not designed to evade overtime (29 CFR 553.224(a)).",
+      "value": "the period must be 7 to 28 consecutive days (29 CFR 553.224(a))",
+      "match": [
+        "the period must be 7 to 28 consecutive days (29 CFR 553.224(a))",
+        "The regulation's term is an \"established and regularly recurring period of work\" (29 CFR 553.224(a))",
+        "the start and end may be changed only if the change is intended to be permanent and is not designed to evade overtime (29 CFR 553.224(a))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec553-224.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 29 CFR 553.224(a) (2025-07-01 edition, govinfo): \"the term 'work period' refers to any established and regularly recurring period of work which, under the terms of the Act and legislative history, cannot be less than 7 consecutive days nor more than 28 consecutive days. ... The beginning and ending of the work period may be changed, provided that the change is intended to be permanent and is not designed to evade the overtime compensation requirements of the Act.\" Checked 2026-12-18."
+    },
+    {
+      "id": "flsa-7k-law-enforcement-includes-correctional-553-230b",
+      "claim": "The 7(k) law enforcement maximum-hours standard (171 hours per 28 days, prorated) applies to employees engaged in law enforcement activities, including security personnel in correctional institutions (29 CFR 553.230(b)).",
+      "value": "security personnel in correctional institutions (29 CFR 553.230(b))",
+      "match": [
+        "The law enforcement column includes security personnel in correctional institutions (29 CFR 553.230(b))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec553-230.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 29 CFR 553.230(b) (2025-07-01 edition, govinfo): \"For those employees engaged in law enforcement activities (including security personnel in correctional institutions) who have a work period of at least 7 but less than 28 consecutive days, no overtime compensation is required under section 7(k) until the number of hours worked exceeds the number of hours which bears the same relationship to 171 as the number of days in the work period bears to 28.\" Checked 2026-12-18.",
+      "anchor_skip": [
+        "171",
+        "28"
+      ],
+      "anchor_skip_reason": "The claim quotes the regulation's 171-hour/28-day ratio for context; the file line ledgered here states only who falls in the law enforcement column (the figures themselves are ledgered by 7k-work-period-7-28-days)."
+    },
+    {
+      "id": "flsa-7k-records-work-period-553-51",
+      "claim": "For each employee paid under the 7(k) partial overtime exemption, a public agency must note on the payroll records the employee's work period, its length and its starting time (29 CFR 553.51).",
+      "value": "payroll records must note each employee's work period, its length, and its starting time (29 CFR 553.51)",
+      "match": [
+        "payroll records must note each employee's work period, its length, and its starting time (29 CFR 553.51)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec553-51.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-04-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 29 CFR 553.51 (2025-07-01 edition, govinfo): a public agency \"shall maintain and preserve records containing the information and data required by § 553.50 and, in addition, make some notation on the payroll records which shows the work period for each employee and which indicates the length of that period and its starting time.\" Checked 2026-12-18."
+    },
+    {
+      "id": "dot-testing-applicability-382-103",
+      "claim": "DOT drug and alcohol testing (49 CFR Part 382) applies to employers and drivers who operate a commercial motor vehicle and are subject to the CDL requirements of part 383; it does not apply to drivers a State must waive from part 383 or has, at its discretion, exempted from it, such as firefighters and others operating emergency vehicles (49 CFR 382.103).",
+      "value": "Federal DOT testing (49 CFR Part 382) applies to drivers required to hold a CDL, not to drivers a State waives or exempts from CDL rules, such as certain firefighters and emergency-vehicle operators (49 CFR 382.103)",
+      "match": [
+        "Federal DOT testing (49 CFR Part 382) applies to drivers required to hold a CDL, not to drivers a State waives or exempts from CDL rules, such as certain firefighters and emergency-vehicle operators (49 CFR 382.103)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/xml/CFR-2025-title49-vol5-sec382-103.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 49 CFR 382.103 (2025-10-01 edition, govinfo): \"(a) This part applies to service agents and to every person and to all employers of such persons who operate a commercial motor vehicle in commerce in any State and are subject to: (1) The commercial driver's license requirements of part 383 of this subchapter ... (d) Exceptions. This part shall not apply to employers and their drivers: ... (2) Who a State must waive from the requirements of part 383 of this subchapter ... (3) Who a State has, at its discretion, exempted from the requirements of part 383 of this subchapter. These individuals may be: ... (ii) Firefighters or other persons who operate commercial motor vehicles which are necessary for the preservation of life or property or the execution of emergency governmental functions, are equipped with audible and visual signals, and are not subject to normal traffic regulation.\" Corrected 2026-12-18: the file said only 'a State waives'; it now says 'waives or exempts' and names the firefighter/emergency-vehicle exemption in (d)(3)(ii)."
+    },
+    {
+      "id": "fmla-workers-comp-825-207e",
+      "claim": "A workers' compensation absence for a serious health condition can count against FMLA leave if the employer designates it as FMLA leave; because the absence is not unpaid, neither side can require substitution of paid leave, but employer and employee may agree, where state law permits, to have paid leave supplement workers' compensation benefits (29 CFR 825.207(e)).",
+      "value": "WC absence can count as FMLA leave — 29 CFR 825.207(e)",
+      "match": [
+        "WC absence can count as FMLA leave — 29 CFR 825.207(e)",
+        "Determine whether FMLA runs concurrently (if serious health condition — 29 CFR 825.207(e))",
+        "FMLA rules allow this by agreement where state law permits — 29 CFR 825.207(e)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec825-207.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md",
+        "references/workers-compensation.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 29 CFR 825.207(e) (2025-07-01 edition, govinfo): \"The Act provides that a serious health condition may result from injury to the employee on or off the job. If the employer designates the leave as FMLA leave in accordance with § 825.300(d), the leave counts against the employee's FMLA leave entitlement. Because the workers' compensation absence is not unpaid, the provision for substitution of the employee's accrued paid leave is not applicable, and neither the employee nor the employer may require the substitution of paid leave. However, employers and employees may agree, where state law permits, to have paid leave supplement workers' compensation benefits\". Checked 2026-12-18."
+    },
+    {
+      "id": "cobra-phsa-state-local-300bb-1",
+      "claim": "Group health plans maintained by a State or its political subdivisions must offer continuation coverage under the Public Health Service Act (42 U.S.C. 300bb-1), the public-sector counterpart to ERISA COBRA.",
+      "value": "the Public Health Service Act version of COBRA — 42 U.S.C. 300bb-1)",
+      "match": [
+        "the Public Health Service Act version of COBRA — 42 U.S.C. 300bb-1)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXX-sec300bb-1.htm",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/public-safety-hr.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 42 U.S.C. 300bb-1(a) (U.S. Code 2024 edition, govinfo): \"each group health plan that is maintained by any State that receives funds under this chapter, by any political subdivision of such a State, or by any agency or instrumentality of such a State or political subdivision, shall provide, in accordance with this subchapter, that each qualified beneficiary who would lose coverage under the plan as a result of a qualifying event is entitled, under the plan, to elect, within the election period, continuation coverage under the plan.\" Checked 2026-12-18."
+    },
+    {
+      "id": "irs-records-retention-6001-6501",
+      "claim": "IRS regulations set no fixed retention period for tax records: they must be retained so long as their contents may become material in the administration of any internal revenue law (26 CFR 1.6001-1(e)); the IRS assessment period is set by 26 U.S.C. 6501.",
+      "value": "records must be kept \"so long as the contents thereof may become material in the administration of any internal revenue law\" (26 CFR 1.6001-1(e))",
+      "match": [
+        "records must be kept \"so long as the contents thereof may become material in the administration of any internal revenue law\" (26 CFR 1.6001-1(e))",
+        "taking into account the IRS assessment period (26 U.S.C. 6501)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol15/xml/CFR-2025-title26-vol15-sec1-6001-1.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 26 CFR 1.6001-1(e) (2025-04-01 edition, govinfo): \"The books or records required by this section shall be kept at all times available for inspection by authorized internal revenue officers or employees, and shall be retained so long as the contents thereof may become material in the administration of any internal revenue law.\" 26 U.S.C. 6501(a) (U.S. Code 2024 edition, https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleF-chap66-subchapA-sec6501.htm): \"the amount of any tax imposed by this title shall be assessed within 3 years after the return was filed\", subject to the exceptions in the section. Checked 2026-12-18."
+    },
+    {
+      "id": "eeo4-copy-retention-1602-32",
+      "claim": "Political jurisdictions that file the EEO-4 must retain a copy of the most recently filed EEO-4 at their central office for 3 years (29 CFR 1602.32). The EEOC voted Dec. 8, 2026 to rescind the EEO-4 and its recordkeeping (see eeo4-biennial); until that rule takes effect, 1602.32 is in force.",
+      "value": "| EEO-4 report (copy of the most recently filed report) | 3 years, at the central office | 29 CFR 1602.32 |",
+      "match": [
+        "| EEO-4 report (copy of the most recently filed report) | 3 years, at the central office | 29 CFR 1602.32 |"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol4/xml/CFR-2025-title29-vol4-sec1602-32.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-03-01",
+      "cycle": "federal-register",
+      "verification_note": "Verbatim, 29 CFR 1602.32 (2025-07-01 edition, govinfo): \"Every such political jurisdiction shall retain at all times a copy of the most recently filed EEO-4 at the central office of the political jurisdiction for a period of 3 years and shall make the same available if requested by an officer, agent, or employee of the Commission\". Checked 2026-12-18. Recheck on the federal-register cycle: once the EEO-4 rescission rule is published and effective, this row must be revised."
+    },
+    {
+      "id": "fmla-records-3-years-825-500",
+      "claim": "FMLA records must be kept for no less than 3 years (29 CFR 825.500(b)).",
+      "value": "| FMLA records | No less than 3 years | FMLA regulations (29 CFR 825.500(b)) |",
+      "match": [
+        "| FMLA records | No less than 3 years | FMLA regulations (29 CFR 825.500(b)) |"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec825-500.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-06-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 29 CFR 825.500(b) (2025-07-01 edition, govinfo): \"employers must keep the records specified by these regulations for no less than three years and make them available for inspection, copying, and transcription by representatives of the Department of Labor upon request.\" Checked 2026-12-18."
+    },
+    {
+      "id": "i9-section1-section2-timing-274a-2b1",
+      "claim": "The employee completes Form I-9 Section 1 at the time of hire, and the employer must examine the documents and complete Section 2 within three business days of the hire (8 CFR 274a.2(b)(1)(i)(A), (b)(1)(ii)).",
+      "value": "\"within three business days of the hire\" — within 3 business days after the first day of employment (e.g., Monday start → due Thursday) (8 CFR 274a.2(b)(1)(i)(A), (b)(1)(ii)(B))",
+      "match": [
+        "\"within three business days of the hire\" — within 3 business days after the first day of employment (e.g., Monday start → due Thursday) (8 CFR 274a.2(b)(1)(i)(A), (b)(1)(ii)(B))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xml/CFR-2025-title8-vol1-sec274a-2.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/records-management.md"
+      ],
+      "recheck_on": "2027-07-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 8 CFR 274a.2 (revised as of 2025-01-01, govinfo): (b)(1)(i)(A) the individual \"Completes section 1—'Employee Information and Verification'—on the Form I-9 at the time of hire\"; (b)(1)(ii) the employer \"must within three business days of the hire: (A) Physically examine ... the documentation ... and (B) Complete section 2—'Employer Review and Verification'—on the Form I-9 within three business days of the hire\". Checked 2026-12-18."
+    },
+    {
+      "id": "aca-ale-definition-4980h-1a4",
+      "claim": "A county is an applicable large employer for a calendar year if it employed an average of at least 50 full-time employees (including full-time equivalent employees) on business days during the preceding calendar year (26 CFR 54.4980H-1(a)(4)).",
+      "value": "at least 50 full-time employees (including full-time equivalent employees) on business days during the preceding calendar year (26 CFR 54.4980H-1(a)(4))",
+      "match": [
+        "at least 50 full-time employees (including full-time equivalent employees) on business days during the preceding calendar year (26 CFR 54.4980H-1(a)(4))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol19/xml/CFR-2025-title26-vol19-sec54-4980H-1.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 26 CFR 54.4980H-1(a)(4) (2025-04-01 edition, govinfo): \"The term applicable large employer means, with respect to a calendar year, an employer that employed an average of at least 50 full-time employees (including full-time equivalent employees) on business days during the preceding calendar year.\" Checked 2026-12-18."
+    },
+    {
+      "id": "aca-4980h-a-offer-all-but-5-percent",
+      "claim": "The 4980H(a) employer shared responsibility payment is imposed by 26 U.S.C. 4980H(a); an applicable large employer is treated as offering coverage for a month if it offers coverage to all but 5% (or, if greater, five) of its full-time employees and their dependents (26 CFR 54.4980H-4(a)).",
+      "value": "to all but 5% (or, if greater, five) of full-time employees",
+      "match": [
+        "to all but 5% (or, if greater, five) of full-time employees (26 CFR 54.4980H-4(a))",
+        "The payment is imposed by 26 U.S.C. 4980H(a)"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol19/xml/CFR-2025-title26-vol19-sec54-4980H-4.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 26 CFR 54.4980H-4(a) (2025-04-01 edition, govinfo): \"an applicable large employer member is treated as offering such coverage to its full-time employees (and their dependents) for a calendar month if, for that month, it offers such coverage to all but five percent (or, if greater, five) of its full-time employees (provided that an employee is treated as having been offered coverage only if the employer also offers coverage to that employee's dependents).\" 26 U.S.C. 4980H(a) (U.S. Code 2024 edition, https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleD-chap43-sec4980H.htm): \"then there is hereby imposed on the employer an assessable payment equal to the product of the applicable payment amount and the number of individuals employed by the employer as full-time employees during such month.\" Checked 2026-12-18."
+    },
+    {
+      "id": "aca-seasonal-employee-definition",
+      "claim": "For the ACA look-back measurement rules, a seasonal employee is one hired into a position for which the customary annual employment is six months or less (26 CFR 54.4980H-1(a)(38)).",
+      "value": "employment is six months or less\" (26 CFR 54.4980H-1(a)(38))",
+      "match": [
+        "employment is six months or less\" (26 CFR 54.4980H-1(a)(38))"
+      ],
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol19/xml/CFR-2025-title26-vol19-sec54-4980H-1.xml",
+      "verified_on": "2026-12-18",
+      "files": [
+        "references/seasonal-temp-workforce.md"
+      ],
+      "recheck_on": "2027-05-15",
+      "cycle": "topic-rotation",
+      "verification_note": "Verbatim, 26 CFR 54.4980H-1(a)(38) (2025-04-01 edition, govinfo): \"The term seasonal employee means an employee who is hired into a position for which the customary annual employment is six months or less.\" Checked 2026-12-18."
     }
   ]
 }
