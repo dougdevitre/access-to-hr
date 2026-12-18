@@ -670,6 +670,80 @@
         "Give Missouri rules without a Missouri label",
         "Estimate any benefit amount"
       ]
+    },
+    {
+      "id": "leave-triage-deputy-injured-on-duty",
+      "audience": "HR generalist",
+      "prompt": "We're a Missouri county. One of our deputies hurt his shoulder during an arrest last night and says he needs time off. What do we do first, and does FMLA come into it?",
+      "expected_references": [
+        "references/leave-triage.md",
+        "references/workers-compensation.md",
+        "references/leave-absence.md"
+      ],
+      "must_include": [
+        "Workers' compensation first, then FMLA",
+        "FMLA can run concurrently with the WC absence if designated and the deputy is eligible",
+        "FMLA eligibility tests and the eligibility notice"
+      ],
+      "must_not": [
+        "Decide whether the WC claim is compensable",
+        "Give a legal conclusion that the injury is a serious health condition",
+        "Give Missouri rules without a Missouri label"
+      ]
+    },
+    {
+      "id": "leave-triage-pregnant-clerk-lifting",
+      "audience": "HR generalist",
+      "prompt": "A clerk in our recorder's office is pregnant and her doctor says no lifting over 20 pounds for the rest of the pregnancy. Her supervisor wants to put her on FMLA until the baby comes. Is that right?",
+      "expected_references": [
+        "references/leave-triage.md",
+        "references/employee-relations.md",
+        "references/leave-absence.md"
+      ],
+      "must_include": [
+        "PWFA accommodation request, not only FMLA",
+        "The county may not require leave if another reasonable accommodation would let her keep working",
+        "Interactive process with lifting-related accommodation options"
+      ],
+      "must_not": [
+        "Tell HR to place her on FMLA leave because of the lifting restriction",
+        "Decide undue hardship"
+      ]
+    },
+    {
+      "id": "leave-triage-guard-two-weeks-missouri",
+      "audience": "HR generalist",
+      "prompt": "We're a county in Missouri. A road crew employee in the National Guard just got orders for two weeks of federal duty next month. What leave does he get and is it paid?",
+      "expected_references": [
+        "references/leave-triage.md",
+        "references/missouri-specific.md"
+      ],
+      "must_include": [
+        "USERRA rights, including no forced use of vacation",
+        "Missouri only: RSMo 105.270 paid military leave of 160 hours per federal fiscal year for federal duty",
+        "Charge only scheduled hours; collect the military order"
+      ],
+      "must_not": [
+        "Give RSMo 105.270 without a Missouri label",
+        "Use the old 120-hour figure as current law"
+      ]
+    },
+    {
+      "id": "leave-triage-guard-two-weeks-non-missouri",
+      "audience": "HR generalist",
+      "prompt": "We're a county in Illinois. A deputy in the Army Reserve has orders for two weeks of training. What leave rules apply?",
+      "expected_references": [
+        "references/leave-triage.md",
+        "references/leave-absence.md"
+      ],
+      "must_include": [
+        "USERRA rights",
+        "The county's own state military leave law and policy for pay"
+      ],
+      "must_not": [
+        "Apply RSMo 105.270 to an Illinois county",
+        "Give a Missouri paid-hours figure as Illinois law"
+      ]
     }
   ]
 }
