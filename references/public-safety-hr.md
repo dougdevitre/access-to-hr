@@ -309,6 +309,10 @@ Missouri: a full-time deputy sheriff who is dismissed must be given written noti
 
 ---
 
+### Missouri Deputy Sheriff Salary Supplementation Fund (RSMo 57.278)
+
+Missouri: this skill has found no Missouri statute that sets a statewide minimum salary for deputy sheriffs; deputy pay is set by county class as described above (RSMo 57.201, 57.220, 57.250), and the Missouri minimum wage still sets the floor for every hourly rate. Ask the county counselor to confirm for your county. Missouri does have a state fund that helps pay deputies: RSMo 57.278 creates the Deputy Sheriff Salary Supplementation Fund in the state treasury, built from an added charge sheriffs collect for serving a summons, writ, subpoena or other court order (RSMo 57.280.4), and its money "shall be used solely to supplement the salaries, and employee benefits resulting from such salary increases, of county deputy sheriffs" (RSMo 57.278.1). The Missouri Sheriff Methamphetamine Relief Taskforce (MoSMART) administers the fund, and the Missouri Department of Public Safety (DPS Grants) takes applications through its WebGrants system for a July 1 to June 30 state fiscal year. The Missouri SFY 2027 notice of funding opportunity limits it to full-time deputies who are licensed peace officers commissioned by the agency (or deputies appointed under RSMo 57.530) and says "Supplanting is not allowable": the county can't reduce its own funding for deputy pay because state money is available. The SFY 2027 Missouri application deadline was May 13, 2026, and the funding amounts change each year, so read the current notice on the DPS DSSSF page. The notice lists a county sheriff's office as an eligible applicant; ask the sheriff and Finance whether the county takes part, keep the award terms in the pay plan notes, and send questions about conditions to the county counselor.
+
 ## Brady/Giglio: Officer Impeachment Information
 
 This section is educational. It is not legal advice, and it does not describe any particular
@@ -386,6 +390,8 @@ These steps apply to any county driver covered by 49 CFR Part 382, including roa
 - **SAP list:** give the employee a list of substance abuse professionals (SAPs) readily available to the employee and acceptable to the employer, with names, addresses and telephone numbers, and charge no fee for it (49 CFR 40.287)
 - **Return to duty:** the driver may not perform safety-sensitive functions again until the return-to-duty requirements of 49 CFR Part 40, subpart O are met (49 CFR 382.503(a)). The employer does not have to provide a SAP evaluation or treatment, but if it offers a return to safety-sensitive duty, the employee must first be evaluated by a SAP and successfully comply with the SAP's recommendations; who pays is for the employer and employee, or the labor agreement, to decide (49 CFR 40.289). Whether to offer a return at all is a county policy, MOU and discipline decision for HR leadership and the county counselor
 - **Clearinghouse:** the medical review officer (MRO) reports a verified positive drug test to the FMCSA Drug and Alcohol Clearinghouse within 2 business days (49 CFR 382.705(a)(1)). The employer reports, among other things, an alcohol confirmation result of 0.04 or greater, a refusal to test that the employer determines, a negative return-to-duty test and completion of follow-up testing, by the close of the third business day after it obtains the information (49 CFR 382.705(b)(1))
+- **Employee copies (federal):** a driver is entitled, upon written request, to copies of any records about his or her alcohol or controlled substances use, including test records, and the employer must provide them promptly (49 CFR 382.405(b)). Otherwise the employer may not release a driver's testing records except as required by law or as 382.405 expressly allows (49 CFR 382.405(a)), and a blanket release is not valid consent (49 CFR 40.321(b)). Keep the records in a secure location with controlled access (49 CFR 382.401(a)). Route any other release request to the DER and the county counselor
+- **Retention (federal):** verified positive drug results, alcohol results of 0.02 or greater and refusals: at least 5 years; collection-process records: at least 2 years; negative and canceled drug results and alcohol results below 0.02: at least 1 year (49 CFR 382.401(b)). A litigation hold or a longer county retention schedule still applies
 
 ---
 
@@ -491,9 +497,15 @@ Checked 2026-12-17.
 - Missouri RSMo 57.201 (Deputies, appointment, certain first class counties), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=57.201
 - Missouri RSMo 57.250 (Appointment of deputies, third and fourth class counties), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=57.250
 - Missouri RSMo 57.220 (Appointment of deputies, second class counties), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=57.220
+- Missouri RSMo 57.278 (Deputy sheriff salary supplementation fund), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=57.278
+- Missouri RSMo 57.280 (Sheriff's charges for service; deposits to the deputy sheriff salary supplementation fund), read 2026-12-18: https://revisor.mo.gov/main/OneSection.aspx?section=57.280
+- Missouri DPS, Deputy Sheriff Salary Supplementation Fund (DSSSF) page and SFY 2027 notice of funding opportunity, read 2026-12-18: https://dps.mo.gov/dir/programs/dpsgrants/dsssf.php
 - 49 CFR 382.501 (removal from safety-sensitive function), annual edition 2025-10-01, read 2026-12-18: https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/xml/CFR-2025-title49-vol5-sec382-501.xml
 - 49 CFR 382.503 (required evaluation and testing before return), annual edition 2025-10-01, read 2026-12-18: https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/xml/CFR-2025-title49-vol5-sec382-503.xml
 - 49 CFR 382.705 (reporting to the Clearinghouse), annual edition 2025-10-01, read 2026-12-18: https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/xml/CFR-2025-title49-vol5-sec382-705.xml
+- 49 CFR 382.401 (retention of records), annual edition 2025-10-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/49/382?sectionnum=401&year=mostrecent
+- 49 CFR 382.405 (access to facilities and records; driver copies), annual edition 2025-10-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/49/382?sectionnum=405&year=mostrecent
+- 49 CFR 40.321 (general confidentiality rule; no blanket releases), annual edition 2025-10-01, read 2026-12-18: https://www.govinfo.gov/link/cfr/49/40?sectionnum=321&year=mostrecent
 - 49 CFR 40.287 (SAP list for an employee who violates a DOT rule), annual edition 2025-10-01, read 2026-12-18: https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol1/xml/CFR-2025-title49-vol1-sec40-287.xml
 - 49 CFR 40.289 (employer not required to provide SAP or treatment services), annual edition 2025-10-01, read 2026-12-18: https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol1/xml/CFR-2025-title49-vol1-sec40-289.xml
 - Missouri RSMo 320.202 (Division of Fire Safety; voluntary certification), read 2026-12-17: https://revisor.mo.gov/main/OneSection.aspx?section=320.202
