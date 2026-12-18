@@ -1662,7 +1662,6 @@
         "180 days to MCHR",
         "r it) (eeoc.gov/time-limits-filing-charge). **Missouri only:** **MCHR 180 days** (RSMo 213.075). |",
         "180 days from the alleged discrimination",
-        "| Employee's deadline to file EEOC charge | 180 days; 300 days where a state agency enforces a similar law | EEOC |",
         "180 days from the alleged act; jurisdictional (late complaints must be dismissed)"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=213.075",
@@ -4642,9 +4641,9 @@
         "Respond by end of 3rd business day after receipt (or explain delay) | RSMo 610.023.3",
         "Requests must be acted on no later than the end of the third business day after the custodian receives them",
         "RSMo 610.023.3",
-        "within 3 business days",
         "no later than the end of the third business day after the custodian receives the request",
-        "no later than the end of the third business day after the custodian receives it (RSMo 610.023.3)"
+        "no later than the end of the third business day after the custodian receives it (RSMo 610.023.3)",
+        "Missouri Sunshine requests answered within 3 business days"
       ],
       "source": "https://revisor.mo.gov/main/OneSection.aspx?section=610.023",
       "jurisdiction": "MO",

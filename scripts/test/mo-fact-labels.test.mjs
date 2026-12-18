@@ -112,34 +112,12 @@ function unlabelledMoMatches(facts, readFile, known = []) {
   return problems;
 }
 
-// MO facts whose match strings also hit text that is not Missouri law. These
-// are ledger anchoring problems, reported in the backlog #76 change rather
-// than fixed silently (match strings are ledger content). Labelling the
-// federal text "Missouri" would be wrong, so they are listed here instead;
-// drop an entry when the ledger's match string is fixed.
-const KNOWN_UNLABELLED = [
-  {
-    fact: "mhra-180-day-filing",
-    file: "references/compliance.md",
-    match: "| Employee's deadline to file EEOC charge | 180 days; 300 days where a state agency enforces a similar law | EEOC |",
-    lines: ["EEOC charge"],
-    reason: "The Missouri (MCHR) fact anchors the federal EEOC-charge row, which is correctly unlabelled and is also anchored by the US fact eeoc-charge-180-300-days. The MCHR row is the next line and is labelled. The ledger should drop this match string from the MCHR fact.",
-  },
-  {
-    fact: "sunshine-3-business-day-response",
-    file: "references/compliance.md",
-    match: "within 3 business days",
-    lines: ["I-9", "Section 2 deadline"],
-    reason: "Generic match string: in this file it also matches the federal Form I-9 deadlines (Section 2, inspection), which must not be labelled Missouri. The Sunshine occurrences (the KPI row and the RSMo 610.023.3 row) are labelled. The ledger should drop this match string; the fact's files are already anchored by the RSMo 610.023.3 and \"third business day\" strings.",
-  },
-  {
-    fact: "sunshine-3-business-day-response",
-    file: "references/records-management.md",
-    match: "within 3 business days",
-    lines: ["8 CFR 274a.2", "Section 2"],
-    reason: "Generic match string: every occurrence in this file is a federal Form I-9 deadline. The fact's Missouri text in this file is anchored by \"RSMo 610.023.3\". The ledger should drop this match string for this file or anchor on Missouri wording.",
-  },
-];
+// MO facts whose match strings also hit text that is not Missouri law (for
+// example a federal Form I-9 line). Labelling that text "Missouri" would be
+// wrong, so the right fix is a Missouri-specific match string in the ledger.
+// If that is not possible, list the case here with a reason and the "lines"
+// substrings that mark the exempt source lines. Empty since backlog #76.
+const KNOWN_UNLABELLED = [];
 
 const readRepoFile = (rel) => {
   try {
