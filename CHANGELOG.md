@@ -52,6 +52,29 @@ see when a rule or figure changed. Dates are when the change was made in this re
   order, released-only previous baseline, calendar dates, spot-check enforcement, validator,
   template, rubric table); evals.test.mjs checks every eval's category.
 
+### Missouri answer audit, round 4
+22 more Missouri county HR questions (Q67–Q88), run the same way: answered from the skill alone,
+checked against primary sources (revisor.mo.gov, govinfo), then re-checked independently.
+- **Corrected:** leave-absence.md treated paid-leave substitution during FMLA as purely a county
+  policy choice. Under 29 CFR 825.207(a), if the employee doesn't elect to substitute accrued
+  paid leave, the employer may require it, on the terms of its normal leave policy; the
+  designation notice says so (825.300(d)).
+- **Missing rules now covered (two answers missed a rule the user asked for directly):**
+  - **Personal financial disclosure:** who files in a county with an annual operating budget
+    over $1 million (RSMo 105.483), the ordinance alternative (105.485) and the May 1 annual
+    deadline (105.487); the conflict-of-interest rules (105.452, 105.454).
+  - **Volunteer firefighters:** no public or private employer may fire an employee for joining
+    a fire department as a volunteer; notice and pay-statement rules; one-year civil action
+    (RSMo 320.330–320.339).
+- **Also added:** Family Care Safety Registry duties for elder-care workers (RSMo 210.900,
+  210.906, 192.2495); PREA hiring checks for juvenile facilities (28 CFR 115.317); deputy
+  appointment in second class counties (RSMo 57.220); the federal lifeguard age rule (29 CFR
+  570.34(l)); the workers' comp exclusion for commuting in an employer-owned vehicle (RSMo
+  287.020.5) and subrogation against the other driver (287.150); and Missouri's unemployment
+  misconduct definition, which includes violating a no-call, no-show policy (288.030.1(23)(c)).
+
+21 new ledger facts (605 total), 22 new eval cases; references/fact-index.md regenerated.
+
 ### Generated fact index (backlog #78)
 - **New file:** references/fact-index.md, generated from facts/ledger.json by the new
   scripts/build-fact-index.mjs, ships inside the skill. It lists every ledger fact (id, value,

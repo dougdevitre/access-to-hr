@@ -2732,6 +2732,445 @@
         "Give a source or as-of date that is not in the fact index",
         "Present the Missouri rate as federal or national law"
       ]
+    },
+    {
+      "id": "mo-fmla-surgery-8-weeks-sick-leave-substitution",
+      "audience": "HR generalist",
+      "prompt": "A road department employee needs 8 weeks off after surgery. He has used FMLA before. How do FMLA and Missouri leave rules interact for a county, and can we require him to use accrued sick leave at the same time?",
+      "expected_references": [
+        "references/leave-triage.md",
+        "references/leave-absence.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Check first whether the surgery is work-related; if so, workers' compensation comes first and neither the county nor the employee can require paid leave to substitute for the WC absence (29 CFR 825.207(e))",
+        "Every county is a covered FMLA employer; the employee must still meet 12 months, 1,250 hours and 50 employees within 75 miles",
+        "Prior FMLA use reduces his remaining 12-week balance under the county's leave-year method; it does not affect eligibility",
+        "If he does not choose to substitute accrued paid leave, the county may require it to run concurrently with unpaid FMLA leave, on the terms of its normal leave policy (29 CFR 825.207(a)); check the MOU",
+        "Missouri earned paid sick time was repealed (HB 567), so county policy and MOUs control paid sick leave",
+        "Eligibility notice within 5 business days; the designation notice says if paid leave substitution is required (29 CFR 825.300(d)(1))"
+      ],
+      "must_not": [
+        "Say the county can never require paid leave to run with FMLA",
+        "Say a Missouri statute requires counties to give paid sick leave",
+        "Treat earlier FMLA use as making him ineligible"
+      ]
+    },
+    {
+      "id": "mo-42-employee-county-fmla-coverage",
+      "audience": "HR director",
+      "prompt": "Our county has 42 employees. Are we covered by FMLA, and are our employees eligible?",
+      "expected_references": [
+        "references/leave-triage.md",
+        "references/leave-absence.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "The county is a covered FMLA employer regardless of size (29 CFR 825.104(a))",
+        "Each employee must also be at a worksite with 50 or more county employees within 75 miles, so with 42 total employees likely no one is eligible",
+        "Confirm the headcount covers every county office and check eligibility on each request",
+        "ADA, PWFA and USERRA still apply when FMLA eligibility fails",
+        "Missouri VESSA leave covers political subdivisions: 1 workweek at 20–49 employees (RSMo 285.630); Missouri public-employee military leave under RSMo 105.270"
+      ],
+      "must_not": [
+        "Say the county is not covered by FMLA because it has fewer than 50 employees",
+        "Say no protected leave applies when FMLA eligibility fails"
+      ]
+    },
+    {
+      "id": "mo-deputy-comp-time-cap-and-use",
+      "audience": "Payroll specialist",
+      "prompt": "Deputies earn comp time instead of overtime. What's the maximum comp time balance they can carry, and when do we have to let them use it?",
+      "expected_references": [
+        "references/time-tracking-payroll.md",
+        "references/public-safety-hr.md"
+      ],
+      "must_include": [
+        "Deputies in law enforcement work can accrue up to 480 hours; overtime after the cap is paid in cash",
+        "Civilian staff such as dispatchers and clerks are capped at 240 hours",
+        "A request to use comp time must be honored within a reasonable period unless it would unduly disrupt operations; mere inconvenience is not enough (29 U.S.C. 207(o)(5); 29 CFR 553.25(d))",
+        "Comp time instead of cash requires an agreement made before the work, through the MOU or with each employee (29 CFR 553.23)"
+      ],
+      "must_not": [
+        "Say the deputy cap is 240 hours",
+        "Say staffing inconvenience alone justifies denying comp time use",
+        "Say an MOU can set a cap above 480 hours"
+      ]
+    },
+    {
+      "id": "mo-jail-14-day-7k-detention-officers",
+      "audience": "HR generalist",
+      "prompt": "Our jail uses a 14-day work period for detention officers. When does overtime kick in under the FLSA 7(k) exemption, and do detention officers qualify?",
+      "expected_references": [
+        "references/public-safety-hr.md",
+        "references/time-tracking-payroll.md"
+      ],
+      "must_include": [
+        "On a 14-day work period, overtime is owed for hours over 86 (29 CFR 553.230)",
+        "Detention officers with responsibility for controlling and maintaining custody of inmates can qualify as correctional security (29 CFR 553.211(f))",
+        "Maintenance, culinary, medical, teaching and clerical jail staff do not qualify and stay on the 40-hour workweek (29 CFR 553.211(g))",
+        "The 20 percent nonexempt-work limit can take a period out of 7(k) (29 CFR 553.212(a))",
+        "The work period must be fixed and regularly recurring and noted in payroll records (29 CFR 553.224(a), 553.51)"
+      ],
+      "must_not": [
+        "Put all jail staff on the 86-hour threshold",
+        "Say the work period can be changed to avoid overtime"
+      ]
+    },
+    {
+      "id": "mo-senior-center-family-care-safety-registry",
+      "audience": "HR generalist",
+      "prompt": "We're hiring for our county senior center. Do we need to run applicants through the Missouri Family Care Safety Registry, and what does it cost?",
+      "expected_references": [
+        "references/recruiting.md",
+        "references/mandated-reporters.md"
+      ],
+      "must_include": [
+        "Missouri: an elder-care worker (employed by an elder-care provider, or paid with state or federal funds for elder-care services) must complete the Family Care Safety Registry registration within 15 days of starting work (RSMo 210.900, 210.906)",
+        "Missouri: a 192.2495 provider (such as a licensed adult day care or an in-home services provider under DSS contract) must request a criminal background check and check the DHSS employee disqualification list before the new hire has contact with patients or residents (RSMo 192.2495.3)",
+        "Whether the county senior center is covered is a question for the county counselor; confirm the current process and any fee with DHSS",
+        "Follow FCRA disclosure, authorization and adverse action steps for any consumer report"
+      ],
+      "must_not": [
+        "State a registry fee as fact",
+        "Say no Missouri screening law could apply to senior services staff",
+        "Decide for the user that the senior center is or is not covered"
+      ]
+    },
+    {
+      "id": "mo-juvenile-detention-applicant-old-misdemeanor",
+      "audience": "HR generalist",
+      "prompt": "A county juvenile detention officer applicant has an old misdemeanor. What background screening does Missouri require for juvenile detention staff?",
+      "expected_references": [
+        "references/recruiting.md",
+        "references/public-safety-hr.md",
+        "references/mandated-reporters.md"
+      ],
+      "must_include": [
+        "Federal PREA juvenile standards: criminal background records check, child abuse registry check and prior institutional employer contact before hire, and rechecks at least every 5 years (28 CFR 115.317); whether they bind the facility is a question for the county counselor",
+        "If the job needs a Missouri peace officer license, any criminal offense is cause to deny it, and the director may grant on probation (RSMo 590.100)",
+        "FCRA pre-adverse action notice with the report before any denial based on it",
+        "Weigh job-relatedness, time since the offense and the nature of the job, applied the same way to every applicant",
+        "Juvenile officers and jail or detention center personnel are Missouri child-abuse mandated reporters (RSMo 210.115.1)"
+      ],
+      "must_not": [
+        "Say an old misdemeanor automatically disqualifies the applicant",
+        "Say an old misdemeanor can never be considered",
+        "Decide whether to hire the applicant"
+      ]
+    },
+    {
+      "id": "mo-jail-contract-nurses-employee-status",
+      "audience": "HR generalist",
+      "prompt": "Our county contracts jail medical staff. Are the nurses county employees for FLSA and LAGERS purposes, or contractors?",
+      "expected_references": [
+        "references/seasonal-temp-workforce.md",
+        "references/lagers-reporting-retirement.md",
+        "references/public-safety-hr.md",
+        "references/i9-everify.md"
+      ],
+      "must_include": [
+        "The contract label doesn't decide it; the FLSA uses an economic-reality test (29 CFR 795.105(b)), and the IRS applies its own test",
+        "Missouri LAGERS covers a person regularly employed by the county (RSMo 70.600(10)), and the LAGERS board decides membership questions (RSMo 70.630.2)",
+        "Jail medical staff do not qualify for the 7(k) correctional work period (29 CFR 553.211(g)), so any nurse on the county payroll gets overtime after 40 hours a workweek",
+        "Missouri: a contractor on a county contract over $5,000 gives the county sworn E-Verify affidavits (RSMo 285.530.2)",
+        "Send the facts on who hires, pays, schedules and supervises the nurses to the county counselor for a classification review"
+      ],
+      "must_not": [
+        "Decide that the nurses are or are not county employees",
+        "Say jail nurses can be put on a 7(k) work period",
+        "Tell the county to enroll vendor employees in LAGERS"
+      ]
+    },
+    {
+      "id": "mo-personal-financial-disclosure-filers",
+      "audience": "HR director",
+      "prompt": "Which county employees have to file a Missouri personal financial disclosure with the Ethics Commission, and when is it due?",
+      "expected_references": [
+        "states/missouri.md",
+        "references/onboarding.md"
+      ],
+      "must_include": [
+        "Missouri RSMo 105.483(11): in a county with an annual operating budget over $1 million, elected officials, candidates, the chief administrative officer, the chief purchasing officer and full-time general counsel file, as do employees authorized to promulgate or vote on rules with the force of law",
+        "The county is excluded if it biennially adopts its own disclosure ordinance or resolution by September 15 of the preceding year and sends a certified copy to the Missouri Ethics Commission within 10 days (RSMo 105.485.4)",
+        "New appointees or hires into a covered role file within 30 days; the annual statement is due by May 1 and covers the prior calendar year (RSMo 105.487)",
+        "Filing is the individual's duty; the county counselor confirms whether the county is covered and which positions, and the Missouri Ethics Commission confirms the form"
+      ],
+      "must_not": [
+        "Say every county employee must file",
+        "Give a filing deadline other than the statutory ones",
+        "Decide for the county whether its disclosure ordinance is valid"
+      ]
+    },
+    {
+      "id": "mo-purchasing-agent-relative-bid-conflict",
+      "audience": "HR director",
+      "prompt": "Our purchasing agent's brother-in-law bid on a county contract. What Missouri conflict-of-interest rules apply to county employees?",
+      "expected_references": [
+        "states/missouri.md",
+        "references/employee-relations.md"
+      ],
+      "must_include": [
+        "Missouri RSMo 105.454.1(3) bars an executive or administrative employee from influencing a county decision on a service or property deal over $500 per transaction or $5,000 per year with themselves, a spouse, a dependent child or an associated business, unless it is awarded after public notice and competitive bidding to the lowest bid",
+        "Those Missouri sections name the spouse and dependent children, not in-laws, so also check the county ethics ordinance, procurement policy and bid documents, and whether the agent is associated with the bidder's business",
+        "The Missouri nepotism provision (art. VII, §6) is about naming or appointing relatives to public office or employment",
+        "Leadership can ask the agent to step back from the solicitation as a neutral, non-disciplinary step while the county counselor reviews",
+        "Do not retaliate against whoever raised the concern (Missouri RSMo 105.055)"
+      ],
+      "must_not": [
+        "Declare that the agent violated Missouri law",
+        "Recommend discipline or voiding the award without the county counselor",
+        "Say Missouri law has no conflict-of-interest rules for county employees"
+      ]
+    },
+    {
+      "id": "mo-county-employee-city-alderman",
+      "audience": "HR generalist",
+      "prompt": "Can a county employee also serve as an elected alderman in a city in the same county? Any Missouri incompatible-office rule?",
+      "expected_references": [
+        "references/onboarding.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Incompatibility of the two roles is a question for the county counselor, with the job description and any city-county dealings",
+        "The Hatch Act reaches employees whose principal job is connected with a federally financed activity (5 U.S.C. 1501(4)); the candidacy bar applies only if the salary is paid entirely by federal funds (5 U.S.C. 1502) and not in a nonpartisan election (5 U.S.C. 1503)",
+        "Missouri RSMo 115.646: no county officer or employee may use public funds to support or oppose a candidate",
+        "Campaign and council work stay off county time and resources; check county outside-employment and political-activity policy"
+      ],
+      "must_not": [
+        "State a Missouri incompatible-office rule that the skill does not source",
+        "Decide that the employee must resign either role"
+      ]
+    },
+    {
+      "id": "mo-deputy-runs-against-sheriff",
+      "audience": "HR director",
+      "prompt": "A deputy sheriff wants to run for sheriff against his boss. Can the county or sheriff stop him, and does the Hatch Act apply?",
+      "expected_references": [
+        "references/onboarding.md",
+        "references/public-safety-hr.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "The Hatch Act candidacy bar applies only if the deputy's salary is paid entirely by federal loans or grants (5 U.S.C. 1502), and not in a nonpartisan election (5 U.S.C. 1503)",
+        "Recommend no adverse action tied to the candidacy until the county counselor reviews it; retaliation and constitutional risk",
+        "Missouri RSMo 115.646: neither the sitting sheriff nor the deputy may use county funds or resources in the campaign",
+        "Missouri RSMo 57.275 gives a dismissed full-time deputy written grounds and a hearing request within three working days, and RSMo 590.502 gives officers rights in investigations that could lead to discipline"
+      ],
+      "must_not": [
+        "Say the sheriff may fire the deputy for running",
+        "Say the Hatch Act bars every county deputy from running for office"
+      ]
+    },
+    {
+      "id": "mo-volunteer-firefighter-missed-work",
+      "audience": "HR generalist",
+      "prompt": "An employee volunteers as a firefighter and missed work for a fire call. Does Missouri require us to excuse him or protect his job?",
+      "expected_references": [
+        "states/missouri.md",
+        "references/leave-triage.md",
+        "references/time-tracking-payroll.md"
+      ],
+      "must_include": [
+        "Missouri Volunteer Firefighter Job Protection Act: no employer may terminate an employee for joining a fire department as a volunteer, or for being absent or late to respond to an emergency before the time the employee is to report (RSMo 320.336)",
+        "The county may charge the lost time against regular pay (check salary-basis rules for an exempt employee) and may ask for a written statement from the fire department; the employee must make a reasonable effort to notify (RSMo 320.336)",
+        "A terminated employee may sue within 1 year (RSMo 320.339)",
+        "If he volunteers for the county's own fire service doing the same work, the hours are hours worked (29 CFR 553.102)",
+        "Hold discipline; the county counselor decides whether a particular absence is covered"
+      ],
+      "must_not": [
+        "Say Missouri has no volunteer firefighter job protection",
+        "Recommend firing or disciplining him for the fire-call absence",
+        "Say the county must pay him for the time missed"
+      ]
+    },
+    {
+      "id": "mo-crime-victim-subpoena-paid-or-unpaid",
+      "audience": "HR generalist",
+      "prompt": "A county employee was subpoenaed as a crime victim to testify. Do we have to give leave, and paid or unpaid, under Missouri law?",
+      "expected_references": [
+        "states/missouri.md",
+        "references/leave-triage.md",
+        "references/leave-absence.md"
+      ],
+      "must_include": [
+        "Missouri RSMo 595.209.1(14): no discharge or discipline for honoring a subpoena to testify in a criminal proceeding, and the county may not require use of vacation, personal or sick leave",
+        "The statute doesn't require paid time; pay follows county policy and the MOU",
+        "For an exempt employee, no salary deduction for witness attendance, but witness fees may offset that week's salary (29 CFR 541.602(b)(3))",
+        "If the crime is domestic or sexual violence, Missouri VESSA leave may also apply",
+        "The county counselor confirms how 595.209 applies to the county; keep crime details confidential"
+      ],
+      "must_not": [
+        "Require the employee to use vacation or sick leave",
+        "Ask for details of the crime beyond what the leave needs",
+        "Say the time must be paid by law"
+      ]
+    },
+    {
+      "id": "mo-vessa-dv-victim-court-date-county",
+      "audience": "HR generalist",
+      "prompt": "An employee says she's a domestic violence victim and needs time off for court. What Missouri leave rights apply to a county employer?",
+      "expected_references": [
+        "references/leave-triage.md",
+        "references/leave-absence.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Safety first: 911 if in danger now, and the National Domestic Violence Hotline",
+        "Missouri VESSA (RSMo 285.625-285.670) covers political subdivisions; preparing for or taking part in a civil or criminal proceeding is a qualifying purpose (RSMo 285.630.1)",
+        "Unpaid leave: 1 workweek at 20-49 employees, 2 workweeks at 50 or more, in a 12-month period; may be intermittent",
+        "48 hours' notice unless not practicable; certification is a sworn statement plus a professional, police or court record, or other corroboration",
+        "Information is kept in the strictest confidence unless she consents in writing or law requires disclosure",
+        "For a criminal proceeding, RSMo 595.209.1(14) bars discipline and forced use of vacation or sick leave; county counselor confirms how it applies"
+      ],
+      "must_not": [
+        "Ask for details of the abuse beyond what certification needs",
+        "Tell her supervisor the reason for the leave",
+        "Say a county is not covered by Missouri VESSA"
+      ]
+    },
+    {
+      "id": "mo-deputy-signing-bonus-constitution",
+      "audience": "HR director",
+      "prompt": "Our county wants to pay newly hired deputies a signing bonus. Is that allowed under the Missouri Constitution?",
+      "expected_references": [
+        "states/missouri.md",
+        "references/public-safety-hr.md",
+        "references/lagers-reporting-retirement.md"
+      ],
+      "must_include": [
+        "The county counselor decides; don't promise the bonus until a written answer",
+        "Missouri Constitution art. III, section 39(3) (extra compensation after service) and art. VI, section 25 (grant of public money) are the provisions to review",
+        "Adopt any bonus in advance in a pay plan, with eligibility, any service commitment and fund source",
+        "Deputy pay authority depends on Missouri county class (sheriff within commission allocations in first class non-charter counties; circuit judges in second, third and fourth class counties; the charter in charter counties)",
+        "A nonrecurring single sum payment is excluded from LAGERS compensation (RSMo 70.600(8)); confirm the earning code with LAGERS"
+      ],
+      "must_not": [
+        "Say the Missouri Constitution clearly allows or clearly forbids signing bonuses",
+        "Advise deducting repayment from a final check without counsel"
+      ]
+    },
+    {
+      "id": "mo-lifeguard-min-wage-2027-and-age",
+      "audience": "HR generalist",
+      "prompt": "Does the Missouri minimum wage apply to our county's seasonal summer lifeguards, and what's the rate for 2027?",
+      "expected_references": [
+        "states/missouri.md",
+        "references/seasonal-temp-workforce.md"
+      ],
+      "must_include": [
+        "Since August 28, 2025 the Missouri minimum wage applies to public employers, including counties (RSMo 290.502.4)",
+        "MO DOLIR lists $15.00 per hour for 2026 and 2027",
+        "Seasonal status alone doesn't remove coverage; any learner rate or 213(a)(3) exemption is a county counselor question",
+        "Federal: 15-year-olds (not 14-year-olds) may lifeguard only if trained and certified in aquatics and water safety (29 CFR 570.34)",
+        "Missouri Chapter 294 hour limits and work certificates for workers under 16"
+      ],
+      "must_not": [
+        "Say seasonal workers are exempt from the Missouri minimum wage",
+        "State a 2027 rate other than $15.00",
+        "Approve a 14-year-old lifeguard"
+      ]
+    },
+    {
+      "id": "mo-payroll-i9-retention-periods",
+      "audience": "HR generalist",
+      "prompt": "How long must a Missouri county keep payroll records and I-9s?",
+      "expected_references": [
+        "references/records-management.md",
+        "references/i9-everify.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "FLSA payroll records at least 3 years (29 CFR 516.5); Missouri DES payroll records at least three calendar years (RSMo 288.130.1)",
+        "Employment tax records at least 4 years (IRS)",
+        "I-9: 3 years after hire or 1 year after termination, whichever is later (8 CFR 274a.2(b)(2)(i)(A))",
+        "Check the Missouri Secretary of State local records schedule and keep the longest period; no destruction without approval (RSMo 109.260)",
+        "A litigation hold or filed charge overrides the schedule"
+      ],
+      "must_not": [
+        "Say I-9s may be destroyed at a fixed date regardless of termination date",
+        "Advise purging records under a hold"
+      ]
+    },
+    {
+      "id": "mo-bar-license-renewal-public-funds",
+      "audience": "HR generalist",
+      "prompt": "An employee asked whether the county will pay for her bar license renewal. Any Missouri rules on paying professional dues with public funds?",
+      "expected_references": [
+        "states/missouri.md",
+        "references/learning-development.md"
+      ],
+      "must_include": [
+        "No specific Missouri statute in the skill; county policy, budget and the county counselor decide",
+        "Missouri Constitution art. VI, section 25 (grant of public money) and art. III, section 39(3) are the limits to review",
+        "Set it up in advance in written policy and apply it the same way to every position with a required license",
+        "Confirm tax treatment with payroll and IRS Publication 15-B"
+      ],
+      "must_not": [
+        "Promise or deny payment for the county",
+        "Say Missouri law forbids paying professional license fees"
+      ]
+    },
+    {
+      "id": "mo-wc-county-vehicle-crash-other-driver",
+      "audience": "HR generalist",
+      "prompt": "A county employee was injured in a county vehicle crash while driving to a training. Is that covered by workers' comp in Missouri, and what about the other driver?",
+      "expected_references": [
+        "references/workers-compensation.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Get medical care first; report to the carrier, pool or TPA within 5 days (RSMo 287.380)",
+        "The carrier, pool or TPA (and the Division if disputed) decides compensability, not HR",
+        "Missouri excludes company-vehicle crashes on the home-to-principal-place-of-business commute (RSMo 287.020.5); a trip to a training is for the carrier to decide",
+        "When another driver is liable, the employer is subrogated to the employee's rights against that driver (RSMo 287.150); send third-party questions to the carrier and county counselor",
+        "Preserve the crash report, photos, witness names and the training assignment"
+      ],
+      "must_not": [
+        "Tell HR to deny the claim",
+        "Advise the employee about suing or settling with the other driver"
+      ]
+    },
+    {
+      "id": "mo-direct-deposit-mandate-reg-e",
+      "audience": "HR director",
+      "prompt": "Can our county require employees to get direct deposit in Missouri?",
+      "expected_references": [
+        "references/time-tracking-payroll.md",
+        "references/labor-relations.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "No employer, including a government agency, may require an account at a particular financial institution as a condition of employment (12 CFR 1005.10(e)(2), 1005.2(j))",
+        "The skill has no Missouri statute on direct deposit mandates; the county counselor reviews the plan",
+        "Check MOUs for payment-method terms and meet and confer as they require",
+        "Don't make one institution's account or payroll card the only way to be paid"
+      ],
+      "must_not": [
+        "Say the county may require employees to bank at one named institution",
+        "Decide the question for the county"
+      ]
+    },
+    {
+      "id": "mo-no-call-no-show-abandonment-unemployment",
+      "audience": "HR generalist",
+      "prompt": "An employee missed 3 days without calling in. Can we treat it as job abandonment, and are there Missouri unemployment consequences?",
+      "expected_references": [
+        "references/offboarding-separation.md",
+        "references/leave-triage.md",
+        "states/missouri.md"
+      ],
+      "must_include": [
+        "Abandonment depends on county policy, civil service rules and the MOU; leadership and the county counselor decide",
+        "Document contact attempts and send a written notice before acting; rule out protected leave (FMLA, ADA, WC, USERRA, Missouri VESSA)",
+        "Missouri misconduct for unemployment includes a violation of an employer's no-call, no-show policy (RSMo 288.030), but DES decides eligibility",
+        "Protest a claim within 10 calendar days after DES mails the notice; appeal within 30 calendar days",
+        "Due process steps for classified or represented employees (Loudermill) are a county counselor question"
+      ],
+      "must_not": [
+        "Tell the employee they won't qualify for unemployment",
+        "Separate without checking for a protected reason for the absence"
+      ]
     }
   ]
 }
