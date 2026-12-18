@@ -644,7 +644,7 @@ items.csv is sorted in this order.
 
 **Conditional offer letter — Notes for HR**
 
-- `L-d3a6e20082` [templates/conditional-offer-letter.md:98](../templates/conditional-offer-letter.md#L98) — THE MOU
+- `L-d3a6e20082` [templates/conditional-offer-letter.md:103](../templates/conditional-offer-letter.md#L103) — THE MOU
 
 **Death in service — Step 2 — Workday and Payroll**
 

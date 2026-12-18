@@ -87,19 +87,24 @@ Accepted: [CANDIDATE SIGNATURE]          Date: [DATE SIGNED]
 - Background check: run it through references/recruiting.md, "Background Check
   Adverse-Action Workflow (FCRA)". The two sentences in the letter about the check fit a report
   from a consumer reporting agency (a screening company); for a check the county runs itself,
-  ask the county counselor what notice applies and adjust them. Never withdraw an offer the same
+  ask the county counselor what notice applies and adjust them. Delete both sentences when the
+  job category has no background check condition. If the stand-alone disclosure and written
+  authorization were already given and signed before the offer, change the first sentence to
+  say so. Never withdraw an offer the same
   day a report comes back: a withdrawal based in whole or in part on a report goes through the
   pre-adverse notice, the waiting period and the final decision by HR leadership and the
   appointing authority with the county counselor.
 - Conditions are chosen for the job category, never for one candidate. Do not add an exam or
   a check because of something a candidate said or disclosed; a mention of a health condition
-  or a request for a change goes to the accommodation process (templates/accommodation-request-acknowledgment.md).
+  or a request for a change goes to the accommodation process: references/recruiting.md,
+  "Accommodations in the Hiring Process", then references/employee-relations.md, "ADA Reasonable
+  Accommodation".
 - Union information line: keep it only if the MOU requires the county to give the union's
   information in an offer or a notice to new hires [CHECK LOCALLY: THE MOU]; otherwise delete it.
 - Retirement plan line: name the plan and say only whether the position is eligible, as the
-  plan and the county's participation decide. For Missouri counties, eligibility for the
-  statewide local government retirement system turns on the county's elected annual hours and
-  covered departments: see references/benefits.md, "Retirement Plans", and
+  plan and the county's participation decide. For a Missouri county that participates in the
+  statewide local government retirement system, eligibility turns on the county's elected annual
+  hours and covered departments: see references/benefits.md, "Retirement Plans", and
   references/lagers-reporting-retirement.md. Never state contribution rates, vesting or benefit
   estimates in the letter; delete the line when the county has no plan for the position.
 
