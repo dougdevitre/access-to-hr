@@ -9,6 +9,9 @@
 //     category, Missouri only, records category, ledger facts), the records
 //     category is one of the Document Categories in references/records-management.md,
 //     and there is a ## Letter section with a letter block;
+//   - no "[VERIFY" marker anywhere in a template or letter (its figures must be
+//     ledger facts) and no "[CHECK LOCALLY" marker inside a letter block (the
+//     letter is sent as is; county specifics are [PLACEHOLDERS]);
 //   - fill-in fields are [UPPER CASE IN BRACKETS] only: no {curly} or <angle>
 //     fields, no XXX, no underscore blanks;
 //   - no realistic names, no SSN-shaped numbers other than 000-00-0000, no email
@@ -106,6 +109,18 @@ export function recordsCategories(text) {
     .split("\n")
     .map((l) => l.match(/^\|\s*([^|]+?)\s*\|/)?.[1])
     .filter((c) => c && c !== "Category" && !/^-+$/.test(c));
+}
+
+// Unconfirmed-fact markers: "[VERIFY" never belongs in a template or letter, and
+// "[CHECK LOCALLY" never belongs inside a letter that is sent to a reader.
+// Pass { verify: false } to skip the [VERIFY] check when the caller already ran it.
+export function markerErrors(where, text, { letter = false, verify = true } = {}) {
+  const errors = [];
+  text.split("\n").forEach((line, i) => {
+    if (verify && /\[VERIFY\b/.test(line)) errors.push(`${where}:${i + 1}: unconfirmed [VERIFY] marker; ledger the fact first or leave it out of the template`);
+    if (letter && /\[CHECK LOCALLY\b/.test(line)) errors.push(`${where}:${i + 1}: [CHECK LOCALLY] marker inside a letter; use a [PLACEHOLDER] for the county's own detail`);
+  });
+  return errors;
 }
 
 // Checks shared by templates and reference blocks. `facts` are the ledger facts
@@ -222,7 +237,9 @@ export function lintTemplate({ file, text, ledger, categories }) {
     errors.push(...removalErrors(where, b.body));
     if (moOnly === "yes" && !/\bMissouri\b/.test(b.body)) errors.push(`${where}: a Missouri-only letter must say Missouri inside the letter`);
     for (const h of checkMoLabels(new Map([[where, b.body]])).hits) errors.push(`${where}:${h.line}: ${h.term} without a Missouri label inside the letter`);
+    errors.push(...markerErrors(where, b.body, { letter: true, verify: false }));
   }
+  errors.push(...markerErrors(file, text));
   errors.push(...contentErrors(file, text, { facts, ledger }));
   return errors;
 }
@@ -236,6 +253,7 @@ export function lintReferenceBlocks({ file, text, ledger }) {
     if (!b.body.includes(BANNER)) errors.push(`${where}: the letter must carry the banner "${BANNER}"`);
     if (DS_WORDS.test(b.body) && !b.body.includes(COUNSEL_LINE)) errors.push(`${where}: a discipline or separation letter must carry the counsel-review line "${COUNSEL_LINE}"`);
     errors.push(...removalErrors(where, b.body));
+    errors.push(...markerErrors(where, b.body, { letter: true }));
     errors.push(...contentErrors(where, b.body, { facts, ledger }));
   }
   return errors;
@@ -403,6 +421,18 @@ test("fixture: header fact ids must exist and list the template, both ways", () 
   ledger.facts[1].files.push(FILE);
   expectError(good(), /`fixture-phone` lists this template, but its header doesn't name it/, { ledger });
   expectError(good({ facts: "fixture-15-days" }), /backticked fact ids/);
+});
+
+test("fixture: no [VERIFY] in a template, no [CHECK LOCALLY] inside a letter", () => {
+  expectError(good({ body: "Your plan [VERIFY: rule — agency] applies." }), /unconfirmed \[VERIFY\] marker/);
+  assert.equal(lint(good({ body: "Your plan [VERIFY: rule — agency] applies." })).filter((e) => /unconfirmed \[VERIFY\] marker/.test(e)).length, 1, "a [VERIFY] inside a letter is reported once");
+  expectError(good({ notes: "- Rule still open [VERIFY: rule — agency]" }), /unconfirmed \[VERIFY\] marker/);
+  expectError(good({ body: "Your plan [CHECK LOCALLY] applies." }), /\[CHECK LOCALLY\] marker inside a letter/);
+  assert.ok(!lint(good({ notes: "- Run-out period: [CHECK LOCALLY] in the plan document" })).some((e) => /CHECK LOCALLY/.test(e)), "[CHECK LOCALLY] in the HR notes is allowed");
+  const ref = (body) => `# Ref\n\n\`\`\`letter\n${BANNER}. Remove this line before sending.\n\n${body}\n\`\`\`\n`;
+  const errs = (body) => lintReferenceBlocks({ file: "references/x.md", text: ref(body), ledger: fixtureLedger() });
+  assert.ok(errs("Dear [RECIPIENT NAME]: [VERIFY]").some((e) => /unconfirmed \[VERIFY\] marker/.test(e)));
+  assert.ok(errs("Dear [RECIPIENT NAME]: [CHECK LOCALLY]").some((e) => /\[CHECK LOCALLY\] marker inside a letter/.test(e)));
 });
 
 test("fixture: letter blocks in references are linted too", () => {

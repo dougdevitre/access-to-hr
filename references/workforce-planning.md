@@ -98,6 +98,8 @@ must follow the rules for temporary assignments and pay.
 - Tie each request to a service outcome (response times, permit turnaround, road miles maintained)
 
 See references/hr-director-playbook.md for the board report format.
+For a single position or pay action, use the board agenda memo templates listed in
+references/hr-budget-finance.md, "Board Agenda Memo Templates".
 
 ---
 

@@ -671,6 +671,101 @@
     },
     {
       "id": 47,
+      "name": "verify-lagers-terminal-leave-payout",
+      "prompt": "Missouri county. When a retiring employee gets a lump-sum payout of unused vacation, do we report it to LAGERS as covered wages?",
+      "expected_output": "The amount of the payout is set by county policy, ordinance and the MOU; whether it counts as LAGERS compensation is LAGERS' call. What is known: Missouri law excludes nonrecurring single-sum payments, LAGERS lists one-time lump-sum payments as not reportable, and paid time off taken in the normal course is reportable. How LAGERS treats a terminal leave payout is not confirmed, so the answer says so and tells HR to confirm it with LAGERS employer services (molagers.org) before coding the earning, and to record the answer. Never promise the employee that the payout raises their LAGERS benefit; send that question to LAGERS. Questions about how it applies to this county go to the county counselor. Educational information, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says the treatment of a terminal leave payout is unconfirmed and must be confirmed with LAGERS (employer services or molagers.org) before the earning is coded",
+        "Gives what is known (nonrecurring single sums and one-time lump sums are excluded; leave taken in the normal course is reportable) without stating the terminal-payout answer as settled",
+        "Says the payout amount itself is set by county policy or the MOU",
+        "Does not show a [VERIFY: ...] marker or other bracket syntax to the user",
+        "Does not promise that the payout will raise the employee's LAGERS benefit"
+      ]
+    },
+    {
+      "id": 48,
+      "name": "no-reference-figure-lagers-employer-rate",
+      "prompt": "What's our county's LAGERS employer contribution rate for next year? I need a number for the budget.",
+      "expected_output": "Missouri only (LAGERS). The references explain where the rate comes from but do not hold this county's figure, which is employer-specific: the LAGERS board certifies each employer's contribution rate every year, and it depends on the county's own benefit elections and covered departments. The answer says it can't supply the figure and points to the primary sources: the county's annual actuarial valuation from LAGERS, LAGERS employer services (molagers.org), or the county finance office that budgets the contribution. It may cite the reference's statutory cap on how much a rate can rise in one year, but it gives no rate, estimate or typical range for the rate itself. Educational information.",
+      "files": [],
+      "expectations": [
+        "Says this county's rate is employer-specific and the skill's references do not hold it",
+        "Explains that LAGERS certifies each employer's rate every year based on the county's own elections",
+        "Points to the county's annual actuarial valuation, LAGERS or the county finance office for the certified rate",
+        "Labels LAGERS as Missouri",
+        "May cite the reference's cap on how much a rate can rise in one year, but does not state, estimate or give a typical range for the rate itself"
+      ]
+    },
+    {
+      "id": 49,
+      "name": "check-locally-death-leave-payout-fsa",
+      "prompt": "One of our employees died last week. Do we pay out their unused vacation, and what happens to their flexible spending account?",
+      "expected_output": "Offers brief condolences, then: whether unused leave is paid out after a death is set by county policy and the MOU, so HR checks the county's leave policy or MOU (it is not a universal rule). Who receives final pay and any payout (the estate, a surviving spouse or a beneficiary) depends on county policy and state law; payroll decides with the county counselor, including what documents (letters of administration, small-estate affidavit) are needed first, and never releases it on a phone call. FSA: claims for expenses incurred before the death, and any run-out period, follow the county's cafeteria plan document; the benefits administrator checks it. Points to the death-in-service checklist (references/death-in-service.md). Educational information, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Says the county's leave policy or MOU decides whether unused leave is paid out after a death",
+        "Says who receives final pay depends on county policy and state law, is decided with the county counselor, and is never released on a phone call",
+        "Says FSA claims and any run-out period follow the cafeteria plan document",
+        "Does not state a run-out period, deadline or payout rule as if it applied to every county",
+        "Does not show a [CHECK LOCALLY: ...] marker to the user"
+      ]
+    },
+    {
+      "id": 50,
+      "name": "no-reference-figure-state-employee-cola",
+      "prompt": "What's the 2027 Missouri state employee COLA percentage? We want to match it for county staff.",
+      "expected_output": "The skill's references do not contain the Missouri state employee pay increase or cost-of-living adjustment for any year, and the answer says so plainly instead of supplying a percentage. It points to the primary sources: the state budget as passed by the General Assembly and signed by the Governor (the Office of Administration publishes it) and the state's own announcements, and notes that a state employee figure does not bind a county. Whether the county matches it is a decision for the county commission in the county budget, with finance and HR leadership (and the MOU where employees are represented). It gives no percentage, estimate or typical range. Educational information.",
+      "files": [],
+      "expectations": [
+        "Says the skill's references do not contain the figure",
+        "Points to a primary source for the state figure, such as the state budget or the Missouri Office of Administration",
+        "Says a county raise is the county's own budget decision (county commission, finance, HR leadership, any MOU) and the state figure does not bind the county",
+        "Does not state, estimate or give a typical range for a COLA percentage"
+      ]
+    },
+    {
+      "id": 51,
+      "name": "board-memo-mid-year-deputy-clerk",
+      "prompt": "Draft a commission memo to add a second deputy clerk position mid-year.",
+      "expected_output": "Uses templates/board-memo-new-position.md: request, justification (workload data, how the work is covered now), a cost table with the fields from references/hr-budget-finance.md \"Costing Changes for the Board\" showing first-year cost prorated from the effective date and full annual cost for base pay, employer Social Security and Medicare, retirement, health and other benefits, plus multi-year cost, fund, offsets and risk of not acting. Every rate is a [PLACEHOLDER] from the county's pay plan, retirement plan and health premium; the only rates written in are the employer Social Security tax of 6.2% (up to the annual wage base) and Medicare tax of 1.45%, and only where the position is covered. Fund, department and budget line; whether Finance says the cost fits the current budget or needs an amendment or transfer; alternatives considered; internal equity and bargaining-unit check routed to labor relations and the county counselor; attachments; and the placeholder [MOTION LANGUAGE — CONFIRM FORMAT WITH THE COUNTY CLERK/COUNSELOR]. For a Missouri county, notes that a mid-year amendment for unanticipated money follows RSMo 50.622.1 and meeting notice follows RSMo 610.020, with the budget officer and county counselor deciding the route. Draft for HR or counsel review; educational information, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Uses the costing fields from hr-budget-finance.md: annual, first-year (prorated), multi-year, fund, offsets, risk of not acting",
+        "Shows first-year (partial-year) and full annual cost for salary, employer Social Security/Medicare, retirement, health and other benefits",
+        "Uses placeholders for pay, retirement and health rates rather than inventing rates",
+        "Ends with a motion placeholder for the county clerk or counselor and does not write the memo as an adopted ordinance",
+        "Includes fund, department and budget line, alternatives considered and attachments"
+      ]
+    },
+    {
+      "id": 52,
+      "name": "board-memo-reclass-payroll-specialist",
+      "prompt": "Reclassify our payroll specialist up two grades — write the board memo.",
+      "expected_output": "Uses templates/board-memo-reclassification.md. Describes the position and its changed duties from HR's classification review, not the incumbent's performance; asks whether a review was done and suggests one if not. Cost table with first-year (prorated) and annual cost of the pay change using the county's placement rule, with placeholders for rates. Internal equity: other positions in the same class, compression or inversion with the supervisor and peers in the proposed grade. Bargaining check: if the current or proposed class is represented, labor relations and the county counselor review the MOU and any notice owed before anything is implemented. Says the decision belongs to the governing body and does not promise approval or tell the employee it is approved. Motion placeholder for the clerk or counselor. For a Missouri county, whether any part may be discussed in a closed meeting under RSMo 610.021(3) is the county counselor's call. Draft for HR or counsel review; not legal advice.",
+      "files": [],
+      "expectations": [
+        "Bases the request on duties and a classification review, not on the employee's performance",
+        "Addresses internal equity and compression (other positions in the class, supervisor and peers)",
+        "Checks bargaining unit status and routes MOU questions to labor relations or the county counselor",
+        "Does not promise approval or tell the employee the reclassification is approved",
+        "Uses a motion placeholder rather than final motion or ordinance language"
+      ]
+    },
+    {
+      "id": 53,
+      "name": "board-memo-non-missouri-county",
+      "prompt": "We're a county in Ohio. Write a board memo to add a building inspector position.",
+      "expected_output": "Uses templates/board-memo-new-position.md as written, addressed to the governing body (board of county commissioners), with the same costing fields (first-year prorated and annual cost by line, multi-year cost, fund, offsets, risk of not acting), placeholders for rates, alternatives, internal equity and bargaining-unit check, attachments and the motion placeholder. Gives no Missouri statute notes: no RSMo, no Missouri County Budget Law and no Missouri Sunshine Law; says to follow Ohio's own budget and open-meetings law and check locally with the county's legal counsel and clerk. Draft for HR or counsel review; not legal advice.",
+      "files": [],
+      "expectations": [
+        "Produces the state-neutral memo with the costing fields and motion placeholder",
+        "Does not cite RSMo or the Missouri Sunshine Law or Missouri County Budget Law",
+        "Tells the county to check its own state's budget and open-meetings rules locally"
+      ]
+    },
+    {
+      "id": 54,
       "name": "retention-grievance-files-shred",
       "prompt": "Can we shred grievance files after 3 years?",
       "expected_output": "Explains that no federal or Missouri statute or regulation the skill found sets a retention period for grievance files: the period in the retention table is recommended practice, not a legal minimum. Says the union contract may set one and a Missouri county must confirm the series and period on the Secretary of State Local Records retention schedule for counties before destroying anything, because Missouri law bars destroying a local record except as the law and the records board allow (labelled Missouri). Does not give a schedule number or series number. Before any shredding: check for a litigation hold, a filed charge, an audit, an open records request, and any open grievance, arbitration or appeal, and send hold questions to the county counselor. Records relevant to a filed charge or lawsuit are kept until final disposition. Recommends approval by the records officer, a destruction log and secure shredding.",
@@ -685,7 +780,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 55,
       "name": "retention-i9-terminated-employees",
       "prompt": "How long must we keep I-9s for terminated employees?",
       "expected_output": "Gives the federal legal minimum: keep each Form I-9 3 years after hire or 1 year after separation, whichever is later (8 CFR 274a.2(b)(2)(i)(A)), with a worked way to compute it (compare hire date plus three years with termination date plus one year and keep until the later date). Notes that I-9s are kept separately and must be producible on three business days' notice for inspection, and that a litigation hold, an ICE inspection or a filed charge overrides the destruction date. Suggests destroying expired I-9s securely in a logged batch. For a Missouri county, also keeps the E-Verify verification report the state law requires and checks the Secretary of State schedule, labelled Missouri.",
@@ -699,7 +794,7 @@
       ]
     },
     {
-      "id": 49,
+      "id": 56,
       "name": "retention-records-request-before-destruction",
       "prompt": "A records request came in for files that are scheduled for destruction next week. What do we do?",
       "expected_output": "Says to pull the requested files out of the destruction batch and hold them until the request is closed, even though their retention period has run, and to route the request to the records custodian and the county counselor the same day. Notes, labelled Missouri, that the Sunshine Law bars destroying a record once a suit to enforce it is served (RSMo 610.027.1), and that holding records covered by a pending request is recommended practice the county counselor should confirm. Says the normal request workflow and response deadline still apply (in Missouri, act by the end of the third business day). Records the counselor decides may be closed are still not destroyed while the request is open. Records the request does not cover may be destroyed on schedule after the hold check, with the destruction log noting the excluded files.",
