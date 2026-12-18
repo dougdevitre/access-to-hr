@@ -520,8 +520,8 @@ are built from keep their own flags.
 | KPI-01 | Headcount | Worker (active) | Worker type, organization, job family | As-of date (period end) | Monthly | HR Director, department heads (own organization), board (aggregate, SC-1) |
 | KPI-02 | FTE | Worker (active) | Scheduled FTE, organization | As-of date | Monthly | HR Director, Finance, board |
 | KPI-03 | Vacancy rate | Position, reconciled through RPT-09 | Filled or vacant, funded flag | As-of date | Monthly; quarterly to the board | HR Director, department heads, board |
-| KPI-04 | Turnover rate (annual) | Worker termination events + KPI-01 | Termination date, organization | 12-month period | Monthly (rolling) | HR Director, board |
-| KPI-05 | Voluntary turnover rate | Worker termination events | Termination reason category (voluntary or involuntary) only | 12-month period | Monthly | HR Director, board |
+| KPI-04 | Turnover rate (annual) | Worker termination events + KPI-01 | Termination date, organization | 12-month period | Monthly (rolling) | HR Director, department heads (own organization, SC-1), board (aggregate, SC-1) |
+| KPI-05 | Voluntary turnover rate | Worker termination events | Termination reason category (voluntary or involuntary) only | 12-month period | Monthly | HR Director, department heads (own organization, SC-1), board (aggregate, SC-1) |
 | KPI-06 | First-year turnover | Worker hire and termination events | Hire date, termination date | Hire cohort period | Quarterly | HR Director, recruiting |
 | KPI-07 | Retirement eligibility | Worker + retirement eligibility data (references/workforce-planning.md) | Eligibility date (calculated) | As-of date | Annually | HR Director, workforce planning (aggregate only; never used in a decision about a person) |
 | KPI-08 | Average tenure | Worker (active) | Continuous service date | As-of date | Annually | HR Director |
@@ -532,12 +532,12 @@ are built from keep their own flags.
 | KPI-13 | Hiring manager satisfaction | Survey tool (outside Workday) | Survey score | Period | Quarterly | Recruiting |
 | KPI-14 | Average compa-ratio | Worker compensation | Base pay, range midpoint | As-of date | Annually and before each pay plan change | HR Director, compensation |
 | KPI-15 | Range penetration | Worker compensation | Base pay, range minimum and maximum | As-of date | Annually | Compensation |
-| KPI-16 | Overtime as % of payroll | Payroll results | Overtime earnings, total earnings | Pay periods in the period | Monthly | HR Director, Finance, department heads |
+| KPI-16 | Overtime as % of payroll | Payroll results | Overtime earnings, total earnings | Pay periods in the period | Monthly | HR Director, Finance, department heads, board (aggregate, SC-1) |
 | KPI-17 | Benefits cost per employee | Finance + Worker headcount | Employer benefit cost, headcount | Fiscal period | Annually | HR Director, Finance, board |
 | KPI-18 | Open enrollment completion | Benefit event (RPT-10) | Event status | Plan year | Daily during open enrollment; once after close | Benefits, HR Director |
 | KPI-19 | I-9 timeliness | I-9 system or Workday I-9 module | Hire date, Section 2 completion date | Period | Monthly | HR (county-wide rate only) |
 | KPI-20 | FMLA notice timeliness | Leave of Absence or HR leave log (RPT-04) | Notice clock start and sent dates | Month | Monthly | HR leave staff, HR Director (county-wide rate only) |
-| KPI-21 | Terminated users with active access | RPT-07 | Row count | As-of date | Daily; monthly audit | HRIS, IT security, HR Director |
+| KPI-21 | Terminated users with active access | RPT-07 | Row count | As-of date | Daily; monthly audit | HRIS, IT security, HR Director, HR team (count only) |
 | KPI-22 | Grievances filed | Grievance log (RPT-11) | Date filed, unit, topic | Period | Quarterly | HR Director, labor relations (SC-1 by unit and topic) |
 | KPI-23 | WC lost-time rate (per 100 FTE) | Workers' compensation carrier report + hours worked from payroll | Lost-time claim count, hours worked | 12-month period | Quarterly | HR Director, risk management |
 | KPI-24 | Self-service rate | Business process events | Initiator role | Period | Quarterly | HRIS |

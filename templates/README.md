@@ -120,9 +120,10 @@ Analysis Memo" in references/job-classification.md).
 `templates/kpi-dictionary.csv` is the county's KPI dictionary: one row per KPI id in
 references/hr-kpi-baseline.md (`KPI-01` to `KPI-27`), pre-filled with the numerator,
 denominator, period, exclusions, unit, source spec (references/report-catalog.md), owner and
-version. It is a data file, not a letter, so it has no banner or header table. The `target`
-column ships blank: the county sets each target from its own baseline and records who approved
-it. Many exclusions say "County decides ...; record the choice": those are local definitions,
+version. It is a data file, not a letter, so it has no banner or header table. The `target`,
+`target_approved_by` and `target_date` columns ship blank: the county sets each target from its
+own baseline and records who approved it (by role) and the approval date (YYYY-MM-DD) in those
+two columns. Many exclusions say "County decides ...; record the choice": those are local definitions,
 not rules. The file states no legal figure or citation; a KPI whose formula rests on one (for
 example KPI-20 and KPI-23) points back to references/hr-kpi-baseline.md, where the figure is
 ledgered. When a definition changes, raise `version` and fill in `version_date` (YYYY-MM-DD).
@@ -132,7 +133,7 @@ version from this file under each chart.
 Open it in a spreadsheet, or load it into the county's analytics tool. Keep it UTF-8, comma
 separated, one row per KPI. `scripts/test/kpi-dictionary.test.mjs` checks that its KPI ids
 are exactly the canonical list (both ways), that the CSV is well-formed with minimal quoting,
-that every target is blank and that it holds no legal figure, citation or Missouri-only term.
+that every target and its approval columns are blank and that it holds no legal figure, citation or Missouri-only term.
 
 ## Job aids
 
@@ -210,9 +211,9 @@ are added.
 ## Checks
 
 `scripts/test/templates.test.mjs` runs with the other tests (`node --test scripts/test/*.test.mjs`).
-It checks that every file in `templates/` is this README, a `.md` template or a listed data template
-with its own lint (the KPI dictionary), and it checks every `templates/*.md` file except this README, and every `letter` block in
-`references/`, for: the banner; the header fields; placeholders in brackets only; no SSNs,
+It checks that every file in `templates/` is this README, a `.md` template or a listed data
+template with its own lint (the KPI dictionary). It also checks every `templates/*.md` file
+except this README, and every `letter` block in `references/`, for: the banner; the header fields; placeholders in brackets only; no SSNs,
 email addresses, realistic names or unverified phone numbers; no `[VERIFY` marker anywhere
 (a template states only ledger facts) and no `[CHECK LOCALLY` marker inside a letter (use a
 `[PLACEHOLDER]` for the county's own detail; the marker may appear in Notes for HR); Missouri labels; the

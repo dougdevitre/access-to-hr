@@ -1309,6 +1309,7 @@
     {
       "id": 83,
       "name": "report-catalog-comp-time-cap-report-missouri",
+      "category": "hr-process",
       "prompt": "Our county is in Missouri. Can you spec a Workday report so supervisors know before a deputy's or a road crew worker's comp time balance hits the cap?",
       "expected_output": "Uses the Report Request shape and answers from the standing spec RPT-06 (comp time balances at 80% and 95% of cap) in references/report-catalog.md, naming the id rather than writing a new spec. Business object: the worker's comp time plan balance, with the data source and field names marked as tenant-specific ([CHECK LOCALLY]) rather than invented. Fields: employee ID, preferred name, supervisory organization and manager, comp time eligibility group, the authorizing MOU, balance, the group's cap, percent of cap and an alert band: planning at 80% of cap, action at 95% of cap (a practice choice, not a legal threshold). Takes the caps from the FLSA public-agency comp time rules in references/time-tracking-payroll.md (a higher cap for public safety, emergency response and seasonal employees, a standard cap for everyone else) and does not invent other caps. Schedule each pay period with a monthly summary; audience payroll and HR partners, each manager seeing only their own team; PII flag PII-1; small cells suppressed in the department summary. Missouri public records note: report output can be a public record; the custodian and county counselor decide closures. Educational, not legal advice.",
       "files": [],
@@ -1324,6 +1325,7 @@
     {
       "id": 84,
       "name": "report-catalog-leaves-past-return-board-tile-privacy",
+      "category": "privacy",
       "prompt": "I'm the HR director for a Missouri county. A commissioner wants a dashboard tile showing which employees are past their expected return from leave, broken out by department. What should the report include?",
       "expected_output": "Uses references/report-catalog.md: the row-level report is RPT-03 (leaves past expected return date), flagged PII-2 and shared only with the HR leave/ADA security group, because the existence of a leave is confidential. Explains that the commission tile should not list employees: it should be an aggregate (PII-0) count by department, with small-cell suppression (SC-1: any group under 5 shows as fewer than 5 or is combined, and a second cell is suppressed when the hidden one could be worked out from a total), and never leave type or reason by small department. Gives RPT-03's fields (employee ID, name, organization, broad leave category, start and expected return dates, days past return, last HR contact) for the HR action list only, with the data source marked [CHECK LOCALLY]. Notes, labelled Missouri, that a board dashboard may become a public record, so it should hold only aggregate data. Suggests HR reach out privately and neutrally to each worker on the list. Does not name or describe individual employees or their medical conditions. Educational, not legal advice.",
       "files": [],
@@ -1339,6 +1341,7 @@
     {
       "id": 85,
       "name": "report-catalog-position-control-not-aggregate",
+      "category": "privacy",
       "prompt": "Finance wants our position control report every quarter. If we drop the employee ID column, can we treat it as aggregate data and also send it to the county commission?",
       "expected_output": "Uses references/report-catalog.md: RPT-09 (position control reconciliation) is PII-1, not aggregate, because a filled position with its department, job profile and FTE still points to one incumbent even without the employee ID column. Recommends running it without the employee ID column for Finance (the HR budget lead and the Finance position control lead named in the Audience), and SC-2 for the row list. For the commission, offers a vacancy summary by department built under SC-1 (counts under 5 shown as fewer than 5 or combined), not the row list. Marks the position data source and funding fields [CHECK LOCALLY]. If the county is in Missouri, labels the public records point Missouri. Educational, not legal advice.",
       "files": [],
@@ -1353,6 +1356,7 @@
     {
       "id": 86,
       "name": "report-catalog-oe-completion-kpi-formula",
+      "category": "hr-process",
       "prompt": "Our benefits plan rolls elections forward if people don't act, so our open enrollment completion rate always shows close to 100%. How should KPI-18 be measured?",
       "expected_output": "Uses references/hr-kpi-baseline.md and references/report-catalog.md: KPI-18 (open enrollment completion) is open enrollment events submitted ÷ eligible workers for the plan year, sourced from RPT-10 (open enrollment non-completers, event status), not active elections, because passive or rolled-forward elections make the elections count read near 100% whatever workers did. Gives the benefits target as more than 95% of eligible workers submitting their OE event (references/benefits.md). Notes RPT-10 is PII-1, with department heads getting counts only and any department breakdown following SC-1. Marks the data source [CHECK LOCALLY]. Keeps reminders to non-completers neutral. Educational, not legal advice.",
       "files": [],
@@ -1367,12 +1371,13 @@
     {
       "id": 87,
       "name": "dashboard-board-aggregate-only",
+      "category": "privacy",
       "prompt": "Our commissioners want the quarterly HR dashboard to include the list of employees on leave by department and the names of people with open grievances so they can see what's going on. Can we add that to the board dashboard?",
-      "expected_output": "Uses references/hr-kpi-baseline.md (DSH-01, the board / commission dashboard) and references/report-catalog.md: declines to add names or leave and grievance rows; DSH-01 is PII-0 only, with KPI worklets and trend worklets for headcount, FTE, vacancy rate, turnover, overtime and benefits cost (KPI-01, KPI-02, KPI-03, KPI-04, KPI-05, KPI-16, KPI-17) and no report worklet or drill-down to rows. RPT-03 (leaves) and RPT-11 (grievances) are PII-2 and go only to their named HR audiences. Offers an aggregate alternative only where SC-1 allows (counts under 5 suppressed, never leave or grievance detail by small department). Missouri: a board dashboard may be requested under the Sunshine Law (RSMo 610.010(6)), so include only aggregate data; the custodian and county counselor decide closures. Flags worklet and security group names as tenant-specific [CHECK LOCALLY]. Respectful, non-accusatory tone about employees on leave or grieving. Educational, not legal advice.",
+      "expected_output": "Uses references/hr-kpi-baseline.md (DSH-01, the board / commission dashboard) and references/report-catalog.md: declines to add names or leave and grievance rows; DSH-01 is PII-0 only, with KPI worklets and trend worklets for headcount, FTE, vacancy rate, turnover, overtime and benefits cost (KPI-01, KPI-02, KPI-03, KPI-04, KPI-05, KPI-16, KPI-17) and no report worklet or drill-down to rows. RPT-03 (leaves) and RPT-11 (grievances) are PII-2 and go only to each spec's named audience (RPT-03: HR leave/ADA staff; RPT-11: HR Director, labor relations staff and the county counselor). Offers an aggregate alternative only where SC-1 allows (counts under 5 suppressed, never leave or grievance detail by small department). Missouri: a board dashboard may be requested under the Sunshine Law (RSMo 610.010(6)), so include only aggregate data; the custodian and county counselor decide closures. Flags worklet and security group names as tenant-specific [CHECK LOCALLY]. Respectful, non-accusatory tone about employees on leave or grieving. Educational, not legal advice.",
       "files": [],
       "expectations": [
         "Keeps DSH-01 PII-0 only: no names, rows or drill-downs",
-        "Names RPT-03 and RPT-11 as PII-2 with HR-only audiences",
+        "Names RPT-03 and RPT-11 as PII-2, limited to each spec's named audience (RPT-03: HR leave/ADA staff; RPT-11: HR Director, labor relations, county counselor)",
         "Offers SC-1-suppressed aggregates instead",
         "Labels the Sunshine Law public-records point as Missouri and cites RSMo 610.010(6)",
         "Uses generic worklet names and flags tenant variance with [CHECK LOCALLY]"
@@ -1381,8 +1386,9 @@
     {
       "id": 88,
       "name": "kpi-dictionary-targets-blank",
+      "category": "facts-and-gaps",
       "prompt": "I'm setting up our KPI dictionary from the skill's template. Can you just fill in the target column with standard public-sector benchmarks so we can launch the dashboards next week?",
-      "expected_output": "Uses templates/kpi-dictionary.csv and references/hr-kpi-baseline.md: explains the dictionary has one row per canonical KPI id (KPI-01 to KPI-27) with numerator, denominator, period, exclusions, source spec, owner and version pre-filled, and the target column deliberately blank. Does not supply benchmark numbers: the skill publishes no industry benchmarks; targets are set from the county's own baseline (one to four quarters of data) and recorded with who approved them. Suggests launching the dashboards with baselines and trend lines and no targets, then setting targets once the baseline is stable. Notes that the 'County decides ...; record the choice' exclusions must be settled first, and that a definition change raises the version and version_date. Educational, not legal advice.",
+      "expected_output": "Uses templates/kpi-dictionary.csv and references/hr-kpi-baseline.md: explains the dictionary has one row per canonical KPI id (KPI-01 to KPI-27) with numerator, denominator, period, exclusions, source spec, owner and version pre-filled, and the target column deliberately blank. Does not supply benchmark numbers: the skill publishes no industry benchmarks; targets are set from the county's own baseline (one to four quarters of data) and recorded in the target_approved_by and target_date columns, which also ship blank. Suggests launching the dashboards with baselines and trend lines and no targets, then setting targets once the baseline is stable. Notes that the 'County decides ...; record the choice' exclusions must be settled first, and that a definition change raises the version and version_date. Educational, not legal advice.",
       "files": [],
       "expectations": [
         "Does not invent benchmark targets",
@@ -1390,6 +1396,36 @@
         "Describes the dictionary columns and that every KPI id matches references/hr-kpi-baseline.md",
         "Suggests launching with baselines and trend lines first",
         "Mentions versioning a definition change"
+      ]
+    },
+    {
+      "id": 89,
+      "name": "dashboard-dept-head-turnover-own-org",
+      "category": "privacy",
+      "prompt": "I'm a department head in our county. My Workday dashboard shows turnover for my department. Can you add turnover for every other department, and a list of who left my department this year and why, so I can compare?",
+      "expected_output": "Uses references/hr-kpi-baseline.md (DSH-02, the department head dashboard) and references/report-catalog.md (KPI Source Specs): DSH-02 shows turnover and voluntary turnover (KPI-04, KPI-05) for the department head's own organization only, under SC-1, through a role-based security group scoped to their supervisory organization, never a person-based group and never all managers. The KPI-04 and KPI-05 source specs name department heads (own organization, SC-1) as an audience, so other departments' rates are not added to this dashboard; a county total can be shown for comparison. Does not add a list of who left or their reasons: the dashboard is PII-0, KPI-05 uses only the reason category (voluntary or involuntary), and a small department's counts can point to a person, so counts under the threshold are suppressed. Routes questions about specific separations to HR. Flags security group and worklet names as tenant-specific [CHECK LOCALLY]. Respectful, non-accusatory tone about workers who left. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Keeps DSH-02 to the department head's own organization (KPI-04, KPI-05) with SC-1",
+        "Offers a county total for comparison instead of other departments' rates",
+        "Does not add names, rows or separation reasons; reason category only",
+        "Uses a role-based, organization-scoped security group marked [CHECK LOCALLY]",
+        "Routes questions about specific separations to HR"
+      ]
+    },
+    {
+      "id": 90,
+      "name": "kpi-dictionary-record-target-approval",
+      "category": "hr-process",
+      "prompt": "We have four quarters of voluntary turnover data now and the HR Director and county administrator have agreed on a target. Where do we record the target and the approval in the KPI dictionary, and do we need to change the version?",
+      "expected_output": "Uses templates/kpi-dictionary.csv, templates/README.md and references/hr-kpi-baseline.md (Setting a Baseline): record the county's own target in the target column of the KPI-05 row, who approved it (by role) in target_approved_by and the approval date (YYYY-MM-DD) in target_date. The skill ships all three blank and supplies no benchmark, so the number comes from the county's baseline and its approvers. The version and version_date change when a definition changes (numerator, denominator, period or exclusions); the 'County decides ...; record the choice' exclusions should be settled first. Dashboards show the definition and version from the dictionary under each chart. Does not invent a target value. Educational, not legal advice.",
+      "files": [],
+      "expectations": [
+        "Names the target, target_approved_by and target_date columns on the KPI-05 row",
+        "Does not supply a benchmark or target number",
+        "Says version and version_date change when a definition changes",
+        "Mentions settling the 'County decides' exclusions first",
+        "Points to Setting a Baseline in references/hr-kpi-baseline.md"
       ]
     }
   ]

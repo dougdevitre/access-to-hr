@@ -122,12 +122,16 @@ The worklet names are generic on purpose:
 
 **Purpose:** a one-page quarterly view of the workforce for the governing body.
 **Audience and security group:** HR Director prepares; the HR Director and the county
-administrator approve before it goes in the board packet. Build and edit access: a role-based
+administrator or presiding commissioner approve before it goes in the board packet
+`[CHECK LOCALLY: who approves board packet items]`. Build and edit access: a role-based
 HR analytics or HRIS security group only `[CHECK LOCALLY: the tenant's role-based security group for dashboard authors]`.
 Board members receive the published page, not tenant access.
 **Refresh:** quarterly, as of the last day of the quarter; frozen once published (a later
 correction is a new version, noted on the page).
 **PII flag:** PII-0 only. No report worklet, no drill-down to rows, no names or employee IDs.
+**Scope:** this dashboard is the core subset. The written quarterly board report in
+references/hr-director-playbook.md may carry more aggregate KPIs (for example time to fill,
+offer acceptance, compliance and self-service); each still needs a KPI id and SC-1.
 
 | Worklet | KPI ids | Breakout |
 |---|---|---|
@@ -169,8 +173,9 @@ next to a suppressed value rather than the value. **Leave usage is not on this d
 is no KPI id for it, and leave counts by department can point to a person (RPT-03 is PII-2).
 If the county wants a leave-usage measure, give it the next unused KPI id here and in the KPI
 dictionary, an aggregate source spec in references/report-catalog.md and SC-1 before adding it.
-Action lists (RPT-01, RPT-02, RPT-12) reach department heads through their own report
-schedules, filtered to their organization, not through this dashboard.
+Action lists (RPT-01, RPT-02, RPT-06 and RPT-12 rows, and the RPT-10 count) reach department
+heads through their own report schedules, filtered to their organization, not through this
+dashboard.
 
 ### DSH-03 — HR Director dashboard
 
@@ -190,11 +195,12 @@ RPT-05, RPT-07, RPT-11) are shown only if the HR Director is in that report's na
 | KPI worklets + trend worklets: compensation and benefits | KPI-14, KPI-15, KPI-16, KPI-17, KPI-18 |
 | KPI worklets + trend worklets: compliance and risk | KPI-19, KPI-20, KPI-21, KPI-22, KPI-23 |
 | KPI worklets + trend worklets: HR operations | KPI-24, KPI-25, KPI-26, KPI-27 |
-| Breakout worklets by department | Any KPI above, under SC-1 |
+| Breakout worklets by department | Any KPI above except KPI-07, KPI-19, KPI-20 and KPI-21, under SC-1 |
 | Report worklets (drill-down) | The action list behind a KPI, under its `RPT-xx` audience |
 
 **Suppression:** SC-1 on every breakout. KPI-07 stays aggregate and is never used in a
-decision about a person. KPI-19 and KPI-20 are county-wide rates only.
+decision about a person. KPI-19 and KPI-20 are county-wide rates only, and KPI-21 is a single
+county-wide count (from RPT-07).
 
 ### DSH-04 — HR team operations dashboard
 
@@ -225,7 +231,7 @@ person; follow-up notices are private and neutral (references/report-catalog.md,
 - Suppress groups under 5 people to protect privacy (rule SC-1 in references/report-catalog.md)
 - A KPI on a dashboard is named by its id; a new metric gets a KPI id here and a row in
   the KPI dictionary first
-- **Missouri:** dashboards shared with the board may become public records — the Sunshine Law defines a public record as any record, written or electronic, retained by or of a public governmental body (RSMo 610.010(6)); include only aggregate data
+- **Missouri:** dashboards shared with the board may become public records — the Sunshine Law defines a public record as any record, written or electronically stored, retained by or of a public governmental body (RSMo 610.010(6)); include only aggregate data
 
 ---
 

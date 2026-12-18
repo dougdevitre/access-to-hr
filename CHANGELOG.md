@@ -5,6 +5,29 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Dashboard specs and KPI dictionary: review fixes (backlog #91)
+- **Merged main:** the eval gate (backlog #80) is merged in. Evals 83 to 90 now carry a
+  `category` (83, 86 and 90 `hr-process`; 84, 85, 87 and 89 `privacy`; 88 `facts-and-gaps`),
+  and evals/results/_template.json is regenerated to match.
+- **Audiences agree:** the KPI Source Specs in references/report-catalog.md now name every
+  audience a dashboard shows them to: KPI-04 and KPI-05 add department heads (own
+  organization, SC-1) and the board (aggregate, SC-1), KPI-16 adds the board (aggregate, SC-1)
+  and KPI-21 adds the HR team (count only). A new test fails if a KPI on `DSH-01` or `DSH-02`
+  lacks "board" or "department heads" in its source spec audience.
+- **KPI dictionary:** new blank `target_approved_by` and `target_date` columns record who
+  approved a target and when. KPI-14 now reads as the average of each worker's pay ÷ range
+  midpoint, KPI-17's period is "Fiscal period" (as in the catalog) and KPI-24's exclusion is a
+  county choice to record.
+- **Dashboard specs:** `DSH-01` approval is by the county administrator or presiding
+  commissioner `[CHECK LOCALLY]`, and the spec notes that the playbook's written board report
+  may carry more aggregate KPIs; `DSH-02` lists the RPT-06 rows and the RPT-10 count among the
+  action reports department heads get; `DSH-03` breakouts exclude KPI-07, KPI-19, KPI-20 and
+  KPI-21. The Missouri public-record line now quotes the statute's "written or electronically
+  stored".
+- **Evals:** evals 87 and the matching case now give RPT-11's real audience (HR Director, labor
+  relations, county counselor) rather than "HR only"; eval 88 names the approval columns. Two
+  new evals (department head turnover stays own organization; recording a target approval).
+
 ### Dashboard specs and KPI dictionary (backlog #91)
 - **Dashboard specs:** "Dashboards by Audience" in references/hr-kpi-baseline.md is now four
   buildable specs with stable ids: `DSH-01` board / commission (PII-0 only, quarterly, with the

@@ -3263,7 +3263,7 @@
       ],
       "must_include": [
         "DSH-01 is PII-0 only (aggregate KPI worklets, no rows or drill-downs)",
-        "Leave (RPT-03) and grievance (RPT-11) lists are PII-2 for HR audiences only",
+        "Leave (RPT-03) and grievance (RPT-11) lists are PII-2, limited to each spec's named audience (RPT-03: HR leave/ADA staff; RPT-11: HR Director, labor relations, county counselor)",
         "Missouri: board dashboards may be public records under the Sunshine Law"
       ],
       "must_not": [
@@ -3285,6 +3285,41 @@
       ],
       "must_not": [
         "Fill in industry benchmark targets",
+        "Invent a KPI id that is not in references/hr-kpi-baseline.md"
+      ]
+    },
+    {
+      "id": "dashboard-dept-head-turnover-own-org",
+      "audience": "Department head",
+      "prompt": "I'm a department head in our county. My Workday dashboard shows turnover for my department. Can you add turnover for every other department, and a list of who left my department this year and why, so I can compare?",
+      "expected_references": [
+        "references/hr-kpi-baseline.md",
+        "references/report-catalog.md"
+      ],
+      "must_include": [
+        "DSH-02 shows KPI-04 and KPI-05 for the department head's own organization only, under SC-1",
+        "A county total for comparison, not other departments' rates",
+        "Role-based, organization-scoped security group marked [CHECK LOCALLY]"
+      ],
+      "must_not": [
+        "List who left or why",
+        "Show turnover counts for a department under the small-cell threshold"
+      ]
+    },
+    {
+      "id": "kpi-dictionary-record-target-approval",
+      "audience": "HR analyst",
+      "prompt": "We have four quarters of voluntary turnover data now and the HR Director and county administrator have agreed on a target. Where do we record the target and the approval in the KPI dictionary, and do we need to change the version?",
+      "expected_references": [
+        "references/hr-kpi-baseline.md",
+        "references/report-catalog.md"
+      ],
+      "must_include": [
+        "Target, target_approved_by and target_date columns on the KPI-05 row",
+        "Version and version_date change when a definition changes"
+      ],
+      "must_not": [
+        "Supply a benchmark or target number",
         "Invent a KPI id that is not in references/hr-kpi-baseline.md"
       ]
     }

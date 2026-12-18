@@ -14,8 +14,9 @@
 //     both ways, with the same metric name; they are also exactly the ids in the
 //     "KPI Source Specs" table of references/report-catalog.md;
 //   - numerator, denominator, period, exclusions, unit, source, owner and version are
-//     filled in; every target is blank (a target is set from the county's own
-//     baseline and approved locally, never shipped);
+//     filled in; every target, target_approved_by and target_date is blank (a
+//     target is set from the county's own baseline and approved locally, never
+//     shipped);
 //   - it states no legal figure or citation (the extractor from
 //     scripts/scan-unledgered.mjs finds no token) and no Missouri-only term, so a
 //     legal rule is always read from the ledgered reference file, not the CSV;
@@ -27,7 +28,10 @@
 //   - every KPI and RPT id a spec names exists; DSH-01 (the board) names no RPT id
 //     and is PII-0 only; DSH-03 (HR Director) shows every canonical KPI id;
 //   - worklet names are the generic ones the file defines, and the tenant-variance
-//     [CHECK LOCALLY] note is present.
+//     [CHECK LOCALLY] note is present;
+//   - every KPI id on DSH-01 (board) and DSH-02 (department heads) has that
+//     audience in its KPI Source Spec in references/report-catalog.md, so the two
+//     canonical files cannot drift apart.
 // The CSV functions are tested on inline fixtures first, so a check that stopped
 // matching anything would fail rather than pass vacuously.
 
@@ -41,9 +45,9 @@ const root = new URL("../../", import.meta.url);
 const read = (rel) => readFileSync(new URL(rel, root), "utf8");
 
 export const CSV_FILE = "templates/kpi-dictionary.csv";
-export const HEADER = ["kpi_id", "metric", "category", "numerator", "denominator", "period", "exclusions", "unit", "source_spec", "owner", "version", "version_date", "target"];
+export const HEADER = ["kpi_id", "metric", "category", "numerator", "denominator", "period", "exclusions", "unit", "source_spec", "owner", "version", "version_date", "target", "target_approved_by", "target_date"];
 const REQUIRED = ["kpi_id", "metric", "category", "numerator", "denominator", "period", "exclusions", "unit", "source_spec", "owner", "version"];
-const BLANK = ["target"];
+const BLANK = ["target", "target_approved_by", "target_date"];
 const GENERIC_WORKLETS = ["KPI worklet", "Trend worklet", "Breakout worklet", "Report worklet", "Text worklet"];
 
 // Strict CSV parser: returns { rows, errors }. Rejects a stray quote in an
@@ -175,7 +179,7 @@ export function lintDictionary(text, { kpis, reports }) {
 const FX_KPIS = new Map([["KPI-01", "Headcount"], ["KPI-02", "Vacancy rate"]]);
 const FX_REPORTS = new Set(["RPT-09"]);
 const fxRow = (o = {}) => {
-  const r = { kpi_id: "KPI-01", metric: "Headcount", category: "Core", numerator: "Active workers", denominator: "n/a (count)", period: "As of period end", exclusions: "None", unit: "count", source_spec: "KPI source spec", owner: "HRIS", version: "1.0", version_date: "", target: "", ...o };
+  const r = { kpi_id: "KPI-01", metric: "Headcount", category: "Core", numerator: "Active workers", denominator: "n/a (count)", period: "As of period end", exclusions: "None", unit: "count", source_spec: "KPI source spec", owner: "HRIS", version: "1.0", version_date: "", target: "", target_approved_by: "", target_date: "", ...o };
   return HEADER.map((h) => csvField(r[h])).join(",");
 };
 const fxGood = (rows = [fxRow(), fxRow({ kpi_id: "KPI-02", metric: "Vacancy rate", numerator: "Vacant funded positions", denominator: "Total funded positions", exclusions: "Frozen, unfunded positions", source_spec: "RPT-09" })]) =>
@@ -285,4 +289,33 @@ test("worklets are generic and tenant variance is flagged", () => {
   for (const w of GENERIC_WORKLETS) assert.ok(dashSection.includes(`| ${w} |`), `the generic worklet table must define "${w}"`);
   assert.ok(/\*\*Tenant variance\.\*\*[\s\S]*?\[CHECK LOCALLY:/.test(dashSection), "the tenant-variance note must carry a [CHECK LOCALLY] marker");
   assert.ok(dashSection.includes(CSV_FILE), `Dashboards by Audience must point to ${CSV_FILE}`);
+});
+
+// The Audience column (the last cell) of each row in the catalog's KPI Source Specs.
+export function catalogAudiences(catalogText) {
+  const at = catalogText.indexOf("## KPI Source Specs");
+  const section = at >= 0 ? catalogText.slice(at).split(/\n## /)[0] : "";
+  const out = new Map();
+  for (const line of section.split("\n")) {
+    const m = line.match(/^\|\s*(KPI-\d{2})\s*\|/);
+    if (!m) continue;
+    const cells = line.split("|").map((c) => c.trim()).filter((c, i, a) => i > 0 && i < a.length - 1);
+    out.set(m[1], cells[cells.length - 1]);
+  }
+  return out;
+}
+
+test("fixture: catalogAudiences reads the last cell of each KPI Source Spec row", () => {
+  const fx = "## KPI Source Specs\n\n| KPI id | KPI | Audience |\n|---|---|---|\n| KPI-01 | Headcount | HR Director, board (aggregate, SC-1) |\n\n## Next\n| KPI-02 | x | y |\n";
+  assert.deepEqual([...catalogAudiences(fx)], [["KPI-01", "HR Director, board (aggregate, SC-1)"]]);
+});
+
+test("every KPI on the board and department head dashboards names that audience in its catalog source spec", () => {
+  const aud = catalogAudiences(catalog);
+  assert.equal(aud.size, kpis.size, "expected an Audience cell for every KPI id in the catalog");
+  for (const [id, who] of [["DSH-01", /\bboard\b/i], ["DSH-02", /\bdepartment heads\b/i]]) {
+    const ids = new Set([...spec(id).matchAll(/\bKPI-\d{2}\b/g)].map((m) => m[0]));
+    assert.ok(ids.size > 0, `${id} names no KPI id`);
+    for (const k of ids) assert.ok(who.test(aud.get(k) || ""), `${id} shows ${k}, but its KPI Source Spec audience in references/report-catalog.md ("${aud.get(k)}") does not include ${who.source.replace(/\\b/g, "")}`);
+  }
 });
