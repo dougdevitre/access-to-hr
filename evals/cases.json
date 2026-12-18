@@ -978,6 +978,62 @@
         "Apply RSMo 105.270 to an Illinois county",
         "Give a Missouri paid-hours figure as Illinois law"
       ]
+    },
+    {
+      "id": "pay-placement-promotion-crew-lead-mid-year",
+      "audience": "HR generalist",
+      "prompt": "Promote a Road & Bridge operator to crew lead mid-year — what step do they land on?",
+      "expected_references": [
+        "references/compensation.md",
+        "references/job-classification.md"
+      ],
+      "must_include": [
+        "The county's written promotional placement rule decides the step",
+        "Placement worksheet with the math and an equity check against incumbents",
+        "FLSA status check for the lead role",
+        "Change Job business process with the reason code checked locally"
+      ],
+      "must_not": [
+        "Invent a promotional percentage or step",
+        "Assume a lead title makes the job exempt"
+      ]
+    },
+    {
+      "id": "pay-placement-acting-supervisor-clerk",
+      "audience": "HR generalist",
+      "prompt": "A clerk is acting supervisor for 6 weeks — do we owe acting pay?",
+      "expected_references": [
+        "references/compensation.md",
+        "references/time-tracking-payroll.md"
+      ],
+      "must_include": [
+        "Pay policy or MOU decides whether acting pay is owed",
+        "FLSA status stays non-exempt unless duties, salary basis and salary level are met",
+        "Document the assignment with an end date"
+      ],
+      "must_not": [
+        "Promise acting pay",
+        "State an acting pay amount not in the county's policy"
+      ]
+    },
+    {
+      "id": "pay-placement-voluntary-demotion-flsa-status",
+      "audience": "HR generalist",
+      "prompt": "Our exempt assistant engineer asked to step down to a technician job. The technician grade pays a salary below the FLSA salary level. Anything to watch?",
+      "expected_references": [
+        "references/compensation.md",
+        "references/job-classification.md",
+        "references/time-tracking-payroll.md"
+      ],
+      "must_include": [
+        "FLSA status changes to non-exempt when salary falls below the salary level",
+        "Change the FLSA status in Workday and track hours before the first pay period",
+        "County's written demotion pay rule"
+      ],
+      "must_not": [
+        "Keep the employee exempt below the salary level",
+        "Treat an involuntary demotion as a routine pay change"
+      ]
     }
   ]
 }

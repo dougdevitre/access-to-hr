@@ -96,7 +96,7 @@ Configure the onboarding business process to assign:
 ## Rehires and Transfers
 
 - Rehire: check rehire eligibility on the prior termination record; complete a new I-9, or, for a rehire within 3 years of the date the original Form I-9 was completed, use Supplement B of the prior I-9 to record the rehire date instead; reverify if the employee's work authorization has expired (8 CFR 274a.2(c)(1); USCIS I-9 Central)
-- Internal transfer: Change Job business process, not a new hire; check whether the new position changes FLSA status, union unit or LAGERS eligibility (Missouri)
+- Internal transfer: Change Job business process, not a new hire; check whether the new position changes FLSA status, union unit or LAGERS eligibility (Missouri). Pay placement, FLSA, bargaining unit and equity checks for transfers, promotions, demotions and acting pay: references/compensation.md, "Promotions, Transfers, Demotions and Acting Pay", and its Placement Worksheet
 
 ---
 
