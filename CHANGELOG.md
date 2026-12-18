@@ -5,6 +5,17 @@ see when a rule or figure changed. Dates are when the change was made in this re
 
 ## Unreleased
 
+### Counsel briefing
+- **`counsel-review/BRIEFING.md`:** a short cover note (about two printed pages) for the county counselor. It covers:
+  - what has and has not been verified;
+  - the 45 Missouri open questions, grouped into the decisions behind them: whether the
+    Missouri wage statutes reach a county, Sunshine Law closure, deputy and officer
+    discipline, and the leave statutes that bar only termination, which the pilot needs
+    first;
+  - what can wait, and what is not counsel's to decide;
+  - how to record a decision.
+  The packet script does not overwrite it. The pilot and main READMEs now point to it.
+
 ### Missouri answer audit, round 5
 - 21 more realistic Missouri county HR questions were answered from the skill alone, graded
   against primary sources and re-checked by a second reviewer. No answer stated wrong law. One
