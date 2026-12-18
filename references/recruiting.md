@@ -112,8 +112,40 @@ the position, and which may be edited differ by tenant (verify in your tenant).
 | 6. Eligibility list / referral | Per civil service rules | Rule of three, rule of the list, or banding |
 | 7. Interviews | Interview scheduling | Same core questions for every candidate |
 | 8. Selection | Disposition all candidates with an accurate reason | Dispositions feed EEO and audit records |
-| 9. Offer | Offer business process | Contingencies; pay within approved range |
+| 9. Offer | Offer business process | Contingencies; pay within approved range. Complete the "Offer Checklist (Before the Letter Goes Out)" below, then send templates/conditional-offer-letter.md |
 | 10. Hire | Staffing > Hire | Hand off to references/onboarding.md |
+
+> Navigation based on standard Workday HCM. Tenant customization varies — verify in your environment.
+
+---
+
+## Offer Checklist (Before the Letter Goes Out)
+
+HR works through this for every conditional offer, before the Offer business process is
+submitted and before `templates/conditional-offer-letter.md` is sent. It records decisions
+already made; it does not make them. **The hiring and pay decision belongs to the appointing
+authority and HR leadership** under the civil service or merit rules, the pay policy and the
+MOU. HR applies the written placement rule; the skill never sets a rate, a step or a condition.
+
+| # | Check | Owner | Evidence and where it comes from |
+|---|---|---|---|
+| 1 | Requisition and position are still open and funded | HR; Finance or budget officer | The Request to Fill (`templates/request-to-fill.md`, sections 4 and 10) and the Per-Requisition Position-Control Checklist above. If a hiring freeze, vacancy-savings hold or funding change has hit the position since the requisition opened, stop and go back to Finance |
+| 2 | The selection was made under the rules | Appointing authority; HR | Eligibility list or referral and the selection (Requisition to Offer, steps 6 to 8), with every other candidate dispositioned |
+| 3 | Pay is calculated under the written placement rule | HR (compensation) | references/compensation.md, "Placement Rules (Write Them Down)". Entry at the range minimum or entry step needs no worksheet; any other rate uses `templates/pay-placement-worksheet.md` with its fields filled: the placement rule applied (quoted, with its source), the calculated rate and the math, the exception and justification ("None" if the rule was applied as written), the equity check against incumbents in the class, and the approvals |
+| 4 | Any exception is documented and approved | The role the pay policy, MOU or merit rule names | A rate the rule does not produce (for example, a step chosen to match what a candidate earns now) is an exception: the reason goes on the worksheet and in the compensation business process comment, and only an approver the policy allows may grant it (references/compensation.md, "Placement Worksheet"). Whether the county may ask about or use a candidate's pay history is a question for the county counselor `[CHECK LOCALLY: state and local law and county policy on pay history]` |
+| 5 | Pay is inside the approved range | HR | The hiring range on the Request to Fill (section 7). A rate outside the grade's range needs an approved exception under the policy |
+| 6 | Finance confirms the cost | Finance or budget officer | Finance confirms, by role and date, that the position's budget covers the rate, especially an above-minimum placement or a step above the one the position is budgeted at `[CHECK LOCALLY: the step or rate the county budgets vacant positions at]`. Costing method: references/hr-budget-finance.md, "Position Control Reconciliation" and "Costing Changes for the Board" |
+| 7 | FLSA status matches the classification | HR (classification) | Copied from the job profile, never chosen for the offer. A different status is a classification review (references/job-classification.md), not an offer change |
+| 8 | Probation is taken from the rule | HR | The probationary period comes from the civil service rule, merit rule, MOU article or policy that governs the position (references/performance.md, "Probationary Periods"); the skill states no default. Record the rule source: the end date is set from it at hire, and the same source goes on `templates/probation-outcome-record.md` |
+| 9 | Bargaining unit comes from the position and classification | HR; labor relations | The position's bargaining unit field and the MOU's recognition clause (references/labor-relations.md). If the MOU requires union information in the offer or a notice to the union about new hires, include it `[CHECK LOCALLY: the MOU]` |
+| 10 | Contingencies are chosen for the job category, not the person | HR | Background check: run under "Background Check Adverse-Action Workflow (FCRA)" below, with the disclosure and written authorization before the report is ordered. License or certification: verified with the issuing body when the job requires it. Drug test: only where county policy requires it for the job `[CHECK LOCALLY: county drug-testing policy]`. Medical exam: only after the conditional offer, and only if required of all entering employees in the same job category (29 CFR 1630.14(b)); results go in the confidential medical file. Never add a condition for one candidate because of something they disclosed; a health condition or request for a change goes to the accommodation process ("Accommodations in the Hiring Process" below, then references/employee-relations.md, "ADA Reasonable Accommodation") |
+| 11 | Retirement eligibility line | HR benefits | **Missouri:** for a county in LAGERS, membership depends on the county's elected annual hours and covered departments (references/benefits.md, "Missouri — LAGERS"); the letter says only whether the position is eligible, with no rates or benefit estimates. Other plans: as the plan document sets it |
+| 12 | Workday Offer business process fields | HR (recruiter) | Enter, from the items above: the position, the proposed start date, the compensation (grade, step or rate, as the worksheet or the entry rule sets it), the offer conditions or contingencies, and the offer letter (generated from the tenant's letter template or attached). Field names, which fields default from the position, and whether the letter is generated in Workday differ by tenant `[CHECK LOCALLY: the Offer business process fields and letter generation in your tenant]` |
+| 13 | Approvals are complete before sending | HR; Finance; appointing authority, as configured | The Offer business process routing, plus the worksheet approvals for any above-minimum placement or exception. Nothing goes to the candidate until every approval is in |
+| 14 | The letter is checked against this list | HR (a second reviewer where the county has one) | Title, position number, classification and FLSA status, status, pay and step, supervisor role, start date, probationary period, bargaining unit, union and retirement lines, each condition, the response date and the contact role all match items 1 to 13. The draft banner is removed |
+| 15 | Response deadline | HR | A response date in the letter, as county practice sets it `[CHECK LOCALLY: county practice on offer response time]`. If it passes without an answer, HR leadership decides the next step under the rules |
+| 16 | On acceptance | HR | Record the acceptance on the Offer business process. Run the conditions (background check, license verification, post-offer medical exam where required). Start the Hire business process (Staffing > Hire) only after every condition clears, then hand off to references/onboarding.md |
+| 17 | On withdrawal or rescission | HR leadership and the appointing authority, with the county counselor | Never decided by the hiring manager and never the same day a problem appears. A withdrawal based in whole or in part on a background report goes through the FCRA workflow below (pre-adverse notice, waiting period, final decision, adverse action notice). A withdrawal tied to a medical exam result, or after a candidate disclosed a condition or asked for an accommodation, goes to the county counselor before any decision. Record the decision makers by role and the date |
 
 > Navigation based on standard Workday HCM. Tenant customization varies — verify in your environment.
 
