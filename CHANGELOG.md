@@ -26,7 +26,38 @@ see when a rule or figure changed. Dates are when the change was made in this re
   under RSMo 320.336 and the 2023 labor-relations amendment also stay open.
 - **Still blocked:** the DSS mandated reporter course page (dss.mo.gov) and the Missouri Ethics
   Commission site (mec.mo.gov) refused automated access; the `[VERIFY]` stays.
-- Counsel packet regenerated: 194 items (was 198).
+- Counsel packet regenerated: 192 items after merging main (198 before this change).
+
+### Source checks from govinfo and dps.mo.gov (human-check follow-up)
+- **Kansas sources (states/kansas.md):** the Sources section now lists 29 CFR Part 1952
+  (annual edition 2025-07-01, read on govinfo 2026-12-18), which the Kansas OSHA State Plan
+  paragraph relies on; the closing "Checked" date is now 2026-12-18. Kansas only.
+- **Missouri OSHA State Plan note (facts/ledger.json `mo-no-osha-state-plan`):** the
+  verification note now gives the subparts as re-read on govinfo: Subpart A §§ 1952.1-1952.22,
+  Subpart B §§ 1952.23-1952.29 (including The Virgin Islands). Missouri is still not listed.
+- **SKILL.md FEMA line:** "code disaster hours to the FEMA project" is now labelled county
+  practice, not a FEMA rule.
+- **Comp time (references/time-tracking-payroll.md):** the sentence now also cites
+  29 U.S.C. 207(o), the source the ledger fact was checked against.
+- **`hipaa-834` claim:** "ANSI X12" changed to "ASC X12", the name 45 CFR 162.1502 uses.
+- **Kansas OSHA State Plan (states/kansas.md):** the `[VERIFY]` marker is replaced with what
+  29 CFR Part 1952 (2025-07-01 edition, read on govinfo) shows: Kansas is not listed in either
+  subpart of approved State Plans, so Kansas has no OSHA-approved State Plan for county
+  employees. Kansas only; no ledger fact, because the ledger has no Kansas jurisdiction.
+- **FEMA Public Assistance (SKILL.md, references/emergency-management-hr.md):** county
+  eligibility now cites 44 CFR 206.222, and the SKILL.md labor-records line is reworded to what
+  2 CFR 200.430(g) says (records that reflect the work performed, the split of pay across
+  awards or activities, daily hours for nonexempt staff), applied by 44 CFR 206.228. New ledger
+  facts `fema-pa-grants` and `fema-pa-labor-documentation`; their needs-human-check rows are
+  closed. The supervisor-signature row still needs the FEMA program guide.
+- **Ledger notes from primary text:** `hipaa-834` re-sourced from ecfr.gov to 45 CFR 162.1502
+  on govinfo; `comp-time-allowed-public` and `7k-public-safety-applies` re-sourced from the
+  DOL fact sheet to 29 U.S.C. 207(o) and 207(k) on govinfo (with 29 CFR 553.20, 553.201,
+  553.210, 553.211); `i9-section2-3-days` quotes 8 CFR 274a.2(b)(1)(ii) and 274a.1(c);
+  `mo-post-licensing-eligibility` and `mo-post-clee-2026-hours` (Missouri) quote the dps.mo.gov
+  POST pages, which match the text. No wording change for these.
+- **Housekeeping:** needs-human-check row `dot-drug-testing` removed; it is covered by
+  `dot-testing-applicability-382-103` (49 CFR 382.103 verbatim).
 
 ### Pilot kit
 - **`pilot/`:** what a county needs to run a limited 60 to 90 day pilot with a person reviewing

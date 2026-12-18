@@ -11,7 +11,7 @@
 
 Load this file only when the user asks for the source, citation or as-of date of a figure. Find the fact by its value or topic and give its source URL and verified date. The reference and state files give the rule in context.
 
-632 facts: 349 Missouri (MO), 269 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
+634 facts: 349 Missouri (MO), 271 Federal (US), 14 Practice. Grouped by jurisdiction, then by the file each fact was recorded for.
 
 ## Missouri (MO) facts
 
@@ -57,7 +57,7 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-everify-public-employers | RSMo 285.530.3 | https://revisor.mo.gov/main/OneSection.aspx?section=285.530 | 2026-12-17 |
 | mo-min-wage-poster | RSMo 290.522 | https://revisor.mo.gov/main/OneSection.aspx?section=290.522 | 2026-12-17 |
 | mo-new-hire-20-days | 20 calendar days | https://revisor.mo.gov/main/OneSection.aspx?section=285.300 | 2026-12-17 |
-| mo-no-osha-state-plan | No State Plan | https://www.osha.gov/stateplans | 2026-12-17 |
+| mo-no-osha-state-plan | No State Plan | https://www.osha.gov/stateplans | 2026-12-18 |
 
 ### Missouri (MO): Core skill instructions (SKILL.md)
 
@@ -253,13 +253,13 @@ Missouri law or a Missouri body. Missouri only: do not apply these to a county i
 | mo-post-basic-training-600-hours-590040 | The POST commission sets the basic-training minimum at no lower than 600 hours, with exceptions such as reserve-officer licenses (RSMo 590.040.1) | https://revisor.mo.gov/main/OneSection.aspx?section=590.040 | 2026-12-17 |
 | mo-post-basic-training-dv-30-hours | at least 30 hours on domestic and family violence (590.040.3) | https://revisor.mo.gov/main/OneSection.aspx?section=590.040 | 2026-12-17 |
 | mo-post-ceo-immunity-590070-4 | (RSMo 590.070.4) | https://revisor.mo.gov/main/OneSection.aspx?section=590.070 | 2026-12-17 |
-| mo-post-clee-2026-hours | Missouri POST requires 24 hours of Continuing Law Enforcement Education (CLEE) | https://dps.mo.gov/dir/programs/post/clee-training.php | 2026-12-17 |
+| mo-post-clee-2026-hours | Missouri POST requires 24 hours of Continuing Law Enforcement Education (CLEE) | https://dps.mo.gov/dir/programs/post/clee-training.php | 2026-12-18 |
 | mo-post-discipline-grounds | report suspected 590.080 misconduct (RSMo 590.070) | https://revisor.mo.gov/main/OneSection.aspx?section=590.080 | 2026-12-17 |
 | mo-post-felony-disqualifier | Criminal history \| Any criminal offense (felony or misdemeanor) or prior license revocation/surrender is cause for denial; director may deny or grant on probation; applicant may appeal to the AHC within 30 days (RSMo 590.100) | https://revisor.mo.gov/main/OneSection.aspx?section=590.100 | 2026-12-17 |
 | mo-post-initial-academy | Initial licensure: complete POST-approved basic training (at least 600 hours for the standard class) and pass the state licensing exam; meet the director's age, citizenship and high school/GED requirements | https://revisor.mo.gov/main/OneSection.aspx?section=590.030 | 2026-12-17 |
 | mo-post-license-classes-590020-2 | reserve classes allowed — Missouri RSMo 590.020.2, 590.040.1(2) | https://revisor.mo.gov/main/OneSection.aspx?section=590.020 | 2026-12-17 |
 | mo-post-license-required | cannot legally function as a peace officer | https://revisor.mo.gov/main/OneSection.aspx?section=590.020 | 2026-12-18 |
-| mo-post-licensing-eligibility | Missouri POST's licensing eligibility list | https://dps.mo.gov/dir/programs/post/licensing.php | 2026-12-17 |
+| mo-post-licensing-eligibility | Missouri POST's licensing eligibility list | https://dps.mo.gov/dir/programs/post/licensing.php | 2026-12-18 |
 | mo-post-licensure-conditions-590030 | The director sets the age, citizenship and education requirements and may require a qualifying score on a certification exam (RSMo 590.030.2) | https://revisor.mo.gov/main/OneSection.aspx?section=590.030 | 2026-12-17 |
 | mo-post-no-statutory-psych-eval | no section of RSMo chapter 590 requires a pre-hire psychological evaluation for a peace officer license | https://revisor.mo.gov/main/OneChapter.aspx?chapter=590 | 2026-12-17 |
 | mo-post-records-590180 | (RSMo 590.180.2) | https://revisor.mo.gov/main/OneSection.aspx?section=590.180 | 2026-12-17 |
@@ -597,7 +597,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | i9-inspection-3-days | within 3 business days of the request | https://www.uscis.gov/i-9-central/completing-form-i-9/retention-and-storage | 2026-12-17 |
 | i9-retention | 3 years after hire or 1 year after separation, whichever is later | https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf | 2026-12-17 |
 | i9-section1-first-day | no later than the first day of employment | https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf | 2026-12-17 |
-| i9-section2-3-days | within 3 business days | https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf | 2026-12-17 |
+| i9-section2-3-days | within 3 business days | https://www.uscis.gov/sites/default/files/document/forms/i-9instr.pdf | 2026-12-18 |
 | osha-no-coverage-public-employees | any State or political subdivision of a State | https://www.govinfo.gov/link/uscode/29/652?type=usc&year=mostrecent&link-type=html | 2026-12-17 |
 | pwfa-15-employees | 15 or more employees, including state and local governments | https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act | 2026-12-18 |
 | title-vii-ada-gina-15-employees | 15 or more employees for 20+ calendar weeks (this year or last) | https://www.eeoc.gov/coverage-state-and-local-governments | 2026-12-17 |
@@ -612,6 +612,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | crisis-988-spanish | Llame al 988 y oprima 2, o envíe AYUDA al 988. | https://988lifeline.org/get-help/what-to-expect/ | 2026-12-17 |
 | crisis-lines-911-988 | In danger now: 911 | https://www.fcc.gov/consumers/guides/988-suicide-crisis-lifeline | 2026-12-17 |
 | eeoc-charge-180-300-days | 180 days, extended to 300 with a state agency (EEOC) | https://www.eeoc.gov/time-limits-filing-charge | 2026-12-17 |
+| fema-pa-labor-documentation | (2 CFR 200.430(g), applied by 44 CFR 206.228) | https://www.govinfo.gov/content/pkg/CFR-2026-title2-vol01/xml/CFR-2026-title2-vol01-sec200-430.xml | 2026-12-18 |
 | hipaa-employment-records-excluded-160-103 | HIPAA generally does not cover records the county holds *as an employer* (45 CFR 160.103) | https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xml/CFR-2025-title45-vol2-sec160-103.xml | 2026-12-18 |
 | osha-1904-39-reporting-skill | Federal baseline under OSHA (29 CFR 1904.39) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/xml/CFR-2025-title29-vol5-sec1904-39.xml | 2026-12-17 |
 | phone-988-suicide-crisis-lifeline-incl-spanish-option | 988 | https://988lifeline.org/faq/calling-the-988-lifeline/faq-is-the-988-lifeline-available-in-other-languages-for-non-english-speakers/ | 2026-12-17 |
@@ -634,8 +635,9 @@ Federal law or a federal body. These apply in every state, subject to the covera
 
 | Federal (US) fact | Value | Source | Verified |
 |---|---|---|---|
-| 7k-public-safety-applies | FLSA § 7(k) thresholds apply | https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters | 2026-12-17 |
+| 7k-public-safety-applies | FLSA § 7(k) thresholds apply | https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec207.htm | 2026-12-18 |
 | fema-allowable-costs-force-account-206-228 | (44 CFR 206.228(a)(2)(iii)) | https://www.govinfo.gov/content/pkg/CFR-2025-title44-vol1/xml/CFR-2025-title44-vol1-sec206-228.xml | 2026-12-18 |
+| fema-pa-grants | If the county receives FEMA Public Assistance grants after a federally declared disaster | https://www.govinfo.gov/content/pkg/CFR-2025-title44-vol1/xml/CFR-2025-title44-vol1-sec206-222.xml | 2026-12-18 |
 | flsa-hazard-premium-regular-rate-778-207b | include any hazard premium in the regular rate (29 CFR 778.207(b)) | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec778-207.xml | 2026-12-18 |
 | flsa-no-emergency-exception | No FLSA exception for emergency conditions | https://www.dol.gov/agencies/whd/fact-sheets/72-flsa-disasters-recovery | 2026-12-17 |
 | flsa-overtime-207a-general | regardless of emergency (29 U.S.C. 207) | https://www.govinfo.gov/link/uscode/29/207?link-type=html | 2026-12-17 |
@@ -892,7 +894,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 | ccpa-garnishment-caps-1673 | The lesser of 25% of weekly disposable earnings or the amount by which weekly disposable earnings exceed 30 times the federal minimum hourly wage (15 U.S.C. 1673(a)) | https://www.govinfo.gov/link/uscode/15/1673?link-type=html | 2026-12-18 |
 | comp-time-1-5-rate | At least 1.5 hours of comp time per overtime hour worked | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf | 2026-12-17 |
 | comp-time-advance-agreement | 29 CFR 553.23 | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf | 2026-12-17 |
-| comp-time-allowed-public | public agencies may give comp time instead of cash overtime | https://www.dol.gov/agencies/whd/fact-sheets/8-flsa-police-firefighters | 2026-12-17 |
+| comp-time-allowed-public | public agencies may give comp time instead of cash overtime | https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec207.htm | 2026-12-18 |
 | comp-time-caps-240-480 | Up to 240 hours | https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap8-sec207.htm | 2026-12-17 |
 | comp-time-use-request | Use \| Employees must be allowed to use comp time within a reasonable period after requesting it (DOL Fact Sheet #8: on the date requested) unless doing so would unduly disrupt agency operations; mere inconvenience is not enough to deny | https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part553.pdf | 2026-12-17 |
 | flsa-covers-public-employees | FLSA covers state and local government employees | https://www.dol.gov/agencies/whd/fact-sheets/7-flsa-state-local-government | 2026-12-17 |
@@ -911,7 +913,7 @@ Federal law or a federal body. These apply in every state, subject to the covera
 |---|---|---|---|
 | eeoc-ai-guidance | Resume screening \| Workday AI, HireVue, Eightfold \| Bias risk; Title VII/ADA still apply to AI screening (EEOC withdrew its AI guidance in Jan 2025); require human review | https://www.govinfo.gov/link/uscode/42/2000e-2?link-type=html | 2026-12-18 |
 | fcra-adverse-action-notice | Provide pre-adverse action notice if planning to deny based on results (with copy of report + Summary of Rights) | https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapIII.htm | 2026-12-17 |
-| hipaa-834 | 834 file to carriers | https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-162/subpart-O/section-162.1502 | 2026-12-17 |
+| hipaa-834 | 834 file to carriers | https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xml/CFR-2025-title45-vol2-sec162-1502.xml | 2026-12-18 |
 | hipaa-baa | Business Associate Agreement | https://www.govinfo.gov/link/cfr/45/164?sectionnum=502&year=mostrecent | 2026-12-17 |
 
 ### Federal (US): Workers' compensation and OSHA (references/workers-compensation.md)
