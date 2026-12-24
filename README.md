@@ -6,7 +6,7 @@
 <!-- END DISCLAIMER -->
 
 > A Claude skill that coaches county government HR teams through Workday HR workflows, from hiring through separation, with Missouri- and Kansas-specific guidance.
-> Part of **[Access To](https://dougdevitre.github.io/access-to/)** — open-source tools for the access gaps that matter most. [See all projects →](https://dougdevitre.github.io/access-to/about.html#pillars)
+> Part of **[Access To](https://dougdevitre.org/)** — open-source tools for the access gaps that matter most. [See all projects →](https://dougdevitre.org/about.html#pillars)
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Skill references](https://github.com/dougdevitre/access-to-hr/actions/workflows/skill-references.yml/badge.svg)](https://github.com/dougdevitre/access-to-hr/actions/workflows/skill-references.yml)
@@ -156,4 +156,4 @@ MIT. See [LICENSE](LICENSE). The full disclaimer is in [DISCLAIMER.md](DISCLAIME
 
 ---
 
-Part of the [Access To](https://dougdevitre.github.io/access-to/) civic tech initiative — open-source tools for community access to justice, health, housing, and services.
+Part of the [Access To](https://dougdevitre.org/) civic tech initiative — open-source tools for community access to justice, health, housing, and services.
